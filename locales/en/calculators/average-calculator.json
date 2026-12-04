@@ -1,0 +1,82 @@
+{
+  "title": "Average Calculator",
+  "seoTitle": "Average Calculator",
+  "quickAnswer": "Calculate the mean, median, mode, minimum, maximum, and count from a list of numbers. Paste values separated by commas, spaces, or new lines.",
+  "seeAlso": [
+    {
+      "href": "/calculators/standard-deviation-calculator/",
+      "label": "Standard deviation calculator"
+    },
+    {
+      "href": "/calculators/percentage-change-calculator/",
+      "label": "Percentage change calculator"
+    }
+  ],
+  "seoDescription": "Calculate the average (mean) of any set of numbers. Free online average calculator with step-by-step results.",
+  "seoKeywords": "Calculate the average (mean) of any set of numbers. Free online average calculator with step-by-step results.",
+  "intro": "Need to find the average of a bunch of numbers fast? Whether you're a student calculating your GPA, a teacher figuring out class averages, a business analyst computing monthly sales figures, or just someone trying to split a restaurant bill fairly, our Average Calculator handles it all. Enter any set of numbers — separated by commas, spaces, or line breaks — and instantly get the mean, median, mode, range, count, and sum. No more fumbling with spreadsheet formulas or second-guessing your mental math. The calculator also shows you the count of numbers entered and their total sum, giving you a complete statistical snapshot of your dataset in one glance.",
+  "whatIs": "An Average Calculator is a tool that computes several measures of central tendency and spread for a given set of numbers. The most common type of average is the arithmetic mean, calculated by summing all values and dividing by the count of values. But a comprehensive average calculator goes beyond just the mean — it also calculates the median (the middle value when numbers are sorted), the mode (the most frequently occurring value), the range (difference between highest and lowest), and provides the total count and sum. Understanding these different measures helps you get a fuller picture of your data. The mean works well for normally distributed data, while the median is more resistant to outliers — for example, if one extremely high number would skew your average, the median gives a more representative center point.",
+  "formula": [
+    "Mean = sum ÷ count",
+    "Median = middle value of the sorted list",
+    "Mode = value that appears most often"
+  ],
+  "howToUse": [
+    "Navigate to the Average Calculator page and find the large input field where you'll enter your numbers",
+    "Type or paste your numbers into the field, separating each number with a comma, space, or new line",
+    "The calculator automatically processes your input in real-time as you type or paste",
+    "View the results panel showing the mean (average), median, mode, and range of your dataset",
+    "Check the count and sum fields to see how many numbers you entered and their total",
+    "Use the Clear button to reset and start over with a new set of numbers"
+  ],
+  "faq": [
+    {
+      "q": "What's the difference between mean, median, and mode?",
+      "a": "Mean is what most people think of as the average — add up all numbers and divide by how many there are. Median is the middle value when you arrange all numbers from smallest to largest; if there's an even count, it's the average of the two middle numbers. Mode is simply the number that appears most frequently in your dataset. Each measure tells you something different: mean gives the mathematical center, median resists the influence of extreme values, and mode shows what's most common."
+    },
+    {
+      "q": "Can I enter negative numbers or decimals?",
+      "a": "Yes, the calculator fully supports both negative numbers and decimal values. You can enter numbers like -5, 3.14, -0.001, or 1000000 without any issues. This makes it suitable for scientific calculations, financial data with losses (negative values), temperature readings, or any dataset that includes non-whole or non-positive numbers."
+    },
+    {
+      "q": "How many numbers can I enter at once?",
+      "a": "There's no practical limit to how many numbers you can enter. The calculator processes everything client-side in your browser, so even thousands of numbers will compute almost instantly. Whether you have five grades to average or five thousand data points from a survey, the tool handles it without slowing down or timing out."
+    },
+    {
+      "q": "What happens if I enter duplicate numbers?",
+      "a": "Duplicate numbers are completely fine and are actually important for calculating the mode. If a number appears more than once, it gets counted each time for the mean calculation and may become the mode if it's the most frequent value. The calculator treats each entry as a separate data point, so entering 5, 5, 5, 10 gives you a mean of 6.25 and a mode of 5."
+    },
+    {
+      "q": "Can I use this for weighted averages?",
+      "a": "This calculator computes the standard (unweighted) arithmetic mean where each number carries equal weight. For weighted averages where different numbers have different importance — like calculating a final grade where homework is 30%, midterm is 30%, and final exam is 40% — you would need a dedicated weighted average calculator. However, for most everyday averaging needs where all values matter equally, this tool is exactly what you need."
+    }
+  ],
+  "disclaimer": "This calculator provides basic statistical computations. For advanced statistical analysis, use dedicated statistical software.",
+  "keywords": [
+    "average calculator",
+    "mean calculator",
+    "average of numbers",
+    "find the average",
+    "mean median mode calculator",
+    "average finder",
+    "online average calculator",
+    "statistics calculator",
+    "grade average calculator",
+    "average mean calculator",
+    "central tendency calculator",
+    "data analysis tool",
+    "number average",
+    "calculate average",
+    "mean median mode range",
+    "average calculator online",
+    "math statistics tool",
+    "average compute"
+  ],
+  "examples": [
+    {
+      "input": "Numbers: 15, 22, 30, 45, 18",
+      "calculation": "Sum 130; count 5; 130 ÷ 5",
+      "result": "Mean 26.0; median 22; no repeated mode"
+    }
+  ]
+}

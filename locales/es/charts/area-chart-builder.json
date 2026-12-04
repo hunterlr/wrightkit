@@ -1,0 +1,57 @@
+{
+  "title": "Creador de gráficos de área",
+  "seoTitle": "Creador de gráficos de área — Línea rellena con tus valores",
+  "seoDescription": "Escribe una etiqueta y un valor por punto y obtén un gráfico de área: degradado bajo la línea, un punto en cada valor y etiquetas en el eje. Gratis.",
+  "seoKeywords": "creador de gráficos de área, gráfico de área online, gráfico de línea rellena, tendencia acumulada, gráfico de área gratis",
+  "quickAnswer": "Añade una etiqueta y un valor por fila: los puntos se unen con una línea recta y el espacio bajo ella se rellena con un degradado. Cada punto lleva su círculo y su etiqueta en el eje. Una sola serie, sin apilar, redibujada con cada tecla.",
+  "intro": "Un gráfico de área es un gráfico de líneas con la superficie de debajo rellena, lo que hace tan visible el volumen como la dirección: una línea que sube también es un área que crece. Escribe tus puntos y la forma aparece al momento: segmentos rectos, un punto en cada valor y un degradado suave bajo la línea. Útil para existencias, plantilla, tráfico o ventas acumuladas, cualquier cosa en la que importen tanto el movimiento como el tamaño de la cifra.",
+  "whatIs": "Este creador maneja una sola serie y la dibuja como área cerrada: la línea une cada punto con el siguiente mediante un segmento recto y la región entre esa línea y la base se rellena con un degradado vertical. Hay un círculo y una etiqueta de eje por punto. Las alturas son relativas: cada punto se sitúa a valor ÷ valor mayor de la altura del área, así que el punto más alto toca el borde superior y el eje vertical no lleva escala numérica; las cifras exactas están en la tabla, no en el dibujo. Todo es una serie: no hay modo apilado ni 100 % apilado, ni solapamiento de dos series, ni suavizado, ni relleno escalonado, ni forma de desactivar el degradado. Los valores deben ser positivos, porque el relleno se calcula desde la base hacia arriba. El gráfico es SVG en línea y se recalcula con cada tecla: sin botón de dibujar, sin subidas y sin cuenta.",
+  "howToUse": [
+    "Escribe una etiqueta (una fecha, un mes, un nombre) y un valor, y pulsa Añadir. La tabla empieza con A, B, C y D ya rellenas, así que hay un gráfico en pantalla desde el principio.",
+    "Añade el resto de puntos en orden: la línea sigue el orden de las filas, no el orden numérico de las etiquetas, así que ordénalas tú si el eje debe ser cronológico.",
+    "Edita cualquier etiqueta o valor en la lista de abajo —el área se redibuja mientras escribes— y usa la ✕ para borrar una fila.",
+    "Lee la altura: cada punto se coloca a valor ÷ el mayor, así que la parte superior del área es siempre tu máximo y la forma muestra las diferencias entre puntos.",
+    "Conserva el resultado con una captura de pantalla o el diálogo de impresión del navegador (Ctrl/Cmd + P); no hay exportación de imagen."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre un gráfico de área y uno de líneas?",
+      "a": "Los mismos datos con otro énfasis. Un gráfico de líneas muestra dirección y pendiente; un gráfico de área rellena el espacio bajo la línea, lo que además muestra la magnitud y hace que se lea como un volumen, útil para cifras acumuladas. En este sitio están los dos, con la misma tabla: el creador de gráficos de líneas para la línea simple y esta página para la versión rellena."
+    },
+    {
+      "q": "¿Puedo apilar dos series o mostrar una composición al 100 %?",
+      "a": "No. Hay una sola columna de valores, así que hay una sola área. Los gráficos apilados y al 100 % necesitan al menos dos series y un total, y esta página hace una serie cada vez a propósito. Para comparar dos conjuntos, créalos por separado o usa el generador de gráficos de barras para categorías lado a lado."
+    },
+    {
+      "q": "¿Por qué la curva se ve angulosa?",
+      "a": "Porque los segmentos son líneas rectas entre tus puntos. Suavizar inventaría valores que nunca escribiste, lo que engaña con datos: el segmento recto es la interpolación honesta. Esta versión no tiene interruptor de suavizado."
+    },
+    {
+      "q": "¿Hay escala numérica en el eje vertical?",
+      "a": "No. El eje vertical es una línea simple sin marcas: cada punto se coloca a su valor dividido entre el máximo, así que puedes leer altura y cambio relativos, pero no una cifra exacta. Los números están en la tabla, encima del gráfico."
+    },
+    {
+      "q": "¿Puedo descargar el gráfico o cambiar los colores?",
+      "a": "No hay botón de descarga ni selector de color: el área usa siempre el mismo degradado cian con línea y puntos a juego, sobre una tarjeta blanca. Para una copia, haz una captura de pantalla o imprime la página a PDF."
+    }
+  ],
+  "examples": [
+    {
+      "input": "T1 40, T2 55, T3 48, T4 70",
+      "calculation": "El mayor es 70 y fija la altura del área, así que los trimestres quedan al 57 %, 79 %, 69 % y 100 %",
+      "result": "Una línea que sube hasta T2, baja en T3 y llega arriba en T4, con el degradado rellenando el espacio inferior"
+    },
+    {
+      "input": "Ene 1200, Feb 1450, Mar 1380, Abr 1700, May 1900",
+      "calculation": "1900 es el máximo, así que los 1450 de febrero se dibujan al 76 % de la altura",
+      "result": "Una tendencia al alza con un bache en marzo y la subida más pronunciada entre abril y mayo"
+    }
+  ],
+  "keywords": [
+    "creador de gráficos de área",
+    "gráfico de línea rellena",
+    "gráfico de área online",
+    "tendencia acumulada",
+    "gráfico de área gratis"
+  ]
+}

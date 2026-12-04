@@ -1,0 +1,56 @@
+{
+  "title": "Farbkontrastprüfung",
+  "intro": "Der Farbkontrastprüfer ist ein kostenloses Online-Tool, das das Kontrastverhältnis zwischen zwei Farben bewertet, um sicherzustellen, dass sie den Barrierefreiheitsstandards der WCAG (Web Content Accessibility Guidelines) entsprechen. Geben Sie zwei Farben ein oder wählen Sie sie aus — Vordergrund (Text) und Hintergrund — und das Tool berechnet sofort das Kontrastverhältnis und zeigt an, ob die Kombination die WCAG 2.1 Level AA- oder AAA-Anforderungen für normalen und großen Text erfüllt. Unverzichtbar für Webdesigner, Entwickler und Ersteller von Inhalten, die sicherstellen müssen, dass ihr Text für Benutzer mit Sehbehinderungen oder bei schwierigen Lichtverhältnissen lesbar ist.",
+  "whatIs": "Der Farbkontrast ist der Unterschied in der Leuchtdichte (wahrgenommene Helligkeit) zwischen Vordergrundtext und seinem Hintergrund. Die Web Content Accessibility Guidelines (WCAG) 2.1 definieren minimale Kontrastverhältnisse, um sicherzustellen, dass Text für Menschen mit Sehbehinderungen lesbar ist.\n\nWCAG-Kontrastanforderungen:\n- Stufe AA (Minimum): 4,5:1 für normalen Text (unter 18pt/24px), 3:1 für großen Text (18pt+ fett oder 24pt+ normal)\n- Stufe AAA (verbessert): 7:1 für normalen Text, 4,5:1 für großen Text\n- Nicht-Text-Elemente (Symbole, UI-Komponenten): 3:1 gegenüber benachbarten Farben\n\nWie das Kontrastverhältnis berechnet wird:\nDie Formel lautet: (L1 + 0,05) / (L2 + 0,05)\nWobei L1 die relative Leuchtdichte der helleren Farbe ist und L2 die relative Leuchtdichte der dunkleren Farbe. Die relative Leuchtdichte wird berechnet, indem sRGB-Werte mithilfe der Gammakorrektur in lineares Licht umgewandelt werden.\n\nDas Kontrastverhältnis reicht von 1:1 (kein Kontrast, gleiche Farbe) bis 21:1 (maximaler Kontrast, Schwarz auf Weiß).\n\nWarum Kontrast wichtig ist:\n- 1 von 12 Männern hat eine Farbsehschwäche\n- Alterung verringert die Kontrastempfindlichkeit\n- Bildschirmnutzung im Freien erfordert höheren Kontrast\n- Menschen mit Sehbehinderung sind auf hohen Kontrast angewiesen\n- Gesetzliche Anforderungen: ADA, Section 508, EN 301 549\n\nDieses Tool nimmt nur Hex-Werte an – 3 oder 6 Stellen, mit oder ohne führendes # – und berechnet den Kontrastwert sowie die vier AA/AAA-Urteile bei jedem Tastendruck neu. Alpha wird nicht verrechnet: Ein 8-stelliger Hex-Wert wird als seine ersten drei Paare gelesen, also als deckende Farbe.",
+  "howToUse": [
+    "Wählen Sie die Vordergrundfarbe (die Textfarbe) mit dem Farbwähler oder indem Sie im Feld daneben einen Hex-Wert eintippen – zum Beispiel #333333, #0f172a oder den Hex-Wert Ihrer Marke.",
+    "Die Hintergrundfarbe wählen Sie auf dieselbe Weise: über den nativen Farbwähler oder als Hex-Wert, etwa #ffffff für Weiß oder ein helles Grau.",
+    "Der Kontrastwert wird bei jeder Änderung neu berechnet; einen Start-Button gibt es nicht. Er steht zum Beispiel als 7.23:1 direkt über den vier Ergebnis-Badges.",
+    "Die vier Badges sind AA normaler Text, AAA normaler Text, AA großer Text und AAA großer Text, grün bei Bestehen und rot bei Nichtbestehen, nach den WCAG-2.1-Schwellen 4,5:1, 7:1, 3:1 und 4,5:1.",
+    "Der Vorschau-Block zeigt „Sample Text“ in Ihrer Vordergrundfarbe auf Ihrer Hintergrundfarbe, sodass Sie das Paar auf einen Blick beurteilen können, bevor Sie etwas kopieren.",
+    "„Tauschen“ tauscht Vordergrund und Hintergrund mit einem Klick; „Ergebnis kopieren“ legt das Paar, den Kontrastwert und die AA/AAA-Urteile für normalen Text als reinen Text in die Zwischenablage. Nur Hex: 3 oder 6 Stellen, mit oder ohne #; Alpha wird ignoriert."
+  ],
+  "faq": [
+    {
+      "q": "Was ist ein akzeptables Kontrastverhältnis für normalen Text?",
+      "a": "Für normalen Text (unter 18pt fett oder 24px normal) erfordert WCAG 2.1 Level AA ein minimales Kontrastverhältnis von 4.5:1. Level AAA erfordert 7:1. Wenn Ihr Verhältnis unter 4.5:1 liegt, müssen Sie den Text abdunkeln oder den Hintergrund aufhellen. Ein Verhältnis von 7:1 oder höher erfüllt sowohl AA als auch AAA für normalen Text und bietet die beste Zugänglichkeit."
+    },
+    {
+      "q": "Ändert sich das Kontrastverhältnis für großen Text?",
+      "a": "Ja. Großer Text (18pt fett oder größer, oder 24pt normal oder größer) hat niedrigere minimale Kontrastanforderungen: 3:1 für AA und 4.5:1 für AAA. Dies liegt daran, dass größerer Text auch bei geringerem Kontrast leichter lesbar ist. Wenn Ihr Text jedoch 4.5:1 erreicht, ist es sicherer, da Benutzer aufgrund von Browser-Zoom oder Geräteunterschieden möglicherweise nicht immer die erwartete Größe sehen."
+    },
+    {
+      "q": "Gibt es Ausnahmen von den WCAG-Kontrastanforderungen?",
+      "a": "Ja. WCAG nimmt aus: 1) Logos und Markennamen (keine Kontrastanforderung). 2) Dekorativer Text, der keine Informationen vermittelt. 3) Inaktive/deaktivierte UI-Elemente. 4) Text in Fotos oder Bildern (obwohl alternativer Text bereitgestellt werden sollte). Wenn Text jedoch Informationen vermittelt, muss er unabhängig vom Kontext die Kontrastanforderungen erfüllen."
+    },
+    {
+      "q": "Kann ich einen halbtransparenten Hintergrund verwenden, um den Kontrast zu verbessern?",
+      "a": "Mit diesem Tool nicht. Es vergleicht zwei deckende Farben, ein halbtransparenter Hintergrund muss also vorher aufgelöst werden: die Mischfarbe selbst ausrechnen (oder aus einem Screenshot der gerenderten Seite entnehmen) und diesen Vollton-Hex eintragen. Der so ermittelte Wert ist dann der echte Kontrast des zusammengesetzten Ergebnisses."
+    },
+    {
+      "q": "Wie wähle ich zugängliche Farben aus meiner Markenpalette?",
+      "a": "Setzen Sie Ihre Markenfarbe in eines der beiden Felder und passen Sie das andere an, bis die Badges grün werden. Einen Schieberegler gibt es hier nicht – Sie bearbeiten die Hex-Stellen direkt, probieren ein paar Stufen im selben Farbton (zum Beispiel #1f2937 bis #374151) und der Kontrastwert aktualisiert sich beim Tippen. Innerhalb einer Tonfamilie zu bleiben erhält die Marke und erfüllt trotzdem die Schwelle."
+    }
+  ],
+  "keywords": [
+    "Farbkontrastprüfer",
+    "WCAG-Kontrast",
+    "Barrierefreiheitskontrast",
+    "Kontrastverhältnis"
+  ],
+  "seoTitle": "Farbkontrastprüfer",
+  "seoDescription": "Überprüfen Sie das Farbkontrastverhältnis nach WCAG-Standards. Testen Sie Vordergrund- und Hintergrundfarben auf AA/AAA-Konformität.",
+  "seoKeywords": "Farbkontrastprüfer, WCAG-Kontrast, Kontrastverhältnisprüfer, Barrierefreiheitskontrast, Farbkontrastverhältnis, WCAG AA, WCAG AAA, Web-Barrierefreiheit",
+  "examples": [
+    {
+      "input": "Vordergrund: #000000, Hintergrund: #FFFFFF",
+      "calculation": "L1=1.0, L2=0.0 → (L1+0.05)/(L2+0.05)",
+      "result": "Kontrastverhältnis: 21:1 (AAA bestanden für alle Größen)"
+    },
+    {
+      "input": "Vordergrund: #767676, Hintergrund: #FFFFFF",
+      "calculation": "Relative Luminanz-Berechnung → Verhältnisformel",
+      "result": "Kontrastverhältnis: 4.54:1 (AA bestanden, AAA nicht bestanden für normalen Text)"
+    }
+  ]
+}

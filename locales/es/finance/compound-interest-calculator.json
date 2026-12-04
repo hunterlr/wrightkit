@@ -1,0 +1,60 @@
+{
+  "title": "Calculadora de interés compuesto",
+  "seoTitle": "Calculadora de interés compuesto",
+  "quickAnswer": "Introduce un capital inicial, un tipo anual, la frecuencia de capitalización y los años —además de aportaciones opcionales— para ver el saldo final, los intereses totales y el desglose año a año.",
+  "seoDescription": "Calcula el interés compuesto de tus inversiones. Ve el crecimiento con capitalización diaria, mensual, trimestral o anual.",
+  "seoKeywords": "Calcule el interés compuesto en sus inversiones. Vea el crecimiento con capitalización diaria, mensual, trimestral o anual.",
+  "intro": "Según se informa, Albert Einstein llamó al interés compuesto la octava maravilla del mundo, y quien lo entiende lo gana, mientras que quien no lo entiende lo paga. Nuestra Calculadora de Interés Compuesto te ayuda a visualizar exactamente cómo crece tu dinero con el tiempo cuando reinviertes tus ganancias. A diferencia del interés simple, que solo se calcula sobre el capital original, el interés compuesto reinvierte el interés ganado, de modo que tu saldo acelera su crecimiento como una bola de nieve rodando cuesta abajo. Ya sea que estés ahorrando para la jubilación, creando un fondo de emergencia o comparando opciones de depósitos a plazo fijo, esta calculadora te muestra el verdadero poder de la capitalización en cualquier período de tiempo y con cualquier frecuencia de capitalización.",
+  "whatIs": "El interés compuesto es el interés calculado tanto sobre el capital inicial como sobre el interés acumulado de períodos anteriores. Esto genera un efecto de crecimiento exponencial que supera drásticamente al interés simple en períodos prolongados. La fórmula matemática es A = P(1 + r/n)^(nt), donde A es el monto final, P es la inversión inicial, r es la tasa de interés anual en forma decimal, n es el número de veces que se capitaliza el interés por año y t es el tiempo en años. Para ver el poder de la capitalización en acción, considere invertir $10,000 a una tasa de interés anual del 8 %. Después de 10 años con capitalización anual tendría $21,589, pero con capitalización mensual tendría $22,196, una diferencia de más de $600 solo por una capitalización más frecuente. Extienda eso a 30 años y la brecha se amplía drásticamente: $100,627 con capitalización anual frente a $109,357 con capitalización mensual. La frecuencia de capitalización importa enormemente. La capitalización diaria, común en las cuentas de ahorro, genera ligeramente más que la mensual. La capitalización continua, el máximo teórico donde el interés se calcula en cada instante, utiliza la fórmula A = Pe^(rt), pero la diferencia práctica frente a la capitalización diaria es mínima.",
+  "howToUse": [
+    " Ingrese su monto de inversión inicial o de ahorro, también conocido como capital, que sirve como punto de partida para el cálculo de capitalización compuesta.",
+    "  Ingrese la tasa de rendimiento anual esperada o la tasa de interés como porcentaje. Esto puede basarse en los rendimientos históricos de su inversión elegida o en la tasa garantizada de un producto de ahorro.",
+    "  Elige con qué frecuencia se capitalizan los intereses anualmente; las opciones generalmente incluyen capitalización anual, semestral, trimestral, mensual o diaria.",
+    "Especifique el período total de tiempo que planea mantener su dinero invertido o ahorrado, en años. Incluso pequeñas diferencias en el plazo impactan significativamente el monto final debido al interés compuesto.",
+    "  Opcionalmente, añada contribuciones regulares mensuales o anuales para ver cómo los depósitos constantes aceleran la acumulación de su patrimonio mediante el efecto compuesto.",
+    "  Calcule para ver su monto acumulado final, el interés total ganado y un desglose año por año que muestra la curva de crecimiento acelerado de su inversión."
+  ],
+  "faq": [
+    {
+      "q": "¿En qué se diferencia el interés compuesto del interés simple?",
+      "a": "El interés simple se calcula solo sobre el monto principal original durante todo el período, produciendo un crecimiento lineal. Si invierte $10,000 al 5% de interés simple durante 20 años, gana $10,000 en intereses para un total de $20,000. El interés compuesto, sin embargo, gana intereses tanto sobre el principal como sobre los intereses acumulados previamente. Los mismos $10,000 al 5% compuesto anualmente durante 20 años producen $26,533, que es $6,533 más que el interés simple. Cuanto mayor sea el horizonte temporal y mayor la frecuencia de capitalización, mayor será la brecha. En 40 años, el total compuesto sería $70,400 frente a solo $30,000 con interés simple, más que duplicando la diferencia."
+    },
+    {
+      "q": "¿Qué es la Regla del 72 y cómo se relaciona con el interés compuesto?",
+      "a": "La Regla del 72 es un atajo mental rápido para estimar cuánto tiempo tarda su inversión en duplicarse: simplemente divida 72 entre su tasa de interés anual. Al 6% de interés, su dinero se duplica en aproximadamente 12 años. Al 9%, se duplica en unos 8 años. Al 12%, solo 6 años. La matemática detrás proviene de la fórmula del interés compuesto, donde el tiempo exacto de duplicación es ln(2)/ln(1+r), que aproximadamente equivale a 72/r para tasas de interés típicas. Esta regla es notablemente precisa para tasas entre 4% y 15% y es increíblemente útil para evaluar rápidamente oportunidades de inversión sin calculadora."
+    },
+    {
+      "q": "¿El interés compuesto trabaja en mi contra con las deudas?",
+      "a": "Absolutamente, y es exactamente por eso que la deuda con intereses altos, como las tarjetas de crédito, es tan peligrosa. Cuando tiene un saldo en una tarjeta de crédito que cobra un 24% de interés anual, la compañía de la tarjeta aplica interés compuesto a su saldo impago. Un saldo de $5,000 sin pagos crecería a $6,341 después de un año, $8,035 después de dos años y más de $12,000 después de cuatro años. La trampa del pago mínimo está diseñada para que la mayor parte de su pago se destine a intereses en lugar de reducir el capital, similar a una hipoteca al revés. Es por eso que pagar deudas con intereses altos es matemáticamente la mejor inversión que puede hacer, a menudo superando los rendimientos del mercado de valores en valor equivalente garantizado."
+    },
+    {
+      "q": "¿Cómo afectan los impuestos al crecimiento compuesto?",
+      "a": "Los impuestos actúan como un lastre para la capitalización porque reinvierte menos cada período. Si gana un 8% anual pero paga un 25% de impuestos sobre las ganancias cada año, su tasa de capitalización efectiva se reduce a aproximadamente el 6%, lo que durante 30 años en una inversión inicial de $50,000 resulta en $300,000 en lugar de los $503,000 que tendría con capitalización libre de impuestos. Es por eso que las cuentas con ventajas fiscales como 401(k), IRA, Roth IRA, PPF y fondos ELSS son tan poderosas: permiten que su dinero se capitalice sin el lastre fiscal anual. Incluso diferir los impuestos hasta el retiro, como en un 401(k) tradicional, le da décadas de pleno poder de capitalización antes de pagar."
+    },
+    {
+      "q": "¿Cuándo debería empezar a invertir para maximizar el interés compuesto?",
+      "a": "Ayer. La respuesta matemática es inequívoca: cuanto más temprano empieces, más poderoso se vuelve el interés compuesto porque el tiempo es la variable más importante en el exponente. Considera dos personas que invierten $200 mensuales con un rendimiento anual del 8%. La persona A comienza a los 25 años e invierte durante 40 años, acumulando aproximadamente $702,000. La persona B comienza a los 35 años e invierte durante 30 años, acumulando alrededor de $300,000. A pesar de contribuir solo $24,000 más durante los 10 años adicionales, la persona A termina con más del doble de dinero. Esta es la razón por la que los asesores financieros enfatizan consistentemente comenzar temprano con cualquier cantidad que puedas permitirte, incluso si parece insignificante."
+    }
+  ],
+  "disclaimer": "Esta calculadora de interés compuesto proporciona proyecciones teóricas basadas en la fórmula estándar de interés compuesto y asume una tasa de rendimiento constante durante todo el período de inversión. Los rendimientos reales de la inversión varían significativamente con el tiempo debido a fluctuaciones del mercado, inflación, comisiones e impuestos. El rendimiento pasado de cualquier producto de inversión no garantiza resultados futuros. Esta herramienta debe usarse solo con fines educativos e ilustrativos, no como asesoramiento financiero. Consulte a un asesor financiero calificado para una planificación de inversiones personalizada.",
+  "keywords": [
+    "calculadora de interés compuesto en línea",
+    "calculadora de crecimiento de inversión",
+    "calculadora de rendimientos compuestos",
+    "calculadora de interés sobre interés",
+    "calculadora de ahorro compuesto",
+    "interés compuesto diario",
+    "interés compuesto mensual",
+    "interés compuesto anual",
+    "crecimiento de inversión compuesta",
+    "calculadora de interés compuesto para jubilación",
+    "fórmula de interés compuesto",
+    "tabla de interés compuesto",
+    "interés compuesto vs simple",
+    "calculadora de interés compuesto a largo plazo",
+    "interés compuesto para ahorros",
+    "frecuencia de interés compuesto",
+    "calculadora de crecimiento de patrimonio",
+    "proyección de interés compuesto"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Suppresseur de métadonnées PDF - Retirer auteur, titre et propriétés",
+  "seoTitle": "Suppresseur de métadonnées PDF - Retirer l'auteur",
+  "seoDescription": "Supprimez gratuitement les métadonnées d'un PDF : auteur, titre, sujet, mots-clés, créateur, producteur et dates, avant de le partager.",
+  "seoKeywords": "supprimer métadonnées pdf, retirer les métadonnées d'un pdf en ligne, effacer auteur et titre d'un pdf, supprimer les propriétés d'un pdf, nettoyeur de confidentialité pdf, retirer créateur et producteur d'un pdf, assainir un pdf avant partage, supprimer les informations personnelles d'un pdf, anonymiser un pdf en ligne, supprimer la date de création d'un pdf, scrubber pdf, retirer mots-clés et sujet d'un pdf, outil pdf en ligne gratuit, données cachées d'un pdf, métadonnées XMP, retirer le nom d'auteur d'un pdf, propriétés du document pdf, nettoyage de fichiers pdf, infos cachées pdf",
+  "intro": "Un PDF que vous n'avez jamais ouvert dans un éditeur de texte transporte pourtant une quantité d'informations vous concernant qui dépasse largement vos attentes. Chaque document enregistre un auteur, un titre, un sujet, des mots-clés, l'application qui l'a créé, la date de sa production et, souvent, tout un historique de révisions, la société dont il provient ainsi que les versions des logiciels utilisées. Ces informations sont visibles par quiconque reçoit le fichier, résistent à toutes vos tentatives de suppression du contenu des pages, et constituent précisément ce qui révèle votre identité lorsque vous partagez un document publiquement. Les métadonnées expliquent aussi pourquoi un document que vous croyiez avoir nettoyé peut toujours identifier votre machine. Ce suppresseur de métadonnées PDF gratuit efface ces propriétés en une seule étape : il lit la structure du document, la réécrit sans les champs identifiants, puis vous restitue un fichier d'apparence identique mais muet sur son origine. C'est l'outil à utiliser avant d'envoyer un contrat à un cocontractant, de publier un rapport, de déposer des preuves dans un dossier public, de joindre une livraison terminée à un ticket client ou de poster un document interne sur un forum. L'opération se déroule entièrement dans votre navigateur, ce qui signifie que les brouillons confidentiels ne sont jamais transmis à un tiers.",
+  "whatIs": "Les métadonnées d'un PDF forment le dictionnaire d'informations du document, formellement l'objet Info défini par la spécification PDF, ainsi qu'un ensemble de structures connexes qui accompagnent le fichier. Le dictionnaire Info standard contient Title, Author, Subject, Keywords, Creator, Producer, CreationDate et ModDate, et la plupart des outils de bureau et du web les remplissent automatiquement sans rien demander. Au-delà de ces champs, un PDF peut aussi transporter un paquet de métadonnées XMP, un plan de document avec des titres de signets signés par un auteur, du JavaScript incorporé, des fichiers joints, des groupes de contenu optionnels utilisés pour le caviardage, un historique de mises à jour incrémentales qui conserve d'anciennes révisions du contenu des pages, ainsi que des vignettes ou des valeurs de champs de formulaire qui retiennent du texte historique. La conséquence pratique est que supprimer ce qui apparaît sur la page n'en élimine aucune trace, car rien de tout cela n'est du contenu de page. Modifier simplement un PDF dans un éditeur classique puis l'enregistrer réécrit presque toujours les métadonnées avec votre propre nom d'utilisateur et l'horodatage courant : la bonne approche consiste donc à retirer les champs plutôt qu'à vouloir les nettoyer à la main. La suppression fonctionne ici en chargeant le document, en vidant les propriétés identifiantes du dictionnaire d'informations, en écartant le paquet XMP qui les duplique, puis en écrivant une copie neuve ne contenant qu'une seule révision propre. Le contenu visuel, le nombre de pages et la structure du fichier sont préservés : le résultat s'ouvre et s'imprime exactement comme l'original. L'outil signale également ce qu'il a trouvé et supprimé, ce qui est précieux : voir qu'un document nommait un projet interne et listait trois collègues vous indique qu'il ne fallait pas l'envoyer en premier lieu.",
+  "howToUse": [
+    "Ouvrez le suppresseur de métadonnées PDF dans votre navigateur. Le traitement est local : rien n'est envoyé et aucun fichier ne quitte votre appareil.",
+    "Choisissez le PDF à nettoyer, soit en cliquant pour parcourir vos fichiers, soit en glissant-déposant le document sur la zone prévue.",
+    "Consultez la liste des métadonnées détectées, qui présente l'auteur, le titre, le sujet, les mots-clés, le créateur, le producteur et les dates trouvés dans le document avant toute suppression.",
+    "Sélectionnez les catégories à retirer. Supprimer tous les champs identifiants est le choix raisonnable lorsque vous prévoyez de partager le fichier publiquement.",
+    "Cliquez sur Supprimer les métadonnées pour traiter le document. L'outil réécrit le fichier sans les champs identifiants et préserve le contenu des pages.",
+    "Téléchargez le PDF nettoyé, vérifiez que la taille reste raisonnable, puis ouvrez-le une fois pour confirmer que les pages et les images s'affichent toujours correctement.",
+    "Prenez l'habitude de faire passer par cet outil chaque PDF destiné à circuler vers l'extérieur, car la plupart des éditeurs de bureau réinscrivent vos propres métadonnées dès que le fichier est réenregistré."
+  ],
+  "faq": [
+    {
+      "q": "Quelles informations un fichier PDF conserve-t-il sur moi ?",
+      "a": "Le dictionnaire d'informations standard du document enregistre généralement Title, Author, Subject, Keywords, l'application Creator, l'application Producer, ainsi que les dates de création et de modification. Selon la façon dont le fichier a été produit, il peut aussi contenir un nom complet ou un identifiant dans le champ auteur, le nom de votre société, le projet interne ou le client auquel il appartient, un historique des révisions précédentes, les titres des signets et du plan, le contenu des champs de formulaire, du JavaScript incorporé, des fichiers joints et un paquet XMP qui duplique ces mêmes détails sous une forme lisible par machine. Comme rien de tout cela n'est du contenu de page, sélectionner tout le texte et le supprimer n'en élimine aucune partie. Chacun de ces champs peut vous identifier, vous ou votre employeur, ou votre client, aux yeux d'un inconnu qui reçoit le document."
+    },
+    {
+      "q": "Pourquoi les métadonnées reviennent-elles après que j'ai modifié le PDF ?",
+      "a": "Parce que la plupart des éditeurs ne préservent pas les métadonnées que vous avez supprimées : ils les remplacent. Word, Google Docs, LibreOffice et des applications similaires réinscrivent l'auteur avec le nom de l'utilisateur courant et le producteur avec leur propre chaîne d'identification à chaque enregistrement, ce qui ajoute également un nouvel horodatage de modification. Une modification qui ne change rien de significatif suffit à rafraîchir ces champs : un document soigneusement nettoyé redevient donc identifiable après un seul aller-retour dans un éditeur. C'est pourquoi l'ordre correct des opérations consiste à faire toutes vos modifications d'abord et à retirer les métadonnées en dernier, juste avant le partage. Si vous devez modifier le document après le nettoyage, retirez-les de nouveau au lieu de supposer que l'état propre a survécu."
+    },
+    {
+      "q": "La suppression des métadonnées modifie-t-elle l'apparence ou l'impression du PDF ?",
+      "a": "Non. Le dictionnaire d'informations du document et le paquet XMP sont stockés séparément du flux de contenu des pages : les retirer laisse chaque glyphe, image, dessin vectoriel, tableau et disposition exactement à sa place. Le nombre de pages, le format et l'orientation sont préservés, et le fichier s'ouvre et s'imprime de manière identique dans tout lecteur conforme. Ce que vous perdez se limite aux informations descriptives sur le fichier lui-même, comme son titre dans le panneau de propriétés du lecteur et la mention de l'auteur. Si un document dépend d'une action JavaScript incorporée ou d'un fichier joint pour fonctionner, retirer ces éléments constitue une modification du contenu et non des métadonnées : traitez donc ces catégories séparément et gardez à l'esprit que le comportement interactif concerné ne fonctionnera plus."
+    },
+    {
+      "q": "Mon PDF est-il envoyé à un serveur lorsque je supprime les métadonnées ?",
+      "a": "Pas avec cet outil. Le document est lu à l'aide des API de fichiers du navigateur lui-même et réécrit par du JavaScript côté client : les octets passent de votre disque vers la page, puis vers un téléchargement, sans traverser aucun serveur distant. Cette distinction compte pour les documents confidentiels : contrats, dossiers médicaux, productions judiciaires, informations financières non publiées et tout ce qui relève d'un accord de confidentialité seraient exposés à un tiers par un service fondé sur l'envoi de fichier, que ce service prétende ou non supprimer ensuite le fichier. Vérifiez que l'outil que vous employez effectue le traitement côté client, et considérez l'absence de tout envoi comme une exigence plutôt qu'un simple avantage pour les documents sensibles."
+    },
+    {
+      "q": "Dois-je supprimer les métadonnées de chaque PDF que je partage ?",
+      "a": "Pour tout ce qui sort de votre organisation, oui, et le réservoir est faible. La seule raison de conserver les métadonnées est que les champs descriptifs remplissent une fonction dont vos lecteurs dépendent, par exemple un titre et un auteur significatifs sur une étude publique dont l'auteur est destiné à être affiché, ou une bibliothèque interne qui indexe les fichiers sur leur propriété de titre. Pour les contrats, les factures, les dossiers médicaux et juridiques, les preuves déposées dans un dossier public, les CV, les soumissions académiques en évaluation à double aveugle, les rapports de bogues et les brouillons internes, retirer les champs est le comportement par défaut correct. Accordez vingt secondes avant de joindre le fichier : le coût de découvrir une fuite après le partage est bien plus élevé que celui du nettoyage préalable."
+    },
+    {
+      "q": "Supprimer les métadonnées rend-il un PDF anonyme ou introuvable ?",
+      "a": "Non, et il vaut mieux être précis sur ce point. La suppression des métadonnées efface les champs identifiants que la plupart des partages informels exposent, mais un PDF peut encore contenir des éléments identifiants sans rapport avec le dictionnaire Info : texte ou images de votre visage dans le contenu des pages, image de signature, métadonnées ayant survécu dans une section de mise à jour incrémentale, informations identifiantes dans des polices incorporées ou des profils colorimétriques, et traces du fichier d'origine dans sa structure interne. Pour la plupart des partages du quotidien, le nettoyage supprime le risque réaliste. Pour des éléments réellement sensibles, combinez cette étape avec un examen visuel de chaque page et vérifiez si le document contient des annotations manuscrites ou des pages numérisées qui en révèlent davantage que les champs ne l'ont jamais fait."
+    }
+  ],
+  "keywords": [
+    "supprimer métadonnées pdf",
+    "retirer les métadonnées d'un pdf",
+    "effacer l'auteur d'un pdf",
+    "supprimer les propriétés d'un pdf",
+    "retirer le titre d'un pdf",
+    "créateur et producteur pdf",
+    "nettoyeur de confidentialité pdf",
+    "assainir un pdf avant partage",
+    "retirer les mots-clés d'un pdf",
+    "retirer le sujet d'un pdf",
+    "supprimer la date de création",
+    "anonymiser un pdf",
+    "nettoyer les propriétés d'un pdf",
+    "suppresseur d'infos pdf",
+    "données cachées d'un pdf",
+    "métadonnées XMP",
+    "retirer le nom d'auteur",
+    "propriétés du document pdf",
+    "nettoyer un pdf avant envoi",
+    "supprimer les métadonnées en ligne",
+    "retirer les informations personnelles"
+  ],
+  "examples": [
+    {
+      "input": "Contract_Draft_v4.pdf — Author: J. Smith, Creator: Microsoft Word 2019",
+      "calculation": "Vidage des champs du dictionnaire Info, suppression du paquet XMP",
+      "result": "PDF nettoyé — plus aucun auteur, créateur, producteur ni horodatage, contenu des pages intact"
+    },
+    {
+      "input": "invoice-8842.pdf — Title: Project Falcon Budget Q3, Producer: wkhtmltopdf",
+      "calculation": "Suppression de Title, Producer et CreationDate ; aucun historique de révision conservé",
+      "result": "PDF nettoyé — le nom du projet interne n'est plus visible par le destinataire"
+    },
+    {
+      "input": "evidence-upload.pdf — Keywords: pending-litigation, Author: j.smith@firm.com",
+      "calculation": "Suppression de Author et Keywords avant dépôt dans le dossier public",
+      "result": "PDF nettoyé — sûr pour un dossier public, aucun mot-clé interne exposé"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Convertidor de tamaño de archivo",
+  "seoTitle": "Convertidor de tamaño de archivo",
+  "seoDescription": "Convierte un tamaño a bytes, KB, MB, GB, TB y PB de una vez, con 1024 bytes por kilobyte: 1024 MB se muestran como 1 GB. Escribe un valor y elige la unidad.",
+  "seoKeywords": [
+    "file size converter",
+    "convertidor de tamaño de archivo en línea",
+    "convertidor de tamaño de archivo gratis",
+    "calculadora de conversión de tamaño de archivo",
+    "herramienta de conversión de tamaño de archivo",
+    "convertidor gratuito de tamaño de archivo",
+    "convertidor de tamaño de archivo en línea",
+    "calculadora de archivos",
+    "calculadora de tamaño"
+  ],
+  "intro": "Acabas de descargar una película de 2.5 GB y tu teléfono dice que solo tiene 2048 MB libres. ¿Cabrá? Un colega te envía un archivo de 500 KB, pero tu proveedor de correo limita los archivos adjuntos a 5 MB. Hay espacio de sobra, ¿verdad? Las conversiones de tamaño de archivo son una de esas cosas que parecen sencillas hasta que te das cuenta de que un kilobyte puede ser 1000 bytes o 1024 bytes dependiendo de a quién le preguntes. El Conversor de Tamaño de Archivos aclara la confusión al convertir entre bytes, kilobytes, megabytes, gigabytes, terabytes y petabytes — mostrando tanto los valores decimales (SI) como los binarios (IEC). Ya sea que estés administrando el espacio en disco, comparando dispositivos de almacenamiento, calculando tiempos de descarga, o simplemente tratando de entender por qué tu disco duro de 1 TB aparece como 931 GB en tu sistema operativo, esta herramienta te brinda respuestas instantáneas y precisas.",
+  "whatIs": "Un conversor de tamaño de archivo traduce las medidas de almacenamiento digital entre diferentes unidades. La unidad fundamental es el byte (8 bits), y las unidades más grandes escalan a partir de ahí. Sin embargo, existe una confusión de larga data en informática sobre si estas unidades se basan en potencias de 10 (decimal/SI) o potencias de 2 (binario/IEC). En el sistema decimal, 1 kilobyte (KB) = 1000 bytes, 1 megabyte (MB) = 1000 KB, 1 gigabyte (GB) = 1000 MB, y así sucesivamente. En el sistema binario, 1 kibibyte (KiB) = 1024 bytes, 1 mebibyte (MiB) = 1024 KiB, 1 gibibyte (GiB) = 1024 MiB. Los fabricantes de discos duros usan unidades decimales (un disco de 1 TB = 1 billón de bytes), mientras que los sistemas operativos tradicionalmente usaban cálculos binarios (mostrando ese mismo disco como aproximadamente 931 GiB). Esta herramienta muestra ambos sistemas para que puedas comparar con precisión. Es esencial para administradores de sistemas que planifican almacenamiento, desarrolladores que optimizan cargas de archivos, editores de video que trabajan con archivos multimedia grandes y cualquiera que intente entender el espacio real disponible en su dispositivo.",
+  "howToUse": [
+    "Ingresa el valor del tamaño de archivo que deseas convertir en el campo de entrada. Puedes escribir cualquier número: la herramienta maneja valores tanto pequeños como muy grandes.",
+    "Selecciona la unidad de tu valor de entrada en el menú desplegable: bytes, KB, MB, GB, TB, PB, o sus equivalentes binarios KiB, MiB, GiB, TiB, PiB.",
+    "Mira los resultados convertidos en todas las demás unidades al instante. Tanto las conversiones decimales (SI) como las binarias (IEC) se muestran una al lado de la otra.",
+    "Usa la vista de comparación para entender la diferencia entre las interpretaciones decimal y binaria — esto es especialmente útil al comparar especificaciones de dispositivos de almacenamiento.",
+    "Copia cualquier valor convertido con el botón de copiar para usarlo en documentación, cálculos o al comunicar tamaños de archivo a otros."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué mi disco duro de 1 TB muestra menos de 1 TB de espacio en Windows?",
+      "a": "Esto sucede porque los fabricantes de discos duros etiquetan sus unidades usando unidades decimales (1 TB = 1,000,000,000,000 bytes), mientras que Windows calcula usando unidades binarias (1 TB = 1,000,000,000,000 bytes, pero 1 TiB = 1,099,511,627,776 bytes). Cuando Windows divide los bytes del disco por el valor binario, se obtienen aproximadamente 931 GiB. No es que hayas perdido espacio — es una diferencia en los sistemas de medición. Ambos números son correctos, solo usan bases diferentes. Esto ha sido una fuente de confusión durante décadas e incluso ha llevado a demandas contra los fabricantes de discos duros."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre KB y KiB?",
+      "a": "KB (kilobyte) tradicionalmente significa 1000 bytes en el sistema decimal (SI), mientras que KiB (kibibyte) significa 1024 bytes en el sistema binario (IEC). La IEC introdujo los prefijos binarios (kibi, mebi, gibi, tebi, pebi) en 1998 para eliminar ambigüedades, pero la adopción ha sido mixta. La mayoría de los sistemas operativos aún muestran los tamaños de archivo usando KB/MB/GB pero los calculan usando valores binarios, lo que añade confusión. En la práctica, cuando alguien dice 'kilobyte', normalmente se refiere a 1024 bytes en contextos informáticos, pero estrictamente hablando, KB debería significar 1000 bytes."
+    },
+    {
+      "q": "¿Cómo calculo el tiempo de descarga según el tamaño del archivo?",
+      "a": "Divide el tamaño del archivo por tu velocidad de internet. Por ejemplo, un archivo de 1 GB (1,000 MB) en una conexión de 50 Mbps: primero convierte la velocidad a MB por segundo (50 megabits / 8 = 6.25 megabytes por segundo), luego divide el tamaño del archivo por esta velocidad (1,000 MB / 6.25 MB/s = 160 segundos, o aproximadamente 2 minutos 40 segundos). Los tiempos de descarga reales suelen ser más lentos debido a la sobrecarga de la red, las limitaciones del servidor y las fluctuaciones en la velocidad de conexión. Este conversor te ayuda a obtener los valores exactos de tamaño de archivo que necesitas para estos cálculos."
+    },
+    {
+      "q": "¿Cuántos megabytes hay en un gigabyte?",
+      "a": "En el sistema decimal (SI), 1 gigabyte (GB) = 1000 megabytes (MB). En el sistema binario (IEC), 1 gibibyte (GiB) = 1024 mebibytes (MiB). Esta diferencia de 24 MB por GB se acumula a escalas mayores: un disco duro de '500 GB' en decimal equivale aproximadamente a 466 GiB en binario. Para la mayoría de los propósitos casuales, usar 1000 está bien, pero para trabajos técnicos precisos — especialmente en programación, administración de almacenamiento o cálculos de transferencia de datos — saber qué sistema estás usando evita errores."
+    },
+    {
+      "q": "¿Cuál es la unidad de tamaño de archivo más grande que se usa comúnmente?",
+      "a": "La unidad más grande de uso común es el petabyte (PB), que equivale a 1000 terabytes (decimal) o 1024 tebibytes (binario). Más allá de eso, existen el exabyte (EB) = 1000 PB, el zettabyte (ZB) = 1000 EB y el yottabyte (YB) = 1000 ZB, pero rara vez se encuentran fuera de contextos de centros de datos y computación en la nube. Para ponerlo en perspectiva, todos los datos almacenados por un gran proveedor de nube podrían medirse en exabytes, mientras que el tráfico mundial de internet por año se mide en zettabytes. La mayoría de los usuarios individuales nunca encontrarán tamaños de archivo mayores que terabytes, aunque los sistemas de almacenamiento empresarial manejan rutinariamente datos a escala de petabytes."
+    }
+  ],
+  "keywords": [
+    "convertidor de tamaño de archivo",
+    "convertidor de tamaño de archivo en línea",
+    "conversor de tamaño de archivo gratuito",
+    "calculadora de conversión de tamaño de archivo",
+    "herramienta de conversión de tamaño de archivo",
+    "conversor gratuito de tamaño de archivo",
+    "convertidor de tamaño de archivo en línea",
+    "calculadora de archivos",
+    "calculadora de tallas",
+    "bytes a kb gb tb",
+    "calculadora de tamaño de archivo en línea",
+    "convertidor de unidades de datos",
+    "megabytes a gigabytes",
+    "convertidor de almacenamiento digital",
+    "herramienta web gratuita"
+  ],
+  "examples": [
+    {
+      "input": "Tamaño: 5 GB, Convertir a: MB",
+      "calculation": "5 × 1024 = 5120",
+      "result": "5 GB = 5120 MB"
+    },
+    {
+      "input": "Tamaño: 1536 MB, Convertir a: GB",
+      "calculation": "1536 ÷ 1024 = 1.5",
+      "result": "1536 MB = 1.5 GB"
+    }
+  ]
+}

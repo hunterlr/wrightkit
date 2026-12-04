@@ -1,0 +1,82 @@
+{
+  "title": "PDF Metadaten entfernen – Autor, Titel & Eigenschaften löschen",
+  "seoTitle": "PDF Metadaten entfernen – Autor & Eigenschaften löschen",
+  "seoDescription": "PDF Metadaten online entfernen: löschen Sie Author, Title, Subject, Keywords, Creator und Producer, bevor Sie eine PDF weitergeben.",
+  "seoKeywords": "pdf metadaten entfernen, pdf metadaten löschen, pdf autor entfernen, pdf titel entfernen, pdf dokumenteigenschaften löschen, pdf anonymisieren, pdf datenschutz bereinigen, pdf creator producer entfernen, pdf keywords entfernen, pdf subject entfernen, pdf erstellungsdatum entfernen, pdf informationen entfernen, pdf vor dem versand bereinigen, pdf xmp metadaten, pdf persönliche daten entfernen, PDF EXIF Daten entfernen, pdf anonym online, pdf datei bereinigen, pdf verlauf entfernen, pdf datenschutz tool, pdf metadaten free",
+  "intro": "Eine PDF, die Sie noch nie in einem Texteditor geöffnet haben, trägt eine überraschende Menge an Informationen über Sie. Jedes Dokument speichert Autor, Titel, Thema, Keywords, die Anwendung, die es erzeugt hat, das Erstellungsdatum und häufig eine vollständige Versionshistorie, das Unternehmen, aus dem es stammt, sowie die beteiligten Softwareversionen. Diese Informationen sieht jeder, der die Datei erhält, sie überstehen jeden Löschversuch des Seiteninhalts und genau sie verraten Ihre Identität, wenn Sie ein Dokument öffentlich teilen. Die Metadaten sind auch der Grund, warum sich ein Dokument, das Sie bereits bereinigt glaubten, immer noch Ihrer Maschine zuordnen lässt. Dieses kostenlose Tool entfernt PDF Metadaten in einem Schritt: Es liest die Dokumentstruktur, schreibt sie ohne die identifizierenden Felder neu und übergibt Ihnen eine Datei, die optisch identisch ist, aber über ihre Herkunft schweigt. Das ist das Werkzeug der Wahl, bevor Sie einen Vertrag an eine Gegenpartei senden, einen Bericht veröffentlichen, Beweismittel in eine öffentliche Akte hochladen, ein fertiges Ergebnis an ein Kundenticket anhängen oder ein internes Dokument in ein Forum stellen. Der gesamte Vorgang läuft in Ihrem Browser, vertrauliche Entwürfe werden also überhaupt nicht an Dritte übertragen.",
+  "whatIs": "PDF-Metadaten sind das Dokumentinformations-Wörterbuch, formal das in der PDF-Spezifikation definierte Info-Objekt, plus eine Reihe damit verwandter Strukturen, die mit der Datei ausgeliefert werden. Das Standard-Info-Wörterbuch enthält Title, Author, Subject, Keywords, Creator, Producer, CreationDate und ModDate, und die meisten Desktop- und Web-Werkzeuge füllen diese Felder automatisch, ohne zu fragen. Darüber hinaus kann eine PDF auch ein XMP-Metadatenpaket, ein Dokument-GLiederungsverzeichnis mit verfassten Lesezeichen-Titeln, eingebettetes JavaScript, angehängte Dateien, optionale Inhaltsgruppen für Schwärzungen, eine inkrementelle Update-Historie, die frühere Fassungen des Seiteninhalts bewahrt, sowie Vorschaubilder oder Formularfeldwerte enthalten, die historischen Text festhalten. Praktisch bedeutet das: Alles, was auf der Seite zu sehen ist, zu löschen entfernt nichts davon, weil keine dieser Informationen Seiteninhalt ist. Ein PDF in einem normalen Editor zu bearbeiten und zu speichern versieht die Metadaten fast immer erneut mit Ihrem eigenen Benutzernamen und dem aktuellen Zeitstempel, weshalb der richtige Weg darin besteht, die Felder zu entfernen, statt sie von Hand bereinigen zu wollen. Die Entfernung arbeitet hier so, dass das Dokument geladen, die identifizierenden Eigenschaften im Dokumentinformations-Wörterbuch geleert, das sie spiegelnde XMP-Paket verworfen und eine frische Kopie mit genau einer sauberen Revision geschrieben wird. Visueller Inhalt, Seitenzahl und Dateistruktur bleiben erhalten, sodass das Ergebnis genau wie das Original öffnet und druckt. Das Werkzeug meldet außerdem, was es gefunden und entfernt hat, was wertvoll ist: Wenn ein Dokument ein internes Projekt benennt und drei Kollegen auflistet, wissen Sie, dass es ohnehin die falsche Datei zum Versand war.",
+  "howToUse": [
+    "Öffnen Sie das PDF Metadaten Entfernen Tool in Ihrem Browser. Es verarbeitet Dokumente lokal, es wird nichts hochgeladen und keine Datei verlässt Ihr Gerät.",
+    "Wählen Sie die PDF aus, die bereinigt werden soll, entweder über die Dateiauswahl per Klick oder indem Sie die Datei auf den Bereich ziehen.",
+    "Sehen Sie sich die erkannte Metadatenliste an, die Autor, Titel, Thema, Keywords, Creator, Producer und die gefundenen Datumsangaben zeigt, bevor irgendetwas entfernt wird.",
+    "Wählen Sie aus, welche Kategorien entfernt werden sollen. Alle identifizierenden Felder zu entfernen ist die sinnvolle Voreinstellung, wenn Sie die Datei öffentlich teilen wollen.",
+    "Klicken Sie auf Metadaten entfernen, um das Dokument zu verarbeiten. Das Werkzeug schreibt die Datei ohne die identifizierenden Felder neu und erhält den Seiteninhalt.",
+    "Laden Sie die bereinigte PDF herunter, prüfen Sie, dass die Dateigröße plausibel ist, und öffnen Sie sie einmal, um zu kontrollieren, ob Seiten und Bilder weiterhin korrekt dargestellt werden.",
+    "Gewöhnen Sie es sich an, jede PDF, die nach außen geht, vorher hier durchzuschieben, denn die meisten Desktop-Editoren tragen Ihre Metadaten in dem Moment wieder ein, in dem die Datei erneut gespeichert wird."
+  ],
+  "faq": [
+    {
+      "q": "Welche Informationen speichert eine PDF-Datei über mich?",
+      "a": "Das Standard-Dokumentinformations-Wörterbuch hält üblicherweise Title, Author, Subject, Keywords, die Anwendung als Creator, die Anwendung als Producer sowie Erstellungs- und Änderungsdatum fest. Je nachdem, wie die Datei erzeugt wurde, kann sie außerdem einen vollständigen Namen oder Benutzernamen im Autorfeld, den Namen Ihres Unternehmens, das interne Projekt oder den Kunden, zu dem das Dokument gehört, eine Bearbeitungshistorie früherer Fassungen, Lesezeichen- und Gliederungstitel, Inhalte von Formularfeldern, eingebettetes JavaScript, angehängte Dateien und ein XMP-Paket enthalten, das dieselben Angaben in maschinenlesbarer Form dupliziert. Weil nichts davon Seiteninhalt ist, entfernt Markieren und Löschen des gesamten Textes nichts davon. Jedes dieser Felder kann Sie, Ihren Arbeitgeber oder Ihren Kunden gegenüber einem Empfänger des Dokuments identifizieren."
+    },
+    {
+      "q": "Warum kommen die Metadaten zurück, nachdem ich die PDF bearbeitet habe?",
+      "a": "Weil die meisten Editoren die von Ihnen entfernten Metadaten nicht erhalten, sondern ersetzen. Word, Google Docs, LibreOffice und ähnliche Anwendungen setzen bei jedem Speichern den Author auf den aktuellen Benutzernamen und den Producer auf ihre eigene Programmzeichenkette und schreiben dabei zugleich einen neuen Änderungszeitstempel. Selbst eine Bearbeitung, die inhaltlich nichts ändert, aktualisiert diese Felder, sodass ein sorgfältig bereinigtes Dokument nach einem einzigen Durchlauf durch einen Editor wieder identifizierbar wird. Deshalb lautet die richtige Reihenfolge: alle Bearbeitungen zuerst abschließen und die Metadaten zuletzt entfernen, unmittelbar vor dem Teilen. Müssen Sie nach dem Bereinigen doch noch bearbeiten, entfernen Sie erneut, statt anzunehmen, der vorherige saubere Zustand habe überlebt."
+    },
+    {
+      "q": "Verändert das Entfernen von Metadaten das Aussehen oder den Druck des PDF?",
+      "a": "Nein. Das Dokumentinformations-Wörterbuch und das XMP-Paket werden getrennt vom Seiteninhaltsstrom gespeichert, sodass deren Entfernung jedes Zeichen, jedes Bild, jede Vektorgrafik, jede Tabelle und jedes Layout exakt dort belässt, wo es war. Seitenzahl, Seitengröße und Rotation bleiben erhalten, und die Datei öffnet und druckt in jedem konformen Reader identisch. Sie verzichten lediglich auf die beschreibenden Informationen über die Datei selbst, etwa auf den Titel im Eigenschaftenbereich des Readers und die Autorenangabe. Verlässt sich ein Dokument auf eine eingebettete JavaScript-Aktion oder eine angehängte Datei, ist deren Entfernung eine bewusste Inhaltsänderung und keine Metadatenänderung; behandeln Sie diese Kategorien daher getrennt und beachten Sie, dass das betroffene interaktive Verhalten nicht mehr ausgeführt wird."
+    },
+    {
+      "q": "Wird meine PDF auf einen Server hochgeladen, wenn ich Metadaten entferne?",
+      "a": "Nicht mit diesem Werkzeug. Das Dokument wird über die nativen Datei-APIs des Browsers gelesen und von clientseitigem JavaScript neu geschrieben, sodass die Bytes von Ihrer Festplatte in die Seite und wieder in einen Download gelangen, ohne einen entfernten Server zu passieren. Diese Unterscheidung ist bei vertraulichen Unterlagen entscheidend: Verträge, medizinische Akten, Rechtsstreit-Unterlagen, unveröffentlichte Finanzberichte und alles unter einer Geheimhaltungsvereinbarung wären bei einem uploadbasierten Dienst einem Dritten ausgeliefert, unabhängig davon, ob dieser Dienst behauptet, die Datei anschließend zu löschen. Prüfen Sie, ob ein verwendetes Werkzeug clientseitig verarbeitet, und behandeln Sie das Fehlen eines Uploads bei sensiblen Dokumenten als Voraussetzung, nicht als Kür."
+    },
+    {
+      "q": "Sollte ich bei jeder PDF, die ich weitergebe, die Metadaten entfernen?",
+      "a": "Für alles, was Ihre Organisation verlässt, ja, und die Nachteile sind sehr gering. Der einzige Grund, Metadaten zu behalten, ist, dass die beschreibenden Felder einen Zweck erfüllen, auf den Ihre Leser sich verlassen, etwa ein aussagekräftiger Titel und Autor bei einem veröffentlichten White Paper, dessen Urheberschaft öffentlich sein soll, oder eine interne Dokumentbibliothek, die Dateien über ihre Title-Eigenschaft indiziert. Bei Verträgen, Rechnungen, medizinischen und rechtlichen Unterlagen, Beweismitteln in öffentlichen Akten, Lebensläufen, wissenschaftlichen Einreichungen mit Blind Review, Fehlerberichten und internen Entwürfen ist das Entfernen der Felder die richtige Voreinstellung. Planen Sie zwanzig Sekunden vor dem Anhängen der Datei ein, denn die Kosten eines Datenabflusses nach dem Teilen sind um ein Vielfaches höher als die Kosten der vorherigen Bereinigung."
+    },
+    {
+      "q": "Macht das Entfernen von Metadaten eine PDF anonym oder nicht mehr rückverfolgbar?",
+      "a": "Nein, und darauf sollte man genau eingehen. Das Entfernen von Metadaten beseitigt die identifizierenden Felder, die beim beiläufigen Teilen preisgegeben werden, eine PDF kann aber weiterhin identifizierendes Material enthalten, das nichts mit dem Info-Wörterbuch zu tun hat: Text oder Bilder Ihres Gesichts im Seiteninhalt, eine Unterschriftsgrafik, Metadaten, die in einem Abschnitt mit inkrementellen Updates überlebt haben, identifizierende Informationen in eingebetteten Schriften oder Farbprofilen sowie Spuren der Ursprungsdatei in der internen Struktur. Für den alltäglichen Austausch beseitigt das Leeren der Metadaten das realistische Risiko. Bei wirklich sensiblen Material sollten Sie diesen Schritt mit einer visuellen Prüfung jeder Seite verbinden und prüfen, ob das Dokument handschriftliche Anmerkungen oder eingescannte Seiten enthält, die mehr preisgeben als die Felder je getan haben."
+    }
+  ],
+  "keywords": [
+    "pdf metadaten entfernen",
+    "pdf metadaten löschen",
+    "pdf autor entfernen",
+    "pdf titel entfernen",
+    "pdf dokumenteigenschaften",
+    "pdf creator producer",
+    "pdf anonymisieren",
+    "pdf datenschutz",
+    "pdf keywords entfernen",
+    "pdf subject entfernen",
+    "pdf erstellungsdatum entfernen",
+    "pdf informationen entfernen",
+    "pdf info entfernen",
+    "pdf xmp metadaten",
+    "pdf verbleibende daten",
+    "pdf bereinigen",
+    "pdf vor dem versand prüfen",
+    "pdf metadaten online",
+    "pdf personenbezogene daten",
+    "pdf personal information entfernen"
+  ],
+  "examples": [
+    {
+      "input": "Contract_Draft_v4.pdf — Author: J. Smith, Creator: Microsoft Word 2019",
+      "calculation": "Felder des Info-Wörterbuchs leeren, XMP-Paket verwerfen",
+      "result": "Bereinigte PDF — kein Author, Creator, Producer und keine Zeitstempel, Seiteninhalt unverändert"
+    },
+    {
+      "input": "invoice-8842.pdf — Title: Project Falcon Budget Q3, Producer: wkhtmltopdf",
+      "calculation": "Title, Producer und CreationDate entfernen; keine Versionshistorie behalten",
+      "result": "Bereinigte PDF — interner Projektname für den Empfänger nicht mehr sichtbar"
+    },
+    {
+      "input": "evidence-upload.pdf — Keywords: pending-litigation, Author: j.smith@firm.com",
+      "calculation": "Author und Keywords vor der öffentlichen Einreichung entfernen",
+      "result": "Bereinigte PDF — geeignet für die öffentliche Akte, keine internen Keywords offengelegt"
+    }
+  ]
+}

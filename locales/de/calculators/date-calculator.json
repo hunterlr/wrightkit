@@ -1,0 +1,71 @@
+{
+  "title": "Datumsrechner",
+  "seoTitle": "Datumsrechner",
+  "seoDescription": "Berechnen Sie die Differenz zwischen zwei Daten oder addieren/subtrahieren Sie Tage von einem Datum.",
+  "seoKeywords": "Berechnen Sie die Differenz zwischen zwei Daten oder addieren/subtrahieren Sie Tage von einem Datum. Kostenloser Online-Datenrechner für Planung und Terminplanung.",
+  "intro": "Planen Sie eine Veranstaltung in 90 Tagen? Müssen Sie genau wissen, wie viele Wochen es bis zu Ihrem Fälligkeitsdatum sind? Versuchen Sie, die Anzahl der Werktage zwischen heute und einer Frist zu berechnen? Unser Datumsrechner nimmt die Rätselraten aus der Datumsberechnung. Addieren oder subtrahieren Sie Tage, Wochen, Monate oder Jahre zu einem beliebigen Datum oder berechnen Sie die genaue Dauer zwischen zwei Daten in Tagen, Wochen, Monaten oder Jahren. Er berücksichtigt automatisch Schaltjahre, kann Wochenenden für die Berechnung von Werktagen ausschließen und liefert Ergebnisse, die kinderleicht zu lesen sind. Schluss mit dem Abzählen von Kalenderkästchen auf den Fingern.",
+  "whatIs": "Ein Datumsrechner ist ein Werkzeug, das arithmetische Operationen mit Daten durchführt. Er hat zwei Hauptfunktionen: Datumsaddition/-subtraktion (Ermitteln eines Datums, das X Tage, Wochen, Monate oder Jahre vor oder nach einem bestimmten Datum liegt) und Datumsdifferenz (Berechnung des genauen Zeitraums zwischen zwei Daten). Das Werkzeug berücksichtigt die Komplexität realer Kalender – Monate mit unterschiedlichen Längen, Schaltjahre und die unregelmäßige Verteilung der Tage auf die Monate. Geschäftliche Datumsrechner können Wochenenden und optional Feiertage ausschließen, um genaue Arbeitstagezahlen zu erhalten. Dies ist unerlässlich für die Projektplanung, gesetzliche Fristen, Schwangerschaftsverfolgung, finanzielle Abrechnungen und jede Situation, in der präzise Datumsmathematik wichtig ist. Fortgeschrittene Datumsrechner unterstützen auch Zeitzonenumrechnungen, Berechnungen nur für Arbeitstage, Wochennummernidentifikation und die Planung wiederkehrender Termine. Viele Benutzer verlassen sich auf Datumsrechner für Visa- und Einwanderungsfristen, Abonnementverlängerungstracking, Steuererklärungszeiträume und die Altersvorsorgeplanung. Indem sie den gedanklichen Aufwand des Abzählens von Tagen auf einem Kalender beseitigen, vermeiden diese Werkzeuge Fehler und sparen sowohl im beruflichen als auch im privaten Bereich erheblich Zeit.",
+  "howToUse": [
+    "Wählen Sie Ihren Berechnungstyp: Tage zu einem Datum hinzufügen/abziehen, oder die Differenz zwischen zwei Daten ermitteln",
+    "Für den Additions-/Subtraktionsmodus geben Sie Ihr Startdatum mit der Datumsauswahl ein.",
+    "Geben Sie die Anzahl der Tage, Wochen, Monate oder Jahre an, die Sie hinzufügen oder abziehen möchten.",
+    "Für den Differenzmodus geben Sie sowohl das Startdatum als auch das Enddatum ein.",
+    "Klicken Sie auf Berechnen, um Ihr Ergebnis in einem klaren, leicht lesbaren Format anzuzeigen",
+    "Wenn Sie Werktage berechnen, schalten Sie die Option 'Wochenenden ausschließen' vor der Berechnung um."
+  ],
+  "faq": [
+    {
+      "q": "Wie geht der Rechner mit Schaltjahren um?",
+      "a": "Der Datumsrechner berücksichtigt automatisch Schaltjahre bei der Durchführung von Datumsberechnungen. Beim Addieren oder Subtrahieren von Jahren über eine Schaltjahresgrenze hinweg wird der 29. Februar ordnungsgemäß berücksichtigt. Wenn Sie beispielsweise genau ein Jahr zum 29. Februar 2024 hinzufügen, erhalten Sie den 28. Februar 2025 (da 2025 kein Schaltjahr ist). Bei der Berechnung von Datumsdifferenzen fügen Schaltjahre einen zusätzlichen Tag zur Gesamtzahl hinzu, sodass der Abstand zwischen dem 1. März 2023 und dem 1. März 2024 366 Tage beträgt, nicht 365."
+    },
+    {
+      "q": "Kann ich nur Werktage berechnen?",
+      "a": "Ja, der Datumsrechner bietet die Option, Wochenenden (Samstage und Sonntage) von der Berechnung auszuschließen. Dies ist besonders nützlich für Projektmanagement, rechtliche Fristen und Arbeitsplatzplanung, bei denen nur Arbeitstage zählen. Einige Versionen ermöglichen es Ihnen auch, benutzerdefinierte Feiertage auszuschließen, um noch präzisere Werktagsberechnungen zu erhalten. Die standardmäßige Montag-bis-Freitag-Arbeitswoche wird standardmäßig verwendet."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Kalendermonaten und 30-Tage-Zeiträumen?",
+      "a": "Wenn Sie einen Kalendermonat zum 31. Januar hinzufügen, erhalten Sie den 28. Februar (oder den 29. in einem Schaltjahr), weil der Februar einfach keinen 31. Tag hat. Wenn Sie jedoch genau 30 Tage zum 31. Januar hinzufügen, erhalten Sie den 2. März. Der Datumsrechner verwendet eine echte Kalendermonatsarithmetik, was bedeutet, dass er nach Möglichkeit auf die gleiche Tageszahl im nächsten Monat wechselt und sich an Monate mit weniger Tagen anpasst. Das ist normalerweise das, was die Leute meinen, wenn sie 'einen Monat ab jetzt' sagen."
+    },
+    {
+      "q": "Kann ich die Dauer zwischen den Terminen in Wochen und Monaten berechnen?",
+      "a": "Ja, der Rechner kann die Dauer zwischen zwei beliebigen Daten in mehreren Formaten ausdrücken. Sie sehen die Gesamtzahl der Tage, das Äquivalent in vollständigen Wochen (plus verbleibende Tage) und das Äquivalent in vollständigen Monaten (plus verbleibende Tage). Diese Ausgabe in mehreren Formaten ist hilfreich, da verschiedene Kontexte unterschiedliche Einheiten erfordern — ein Projektzeitplan könnte in Wochen gemessen werden, ein Mietvertrag in Monaten und eine Fitness-Challenge in Tagen."
+    },
+    {
+      "q": "Gibt es eine Grenze, wie weit in die Zukunft oder Vergangenheit ich rechnen kann?",
+      "a": "Der Rechner verarbeitet Daten über einen sehr großen Bereich, typischerweise von Jahr 1 bis Jahr 9999, was im Wesentlichen alle realistischen Anwendungsfälle abdeckt. Sie können das Datum 100 Jahre in der Vergangenheit für genealogische Forschung oder 50 Jahre in der Zukunft für langfristige Planung berechnen. Die wichtigste praktische Einschränkung besteht darin, dass historische Kalenderänderungen (wie die Umstellung vom julianischen zum gregorianischen Kalender im Jahr 1752) bei der Berechnung nicht berücksichtigt werden."
+    }
+  ],
+  "disclaimer": "Dieser Datumsrechner liefert genaue Berechnungen auf Basis des gregorianischen Kalenders. Überprüfen Sie wichtige Daten mit offiziellen Quellen.",
+  "keywords": [
+    "Datumsrechner",
+    "Tage zwischen Daten",
+    "Datumsdifferenz-Rechner",
+    "Tage zu Datum hinzufügen",
+    "Datums-Subtraktor",
+    "Datumsdauer-Rechner",
+    "Online-Datumsrechner",
+    "Rechner für Tage zwischen Daten",
+    "Kalenderrechner",
+    "Werktage Rechner",
+    "Arbeitstage Rechner",
+    "Zeit zwischen Daten",
+    "Datumsberechnung",
+    "Datumsplaner",
+    "Alter zwischen Daten",
+    "Tage ab heute",
+    "Wochen zwischen Daten",
+    "Monate zwischen Daten"
+  ],
+  "examples": [
+    {
+      "input": "Beginn: 2026-01-15, Ende: 2026-08-31",
+      "calculation": "Tage zwischen: 228",
+      "result": "228 tage"
+    },
+    {
+      "input": "Beginn: 2026-03-01, Ende: 2026-03-31",
+      "calculation": "1. März bis 31. März exklusiv: 30 Tage",
+      "result": "30 tage"
+    }
+  ]
+}

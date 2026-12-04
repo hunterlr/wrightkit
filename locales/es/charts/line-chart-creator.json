@@ -1,0 +1,72 @@
+{
+  "title": "Gráfico de líneas en línea",
+  "seoTitle": "Gráfico de líneas en línea — creador gratuito",
+  "quickAnswer": "Escribe una etiqueta y un valor por punto: la línea une todos los puntos, con un círculo y una etiqueta debajo de cada uno, y se redibuja con cada cambio. Una sola serie; no se sube ningún archivo.",
+  "seoDescription": "Crea un gráfico de líneas en línea: una etiqueta y un valor por punto, y la línea se redibuja al instante. Gratis, sin registro y sin enviar datos.",
+  "seoKeywords": "gráfico de líneas, gráfico de líneas en línea, crear gráfico de líneas, diagrama de líneas, gráfico de tendencia",
+  "intro": "Traza una serie de valores y lee la tendencia de un vistazo. Cada fila es un punto: la etiqueta va debajo del eje horizontal y el valor fija su altura, así que una semana de visitas o diez años de precios se convierten en una línea legible en segundos. La escala vertical se recalcula con el valor más alto que introduzcas y cada cambio redibuja el gráfico al instante. Todo ocurre en la página: no se envía nada a un servidor y no hace falta registrarse.",
+  "whatIs": "Un gráfico de líneas sitúa puntos sobre dos ejes y los une con segmentos rectos, de modo que lo primero que se percibe es la dirección y la pendiente. Esta herramienta es deliberadamente mínima: maneja una sola serie, dibujada como una línea azul con un círculo en cada valor, el eje horizontal con tus etiquetas y el eje vertical de 0 al valor más alto. Como la escala siempre empieza en cero, comparar dos conjuntos de datos obliga a leer los números en lugar de superponer dos gráficos. Para varias series, una leyenda o áreas coloreadas, usa el constructor de gráficos de área o el generador de gráficos de barras.",
+  "howToUse": [
+    "Escribe una etiqueta en el primer campo —un día, una fecha o el nombre de una categoría— y el número correspondiente en el segundo; después pulsa Añadir.",
+    "Repite la operación para cada punto: la línea se redibuja tras cada cambio, así que puedes construir la serie valor a valor.",
+    "Edita cualquier etiqueta o valor en la lista de abajo, o borra una fila con el botón ✕: el dibujo se actualiza al momento. El botón Borrar vacía toda la tabla.",
+    "Lee la tendencia: la altura de cada punto es su valor dividido por el mayor valor introducido, así que el segmento más inclinado corresponde al salto más grande.",
+    "Si necesitas el gráfico en un documento, haz una captura de pantalla o imprime la página: esta versión no tiene botón para exportar la imagen."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula la escala vertical?",
+      "a": "La altura de cada punto es su valor dividido por el mayor valor de los datos, así que el punto más alto toca siempre el borde superior. El eje vertical no lleva números: las alturas son relativas, suficiente para leer dirección y pendiente, y los valores exactos siguen en la tabla de arriba."
+    },
+    {
+      "q": "¿Puedo dibujar varias series en el mismo gráfico?",
+      "a": "No: esta herramienta dibuja una sola línea. Para comparar dos conjuntos, dibújalos uno tras otro anotando la escala, o usa el constructor de gráficos de área, que sombrea cada serie para distinguirlas."
+    },
+    {
+      "q": "¿Se puede suavizar la curva o añadir marcadores?",
+      "a": "No. La línea siempre son segmentos rectos entre tus puntos, con un círculo en cada uno. Los segmentos rectos muestran el valor exacto; una curva suave insinuaría datos intermedios que no has introducido."
+    },
+    {
+      "q": "¿Puedo exportar el gráfico como imagen?",
+      "a": "Esta versión dibuja el gráfico en SVG dentro de la página y no ofrece descarga de imagen. Una captura de pantalla o el diálogo de impresión del navegador bastan para un informe. Si quieres el instrumento completo en tu web, el bloque «Incrustar esta herramienta» al final de la página trae el fragmento iframe."
+    },
+    {
+      "q": "¿Qué pasa con los valores negativos?",
+      "a": "La escala va de cero al máximo, así que los valores negativos caen por debajo del eje y quedan fuera del dibujo. Convierte los datos a valores absolutos o cambia la línea base antes de introducirlos."
+    }
+  ],
+  "keywords": [
+    "gráfico de líneas",
+    "gráfico de líneas en línea",
+    "crear un gráfico de líneas",
+    "diagrama de líneas",
+    "gráfico de tendencia",
+    "visualización de datos"
+  ],
+  "examples": [
+    {
+      "input": "Etiquetas Lun a Vie, valores 3, 7, 5, 12, 9",
+      "calculation": "El máximo es 12: el 9 del viernes queda a tres cuartos de la altura y el 12 del jueves toca el borde superior",
+      "result": "Una sola línea que sube de 3 a 12 y baja a 9, con un círculo y una etiqueta en cada punto"
+    },
+    {
+      "input": "Etiquetas 2020 a 2024, valores 120, 150, 110, 180, 160",
+      "calculation": "El máximo es 180: la caída de 2022 (110) se dibuja al 61 % de la altura y el pico de 2023 (180) arriba del todo",
+      "result": "La caída de 2022 y el pico de 2023 forman los dos segmentos más inclinados del gráfico"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/es/charts/bar-graph-generator/",
+      "label": "Generador de gráficos de barras"
+    },
+    {
+      "href": "/es/charts/area-chart-builder/",
+      "label": "Constructor de gráficos de área"
+    },
+    {
+      "href": "/es/charts/pie-chart-maker/",
+      "label": "Creador de gráficos circulares"
+    }
+  ]
+}

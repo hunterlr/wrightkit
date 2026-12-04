@@ -1,0 +1,62 @@
+{
+  "seoTitle": "Générateur de Flexbox CSS",
+  "seoDescription": "Créez visuellement des mises en page CSS flexbox. Définissez la direction, l'alignement, l'emballage, l'écart et l'ordre.",
+  "seoKeywords": "générateur de flexbox css, outil de mise en page flex, CSS flexbox, propriétés flex, alignement flex, flexbox en ligne",
+  "keywords": [
+    "css",
+    "boîte flexible",
+    "souple",
+    "mise en page",
+    "alignement"
+  ],
+  "title": "Générateur de Flexbox CSS",
+  "intro": "Vous avez des difficultés avec l'alignement de la flexbox? Notre générateur CSS Flexbox gratuit vous permet de concevoir visuellement des mises en page de conteneurs flexibles et d'exporter du code CSS prêt pour la production. Définissez simplement la direction flex, justify-content, align-items, flex-wrap, gap et d'autres propriétés à l'aide de commandes intuitives — un aperçu en direct se met à jour instantanément afin que vous puissiez voir exactement à quoi ressemblera votre mise en page. Que vous construisiez une barre de navigation, une grille de cartes, que vous centriez un div (enfin!), ou une mise en page de tableau de bord complexe, cet outil rend flexbox prévisible et lisible. Plus besoin de deviner les valeurs ou de se battre avec des piratages de marge. Il suffit de faire glisser, de modifier et de copier la sortie CSS propre.",
+  "whatIs": "Flexbox (CSS Flexible Box Layout) est une méthode de mise en page unidimensionnelle pour organiser les éléments en lignes ou en colonnes. Il résout de nombreux problèmes CSS classiques: centrage vertical, colonnes de hauteur égale, réorganisation des éléments sans modifier le code HTML et répartition efficace de l'espace restant.\n\nConcepts de base:\n* Conteneur flexible - l'élément parent avec display: flex. Tous les enfants directs deviennent des éléments flexibles.\n* Axe principal - les éléments de direction principaux circulent le long, contrôlés par flex-direction (ligne / ligne-inverse / colonne | colonne-inverse).\n* Axe transversal — la direction perpendiculaire. L'alignement ici est contrôlé par align-items (pour une seule ligne) et align-content (pour plusieurs lignes).\n* justify-content-aligne les éléments le long de l'axe principal. Les options incluent flex-start, flex-end, centre, espace entre, espace autour, espace uniformément.\n* aligner-éléments-aligne les éléments le long de l'axe transversal. Les options incluent étirement, flex-début, flex-fin, centre, ligne de base.\n* flex-wrap-contrôle si les éléments s'enroulent sur de nouvelles lignes (nowrap / wrap | wrap-reverse).\n* écart-espacement entre les éléments, remplaçant le besoin de bidouillages de marge.\n\nLes éléments flexibles individuels peuvent également être contrôlés avec flex-grow, flex-shrink, flex-basis, align-self et order. Le raccourci flex: 1 équivaut à flex: 1 1 0%.\n\nLa prise en charge des navigateurs est universelle — tous les navigateurs modernes prennent en charge flexbox sans préfixe. La spécification est stable depuis 2012, ce qui la rend sûre pour une utilisation en production.",
+  "howToUse": [
+    "Ouvrez le générateur CSS Flexbox. Un conteneur d'échantillons contenant plusieurs éléments enfants apparaît sur le canevas.",
+    "Définissez les propriétés du conteneur: choisissez flex-direction( ligne ou colonne), sélectionnez justify-content et align-items dans les menus déroulants, basculez flex-wrap si vous souhaitez que les éléments débordent sur de nouvelles lignes.",
+    "Ajuster l'espacement: utilisez le curseur Écart pour définir un espacement uniforme entre les éléments ou définissez des valeurs de marge/remplissage personnalisées pour des éléments individuels.",
+    "Configurer les éléments enfants: pour chaque élément flexible, définissez les valeurs flex-grow, flex-shrink, flex-basis ou utilisez un raccourci. Modifiez l'ordre pour réorganiser visuellement sans toucher au code HTML.",
+    "Expérimentez avec les remplacements d'alignement: utilisez align-self sur des éléments individuels pour remplacer le paramètre align-items du conteneur pour cet élément spécifique.",
+    "Copiez la sortie CSS générée. Le code inclut display: flex, toutes les propriétés configurées et les préfixes de fournisseur facultatifs. Collez-le dans votre feuille de style et vous avez terminé."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre flex et grid?",
+      "a": "Flexbox est unidimensionnel — il met en page des éléments le long d'un seul axe (ligne OU colonne). La grille CSS est bidimensionnelle — elle gère les lignes ET LES colonnes simultanément. Utilisez flexbox pour les mises en page linéaires telles que les barres de navigation, les groupes de boutons ou le centrage du contenu. Utilisez grid pour les mises en page pleine page, les grilles de cartes complexes ou toute conception nécessitant un contrôle précis des lignes et des colonnes. De nombreuses mises en page réelles combinent les deux: grille pour la structure globale de la page, flexbox pour l'alignement au niveau des composants."
+    },
+    {
+      "q": "Comment centrer une division avec flexbox?",
+      "a": "Appliquez display: flex au conteneur parent, puis définissez justify-content: center pour le centrage horizontal et align-items: center pour le centrage vertical. C'est tout — pas de positionnement absolu, pas de marges négatives, pas de JavaScript. C'est LE cas d'utilisation canonique de flexbox et il fonctionne de manière fiable sur tous les navigateurs. Si vous centrez un seul enfant, cette approche est plus simple et plus robuste que toute autre méthode."
+    },
+    {
+      "q": "Que signifie flex: 1 exactement?",
+      "a": "flex: 1 est un raccourci pour flex: 1 1 0% - ce qui signifie flex-croissance: 1, flex-rétrécissement: 1, flex-base: 0%. Cela indique à l'élément de croître et de rétrécir au besoin, à partir d'une largeur nulle. Lorsque plusieurs frères et sœurs ont flex: 1, ils obtiennent chacun une part égale de l'espace restant. Si un élément a flex: 2 et que d'autres ont flex: 1, le premier élément obtient deux fois la proportion d'espace libre par rapport à ses frères et sœurs."
+    },
+    {
+      "q": "Quand devrais-je utiliser l'écart au lieu de la marge?",
+      "a": "Utilisez gap (row-gap et column-gap) lorsque vous souhaitez espacer les éléments flexibles. L'écart ne s'applique qu'entre frères et sœurs — il ne crée pas d'espace supplémentaire sur les bords du conteneur. C'est un avantage clé par rapport à la marge, qui ajoute de l'espace partout, y compris le premier et le dernier élément. Avec gap, vous n'avez plus besoin des sélecteurs :last-child ou :not(:last-child) pour supprimer les marges de fin. Gap fonctionne dans tous les navigateurs modernes depuis 2021."
+    },
+    {
+      "q": "Puis-je modifier l'ordre visuel des éléments sans modifier le code HTML?",
+      "a": "Oui! Utilisez la propriété order sur les éléments flexibles. La valeur de commande par défaut est 0. Les éléments avec des valeurs d'ordre inférieures apparaissent en premier, quelle que soit leur position dans la source HTML. Par exemple, définir l'ordre: -1 déplace un élément au début. Ceci est utile pour la conception réactive — vous souhaiterez peut-être qu'une barre latérale apparaisse sous le contenu sur mobile mais à côté sur le bureau. Notez que l'ordre ne modifie que le rendu visuel; il ne modifie pas l'ordre du DOM ni l'ordre des tabulations pour la navigation au clavier."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Direction: rangée, Justifier: espace entre, Aligner: centre, Écart: 16px",
+      "calculation": "Set main axis horizontal → Distribute items with equal spacing → Vertically center",
+      "result": "affichage: flex; flex-direction: ligne; justifier-contenu: espace entre; aligner-éléments: centre; écart: 16px"
+    },
+    {
+      "input": "Direction: colonne, Envelopper: envelopper,Aligner-éléments: étirer",
+      "calculation": "Vertical stacking → Allow wrapping → Stretch items to full width",
+      "result": "affichage: flex; flex-direction: colonne; flex-wrap:envelopper; aligner les éléments: étirer"
+    },
+    {
+      "input": "3 articles avec flex-grow: 1, 2, 1",
+      "calculation": "Total grow ratio = 1+2+1=4 → Item1=25%, Item2=50%, Item3=25%",
+      "result": "Largeurs des articles: 25 | / 50% / 25%"
+    }
+  ]
+}

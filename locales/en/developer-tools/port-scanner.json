@@ -1,0 +1,52 @@
+{
+  "title": "Port Check",
+  "intro": "Type a hostname or IP address and this page resolves it, then asks Shodan InternetDB which ports internet-wide scans have seen open on that address. It also lists the hostnames seen on the same address and any known CVEs for the services found. Below that is a searchable reference table of the ports developers meet most often.",
+  "whatIs": "Two things sit on this page. The top half is a lookup: your browser resolves the hostname through a public DNS-over-HTTPS resolver, takes the first IPv4 address and queries Shodan InternetDB, a free index built from Shodan's internet-wide scans. That index returns the ports those scans saw open, the hostnames and CPEs associated with the address, and CVE identifiers for known vulnerable services. The bottom half is a static reference table of common ports with the service each is conventionally assigned to, filtered as you type. Neither half probes your server. A browser cannot open raw TCP connections, and scanning third-party systems without permission is a bad idea both technically and legally. The index is also historical: a port closed since the last scan can still be listed, and a host that has never been scanned returns nothing. To see what is actually listening on a machine you control, run ss -tulpn (Linux), netstat -an (Windows) or lsof -i -P -n (macOS) on that machine. For an authorised external test, run nmap from a host you administer against a target you own or have written permission to test.",
+  "howToUse": [
+    "Type a hostname (example.com) or an IPv4 address into the field and press Check ports.",
+    "Read the resolved IP first — that is the address whose scan record is shown, which matters on shared hosting.",
+    "The chips list the ports those scans saw open, each with the service conventionally assigned to it. Hostnames and CVE identifiers appear underneath when the index has them.",
+    "Use the search box under Common Port Reference to look up any port number or service name.",
+    "For a real check on your own machine, run one of the local commands above; this page never connects to the host you enter."
+  ],
+  "faq": [
+    {
+      "q": "Does this really scan my server?",
+      "a": "No. It reads Shodan InternetDB, a record of past internet-wide scans. No packet is sent from your browser or from this site to the host you enter, so a port opened five minutes ago will not appear."
+    },
+    {
+      "q": "Why does a port show as open when it is closed now?",
+      "a": "The index is a snapshot of what Shodan's crawlers saw, refreshed on their schedule. Firewall changes and service restarts after that scan are not reflected until the address is scanned again."
+    },
+    {
+      "q": "What are the CVE identifiers?",
+      "a": "Known vulnerabilities Shodan associates with the software versions it fingerprinted on that address. A CVE appearing does not prove the host is exploitable, but it is a strong hint to check versions and patch."
+    },
+    {
+      "q": "Why is nothing returned for my address?",
+      "a": "The address has no scan record — common for shared hosting, brand-new IPs and addresses behind a CDN. Try the origin server's address, or scan the host yourself with nmap if you own it."
+    }
+  ],
+  "keywords": [
+    "open port check",
+    "port scanner",
+    "shodan",
+    "port lookup",
+    "common ports"
+  ],
+  "seoTitle": "Open Port Checker — What Shodan Saw on a Host",
+  "seoDescription": "Resolve a hostname and see which ports Shodan's internet-wide scans recorded as open, plus hostnames and known CVEs. Not a live scan from your browser.",
+  "seoKeywords": "open port check, port scanner online, shodan internetdb, check open ports, common ports list, service port lookup",
+  "examples": [
+    {
+      "input": "Host: example.com",
+      "calculation": "Resolve A record → query internetdb.shodan.io → list open ports",
+      "result": "93.184.216.34 — 80/tcp HTTP, 443/tcp HTTPS; no CVEs listed"
+    },
+    {
+      "input": "IP: 192.0.2.10",
+      "calculation": "Query the index for the address",
+      "result": "No record — no open port has ever been observed on this address"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "SHA-1-Hashgenerator",
+  "seoTitle": "SHA-1-Hashgenerator",
+  "seoDescription": "Kostenloses Online-Entwicklertool für den SHA-1-Hash-Generator. Generieren Sie SHA-1-Hashes aus beliebigem Text. Browserbasierte, private, sofortige Berechnung.",
+  "seoKeywords": "SHA-1-Generatoren",
+  "intro": "Generieren Sie SHA-1-Hashwerte sofort aus beliebigen Texteingaben. SHA-1 (Secure Hash Algorithm 1) erzeugt einen 160-Bit-Hashwert, der in Sicherheitsprotokollen und Versionskontrollsystemen weit verbreitet ist. Obwohl SHA-1 aufgrund von nachgewiesenen Kollisionsangriffen für kryptografische Zwecke als veraltet gilt, bleibt es für die Identifizierung von Git-Commits, die Kompatibilität mit Legacy-Systemen und nicht sicherheitsrelevante Fingerprinting-Aufgaben unverzichtbar. Unser kostenloses browserbasiertes Tool berechnet SHA-1-Hashes lokal, ohne Ihre Daten an einen Server zu übertragen.",
+  "whatIs": "SHA-1 (Secure Hash Algorithm 1) ist eine kryptografische Hashfunktion, die von der National Security Agency (NSA) der Vereinigten Staaten entwickelt und 1995 von NIST veröffentlicht wurde. Sie erzeugt einen 160-Bit (20-Byte) Hashwert, der normalerweise als 40-stellige Hexadezimalzeichenfolge dargestellt wird. SHA-1 war die Standard-Hashfunktion, die in SSL/TLS-Zertifikaten, digitalen Signaturen und vielen Sicherheitsprotokollen in den 2000er Jahren verwendet wurde. Im Februar 2017 gab das Google SHAttered-Team den ersten praktischen SHA-1-Kollisionsangriff bekannt, bei dem zwei verschiedene PDF-Dateien mit dem gleichen SHA-1-Hash erstellt wurden. Obwohl SHA-1 aus Sicherheitsgründen als veraltet gilt, bleibt es ein Kernbestandteil der Git-Versionskontrolle, wo es Commits, Trees, Tags und Blobs identifiziert. Der Algorithmus arbeitet mit 512-Bit-Nachrichtenblöcken und verwendet 80 Runden von bitweisen Operationen, Rotationen und modularen Additionen.",
+  "howToUse": [
+    "Öffnen Sie den SHA-1 Hash Generator in Ihrem Browser—völlig kostenlos und ohne Registrierung erforderlich.",
+    "Geben Sie Ihren Text im Eingabebereich ein oder laden Sie eine Datei mit der Dateiauswahl oder per Drag-and-Drop-Zone hoch.",
+    "Der SHA-1-Hash wird sofort berechnet, während Sie tippen, und als 40-stellige hexadezimale Zeichenfolge angezeigt.",
+    "Wechseln Sie zwischen Groß- und Kleinschreibung der Ausgabeformate, um Ihre Projektanforderungen zu erfüllen.",
+    "Kopieren Sie den Hash-Wert mit einem einzigen Klick über die Kopier-Schaltfläche in Ihre Zwischenablage.",
+    "Überprüfen Sie Git-Objekthashes, Legacy-Systemprüfsummen oder Legacy-PGP-Signaturen mithilfe des generierten SHA-1-Digests."
+  ],
+  "faq": [
+    {
+      "q": "Gilt SHA-1 noch als sicher?",
+      "a": "Nein, SHA-1 gilt nicht mehr als kryptografisch sicher. Im Jahr 2017 demonstrierte Google den ersten praktischen Kollisionsangriff (SHAttered), der zwei verschiedene Dateien mit demselben SHA-1-Hash erzeugte. Infolgedessen stellten große Browser 2017 die Annahme von SHA-1-SSL-Zertifikaten ein, und alle großen Technologieunternehmen haben SHA-1 in ihren Sicherheitsprotokollen als veraltet erklärt. Dennoch bleibt SHA-1 in der Praxis kollisionsresistent, wenn der Angreifer nicht beide Eingaben kontrollieren kann, weshalb Git es weiterhin für die Objektidentifikation und Integritätsprüfung verwendet."
+    },
+    {
+      "q": "Warum verwendet Git immer noch SHA-1?",
+      "a": "Git verwendet SHA-1 nicht primär zur Sicherheit vor böswilligen Angriffen, sondern zur Datenintegrität und als eindeutige Kennung für Objekte (Commits, Trees, Blobs, Tags). Im Git-Kontext sind zufällige Kollisionen äußerst unwahrscheinlich, und das praktische Bedrohungsmodell ist Datenkorruption und nicht gezielte Kollisionsangriffe. Git-Erfinder Linus Torvalds hat angemerkt, dass der Hauptzweck von SHA-1 in Git darin besteht, versehentliche Datenkorruption zu erkennen, nicht um sich gegen ausgeklügelte Angreifer zu verteidigen. Git stellt für die Zukunftssicherheit auf SHA-256 um, aber bestehende SHA-1-Repositorys bleiben voll funktionsfähig."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen SHA-1 und MD5?",
+      "a": "SHA-1 erzeugt einen 160-Bit-Hash (40 Hex-Zeichen) im Vergleich zu MD5s 128-Bit-Hash (32 Hex-Zeichen) und bietet somit einen größeren Ausgaberaum. SHA-1 wurde von der NSA als sichererer Nachfolger von MD5 entwickelt und verwendet einen komplexeren Algorithmus mit 80 Runden gegenüber 64 Runden bei MD5. Obwohl beide heute als unsicher für kryptografische Zwecke gelten, ist SHA-1 stärker gegen Kollisionsangriffe als MD5 – der erste praktische SHA-1-Kollisionsangriff erforderte deutlich mehr Rechenressourcen als die MD5-Kollisionsdemonstrationen. Für jede neue Anwendung, die kryptografische Sicherheit erfordert, sollte keines von beiden verwendet werden; stattdessen werden SHA-256 oder SHA-3 empfohlen."
+    },
+    {
+      "q": "Wie lang ist ein SHA-1-Hash?",
+      "a": "Ein SHA-1-Hash ist immer 160 Bit (20 Byte) lang und wird als 40 hexadezimale Zeichen dargestellt. Zum Beispiel ist der SHA-1-Hash einer leeren Zeichenfolge da39a3ee5e6b4b0d3255bfef95601890afd80709. Die Ausgabe mit fester Länge ist ein charakteristisches Merkmal von Hashfunktionen – egal wie groß oder klein die Eingabe ist, der Ausgabe-Hash bleibt gleich lang. Diese Eigenschaft macht Hashfunktionen ideal für die Erstellung digitaler Fingerabdrücke von Daten."
+    }
+  ],
+  "keywords": [
+    "SHA-1",
+    "sicherer Hash-Algorithmus",
+    "160-Bit-Hash",
+    "Git-Hash",
+    "Prüfsumme",
+    "Legacy-Hash"
+  ],
+  "examples": [
+    {
+      "input": "Inhalt: \"hello\"",
+      "calculation": "SHA-1(\"hello\")",
+      "result": "aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d"
+    },
+    {
+      "input": "Inhalt: \"WrightKit\"",
+      "calculation": "SHA-1(\"WrightKit\")",
+      "result": "8624ab19deb645056e6dda852448bbf732ffa26d"
+    }
+  ]
+}

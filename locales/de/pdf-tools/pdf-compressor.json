@@ -1,0 +1,59 @@
+{
+  "title": "PDF-Komprimierung",
+  "seoTitle": "PDF-Komprimierung",
+  "seoDescription": "Kostenloses Online-PDF-Komprimierungstool. Reduzieren Sie die PDF-Dateigröße bei gleichbleibender Qualität. Komprimieren Sie PDFs sofort in Ihrem Browser.",
+  "seoKeywords": "PDF-Kompressor, PDF komprimieren, PDF-Größe reduzieren, PDF-Optimierer, Online-PDF-Komprimierung",
+  "intro": "Komprimieren Sie Ihre PDF-Dateien sofort mit unserem kostenlosen Online-PDF-Kompressor. Reduzieren Sie die Dateigröße bei gleichbleibender Dokumentqualität – perfekt für E-Mail-Anhänge, Web-Uploads und Speicheroptimierung. Das Tool verarbeitet alles lokal in Ihrem Browser für vollständige Privatsphäre.",
+  "whatIs": "Der PDF-Kompressor ist ein Online-Tool, das die Dateigröße von PDF-Dokumenten reduziert, indem es Bilder optimiert, redundante Daten entfernt und effiziente Komprimierungsalgorithmen anwendet. Es unterstützt mehrere Komprimierungsstufen von leichter Komprimierung (minimaler Qualitätsverlust) bis zur maximalen Komprimierung (kleinste Dateigröße). Das Tool verarbeitet textlastige Dokumente, bildreiche PDFs und Dateien mit gemischtem Inhalt. Die gesamte Komprimierung erfolgt clientseitig mit JavaScript, sodass Ihre Dokumente Ihr Gerät nie verlassen.",
+  "howToUse": [
+    "Öffnen Sie den PDF-Kompressor in Ihrem Browser — keine Installation oder Registrierung erforderlich.",
+    "Laden Sie Ihre PDF-Datei hoch, indem Sie sie per Drag & Drop in den Upload-Bereich ziehen oder klicken Sie, um zu durchsuchen.",
+    "Wählen Sie Ihre gewünschte Komprimierungsstufe: Leicht, Mittel oder Maximal.",
+    "Klicken Sie auf die Schaltfläche 'PDF komprimieren', um den Komprimierungsvorgang zu starten.",
+    "Warten Sie, bis der Fortschrittsanzeiger abgeschlossen ist — die Komprimierung dauert normalerweise einige Sekunden.",
+    "Laden Sie Ihre komprimierte PDF-Datei herunter und vergleichen Sie die Größenreduzierung."
+  ],
+  "faq": [
+    {
+      "q": "Ist der PDF-Kompressor kostenlos nutzbar?",
+      "a": "Ja, dieses Tool ist völlig kostenlos und ohne Nutzungsbeschränkungen. Sie können unbegrenzt viele PDF-Dateien beliebiger Größe komprimieren. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser."
+    },
+    {
+      "q": "Wird die Komprimierung meine PDF-Qualität beeinträchtigen?",
+      "a": "Leichte Komprimierung bewahrt nahezu die Originalqualität. Mittlere Komprimierung bietet eine gute Balance zwischen Größe und Qualität. Maximale Komprimierung reduziert die Qualität deutlicher, erzeugt aber die kleinsten Dateien."
+    },
+    {
+      "q": "Wird mein Dokument privat gehalten?",
+      "a": "Absolut. Die gesamte Komprimierung wird lokal in Ihrem Browser mit JavaScript durchgeführt. Es werden keine Dateidaten an einen Server übertragen, was es sicher für vertrauliche Dokumente macht."
+    },
+    {
+      "q": "Was ist die maximale Dateigröße, die ich komprimieren kann?",
+      "a": "Das Tool kann Dateien jeder Größe verarbeiten, begrenzt durch den verfügbaren Arbeitsspeicher Ihres Browsers. Bei Dateien über 50 MB kann die Verarbeitung länger dauern."
+    },
+    {
+      "q": "Welche Komprimierungsstufen sind verfügbar?",
+      "a": "Drei Stufen sind verfügbar: Leicht (10-20% Größenreduzierung, minimaler Qualitätsverlust), Mittel (30-50% Größenreduzierung, akzeptable Qualität) und Maximum (50-70% Größenreduzierung, merklicher Qualitätsverlust bei Bildern)."
+    }
+  ],
+  "keywords": [
+    "PDF komprimieren",
+    "PDF online komprimieren",
+    "PDF-Größe reduzieren",
+    "PDF-Optimierer",
+    "PDF verkleinern",
+    "PDF-Dateikompressor",
+    "kostenlose PDF-Komprimierung"
+  ],
+  "examples": [
+    {
+      "input": "Datei: report.pdf (15 MB)",
+      "calculation": "Komprimieren mit 70% Qualität",
+      "result": "report-compressed.pdf (4.2 MB, -72%)"
+    },
+    {
+      "input": "Datei: scan.pdf (8 MB)",
+      "calculation": "Komprimieren mit 50% Qualität",
+      "result": "scan-compressed.pdf (2.1 MB, -74%)"
+    }
+  ]
+}

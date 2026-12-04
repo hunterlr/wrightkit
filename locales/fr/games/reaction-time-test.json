@@ -1,0 +1,87 @@
+{
+  "title": "Test de temps de réaction — Mesurez votre vitesse de réponse",
+  "seoTitle": "Test de temps de réaction en ligne",
+  "seoDescription": "Test de temps de réaction gratuit : après un délai aléatoire de 1,2 à 5 secondes, le bouton passe au vert et votre temps de clic est mesuré en millisecondes.",
+  "seoKeywords": "test de temps de réaction,reaction time test,mesurer son temps de réaction,test de réflexe en ligne,temps de réaction moyen humain,réaction visuelle en millisecondes,jeu de réaction gratuit",
+  "intro": "Ce test mesure votre temps de réaction visuelle simple, en millisecondes. Choisissez d'abord le nombre de tours dans le menu déroulant Number of rounds : 3, 5, 7 ou 10. Ce réglage se verrouille dès que les premiers résultats s'affichent, afin que tous les tours soient mesurés dans les mêmes conditions. Cliquez ensuite sur le grand bouton coloré : l'écran affiche Click to begin et le compteur Round 1 / N. Vous devez alors ne rien faire pendant un délai aléatoire compris entre 1,2 et 5 secondes. Au terme de ce délai, le bouton devient vert et affiche Now! : c'est le signal. Cliquez le plus vite possible, car l'intervalle entre l'apparition du signal et votre clic constitue précisément votre temps de réaction. Chaque mesure est affichée séparément dans la liste Results, et après le dernier tour un tableau Summary présente Best, Worst, Mean, Median, Standard deviation et Rounds forfeited. Si vous cliquez avant le changement de couleur, le tour est déclaré forfait : l'écran passe en rouge avec Too early, la ligne correspondante indique clicked too early et cette mesure est exclue de la moyenne, de la médiane et de l'écart-type. Le bouton Restart efface toutes les mesures et revient à zéro, tandis que Next round relance immédiatement un tour à votre initiative. La mesure est entièrement locale : le chronométrage utilise performance.now(), une horloge monotone insensible aux changements d'heure du système.",
+  "whatIs": "Le temps de réaction simple est l'intervalle séparant l'apparition d'un stimulus et le début de votre réponse motrice. Quatre étapes s'y enchaînent. D'abord la transduction sensorielle, qui convertit la lumière en signal nerveux et consomme à elle seule environ 100 à 150 millisecondes. Ensuite la détection du signal et l'évaluation de sa pertinence, qui dépendent fortement du contexte et de l'attention. Vient alors la sélection de la réponse, où s'applique la loi de Hick : plus le nombre de choix possibles est élevé, plus la sélection est lente. Enfin la conduction motrice, le temps que le signal met à atteindre le muscle et à déclencher sa contraction. Chez un adulte, un temps de réaction visuel simple se situe habituellement entre 200 et 300 millisecondes ; un stimulus auditif donne des valeurs un peu plus faibles, tandis qu'une réaction à choix multiple, comme choisir entre un bouton rouge et un bouton vert, peut atteindre plusieurs centaines de millisecondes en raison de la loi de Hick.\n\nUn point technique déterminant concerne le délai aléatoire. Si l'attente était toujours de cinq secondes exactes, vous compteriez dans votre tête et justifieriez la dernière seconde : le cortex moteur serait déjà en état de semi-prêt, et la mesure ne refléterait plus votre décision perceptive mais votre simple anticipation. Ce genre d'anticipation produit des scores artificiellement faibles, de l'ordre de 150 à 180 millisecondes. En tirant le délai au hasard entre 1,2 et 5 secondes, il devient impossible d'anticiper, et chaque tour impose un vrai cycle de détection et de décision. C'est aussi pourquoi Too early peut survenir à n'importe quel tour, et pas seulement au premier : c'est le prix de l'aléa.\n\nLa théorie de la détection du signal, formulée par Green et Swets, rappelle que le stimulus n'est pas absent, il est simplement noyé dans le bruit de fond. Le joueur qui clique trop tôt produit une fausse alarme ; ce n'est pas une mesure exploitable, c'est une annulation. D'où la règle appliquée ici : les tours forfaitaires sont enregistrés comme zéro, signalés clicked too early, puis retirés des statistiques, afin que le résultat final ne soit jamais faussé vers le bas.\n\nLa distribution des temps de réaction est en outre asymétrique vers la droite : la majorité des valeurs se concentrent entre 200 et 300 millisecondes, mais un ou deux essais isolés à 700 millisecondes suffisent à faire monter la moyenne. La médiane est donc plus robuste que la moyenne, et l'écart-type mesure votre régularité, c'est-à-dire la dispersion de vos essais autour de votre niveau habituel. Enfin, le choix de l'horloge a son importance : performance.now() est monotone et insensible aux corrections d'heure du système, avec une résolution généralement inférieure à la milliseconde. La précision reste toutefois bornée par la fréquence de rafraîchissement de l'écran (environ 16,7 millisecondes à 60 Hz) et par la latence d'entrée du système d'exploitation, ce qui rend ce test fiable pour se comparer à soi-même, mais non pour un diagnostic clinique.",
+  "howToUse": [
+    "Sélectionnez 3, 5, 7 ou 10 dans le menu déroulant Number of rounds : le réglage se verrouille dès que les premiers résultats s'affichent, ce qui garantit des conditions de mesure identiques.",
+    "Cliquez sur le grand bouton coloré pour lancer le premier tour ; l'indication Click to begin et le compteur Round 1 / N confirment que l'essai est démarré.",
+    "Ne touchez à rien tant que le bouton ne change pas de couleur : le délai est aléatoire et peut aller de 1,2 à 5 secondes, donc aucune anticipation n'est utile.",
+    "Dès que le bouton devient vert avec Now!, cliquez le plus rapidement possible : l'écart entre ce signal et votre clic est immédiatement enregistré.",
+    "Consultez la liste Results après chaque tour ; les essais déclenchés trop tôt y apparaissent avec la mention clicked too early et ne comptent pas dans les statistiques.",
+    "À la fin, lisez le tableau Summary : Best, Worst, Mean, Median et Standard deviation, la médiane et l'écart-type étant les indicateurs les plus fiables de votre niveau et de votre régularité.",
+    "Appuyez sur Restart pour repartir de zéro avec un autre nombre de tours et comparez les deux séries dans des conditions identiques."
+  ],
+  "faq": [
+    {
+      "q": "Quel est le temps de réaction normal d'un adulte en bonne santé ?",
+      "a": "Sur les tests multiplateformes, la réaction visuelle simple d'un adulte se situe le plus souvent entre 200 et 300 millisecondes, avec beaucoup de résultats regroupés autour de 250 millisecondes. Un stimulus auditif donne des valeurs légèrement inférieures, tandis qu'une réaction à choix, où l'on doit choisir entre plusieurs boutons, peut atteindre plusieurs centaines de millisecondes en application de la loi de Hick. Un résultat inférieur à 150 millisecondes doit être considéré avec méfiance : il indique généralement que le délai a été deviné et non que la réaction a été mesurée. Gardez à l'esprit que ces valeurs sont des moyennes de population ; le résultat individuel varie fortement selon l'âge, le sommeil, la caféine, la température de la pièce et la latence de l'appareil utilisé."
+    },
+    {
+      "q": "Pourquoi le message Too early apparaît-il et comment l'éviter ?",
+      "a": "Le message Too early apparaît parce que l'attente aléatoire avant chaque signal est comprise entre 1,2 et 5 secondes, sans aucun cadre fixe. Les joueurs qui calculent la moyenne des tours précédents pour anticiper le suivant cliquent généralement un peu trop tôt. Dans ce cas, le tour est déclaré forfait, la ligne correspondante affiche clicked too early et la mesure est exclue de la moyenne, de la médiane et de l'écart-type. La parade est simple : dès que l'écran devient vert, cessez de compter et réagissez à la perception elle-même. Vider sa tête des Tours precedents est en soi un excellent exercice d'attention."
+    },
+    {
+      "q": "Quelle différence entre la moyenne et la médiane, et laquelle est la plus fiable ici ?",
+      "a": "Les deux sont des mesures de tendance centrale, mais elles réagissent différemment aux valeurs extrêmes. La moyenne additionne toutes les valeurs puis divise par leur nombre : une seule valeur très élevée la tire vers le haut. La médiane range les valeurs dans l'ordre et retient celle du milieu : elle ignore donc les valeurs aberrantes. La distribution des temps de réaction étant asymétrique vers la droite, avec des essais isolés à 600 ou 700 millisecondes, la médiane constitue ici le résumé le plus fiable. La moyenne reste utile pour décrire votre vitesse globale, tandis que l'écart-type indique si vos essais sont regroupés ou dispersés."
+    },
+    {
+      "q": "Ce test peut-il détecter un trouble de l'attention ou la fatigue ?",
+      "a": "Non, absolument pas. Il s'agit d'un jeu web et non d'un test clinique ou psychologique. Des résultats lents ont de nombreuses causes parfaitement banales : une nuit mal dormie, la caféine ou un traitement, une connexion internet instable, un navigateur ancien, ou encore un ordinateur saturé par trop d'onglets ouverts. Un simple temps de réaction ne peut jamais suffire à poser un diagnostic de TDAH ou de trouble de l'attention ; cela exige une évaluation spécialisée, des observations comportementales sur la durée et d'autres épreuves. Considérez vos résultats comme un amusement de comparaison, exactement comme le serait un chronomètre sur votre téléphone."
+    },
+    {
+      "q": "Quelle est la fiabilité d'une mesure réalisée dans un navigateur ?",
+      "a": "Elle est correcte, sans être parfaite. Le chronométrage repose sur performance.now(), une horloge monotone que les changements d'horloge système n'affectent pas, avec une résolution généralement meilleure que la milliseconde. Deux limites subsistent toutefois : la fréquence de rafraîchissement de l'écran, qui plafonne la mesure autour de 16,7 millisecondes à 60 Hz, et la latence d'entrée du système d'exploitation, qui peut atteindre plusieurs dizaines de millisecondes. Un écart de 10 à 15 millisecondes entre deux navigateurs ou deux machines est donc normal. L'usage pertinent est la comparaison : votre niveau d'aujourd'hui avec celui de la semaine dernière, dans les mêmes conditions."
+    },
+    {
+      "q": "Combien de tours faut-il choisir pour une mesure fiable ?",
+      "a": "Trois tours sont les plus rapides et suffisent à comprendre le principe, mais les fluctuations aléatoires rendent le résultat peu stable. Cinq tours constituent un bon compromis au quotidien et donnent généralement une valeur proche de 250 millisecondes. Sept ou dix tours sont utiles lorsque vous cherchez à mesurer votre régularité, car un effet d'apprentissage rend les premiers essais plus rapides tandis que la fatigue ou la baisse de concentration ralentit les derniers. Sur les longues séries, la fatigue, la faim et l'impatience pèsent davantage. N'hésitez donc pas à utiliser Restart pour faire une pause et reprendre dans de bonnes conditions."
+    }
+  ],
+  "keywords": [
+    "test de temps de réaction",
+    "temps de réaction",
+    "reaction time test",
+    "mesurer sa réaction",
+    "test de réflexe",
+    "réaction humaine",
+    "test de temps en ligne",
+    "jeu de réaction",
+    "réaction visuelle",
+    "millisecondes réaction",
+    "moyenne réaction",
+    "électroencéphalogramme",
+    "expérience de psychologie",
+    "attention et vitesse",
+    "test de réaction gratuit",
+    "précision de mesure",
+    "loi de Hick",
+    "détection du signal",
+    "essais perdus (forfeit)",
+    "entraînement de la réaction"
+  ],
+  "examples": [
+    {
+      "input": "5 tours : 232, 255, 241, 288, 263 ms",
+      "calculation": "Moyenne = 1157 ÷ 5 = 255,8 → 256 ms ; médiane = troisième valeur triée = 255 ms",
+      "result": "Best 232 ms, Worst 288 ms, Mean 256 ms, Median 255 ms, Standard deviation 19 ms"
+    },
+    {
+      "input": "7 tours : 198, 205, 213, 190, 221, 205, 240 ms",
+      "calculation": "Moyenne = 1472 ÷ 7 = 210,3 → 210 ms ; médiane = quatrième valeur triée = 205 ms",
+      "result": "Best 190 ms, Worst 240 ms, Mean 210 ms, Median 205 ms, Standard deviation 15 ms"
+    },
+    {
+      "input": "5 tours choisis, mais le deuxième tour est trop tôt (Too early)",
+      "calculation": "Mesures retenues : 241, 268, 255, 274 ms (4 valeurs) ; le tour forfaitaire compte pour 0",
+      "result": "Rounds forfeited 1 ; moyenne calculée sur 4 valeurs = 260 ms, médiane 262 ms"
+    },
+    {
+      "input": "3 tours : 210, 196, 205 ms",
+      "calculation": "Moyenne = 611 ÷ 3 = 203,7 → 204 ms",
+      "result": "Trois essais groupés autour de 200 ms, mais série trop courte pour être stable"
+    }
+  ]
+}

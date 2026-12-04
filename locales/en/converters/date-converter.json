@@ -1,0 +1,104 @@
+{
+  "title": "Date Converter",
+  "seoTitle": "Date Converter — ISO, US, European & Unix Timestamp",
+  "quickAnswer": "Type a date as YYYY-MM-DD, DD/MM/YYYY or MM/DD/YYYY, paste a full ISO date-time like 2024-02-26T13:06:54+00:00, or paste Unix milliseconds, then choose the output format. The result updates as you type and copies with one click. Dates are read as UTC, and an offset in the input is applied.",
+  "seoDescription": "Convert a date or an ISO 8601 date-time to ISO, US, European, long local, Unix timestamp in milliseconds or RFC 2822. Pick the output and copy it.",
+  "seoKeywords": "date converter, date format converter, convert date, ISO 8601 converter, unix timestamp to date, date converter online",
+  "intro": "Dates are written differently everywhere: your database stores 2024-06-15, a US form expects 06/15/2024, a European colleague writes 15/06/2024, and an API hands you 1718409600000. One wrong order turns 6 January into 1 June. This converter takes the value you already have, reads it in the order you tell it, and prints the format you need — ISO 8601, US, European, a long local date with the weekday, Unix milliseconds, or RFC 2822. It rewrites date representations; it does not shift a moment between time zones.",
+  "whatIs": "A date converter changes how the same calendar day is written, without changing which day it is. This one takes three input orders (YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY) plus Unix milliseconds and full ISO 8601 date-times such as 2024-02-26T13:06:54+00:00, and prints six outputs; the panel is recalculated on every keystroke, so you can watch a value move from one convention to another instead of retyping it. Calendar dates are interpreted as midnight UTC, which keeps the day stable no matter where the reader sits, and when the input carries a time plus an offset that offset is applied and the result is shown in UTC. The long Local Format output follows the page language — 'Saturday, June 15, 2024' in English, 'samedi 15 juin 2024' in French, '2024年6月15日星期六' in Chinese — and includes the time of day when the input had one. Two details are worth knowing. Input order matters: 03/04/2025 is 4 March in DD/MM/YYYY and 3 April in MM/DD/YYYY, so the dropdown is what resolves the ambiguity. And millisecond timestamps, the ones JavaScript's Date returns, are thirteen digits; ten-digit seconds belong to the separate timestamp converter, which also explains the 2038 limit. Excel serial numbers, Julian day numbers, the Julian calendar and named time zones such as Europe/Berlin are not supported — every calculation is on the proleptic Gregorian calendar in UTC.",
+  "howToUse": [
+    "Pick the order your value is written in from the Input Format dropdown: YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY, or Timestamp in milliseconds.",
+    "Type or paste the value into the Input Date field. In the ISO field a bare date (2024-06-15) and a full date-time (2024-06-15T09:30:00Z, 2024-06-15 09:30, 2024-06-15T09:30:00+02:00) are both accepted; slashes, dashes and dots all work in the two numeric formats, and surrounding spaces are ignored.",
+    "Choose the format you need from the Output Format dropdown — ISO 8601, Local Format, DD/MM/YYYY, MM/DD/YYYY, Timestamp or RFC 2822.",
+    "Read the result panel: it shows one format at a time and updates immediately, so switch the output dropdown to see another.",
+    "Copy the result with the copy button. If the field reads 'Invalid date format', the value does not match the selected input order or the day does not exist in that month."
+  ],
+  "faq": [
+    {
+      "q": "How do I convert a Unix timestamp to a date?",
+      "a": "Select 'Timestamp (ms)' as the input format, paste the number, and pick your output. Millisecond timestamps are thirteen digits: 1718409600000 is 15 June 2024, 00:00:00 UTC. JavaScript's Date.now(), the timestamps in JSON from most APIs and the values in browser dev tools are all in milliseconds. If you have a ten-digit number, that is seconds — divide by 1000 or use the timestamp converter, because a seconds value entered here would be read as milliseconds and land in January 1970."
+    },
+    {
+      "q": "Can I paste a full timestamp like 2024-02-26T13:06:54+00:00?",
+      "a": "Yes — put it in the ISO field. The date, the time and the offset are all read: 2024-02-26T13:06:54+00:00 is 26 February 2024 at 13:06:54 UTC, and the same text with +02:00 means 11:06:54 UTC. Without an offset the value is read as UTC rather than as your browser's zone, so you and the person you send it to get the same answer. This is the format most APIs return and the one that arrives when you copy a timestamp out of a log."
+    },
+    {
+      "q": "Why does 06/15/2024 only work in MM/DD/YYYY?",
+      "a": "Because 15 cannot be a month. The dropdown decides the order: with MM/DD/YYYY the first number is the month, with DD/MM/YYYY it is the day. That is also why 03/04/2025 is ambiguous until you say which convention you mean — 4 March or 3 April. When a date travels between systems, keep it as ISO 8601 (YYYY-MM-DD) and convert only for display."
+    },
+    {
+      "q": "Does the converter change the time zone?",
+      "a": "Not between named zones. A calendar date is read as midnight UTC, so 2024-06-15 stays 15 June in every country, and if the value you paste carries an offset (Z or +02:00) that offset is honoured and the result is printed in UTC. What it will not do is apply daylight-saving rules or turn 'Europe/Berlin' into 'America/Los_Angeles' — for that, use the timezone checker."
+    },
+    {
+      "q": "Can it handle dates before 1970?",
+      "a": "Yes. Negative millisecond timestamps represent dates before 1 January 1970 and are converted normally, and the three calendar formats accept any year from 1000 to 9999. The only real limit is the underlying Date object, which covers roughly ±271,000 years; historical calendar reforms, such as the Julian to Gregorian switch in 1582, are not modelled — this uses the proleptic Gregorian calendar throughout."
+    },
+    {
+      "q": "What is RFC 2822 and when do I need it?",
+      "a": "RFC 2822 is the date format used in email headers and in some HTTP headers: 'Sat, 15 Jun 2024 00:00:00 GMT'. It is available as an output only, because you rarely type it by hand. Use it when you are writing a Date header or debugging a mail server; for anything you will parse in code, ISO 8601 is easier."
+    },
+    {
+      "q": "What is the difference between this and the date calculator?",
+      "a": "This tool reformats a single date. The date calculator adds or subtracts days, weeks and months, or measures the gap between two dates. If you want to know what date is 90 days from today, use the calculator; if you want to know how today is written in US format, use the converter."
+    }
+  ],
+  "keywords": [
+    "date converter",
+    "date format converter",
+    "convert date",
+    "dateconverter",
+    "iso 8601 converter",
+    "unix timestamp to date",
+    "date format calculator",
+    "rfc 2822 date",
+    "dd/mm/yyyy to mm/dd/yyyy",
+    "date converter online"
+  ],
+  "examples": [
+    {
+      "input": "Input format: YYYY-MM-DD, value 2024-06-15, output Timestamp",
+      "calculation": "15 June 2024 is read as 00:00:00 UTC, then expressed in milliseconds since 1970-01-01",
+      "result": "1718409600000"
+    },
+    {
+      "input": "Input format: YYYY-MM-DD, value 2024-02-26T13:06:54+00:00, output Timestamp",
+      "calculation": "The ISO date-time is read with its offset, so the instant is 13:06:54 UTC on 26 February 2024; Local Format would print the same moment with the time kept",
+      "result": "1708952814000"
+    },
+    {
+      "input": "Input format: YYYY-MM-DD, value 2024-06-15, output RFC 2822",
+      "calculation": "The same instant printed in the email date format",
+      "result": "Sat, 15 Jun 2024 00:00:00 GMT"
+    },
+    {
+      "input": "Input format: MM/DD/YYYY, value 06/15/2024, output DD/MM/YYYY",
+      "calculation": "Month-first input is reordered into day-first output",
+      "result": "15/06/2024"
+    },
+    {
+      "input": "Input format: YYYY-MM-DD, value 2024-02-31",
+      "calculation": "February 2024 has 29 days, so the day does not exist and the value is rejected instead of rolling into March",
+      "result": "Invalid date format"
+    }
+  ],
+  "formula": [
+    "Unix timestamp (ms) = milliseconds elapsed since 1970-01-01T00:00:00Z",
+    "Seconds to milliseconds: multiply by 1000 (13-digit timestamps are milliseconds, 10-digit are seconds)",
+    "A calendar date with no time of day is treated as 00:00:00 UTC"
+  ],
+  "seeAlso": [
+    {
+      "href": "/converters/timestamp-converter/",
+      "label": "Timestamp Converter"
+    },
+    {
+      "href": "/calculators/date-calculator/",
+      "label": "Date Calculator"
+    },
+    {
+      "href": "/converters/timezone-checker/",
+      "label": "Timezone Checker"
+    }
+  ]
+}

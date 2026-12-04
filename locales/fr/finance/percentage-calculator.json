@@ -1,0 +1,77 @@
+{
+  "title": "Calculateur De Pourcentage",
+  "seoTitle": "Calculateur De Pourcentage",
+  "quickAnswer": "Résolvez les trois questions de pourcentage courantes : combien font X % de Y, quel pourcentage X représente-t-il de Y, et la variation en pourcentage entre deux valeurs. Gratuit et instantané.",
+  "seoDescription": "Calculez facilement les pourcentages: trouvez le pourcentage d'un nombre par rapport à un autre, calculez le pourcentage d'un nombre ou trouvez la variation en",
+  "seoKeywords": "calculateur de pourcentage, calculer le pourcentage, pourcentage de, variation en pourcentage, calculatrice en ligne",
+  "intro": "Les pourcentages sont partout dans la finance, du calcul des remises et des pourboires à la détermination des taux d'intérêt, des taux d'imposition et des rendements des investissements. Un calculateur de pourcentage vous fait gagner du temps et réduit les erreurs en gérant rapidement les calculs de pourcentage courants qui nécessiteraient autrement des calculs manuels ou une feuille de calcul. Que vous essayiez de déterminer le pourcentage d'un nombre par rapport à un autre, de calculer de combien un nombre augmente ou diminue en pourcentage, ou de déterminer le nombre d'origine avant un changement de pourcentage, un outil dédié rend ces calculs instantanés et fiables.",
+  "whatIs": "Un calculateur de pourcentage vous aide à résoudre trois grands types de problèmes de pourcentage. Tout d'abord, déterminer le pourcentage qu'un nombre représente par rapport à un autre avec la formule Pourcentage = (Partie / Tout) × 100. Par exemple, si vous avez obtenu 42 sur 50 à un test, le pourcentage est (42 / 50) × 100 = 84 %. Deuxièmement, calculer un pourcentage d'un nombre avec la formule Résultat = Nombre × (Pourcentage / 100). Si vous voulez trouver 15 % de 2 000 $, la réponse est 2 000 $ × 0,15 = 300 $. Troisièmement, trouver le pourcentage de variation entre deux nombres avec la formule Variation en pourcentage = ((Nouvelle valeur − Ancienne valeur) / Ancienne valeur) × 100. Si votre investissement passe de 5 000 $ à 6 250 $, l'augmentation en pourcentage est de ((6 250 $ − 5 000 $) / 5 000 $) × 100 = 25 %. La calculatrice gère également les problèmes de pourcentage inversé, comme retrouver le prix d'origine lorsque vous connaissez un prix réduit et le pourcentage de remise.",
+  "howToUse": [
+    "Choisissez le type de calcul de pourcentage dont vous avez besoin, par exemple pour trouver un pourcentage d'un nombre, le pourcentage d'un nombre par rapport à un autre ou le pourcentage d'augmentation et de diminution.",
+    "Entrez les valeurs connues dans les champs appropriés en fonction du mode de calcul que vous avez sélectionné.",
+    "Pour les calculs en pourcentage, entrez la partie et le nombre entier pour obtenir le résultat en pourcentage.",
+    "Pour variation en pourcentage, entrez les valeurs d'origine et les nouvelles valeurs pour calculer la différence en pourcentage.",
+    "Examinez le résultat et la répartition étape par étape montrant comment la réponse a été calculée.",
+    "Utilisez le mode inverse pour trouver le nombre d'origine lorsque vous connaissez le résultat après un changement de pourcentage."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre pourcentage et points de pourcentage?",
+      "a": "Un pourcentage est un rapport exprimé sous la forme d'une fraction de 100, tandis qu'un point de pourcentage est la différence numérique entre deux pourcentages. Si un taux d'intérêt passe de 5% à 7%, il a augmenté de 2 points de pourcentage, mais l'augmentation en pourcentage est en fait de 40% car (7-5)/5 = 0,40. Confondre ces deux éléments peut entraîner une incompréhension importante dans les contextes financiers, en particulier lors de l'examen des taux d'intérêt, des taux d'imposition et des statistiques économiques."
+    },
+    {
+      "q": "Comment puis-je calculer l'augmentation en pourcentage sur plusieurs années?",
+      "a": "Pour les augmentations en pourcentage pluriannuelles, vous composez la croissance de chaque année plutôt que de simplement ajouter les pourcentages. Si un investissement augmente de 10% la première année, de 15% la deuxième année et de 8% la troisième année, la croissance totale composée est de (1,10 × 1,15 × 1,08 − 1) × 100 = 36,62 %, pas 33 %. Cet effet cumulatif explique pourquoi des rendements positifs constants entraînent une croissance exponentielle au fil du temps, et c'est un concept fondamental pour comprendre les rendements des placements."
+    },
+    {
+      "q": "Un pourcentage peut-il dépasser 100%?",
+      "a": "Oui, les pourcentages peuvent définitivement dépasser 100% lorsque la pièce mesurée est supérieure à la valeur de référence totale. Par exemple, si le chiffre d'affaires de votre entreprise était de 2 millions de dollars l'année dernière et de 5 millions de dollars cette année, l'augmentation du chiffre d'affaires est de 150%. De même, si le cours d'une action passe de 50 $ à 130 $, cela représente une augmentation de 160%. Des pourcentages supérieurs à 100% signifient simplement que la nouvelle valeur est plus du double de l'original dans le cas d'augmentations, ou moins de la moitié dans le cas de diminutions."
+    },
+    {
+      "q": "Comment convertir une décimale en pourcentage?",
+      "a": "Pour convertir une décimale en pourcentage, multipliez par 100 et ajoutez le symbole de pourcentage. Par exemple, 0,85 devient 0,85 × 100 = 85%. Pour convertir un pourcentage en nombre décimal, divisez par 100. Donc 65% devient 65 / 100 = 0,65. Ces conversions sont essentielles lorsque vous utilisez des formules de pourcentage qui nécessitent une forme décimale, mais vos entrées ou sorties sont naturellement exprimées en pourcentages."
+    },
+    {
+      "q": "Qu'est-ce qu'un point de base?",
+      "a": "Un point de base correspond à un centième de point de pourcentage, soit 0,01%. Si la Réserve fédérale augmente les taux d'intérêt de 50 points de base, cela signifie que les taux augmentent de 0,50%. Les points de base sont couramment utilisés en finance pour décrire de petites variations des taux d'intérêt, des rendements obligataires et des frais. L'utilisation de points de base évite la confusion qui pourrait résulter de l'affirmation \"nous avons augmenté les taux de 0,5%\", qui pourrait être interprétée à tort comme un changement relatif plutôt qu'absolu."
+    }
+  ],
+  "disclaimer": "Ce calculateur de pourcentage fournit des résultats mathématiques basés sur vos entrées. Bien que les calculs soient mathématiquement corrects, l'interprétation des pourcentages dans les contextes financiers dépend de la situation spécifique. Les résultats sont fournis à des fins éducatives et informatives uniquement et doivent être vérifiés par rapport aux formules financières pertinentes pour les applications critiques.",
+  "keywords": [
+    "calculateur de pourcentage en ligne",
+    "calculer le pourcentage du nombre",
+    "calculateur d'augmentation en pourcentage",
+    "calculateur de pourcentage de diminution",
+    "quel pourcentage de",
+    "calculateur de différence de pourcentage",
+    "calculateur de variation en pourcentage",
+    "pourcentage du total",
+    "nombre en pourcentage",
+    "calculateur de pourcentage de note",
+    "calculateur de pourcentage de remise",
+    "calculateur de pourcentage de pourboire",
+    "calculateur de pourcentage d'impôt",
+    "calculateur de pourcentage de majoration",
+    "calculateur de pourcentage de profit",
+    "calculateur de pourcentage de graisse corporelle",
+    "formule de pourcentage",
+    "outil de pourcentage gratuit"
+  ],
+  "examples": [
+    {
+      "input": "18% de 1 50 000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% de 1,50,000=27000,00"
+    },
+    {
+      "input": "15% de 5 000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% de 5 000=750,00"
+    },
+    {
+      "input": "33,33% de 25 000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33,33% de 25 000=8332,50"
+    }
+  ]
+}

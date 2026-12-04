@@ -1,0 +1,77 @@
+{
+  "title": "Bild-Wasserzeichen",
+  "seoTitle": "Bild-Wasserzeichen",
+  "seoDescription": "Text-Wasserzeichen im Browser aufs Foto setzen: neun feste Positionen, 12-80 px Schrift, 5-100 % Deckkraft, Farbe und ±90° Drehung, PNG-Ausgabe ohne Upload.",
+  "seoKeywords": "Bild-Wasserzeichen, Wasserzeichen-Tool, Foto-Wasserzeichen, Wasserzeichen hinzufügen, Text-Wasserzeichen, Canvas-API",
+  "intro": "Für ein Wasserzeichen muss ein Foto nicht auf einen fremden Server. Dieses Werkzeug zeichnet eine Textzeile direkt im Browser auf das Bild: neun Positionen (vier Ecken, vier Kantenmitten, Mitte), Schriftgröße von 12 bis 80 Pixeln, Deckkraft von 5 % bis 100 %, freie Farbwahl und eine Drehung um bis zu ±90°. Jede Änderung zeichnet die Vorschau sofort neu, das Bild bleibt die ganze Zeit auf Ihrem Gerät.",
+  "whatIs": "Die Umsetzung ist geradlinig: Das Bild wird in Originalgröße auf eine Leinwand gezeichnet, fillText malt den Text mit Alpha-Blending darüber, danach wird die Leinwand als Datei ausgegeben. Weil der Text überblendet und nicht als Block aufgeklebt wird, scheint bei halber Deckkraft das Motiv durch. Die neun Positionen sind fest, der Rand beträgt immer 30 Pixel. Der Text wird an seinem Ankerpunkt zentriert, bei „unten rechts“ bleiben also 30 Pixel zur rechten und unteren Kante, und eine lange Zeile wächst nach links statt abgeschnitten zu werden. Die Schriftgröße gilt in Pixeln des Originalbildes, nicht in Anzeigepixeln — das ist die häufigste Fehlerquelle: 32 px auf einem 4000 Pixel breiten Foto bedecken weniger als 1 % der Breite und sind in der Vorschau kaum zu sehen. Bei großen Bildern mit 60 bis 80 beginnen und erneut hinsehen. Die Drehung läuft von −90° bis 90° um den Ankerpunkt des Textes, nicht um die Bildmitte. Was das Werkzeug nicht kann: nur Text, also kein Logo und kein Bild-Wasserzeichen; keine Kachelung, nur die neun Einzelpositionen; kein freies Verschieben an beliebige Koordinaten; keine Stapelverarbeitung; und die Schrift ist die System-Sans-Serif ohne Auswahl von Familie oder Schriftschnitt. Die Ausgabe ist immer PNG in Originalauflösung, Dateiname watermarked_dateiname.png. PNG ist verlustfrei, ein gut komprimiertes JPEG kann deshalb um ein Mehrfaches größer werden — das ist der Preis für Textkanten ohne JPEG-Artefakte. Beim Neukodieren entfallen außerdem die EXIF-Daten: Aufnahmezeit, Kameramodell und GPS-Koordinaten wandern nicht in die neue Datei.",
+  "howToUse": [
+    "Bild über die Upload-Fläche auswählen oder hineinziehen — das Original wird nie verändert.",
+    "In das Feld Watermark Text den gewünschten Text eintragen; auch nicht-lateinische Schriften funktionieren.",
+    "Den Regler Font Size ziehen (12–80 px). Bei großen Fotos zuerst 60 oder mehr probieren.",
+    "Opacity einstellen (5–100 %) und eine Farbe wählen: dunkler Text liest sich auf hellem Foto besser und umgekehrt.",
+    "Eine der neun Positionen wählen und bei Bedarf mit Rotation (−90° bis 90°) schräg stellen.",
+    "Die Vorschau folgt jeder Änderung; mit Download Watermarked das PNG speichern."
+  ],
+  "seeAlso": [
+    { "href": "/de/image-tools/image-cropper/", "label": "Bild zuschneiden" },
+    { "href": "/de/image-tools/image-resizer/", "label": "Bildgröße ändern" },
+    { "href": "/de/image-tools/image-converter/", "label": "Bildformat umwandeln" },
+    { "href": "/de/image-tools/image-compressor/", "label": "Bild komprimieren" }
+  ],
+  "faq": [
+    {
+      "q": "Kann ich ein Logo oder ein Bild als Wasserzeichen verwenden?",
+      "a": "Nein. Das Werkzeug zeichnet ausschließlich Text; eine Bildüberlagerung und eine Kachelfunktion gibt es nicht."
+    },
+    {
+      "q": "Warum ist das Wasserzeichen kaum zu sehen?",
+      "a": "Weil die Schriftgröße auf die Originalpixel wirkt, nicht auf die verkleinerte Vorschau. Bei 32 px auf einem 4000 Pixel breiten Foto bedeckt der Text 0,8 % der Breite. Auf 60–80 erhöhen und erneut hinsehen."
+    },
+    {
+      "q": "Lässt sich das Wasserzeichen über die ganze Fläche kacheln?",
+      "a": "Nein. Es gibt neun feste Positionen mit festem Rand von 30 Pixeln, keine Wiederholung und kein Verschieben auf beliebige Koordinaten."
+    },
+    {
+      "q": "In welchem Format wird gespeichert?",
+      "a": "Immer PNG in Originalauflösung, Dateiname watermarked_dateiname.png. Das Bild wird nicht verkleinert."
+    },
+    {
+      "q": "Warum ist die Datei mit Wasserzeichen größer?",
+      "a": "Weil die Ausgabe verlustfreies PNG ist. Ein hochwertiges JPEG wächst beim Neukodieren oft um ein Mehrfaches; genau das hält die Textkanten sauber. Danach hilft der Bildkompressor."
+    },
+    {
+      "q": "Kann man das Wasserzeichen wieder entfernen?",
+      "a": "Nein. Der Text wird in die Pixel gemalt und bleibt keine abschaltbare Ebene — die Originaldatei deshalb aufbewahren."
+    },
+    {
+      "q": "Bleiben EXIF- oder GPS-Daten erhalten?",
+      "a": "Nein. Nach dem Neukodieren als PNG bleiben nur die Pixel; Aufnahmezeit, Kameramodell und Standort stehen nicht in der neuen Datei."
+    },
+    {
+      "q": "Mehrere Bilder gleichzeitig?",
+      "a": "Nein, immer eines. Eine Stapelverarbeitung gibt es nicht."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Foto mit 2400×1600, Text „© wrightkit.com“",
+      "calculation": "Position unten rechts, 64 px, 60 % Deckkraft, weiß",
+      "result": "watermarked_foto.png, 2400×1600, Text 30 px von rechter und unterer Kante"
+    },
+    {
+      "input": "Share-Card mit 1200×628, Text „BEISPIEL“",
+      "calculation": "Position Mitte, 48 px, 35 % Deckkraft, um −20° gedreht",
+      "result": "watermarked_banner.png mit schrägem, halbtransparentem Text in der Mitte"
+    }
+  ],
+  "keywords": [
+    "Bild-Wasserzeichen",
+    "Wasserzeichen-Tool",
+    "Foto-Wasserzeichen",
+    "Wasserzeichen hinzufügen",
+    "Text-Wasserzeichen",
+    "Urheberrechts-Hinweis",
+    "Online-Bildwerkzeug"
+  ]
+}

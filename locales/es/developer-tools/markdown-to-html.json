@@ -1,0 +1,70 @@
+{
+  "title": "Convertidor de Markdown a HTML",
+  "intro": "Convierta su texto de Markdown en HTML limpio y válido al instante con nuestro convertidor gratuito en línea de Markdown a HTML. Simplemente pegue o escriba su contenido de Markdown y obtenga una salida HTML perfectamente formateada lista para usar en páginas web, correos electrónicos, blogs o cualquier plataforma que acepte HTML. Este convertidor maneja toda la sintaxis estándar de Markdown, incluidos encabezados, párrafos, listas, bloques de código, tablas, enlaces e imágenes, produciendo un marcado semántico HTML5 limpio, legible y compatible con SEO. Perfecto para desarrolladores, creadores de contenido, diseñadores de plantillas de correo electrónico y cualquier persona que necesite transformar documentos de rebajas en formato HTML listo para la web.",
+  "whatIs": "La conversión de Markdown a HTML es el proceso de transformar texto con formato Markdown en HTML (Lenguaje de Marcado de Hipertexto), el lenguaje estándar para páginas web. Esta herramienta toma su entrada de Markdown y la convierte en una salida semántica HTML5 que se puede usar directamente en páginas web, plantillas de correo electrónico, plataformas CMS o cualquier aplicación que requiera formato HTML. El convertidor admite la especificación CommonMark completa, incluidos encabezados (convertidos a etiquetas h1-h6), párrafos con etiquetas p adecuadas, listas ordenadas y desordenadas (ol/ul / li), texto en negrita y cursiva( strong / em), código en línea y bloques de código delimitados (code / pre), citas en bloque (blockquote), reglas horizontales( hr), enlaces e imágenes (a/img) y tablas (table / thead / tbody / tr/th / td). También maneja adecuadamente caracteres especiales, codificación de entidades HTML y estructuras de listas anidadas. A diferencia de muchos convertidores en línea, esta herramienta procesa todo localmente en su navegador: su contenido nunca se envía a ningún servidor, lo que garantiza una total privacidad y seguridad para los documentos confidenciales.",
+  "howToUse": [
+    "Visite la página de conversión de Markdown a HTML — no se necesitan descargas ni creación de cuentas.",
+    "Pegue su contenido de Markdown en el panel izquierdo del editor de entrada o escríbalo directamente usando la sintaxis estándar de Markdown.",
+    "El convertidor procesa instantáneamente la salida HTML en el panel derecho con el marcado semántico HTML5 adecuado.",
+    "Revise el resultado HTML generado y verifique que todo el formato se haya convertido correctamente, incluidas las tablas, los bloques de código y las listas anidadas.",
+    "Use el botón copiar para copiar la salida HTML completa en su portapapeles con un solo clic.",
+    "Pegue el HTML copiado directamente en su sitio web, plantilla de correo electrónico, CMS o plataforma de blog."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tan precisa es la conversión de Markdown a HTML?",
+      "a": "Este convertidor sigue la especificación CommonMark para una máxima compatibilidad y precisión. Maneja correctamente todos los elementos de rebajas estándar, incluidas listas anidadas, tablas complejas, bloques de código con clases de resaltado de sintaxis específicas del idioma, citas en bloque con varios párrafos y formato en línea dentro de los elementos de bloque. El resultado es HTML5 semántico que sigue los estándares web y es válido para su uso en navegadores modernos y plataformas CMS."
+    },
+    {
+      "q": "¿Mi contenido se mantiene privado durante la conversión?",
+      "a": "Absolutamente. Toda la conversión ocurre localmente dentro de su navegador usando JavaScript. Su contenido de Markdown nunca se transmite a ningún servidor, se almacena en una base de datos ni es accesible por terceros. Esto lo hace completamente seguro para convertir documentos confidenciales, código patentado o cualquier información confidencial."
+    },
+    {
+      "q": "¿Puedo convertir documentos de rebajas grandes?",
+      "a": "Sí, el convertidor puede manejar documentos de prácticamente cualquier tamaño. Dado que el procesamiento se realiza en su navegador, el rendimiento depende de las capacidades de su dispositivo. Para documentos muy grandes (más de 10,000 líneas), la herramienta aún funciona de manera eficiente, aunque es posible que desee dividir los archivos extremadamente grandes en secciones para facilitar la edición."
+    },
+    {
+      "q": "¿Admite GitHub Flavored Markdown (GFM)?",
+      "a": "El convertidor admite la mayoría de las extensiones de rebajas con sabor a GitHub, incluidas tablas, listas de tareas, texto tachado y bloques de código delimitados con identificadores de idioma. Sin embargo, es posible que algunas funciones específicas de GitHub, como @ menciones, referencias de problemas y códigos cortos de emoji que requieren la API de GitHub, no se representen exactamente como lo harían en GitHub."
+    },
+    {
+      "q": "¿Puedo usar la salida HTML en plantillas de correo electrónico?",
+      "a": "Sí, el HTML generado es adecuado para plantillas de correo electrónico. Sin embargo, los clientes de correo electrónico tienen soporte CSS variable, por lo que para obtener mejores resultados en los correos electrónicos, es posible que desee incorporar los estilos CSS. El convertidor produce HTML semántico limpio que sirve como un excelente punto de partida para el desarrollo de plantillas de correo electrónico."
+    }
+  ],
+  "keywords": [
+    "rebajas a html",
+    "convertidor de md a html",
+    "convertidor de rebajas",
+    "herramienta gratuita de rebajas",
+    "md2html"
+  ],
+  "seoTitle": "Convertidor de Markdown a HTML",
+  "seoDescription": "Escribe Markdown y obtén HTML al instante. Cubre H1-H3, negrita, cursiva, código en línea, enlaces, listas con viñetas y numeradas, citas y reglas.",
+  "seoKeywords": [
+    "markdown to html converter",
+    "markdown to html",
+    "markdown to html online",
+    "markdown to html free",
+    "markdown to html converter calculator",
+    "markdown to html converter tool",
+    "markdown to html calculator",
+    "markdown to html tool",
+    "free markdown to html converter",
+    "online markdown to html converter",
+    "markdown calculator",
+    "html calculator"
+  ],
+  "examples": [
+    {
+      "input": "MD: ## Title\\nParagraph with `code`",
+      "calculation": "Convert ##→<h2> → <p> wrap → <code> inline",
+      "result": "<h2>Title</h2><p>Paragraph with <code>code</code></p>"
+    },
+    {
+      "input": "MD: [Link](url) and ![Img](src)",
+      "calculation": "Convert []()→<a href> → ![]()→<a>+<img>",
+      "result": "<a href=\"url\">Link</a> and <img src=\"src\" alt=\"Img\"/>"
+    }
+  ]
+}

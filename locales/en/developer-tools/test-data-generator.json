@@ -1,0 +1,69 @@
+{
+  "title": "Test Data Generator",
+  "seoTitle": "Test Data Generator",
+  "seoDescription": "Generate realistic test data including names, emails, addresses, phone numbers, and more. Perfect for development and QA testing.",
+  "seoKeywords": "test data generator, fake data generator, mock data, sample data, test data maker, dummy data, development testing data",
+  "intro": "Generate realistic, customizable test data for development and QA with our free online Test Data Generator. Whether you are building database seed files, populating demo environments, creating mock API responses, or preparing datasets for load testing, this tool saves you hours of manual data entry. Generate names, addresses, emails, phone numbers, dates, credit card numbers, company names, lorem ipsum text, and dozens of other data types — all with proper formatting and realistic values. Set the number of records, choose your output format (JSON, CSV, SQL, or JavaScript array), and customize field options to match your schema. The generated data is perfect for unit testing, integration testing, UI prototyping, and database development. All data is generated locally in your browser — no data is ever transmitted to any server.",
+  "whatIs": "A Test Data Generator is a developer tool that creates realistic, fictitious data for use in software testing, application development, demo environments, and database seeding. When building and testing applications, developers need representative data that mimics real-world patterns without using actual sensitive information from production databases. A good test data generator produces data that follows realistic formats and patterns: names that look legitimate, addresses that follow postal formatting rules, email addresses with valid domain structures, dates within plausible ranges, and numeric values with appropriate constraints. Our free online Test Data Generator supports over 40 data types organized into categories including personal information (names, genders, ages, dates of birth), contact details (emails, phone numbers, addresses), financial data (credit card numbers, currencies, account numbers), internet data (URLs, IP addresses, user agents, UUIDs), text content (lorem ipsum, sentences, paragraphs), and technical data (booleans, numbers, colors). You can configure the quantity of records, select output format (JSON, CSV, SQL INSERT statements, or JavaScript arrays), and customize individual data fields. everything runs locally in your browser for complete privacy.",
+  "howToUse": [
+    "Browse or search the available data types and select the fields you want to include in your test dataset. Each field produces realistic, properly formatted values.",
+    "Configure optional settings for each field, such as date ranges, number minimums and maximums, name formats, or text length constraints.",
+    "Set the number of records you want to generate using the quantity control. You can generate anywhere from one to thousands of records.",
+    "Choose your preferred output format from JSON, CSV, SQL INSERT statements, JavaScript arrays, or plain text.",
+    "Click the generate button to create your test data, then copy it to your clipboard or download it as a file for use in your project."
+  ],
+  "faq": [
+    {
+      "q": "What types of test data can I generate?",
+      "a": "Our test data generator supports over 40 different data types across multiple categories. Personal data includes first names, last names, full names, genders, ages, dates of birth, and job titles. Contact data includes email addresses, phone numbers, street addresses, cities, states, zip codes, and countries. Financial data includes credit card numbers, CVV codes, currencies, prices, and account numbers. Internet data includes URLs, domain names, IP addresses, MAC addresses, user agent strings, and UUIDs. Text data includes lorem ipsum, random sentences, paragraphs, and words. Technical data includes booleans, integers, floats, hex colors, and binary data."
+    },
+    {
+      "q": "Is the generated data realistic?",
+      "a": "Yes, the generator uses carefully curated word lists, realistic formatting rules, and contextual logic to produce data that closely resembles real-world values. Names are drawn from common first and last name databases, addresses follow real postal formatting patterns, and email addresses use plausible domain names. However, the data is entirely fictitious — generated names will not correspond to real people, generated credit card numbers pass the Luhn algorithm but cannot be used for actual transactions, and generated addresses may not correspond to real locations. This makes the data safe for testing without privacy concerns."
+    },
+    {
+      "q": "How many records can I generate at once?",
+      "a": "You can generate up to several thousand records in a single operation. The exact limit depends on your browser's memory and the complexity of your selected data fields. For most use cases, generating 100, 500, or 1000 records works smoothly. If you need larger datasets, consider generating in batches and combining the output files. Very large generations (over 10000 records) may cause browser slowdowns or temporary unresponsiveness during processing."
+    },
+    {
+      "q": "Can I customize the format of specific fields?",
+      "a": "Yes, most data fields support customization options to match your specific requirements. For example, you can set date fields to generate values within a specific range, number fields to produce values between a minimum and maximum, name fields to output only first names or include middle names, and text fields to control word count or paragraph length. These customization options ensure the generated data exactly matches your schema or testing needs. Configuration options are displayed in the field detail panel when you select a specific data type."
+    },
+    {
+      "q": "Is the test data kept private?",
+      "a": "Yes, absolutely. All data generation is performed locally within your browser using JavaScript. No data is transmitted to any server, stored in any database, or shared in any way. You can verify this by monitoring your browser's network activity while using the tool — no requests are sent to external servers. This makes the tool completely safe for generating data that matches your production schema or includes sensitive field names, as nothing ever leaves your device."
+    }
+  ],
+  "keywords": [
+    "test data generator",
+    "fake data generator",
+    "mock data",
+    "sample data",
+    "dummy data",
+    "test data maker",
+    "random data generator",
+    "development testing",
+    "qa test data",
+    "database seeding",
+    "prototype data",
+    "fake name generator",
+    "fake email generator",
+    "test data online",
+    "mock api data",
+    "data generator tool",
+    "testing tools",
+    "developer tools"
+  ],
+  "examples": [
+    {
+      "input": "Schema: {name: firstName, email: email, age: int(18-65)} × 5 rows",
+      "calculation": "Generate per type → firstName: random, email: format, age: range",
+      "result": "5 realistic fake records with valid name/email/age combos"
+    },
+    {
+      "input": "Type: uuid × 10",
+      "calculation": "Generate RFC4122 v4 UUIDs → Random hex",
+      "result": "3f9d2a1b-..., 7c4e8f2a-..., (10 unique UUIDs)"
+    }
+  ]
+}

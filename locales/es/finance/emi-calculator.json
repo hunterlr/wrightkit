@@ -1,0 +1,64 @@
+{
+  "title": "Calculadora EMI",
+  "seoTitle": "Calculadora EMI",
+  "quickAnswer": "Introduce el importe del préstamo, el tipo de interés anual y el plazo para ver la cuota mensual (EMI), el interés total y el cuadro de amortización completo. Sirve para préstamos hipotecarios, de coche y personales.",
+  "seoDescription": "Calcule su EMI mensual para préstamos hipotecarios, préstamos para automóviles y préstamos personales al instante.",
+  "seoKeywords": "Calculadora EMI, calculadora EMI de préstamos, EMI de préstamos hipotecarios, EMI de préstamos para automóviles, EMI de préstamos personales, calculadora de pagos mensuales, fórmula EMI, calendario de pago de préstamos, calculadora de amortización, calculadora de tasas de interés, tenencia de préstamos, ruptura de EMI, calculadora de préstamos para vivienda, EMI de préstamos para vehículos, EMI de préstamos educativos, comparar tasas de préstamos",
+  "intro": "¿Planea tomar un préstamo hipotecario, un préstamo para automóvil o un préstamo personal y se pregunta cómo será su pago mensual? Nuestra calculadora EMI le brinda un desglose instantáneo y preciso de su Cuota Mensual Equivalente, sin hojas de cálculo, sin cálculos manuales. Simplemente ingrese tres números simples: el monto de su préstamo, la tasa de interés y la tenencia. En cuestión de segundos, verá exactamente cuánto pagará cada mes, cuánto interés total desembolsará durante la vigencia del préstamo y un calendario completo de amortización que muestra cómo cada pago reduce su capital. Ya sea que esté comparando ofertas de diferentes prestamistas, planificando su presupuesto mensual o simplemente sintiendo curiosidad por ese auto nuevo que ha tenido en mente, esta herramienta lo ayuda a tomar decisiones de préstamo más inteligentes con números reales, no conjeturas.",
+  "whatIs": "EMI significa Cuota Mensual Equivalente: el monto fijo que paga a su prestamista todos los meses hasta que su préstamo se pague por completo. Cada pago EMI consta de dos partes: el capital (la cantidad original que pidió prestada) y los intereses (el costo del préstamo). Lo que hace que EMI sea interesante es cómo estas proporciones cambian con el tiempo. En los primeros meses, una mayor parte de su pago se destina a intereses; a medida que se reduce el capital, más de cada pago reduce el saldo real. Este patrón se llama amortización, y comprenderlo puede ahorrarle dinero significativo a través de pagos anticipados estratégicos.\n\nLa fórmula EMI estándar que utilizan todos los bancos y prestamistas es:\n\nEMI = P x r x (1 + r) ^ n / ((1 + r)^n-1)\n\nDonde P = monto del préstamo principal, r = tasa de interés mensual (tasa anual / 12 / 100), n = tenencia del préstamo en meses. Por ejemplo, un préstamo hipotecario de $200,000 con un interés anual del 7.5% durante 20 años (240 meses) da r = 0.00625 y da como resultado un EMI de aproximadamente $1,611. El reembolso total sería de $386,640, lo que significa que pagaría $186,640 en intereses puros durante dos décadas. Es por eso que incluso una pequeña reducción en la tasa de interés o un ligero aumento en el EMI pueden ahorrarle decenas de miles durante el plazo del préstamo.",
+  "howToUse": [
+    "Ingrese el monto total del préstamo que desea pedir prestado (por ejemplo, $250,000 para una casa o $15,000 para un automóvil)",
+    "Escriba la tasa de interés anual ofrecida por su prestamista (por ejemplo, 7.5%; consulte la tasa exacta en su carta de oferta de préstamo)",
+    "Elija la tenencia del préstamo en meses o años (opciones comunes: 5, 10, 15, 20 o 25 años para viviendas; 1-5 años para vehículos)",
+    "Haga clic en Calcular para ver su EMI mensual exacto, el interés total a pagar y el monto total adeudado",
+    "Revise el cronograma de amortización detallado: muestra mes a mes cuánto de cada pago se destina al capital frente a los intereses — ",
+    "Pruebe diferentes escenarios: aumente la tenencia para ver un EMI más bajo (pero más interés total), o agregue un monto de prepago para ver cuántos meses se reducirá"
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula la EMI? ¿Cuál es la fórmula exacta que usan los bancos?",
+      "a": "Los bancos usan la fórmula de amortización estándar: EMI = P x r x (1 + r)^n / ((1 + r) ^ n - 1), donde P es el monto principal, r es la tasa de interés mensual (tasa anual dividida por 12 y luego por 100 para obtener un decimal) y n es el número total de pagos mensuales. Por ejemplo, un préstamo de $100,000 con un interés anual del 8% durante 5 años (60 meses) da r = 0.00667, lo que da como resultado un EMI de aproximadamente $2,028. El reembolso total sería de $121,680, lo que significa que interest 21,680 se destinarán a intereses. Las calculadoras en línea y la función PMT de Excel usan esta misma fórmula."
+    },
+    {
+      "q": "¿Puedo pagar por adelantado mi préstamo? ¿El prepago realmente me ahorrará dinero?",
+      "a": "Sí, la mayoría de los prestamistas permiten el pago anticipado y puede ahorrarle una cantidad sustancial de intereses. Cuando realiza un prepago, el monto se destina directamente a reducir su saldo de capital. Dado que el interés se calcula sobre el capital restante, un saldo más bajo significa que se acumulan menos intereses cada mes. Por ejemplo,en un préstamo de 7 200,000 al 7.5% durante 20 años, un prepago único de $20,000 al principio del plazo del préstamo podría ahorrarle aproximadamente $35,000-$40,000 en intereses totales y reducir de 2 a 3 años su permanencia. Sin embargo, algunos prestamistas cobran una multa por pago anticipado( generalmente del 1 al 3% del monto prepagado), así que siempre revise su contrato de préstamo antes de realizar pagos adicionales."
+    },
+    {
+      "q": "¿Qué tres factores afectan más a mi EMI?",
+      "a": "Su EMI está determinado por tres variables: el monto del préstamo (capital), la tasa de interés y la tenencia. El monto del préstamo tiene un efecto proporcional directo: pida prestado un 20% más, pague aproximadamente un 20% más cada mes. La tasa de interés tiene un efecto compuesto: una diferencia aparentemente pequeña del 0.5% en un préstamo hipotecario a 20 años puede sumar decenas de miles de intereses adicionales. La tenencia tiene una relación inversa: una tenencia más prolongada significa EMI mensuales más bajas pero un interés total dramáticamente mayor. Por ejemplo, un préstamo de 8 100,000 al 8% cuesta alrededor de 5 2,028/mes durante 5 años (interés total $21,680) frente a $955/mes durante 10 años (interés total $46,600). Duplicar la tenencia no reduce a la mitad el interés total, sino que lo duplica con creces."
+    },
+    {
+      "q": "¿Debo elegir una tenencia de préstamo más corta o más larga?",
+      "a": "Depende de su presupuesto mensual y sus metas financieras. Una tenencia más corta significa mayores EMI mensuales, pero pagará muchos menos intereses en general y será dueño de su activo antes. Una tenencia más prolongada mantiene los pagos mensuales manejables, pero pagará significativamente más durante la vigencia del préstamo. Una buena regla general: mantenga sus EMI totales (todos los préstamos combinados) por debajo del 40-50% de sus ingresos netos mensuales. Si puede pagar cómodamente pagos más altos, elija la tenencia más corta que pueda administrar; los ahorros en intereses son sustanciales. Si el flujo de caja es escaso, opte por una tenencia más prolongada y realice pagos anticipados periódicos cuando tenga fondos adicionales."
+    },
+    {
+      "q": "¿Qué tan precisa es esta calculadora EMI en comparación con las cifras de mi banco?",
+      "a": "Esta calculadora usa exactamente la misma fórmula matemática que usan los bancos, por lo que la cifra EMI central debería coincidir con precisión. Pueden surgir pequeñas diferencias en la forma en que los prestamistas individuales manejan las tarifas de procesamiento, las convenciones de redondeo o si usan un año de 360 días frente a 365 días para los cálculos diarios de intereses. Algunos bancos también agregan primas de seguro o cargos administrativos al EMI. Para obtener la cifra más precisa, consulte el calendario de amortización de su contrato de préstamo, pero esta calculadora le dará una estimación confiable dentro de $1 a $5 del número del banco para productos de préstamo típicos."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre EMI de tasa fija y de tasa flotante?",
+      "a": "Con un préstamo de tasa fija, su tasa de interés permanece igual durante todo el mandato, por lo que su EMI nunca cambia; esto hace que el presupuesto sea predecible, pero podría perderse si las tasas del mercado bajan. Con un préstamo de tasa variable (también llamado tasa variable o ajustable), el banco puede cambiar la tasa de interés según las condiciones del mercado, lo que significa que su EMI o tenencia pueden aumentar o disminuir durante el préstamo. En un entorno de tasas crecientes, los prestatarios con tasas flotantes podrían ver aumentar su EMI entre un 10 y un 25%. La mayoría de los préstamos hipotecarios de hoy en día tienen una tasa flotante. Use esta calculadora con la tasa actual, pero agregue un margen de 1 a 2 puntos porcentuales para ver su peor escenario EMI."
+    }
+  ],
+  "disclaimer": "Esta calculadora EMI proporciona estimaciones basadas en fórmulas de amortización estándar. Los montos reales de EMI pueden variar según los términos específicos de su prestamista, las tarifas de procesamiento, los requisitos de seguro, las primas de seguro y las convenciones de redondeo. Las cifras mostradas no constituyen asesoramiento financiero ni una oferta de préstamo. Consulte con un asesor financiero calificado y su institución crediticia para obtener cálculos precisos antes de tomar decisiones sobre préstamos.",
+  "keywords": [
+    "Calculadora EMI",
+    "préstamo EMI",
+    "calculadora de préstamos hipotecarios",
+    "préstamo de automóvil EMI",
+    "préstamo personal EMI",
+    "cálculo de intereses",
+    "reembolso del préstamo",
+    "amortización",
+    "Fórmula EMI",
+    "Ruptura de EMI",
+    "calculadora de pago mensual",
+    "tenencia de préstamos",
+    "tasa de interés",
+    "calculadora de finanzas",
+    "planificación de préstamos",
+    "calculadora de prepago",
+    "tasa fija versus variable",
+    "comparación de préstamos"
+  ]
+}

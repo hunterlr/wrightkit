@@ -1,0 +1,57 @@
+{
+  "title": "JSON to YAML Converter",
+  "intro": "Convert JSON data to YAML format instantly with our free online tool. Paste or upload JSON documents to get clean, properly indented YAML output that follows the YAML 1.2 specification. Whether you are migrating configuration files between formats, preparing Docker Compose files, writing Ansible playbooks, converting API response data to more readable format, or working with Kubernetes manifests, this converter handles all JSON structures including nested objects, arrays, mixed data types, and special characters. YAML is preferred by many developers for its human readability, minimal syntax, and support for comments and multi-line strings.",
+  "whatIs": "JSON to YAML Converter is a data format transformation tool that converts JSON (JavaScript Object Notation) to YAML (YAML Ain't Markup Language), two of the most popular data serialization formats used in modern software development. YAML is designed to be more human-readable than JSON, using indentation for structure instead of braces and brackets, supporting comments (lines starting with #), and providing cleaner multi-line string representation. The converter handles the structural translation: JSON objects become YAML mappings (key: value pairs), JSON arrays become YAML sequences (lines starting with -), JSON strings become YAML strings (with appropriate quoting for strings that need it), and JSON numbers and booleans map directly to YAML equivalents. Key features include: automatic type detection (knows when to quote strings to preserve types), multi-line string handling (uses literal block scalar | for cleaner formatting), indentation configuration (2 or 4 spaces), comment preservation (importing comments from source when converting bidirectional), and support for YAML 1.2 specification features including anchors and aliases for repeated structures.",
+  "howToUse": [
+    "Paste your JSON data into the text input area or upload a .json file from your computer using the file picker button",
+    "Configure your YAML output preferences: choose indentation width (2 or 4 spaces), select quoting style for strings, and toggle whether to sort keys alphabetically",
+    "Click the Convert to YAML button to transform your JSON structure into properly formatted YAML output in the results panel",
+    "Review the converted YAML showing clean indentation-based structure with appropriate use of YAML features like block scalars for multi-line values",
+    "Copy the YAML output to your clipboard for use in configuration files, CI/CD pipelines, or infrastructure-as-code projects, or download as a .yaml file"
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between JSON and YAML and when should I use each format?",
+      "a": "JSON is a strict, machine-oriented format with no comments, minimal syntax, and universal parser support across all programming languages. It is the standard for API communication and JavaScript-native applications. YAML is a human-oriented format that supports comments, multi-line strings without escape sequences, anchors/aliases for DRY data, and more forgiving syntax (no required quotes around simple strings, no trailing commas to worry about). Use JSON when: sending data over APIs, storing data in databases, or working with JavaScript/Node.js ecosystems. Use YAML when: writing Docker Compose files, Kubernetes manifests, Ansible playbooks, GitHub Actions workflows, or any configuration file where human readability and comment documentation matter. Many projects use both: JSON for API data and YAML for configuration files. Both formats can represent the same data structures, so conversion between them preserves all information."
+    },
+    {
+      "q": "How does the converter handle data types when converting JSON to YAML?",
+      "a": "YAML has a rich type system that differs from JavaScript types. String quoting: strings that look like numbers (42), booleans (true/false), or null are automatically quoted in YAML output to preserve their string type, since an unquoted 42 would be interpreted as integer. For example, {version: 1.0} quotes version as version: \"1.0\" to keep it as a string. Null values: JSON null maps to YAML null (represented as empty value or explicit null). Arrays and objects: JSON arrays become YAML sequences (- item), JSON objects become YAML mappings (key: value). Multi-line strings: JSON strings with \\n are converted to YAML literal block scalars (|) for cleaner readability. Special characters: strings containing YAML special characters like colons followed by spaces are automatically quoted. The converter ensures that converting JSON→YAML→JSON is idempotent and loses no type information."
+    },
+    {
+      "q": "Can I convert YAML back to JSON if I need to?",
+      "a": "Yes, this tool supports bidirectional conversion. When you paste YAML content with a .yaml or .yml extension, the tool automatically detects the format and offers a Convert to JSON option. The YAML→JSON conversion handles all standard YAML 1.2 features including: mappings (key: value) become JSON objects, sequences (- item) become JSON arrays, scalars become appropriate JSON types (detecting numbers, booleans, null, strings), and YAML comments (lines starting with #) are stripped since JSON does not support comments (optionally preserved in a _comments output). Anchors and aliases (*alias resolves to the anchored value) are expanded into fully duplicated values since JSON has no anchor mechanism. Multi-line strings using YAML block scalars (| and >) are converted to JSON strings with newline characters."
+    },
+    {
+      "q": "What are common use cases for JSON to YAML conversion in development workflows?",
+      "a": "Common use cases include: Docker and Kubernetes configuration (converting API response data or templates into YAML manifests), CI/CD pipeline configuration (GitHub Actions, GitLab CircleCI all use YAML formats), infrastructure-as-code (Terraform, Ansible, Pulumi often prefer YAML for readability), API documentation schemas (many OpenAPI specs support both formats), converting JSON configuration files to YAML for better human readability and comment support, generating YAML templates from JSON examples provided by API documentation, and migrating legacy JSON-based configs to modern YAML-based systems. The converter also helps developers learning YAML by showing the exact JSON equivalent for any YAML structure they encounter, making it a bidirectional learning tool for both formats."
+    },
+    {
+      "q": "Are there any data loss or formatting risks when converting JSON to YAML?",
+      "a": "The JSON to YAML conversion is lossless for standard data: all JSON types (string, number, boolean, null, array, object) map to equivalent YAML representations. The only true loss involves: key ordering (YAML spec does not guarantee mapping key order, though most parsers preserve insertion order), duplicate keys (JSON technically allows duplicate keys but behavior is undefined; YAML treats later values as overrides), and numeric precision (very large numbers may lose precision in some YAML parsers). For edge cases: empty arrays and objects are represented differently and may confuse some parsers, very large integers may be misinterpreted as floats in YAML 1.1 parsers (our tool uses YAML 1.2 which handles these correctly), and YAML anchors (used for DRY) have no JSON equivalent. Always test round-trip conversion (JSON → YAML → JSON) if data integrity is critical for your use case."
+    }
+  ],
+  "keywords": [
+    "json to yaml",
+    "convert json to yaml",
+    "json yaml converter",
+    "json to yaml",
+    "yaml from json",
+    "json yaml transformer"
+  ],
+  "seoTitle": "JSON to YAML Converter",
+  "seoDescription": "Convert JSON to clean YAML with configurable indentation, string quoting, and key sorting — ready for config files, Kubernetes, and CI pipelines.",
+  "seoKeywords": "json yaml convert transform",
+  "examples": [
+    {
+      "input": "JSON: {\"server\":{\"host\":\"localhost\",\"port\":3000}}",
+      "calculation": "Convert {} → indentation → Remove quotes where safe",
+      "result": "server:\\n  host: localhost\\n  port: 3000"
+    },
+    {
+      "input": "Array: [\"redis\",\"mysql\",\"mongo\"]",
+      "calculation": "Convert JSON array → YAML dash notation",
+      "result": "- redis\\n- mysql\\n- mongo"
+    }
+  ]
+}

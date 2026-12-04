@@ -1,0 +1,71 @@
+{
+  "converters": {
+    "metaTitle": "Convertisseurs — Unités, dates, fichiers et formats",
+    "metaDescription": "Convertissez longueurs, poids, volumes, températures, dates, horodatages et formats numériques en ligne. Des outils gratuits dans votre navigateur.",
+    "intro": [
+      "La catégorie Convertisseurs de WrightKit regroupe les conversions les plus courantes : longueur, poids, volume, température, vitesse, superficie, mesures de cuisine, dates, horodatages Unix, tailles de fichier et bases numériques. Tous les outils fonctionnent dans votre navigateur : les valeurs saisies restent sur votre appareil.",
+      "Utilisez le convertisseur d'unités général pour comparer plusieurs unités à la fois, ou ouvrez une page dédiée comme kg en lbs, Celsius en Fahrenheit ou octets en Mo pour obtenir une seule réponse. Les outils de date et d'horodatage gèrent les formats et les fuseaux horaires ; les convertisseurs de cuisine et de superficie couvrent des unités souvent absentes des convertisseurs génériques."
+    ],
+    "popularLabel": "Convertisseurs populaires",
+    "popular": [
+      {
+        "slug": "unit-converter",
+        "label": "Convertisseur d'unités"
+      },
+      {
+        "slug": "kg-to-lbs-converter",
+        "label": "kg en lbs"
+      },
+      {
+        "slug": "celsius-to-fahrenheit-converter",
+        "label": "Celsius en Fahrenheit"
+      },
+      {
+        "slug": "date-converter",
+        "label": "Convertisseur de dates"
+      },
+      {
+        "slug": "timestamp-converter",
+        "label": "Convertisseur d'horodatages"
+      },
+      {
+        "slug": "bytes-to-mb-converter",
+        "label": "Octets en Mo"
+      }
+    ],
+    "highlightsTitle": "Ce que vous pouvez convertir",
+    "highlights": [
+      {
+        "title": "Les unités du quotidien au même endroit",
+        "body": "Le convertisseur d'unités couvre longueur, poids, volume, température, vitesse, pression, énergie, superficie et stockage de données. Saisissez une valeur et comparez-la à toutes les unités disponibles."
+      },
+      {
+        "title": "Mesures de cuisine et de terrain",
+        "body": "Les conversions de cuisine incluent grammes, tasses, cuillères à soupe et onces. Celles de superficie couvrent pieds carrés, mètres carrés, acres et hectares — utile pour lire une annonce immobilière étrangère."
+      },
+      {
+        "title": "Dates, fuseaux horaires et formats numériques",
+        "body": "Passez des formats de date ISO, américain et européen aux horodatages Unix, vérifiez l'heure dans un autre fuseau, écrivez un montant en lettres ou convertissez entre binaire, hexadécimal et octal."
+      }
+    ],
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Faut-il utiliser le convertisseur d'unités ou une page dédiée ?",
+        "a": "Utilisez le convertisseur d'unités pour comparer plusieurs unités ou catégories à la fois. Ouvrez une page comme kg en lbs ou cm en pouces pour une conversion unique, sans options supplémentaires."
+      },
+      {
+        "q": "Les convertisseurs gèrent-ils les unités métriques et impériales ?",
+        "a": "Oui. Les outils de longueur, poids, volume et température acceptent les deux systèmes : kilogrammes et livres, centimètres et pouces, litres et gallons, Celsius et Fahrenheit. Le convertisseur de cuisine ajoute tasses, cuillères à soupe et onces."
+      },
+      {
+        "q": "Quelle est la précision des résultats ?",
+        "a": "Les résultats utilisent des facteurs de conversion standards : par exemple, 1 pouce vaut exactement 2,54 centimètres et 1 kilogramme environ 2,20462 livres. Les pages affichent plusieurs décimales ; pour un usage technique ou juridique, utilisez le facteur non arrondi plutôt que la valeur affichée."
+      },
+      {
+        "q": "Les valeurs saisies sont-elles stockées ou envoyées ?",
+        "a": "Non. Les conversions s'exécutent dans votre navigateur et les nombres ne sont pas envoyés à un serveur. L'analytique standard enregistre qu'une page a été visitée et qu'un outil a été utilisé, mais pas les valeurs."
+      }
+    ]
+  }
+}

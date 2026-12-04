@@ -1,0 +1,67 @@
+{
+  "title": "Generador de Anagramas",
+  "seoTitle": "Generador de anagramas - Herramienta gratuita en línea",
+  "seoDescription": "Genera anagramas a partir de cualquier palabra o frase. Encuentre todas las reorganizaciones de letras posibles para rompecabezas, juegos y escritura creativa.",
+  "seoKeywords": "generador de anagramas, solucionador de anagramas, creador de anagramas, anagrama de palabras, reordenamiento de letras, buscador de anagramas, herramienta de rompecabezas de palabras",
+  "intro": "¿Te encantan los acertijos de palabras y los juegos mentales? Nuestro Generador de Anagramas reorganiza las letras de cualquier palabra o frase para crear nuevas combinaciones que son sorprendentemente divertidas y a veces hilarantes. Ingresa una palabra como 'listen' y descubre que puede convertirse en 'silent', 'enlist' o 'tinsel'. Úsalo para descifrar pistas de crucigramas, crear nombres de usuario ingeniosos, inventar nombres de personajes para tu novela o simplemente entretenerte durante un descanso para el café. La herramienta funciona con cualquier entrada — tu nombre, una cita favorita, letras al azar — y genera al instante todas las coincidencias válidas del diccionario. Es como tener una chuleta de Scrabble, excepto que es completamente gratis y genera resultados en milisegundos.",
+  "whatIs": "Un generador de anagramas es una herramienta que reorganiza las letras de una palabra o frase dada para producir todas las combinaciones de palabras válidas posibles. Un anagrama utiliza exactamente las mismas letras que el original, solo que en un orden diferente. Por ejemplo, 'cinema' se puede reorganizar en 'iceman', 'astronomer' en 'moon starer' y 'dormitory' en 'dirty room'. El generador funciona comparando todas las permutaciones de letras posibles con un diccionario de palabras conocidas y devolviendo solo las coincidencias válidas. Más allá de ser divertidos, los anagramas tienen aplicaciones reales — ayudan con juegos de palabras como Scrabble y Boggle, asisten en crucigramas, sirven como inspiración creativa para proyectos de nombres y, a veces, se usan en criptografía como simples acertijos de sustitución de letras. Para frases más largas, el número de permutaciones posibles crece factorialmente, por lo que los generadores de anagramas suelen limitar los resultados a un subconjunto de las palabras del diccionario más comunes o usan heurísticas para agrupar coincidencias relacionadas. Algunos generadores permiten filtrar los resultados por longitud de palabra, especificar que una letra en particular debe aparecer al principio o requerir que el anagrama contenga una subcadena determinada, lo que te da un control detallado sobre la salida.",
+  "howToUse": [
+    "Escribe una palabra o frase en el campo de entrada — puedes usar tu nombre, una sola palabra o una frase corta",
+    "Haga clic en 'Generate' y la herramienta buscará todos los anagramas válidos en su diccionario.",
+    "Navega por la lista de resultados que muestra todas las palabras del diccionario que se pueden formar con tus letras",
+    "Usa las opciones de filtro para acotar los resultados por longitud de palabra, letra inicial o que contengan letras específicas.",
+    "Haz clic en cualquier anagrama para copiarlo instantáneamente a tu portapapeles",
+    "Prueba diferentes combinaciones añadiendo o quitando letras de tu entrada original"
+  ],
+  "faq": [
+    {
+      "q": "¿Qué se considera un anagrama válido?",
+      "a": "Un anagrama válido utiliza todas las letras exactas de la palabra original exactamente una vez, ni más ni menos. Por ejemplo, 'bed' es un anagrama de 'bad' no es válido porque las letras no coinciden. Nuestro generador verifica cada candidato contra un diccionario interno de palabras comunes en inglés, por lo que solo aparecen palabras legítimas del diccionario en los resultados. Los nombres propios, abreviaturas y jerga pueden no aparecer a menos que estén en el diccionario de referencia."
+    },
+    {
+      "q": "¿Cuántos anagramas puede tener una palabra?",
+      "a": "Depende de las letras y de lo comunes que sean. Las palabras con letras comunes como 'listen' pueden tener una docena de anagramas válidos (silent, enlist, tinsel, inlets, etc.), mientras que combinaciones de letras inusuales como 'juxtapose' pueden tener muy pocos o ninguno. Las frases más largas suelen tener más posibilidades porque hay más combinaciones de letras con las que trabajar. La frase 'astronomer' produce famosamente 'moon starer' como uno de sus anagramas más conocidos."
+    },
+    {
+      "q": "¿Puedo usar esto para Scrabble o juegos de palabras?",
+      "a": "Absolutamente. El Generador de Anagramas es una herramienta popular entre los jugadores de Scrabble, los entusiastas de Boggle y los solucionadores de crucigramas. Ingresa las letras de tu soporte de Scrabble y el generador te muestra todas las palabras posibles que puedes formar, ayudándote a encontrar jugadas de alta puntuación. Para Boggle, ingresa las letras de la cuadrícula para encontrar palabras que podrías haber pasado por alto. Solo asegúrate de verificar si se permite usar un generador en el juego competitivo — las partidas casuales están bien, pero los torneos generalmente prohíben las ayudas electrónicas."
+    },
+    {
+      "q": "¿Funciona con frases y oraciones?",
+      "a": "Sí, puedes ingresar frases y el generador encontrará anagramas usando todas las letras. Los anagramas de varias palabras pueden ser particularmente entretenidos — 'eleven plus two' es un anagrama de 'twelve plus one', y 'a decimal point' se reorganiza en 'I'm a dot in place'. La herramienta ignora espacios y puntuación, tratando todas las letras como un único conjunto para reorganizar. Las frases más largas producen más resultados, pero pueden tardar un poco más en procesarse."
+    },
+    {
+      "q": "¿Puedo usar los anagramas que encuentro con fines comerciales?",
+      "a": "Sí, los anagramas generados por la herramienta se pueden usar libremente para cualquier propósito — personal, educativo o comercial. Dado que los anagramas son simplemente reorganizaciones de palabras existentes, no tienen restricciones de derechos de autor. Puedes usarlos para nombres de empresas, nombres de productos, proyectos creativos, nombres de usuario en redes sociales o cualquier otro propósito. Sin embargo, ten en cuenta que si usas un nombre registrado de otra persona como entrada, los anagramas resultantes podrían generar preocupaciones legales en contextos comerciales."
+    }
+  ],
+  "keywords": [
+    "generador de anagramas",
+    "solucionador de anagramas",
+    "buscador de anagramas de palabras",
+    "reorganización de letras",
+    "creador de anagramas",
+    "solucionador de acertijos de palabras",
+    "hacedor de anagramas",
+    "herramienta de palabras desordenadas",
+    "diccionario de anagramas",
+    "herramienta de juegos de palabras",
+    "solucionador de palabras desordenadas",
+    "reordenamiento de palabras",
+    "juego de anagramas",
+    "permutación de letras",
+    "buscador de combinaciones de palabras"
+  ],
+  "examples": [
+    {
+      "input": "Palabra: 'listen'",
+      "calculation": "6 letras → Generar permutaciones comenzando con L,I,S,T,E,N → Filtrar palabras válidas",
+      "result": "silent, enlist, inlets, tinsel (4 anagramas válidos)"
+    },
+    {
+      "input": "Palabra: 'triangle'",
+      "calculation": "8 letras → Verificar contra el diccionario → Devolver todas las coincidencias",
+      "result": "integral, alerting, relating, triangle (4 encontradas)"
+    }
+  ]
+}

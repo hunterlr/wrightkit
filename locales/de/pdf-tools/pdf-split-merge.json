@@ -1,0 +1,63 @@
+{
+  "title": "PDF zusammenfügen oder teilen",
+  "seoTitle": "PDF zusammenfügen — Dateien verbinden oder teilen",
+  "seoDescription": "Mehrere PDFs zu einem Dokument zusammenfügen oder ein PDF in einzelne Seiten teilen. Kostenlos, ohne Konto und ohne Upload: alles läuft im Browser.",
+  "seoKeywords": "pdf zusammenfügen, pdf verbinden, mehrere pdf zusammenführen, pdf teilen, pdf seiten trennen, pdf zusammenfügen online, pdf splitter",
+  "quickAnswer": "PDFs hinzufügen und Modus wählen: „Zusammenführen\" ist voreingestellt und hängt die Seiten in der Reihenfolge aneinander, in der du die Dateien hinzugefügt hast; „Teilen\" macht aus jeder Seite ein eigenes PDF und packt sie in eine ZIP-Datei. Nichts wird hochgeladen.",
+  "intro": "Mehrere PDFs zu einem Dokument zusammenfügen oder ein PDF Seite für Seite zerlegen: Du fügst die Dateien hinzu, wählst Zusammenführen oder Teilen, und das Ergebnis wird sofort heruntergeladen. Die Seiten werden unverändert übernommen, mit ihren ursprünglichen Maßen und ihrer Ausrichtung. Die Verarbeitung läuft komplett in deinem Browser, es wird keine Datei an einen Server geschickt.",
+  "whatIs": "Dieses Tool kann genau zwei Dinge. Im Modus Zusammenführen nimmt es mindestens zwei PDFs und kopiert ihre Seiten in der Reihenfolge, in der du die Dateien hinzugefügt hast, in ein neues Dokument. Im Modus Teilen wird jede Seite eines PDFs zu einer eigenen Datei; alle landen in einer einzigen ZIP-Datei, die du mit einem Klick herunterlädst. Einen Seitenbereich (etwa Seite 3 bis 7) extrahiert es nicht: Teile dafür zuerst das Dokument und behalte nur die gewünschten Dateien. Gelesen und geschrieben wird lokal im Browser — deshalb gibt es keinen Upload, kein Konto und keine Größenbegrenzung auf einem Server.",
+  "howToUse": [
+    "Ziehe deine PDFs in die Ablagefläche oder klicke darauf, um sie vom Gerät zu wählen.",
+    "Wähle den Modus: „Zusammenführen\" (voreingestellt) verbindet mehrere PDFs, „Teilen\" macht aus jeder Seite eine eigene Datei. Du kannst vor dem Verarbeiten wechseln.",
+    "Prüfe die Reihenfolge in der Liste — im Modus Zusammenführen ist das genau die Seitenreihenfolge. Das ✕ entfernt eine Datei.",
+    "Klicke auf Verarbeiten: Zusammenführen erzeugt eine einzelne merged.pdf, Teilen eine ZIP-Datei mit einem PDF pro Seite.",
+    "Lade das Ergebnis unter dem Button herunter und beginne bei Bedarf mit anderen Dateien von vorn."
+  ],
+  "faq": [
+    {
+      "q": "Kann ich PDFs mit unterschiedlichen Seitengrößen zusammenführen?",
+      "a": "Ja. Jede Seite wird mit ihren ursprünglichen Maßen und ihrer Ausrichtung übernommen, deshalb können A4 hochkant und eine Querformat-Seite in derselben Datei stehen, ohne beschnitten oder skaliert zu werden."
+    },
+    {
+      "q": "Wie teile ich ein PDF nach Seitenbereich auf?",
+      "a": "Mit diesem Tool gar nicht: Der Modus „Teilen\" nimmt keine Bereiche wie „1-5, 8, 11-15\" entgegen, sondern erzeugt pro Seite eine eigene PDF. Teile das Dokument und behalte im ZIP nur die Seiten, die du brauchst."
+    },
+    {
+      "q": "Kann ich die Reihenfolge der Dateien vor dem Zusammenführen ändern?",
+      "a": "Per Drag & Drop nicht. Die Reihenfolge ist die Reihenfolge des Hinzufügens: Liegt eine Datei falsch, entferne sie mit dem ✕ und füge sie erneut hinzu, dann steht sie am Ende. Für feinere Kontrolle führst du zuerst Gruppen zusammen und danach die Ergebnisse."
+    },
+    {
+      "q": "Gibt es ein Limit für Anzahl oder Größe?",
+      "a": "Das Tool setzt keins; die einzige Grenze ist der Arbeitsspeicher des Browsers, weil alles lokal läuft. Bei vielen großen PDFs vorher andere Tabs schließen."
+    },
+    {
+      "q": "Wie groß wird die zusammengeführte Datei?",
+      "a": "Ungefähr so groß wie die Summe der Eingabedateien. Die Seiten werden unverändert übernommen und der Inhalt nicht neu komprimiert, der Text bleibt also markierbar und die Qualität sinkt nicht."
+    },
+    {
+      "q": "Werden meine Dateien auf einen Server hochgeladen?",
+      "a": "Nein. Lesen, Zusammenführen und Teilen passieren in deinem Browser: Die Dateien verlassen dein Gerät nicht, es gibt kein Konto und keinen Upload."
+    }
+  ],
+  "examples": [
+    {
+      "input": "a.pdf (12 Seiten) + b.pdf (8 Seiten) + c.pdf (5 Seiten), Modus Zusammenführen",
+      "calculation": "Die Seiten aller drei Dateien werden in der Reihenfolge des Hinzufügens aneinandergehängt",
+      "result": "merged.pdf, 25 Seiten, ursprüngliche Seitengrößen bleiben erhalten"
+    },
+    {
+      "input": "bericht.pdf (4 Seiten), Modus Teilen",
+      "calculation": "Jede Seite wird zu einer eigenen PDF, das Ganze wird in eine ZIP-Datei gepackt",
+      "result": "bericht_split.zip mit vier einseitigen Dateien"
+    }
+  ],
+  "keywords": [
+    "pdf zusammenfügen",
+    "pdf verbinden",
+    "mehrere pdf zusammenführen",
+    "pdf teilen",
+    "pdf seiten trennen",
+    "pdf zusammenfügen online",
+    "pdf splitter"
+  ]
+}

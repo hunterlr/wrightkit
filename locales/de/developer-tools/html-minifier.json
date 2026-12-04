@@ -1,0 +1,63 @@
+{
+  "title": "HTML-Verkleinerer",
+  "seoTitle": "HTML-Verkleinerer",
+  "seoDescription": "Der HTML Minifier ist ein Code-Komprimierungstool, das die Dateigröße von HTML-Dokumenten reduziert, indem unnötige Zeichen und Attribute entfernt werden, ohne die…",
+  "seoKeywords": "html minifier komprimieren",
+  "intro": "Komprimieren und optimieren Sie Ihren HTML-Code mit unserem kostenlosen Online-HTML-Minifier. Entfernen Sie unnötige Leerzeichen, Kommentare, redundante Attribute und optionale Tags, um die Dateigröße zu reduzieren und gleichzeitig das Renderverhalten beizubehalten. Dieses wichtige Optimierungstool hilft Webentwicklern, die Ladezeiten von Seiten zu verbessern, die Bandbreitennutzung zu reduzieren und die SEO-Leistung zu steigern. Egal, ob Sie Produktions-Builds vorbereiten, exportiertes HTML aus Editoren bereinigen oder Vorlagen für eine schnellere Bereitstellung optimieren, dieser Minifier bietet zuverlässige Komprimierung. Das Tool verarbeitet HTML5, Inline-CSS / JS, bedingte Kommentare und verschiedene HTML-Eigenheiten mit mehreren Optimierungsstufen.",
+  "whatIs": "Der HTML Minifier ist ein Code-Komprimierungstool, das die Dateigröße von HTML-Dokumenten reduziert, indem unnötige Zeichen und Attribute entfernt werden, ohne die Darstellung des Inhalts durch Browser zu beeinträchtigen. Es wendet mehrere Optimierungstechniken an, einschließlich: Entfernen aller unnötigen Leerzeichen und Zeilenumbrüche unter Beibehaltung des Inhalts vor / Code / Textbereich, Entfernen von HTML-Kommentaren (optional Beibehaltung bedingter Kommentare für IE), Entfernen optionaler schließender Tags gemäß HTML5-Spezifikation, Entfernen redundanter Attribute (z. B. type = text aus Eingabeelementen), Minimieren von Inline-CSS und JavaScript mithilfe integrierter Minimierer, Reduzieren boolescher Attribute, Entfernen leerer Attribute, wenn diese sicher sind, Kürzen von Hex-Farbwerten und Entfernen optionaler Anführungszeichen um sichere Attributwerte. Der Minifier bietet mehrere Optimierungsstufen - sicher (nur konservative Änderungen), moderat (Standardoptimierungen) und aggressiv (maximale Komprimierung mit potenziell bahnbrechenden Änderungen) —, um unterschiedlichen Risikotoleranzen gerecht zu werden.",
+  "howToUse": [
+    "Öffnen Sie den HTML-Minifier in Ihrem Browser - keine Installation oder Konto erforderlich.",
+    "Fügen Sie Ihren HTML-Code in den Eingabebereich ein oder laden Sie eine HTML-Datei hoch.",
+    "Wählen Sie die Optimierungsstufe: Sicher für konservative Änderungen, Moderat für Standardkomprimierung oder Aggressiv für maximale Reduzierung.",
+    "Konfigurieren Sie zusätzliche Optionen wie das Beibehalten von Kommentaren, das Reduzieren von Leerzeichen und das Minimieren von Inline-CSS / JS.",
+    "Klicken Sie auf die Schaltfläche Verkleinern — das komprimierte HTML wird sofort im Ausgabebereich angezeigt.",
+    "Kopieren Sie den minimierten HTML-Code oder laden Sie ihn herunter und überprüfen Sie die Reduzierung der Dateigröße im Statistikfenster."
+  ],
+  "faq": [
+    {
+      "q": "Ist der HTML-Minifier kostenlos zu benutzen?",
+      "a": "Ja, dieses Tool ist völlig kostenlos, ohne Nutzungsbeschränkungen, ohne Konto und ohne Premium-Stufe. Sie können unbegrenzt HTML-Dateien beliebiger Größe minimieren. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser, um sicherzustellen, dass Ihr Code privat und sicher bleibt."
+    },
+    {
+      "q": "Wird die Minimierung meinen HTML-Code beschädigen?",
+      "a": "Auf sicheren und moderaten Ebenen sollte die Verkleinerung Ihr Rendering nicht beeinträchtigen. Das Tool entfernt nur unnötige Zeichen und Attribute gemäß der HTML5-Spezifikation. Der aggressive Modus entfernt möglicherweise Elemente, auf die sich einige Browser verlassen — testen Sie Ihre minimierte Ausgabe immer, bevor Sie sie in der Produktion bereitstellen. Wir empfehlen, den ursprünglichen, nicht minimierten HTML-Code für die Entwicklung und Versionskontrolle beizubehalten."
+    },
+    {
+      "q": "Welche Größenreduzierung kann ich erwarten?",
+      "a": "Eine typische HTML-Minimierung erreicht eine Reduzierung der Dateigröße um 10-30%. Dokumente mit vielen Kommentaren, umfangreichen Leerzeichen oder redundanten Attributen werden höhere Einsparungen erzielen. In Kombination mit der Gzip-Komprimierung auf Ihrem Server kann die gesamte Bandbreiteneinsparung 50-70% der ursprünglichen Dateigröße erreichen."
+    },
+    {
+      "q": "Kann es Inline-CSS und JavaScript minimieren?",
+      "a": "Ja, wenn die Option aktiviert ist, verarbeitet der Minifier CSS in Stil-Tags und JavaScript in Skript-Tags mithilfe dedizierter Minifier. Dies ermöglicht eine vollständige Dokumentenoptimierung in einem einzigen Durchgang. Sie können diese Option deaktivieren, wenn Ihr Inline-Code bereits minimiert ist oder wenn Sie CSS / JS lieber separat behandeln möchten."
+    },
+    {
+      "q": "Ist der minimierte HTML-Code noch gültig?",
+      "a": "Ja, auf sicheren und moderaten Ebenen ist die minimierte Ausgabe gültiges HTML5, das identisch mit dem Original gerendert wird. Das Tool folgt der HTML5-Spezifikation für optionale Tags und Attribute, die es sicher entfernen kann. Die Ausgabe kann in einem Texteditor anders aussehen, wird aber in Browsern gleich angezeigt."
+    },
+    {
+      "q": "Wie unterscheidet sich das von einem HTML-Kompressor?",
+      "a": "Verkleinerung bezieht sich auf das Entfernen unnötiger Zeichen (Leerzeichen, Kommentare, optionale Syntax), ohne die Codierung zu ändern. Die Komprimierung (Gzip, Brotli) verwendet Algorithmen, um die Übertragungsgröße weiter zu reduzieren. Verwenden Sie beides für beste Ergebnisse: Minimieren Sie zuerst, um Aufblähungen zu beseitigen, und aktivieren Sie dann die serverseitige Komprimierung, um zusätzliche Bandbreiteneinsparungen während der Übertragung zu erzielen."
+    }
+  ],
+  "keywords": [
+    "HTML",
+    "minifier",
+    "komprimieren",
+    "html-Verkleinerer",
+    "kostenlos online",
+    "browser-Werkzeug",
+    "keine Anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "HTML: <div>  <p>  Hello  </p>  </div>",
+      "calculation": "Remove whitespace between tags → Strip comments → Collapse spaces",
+      "result": "<div><p>Hello</p></div>"
+    },
+    {
+      "input": "HTML with comments: <!--nav--><nav><a href='/'>Home</a></nav><!--/nav-->",
+      "calculation": "Strip HTML comments → Remove optional tags → Minify attributes",
+      "result": "<nav><a href='/'>Home</a></nav>"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Générateur HMAC",
+  "seoTitle": "Générateur HMAC",
+  "seoDescription": "Outil de développement de générateur HMAC en ligne gratuit. Générer des codes d'authentification HMAC-SHA256, HMAC-SHA1, HMAC-MD5.",
+  "seoKeywords": "Générateur HMAC, HMAC-SHA256, authentification des messages, code MAC, hachage à clé, authentification API, intégrité des données",
+  "intro": "Générez instantanément des valeurs HMAC (Code d'authentification de message basé sur le hachage) à partir d'une saisie de texte et d'une clé secrète. HMAC fournit à la fois l'intégrité des données et la vérification de l'authenticité, ce qui le rend essentiel pour l'authentification API, la signature des messages et les protocoles de communication sécurisés. Notre outil gratuit basé sur un navigateur prend en charge HMAC avec les fonctions de hachage MD5, SHA-1, SHA-256 et SHA-512, calculant tout localement pour une confidentialité totale.",
+  "whatIs": "HMAC (Code d'authentification de message basé sur le hachage) est un mécanisme cryptographique qui combine une clé secrète avec une fonction de hachage pour produire un code d'authentification de message, fournissant à la fois une vérification d'intégrité et d'authenticité. Contrairement à un simple hachage, HMAC exige que le vérificateur possède la même clé secrète pour valider le message, empêchant ainsi toute altération par des parties sans la clé. Défini dans la RFC 2104, HMAC est construit en hachant la clé (complétée à la taille du bloc) avec des constantes de remplissage internes et externes, puis en concaténant avec le message. Cette construction garantit que même si la fonction de hachage sous-jacente présente des faiblesses (comme MD5 ou SHA-1), HMAC reste sécurisé. HMAC-SHA256 est largement utilisé dans l'authentification d'API ( signature AWS, JWT), la signature de messages, la génération de jetons CSRF et la validation sécurisée des cookies. Notre outil prend en charge HMAC avec tous les principaux algorithmes de hachage, vous permettant de choisir le niveau de sécurité approprié à votre cas d'utilisation.",
+  "howToUse": [
+    "Ouvrez le générateur HMAC dans votre navigateur-aucune installation ni inscription n'est nécessaire.",
+    "Sélectionnez l'algorithme de hachage souhaité dans la liste déroulante (HMAC-SHA256 recommandé pour la plupart des applications).",
+    "Entrez votre clé secrète dans le champ clé—cette clé est utilisée à la fois pour la génération et la vérification.",
+    "Tapez ou collez votre message dans la zone de saisie que vous souhaitez authentifier.",
+    "Le HMAC est calculé instantanément, affiché sous forme de chaîne hexadécimale dans la zone de sortie.",
+    "Copiez la valeur HMAC à utiliser dans les demandes d'API, les en-têtes de message ou les processus de vérification."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre HMAC et un hachage régulier?",
+      "a": "Un hachage régulier (comme SHA-256) ne fournit que l'intégrité des données—n'importe qui peut calculer le hachage d'un message. HMAC ajoute une clé secrète au processus de hachage, offrant à la fois intégrité et authenticité. Avec HMAC, seules les parties qui possèdent la clé secrète peuvent générer ou vérifier le code d'authentification. Cela signifie qu'un attaquant ne peut pas modifier le message et générer un HMAC valide sans connaître la clé, même s'il connaît l'algorithme de hachage utilisé. Cela rend HMAC adapté à l'authentification API, à la signature de messages et à tout scénario dans lequel vous devez vérifier qu'un message provient d'une source fiable et a été falsifié."
+    },
+    {
+      "q": "Quel algorithme de hachage dois-je utiliser avec HMAC?",
+      "a": "HMAC-SHA256 est le choix recommandé pour la plupart des applications, offrant une sécurité 256 bits et une large compatibilité. Il est utilisé par AWS Signature Version 4, les jetons Web JSON (JWT) et la plupart des systèmes d'authentification d'API modernes. HMAC-SHA512 offre une marge de sécurité plus élevée pour une protection à long terme ou des données classifiées. HMAC-SHA1 est toujours considéré comme sécurisé à des fins HMAC (la sécurité HMAC ne repose pas sur la résistance aux collisions de hachage), mais est progressivement abandonné au profit de SHA-256. HMAC-MD5 doit être évité pour les nouvelles applications, car bien que HMAC-MD5 soit théoriquement sécurisé, l'utilisation d'une fonction de hachage obsolète réduit la confiance et peut échouer aux exigences de conformité."
+    },
+    {
+      "q": "Comment dois-je gérer les clés secrètes HMAC?",
+      "a": "Les clés secrètes HMAC doivent être générées à l'aide d'un générateur de nombres aléatoires cryptographiquement sécurisé avec au moins 256 bits d'entropie (32 octets). Stockez les clés en toute sécurité à l'aide de variables d'environnement, de modules de sécurité matériels (HSM) ou de services de gestion des secrets dédiés tels que AWS Secrets Manager, HashiCorp Vault ou Azure Key Vault. Ne codez jamais en dur des clés dans le code source ou ne les validez pas dans le contrôle de version. Faites pivoter les touches périodiquement et ayez une stratégie de rotation des touches qui permet des transitions gracieuses. La clé doit être partagée de manière sécurisée entre les parties à l'aide de canaux cryptés, et l'accès à la clé doit être enregistré et audité."
+    },
+    {
+      "q": "HMAC est-il crypté? Peut-il être inversé?",
+      "a": "HMAC n'est pas un cryptage—c'est un code d'authentification de message. Il ne peut pas être inversé pour récupérer le message d'origine ou la clé secrète de la sortie HMAC. Le but du HMAC est de vérifier qu'un message a été falsifié et qu'il provient d'une partie possédant la clé secrète. Pour vérifier un HMAC, vous le recalculez à l'aide du message reçu et de votre copie de la clé secrète, puis comparez le résultat avec le HMAC reçu. S'ils correspondent, le message est authentique. Ceci est fondamentalement différent du cryptage, qui est conçu pour être réversible (avec la clé) pour récupérer les données d'origine."
+    }
+  ],
+  "keywords": [
+    "HMAC",
+    "HMAC-SHA256",
+    "authentification des messages",
+    "Code MAC",
+    "hachage à clé",
+    "Authentification de l'API"
+  ],
+  "examples": [
+    {
+      "input": "Message: \"hello\", Clé: \"secret\"",
+      "calculation": "HMAC-SHA256(\"hello\", \"secret\")",
+      "result": "88aab3ede8d3adf94d26ab90d3bafd4a2083070c3bcce9c014ee04a443847c0b"
+    },
+    {
+      "input": "Message: \"world\", Clé: \"key123\"",
+      "calculation": "HMAC-SHA1(\"world\", \"key123\")",
+      "result": "0aca9adecdb9e148c37510688729d52c95fe3455"
+    }
+  ]
+}

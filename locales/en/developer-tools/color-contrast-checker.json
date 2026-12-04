@@ -1,0 +1,56 @@
+{
+  "title": "Color Contrast Checker",
+  "intro": "Color Contrast Checker is a free online tool that evaluates the contrast ratio between two colors to ensure they meet WCAG (Web Content Accessibility Guidelines) accessibility standards. Enter or pick two colors—foreground (text) and background—and the tool instantly calculates the contrast ratio, displaying whether the combination passes WCAG 2.1 Level AA or AAA requirements for normal and large text. Essential for web designers, developers, and content creators who need to ensure their text is readable by users with visual impairments or in challenging lighting conditions.",
+  "whatIs": "Color contrast is the difference in luminance (perceived brightness) between foreground text and its background. The Web Content Accessibility Guidelines (WCAG) 2.1 define minimum contrast ratios to ensure text is readable for people with visual impairments.\n\nWCAG Contrast Requirements:\n- Level AA (minimum): 4.5:1 for normal text (under 18pt/24px), 3:1 for large text (18pt+ bold or 24pt+ regular)\n- Level AAA (enhanced): 7:1 for normal text, 4.5:1 for large text\n- Non-text elements (icons, UI components): 3:1 against adjacent colors\n\nHow contrast ratio is calculated:\nThe formula is: (L1 + 0.05) / (L2 + 0.05)\nWhere L1 is the relative luminance of the lighter color, and L2 is the relative luminance of the darker color. Relative luminance is calculated by converting sRGB values to linear light using gamma correction.\n\nContrast ratio ranges from 1:1 (no contrast, same color) to 21:1 (maximum contrast, black on white).\n\nWhy contrast matters:\n- 1 in 12 men have color vision deficiency\n- Aging reduces contrast sensitivity\n- Outdoor screen viewing requires higher contrast\n- Low vision users depend on high contrast\n- Legal requirements: ADA, Section 508, EN 301 549\n\nThis tool takes hex values only — 3 or 6 digits, with or without the leading # — and recalculates the ratio and the four AA/AAA verdicts on every keystroke. Alpha is not composited: an 8-digit hex is read as its first three pairs, that is, as an opaque colour.",
+  "howToUse": [
+    "Pick the foreground colour (the text colour) with the colour picker or by typing a hex value in the box beside it — for example #333333, #0f172a, or your brand hex.",
+    "Pick the background colour the same two ways: the native picker, or a hex value such as #ffffff for white or a light grey.",
+    "The ratio recalculates on every change — there is no Run button. It is shown as, for example, 7.23:1 just above the four verdict badges.",
+    "The four badges are AA Normal, AAA Normal, AA Large and AAA Large, green for pass and red for fail, using the WCAG 2.1 thresholds 4.5:1, 7:1, 3:1 and 4.5:1.",
+    "The preview block shows the words Sample Text in your foreground colour on your background colour, so you can judge the pair at a glance before copying anything.",
+    "Swap exchanges foreground and background in one click; Copy result puts the pair, the ratio and the AA/AAA verdicts for normal text on your clipboard as plain text. Hex only — 3 or 6 digits, with or without #; alpha is ignored."
+  ],
+  "faq": [
+    {
+      "q": "What is an acceptable contrast ratio for normal text?",
+      "a": "For normal text (under 18pt bold or 24px regular), WCAG 2.1 Level AA requires a minimum contrast ratio of 4.5:1. Level AAA requires 7:1. If your ratio is below 4.5:1, you must darken the text or lighten the background. A ratio of 7:1 or higher satisfies both AA and AAA for normal text, providing the best accessibility."
+    },
+    {
+      "q": "Does contrast ratio change for large text?",
+      "a": "Yes. Large text (18pt bold or larger, or 24pt regular or larger) has lower minimum contrast requirements: 3:1 for AA and 4.5:1 for AAA. This is because larger text is easier to read even at lower contrast. However, if your text can pass at 4.5:1, it's safer because users may not always view at expected sizes due to browser zoom or device differences."
+    },
+    {
+      "q": "Are there any exceptions to WCAG contrast requirements?",
+      "a": "Yes. WCAG exempts: 1) Logos and brand names (no contrast requirement). 2) Decorative text that conveys no information. 3) Inactive/disabled UI elements. 4) Text in photographs or images (though alt text should be provided). However, if text conveys information, it must meet contrast requirements regardless of context."
+    },
+    {
+      "q": "Can I use a semi-transparent background to improve contrast?",
+      "a": "Not with this tool. It compares two opaque colours, so a semi-transparent background has to be resolved first: work out the blended colour yourself (or sample it from a screenshot of the rendered page) and enter that solid hex. The ratio you then get is the real one for the composited result."
+    },
+    {
+      "q": "How do I choose accessible colors from my brand palette?",
+      "a": "Put your brand colour in one of the two fields and adjust the other until the badges turn green. There is no slider here — you edit the hex digits directly, so try a few steps along the same hue (for example #1f2937 to #374151) and the ratio updates as you type. Staying within one hue family preserves the brand while meeting the threshold."
+    }
+  ],
+  "keywords": [
+    "color contrast checker",
+    "wcag contrast",
+    "accessibility contrast",
+    "contrast ratio"
+  ],
+  "seoTitle": "Color Contrast Checker",
+  "seoDescription": "Check color contrast ratio against WCAG standards. Test foreground and background colors for AA/AAA compliance. Free online accessibility contrast checker.",
+  "seoKeywords": "color contrast checker, wcag contrast, contrast ratio checker, accessibility contrast, color contrast ratio, wcag aa, wcag aaa, web accessibility",
+  "examples": [
+    {
+      "input": "Foreground: #000000, Background: #FFFFFF",
+      "calculation": "L1=1.0, L2=0.0 → (L1+0.05)/(L2+0.05)",
+      "result": "Contrast ratio: 21:1 (AAA pass for all sizes)"
+    },
+    {
+      "input": "Foreground: #767676, Background: #FFFFFF",
+      "calculation": "Relative luminance calc → Ratio formula",
+      "result": "Contrast ratio: 4.54:1 (AA pass, AAA fail normal text)"
+    }
+  ]
+}

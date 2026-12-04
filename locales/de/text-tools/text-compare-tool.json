@@ -1,0 +1,77 @@
+{
+  "title": "Textvergleichswerkzeug",
+  "seoTitle": "Textvergleichswerkzeug",
+  "seoDescription": "Zwei Texte Zeile für Zeile vergleichen: Zeilen nur im zweiten Feld gelten als hinzugefügt, nur im ersten als entfernt.",
+  "seoKeywords": [
+    "text compare tool",
+    "text compare tool online",
+    "text compare tool free",
+    "text compare tool calculator",
+    "text compare tool tool",
+    "free text compare tool",
+    "online text compare tool",
+    "text calculator",
+    "compare calculator",
+    "tool calculator"
+  ],
+  "intro": "Müssen Sie die Unterschiede zwischen zwei Textstücken erkennen? Dieses Vergleichstool stellt zwei Texte nebeneinander und hebt genau hervor, was sich geändert hat - hinzugefügte Wörter, entfernte Wörter und geänderte Phrasen. Es ist, als hätte man einen persönlichen Korrektor, der keine Änderung verpasst. Egal, ob Sie Dokumentversionen vergleichen, Änderungen zwischen Entwürfen überprüfen, Vertragsänderungen überprüfen oder einfach nur neugierig sind, wie sich zwei ähnliche Texte unterscheiden, dieses Tool lässt Unterschiede visuell hervortreten. Kein Blinzeln mehr auf zwei Dokumente, um zu erkennen, was anders ist. Das Tool verarbeitet alles von einzelnen Sätzen bis hin zu vollständigen Absätzen und zeigt Ihnen Ergänzungen in einer Farbe und Löschungen in einer anderen Farbe für sofortige Klarheit.",
+  "whatIs": "Der Textvergleich, auch als Diff-Analyse (Differenz-Analyse) bezeichnet, ist eine Computertechnik, die die genauen Unterschiede zwischen zwei Textzeichenfolgen identifiziert. Der Algorithmus findet die längste gemeinsame Teilsequenz - die längste Zeichenfolge, die in beiden Texten in derselben Reihenfolge vorkommt - und markiert dann alles andere als Hinzufügung oder Löschung. Dies ist der gleiche grundlegende Ansatz, der von Versionskontrollsystemen wie Git verwendet wird, um Codeänderungen anzuzeigen. Das Ergebnis ist eine visuelle Darstellung, bei der unveränderter Text normal angezeigt wird, gelöschter Text rot und hinzugefügter Text grün hervorgehoben wird. Einige Tools unterstützen auch Vergleichsmodi auf Wort- und Zeilenebene. Der Vergleich auf Wortebene zeigt Änderungen an der Granularität der einzelnen Wörter, was für Prosa besser lesbar ist. Beim Vergleich auf Zeilenebene wird jede Zeile als Einheit behandelt, was für Code oder strukturierten Text besser ist. Dieses Tool unterstützt beide Modi, sodass Sie die Granularität auswählen können, die zu Ihrer Vergleichsaufgabe passt.",
+  "howToUse": [
+    "Fügen Sie Ihren Originaltext in das erste Eingabefeld und den geänderten Text in das zweite ein.",
+    "Wählen Sie den Vergleichsmodus: Zeichenebene für präzises Vergleichen oder Wortebene für lesbare Änderungen.",
+    "Klicken Sie auf Vergleichen, um die Seite-an-Seite-Differenzansicht zu generieren.",
+    "Hervorgehobene Unterschiede überprüfen: rot für Löschungen, grün für Ergänzungen, unveränderter Text im normalen Stil.",
+    "Verwenden Sie die zusammenfassenden Statistiken, um die Gesamtzahl der Hinzufügungen, Löschungen und Ähnlichkeitsprozentsätze auf einen Blick anzuzeigen."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen dem Vergleich auf Zeichen- und Wortebene?",
+      "a": "Der Vergleich auf Zeichenebene zeigt Änderungen auf der Ebene der einzelnen Zeichen an - wenn Sie cat in cats ändern, werden nur die hinzugefügten s hervorgehoben. Der Vergleich auf Wortebene behandelt jedes Wort als Einheit - dieselbe Änderung würde das gesamte Wort hervorheben. Die Zeichenebene ist präziser, kann aber bei großen Änderungen schwieriger zu lesen sein. Wortebene ist intuitiver für den Vergleich von Prosa und Dokumenten."
+    },
+    {
+      "q": "Kann ich mehr als zwei Texte gleichzeitig vergleichen?",
+      "a": "Dieses Tool vergleicht zwei Texte gleichzeitig. Wenn Sie mehrere Versionen vergleichen möchten, vergleichen Sie sie paarweise: erste gegen zweite, dann zweite gegen dritte usw. Einige erweiterte Vergleichstools unterstützen einen Drei-Wege-Vergleich (nützlich bei Zusammenführungskonflikten), aber für die meisten Anwendungsfälle ist ein paarweiser Vergleich ausreichend."
+    },
+    {
+      "q": "Funktioniert das Tool mit langen Dokumenten?",
+      "a": "Ja, das Tool verarbeitet Dokumente von angemessener Länge gut. Sehr lange Dokumente (Zehntausende von Wörtern) können einen Moment in Anspruch nehmen, und der visuelle Unterschied ist möglicherweise schwieriger zu navigieren. Erwägen Sie bei extrem langen Dokumenten, sie in Abschnitte zu unterteilen und Abschnitt für Abschnitt zu vergleichen."
+    },
+    {
+      "q": "Kann ich damit Codedateien vergleichen?",
+      "a": "Absolut. Codevergleich ist eine der häufigsten Anwendungen. Verwenden Sie den Zeilenebenenmodus für Code, da er jede Zeile als eine Einheit behandelt, die der Meinung der Entwickler über Codeänderungen entspricht. Das Tool hebt hinzugefügte, entfernte und geänderte Zeilen hervor, sodass Codeänderungen leicht überprüft werden können."
+    },
+    {
+      "q": "Gibt es eine Möglichkeit, die Vergleichsergebnisse zu exportieren oder zu speichern?",
+      "a": "Sie können den verglichenen Text mit Markierungen kopieren oder einen Screenshot zur Dokumentation erstellen. Einige Tools bieten den Export in HTML oder formatierten Text. Wenn Sie Dokumentänderungen im Laufe der Zeit nachverfolgen müssen, sollten Sie Versionskontrollsoftware wie Git verwenden, die einen vollständigen Verlauf der Änderungen verwaltet."
+    }
+  ],
+  "keywords": [
+    "textvergleichswerkzeug",
+    "textvergleichswerkzeug online",
+    "textvergleichstool kostenlos",
+    "textvergleich Werkzeugrechner",
+    "textvergleichswerkzeug Werkzeug",
+    "Freitextvergleichstool",
+    "online-Textvergleichstool",
+    "textrechner",
+    "vergleichsrechner",
+    "werkzeugrechner",
+    "vergleichen Sie zwei Texte online",
+    "werkzeug zum Suchen von Textunterschieden",
+    "online-Vergleichsprüfung",
+    "string-Vergleichs-Tool kostenlos",
+    "dokument unterschied finder"
+  ],
+  "examples": [
+    {
+      "input": "Text A: The quick brown fox, Text B: The fast brown fox",
+      "calculation": "Diff algorithm then mark character-level differences",
+      "result": "The quick brown fox vs The fast brown fox (quick != fast)"
+    },
+    {
+      "input": "Line-by-line: two code snippets",
+      "calculation": "In Zeilen aufteilen, dann jeweils vergleichen und dann Änderungen hervorheben",
+      "result": "Line 3 changed, Lines 5-7 added, total 4 differences"
+    }
+  ]
+}

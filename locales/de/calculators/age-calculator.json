@@ -1,0 +1,98 @@
+{
+  "title": "Altersrechner",
+  "seoTitle": "Altersrechner — Genaues Alter in Jahren, Monaten und Tagen",
+  "quickAnswer": "Geburtsdatum eingeben, auf „Alter berechnen“ klicken und das genaue Alter in Jahren, Monaten, Tagen, Stunden und Minuten erhalten – dazu die gelebten Tage und ein Countdown bis zum nächsten Geburtstag. Kostenlos, ohne Anmeldung, im Browser berechnet.",
+  "seoDescription": "Berechnen Sie Ihr genaues Alter in Jahren, Monaten, Tagen, Stunden und Minuten ab jedem Geburtsdatum – mit gelebten Tagen und Countdown zum Geburtstag.",
+  "seoKeywords": "Altersrechner, genaues Alter ab Geburtsdatum, Alter in Jahren Monaten Tagen, Geburtstags-Countdown, wie alt bin ich",
+  "intro": "Das genaue Alter zu bestimmen ist nicht einfach Subtraktion des Geburtsjahres vom laufenden Jahr: Schaltjahre, unterschiedlich lange Monate und der Tag im Monat verschieben das Ergebnis. Dieser Altersrechner übernimmt die Rechnung. Geburtsdatum eingeben, auf „Alter berechnen“ klicken, und Sie erhalten das Alter in Jahren, Monaten und Tagen neben den Summen aus Tagen, Wochen, Stunden und Minuten sowie der Anzahl der Tage bis zum nächsten Geburtstag. Ändern Sie das Zieldatum, um Ihr Alter an einem vergangenen oder künftigen Tag zu sehen – nützlich für Formulare, die das Alter zu einem Stichtag verlangen, für runde Geburtstage oder für eine Altersgrenze.",
+  "whatIs": "Ein Altersrechner misst die genaue Zeit zwischen einem Geburtsdatum und einem Zieldatum, meist heute. Eine Kopfrechnung liefert nur die Jahre; eine korrekte Berechnung löst auch die Unregelmäßigkeiten des Kalenders: Monate mit 28, 30 oder 31 Tagen und der zusätzliche Tag der Schaltjahre. Das Ergebnis wird in volle Jahre, die verbleibenden Monate und Tage und in Summen zerlegt: gelebte Tage, Wochen, Stunden und Minuten. Derselbe Rechner beantwortet auch die umgekehrte Frage: Zieldatum in die Zukunft setzen, und Sie erfahren, wie alt Sie dann sind und wie lange es bis dahin dauert.",
+  "howToUse": [
+    "Rechner öffnen: Das Feld Geburtsdatum steht bereits auf 1990-01-01, damit sofort ein Ergebnis sichtbar ist",
+    "Auf Geburtsdatum klicken und den Tag im Datumsdialog des Browsers wählen; das Feld zeigt Daten im Format Ihrer Browsersprache, etwa 15.3.1990 oder 03/15/1990",
+    "Zieldatum leer lassen, um mit dem heutigen Tag zu rechnen, oder einen vergangenen oder künftigen Tag wählen, um das Alter an diesem Tag zu erhalten",
+    "Auf die Schaltfläche „Alter berechnen“ klicken",
+    "Ergebnis lesen: oben volle Jahre, Monate und Tage, darunter die Summen aus Tagen, Wochen, Stunden und Minuten",
+    "Die letzte Zeile nennt Datum und verbleibende Tage bis zum nächsten Geburtstag; mit „Kopieren“ landet die ganze Zusammenfassung in einem Dokument oder einer Nachricht"
+  ],
+  "faq": [
+    {
+      "q": "Wie geht der Rechner mit Schaltjahren um?",
+      "a": "Schaltjahre fügen dem Kalender einen Tag hinzu, den 29. Februar. Zwischen 2000 und 2026 gibt es sieben: 2000, 2004, 2008, 2012, 2016, 2020 und 2024. Der Rechner zählt jeden 29. Februar, der zwischen Geburtsdatum und Zieldatum liegt, deshalb bleibt die Tagessumme exakt: Wer am 1. März 2000 geboren ist, hat die sechs Schalttage von 2004 bis 2024 erlebt, nicht sieben."
+    },
+    {
+      "q": "Was gilt für ein Geburtsdatum am 29. Februar?",
+      "a": "Tragen Sie den 29. Februar wie gewohnt ein: Das Alter in Jahren, Monaten und Tagen ist in jedem Fall exakt. Nur der Countdown braucht eine Regel: In Jahren ohne Schalttag wird der Geburtstag am 1. März gezählt, dem Tag, den dieses Datum einnimmt, wenn der Februar 28 Tage hat; im Schaltjahr fällt der Countdown auf den 29. Februar selbst."
+    },
+    {
+      "q": "Kann ich damit das Alter einer anderen Person berechnen?",
+      "a": "Ja. Der Rechner funktioniert mit jedem gültigen Geburtsdatum, nicht nur mit Ihrem eigenen. Eltern verfolgen damit das Alter ihres Kindes in Monaten und Tagen, Personalabteilungen prüfen Altersgrenzen, Familien vergleichen Geburtstage über Generationen. Geben Sie das Datum der anderen Person ein, und Sie erhalten dieselbe Aufschlüsselung."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen dem chronologischen Alter und der Aufschlüsselung?",
+      "a": "Das chronologische Alter sind die vollen gelebten Jahre – die Antwort auf „Ich bin 25“. Die Aufschlüsselung ergänzt die Monate und Tage über diese vollen Jahre hinaus: 25 Jahre, 3 Monate und 12 Tage bedeutet Alter 25 mit einer viel genaueren Position im Lebensjahr. Beide Werte erscheinen gleichzeitig, Sie nehmen also den, den Formular oder Gespräch verlangen."
+    },
+    {
+      "q": "Kann ich mein Alter an einem zukünftigen Datum berechnen?",
+      "a": "Ja: künftiges Datum ins Feld Zieldatum eintragen und auf „Alter berechnen“ klicken. So prüft man, wann man ein rundes Alter wie 50 oder 65 erreicht, ob man am Tag einer Veranstaltung die Altersgrenze erfüllt oder wie alt man am geplanten Renteneintritt sein wird."
+    },
+    {
+      "q": "Kann ich statt der Jahre die Gesamtzahl der Tage sehen?",
+      "a": "Ja. Unter der Aufschlüsselung in Jahre, Monate und Tage stehen die Summen aus Tagen, Wochen, Stunden und Minuten. Sie werden von Mitternacht am Geburtsdatum bis Mitternacht am Zieldatum gezählt, die Tagessumme ist also nie um ein paar Stunden zu kurz, und Schalttage sind bereits enthalten."
+    },
+    {
+      "q": "Werden meine Daten gespeichert oder verfolgt, wenn ich dieses Tool verwende?",
+      "a": "Das eingegebene Datum verlässt den Browser nicht: Die Berechnung läuft in clientseitigem JavaScript, ein Geburtsdatum wird nicht an einen Server gesendet. Die Seite nutzt eine Reichweitenmessung (Google Analytics 4), die festhält, dass eine Seite geöffnet wurde, aber nicht die eingegebenen Daten. Beim Aktualisieren oder Schließen der Seite werden die Felder geleert."
+    }
+  ],
+  "disclaimer": "Dieser Rechner ist für die eingegebenen Daten exakt. Für amtliche Zwecke prüfen Sie das Geburtsdatum anhand von Geburtsurkunde oder Ausweis.",
+  "keywords": [
+    "Altersrechner",
+    "Alter ab Geburtsdatum",
+    "genauer Altersrechner",
+    "Geburtstagsrechner",
+    "Wie alt bin ich",
+    "Alter in Jahren, Monaten, Tagen",
+    "Altersrechner online",
+    "Geburtsdatum-Rechner",
+    "chronologisches Alter",
+    "kostenloser Altersrechner",
+    "mein Alter berechnen",
+    "Geburtstags-Countdown",
+    "Alter in Sekunden",
+    "Alter in Wochen",
+    "Altersfinder",
+    "Alter an einem zukünftigen Datum",
+    "Altersunterschiedsrechner"
+  ],
+  "examples": [
+    {
+      "input": "Geburt: 15.3.1990, Zieldatum: 31.8.2026",
+      "calculation": "2026 − 1990 = 36 Jahre; der Geburtstag am 15. März ist vorbei, also kommen Monate und Tage danach dazu",
+      "result": "36 Jahre, 5 Monate, 16 Tage — 13.318 gelebte Tage"
+    },
+    {
+      "input": "Geburt: 1.12.2000, Zieldatum: 31.8.2026",
+      "calculation": "2026 − 2000 = 26 Jahre; der Geburtstag am 1. Dezember steht noch aus, also ein Jahr abziehen",
+      "result": "25 Jahre, 8 Monate, 30 Tage — 9.404 gelebte Tage"
+    },
+    {
+      "input": "Geburt: 29.2.2000, Zieldatum: 18.11.2026",
+      "calculation": "2026 − 2000 = 26 Jahre; den 29. Februar 2026 gibt es nicht, der nächste Geburtstag wird also am 1. März 2027 gezählt",
+      "result": "26 Jahre, 8 Monate, 17 Tage — nächster Geburtstag am 1.3.2027, in 103 Tagen"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/de/calculators/age-difference-calculator/",
+      "label": "Altersunterschied Rechner"
+    },
+    {
+      "href": "/de/calculators/date-calculator/",
+      "label": "Datumsrechner"
+    },
+    {
+      "href": "/de/calculators/lunar-age-calculator/",
+      "label": "Mondalter Rechner"
+    }
+  ]
+}

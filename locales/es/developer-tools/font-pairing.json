@@ -1,0 +1,63 @@
+{
+  "title": "Combinación de fuentes",
+  "seoTitle": "Combinación de fuentes",
+  "seoDescription": "Combinación de fuentes en línea gratuita.  fuente, combinación, tipografía.",
+  "seoKeywords": "combinación de tipografías",
+  "intro": "Descubre combinaciones de fuentes perfectas para tus proyectos de diseño con nuestra herramienta gratuita de emparejamiento de fuentes en línea. Explora colecciones seleccionadas de pares tipográficos que funcionan maravillosamente juntos, incluyendo combinaciones de Google Fonts para encabezados, texto del cuerpo, acentos y más. Ya sea que estés diseñando un sitio web, creando materiales de marca o trabajando en una presentación, elegir las combinaciones de fuentes adecuadas es crucial para la jerarquía visual y la legibilidad. Esta herramienta muestra combinaciones probadas utilizadas por diseñadores profesionales, con vistas previas en vivo que muestran exactamente cómo se ve cada par junto. Filtra por categorías de estilo como serif y sans-serif, moderno y clásico, o divertido y profesional para encontrar la combinación perfecta para tu proyecto.",
+  "whatIs": "La herramienta de emparejamiento de fuentes es una muestra seleccionada de combinaciones tipográficas que demuestran una armonía tipográfica efectiva para proyectos de diseño web e impresión. Cada emparejamiento muestra una fuente de título, una fuente de cuerpo y una fuente de acento opcional, presentadas junto con texto de muestra en una vista previa de diseño realista. La herramienta categoriza los emparejamientos por estilo de diseño: Serif con Sans-serif (contraste tradicional), Sans-serif con Sans-serif (minimalismo moderno), Serif con Serif (consistencia elegante), Display con Clean (titulares en negrita con cuerpo legible) y Script con Sans-serif (encabezados decorativos con texto neutral). Todas las fuentes destacadas provienen de Google Fonts, lo que garantiza que sean gratuitas para uso comercial y fáciles de implementar. Cada emparejamiento incluye instrucciones de implementación con el código de inserción exacto de Google Fonts y las declaraciones CSS de font-family.",
+  "howToUse": [
+    "Abra la herramienta de emparejamiento de fuentes en su navegador — no se requiere instalación ni registro.",
+    "Explora la galería de combinaciones de fuentes seleccionadas mostradas con vistas previas de texto en vivo.",
+    "Filtra las combinaciones por categoría de estilo para que coincidan con la estética de tu proyecto.",
+    "Haga clic en cualquier combinación para ver información detallada, incluidos nombres de fuentes, pesos y uso recomendado.",
+    "Copia el código de inserción de Google Fonts y las declaraciones CSS de font-family proporcionadas para cada combinación.",
+    "Pega el código en la sección head de tu HTML y aplica el CSS font-family a los elementos adecuados."
+  ],
+  "faq": [
+    {
+      "q": "¿La herramienta de combinación de fuentes es gratuita?",
+      "a": "Sí, esta herramienta y todas las fuentes destacadas son completamente gratuitas. Todas las fuentes provienen de Google Fonts, que son de código abierto y gratuitas tanto para uso personal como comercial. No hay costos ocultos, niveles premium ni requisitos de cuenta para acceder a cualquier combinación o par de fuentes que se muestre en esta herramienta."
+    },
+    {
+      "q": "¿Puedo usar estas fuentes en proyectos comerciales?",
+      "a": "Sí, todas las fuentes presentadas en esta herramienta son de Google Fonts y están licenciadas bajo la SIL Open Font License, que permite su uso gratuito en proyectos personales, comerciales y empresariales. Puede usar estas fuentes en logotipos, sitios web, materiales de marketing, productos impresos y cualquier otro proyecto sin costos de licencia."
+    },
+    {
+      "q": "¿Cómo implemento una combinación de fuentes elegida?",
+      "a": "Cada combinación incluye una etiqueta de enlace de Google Fonts para agregar en la sección head de tu HTML, además de las declaraciones CSS de font-family para aplicar las fuentes a los encabezados, el texto del cuerpo y otros elementos. Simplemente copia los fragmentos de código proporcionados — no se necesitan archivos de fuente adicionales ni descargas, ya que las fuentes se cargan automáticamente desde el CDN de Google."
+    },
+    {
+      "q": "¿Cómo se eligieron estas combinaciones?",
+      "a": "Las combinaciones están seleccionadas por diseñadores de tipografía experimentados basándose en principios de diseño establecidos: contraste y complementariedad entre fuentes, alturas de x similares para armonía visual, distribución equilibrada de pesos para una jerarquía clara, y uso comprobado en proyectos de diseño profesional. Cada combinación ha sido probada para legibilidad en varios tamaños."
+    },
+    {
+      "q": "¿Puedo solicitar combinaciones de fuentes específicas?",
+      "a": "Si bien esta herramienta actualmente muestra una colección seleccionada, la actualizamos regularmente con nuevas combinaciones basadas en las tendencias de diseño actuales y las solicitudes de los usuarios. Agradecemos sugerencias de fuentes o estilos que le gustaría ver destacados. La galería cubre las combinaciones de Google Fonts más populares y versátiles."
+    },
+    {
+      "q": "¿Las fuentes se cargan rápidamente desde Google Fonts?",
+      "a": "Sí, las fuentes de Google se sirven desde la CDN global de Google con entrega optimizada. Los archivos de fuentes están comprimidos, almacenados en caché por los navegadores y se cargan de forma asíncrona para evitar bloquear el renderizado. El uso de las opciones preconnect y display=swap proporcionadas en el código de inserción garantiza una carga rápida y una representación de texto fluida."
+    }
+  ],
+  "keywords": [
+    "fuente",
+    "combinación",
+    "tipografía",
+    "combinación de fuentes",
+    "gratis en línea",
+    "herramienta de navegador",
+    "sin registro"
+  ],
+  "examples": [
+    {
+      "input": "Encabezado: Playfair Display (serif) + Cuerpo: Source Sans 3 (sans-serif)",
+      "calculation": "Igualar relación de contraste → Comprobar compatibilidad de altura x → Verificar rango de peso",
+      "result": "Combinación de alto contraste: encabezado serif elegante + cuerpo sans-serif limpio"
+    },
+    {
+      "input": "Encabezado: Montserrat Bold + Cuerpo: Merriweather Regular",
+      "calculation": "Sans-serif geométrica + Serif humanista → Altura x similar → Legibilidad optimizada",
+      "result": "Combinación profesional adecuada para blogs y revistas"
+    }
+  ]
+}

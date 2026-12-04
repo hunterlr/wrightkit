@@ -1,0 +1,79 @@
+{
+  "title": "Calculadora de Desglose Salarial",
+  "seoTitle": "Calculadora de Desglose Salarial — reparte un salario mensual por porcentajes",
+  "seoDescription": "Introduce un salario mensual bruto y cuatro porcentajes (base, puesto, rendimiento, complementos) y obtén el importe de cada parte y su total.",
+  "seoKeywords": "calculadora de desglose salarial, estructura salarial, salario base porcentaje, complemento de puesto, salario variable, reparto de salario, componentes del salario",
+  "intro": "Introduce un salario mensual y cuatro porcentajes y esta calculadora mostrará cuánto dinero hay detrás de cada parte de la estructura: salario base, complemento de puesto, retribución variable y complementos. Cada parte es simplemente salario × su porcentaje, y la fila inferior vuelve a sumar las cuatro para que veas si los porcentajes cubren realmente el importe completo. Es una calculadora de reparto, no una nómina: no aplica retenciones, no usa tramos de impuestos y no supone ninguna normativa nacional. Si tu nómina se construye a partir de una proporción fija entre salario base y el resto, esta es la forma más rápida de comprobar la aritmética.",
+  "whatIs": "Una calculadora de desglose salarial divide una cifra de salario en partes con nombre. Los cuatro campos son los que más aparecen en estructuras retributivas basadas en proporciones: salario base (la parte fija), complemento de puesto (un suplemento ligado al nivel o al cargo), retribución variable (la parte que se mueve con los objetivos) y complementos (cantidades fijas como vivienda, transporte o comida). Cada parte se calcula de forma independiente como salario × porcentaje / 100, y la fila de total vuelve a sumar los cuatro resultados. Esa última fila es lo útil: los porcentajes los introduces tú, así que a menudo no suman 100 —una mezcla retributiva referida solo a la parte variable, un complemento que algunos meses no se paga o simplemente un error al teclear—. La herramienta nunca reajusta tus cifras para que cuadren: si las partes suman el 95 % del salario, el total mostrará el 95 % y la línea sobre el botón te lo dirá antes de calcular. Lo que no hace es igual de importante: no aplica IRPF ni cotizaciones, no conoce ninguna regla de nómina nacional, no convierte divisas y no sabe qué significa «complemento de puesto» en tu empresa. Las etiquetas son convenciones genéricas; si tu contrato las define de otra forma, introduce los porcentajes que te dieron y lee los importes, no las palabras.",
+  "howToUse": [
+    "Introduce tu salario mensual bruto en la moneda que aparece junto al campo",
+    "Rellena el porcentaje de cada parte: el 60 / 15 / 15 / 10 por defecto es solo un ejemplo, cámbialo por tu estructura",
+    "Mira la línea bajo los campos: si los cuatro porcentajes no suman 100 %, te indica su total antes de calcular",
+    "Pulsa Calcular desglose: cada parte se muestra con su importe y el porcentaje que escribiste",
+    "Revisa la fila de total y usa Copiar si necesitas el desglose completo en un mensaje o una hoja de cálculo"
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué mis cuatro partes no suman mi salario?",
+      "a": "Porque los cuatro porcentajes no suman 100. Cada parte se calcula como salario × su propio porcentaje y la herramienta nunca reescala tus datos para forzar la coincidencia, así que una mezcla 60 / 15 / 15 / 5 deja un 5 % del salario sin asignar. Normalmente eso es justo lo que quieres ver: es la misma señal que da una nómina cuando falta un concepto."
+    },
+    {
+      "q": "¿Qué significan base, puesto, rendimiento y complementos aquí?",
+      "a": "Son etiquetas genéricas para las cuatro partes que suele tener una estructura retributiva por porcentajes: una base fija, un suplemento por nivel o cargo, una parte variable ligada a objetivos y complementos fijos. Las definiciones cambian según la empresa y el país, así que trátalas como huecos. La aritmética es la misma: cada parte es tu salario multiplicado por el porcentaje que introduzcas."
+    },
+    {
+      "q": "¿Descuenta impuestos, pensión o seguridad social?",
+      "a": "No. La entrada es explícitamente bruta y no se aplica ninguna deducción: ni IRPF, ni cotización a la seguridad social, ni pensión, ni seguro de desempleo. Si necesitas el neto, reparte aquí el salario y aplica después las deducciones con una calculadora de nómina o de impuestos."
+    },
+    {
+      "q": "¿Puedo usarla con un paquete anual en lugar de un salario mensual?",
+      "a": "Sí. El campo dice mensual, pero el cálculo es puramente proporcional, así que si introduces una cifra anual obtendrás el importe anual de cada parte. Solo ten en cuenta que el resultado lleva el símbolo de la moneda sin indicar la unidad: anota con qué base calculaste antes de compartirlo."
+    },
+    {
+      "q": "¿Qué estructuras retributivas se parecen a esto?",
+      "a": "En Japón, Corea, Taiwán y partes del sudeste asiático es habitual cotizar un salario base más complementos de puesto y rendimiento, y muchas empresas manufactureras publican una mezcla fija por nivel. La calculadora no supone ninguna de esas normas: solo aplica los porcentajes que escribes, por lo que sirve para cualquier empleador que exprese la retribución en proporciones."
+    }
+  ],
+  "disclaimer": "Esta calculadora solo multiplica el salario que introduces por los porcentajes que introduces. No aplica tipos de impuestos, seguridad social, pensiones ni normativa de nómina de ningún país, y los nombres de los componentes son genéricos: consulta tu contrato o tu nómina para conocer las definiciones que usa tu empleador.",
+  "keywords": [
+    "calculadora de desglose salarial",
+    "estructura salarial",
+    "salario base porcentaje",
+    "complemento de puesto",
+    "salario variable",
+    "reparto de salario",
+    "componentes del salario",
+    "desglose de nómina",
+    "calculadora de complementos",
+    "mezcla retributiva",
+    "salario bruto desglosado",
+    "proporción salarial"
+  ],
+  "quickAnswer": "Introduce un salario mensual bruto y el porcentaje de cada parte —base, puesto, rendimiento, complementos— y la calculadora muestra el importe de cada una y su total. Solo multiplica y suma: sin impuestos ni deducciones, y si los cuatro porcentajes no suman 100 % te lo dice antes de calcular.",
+  "examples": [
+    {
+      "input": "Salario 20.000 | Base 60 % | Puesto 15 % | Rendimiento 15 % | Complementos 10 %",
+      "calculation": "20.000×0,60=12.000; ×0,15=3.000; ×0,15=3.000; ×0,10=2.000; total 20.000",
+      "result": "Base 12.000 + Puesto 3.000 + Rendimiento 3.000 + Complementos 2.000 = 20.000 (100 %)"
+    },
+    {
+      "input": "Salario 20.000 | Base 60 % | Puesto 15 % | Rendimiento 15 % | Complementos 5 %",
+      "calculation": "Los porcentajes suman 95 % → 12.000 + 3.000 + 3.000 + 1.000 = 19.000",
+      "result": "Total 19.000: 1.000 del salario no está asignado a ninguna parte"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/es/finance/salary-calculator/",
+      "label": "Calculadora de salario"
+    },
+    {
+      "href": "/es/finance/income-tax-calculator/",
+      "label": "Calculadora de impuesto sobre la renta"
+    },
+    {
+      "href": "/es/finance/emi-calculator/",
+      "label": "Calculadora de EMI"
+    }
+  ]
+}

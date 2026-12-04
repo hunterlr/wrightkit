@@ -1,0 +1,79 @@
+{
+  "title": "Countdown Timer",
+  "seoTitle": "Countdown Timer & Online Timer — Free and Private",
+  "seoDescription": "Run a timer from 1 to 999 minutes or count down to a date: both show the remaining time to the second, with pause and resume. Free, nothing uploaded.",
+  "seoKeywords": "countdown timer, online timer, 5 minute timer, 25 minute timer, countdown clock, timer online free, countdown to date, egg timer online",
+  "quickAnswer": "Two modes: set minutes and seconds for a plain timer (1, 3, 5, 10, 25 and 60 are one click away), or pick a date and time to count down to an event. Both show a live clock, pause and resume, and stop at zero without a sound.",
+  "intro": "This page does the two things people mean by \"online timer\": a countdown to a moment — midnight, a launch, a deadline — and a plain timer for a duration, like 25 minutes of work or 10 minutes of pasta. Choose a mode, set the value, press Start. The remaining time is recomputed several times a second, so the display stays correct even when the browser slows a background tab. No account, no install, and nothing is stored between visits.",
+  "whatIs": "A countdown to a date answers \"how long until X\": it subtracts the current time from a target and breaks the result into days, hours, minutes and seconds. A timer answers \"how long from now\": it subtracts elapsed time from a duration you set. Both live on this page because they share one clock — the header always shows the current time to the second, so you can check the wall clock while a countdown runs. Neither mode plays a sound at zero; the display stops and says the time is up. That is deliberate: an alarm fired from a background tab surprises people more than it helps, and browsers block audio that no click requested. If you want work-and-break cycles with a beep, use the Pomodoro timer instead.",
+  "howToUse": [
+    "Pick a mode: Timer for a duration, To a date for a moment in the future.",
+    "In Timer, click a preset — 1, 3, 5, 10, 25 or 60 minutes — or type your own minutes and seconds. The limit is 999 minutes.",
+    "In To a date, choose the day and the time. Seconds cannot be set, so the countdown starts from the top of the chosen minute.",
+    "Press Start. Pause freezes the remaining time, Start again resumes from exactly there, Reset clears the panel.",
+    "Leaving the tab is fine: every tick is recomputed from the deadline, so the figure is right when you come back."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between the timer and the countdown to a date?",
+      "a": "The timer counts a duration you choose, so 25 minutes always means 25 minutes from the moment you press Start. The date mode counts to a fixed point in the calendar, so the number depends on when you open the page. Both display the same days, hours, minutes and seconds, and both are driven by the same live clock."
+    },
+    {
+      "q": "Does it beep or ring when it reaches zero?",
+      "a": "No. The display stops at zero and says the time is up; no audio is played, and there is nothing to dismiss. Browsers block sound that no click asked for, so a reliable alarm needs a tone tied to a button press — the separate Pomodoro timer on this site does exactly that, with a beep at the end of each work interval."
+    },
+    {
+      "q": "Can I pause and continue later?",
+      "a": "Yes, within the same page visit: Pause stops the count and Start resumes from the remaining time, not from the beginning. Nothing is stored, though, so reloading the page or closing the tab loses the count."
+    },
+    {
+      "q": "Does it keep counting in a background tab?",
+      "a": "The figure is always recalculated from the deadline, not by subtracting one second at a time, so it is correct when you return. Browsers may slow down timers in background tabs or after the device sleeps — the display catches up rather than drifting."
+    },
+    {
+      "q": "Can I share the countdown with a link?",
+      "a": "No. The target date is not stored anywhere, so there is no URL to send. Send the date and time instead; the other person enters it in the same page."
+    },
+    {
+      "q": "How far ahead can I count, and how long can the timer run?",
+      "a": "The timer accepts up to 999 minutes, which is a little over 16 hours. The date mode has no upper limit: tomorrow at 9am and 31 December 2035 both work the same way."
+    }
+  ],
+  "disclaimer": "The countdown timer is for general timing purposes. Do not rely on it for critical time-sensitive tasks.",
+  "keywords": [
+    "countdown timer",
+    "online timer",
+    "5 minute timer",
+    "25 minute timer",
+    "countdown clock",
+    "timer online free",
+    "countdown to date",
+    "egg timer online"
+  ],
+  "examples": [
+    {
+      "input": "Timer mode: click the 25 preset, press Start",
+      "calculation": "The display starts at 25:00 and subtracts real elapsed time several times a second",
+      "result": "25:00 → 24:59 → … → 00:00, then \"Time is up!\""
+    },
+    {
+      "input": "To a date: 31 December 2026, 23:59",
+      "calculation": "Remaining = target − now, split into days, hours, minutes and seconds",
+      "result": "e.g. 44 days 6 hours 12 minutes 09 seconds, updated every second"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/other/stopwatch/",
+      "label": "Online Stopwatch"
+    },
+    {
+      "href": "/other/pomodoro-timer/",
+      "label": "Pomodoro Timer"
+    },
+    {
+      "href": "/calculators/date-calculator/",
+      "label": "Date Calculator"
+    }
+  ]
+}

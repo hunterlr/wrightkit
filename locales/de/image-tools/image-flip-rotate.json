@@ -1,0 +1,87 @@
+{
+  "title": "Bild Drehen und Spiegeln - Seitliche Fotos richtig drehen",
+  "seoTitle": "Bild Drehen und Spiegeln",
+  "seoDescription": "Drehen oder spiegeln Sie jedes Bild im Browser. Korrigieren Sie schief gescannte Fotos, spiegeln Sie ein Selfie und laden Sie das Ergebnis herunter.",
+  "seoKeywords": "bild drehen online,bild spiegeln kostenlos,foto drehen,seitenfoto richtig drehen,bild horizontal spiegeln,bild drehen ohne qualitätsverlust,foto spiegeln tool,bild 90 grad drehen,selfie spiegeln,scan ausrichtung korrigieren,bild vertikal spiegeln,online bildbearbeitung kostenlos,orientierung foto korrigieren,foto rotieren,bild drehen und spiegeln,kein upload bild bearbeiten,bild flippen",
+  "intro": "Die Fotos von Handykamera, Flachbettscanner und Dokumentenkamera kommen häufig bereits verdreht aus der Datei, und der Aufwand, das zu richten, hängt allein davon ab, welches Programm bei Ihnen installiert ist. Ein Hochformatfoto, das Sie mit dem Handy quer aufgenommen haben, liegt gespeichert auf der Seite. Ein Blatt, das verkehrt herum in den Scanner eingezogen wurde, kommt mit Text entlang der langen Kante heraus. Ein Selfie, das eine App mit gespiegelter Vorschau gespeichert hat, bleibt überall auf der Welt verkehrt herum. Das von Hand zu korrigieren heißt für jedes Bild, einen vollständigen Bildeditor zu öffnen, den Drehbefehl zu suchen, einen Export zu speichern und ein Format zu wählen, und deshalb macht das bei vierzig Bildern niemand. Dieses Werkzeug erledigt die Korrektur in zwei Klicks: Laden Sie das Bild und drücken Sie so oft wie nötig auf 90° drehen, 180° drehen, 270° drehen, Horizontal spiegeln oder Vertikal spiegeln. Die Operationen werden in der Reihenfolge angewendet, in der Sie sie anklicken, und nicht zu einem einzigen Winkel zusammengefasst, und das ist wichtig: 90° drehen und danach horizontal spiegeln ergibt ein anderes Bild als horizontal spiegeln und danach 90° drehen. Die Vorschau auf der Zeichenfläche wird nach jedem Klick neu gezeichnet, die Anzeige darunter nennt die aktuelle Breite mal Höhe in Pixeln zusammen mit der Kette der Operationen, und „Letzten Schritt rückgängig machen\" löst bei jedem Klick genau ein Glied dieser Kette, ein versehentliches Doppelklicken kostet Sie also einen Klick und nicht die ganze Bearbeitung. Dekodieren, Neuzeichnen und erneutes Kodieren geschehen vollständig im Browser-Tab: Die Datei wird von Ihrer Festplatte gelesen, im Speicher verändert und kommt direkt als Download zurück, ohne dass sie irgendwann einen Server passiert.",
+  "whatIs": "Ein Rasterbild hat kein Oben. Was eine JPEG-, PNG- oder WebP-Datei tatsächlich enthält, ist ein rechteckiges Raster von Farbwerten mit einer Breite und einer Höhe, dazu das, was der Encoder nebenbei vermerkt hat. Nichts in diesem Raster sagt, welche Kante Norden ist, und zwei Dateien mit identischen Pixelwerten sehen identisch aus, wie Sie den Bildschirm auch halten. Orientierung muss daher als separate Anweisung ausgedrückt werden, und dafür gibt es zwei grundsätzlich verschiedene Orte. Der erste liegt beim Rendern: Dem Betrachter wird gesagt, beim Zeichnen eine Transformationsmatrix anzuwenden; die gespeicherten Pixel bleiben genau so, wie die Kamera sie geschrieben hat, und die Drehung wird bei jedem Öffnen neu berechnet. Der zweite liegt in den Pixeldaten selbst: Das Raster wird transponiert, Zeilen und Spalten werden vertauscht, und das Ergebnis ist eine völlig andere Menge von Zahlen, die keiner Anweisung mehr bedarf, um korrekt dargestellt zu werden. Genau diese eingebackene Fassung erzeugt jeder Bildeditor, wenn Sie eine Drehung bestätigen, und deshalb kann eine Anwendung, die nichts über Metadaten weiß, das Bild trotzdem richtig anzeigen. Damit erklärt sich auch, warum eine Drehung um ein ungerades Vielfaches von neunzig Grad Breite und Höhe vertauscht. Eine Vierteldrehung bildet die waagerechte Achse auf die senkrechte ab und die senkrechte auf die Gegenrichtung der waagerechten, sodass die vier Ecken auf Positionen wandern, die in das ursprüngliche Rechteck nicht mehr passen. Ein 4000 mal 3000 großes Foto wird nach einer einzigen Rechtwinkeldrehung zu 3000 mal 4000, während 180 Grad die Form unangetastet lässt, weil diese Drehung um den Mittelpunkt symmetrisch ist. Zwei Vierteldrehungen vertauschen die Achsen zweimal und landen wieder bei ursprünglicher Breite und Höhe. Digitale Kameras machen die Sache noch komplizierter, denn der Sensor ist fast immer quer eingebaut, gleichgültig wie Sie das Gehäuse halten. Fotografieren Sie im Hochformat, liest der Sensor die Szene seitlich zur Realität ein, und statt für jedes Bild einen Puffer und eine Drehung zu bezahlen, speichert die Kamera das Raster bereits gedreht und schreibt ein einzelnes Schlagwort in den EXIF-Metadatenblock, das dem Leser sagt, in welche Richtung zu drehen ist. Das EXIF-Orientierungs-Tag kennt acht zulässige Werte: Eins und Acht lassen die Speicherreihenfolge stehen, Drei und Sechs sind Halbdrehungen, und die ungeraden Werte bedeuten eine Vierteldrehung zusammen mit einer Spiegelung. Aktuelle Handys und die meiste Software befolgen dieses Tag, und genau deshalb sieht dasselbe Foto auf Ihrem Gerät aufrecht aus, in einem Upload-Formular oder im Treiber eines Druckers aber auf der Seite. Wer die Pixel direkt bearbeitet, zerstört die Bedeutung des Tags: Sobald Sie das Raster selbst gedreht haben, steht die alte Anweisung weiterhin dort und befiehlt jedem regelkonformen Leser, Ihr Ergebnis noch einmal zu drehen, und ein ordentlicher Betrachter macht Ihre Arbeit folgsam rückgängig. Browser und dieses Werkzeug umgehen das Problem, indem sie im Ergebnis gar kein EXIF einbetten, was für ein korrigiertes Bild meist genau das Richtige ist, aber wissen sollten Sie es, wenn Sie darauf angewiesen sind, dass Kamerakoordinaten, GPS-Tags oder der Aufnahmezeitpunkt die Bearbeitung überstehen. Das erneute Kodieren ist die andere Hälfte des Vorgangs. PNG speichert jeden Pixelwert exakt so, wie er ankommt, ein Drehen oder Spiegeln ist dort also verlustfrei: Die Datei wird größer, lädt langsamer und ist bildlich identisch mit einer gedrehten Ansicht des Originals. WebP lässt sich in beide Richtungen einstellen, mit einem verlustfreien Modus, der sich wie PNG verhält, und einem verlustbehafteten Modus, der Treue gegen Dateigröße eintauscht. JPEG besitzt überhaupt keinen verlustfreien Modus; seine Transformations- und Quantisierungskette wirft Informationen weg, die das Auge kaum bemerkt, weshalb ein JPEG, das gedreht und erneut gespeichert wurde, sehr leicht weicher und in der Farbe minimal anders ist als beim ersten Speichern. Jeder Dekodier- und Kodierzyklus kostet ein wenig, deshalb ist es meist besser, das Format beizubehalten, statt in ein anderes zu konvertieren. Farbverwaltung macht diesen Verlust sichtbar. Kameras zeichnen Farbe in einem Raum auf, üblicherweise sRGB, und JPEG-Dateien können zusätzlich ein ICC-Profil tragen, das einen anderen Raum wie Adobe RGB oder Display P3 beschreibt. Wird eine solche Datei dekodiert und auf eine Zeichenfläche gezeichnet, ohne dass ihr Profil berücksichtigt wird, nimmt der Browser sRGB an und schreibt beim erneuten Kodieren das hinaus, was er für die Werte hält. Waren die Ausgangswerte nicht sRGB, wird die Umrechnung einmal angewandt und die Farben driften: Hauttöne werden etwas wärmer, gesättigte Blau- und Grüntöne verschieben sich. Ein PNG zu drehen ist völlig unbedenklich, weil die Zahlen wortgetreu kopiert werden; ein JPEG zu drehen kann die Farbe beim Hin- und Zurücklauf leicht verschieben, und ein JPEG mit breitem Gamut ohne Beachtung seiner Profildaten zu drehen verschiebt sie merklich stärker, als Sie erwarten würden.",
+  "howToUse": [
+    "Öffnen Sie das Werkzeug „Bild drehen und spiegeln“ in Ihrem Browser. Dekodieren und Neuzeichnen erfolgen lokal, es wird nichts hochgeladen und Ihre Datei verlässt das Gerät nicht.",
+    "Klicken Sie auf die Dateiauswahl „Bild auswählen“ und wählen Sie das Foto, das korrigiert werden soll. Jedes Format, das der Browser dekodieren kann, ist möglich, auch PNG, JPEG, WebP und GIF.",
+    "Schlägt das Dekodieren fehl, erscheint unter der Dateiauswahl eine Meldung statt der Vorschau; die Datei ist dann kein Bild, das dieser Browser lesen kann.",
+    "Drücken Sie 90° drehen, 180° drehen oder 270° drehen zum Drehen und Horizontal spiegeln oder Vertikal spiegeln zum Spiegeln. Jeder Klick hängt eine Operation an das Ende der Kette an, statt die bisherigen zu ersetzen.",
+    "Beobachten Sie die Vorschau auf der Zeichenfläche: Sie wird nach jedem Klick neu gezeichnet, und die Zeile darunter aktualisiert sich auf die aktuelle Breite mal Höhe in Pixeln, gefolgt von den Operationen in der Reihenfolge ihrer Anwendung.",
+    "Achten Sie darauf, wann die Zahlen wechseln. Eine einzelne Drehung um 90 oder 270 Grad macht aus einem 4000 mal 3000 großen Querformat ein 3000 mal 4000 großes Hochformat; das ist korrektes Verhalten und kein Fehler.",
+    "Ist ein Klick danebengegangen, drücken Sie „Letzten Schritt rückgängig machen“, um nur den jüngsten Schritt zu entfernen, oder „Zurücksetzen“, um die gesamte Kette zu löschen und zum unveränderten Original zurückzukehren.",
+    "Drücken Sie auf „Herunterladen“, um das Ergebnis zu speichern. Der Dateiname vermerkt die angewendeten Operationen, und das Originalformat bleibt erhalten, ein korrigiertes JPEG wird also wieder als JPEG gespeichert.",
+    "Öffnen Sie die gespeicherte Datei einmal in einem Betrachter oder in der Druckvorschau, um zu prüfen, ob die Orientierung sitzt, besonders wenn das Ziel ein System ist, das EXIF ignoriert."
+  ],
+  "faq": [
+    {
+      "q": "Verringert das Drehen oder Spiegeln eines Bildes die Qualität?",
+      "a": "Das hängt vollständig vom Format ab, denn eine Drehung verschiebt nur Pixel und tastet sie nicht neu ab: Der Vorgang selbst erzeugt und verliert keine Details. Das Speichern als PNG ist verlustfrei, das Raster wird Wert für Wert kopiert und das Ergebnis ist identisch mit einer gedrehten Ansicht des Originals. WebP kann in beide Richtungen arbeiten, weil es einen verlustfreien und einen verlustbehafteten Modus kennt, und Browser wählen beim Kodieren von Canvas-Ausgaben meist den verlustbehafteten. JPEG ist immer verlustbehaftet, weil seine Kette quantisiert und Informationen wegwirft, die das Auge kaum bemerkt; ein dekodiertes und neu geschriebenes JPEG ist deshalb sehr leicht weicher als das Ausgangsbild. Die Abhilfe ist einfach: Behalten Sie das vorhandene Format bei, und bevorzugen Sie PNG, wenn die Datei noch viele weitere Bearbeitungen erleiden soll."
+    },
+    {
+      "q": "Warum werden bei 90 Grad Drehung Breite und Höhe vertauscht?",
+      "a": "Weil eine Vierteldrehung die Form anders als eine 180-Grad-Drehung nicht erhält. Bei 90 Grad wird die waagerechte Achse auf die senkrechte abgebildet und die senkrechte auf die Gegenrichtung der waagerechten, sodass die obere linke Ecke an das andere Ende einer Seitenkante wandert. Das Bild passt nicht mehr in das ursprüngliche Rechteck, sein Seitenverhältnis gegenüber dem Bildschirm wechselt die Seite, und die Maße tauschen sich: aus 4000 mal 3000 wird 3000 mal 4000. Eine Drehung um 180 Grad ist dagegen um den Mittelpunkt symmetrisch und führt jede Ecke auf die gegenüberliegende Ecke desselben Rechtecks, weshalb die Zahlen stehen bleiben. Zwei Vierteldrehungen vertauschen die Achsen zweimal und stellen die ursprüngliche Breite und Höhe wieder her."
+    },
+    {
+      "q": "Was geschieht mit meinen EXIF-Daten, meinem GPS-Ort und dem Aufnahmedatum?",
+      "a": "Sie überleben in der von diesem Werkzeug erzeugten Datei nicht als Metadaten. Kameras zeichnen die Szene in der Ausrichtung des eingebauten Sensors auf und speichern den Betrachtungswinkel getrennt in einem EXIF-Tag, weshalb ein Foto in einem Programm aufrecht und in einem anderen auf der Seite erscheinen kann. Werden die Pixel direkt bearbeitet, wird diese gespeicherte Anweisung nicht gelöscht, sondern falsch, und ein Betrachter, der ihr vertraut, dreht Ihr korrigiertes Bild wieder zurück und liefert genau die auf der Seite liegende Fassung, die Sie loswerden wollten. Die neue Orientierung ins Raster zu backen und den EXIF-Block zu verwerfen, beseitigt den Widerspruch vollständig und ist für jedes Bild, das Sie verschicken wollen, der sicherere Weg. Der Preis dafür: Kamerakoordinaten, GPS-Tags, Aufnahmezeitpunkt, Kameramodell und jedes Urheberrechtsfeld gehen mit verloren, also bewahren Sie das Original auf, wenn Sie diese Angaben brauchen."
+    },
+    {
+      "q": "Ändert die Reihenfolge der geklickten Schaltflächen das Ergebnis?",
+      "a": "Ja, und das ist Absicht und keine Einschränkung. Die Schaltflächen hängen Operationen an eine Kette an, statt sie zu einem Winkel zu verschmelzen, weil Drehung und Spiegelung nicht miteinander vertauschen. 90° drehen und danach horizontal spiegeln ergibt ein anderes Bild als horizontal spiegeln und danach 90° drehen, und ein Werkzeug, das beides stillschweigend vereinigte, würde Ihnen gelegentlich die falsche Fassung liefern. Dass die Reihenfolge in der Operationszeile unter der Vorschau sichtbar bleibt, bedeutet, dass Sie stets genau erkennen, was das Bild auf dem Bildschirm erzeugt hat. „Letzten Schritt rückgängig machen\" entfernt ein Glied vom Ende der Kette, sodass Sie einen Fehlklick verlassen können, ohne die vorherigen Schritte zu verlieren, und „Zurücksetzen“ löscht die ganze Kette und kehrt zum dekodierten Original zurück."
+    },
+    {
+      "q": "Kann ich das für transparente PNGs, Screenshots und gescannte Texte verwenden?",
+      "a": "In allen drei Fällen. Die Transparenz bleibt erhalten, weil das Werkzeug über eine Zeichenfläche mit Alphakanal neu zeichnet: Ein Logo auf transparentem Grund bleibt also transparent, statt einen weißen Kasten zu bekommen, und ein Screenshot behält seine scharfen Kanten, weil nirgends skaliert wird. Gescannte Dokumente und Kassenbons sind der häufigste Anwendungsfall, und den Text in die richtige Richtung zu bringen ist genau der Zweck dieser Schaltflächen. Für einen Scan ist PNG vorzuziehen, wenn Sie die Wahl haben, denn Textkanten in einem verlustbehafteten Format können Ringing-Artefakte entwickeln, die bei jedem weiteren Speichern mitgenommen werden. Ein tatsächlich um wenige Grad schiefer Scan braucht weiterhin eine zusätzliche Korrektur, denn diese Schaltflächen drehen nur in Schritten von neunzig Grad."
+    },
+    {
+      "q": "Wird mein Bild beim Drehen auf einen Server hochgeladen?",
+      "a": "Nein. Die Datei wird über die Datei-API des Browsers selbst gelesen, in eine Zeichenfläche im Speicher dekodiert, verändert und neu kodiert, bevor sie den Download erreicht, und diese Bytes gelangen nie zu einer entfernten Maschine. Das wiegt schwerer, als es klingt, für die Bilder, die Menschen tatsächlich mitbringen: Scans von Reisepässen und Führerscheinen, medizinische Aufnahmen, Fotos von Kindern, Screenshots interner Dashboards, unveröffentlichte Produktbilder und alles, was unter einer Geheimhaltungsvereinbarung steht. Ein Upload-basierter Dienst würde all das dem Betreiber preisgeben, unabhängig davon, was seine Datenschutzseite über die spätere Löschung behauptet. Da das Werkzeug außerdem das EXIF entfernt, wirkt eine Drehung nebenbei als kleine Datenschutzbereinigung: GPS-Koordinaten und Kamerakennungen wandern mit der korrigierten Fassung nicht mit."
+    }
+  ],
+  "keywords": [
+    "bild drehen",
+    "bild spiegeln",
+    "foto drehen",
+    "seitenfoto richtig drehen",
+    "bild horizontal spiegeln",
+    "bild vertikal spiegeln",
+    "selfie spiegeln",
+    "jpeg drehen",
+    "bild 90 grad drehen",
+    "scan ausrichtung",
+    "foto rotieren",
+    "bild um 180 grad drehen",
+    "bild spiegeln tool",
+    "ohne upload bearbeiten",
+    "bild drehen ohne qualitätsverlust",
+    "online bild bearbeiten",
+    "bild richtig orientieren",
+    "bilder spiegeln"
+  ],
+  "examples": [
+    {
+      "input": "Hochformatfoto vom Handy, gespeichert als 4032 × 3024 liegend",
+      "calculation": "90° drehen drücken – eine Vierteldrehung vertauscht die Achsen",
+      "result": "3024 × 4032 px im Hochformat, in jedem Betrachter aufrecht, EXIF entfernt"
+    },
+    {
+      "input": "Selfie aus einer App mit gespiegelter Vorschau, 1080 × 1920",
+      "calculation": "Horizontal spiegeln drücken – Spiegeln ändert die Maße nicht",
+      "result": "1080 × 1920 px, Texte und Logos überall in richtiger Leserichtung"
+    },
+    {
+      "input": "Falsch herum eingezogener Kassenbon-Scan, 1654 × 2339",
+      "calculation": "180° drehen drücken – die Halbdrehung ist um den Mittelpunkt symmetrisch",
+      "result": "1654 × 2339 px mit aufrechtem Text, exakt denselben Abmessungen wie das Original"
+    },
+    {
+      "input": "Zeitungsausschnitt mit gespiegelter Bildunterschrift, 3000 × 2000",
+      "calculation": "270° drehen, dann horizontal spiegeln – zwei Operationen in einer Kette",
+      "result": "2000 × 3000 px, Orientierung und Spiegelung korrigiert, Schritt für Schritt rückgängig"
+    }
+  ]
+}

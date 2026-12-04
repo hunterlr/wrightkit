@@ -1,0 +1,56 @@
+{
+  "title": "Share Market Calculator",
+  "seoTitle": "Share Market Calculator",
+  "seoDescription": "Calculate stock investment returns instantly. Free share market calculator for investment planning and portfolio analysis.",
+  "intro": "Investing in the stock market can feel overwhelming when you're trying to figure out how many shares you can buy, what your actual return will be after fees and taxes, and whether a particular trade makes sense given your budget and goals. A share market calculator takes the guesswork out of stock trading by helping you calculate your potential profit or loss on any trade, the number of shares you can afford, your break-even price per share, and the impact of brokerage fees and taxes on your returns. Whether you're a beginner trying to understand how stock investing works or an experienced trader who wants to quickly evaluate opportunities before hitting the buy button, this tool gives you the numbers you need. It handles both intraday trading where fees and tax treatment are different, and delivery-based investing where you hold shares for the longer term and may pay capital gains tax instead of income tax on profits.",
+  "whatIs": "A share market calculator is a financial tool that helps investors evaluate stock trades by computing key metrics before and after a transaction. The basic profit and loss calculation is simple: profit equals selling price minus buying price multiplied by the number of shares. However, the real picture includes brokerage commissions, securities transaction taxes, exchange fees, GST on brokerage, and stamp duty, all of which reduce your net profit. If you buy 100 shares at $50 each and sell them at $62, your gross profit is $1,200, but after paying say $30 in brokerage, $12 in transaction tax, and $5 in exchange fees, your net profit is $1,153. The calculator also determines how many shares you can buy with a given budget by dividing your available capital by the share price plus per-share transaction costs. It calculates your break-even price per share, which is the price you need to sell at just to cover all your costs. For delivery-based or long-term investing, the tool factors in capital gains tax, which in many jurisdictions is lower for holdings over one year. Some countries tax short-term gains as ordinary income while offering reduced rates for long-term holdings, creating a meaningful difference in after-tax returns. The calculator can also compute your return on investment as a percentage, which is useful for comparing the performance of different trades or investments over different time periods.",
+  "howToUse": [
+    "Enter the number of shares you plan to buy and the purchase price per share to establish your cost basis.",
+    "Input the expected selling price per share to calculate your potential profit or loss before costs.",
+    "Add applicable brokerage fees, which may be a flat fee per trade, a percentage of trade value, or a per-share charge depending on your broker.",
+    "Include any taxes and statutory charges such as securities transaction tax, exchange fees, stamp duty, and GST on brokerage services.",
+    "Review your net profit or loss, return on investment percentage, break-even price, and the effective cost per share after all transaction costs."
+  ],
+  "faq": [
+    {
+      "q": "How do I calculate my actual profit after all trading costs?",
+      "a": "Start by calculating your gross profit, which is the selling price minus the buying price multiplied by the number of shares. Then subtract all transaction costs including brokerage fees, securities transaction tax, exchange fees, SEBI fees in India or equivalent regulator fees, stamp duty, and GST or VAT on brokerage. These costs can add up to 0.1 to 0.5 percent of your trade value depending on your jurisdiction and broker, which on a $10,000 trade could mean $10 to $50 in total costs. The calculator does this automatically so you see your true net return."
+    },
+    {
+      "q": "What is the difference between intraday trading and delivery-based investing for tax purposes?",
+      "a": "In most jurisdictions, intraday trades where you buy and sell the same day without taking delivery of shares are treated as speculative business income and taxed at your regular income tax rate. Delivery-based trades where you hold the shares in your demat account are subject to capital gains tax. Short-term capital gains on shares held less than one year are typically taxed at a higher rate, while long-term capital gains on shares held beyond one year often receive preferential tax treatment or exemptions. This tax difference means your after-tax return can vary significantly based on your holding period."
+    },
+    {
+      "q": "How do I figure out how many shares I can buy with my available budget?",
+      "a": "Divide your total available capital by the sum of the share price plus estimated per-share transaction costs. If you have $5,000 to invest and the share price is $48 with estimated total transaction costs of $15 per trade, you can buy 104 shares at $48 each, totaling $4,992, leaving you with $8 minus the $15 in fees. Some brokers round down to whole shares, so the calculator helps you find the maximum you can purchase without exceeding your budget."
+    },
+    {
+      "q": "What is a break-even price and how is it different from my purchase price?",
+      "a": "Your break-even price is the price at which you can sell your shares and exactly recover all your costs including purchase price, buy-side fees, and estimated sell-side fees. If you bought shares at $100 and paid $10 in total buy-side costs, you might need to sell at around $100.20 per share to break even once sell-side costs are included. Knowing your break-even price prevents you from thinking you've made a profit when you've actually only covered your costs."
+    },
+    {
+      "q": "Can this calculator help with averaging down or up on a stock position?",
+      "a": "Yes. If you're adding to an existing position, the calculator can help you determine your new average cost basis by combining the total amount spent across all purchases divided by the total number of shares held. For example, if you bought 50 shares at $50 and then bought another 50 at $40, your average cost is $45 per share. This is important for position management and for understanding where your break-even point moves as you add shares at different prices."
+    }
+  ],
+  "disclaimer": "This calculator provides estimates for informational purposes only and should not be considered investment, financial, or tax advice. Actual trading results, fees, and tax implications vary by broker, jurisdiction, and market conditions. Stock investments carry risk of loss. Please consult qualified financial advisors and tax professionals before making investment decisions.",
+  "keywords": [
+    "share market calculator",
+    "stock calculator",
+    "stock investment",
+    "dividend calculator",
+    "stock profit",
+    "share return",
+    "equity calculator",
+    "stock return calculator",
+    "investment calculator",
+    "stock profit loss calculator",
+    "dividend income calculator",
+    "share value calculator",
+    "stock analysis tool",
+    "investment returns calculator",
+    "portfolio calculator",
+    "financial calculator",
+    "online stock calculator"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Testeur d'expressions Régulières",
+  "seoTitle": "Testeur d'expressions Régulières",
+  "seoDescription": "Testeur de regex en ligne gratuit-outil d'outils de développement. Testez et déboguez les expressions régulières avec la mise en évidence des correspondances",
+  "seoKeywords": "testeur d'expressions régulières, testeur d'expressions régulières, débogueur d'expressions régulières, modèle d'expressions régulières de test",
+  "intro": "Testez et déboguez vos expressions régulières en temps réel avec notre testeur d'expressions régulières en ligne gratuit. Que vous soyez un développeur écrivant du code de correspondance de modèles,un analyste de données extrayant des informations du texte ou un administrateur système configurant des filtres de journaux, cet outil fournit un retour instantané sur vos modèles d'expressions régulières. Entrez simplement votre expression régulière, fournissez une chaîne de test et voyez immédiatement toutes les correspondances mises en évidence avec des captures de groupe détaillées. L'outil prend en charge toutes les fonctionnalités regex standard, y compris les classes de caractères, les quantificateurs, les ancres, les têtes de recherche, les références arrières et les indicateurs. Obtenez des messages d'erreur utiles lorsque votre modèle contient des erreurs de syntaxe et utilisez le guide de référence regex intégré pour des recherches rapides sur la syntaxe. Plus besoin de deviner si votre modèle fonctionne — voyez les résultats instantanément et itérez jusqu'à ce que votre expression régulière soit parfaite.",
+  "whatIs": "Un testeur de regex est un outil de développement qui vous permet d'écrire, de tester et de déboguer des expressions régulières (regex) par rapport à un exemple de texte en temps réel. Les expressions régulières sont de puissantes séquences de correspondance de motifs utilisées dans pratiquement tous les langages de programmation pour des tâches telles que la validation d'entrée, la recherche et le remplacement de texte, l'extraction de données, l'analyse des journaux et la manipulation de chaînes. L'écriture de modèles d'expressions régulières peut être difficile, même pour les développeurs expérimentés, car la syntaxe est compacte et un seul caractère mal placé peut complètement changer le comportement du modèle. Un bon testeur d'expressions régulières résout ce problème en fournissant un retour visuel instantané: il met en évidence toutes les correspondances dans votre texte de test, affiche le contenu du groupe de capture, affiche les positions des correspondances et explique ce à quoi correspond chaque partie de votre motif. Notre testeur d'expressions régulières en ligne gratuit va plus loin avec des fonctionnalités telles que la détection des erreurs de syntaxe, une référence rapide d'expressions régulières intégrée, la prise en charge de plusieurs types et indicateurs d'expressions régulières (globaux, insensibles à la casse, multilignes et points-tout) et la mise en évidence des correspondances en temps réel au fur et à mesure que vous tapez. C'est un outil indispensable pour tous ceux qui travaillent avec le traitement de texte, la validation de données ou la correspondance de motifs dans leur code.",
+  "howToUse": [
+    "Entrez votre modèle d'expression régulière dans le champ de saisie regex. Incluez le motif entre les barres obliques ou entrez-le directement sans délimiteurs.",
+    "Tapez ou collez votre chaîne de test dans la zone de texte où vous souhaitez rechercher des correspondances de motifs.",
+    "Définissez les indicateurs souhaités tels que global (g), insensible à la casse (i), multiligne (m) ou point entier (s) pour contrôler la manière dont le motif est appliqué.",
+    "Affichez les correspondances en surbrillance dans votre texte de test et examinez les informations détaillées sur les correspondances, y compris les groupes de capture et les positions.",
+    "Lisez tous les messages d'erreur si votre expression régulière contient des erreurs de syntaxe, puis ajustez votre modèle et testez à nouveau jusqu'à ce que vous obteniez les résultats souhaités."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'une expression régulière?",
+      "a": "Une expression régulière (regex ou regexp) est une séquence de caractères qui définit un modèle de recherche. Ces modèles sont utilisés pour la correspondance de chaînes, la validation, les opérations de recherche et de remplacement et l'extraction de données. Les expressions régulières sont prises en charge par pratiquement tous les langages de programmation, y compris JavaScript, Python, Java, PHP, Ruby, C# et bien d'autres. Ils offrent un moyen concis et flexible de faire correspondre des modèles de texte allant de simples séquences de caractères à des formats multilignes complexes."
+    },
+    {
+      "q": "Quelles saveurs regex cet outil prend-il en charge?",
+      "a": "Ce testeur d'expressions régulières prend principalement en charge le moteur d'expressions régulières JavaScript (norme ECMAScript), qui est l'une des versions d'expressions régulières les plus utilisées. Cela inclut la prise en charge des classes de caractères, des quantificateurs (gourmands et paresseux), des ancres, des groupes, des références arrières, des lookaheads, des lookbehinds et des groupes de capture nommés. Si vous avez besoin de tester regex pour d'autres langages comme Python, PHP ou Java, la saveur JavaScript est très similaire pour la plupart des modèles courants, bien qu'il puisse y avoir des différences mineures dans les fonctionnalités avancées."
+    },
+    {
+      "q": "Comment faire correspondre les caractères spéciaux dans regex?",
+      "a": "Pour faire correspondre littéralement les caractères regex spéciaux, vous devez les échapper avec une barre oblique inverse. Les caractères qui nécessitent un échappement sont: . ^ $ * + ? { } [ ] \\ | ( ). Par exemple, pour faire correspondre un point littéral, vous utiliseriez \\. dans votre modèle. Pour faire correspondre une barre oblique inverse littérale, vous utilisez \\\\ . La plupart des testeurs de regex, y compris le nôtre, vous montreront une erreur si vous oubliez d'échapper un caractère qui serait autrement interprété comme un métacaractère."
+    },
+    {
+      "q": "Que signifient les drapeaux regex?",
+      "a": "Les drapeaux Regex modifient le comportement de la correspondance de motifs. L'indicateur global (g) permet à l'expression régulière de trouver toutes les correspondances au lieu de s'arrêter à la première. Le drapeau insensible à la casse (i) fait correspondre le motif quelle que soit la casse de la lettre. L'indicateur multiligne (m) change ^ et $ pour correspondre au début et à la fin de chaque ligne plutôt qu'à la chaîne entière. Le drapeau dot-all (s) fait le point (.) correspond également aux caractères de nouvelle ligne. Vous pouvez combiner plusieurs drapeaux comme / pattern / gims pour les utiliser ensemble."
+    },
+    {
+      "q": "Pourquoi mon expression régulière ne correspond-elle à rien?",
+      "a": "Les raisons courantes pour lesquelles les expressions régulières ne correspondent pas incluent: des fautes de frappe ou des erreurs de syntaxe dans le motif, l'oubli d'échapper aux caractères spéciaux, la sensibilité à la casse lorsque vous vouliez qu'elle soit insensible à la casse (ajoutez l'indicateur i), des ancres (^ ou $) qui ne correspondent pas à la position attendue, ou des quantificateurs gourmands consommant plus de texte que prévu. Utilisez les messages d'erreur et la mise en évidence des correspondances dans ce testeur pour diagnostiquer le problème. Commencez par un modèle simple et ajoutez progressivement de la complexité tout en vérifiant les résultats à chaque étape."
+    }
+  ],
+  "keywords": [
+    "testeur d'expressions régulières en ligne",
+    "testeur d'expressions régulières",
+    "débogueur regex",
+    "tester le modèle d'expression régulière",
+    "mise en évidence des correspondances regex",
+    "explication des expressions régulières",
+    "outil de correspondance de motifs",
+    "validateur d'expressions régulières",
+    "outil d'expression régulière gratuit",
+    "outil en ligne gratuit",
+    "calculatrice",
+    "convertisseur",
+    "expression régulière javascript",
+    "outil de test de motif",
+    "aide-mémoire regex"
+  ],
+  "examples": [
+    {
+      "input": "Motif: ^ \\ d{3}- \\ d{4}$, Entrée: 555-1234",
+      "calculation": "Match start anchor → 3 digits → hyphen → 4 digits → end anchor",
+      "result": "✓ Match: 555-1234 (full match)"
+    },
+    {
+      "input": "Motif: (\\w+)@(\\w+\\.\\w+), Entrée: test@email.com (avec groupes)",
+      "calculation": "Capture group 1 (\\w+) → @ → Group 2 (\\w+\\.\\w+)",
+      "result": "✓ Match, Group1: test, Group2: email.com"
+    }
+  ]
+}

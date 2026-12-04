@@ -1,0 +1,57 @@
+{
+  "title": "HTTP-Statuscode-Referenz",
+  "intro": "Willkommen bei unserer umfassenden HTTP-Statuscode-Referenz - Ihrem vollständigen Leitfaden zum Verständnis jedes HTTP-Antwortcodes, der von der Internet Engineering Task Force (IETF) definiert wurde. Unabhängig davon, ob Sie eine Webanwendung debuggen, einen Reverse-Proxy konfigurieren, Serverprotokolle analysieren oder einfach nur lernen, wie das Web funktioniert, bietet diese Referenz klare Erklärungen, praktische Beispiele und Anleitungen zur Fehlerbehebung für alle Standard-HTTP-Statuscodes von 1xx-Informationsantworten bis 5xx Serverfehler. Jeder Eintrag enthält die offizielle RFC-Definition, häufige Ursachen, typische Szenarien und umsetzbare Ratschläge zur Lösung.",
+  "whatIs": "HTTP-Statuscodes sind dreistellige Zahlen, die von Webservern zurückgegeben werden, um das Ergebnis der Anfrage eines Clients anzuzeigen. Diese Codes sind in RFC 7231 und anderen IETF-Spezifikationen definiert und geben an, ob eine Anforderung erfolgreich war, umgeleitet wurde oder ein Fehler aufgetreten ist. Sie werden in fünf Klassen eingeteilt: 1xx (informativ) zeigt an, dass die Anforderung empfangen wurde und die Verarbeitung fortgesetzt wird; 2xx (Erfolgreich) bedeutet, dass die Anforderung erfolgreich empfangen, verstanden und akzeptiert wurde; 3xx (Umleitung) signalisiert, dass weitere Maßnahmen erforderlich sind, um die Anforderung abzuschließen; 4xx (Clientfehler) zeigt an, dass die Anforderung eine fehlerhafte Syntax enthält oder vom Server nicht erfüllt werden kann; und 5xx (Serverfehler) bedeutet, dass der Server eine gültige Anforderung nicht erfüllen konnte. Das Verständnis dieser Codes ist für Webentwickler, Systemadministratoren, DevOps-Ingenieure und QA-Tester unerlässlich, die Netzwerkprobleme diagnostizieren, APIs konfigurieren, die Betriebszeit überwachen und eine ordnungsgemäße Kommunikation zwischen Clients und Servern sicherstellen müssen. Diese Referenz deckt alle Standardcodes ab, einschließlich der häufig vorkommenden Codes 200 OK, 301 Dauerhaft verschoben, 304 nicht geändert, 400 ungültige Anforderung, 401 nicht autorisiert, 403 verboten, 404 nicht gefunden, 500 Interner Serverfehler, 502 fehlerhaftes Gateway und 503 Dienst nicht verfügbar.",
+  "howToUse": [
+    "Durchsuchen Sie Statuscodes nach Kategorie mithilfe der Navigationsregisterkarten für die Antwortklassen 1xx, 2xx, 3xx, 4xx und 5xx.",
+    "Suchen Sie über das Suchfeld nach einem bestimmten Statuscode — geben Sie die Codenummer (z. B. 404) oder den Namen (z. B. 'Nicht gefunden') ein.",
+    "Lesen Sie die detaillierte Erklärung für jeden Statuscode, einschließlich der offiziellen RFC-Definition und der häufigsten Ursachen.",
+    "Im Abschnitt Tipps zur Fehlerbehebung finden Sie umsetzbare Schritte zur Behebung des spezifischen Fehlers oder Zustands.",
+    "Verwenden Sie die Kopierfunktion, um die Details eines beliebigen Statuscodes für Dokumentation, Support-Tickets oder Teamkommunikation zu kopieren.",
+    "Setzen Sie Lesezeichen für häufig referenzierte Codes für den schnellen Zugriff während Entwicklungs- und Debugging-Sitzungen."
+  ],
+  "faq": [
+    {
+      "q": "Was sind die fünf Klassen von HTTP-Statuscodes?",
+      "a": "HTTP—Statuscodes sind in fünf Klassen unterteilt: 1xx (informativ) bedeutet, dass die Anforderung empfangen wurde und der Prozess fortgesetzt wird; 2xx (Erfolg) zeigt an, dass die Aktion erfolgreich empfangen, verstanden und akzeptiert wurde - am häufigsten ist 200 OK; 3xx (Umleitung) bedeutet, dass der Benutzeragent weitere Maßnahmen ergreifen muss, um die Anforderung zu erfüllen, z. B. 301 und 302; 4xx (Clientfehler) zeigt an, dass die Anforderung eine fehlerhafte Syntax enthält oder nicht erfüllt werden kann, wobei 404 nicht gefunden die bekannteste ist; und 5xx (Serverfehler) bedeutet, dass der Server eine Anforderung nicht erfüllt hat; offensichtlich gültige Anforderung, z. B. 500 Interner Serverfehler."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen 401 Nicht autorisiert und 403 verboten?",
+      "a": "401 Nicht autorisiert bedeutet, dass der Anforderung gültige Authentifizierungsdaten fehlen - der Client muss sich authentifizieren, um die angeforderte Antwort zu erhalten. Der Server fordert den Client auf, eine Authentifizierung bereitzustellen (z. B. über eine Anmeldeseite oder ein API-Token). 403 Verboten bedeutet, dass der Server die Anforderung verstanden hat, sie jedoch nicht autorisiert — die Identität des Clients ist bekannt, er hat jedoch keine Berechtigung zum Zugriff auf die Ressource. Im Gegensatz zu 401 hilft eine erneute Authentifizierung bei 403 nicht, da das Problem die Autorisierung und nicht die Authentifizierung ist."
+    },
+    {
+      "q": "Wie viele HTTP-Statuscodes gibt es insgesamt?",
+      "a": "Es gibt viele HTTP-Statuscodes, die in verschiedenen RFC-Dokumenten definiert sind. Die IANA (Internet Assigned Numbers Authority) unterhält das offizielle Register mit über 60 standardisierten Codes von 100 bis 511 Netzwerkauthentifizierung erforderlich. In der täglichen Webentwicklung sind jedoch nur etwa 30-40 häufig anzutreffen. Diese Referenz deckt alle Standardcodes ab, einschließlich spezialisierter Codes wie 418 Ich bin eine Teekanne (ein Aprilscherz-RFC), 429 Zu viele Anfragen (Ratenbegrenzung) und 503 Service nicht verfügbar (Wartungsmodus)."
+    },
+    {
+      "q": "Was bedeutet 304 Nicht modifiziert und wie ist es sinnvoll?",
+      "a": "304 Not Modified ist ein Weiterleitungscode, der dem Client mitteilt, dass sich die angeforderte Ressource seit der letzten Anforderung nicht geändert hat. Anstatt den vollständigen Antworttext erneut zu senden, sendet der Server diesen Code, um den Client anzuweisen, seine zwischengespeicherte Version zu verwenden. Dies reduziert die Bandbreitennutzung erheblich und verbessert die Seitenladezeiten, insbesondere bei großen statischen Assets wie Bildern, CSS-Dateien und JavaScript-Bundles. Es ist ein grundlegender Bestandteil des bedingten HTTP-Anforderungs-Caching und für die Optimierung der Website-Leistung unerlässlich."
+    },
+    {
+      "q": "Wie soll ich mit 5xx-Fehlern in meiner Bewerbung umgehen?",
+      "a": "5xx-Fehler weisen auf serverseitige Fehler hin — die Anforderung des Clients war gültig, aber der Server konnte sie nicht erfüllen. Zu den gängigen Handhabungsstrategien gehören: Implementieren einer Wiederholungslogik mit exponentiellem Backoff für temporäre Probleme, Anzeigen benutzerfreundlicher Fehlermeldungen anstelle von rohen Fehlercodes, Protokollieren detaillierter Fehlerinformationen auf der Serverseite zum Debuggen, Einrichten von Überwachung und Warnmeldungen, um 5xx-Spitzen frühzeitig zu erkennen, und Verwenden von Load Balancern mit Integritätsprüfungen, um den Datenverkehr von fehlerhaften Servern wegzuleiten. Stellen Sie für Ihre eigenen APIs sicher, dass Sie die entsprechenden 5xx-Codes mit eindeutigen Fehlerdetails im Antworttext zurückgeben."
+    }
+  ],
+  "keywords": [
+    "http-Statuscode",
+    "referenz des Statuscodes",
+    "http-Fehlercodes",
+    "http-Antwortcodes",
+    "status des Webservers"
+  ],
+  "seoTitle": "HTTP-Statuscode-Referenz",
+  "seoDescription": "Vollständige Referenz der HTTP-Statuscodes mit detaillierten Erklärungen. Deckt 1xx bis 5xx Codes ab.",
+  "seoKeywords": "http-Statuscodes, http-Antwortcodes, Statuscode-Referenz, http-Fehlercodes, http-Code-Anleitung",
+  "examples": [
+    {
+      "input": "Status: 404 Not Found",
+      "calculation": "Classify 4xx (client error) → Map specific code → Explain when triggered",
+      "result": "Server kann die angeforderte Ressource nicht finden (fehlende Seite / Datei)"
+    },
+    {
+      "input": "Status: 301 Moved Permanently",
+      "calculation": "Classify 3xx (redirect) → Update bookmarks → SEO implication",
+      "result": "Resource permanently relocated, update all links to new URL"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Bytes to MB Converter",
+  "seoTitle": "Bytes to MB Converter — Binary Megabytes",
+  "seoDescription": "Convert bytes to megabytes and back using 1 MB = 1,048,576 bytes, the figure Windows shows. 5,242,880 bytes is 5 MB. Instant, in your browser.",
+  "seoKeywords": "bytes to MB, convert bytes to megabytes, bytes to MiB, file size converter",
+  "intro": "File sizes are quoted in bytes by tools and in megabytes by everyone else, and the two do not divide by a thousand. Enter a byte count and the megabyte equivalent appears as you type. Press ⇄ Swap to go from megabytes to bytes, which is what you need when a script asks for an exact byte length.",
+  "whatIs": "This page uses the binary megabyte: 1 MB = 1,024 × 1,024 = 1,048,576 bytes. That is the figure Windows, most file managers and most programming languages report. Strictly the binary unit is called a mebibyte (MiB), while drive manufacturers use the decimal megabyte of 1,000,000 bytes — which is why a 1 TB drive shows roughly 931 GB in an operating system. One byte is therefore 9.54 × 10⁻⁷ MB, shown here in scientific form because two decimals would round it to zero.",
+  "howToUse": [
+    "Enter the number of bytes. The field starts at 1, which is far below 1 MB on purpose — it shows how the small values are formatted.",
+    "The megabyte field updates as you type.",
+    "Press ⇄ Swap to convert megabytes into bytes.",
+    "Copy copies the shown result and unit to the clipboard.",
+    "Reset goes back to bytes → megabytes with a value of 1."
+  ],
+  "faq": [
+    {
+      "q": "How many bytes are in 1 MB?",
+      "a": "1,048,576. That is 1024 kilobytes of 1024 bytes each, the binary definition used by Windows and by this page."
+    },
+    {
+      "q": "Why does my 500 GB drive show 465 GB?",
+      "a": "The drive is sold in decimal gigabytes (500,000,000,000 bytes) and the operating system divides by 1,073,741,824 to get binary gigabytes. 500 × 10⁹ ÷ 2³⁰ is 465.7. This page uses the same binary divisor for megabytes."
+    },
+    {
+      "q": "Is MB the same as MiB?",
+      "a": "Strictly no: MiB is the binary unit of 1,048,576 bytes and MB is the decimal one of 1,000,000. In everyday use, and in this tool, MB means the binary value."
+    },
+    {
+      "q": "Can I convert kilobytes or gigabytes here?",
+      "a": "Not on this page — it is a single bytes ↔ megabytes pair. The universal unit converter has a Digital Storage category covering bit, byte, KB, MB, GB and TB in the same binary steps."
+    },
+    {
+      "q": "Why is 1 byte shown as 9.54e-7 instead of 0.00?",
+      "a": "Two decimals would round it away. Anything below 1 is shown with three significant digits, so the number stays readable and non-zero."
+    }
+  ],
+  "keywords": [
+    "bytes to MB",
+    "convert bytes to megabytes",
+    "file size conversion",
+    "MiB vs MB"
+  ],
+  "examples": [
+    {
+      "input": "1,048,576 bytes",
+      "calculation": "1,048,576 ÷ 1,048,576",
+      "result": "1 MB"
+    },
+    {
+      "input": "5,242,880 bytes",
+      "calculation": "5,242,880 ÷ 1,048,576",
+      "result": "5 MB"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Minificador de CSS",
+  "seoTitle": "Minificador de CSS",
+  "seoDescription": "Minificador CSS en línea gratuito para comprimir y optimizar hojas de estilo. Reduzca el tamaño del archivo eliminando espacios en blanco, comentarios y código",
+  "seoKeywords": "Minimizador de CSS, compresor de CSS, minimizador de CSS, optimizador de CSS, compresión de hojas de estilo, reducción de archivos CSS",
+  "intro": "Optimice el rendimiento de su sitio web con nuestra herramienta gratuita de minimización de CSS en línea. Elimine espacios en blanco innecesarios, comentarios y código redundante de sus hojas de estilo para reducir el tamaño del archivo y mejorar los tiempos de carga de la página. Esta herramienta esencial para desarrolladores web comprime archivos CSS sin romper la funcionalidad, haciendo que su sitio web sea más rápido y eficiente. Ya sea que esté preparando código para la implementación en producción, optimizando hojas de estilo heredadas o reduciendo los costos de ancho de banda, nuestro minificador CSS ofrece resultados confiables en todo momento. La herramienta maneja toda la sintaxis CSS, incluidas consultas de medios, animaciones de fotogramas clave, propiedades personalizadas (variables CSS) y reglas anidadas. Todo el procesamiento se realiza localmente en su navegador.",
+  "whatIs": "Un minimizador de CSS es una herramienta que comprime el código de las Hojas de estilo en cascada eliminando todos los caracteres innecesarios, incluidos espacios, saltos de línea, tabulaciones y comentarios, sin cambiar la funcionalidad. La salida minimizada tiene un tamaño de archivo significativamente menor, lo que se traduce directamente en tiempos de carga de página más rápidos, consumo de ancho de banda reducido y rendimiento general mejorado del sitio web. Nuestro minimizador de CSS va más allá de la simple eliminación de espacios en blanco al aplicar técnicas de optimización avanzadas, como fusionar selectores duplicados, acortar códigos de colores hexadecimales, eliminar puntos y comas innecesarios y unidades de valores cero, y contraer las propiedades abreviadas de margen y relleno. Maneja de forma segura funciones complejas de CSS3, incluidas consultas de medios, animaciones de fotogramas clave, propiedades personalizadas de CSS, expresiones calc y diseños de cuadrícula CSS y Flexbox.",
+  "howToUse": [
+    "Abra la herramienta CSS Minifier en su navegador — sin necesidad de instalación ni registro.",
+    "Pegue su código CSS en el área del editor de entrada o cargue un archivo CSS con el botón Cargar archivo.",
+    "Configure las opciones de minificación, si están disponibles, como si desea conservar comentarios importantes.",
+    "Haga clic en el botón Minimizar para procesar su código CSS; la herramienta comprimirá y optimizará instantáneamente su hoja de estilo.",
+    "Revise las estadísticas de salida que muestran el tamaño original, el tamaño minimizado y el porcentaje de compresión.",
+    "Copie el CSS minimizado en su portapapeles o descárguelo como un archivo CSS para usarlo en su proyecto."
+  ],
+  "faq": [
+    {
+      "q": "¿Es gratuita la herramienta CSS Minifier?",
+      "a": "Sí, nuestro minificador de CSS es completamente gratuito, sin límites de uso, sin necesidad de una cuenta y sin nivel premium. Puede minimizar archivos CSS ilimitados de cualquier tamaño sin restricciones ni costos ocultos."
+    },
+    {
+      "q": "¿La minificación romperá mi código CSS?",
+      "a": "No, nuestro minificador de CSS realiza una compresión sin pérdidas que conserva toda la funcionalidad de estilo. El CSS minimizado se representará de manera idéntica al original en todos los navegadores. Recomendamos mantener una versión no minimizada para el desarrollo y solo implementar la versión minimizada en producción."
+    },
+    {
+      "q": "¿Cuál es la relación de compresión típica?",
+      "a": "La minificación típica de CSS logra una reducción del tamaño del archivo del 20 al 40%, según la estructura del código original. Los archivos con muchos comentarios y espacios en blanco verán relaciones de compresión más altas. Las optimizaciones avanzadas, como el acortamiento del color, pueden impulsar aún más los ahorros."
+    },
+    {
+      "q": "¿Puedo minimizar CSS de preprocesadores como Sass o Less?",
+      "a": "Sí, puede minimizar la salida CSS compilada desde cualquier preprocesador, incluidos Sass, Less, Stylus y PostCSS. El minificador funciona con sintaxis CSS estándar, por lo que, siempre que su preprocesador se haya compilado en CSS válido, nuestra herramienta lo manejará correctamente."
+    },
+    {
+      "q": "¿Es mi código CSS seguro y privado?",
+      "a": "Absolutamente. Todo el procesamiento de minificación ocurre localmente en su navegador usando JavaScript. Su código CSS nunca se carga en ningún servidor, lo que garantiza una total privacidad y seguridad. Esto es especialmente importante para las hojas de estilo propietarias o el código que contiene información confidencial."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre minificación y compresión?",
+      "a": "La minificación elimina caracteres innecesarios del código sin cambiar la forma en que está codificado. La compresión como Gzip aplica algoritmos para reducir aún más el tamaño del archivo durante la transferencia. Para obtener los mejores resultados, use ambos: primero minimice su CSS, luego habilite la compresión Gzip o Brotli en su servidor web."
+    }
+  ],
+  "keywords": [
+    "Minificador de CSS",
+    "Compresor CSS",
+    "minimizar CSS",
+    "Optimización de CSS",
+    "compresión de hojas de estilo",
+    "Tamaño del archivo CSS",
+    "velocidad de página",
+    "Rendimiento de CSS",
+    "optimización web",
+    "rendimiento frontend",
+    "herramienta de compresión",
+    "minificación",
+    "herramienta de compilación",
+    "CSS de PRODUCCIÓN",
+    "CSS reducir"
+  ],
+  "disclaimer": "Pruebe siempre CSS minimizado antes de implementarlo en producción para asegurarse de que no se vean afectados los estilos.",
+  "examples": [
+    {
+      "input": "CSS: body { margin: 0; padding: 0; font-size: 16px; }",
+      "calculation": "Remove whitespace → Remove comments → Remove last semicolons → Shorten",
+      "result": "body{margin:0;padding:0;font-size:16px} (~40% size reduction)"
+    },
+    {
+      "input": "CSS: .container { display: flex; flex-direction: row; gap: 1rem; }",
+      "calculation": "Strip newlines → Collapse spaces → Optimize values",
+      "result": ".container{display:flex;flex-direction:row;gap:1rem}"
+    }
+  ]
+}

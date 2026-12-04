@@ -1,0 +1,98 @@
+{
+  "title": "Age Calculator",
+  "seoTitle": "Age Calculator — Exact Age in Years, Months & Days",
+  "quickAnswer": "Enter a date of birth, press Calculate, and get the exact age in years, months, days, hours and minutes, plus the total days lived and a countdown to the next birthday. Free, no signup, calculated in your browser.",
+  "seoDescription": "Calculate your exact age in years, months, days, hours and minutes from any birth date. See the total days lived and the days left to your next birthday.",
+  "seoKeywords": "age calculator, exact age from date of birth, age in years months days, birthday countdown, how old am I",
+  "intro": "Figuring out someone's exact age isn't as simple as subtracting the birth year from the current year: leap years, months of different lengths and the day of the month all shift the result. This age calculator does that arithmetic for you. Enter a birth date, press Calculate, and it returns your age as years, months and days next to the total days, weeks, hours and minutes lived, plus how many days remain until your next birthday. Change the target date to see your age on a past or future day — useful for forms that ask for an age on a specific date, for milestone birthdays, or for checking an age limit.",
+  "whatIs": "An age calculator computes the exact time between a date of birth and a target date, usually today. A mental subtraction only gets you the years; a proper calculation also handles calendar irregularities — months of 28, 30 or 31 days and the extra day that leap years add. The result is broken down into full years, the remaining months and days, and the totals: days lived, weeks, hours and minutes. The same tool answers the reverse question as well: set the target date to a future day and it tells you how old you will be then, and how long it is until then.",
+  "howToUse": [
+    "Open the calculator — the Date of Birth field starts at 1990-01-01 so you can see a result straight away",
+    "Click the Date of Birth field and pick your date in the browser's date picker; the field displays dates in your browser's format, such as 03/15/1990 or 15.03.1990",
+    "Leave Target Date empty to use today, or pick a past or future date to calculate your age on that exact day",
+    "Press Calculate Age",
+    "Read the result: full years, months and days on top, then the totals for days, weeks, hours and minutes",
+    "Check the last line for the date of your next birthday and the days remaining, and use Copy to paste the whole summary into a document or message"
+  ],
+  "faq": [
+    {
+      "q": "How does the calculator handle leap years?",
+      "a": "Leap years add one extra day, 29 February, to the calendar. Between 2000 and 2026 there are seven of them: 2000, 2004, 2008, 2012, 2016, 2020 and 2024. The calculator counts every 29 February that falls between your birth date and the target date, so the day totals stay exact — someone born on 1 March 2000 has lived through the six leap days from 2004 to 2024, not seven."
+    },
+    {
+      "q": "What happens if I was born on 29 February?",
+      "a": "Enter 29 February as usual: the age in years, months and days is exact either way. For the next-birthday countdown a 29 February birthday is counted on 1 March in non-leap years, which is the day the date falls on when February has 28 days. In a leap year the countdown lands on 29 February itself."
+    },
+    {
+      "q": "Can I use this to calculate someone else's age?",
+      "a": "Yes. The calculator works with any valid birth date, not just your own. Parents use it to track a child's age in months and days, HR and admissions staff use it for age checks, and families use it to compare birthdays across generations. Enter the other person's date of birth and you get the same breakdown."
+    },
+    {
+      "q": "What's the difference between chronological age and the breakdown shown?",
+      "a": "Chronological age is the number of full years lived — what people mean when they say \"I'm 25\". The breakdown adds the months and days beyond those full years, so 25 years, 3 months and 12 days is an age of 25 with a much more precise position inside your 26th year. Both are shown at once, so you can use whichever the form or conversation needs."
+    },
+    {
+      "q": "Can I calculate my age on a future date?",
+      "a": "Yes — set Target Date to the future date and press Calculate Age. This is how people check when they turn a milestone age such as 50 or 65, whether they will meet an age limit by the date of an event, or how old they will be at a planned retirement date."
+    },
+    {
+      "q": "Can I get the total number of days instead of years?",
+      "a": "Yes. Below the years/months/days breakdown, the calculator prints the totals: days, weeks, hours and minutes lived. They are counted from midnight on the birth date to midnight on the target date, so a day count is never short by part of a day, and leap days are already included in the total."
+    },
+    {
+      "q": "Is my data stored or tracked when I use this tool?",
+      "a": "The date you enter never leaves your browser: the calculation runs in client-side JavaScript and no birth date is sent to a server. The site does use page-view analytics (Google Analytics 4), which records that a page was opened, but not the dates you type. Refreshing or closing the page clears the fields."
+    }
+  ],
+  "disclaimer": "This age calculator is precise for the dates you enter. For official purposes, confirm the date of birth against a birth certificate or ID.",
+  "keywords": [
+    "age calculator",
+    "age from date of birth",
+    "exact age calculator",
+    "birthday calculator",
+    "how old am I",
+    "age in years months days",
+    "age calculator online",
+    "date of birth calculator",
+    "chronological age",
+    "age calculator free",
+    "calculate my age",
+    "birthday countdown",
+    "age in seconds",
+    "age in weeks",
+    "age finder",
+    "birth date calculator",
+    "age on a future date"
+  ],
+  "examples": [
+    {
+      "input": "Birth: 1990-03-15, Target: 2026-08-31",
+      "calculation": "2026 − 1990 = 36 years; birthday (15 March) has passed, so add the months and days since",
+      "result": "36 years, 5 months, 16 days — 13,318 days lived"
+    },
+    {
+      "input": "Birth: 2000-12-01, Target: 2026-08-31",
+      "calculation": "2026 − 2000 = 26 years; birthday (1 December) not reached yet, so subtract one year",
+      "result": "25 years, 8 months, 30 days — 9,404 days lived"
+    },
+    {
+      "input": "Birth: 2000-02-29, Target: 2026-11-18",
+      "calculation": "2026 − 2000 = 26 years; 29 February 2026 does not exist, so the next birthday is counted on 1 March 2027",
+      "result": "26 years, 8 months, 17 days — next birthday 3/1/2027, 103 days away"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/calculators/age-difference-calculator/",
+      "label": "Age Difference Calculator"
+    },
+    {
+      "href": "/calculators/date-calculator/",
+      "label": "Date Calculator"
+    },
+    {
+      "href": "/calculators/lunar-age-calculator/",
+      "label": "Lunar Age Calculator"
+    }
+  ]
+}

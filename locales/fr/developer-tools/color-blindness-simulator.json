@@ -1,0 +1,57 @@
+{
+  "title": "Simulateur De Daltonisme",
+  "intro": "Le simulateur de daltonisme est un outil en ligne gratuit qui montre comment les couleurs et les motifs que vous avez choisis apparaissent aux personnes présentant différents types de déficience de la vision des couleurs (MCV). Téléchargez une image ou choisissez des couleurs pour voir à quoi elles ressemblent dans les simulations de protanopie, deutéranopie, tritanopie et achromatopsie. Cet outil est essentiel pour les concepteurs, les développeurs et les créateurs de contenu qui souhaitent s'assurer que leurs sites Web, applications, infographies et visualisations de données sont accessibles aux quelque 8% d'hommes et 0,5% de femmes qui souffrent d'une forme de daltonisme. Testez vos palettes de couleurs, conceptions d'interface utilisateur, graphiques et illustrations pour créer un contenu visuel plus inclusif.",
+  "whatIs": "La déficience de la vision des couleurs (MCV), communément appelée daltonisme, touche environ 1 homme sur 12 (8%) et 1 femme sur 200 (0,5%) dans le monde. C'est une maladie génétique qui affecte la façon dont l'œil perçoit certaines couleurs, rendant certaines couleurs difficiles ou impossibles à distinguer.\n\nTypes de daltonisme simulés:\n- Protanopie (aveugle rouge): Les cônes rouges de la rétine sont manquants. Les rouges apparaissent sombres et les distinctions rouge/vert sont perdues. Affecte ~1% des hommes.\n- Deutéranopie (aveugle en vert): Les cônes verts sont manquants. C'est la forme la plus courante de daltonisme. Les verts apparaissent brunâtres et les distinctions vert/rouge sont perdues. Affecte ~5% des hommes.\n- Tritanopie (aveugle bleu-jaune) : Les cônes bleus sont manquants. Les distinctions bleu / vert et jaune / rouge sont perdues. Très rare (~0,01% de la population).\n- Achromatopsie (daltonisme total): Aucune perception des couleurs. Le monde apparaît dans des tons de gris. Extrêmement rare.\n- Protanomalie, Deutéranomalie, Tritanomalie: Sensibilité réduite (pas absence complète) au rouge, au vert ou au bleu respectivement. Ce sont des formes plus douces.\n\nPourquoi simuler le daltonisme dans la conception:\n- Conformité à l'accessibilité: les directives WCAG exigent que les informations ne soient pas transmises uniquement par la couleur\n- Visualisation des données: Les tableaux et graphiques doivent être lisibles par tous les utilisateurs\n- Conception de l'interface utilisateur: les états d'erreur, les indicateurs d'état et les éléments interactifs nécessitent des indices non colorés\n- Supports marketing: Les infographies et les présentations doivent toucher le plus large public\n- Design inclusif: Créer des produits utilisables par tous indépendamment de la capacité visuelle\n\nLa simulation utilise l'algorithme de Brettel, Viénot et Mollon (1997) pour une transformation précise des couleurs, qui modélise la réponse physiologique réelle des cellules coniques dans la rétine humaine.",
+  "howToUse": [
+    "Choisissez votre méthode de simulation: téléchargez un fichier image (PNG, JPG, SVG) pour voir comment il apparaît sous différents types de daltonisme, ou utilisez le sélecteur de couleurs pour tester des couleurs individuelles et des combinaisons de couleurs.",
+    "Pour télécharger une image: cliquez sur la zone de téléchargement ou faites glisser et déposez votre image. L'outil affichera l'image originale aux côtés de quatre versions simulées (protanopie, deutéranopie, tritanopie, achromatopsie) pour faciliter la comparaison.",
+    "Pour tester les couleurs: entrez des codes de couleur hexadécimaux ou utilisez le sélecteur de couleurs pour sélectionner les couleurs. L'outil montre comment chaque couleur apparaît sous différents types de CVD, vous aidant à identifier les paires de couleurs problématiques.",
+    "Examinez les images simulées côte à côte avec l'original. Recherchez les zones où des informations importantes deviennent indiscernables—par exemple, un texte d'erreur rouge sur fond vert peut sembler identique sous deutéranopie.",
+    "Utilisez le vérificateur de rapport de contraste intégré à l'outil pour vérifier que vos combinaisons de couleurs répondent aux exigences de contraste WCAG AA (4,5:1) ou AAA (7:1), même en simulation de daltonisme.",
+    "Ajustez vos couleurs en fonction des résultats de la simulation. Ajoutez des motifs, des étiquettes, des icônes ou du texte en plus de la couleur pour transmettre des informations. Testez à nouveau jusqu'à ce que toutes les distinctions critiques restent visibles sous chaque type de simulation.",
+    "Téléchargez les images simulées pour les inclure dans la documentation sur l'accessibilité ou partagez-les avec votre équipe. Utilisez la fonction \"Exporter le rapport\" pour générer un résumé PDF de votre analyse de l'accessibilité des couleurs."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la précision de la simulation de daltonisme?",
+      "a": "La simulation utilise l'algorithme de Brettel-Viénot-Mollon, qui est le modèle mathématique le plus largement accepté pour simuler une déficience de la vision des couleurs. Il modélise la réponse physiologique réelle des cellules coniques de la rétine. Bien qu'aucune simulation basée sur un écran ne puisse reproduire parfaitement l'expérience subjective du daltonisme (puisque les moniteurs émettent de la lumière RVB), l'algorithme fournit une approximation très précise utilisée par les outils d'accessibilité professionnels et les outils de développement de navigateurs."
+    },
+    {
+      "q": "Quelle est la différence entre la protanopie et la protanomalie?",
+      "a": "La protanopie signifie que les cellules du cône rouge sont complètement absentes—la personne ne peut pas du tout percevoir la lumière rouge. La protanomalie signifie que les cellules du cône rouge sont présentes mais défectueuses, ce qui entraîne une sensibilité réduite au rouge. La protanopie est plus sévère. La même distinction s'applique à la deutéranopie / deutéranomalie (vert) et à la tritanopie / tritanomalie (bleu). L'outil simule à la fois l'absence complète et les variantes à sensibilité réduite."
+    },
+    {
+      "q": "Comment puis-je rendre mes créations accessibles aux utilisateurs daltoniens?",
+      "a": "Stratégies clés: 1) Ne comptez pas uniquement sur la couleur pour transmettre des informations—ajoutez des étiquettes de texte, des motifs ou des icônes. 2) Utilisez un contraste élevé entre le premier plan et l'arrière-plan. 3) Choisissez des palettes de couleurs qui restent distinguables sous simulation CVD (bleu / orange est meilleur que rouge / vert). 4) Testez les graphiques avec des motifs en plus des couleurs. 5) Utilisez des soulignements pour les liens, pas seulement des changements de couleur. 6) Ajoutez des icônes d'erreur à côté du texte d'erreur rouge. L'outil vous aide à vérifier que ces stratégies fonctionnent."
+    },
+    {
+      "q": "Puis-je simuler le daltonisme pour un site Web entier ?",
+      "a": "La fonction de téléchargement d'images vous permet de tester des captures d'écran de votre site Web. Pour une simulation pleine page, prenez des captures d'écran des pages clés (page d'accueil, formulaires, tableaux de bord) et téléchargez-les. Certaines extensions de navigateur (comme l'émulation de déficience visuelle DevTools de Chrome) peuvent simuler des pages entières en direct. Cet outil est idéal pour tester des choix de couleurs spécifiques, des composants d'interface utilisateur et des visualisations de données plutôt qu'une simulation pleine page."
+    },
+    {
+      "q": "Quelles couleurs sont les plus sûres pour les conceptions accessibles aux daltoniens?",
+      "a": "Le bleu et l'orange restent reconnaissables pour tous les types de daltonisme, ce qui en fait l'une des paires de couleurs les plus sûres. Le bleu / jaune fonctionne également bien pour la plupart des types de MCV. Évitez de vous fier uniquement aux distinctions rouge / vert (problématique pour les types de MCV les plus courants). Lorsque vous devez utiliser du rouge / vert (par exemple, pour les états d'erreur/succès), complétez toujours avec des icônes, des étiquettes de texte ou des motifs. La simulation de l'outil vous permet de vérifier que toute combinaison de couleurs fonctionne avant de l'implémenter."
+    }
+  ],
+  "keywords": [
+    "simulateur de daltonisme",
+    "déficience de la vision des couleurs",
+    "outil d'accessibilité",
+    "test de daltonisme"
+  ],
+  "seoTitle": "Simulateur De Daltonisme",
+  "seoDescription": "Simulez l'apparence des couleurs pour les personnes daltoniennes. Test de protanopie, deutéranopie, tritanopie et achromatopsie.",
+  "seoKeywords": "simulateur de daltonisme, déficience de la vision des couleurs, outil d'accessibilité, protanopie, deutéranopie, tritanopie, test de daltonisme, accessibilité wcag",
+  "examples": [
+    {
+      "input": "Original: # FF0000 (Rouge), Type: Protanopie",
+      "calculation": "RGB→LMS color space → Apply protanopia filter → RGB",
+      "result": "Simulé: Teinte brun foncé / jaunâtre"
+    },
+    {
+      "input": "Original: #00FF00 (Vert), Tapez: Deutéranopie",
+      "calculation": "Shift green spectrum → Red-green confusion simulation",
+      "result": "Simulé: Ton brun jaunâtre"
+    }
+  ]
+}

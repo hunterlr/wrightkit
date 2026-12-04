@@ -1,0 +1,830 @@
+{
+  "converters": {
+    "metaTitle": "Converters — Units, Dates, Files & Formats",
+    "metaDescription": "Convert length, weight, volume, temperature, dates, timestamps, file sizes and number formats online. Free browser converters with metric and imperial units.",
+    "intro": [
+      "WrightKit's converter category covers the conversions people need most: length, weight, volume, temperature, speed, land area, cooking measures, dates, Unix timestamps, file sizes, and number bases. Every tool runs in your browser, so the values you type stay on your device.",
+      "Use the general unit converter when you need several units at once, or open a focused page such as kg to lbs, Celsius to Fahrenheit, or bytes to MB when you only need one answer. The date and timestamp tools handle formats and time zones, while the cooking and land converters cover units that general-purpose converters often leave out."
+    ],
+    "popularLabel": "Popular converters",
+    "popular": [
+      {
+        "slug": "unit-converter",
+        "label": "Unit converter"
+      },
+      {
+        "slug": "kg-to-lbs-converter",
+        "label": "kg to lbs"
+      },
+      {
+        "slug": "celsius-to-fahrenheit-converter",
+        "label": "Celsius to Fahrenheit"
+      },
+      {
+        "slug": "date-converter",
+        "label": "Date converter"
+      },
+      {
+        "slug": "timestamp-converter",
+        "label": "Timestamp converter"
+      },
+      {
+        "slug": "bytes-to-mb-converter",
+        "label": "Bytes to MB"
+      }
+    ],
+    "highlightsTitle": "What you can convert",
+    "highlights": [
+      {
+        "title": "Everyday units in one place",
+        "body": "The unit converter handles length, weight, volume, temperature, speed, pressure, energy, area, and data storage side by side. Enter one value and compare it across every supported unit."
+      },
+      {
+        "title": "Kitchen and property measurements",
+        "body": "Cooking conversions cover grams, cups, tablespoons, and ounces. Land conversions cover square feet, square meters, acres, and hectares — useful when reading property listings from another country."
+      },
+      {
+        "title": "Dates, time zones, and number formats",
+        "body": "Switch between ISO, US, and European date formats, convert Unix timestamps, check a time in another zone, write amounts in words, or translate between binary, hexadecimal, and octal."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Should I use the unit converter or a dedicated page?",
+        "a": "Use the unit converter when you want to compare several units or categories at once. Use a dedicated page such as kg to lbs or cm to inches when you need a single conversion and want the answer without extra choices."
+      },
+      {
+        "q": "Do the converters support both metric and imperial units?",
+        "a": "Yes. The length, weight, volume, and temperature tools accept both systems — for example kilograms and pounds, centimeters and inches, liters and gallons, Celsius and Fahrenheit. The cooking converter adds cups, tablespoons, and ounces."
+      },
+      {
+        "q": "How precise are the results?",
+        "a": "Results use standard conversion factors — for example, 1 inch equals exactly 2.54 centimeters and 1 kilogram equals about 2.20462 pounds. Pages display several decimal places; for engineering or legal work, use the unrounded factor rather than the displayed value."
+      },
+      {
+        "q": "Are the values I enter stored or uploaded?",
+        "a": "No. The conversions run in your browser and the numbers you enter are not sent to a server. Standard analytics record that a page was visited and that a tool was used, but not the values themselves."
+      }
+    ]
+  },
+  "calculators": {
+    "metaTitle": "Calculators — Age, Date, Percentage and Statistics",
+    "metaDescription": "Everyday calculators for age and date arithmetic, percentage change, averages, standard deviation, grades, aspect ratio and quadratic equations.",
+    "intro": [
+      "Eleven general-purpose calculators for the questions that fit neither finance nor health: how old someone is in years, months and days, and the gap between two dates; the date a given number of days away; the percentage change between two numbers; the mean, median and spread of a set; a weighted grade; a screen aspect ratio; quadratic roots; and a scientific calculator for everything else.",
+      "They share one design rule: show the working. The date and age pages print the breakdown rather than a single number, the statistics page reports count and spread together, and the percentage tools make clear which of the three percentage questions you are asking."
+    ],
+    "popularLabel": "Popular calculators",
+    "popular": [
+      {
+        "slug": "age-calculator",
+        "label": "Age"
+      },
+      {
+        "slug": "date-calculator",
+        "label": "Date"
+      },
+      {
+        "slug": "percentage-change-calculator",
+        "label": "Percentage change"
+      },
+      {
+        "slug": "average-calculator",
+        "label": "Average"
+      },
+      {
+        "slug": "standard-deviation-calculator",
+        "label": "Standard deviation"
+      },
+      {
+        "slug": "scientific-calculator",
+        "label": "Scientific"
+      }
+    ],
+    "highlightsTitle": "What these calculators cover",
+    "highlights": [
+      {
+        "title": "Dates and ages",
+        "body": "Age in years, months and days; the difference between two dates; the date a set number of days away; lunar age for the East Asian counting system; and a date calculator that adds or subtracts days, weeks, months or years."
+      },
+      {
+        "title": "Percentages and statistics",
+        "body": "Percentage change between two values, the average with count, sum and median, and standard deviation reported for both a population and a sample, so you can take the one your context calls for."
+      },
+      {
+        "title": "School and screens",
+        "body": "The grade calculator takes weighted categories or individual scores and returns the overall mark; the aspect ratio tool reduces a width and height to a common ratio and gives the matching dimensions; the quadratic solver returns the roots of the equation you type."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "How is age counted?",
+        "a": "By calendar units rather than by dividing days: completed years first, then months, then days, which is the way people quote an age. It is not the same as dividing total days by 365.25."
+      },
+      {
+        "q": "Should I use the population or the sample standard deviation?",
+        "a": "Use the sample version (n−1) when your numbers are a sample of something larger, which is the usual case for measurements and survey results. Use the population version (n) only when the set is the entire group you care about."
+      },
+      {
+        "q": "How is percentage change different from percentage difference?",
+        "a": "Change compares a new value against an old one as the baseline, so it has a direction and can exceed 100 percent. Difference compares two values with no baseline, usually as a percentage of their average. Which one you want depends on whether one of the numbers is the reference."
+      },
+      {
+        "q": "What about very large or very small numbers?",
+        "a": "Results switch to scientific notation past the display limit, and the scientific notation converter in the converter category handles explicit conversions between decimal, scientific, binary, hex and octal."
+      }
+    ]
+  },
+  "charts": {
+    "metaTitle": "Chart Makers — Pie, Bar, Line and Scatter Charts",
+    "metaDescription": "Turn pasted numbers into a pie chart, bar graph, line chart, histogram, area chart, bubble chart or scatter plot. Drawn in the browser, no spreadsheet needed.",
+    "intro": [
+      "Seven chart makers that take numbers you paste and draw them: pie, bar, line, area, histogram, bubble and scatter. You type labels and values, and the chart redraws as you edit — no spreadsheet, no account, no upload.",
+      "The chart type should follow the question. Pie for parts of one whole, and only one whole. Bar for comparing categories, line for a series over time, area for volume over time, histogram for the distribution of one variable, scatter for the relationship between two values, and bubble when a third value has to be shown as size."
+    ],
+    "popularLabel": "Popular chart types",
+    "popular": [
+      {
+        "slug": "pie-chart-maker",
+        "label": "Pie chart"
+      },
+      {
+        "slug": "bar-graph-generator",
+        "label": "Bar graph"
+      },
+      {
+        "slug": "line-chart-creator",
+        "label": "Line chart"
+      },
+      {
+        "slug": "histogram-generator",
+        "label": "Histogram"
+      },
+      {
+        "slug": "scatter-plot-generator",
+        "label": "Scatter plot"
+      },
+      {
+        "slug": "area-chart-builder",
+        "label": "Area chart"
+      }
+    ],
+    "highlightsTitle": "Which chart to use",
+    "highlights": [
+      {
+        "title": "Parts of a whole",
+        "body": "The pie chart converts each value into a slice with its percentage, while the bar graph compares the same numbers as lengths — which reads more accurately once there are more than about five categories."
+      },
+      {
+        "title": "Series over time",
+        "body": "Line and area charts plot values in the order you paste them, so the row order is the time order. The area chart fills the space under the line to emphasise the total rather than the change."
+      },
+      {
+        "title": "Distributions and relationships",
+        "body": "The histogram groups values into bins and counts how many fall in each; the scatter plot places each pair on x and y axes, and the bubble chart adds a third value as the size of the dot."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "How many slices should a pie chart have?",
+        "a": "Five or fewer. Past that, slices become hard to compare by angle; switch to a bar chart, where lengths are easier to judge than areas."
+      },
+      {
+        "q": "Can I export the chart as an image?",
+        "a": "The chart is drawn as SVG in the page, and there is no export button — take a screenshot of the chart area, or copy the numbers into a spreadsheet if you need an editable file."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. The values you paste stay in the browser and the chart is drawn there."
+      },
+      {
+        "q": "Why does my histogram look wrong?",
+        "a": "Bin width decides the shape. A few wide bins hide structure and many narrow bins turn noise into peaks, so try two or three widths and keep the one where the pattern survives."
+      }
+    ]
+  },
+  "developer-tools": {
+    "metaTitle": "Developer Tools — JSON, Regex, Hash and CSS",
+    "metaDescription": "75 browser-based developer tools: JSON formatter and validator, regex tester, JWT decoder, hashes, base64, CSS generators, cron and HTTP references.",
+    "intro": [
+      "Seventy-five developer tools, roughly in four groups. Format and convert: JSON formatter, validator, tree viewer and repair, JSON to CSV, YAML or TypeScript, XML to JSON, markdown to HTML, HTML and CSS beautifiers and minifiers, base64 and URL encoding. Generate: UUIDs, JWTs, hashes, HMAC, TOTP codes, passwords, QR codes, barcodes, test data and cron expressions. Design: CSS generators for gradients, shadows, glassmorphism, neumorphism, clip paths, flexbox and border radius, plus colour pickers, contrast checkers and palette builders. Look up: HTTP status codes and headers, chmod permissions, subnet maths, and the network pages for DNS and WHOIS.",
+      "Almost everything runs locally — a JWT you paste, a payload you drop in, a CSS value you tweak never leaves the browser, which is the point: these are the tools you reach for with a token or a config in hand. The exceptions are the pages that must ask the network. DNS lookup queries a DNS-over-HTTPS resolver, WHOIS queries RDAP, and the speed test downloads from a test endpoint. The SSL and port pages are deliberately reference-only, because a browser cannot open raw sockets or read a remote certificate chain."
+    ],
+    "popularLabel": "Popular developer tools",
+    "popular": [
+      {
+        "slug": "json-formatter",
+        "label": "JSON formatter"
+      },
+      {
+        "slug": "regex-tester",
+        "label": "Regex tester"
+      },
+      {
+        "slug": "jwt-decoder",
+        "label": "JWT decoder"
+      },
+      {
+        "slug": "uuid-generator",
+        "label": "UUID generator"
+      },
+      {
+        "slug": "base64-encode-decode",
+        "label": "Base64"
+      },
+      {
+        "slug": "qr-code-generator",
+        "label": "QR code"
+      }
+    ],
+    "highlightsTitle": "What is in this category",
+    "highlights": [
+      {
+        "title": "Formatting and conversion",
+        "body": "The JSON tools cover the whole loop: format and validate, browse the tree, repair broken input, generate a schema, convert to CSV, YAML or TypeScript. Markup gets the same treatment — HTML and CSS beautifiers and minifiers, markdown to HTML, HTML entity conversion, and an in-browser editor for HTML, CSS and JavaScript."
+      },
+      {
+        "title": "Generators",
+        "body": "UUID v4, JWT signing and decoding, MD5 and SHA hashes, HMAC, TOTP two-factor codes, random and pronounceable passwords, QR codes and barcodes, test data, and cron expressions with the schedule spelled out in words. Each page states what it uses for randomness or signing."
+      },
+      {
+        "title": "CSS and colour",
+        "body": "CSS generators produce copy-ready code for gradients, box shadows, glassmorphism, neumorphism, clip paths, flexbox, border radius, text effects and animations. The colour tools convert between HEX, RGB and HSL, check WCAG contrast, build palettes and simulate colour blindness."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Are my tokens and keys sent anywhere?",
+        "a": "No. Decoding, hashing and signing happen in the browser, which matters most for JWTs and API keys: you can paste a live token into the decoder without it leaving your machine. The page needs no account and the request never reaches a server of ours."
+      },
+      {
+        "q": "Why is the port page a table instead of a scanner?",
+        "a": "Browsers cannot open raw TCP sockets, so a real port scan is impossible from JavaScript. The page lists the ports developers meet most often and tells you which command to run on the machine itself. The SSL page takes the same approach: a browser cannot read a remote certificate chain, so it walks you through the certificate viewer and SSL Labs."
+      },
+      {
+        "q": "What happens if my JSON is invalid?",
+        "a": "The validator reports the position of the first error, and the repair page attempts the usual fixes: trailing commas, single quotes, unquoted keys and stray comments. Repair is best-effort, so check the output before you ship it."
+      },
+      {
+        "q": "Do I need an account?",
+        "a": "No. There is no sign-up, no project storage and no server-side state, so each page works once and forgets what you typed."
+      }
+    ]
+  },
+  "finance": {
+    "metaTitle": "Finance Calculators — Loans, Tax, SIP and Salary",
+    "metaDescription": "Free finance calculators for EMI, SIP, compound interest, salary, GST, income tax and retirement. Runs in your browser: no sign-up, nothing stored.",
+    "intro": [
+      "The finance category holds 76 calculators and estimators, in four groups. Loans and credit come first: EMI, amortisation schedules, prepayment, balance transfer, refinance, balloon and bi-weekly payments, car and education loans, plus affordability and eligibility checks. Investing and savings follow: SIP, step-up SIP, lumpsum, SWP, CAGR, mutual funds, FD and RD, savings certificates, NPS and pension funds. Then salary and tax — take-home pay, salary breakdown, salary hike, housing allowance, severance, withholding tax, GST and VAT, stamp duty, vehicle tax and capital gains. Property and net worth round it out.",
+      "Two things are worth knowing before you trust a number. Several calculators are built around one country's rules: GST, housing allowance, demat charges, NPS, savings certificates and income tax are modelled on India, while Social Security, Medicare and estate tax follow the United States. The inputs on each page name the slabs, rates and limits it expects, so check they match your situation before reading the result. And nothing is submitted anywhere — the arithmetic runs in your browser, and analytics records only that a page was opened and a tool was used, never the amounts you typed."
+    ],
+    "popularLabel": "Popular finance calculators",
+    "popular": [
+      {
+        "slug": "emi-calculator",
+        "label": "EMI"
+      },
+      {
+        "slug": "sip-calculator",
+        "label": "SIP"
+      },
+      {
+        "slug": "compound-interest-calculator",
+        "label": "Compound interest"
+      },
+      {
+        "slug": "salary-calculator",
+        "label": "Salary"
+      },
+      {
+        "slug": "gst-calculator",
+        "label": "GST"
+      },
+      {
+        "slug": "home-loan-emi-calculator",
+        "label": "Home loan EMI"
+      }
+    ],
+    "highlightsTitle": "What these calculators cover",
+    "highlights": [
+      {
+        "title": "Loans, end to end",
+        "body": "An EMI calculator turns a principal, a rate and a tenure into a monthly instalment. From there the amortisation schedule splits every payment into interest and principal, the prepayment and balance-transfer pages show what an extra payment or a refinance changes, and the affordability and eligibility pages work backwards from income to a loan size you could service."
+      },
+      {
+        "title": "Investing and retirement",
+        "body": "SIP and step-up SIP compound a monthly contribution, lumpsum and SWP cover one-off investments and withdrawals, and CAGR converts a start value, an end value and a duration into an annual rate. FD and RD, savings certificate and pension tools use the same compounding maths with the deposit conventions those products follow."
+      },
+      {
+        "title": "Salary, tax and property",
+        "body": "Take-home salary, salary breakdown and salary hike work on gross figures, while the income tax, GST and VAT, stamp duty, vehicle tax and capital gains pages apply the rates and slabs you enter. The property tools add registration costs, rent versus buy, and land price per unit."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Do these calculators use my country's tax rules?",
+        "a": "Partly. Every page states the slabs, rates or limits it expects, and the ones written for a specific country say so — India for GST, housing allowance, NPS, demat charges and income tax; the United States for Social Security, Medicare and estate tax. If the figures do not match your jurisdiction, replace them with your own rates: the arithmetic is still correct."
+      },
+      {
+        "q": "Are the results exact?",
+        "a": "They are exact for the inputs you give. Lenders round instalments, apply day-count conventions and charge processing fees, so a quote can differ slightly from a clean calculation. Use these figures for planning and comparison, not as a quote."
+      },
+      {
+        "q": "How do I compare two loans properly?",
+        "a": "Hold the principal and tenure fixed, change one variable at a time, then compare total interest rather than the monthly payment alone. Two loans with the same EMI can differ by a large amount of interest over the full term, and a longer tenure lowers the instalment while raising the total."
+      },
+      {
+        "q": "Is anything uploaded?",
+        "a": "No. Every calculation runs in your browser and the values you type are not sent to a server."
+      }
+    ]
+  },
+  "games": {
+    "metaTitle": "Browser Games — 2048, Snake, Minesweeper and More",
+    "metaDescription": "Seven small browser games: 2048, snake, minesweeper, tic-tac-toe, sliding puzzle, memory match and a reaction test. No install, no account, all seven play by tap or keyboard.",
+    "intro": [
+      "Seven games small enough to load instantly and short enough to play in a break: 2048, snake, minesweeper, tic-tac-toe, a sliding puzzle, memory match and a reaction time test. No install, no account, no round interrupted by an interstitial — the whole game is one page.",
+      "Each one runs entirely in the page. 2048 and snake take the arrow keys or WASD, and both also accept a swipe or the on-screen arrows, so they work with no keyboard at all; tic-tac-toe, the sliding puzzle, memory match and the reaction test are driven by clicks or taps; minesweeper reveals a cell on a tap and flags one with a long press or a right-click. Nothing is recorded except that the page was opened, which also makes them a quick way to check that a browser is handling drawing and timers properly."
+    ],
+    "popularLabel": "Popular games",
+    "popular": [
+      {
+        "slug": "2048-game",
+        "label": "2048"
+      },
+      {
+        "slug": "snake-game",
+        "label": "Snake"
+      },
+      {
+        "slug": "minesweeper",
+        "label": "Minesweeper"
+      },
+      {
+        "slug": "tic-tac-toe",
+        "label": "Tic-tac-toe"
+      },
+      {
+        "slug": "memory-match-game",
+        "label": "Memory match"
+      },
+      {
+        "slug": "reaction-time-test",
+        "label": "Reaction time"
+      }
+    ],
+    "highlightsTitle": "What is here",
+    "highlights": [
+      {
+        "title": "Puzzle and logic",
+        "body": "2048 pushes tiles with the arrow keys and merges equal numbers until the board fills; minesweeper hides mines behind a grid and tells you how many sit in the neighbouring squares; the sliding puzzle shuffles numbered tiles and asks for them back in order; memory match pairs up identical cards."
+      },
+      {
+        "title": "Action and timing",
+        "body": "Snake grows as it eats and ends at the wall or at its own tail. The reaction time test measures how long you take to respond to a change on screen, across several attempts, which is more useful than a single number."
+      },
+      {
+        "title": "Board games",
+        "body": "Tic-tac-toe is the one board game of the set, played on a single grid."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Do I need to install anything?",
+        "a": "No. Each game is a page in the browser: 2048 and snake take the arrow keys or WASD plus swipes and on-screen arrows, tic-tac-toe, the sliding puzzle, memory match and the reaction test respond to clicks and taps, and minesweeper reveals with a tap and flags with a long press (or a right-click on a computer)."
+      },
+      {
+        "q": "Does anything get saved between visits?",
+        "a": "The games keep their state while the page is open. Nothing is stored on a server, so closing the tab ends the round."
+      },
+      {
+        "q": "Why is a reaction time test useful?",
+        "a": "It gives a rough measure of how quickly you notice and respond to a change, which varies with sleep, caffeine and device latency. One run means little; the pattern across several runs means more."
+      },
+      {
+        "q": "Are these playable on a phone?",
+        "a": "All seven are. Tic-tac-toe, the sliding puzzle, memory match and the reaction test work by tapping; 2048 takes a swipe or the four on-screen arrow buttons; snake takes a swipe or the arrow pad under its board; minesweeper opens a cell on a tap and flags one with a long press. None of them needs a hardware keyboard."
+      }
+    ]
+  },
+  "hash-tools": {
+    "metaTitle": "Hash Tools — MD5, SHA-256, HMAC and bcrypt",
+    "metaDescription": "Generate MD5, SHA-1, SHA-256 and SHA-512 hashes, HMAC signatures, bcrypt hashes and CRC32 checksums in your browser. Hash text or a local file, no upload.",
+    "intro": [
+      "Eight hashing tools: MD5, SHA-1, SHA-256 and SHA-512 for text, a file hasher that reads a local file, HMAC for message authentication with a secret key, bcrypt for password hashing with a tunable cost factor, and CRC32 for checksums. Everything is computed locally, so you can hash a password or a file without sending either anywhere.",
+      "Which one to use: SHA-256 for integrity checks and anything new, SHA-512 when you want a longer digest, HMAC when a shared secret has to prove a message came from someone holding it, bcrypt for storing passwords, and CRC32 only for spotting accidental corruption. MD5 and SHA-1 still appear in legacy systems, but both have practical collision attacks — never use them to prove that two files differ when someone might be trying to fool you."
+    ],
+    "popularLabel": "Popular hash tools",
+    "popular": [
+      {
+        "slug": "sha256-hash-generator",
+        "label": "SHA-256"
+      },
+      {
+        "slug": "md5-hash-generator",
+        "label": "MD5"
+      },
+      {
+        "slug": "sha1-hash-generator",
+        "label": "SHA-1"
+      },
+      {
+        "slug": "hmac-generator",
+        "label": "HMAC"
+      },
+      {
+        "slug": "bcrypt-generator",
+        "label": "bcrypt"
+      },
+      {
+        "slug": "file-hash-generator",
+        "label": "File hash"
+      }
+    ],
+    "highlightsTitle": "What these tools do",
+    "highlights": [
+      {
+        "title": "Text digests",
+        "body": "Type or paste text and read the digest in hexadecimal for MD5, SHA-1, SHA-256 and SHA-512. The same input always produces the same output, which is exactly what makes a hash useful for comparing two copies of something."
+      },
+      {
+        "title": "Files and secrets",
+        "body": "The file hasher reads a file from your device and returns its digest without uploading it. HMAC combines the message with a secret key, so the key — not only the message — determines the result."
+      },
+      {
+        "title": "Passwords and checksums",
+        "body": "bcrypt hashes a password with a salt and a cost factor and prints the full string to store: salt, cost and digest are all inside it. CRC32 is a 32-bit checksum for detecting transmission errors, not a security primitive."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is MD5 still safe?",
+        "a": "Not for security. Collisions can be produced on purpose, so MD5 cannot show that two files differ when someone might be trying to fool you. It remains fine as a quick fingerprint of a download against a published checksum."
+      },
+      {
+        "q": "Should I hash passwords with SHA-256?",
+        "a": "No. A fast hash lets an attacker try billions of guesses per second. Passwords need a deliberately slow, salted algorithm — bcrypt, scrypt or Argon2 — which is what the bcrypt page provides."
+      },
+      {
+        "q": "Why does the same password give a different bcrypt string each time?",
+        "a": "Because bcrypt generates a random salt for every hash. The salt is stored inside the output, so verification still works; two hashes of the same password simply look different."
+      },
+      {
+        "q": "Is my file uploaded to hash it?",
+        "a": "No. The file is read in the browser and hashed there; only the digest appears on screen."
+      }
+    ]
+  },
+  "health": {
+    "metaTitle": "Health Calculators — BMI, BMR, TDEE and Pregnancy",
+    "metaDescription": "Free health calculators for BMI, body fat, BMR, TDEE and macros, calories, water intake, heart rate zones, pregnancy and ovulation. No sign-up needed.",
+    "intro": [
+      "Seventeen health calculators in three groups. Body composition first: BMI for adults, with separate pages for women, men and children, plus body fat percentage and ideal weight. Energy and nutrition next: BMR, TDEE with a macro split, a calorie calculator and a food calorie database. Then the timing and screening tools: pregnancy due date, period and ovulation, heart rate zones, water intake, sleep, a blood pressure tracker and blood alcohol content.",
+      "Every page lists the inputs its calculation needs, which is the quickest way to see what is being estimated and what is left out. BMI ignores body composition, body fat needs measurements you supply, and BMR formulas disagree with each other for the same person. Treat the output as a starting point for a conversation with a clinician rather than a diagnosis, and note that nothing you type leaves your browser."
+    ],
+    "popularLabel": "Popular health calculators",
+    "popular": [
+      {
+        "slug": "bmi-calculator",
+        "label": "BMI"
+      },
+      {
+        "slug": "body-fat-calculator",
+        "label": "Body fat"
+      },
+      {
+        "slug": "bmr-calculator",
+        "label": "BMR"
+      },
+      {
+        "slug": "tdee-macro-calculator",
+        "label": "TDEE and macros"
+      },
+      {
+        "slug": "pregnancy-calculator",
+        "label": "Pregnancy due date"
+      },
+      {
+        "slug": "calorie-calculator",
+        "label": "Calories"
+      }
+    ],
+    "highlightsTitle": "What these calculators cover",
+    "highlights": [
+      {
+        "title": "Body composition",
+        "body": "BMI is weight in kilograms divided by height in metres squared. The adult page reports the number and the band it falls into, and the women, men and children pages use the reference tables appropriate to those groups. Body fat percentage and ideal weight add a second view, since two people with the same BMI can carry very different amounts of fat."
+      },
+      {
+        "title": "Energy and nutrition",
+        "body": "BMR estimates the calories burned at rest, TDEE multiplies that by an activity factor, and the macro page splits the total between protein, fat and carbohydrate. The calorie calculator and the food database work the other way round: they add up what you ate and compare it with the estimate."
+      },
+      {
+        "title": "Timing and screening",
+        "body": "The pregnancy page estimates a due date, the ovulation page marks a fertile window across coming cycles, and the heart rate page derives training zones from age. Water intake scales with weight and activity, and the sleep and blood alcohol pages work from time and body weight. All of these are estimates built on population averages."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is BMI accurate?",
+        "a": "BMI is a screening ratio, not a measure of fat. It reads high for muscular builds and low for people who carry little muscle, and the cut-offs differ for children and for some ethnic groups. Use it alongside body fat, a waist measurement or a clinical assessment rather than on its own."
+      },
+      {
+        "q": "Do all BMR formulas agree?",
+        "a": "No. Mifflin-St Jeor, Harris-Benedict and Katch-McArdle take different inputs and give different answers for the same person — Katch-McArdle needs body fat, the other two need height, weight, age and sex. Expect differences of a few percent, and stay with one formula when you track change over time."
+      },
+      {
+        "q": "Can I use these for a child or during pregnancy?",
+        "a": "The adult BMI cut-offs do not apply to children, which is why there are separate pages for them, and pregnancy changes what is normal for weight, blood pressure and heart rate. Use those results as information to discuss with a clinician, not as targets."
+      },
+      {
+        "q": "Is my data stored?",
+        "a": "No. The calculations run in your browser and the values you enter are not sent to a server."
+      }
+    ]
+  },
+  "image-tools": {
+    "metaTitle": "Image Tools — Compress, Resize, Crop and Convert",
+    "metaDescription": "Compress, resize, crop, convert, watermark, flip and rotate images, and pull a colour palette — all in the browser, with no upload and no account.",
+    "intro": [
+      "Seven image tools built on the canvas element: compress to a quality you choose, resize to exact pixels, crop to a region, convert between formats, add a watermark, flip and rotate, and extract the dominant colours. The image is decoded and re-encoded in the browser, so a photo never leaves your device.",
+      "The trade-off to know about: re-encoding is lossy unless the output is PNG. Compressing a JPEG at 60 percent quality can cut the file by more than half with little visible change on screen, but those pixels are gone permanently — keep the original until you have checked the result."
+    ],
+    "popularLabel": "Popular image tools",
+    "popular": [
+      {
+        "slug": "image-compressor",
+        "label": "Compress"
+      },
+      {
+        "slug": "image-resizer",
+        "label": "Resize"
+      },
+      {
+        "slug": "image-cropper",
+        "label": "Crop"
+      },
+      {
+        "slug": "image-converter",
+        "label": "Convert"
+      },
+      {
+        "slug": "image-watermark",
+        "label": "Watermark"
+      },
+      {
+        "slug": "image-color-palette",
+        "label": "Colour palette"
+      }
+    ],
+    "highlightsTitle": "What these tools do",
+    "highlights": [
+      {
+        "title": "Size",
+        "body": "Compression re-encodes at a quality you set and shows the file size before and after; resizing scales the image to an exact width and height, or by a percentage."
+      },
+      {
+        "title": "Framing",
+        "body": "Crop selects a region, rotate turns in 90-degree steps or by an arbitrary angle, and flip mirrors horizontally or vertically. Watermark places an overlay on the image before it is re-encoded."
+      },
+      {
+        "title": "Colour",
+        "body": "The palette tool samples the image and returns its dominant colours with hex values — a quick way to pull a scheme out of a photograph for a slide, a page or a brand sheet."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. The file is read locally, drawn to a canvas and encoded again in the browser; the result is offered as a download."
+      },
+      {
+        "q": "Does compressing lose quality?",
+        "a": "Yes for JPEG and WebP, and that is where the size reduction comes from. PNG output is lossless, so a PNG screenshot will compress far less. Keep the original until you have checked the result."
+      },
+      {
+        "q": "Why did my image get bigger?",
+        "a": "Usually because the output was PNG, or because the source was already heavily compressed. Re-encoding an optimised JPEG at high quality can add bytes instead of removing them."
+      },
+      {
+        "q": "Which formats can I convert between?",
+        "a": "Whatever your browser can encode — JPEG, PNG and WebP in current versions. If a format is missing from the choice, the browser cannot write it."
+      }
+    ]
+  },
+  "other": {
+    "metaTitle": "Everyday Tools — Timers, Pickers and Text Generators",
+    "metaDescription": "Everyday utilities: countdown timer, stopwatch, pomodoro, random picker, resume builder, pet age, meta tags, robots.txt, privacy policy and hashtags.",
+    "intro": [
+      "The catch-all category: three timers (countdown, stopwatch and pomodoro), a random picker for numbers or lists, a resume builder, dog and cat age converters, five small generators — meta tags, robots.txt, a privacy policy skeleton, hashtags and YouTube titles — and an Open Graph preview tester.",
+      "The generators work the same way: you fill in the fields, they produce text you copy into your own project, and nothing is published anywhere. The privacy policy generator assembles a skeleton, not legal advice, because it cannot know which data your site actually collects."
+    ],
+    "popularLabel": "Popular everyday tools",
+    "popular": [
+      {
+        "slug": "countdown-timer",
+        "label": "Countdown"
+      },
+      {
+        "slug": "stopwatch",
+        "label": "Stopwatch"
+      },
+      {
+        "slug": "pomodoro-timer",
+        "label": "Pomodoro"
+      },
+      {
+        "slug": "random-generator",
+        "label": "Random picker"
+      },
+      {
+        "slug": "resume-builder",
+        "label": "Resume builder"
+      },
+      {
+        "slug": "meta-tag-generator",
+        "label": "Meta tags"
+      }
+    ],
+    "highlightsTitle": "What is in this category",
+    "highlights": [
+      {
+        "title": "Timers",
+        "body": "The countdown runs down to zero, the stopwatch runs up, and the pomodoro timer alternates work and break blocks so you do not have to watch a clock. All three work on the open page."
+      },
+      {
+        "title": "Pickers and age converters",
+        "body": "The random generator draws numbers or picks from a list you paste; the dog and cat age tools map an animal's age onto a human equivalent instead of multiplying by seven, which ignores how much faster the first year passes."
+      },
+      {
+        "title": "Small generators",
+        "body": "Meta tags with title, description and Open Graph fields; a robots.txt assembled from allow and disallow rules plus a sitemap line; a privacy policy skeleton with the sections a policy normally has; hashtags and YouTube titles sized for their platforms. The Open Graph tester renders a link preview from the tags you paste in."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is the privacy policy generator legal advice?",
+        "a": "No. It assembles a skeleton with the sections a policy normally contains. The wording has to match what your site actually collects, which no generator can know, so have a lawyer review it before you publish."
+      },
+      {
+        "q": "Does the resume builder keep my CV?",
+        "a": "It keeps a draft in your browser's local storage so a reload does not lose it, and the finished resume is downloaded from the page. Nothing is sent to a server, so keep your own copy of the file."
+      },
+      {
+        "q": "Why convert a pet's age at all?",
+        "a": "The familiar seven-dog-years rule ignores that a dog ages roughly fifteen human years in its first year and much more slowly afterwards. The converter follows that curve, which is why a one-year-old and a ten-year-old dog do not map linearly."
+      },
+      {
+        "q": "What does the Open Graph preview tester check?",
+        "a": "It renders how a shared link would look from the title, description and image you paste in. It does not fetch the URL, so the preview comes from the tags you provide rather than from the live page."
+      }
+    ]
+  },
+  "pdf-tools": {
+    "metaTitle": "PDF Tools — Compress, Split, Merge and Convert",
+    "metaDescription": "Compress, split, merge, rotate, reorder and convert PDFs, extract text or strip metadata, all processed in your browser so the file never leaves your device.",
+    "intro": [
+      "Seven PDF tools: compress, split and merge, rotate pages, reorder pages, extract text, convert pages to images, and remove metadata. The document is read and written in the browser with pdf-lib and pdf.js, so the file is never uploaded — which matters when it is a contract, a payslip or an identity document.",
+      "What each one changes: compression re-encodes what can be re-encoded and leaves the rest; split cuts at page boundaries you give it and merge concatenates files in the order you choose; rotate and reorder rearrange pages without touching their content; text extraction returns the text layer, so a scanned page comes back empty; the metadata remover deletes author, title, producer and date fields."
+    ],
+    "popularLabel": "Popular PDF tools",
+    "popular": [
+      {
+        "slug": "pdf-split-merge",
+        "label": "Split and merge"
+      },
+      {
+        "slug": "pdf-compressor",
+        "label": "Compress"
+      },
+      {
+        "slug": "pdf-to-image",
+        "label": "PDF to image"
+      },
+      {
+        "slug": "pdf-text-extractor",
+        "label": "Extract text"
+      },
+      {
+        "slug": "pdf-rotator",
+        "label": "Rotate"
+      },
+      {
+        "slug": "pdf-metadata-remover",
+        "label": "Remove metadata"
+      }
+    ],
+    "highlightsTitle": "What these tools do",
+    "highlights": [
+      {
+        "title": "Size and structure",
+        "body": "Compression rewrites the document's streams to shrink the file; splitting cuts one document into several at the page numbers you give, and merging joins several documents into one in the order you list them."
+      },
+      {
+        "title": "Pages",
+        "body": "Rotate turns individual pages or all of them by 90, 180 or 270 degrees, and reorder moves pages into a new sequence. Both work on the page tree, so the content itself is untouched."
+      },
+      {
+        "title": "Content and privacy",
+        "body": "Text extraction pulls out the text layer, which is why a scan without OCR returns nothing; the metadata remover strips author, title, subject, keywords, producer and dates before you save the file."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Are my PDFs uploaded to a server?",
+        "a": "No. The file is opened with the browser's File API and processed with pdf-lib in the page; only the result is written back to your device."
+      },
+      {
+        "q": "Why is the extracted text empty?",
+        "a": "Because the page has no text layer. A scanned document is an image, and pulling text out of it needs OCR, which these tools do not perform."
+      },
+      {
+        "q": "Does compression reduce quality?",
+        "a": "It can. Most of the saving comes from re-encoding images at a lower quality, so check the result before you send it. A file that is mostly text will shrink much less."
+      },
+      {
+        "q": "Does removing metadata make a file anonymous?",
+        "a": "No. It removes the fields you can edit — author, title, producer, dates — but the content, embedded fonts and annotations remain. Use it as one step rather than as a guarantee."
+      }
+    ]
+  },
+  "text-tools": {
+    "metaTitle": "Text Tools — Word Counter, Case, Diff and Readability",
+    "metaDescription": "Free text tools for counting words and characters, changing case, comparing two versions, removing duplicates, readability scores and slug conversion.",
+    "intro": [
+      "Thirty text tools for the editing jobs that come up constantly: counting words, characters, sentences and reading time; switching case, making a slug or converting to fancy Unicode characters; removing duplicate lines, sorting lists and pulling email addresses out of a block of text; comparing two versions and marking what changed; scoring readability; and generating lorem ipsum, names, bios, outlines and ASCII art.",
+      "These pages are plain text in, plain text out. The text is processed in the browser and never uploaded, which is why it is safe to paste a draft, a client brief or a list of addresses. Two pages are heuristic rather than definitive: the AI-content detector and the plagiarism checker look at patterns inside the text you paste. Neither searches the web and neither can prove authorship, so treat a score as one weak signal among several."
+    ],
+    "popularLabel": "Popular text tools",
+    "popular": [
+      {
+        "slug": "word-counter",
+        "label": "Word counter"
+      },
+      {
+        "slug": "case-converter",
+        "label": "Case converter"
+      },
+      {
+        "slug": "text-diff",
+        "label": "Diff"
+      },
+      {
+        "slug": "bullets-to-paragraph",
+        "label": "Bullets to paragraph"
+      },
+      {
+        "slug": "readability-score-checker",
+        "label": "Readability"
+      },
+      {
+        "slug": "remove-duplicate-lines",
+        "label": "Remove duplicates"
+      }
+    ],
+    "highlightsTitle": "What these tools do",
+    "highlights": [
+      {
+        "title": "Counting and cleaning",
+        "body": "Word, character, sentence and paragraph counts with an estimated reading time; duplicate-line removal that keeps the first occurrence; sorting and de-duplicating lists; and an email extractor that pulls every address out of a block of text."
+      },
+      {
+        "title": "Transforming",
+        "body": "Case conversion across upper, lower, title, sentence, camel, snake and kebab; slug generation; conversion to Unicode styles such as script, fraktur and circled letters, with a reverse mode; and bullets to paragraph, which joins list items into sentences instead of only deleting the markers."
+      },
+      {
+        "title": "Comparing and scoring",
+        "body": "The diff tool lines two versions up and marks insertions and deletions, the compare page reports how similar they are, and the readability pages return a grade level for the text you paste. The essay and headline pages apply the same idea to a specific job."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Is my text uploaded?",
+        "a": "No. Every page works on the text in your browser. Nothing is saved server-side, and analytics records only that a page was opened."
+      },
+      {
+        "q": "How does the AI-content detector work?",
+        "a": "It measures patterns that machine-written text tends to produce — uniform sentence length, repeated connectors, low variation between sentences — and returns a score from those measurements. It is a heuristic, not a model trained on a vendor's data, and it cannot prove who wrote a passage: human editing breaks most of the same patterns."
+      },
+      {
+        "q": "Does the plagiarism checker search the web?",
+        "a": "No. It compares the text with itself — repeated sentences, near-duplicate paragraphs, quotation patterns — and cannot know whether a passage appears somewhere else online. Checking against published sources needs a service with a web index."
+      },
+      {
+        "q": "What counts as a word?",
+        "a": "A run of non-whitespace characters, the same rule word processors use, so a hyphenated compound counts once. Chinese, Japanese and Thai do not separate words with spaces, so whitespace counts under-report those languages — use a character count instead."
+      }
+    ]
+  }
+}

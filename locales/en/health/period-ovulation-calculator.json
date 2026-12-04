@@ -1,0 +1,83 @@
+{
+  "title": "Period & Ovulation Calculator",
+  "seoTitle": "Period & Ovulation Calculator",
+  "quickAnswer": "Estimate ovulation, the fertile window, and your next period from the first day of your last period and your average cycle length. Ovulation is placed 14 days before the next period.",
+  "seeAlso": [
+    {
+      "href": "/health/pregnancy-calculator/",
+      "label": "Pregnancy calculator"
+    },
+    {
+      "href": "/health/bmi-calculator/",
+      "label": "BMI calculator"
+    }
+  ],
+  "seoDescription": "Predict your next period, ovulation day, and most fertile days. Free menstrual cycle tracker — supports irregular cycles, shows fertile window and safe...",
+  "seoKeywords": "Track your menstrual cycle, predict ovulation, fertile window, and next period. Free period tracker for women.",
+  "intro": "Trying to conceive, avoid pregnancy naturally, or just understand your body better? Knowing when you ovulate is the single most powerful piece of information about your fertility. Our period and ovulation calculator predicts your fertile window, next period date, and ovulation day based on your cycle history. No invasive tracking, no expensive test strips — just enter your last period date and average cycle length, and we do the rest. Whether you are planning a pregnancy, practicing fertility awareness, or simply want to know why your mood and energy shift throughout the month, this tool gives you a clear, personalized menstrual cycle map you can actually use.",
+  "whatIs": "The menstrual cycle is a monthly hormonal cycle that prepares the body for potential pregnancy. A typical cycle lasts 21 to 35 days, with 28 days being the population average. The cycle has four phases: menstruation (days 1 to 5, when the uterine lining sheds), the follicular phase (days 1 to 13, when follicles mature in the ovaries), ovulation (around day 14 in a 28-day cycle, when a mature egg is released), and the luteal phase (days 15 to 28, when the uterine lining thickens to support potential implantation).\n\nOvulation occurs when a surge in luteinizing hormone (LH) triggers the release of a mature egg from the dominant follicle. The egg survives for only 12 to 24 hours after release, but sperm can live in the female reproductive tract for up to 5 days, creating a fertile window of roughly 6 days: the 5 days before ovulation plus ovulation day itself. This is why timing intercourse in the days leading up to ovulation maximizes conception chances.\n\nOur calculator uses the calendar rhythm method: it estimates ovulation by subtracting 14 days from your expected next period date (since the luteal phase is relatively fixed at 14 days for most women, regardless of total cycle length). For a 28-day cycle, ovulation falls around day 14. For a 32-day cycle, around day 18. For a 26-day cycle, around day 12. The fertile window is calculated as ovulation day minus 5 through ovulation day plus 1. This method is about 76 to 88 percent accurate for women with regular cycles but less reliable for those with irregular cycles, PCOS, or recent hormonal changes.",
+  "formula": [
+    "Ovulation = last period + (cycle − 14) days",
+    "Fertile window = ovulation − 5 days to ovulation + 1 day",
+    "Next period = last period + cycle days"
+  ],
+  "howToUse": [
+    "Enter the first day of your last menstrual period (LMP). This is the day bleeding started, not the day it ended. If you are unsure, use the first day you needed a pad or tampon.",
+    "Enter your average cycle length in days. This is the number of days from the first day of one period to the first day of the next. Track at least 3 to 4 cycles for an accurate average. If your cycles vary by more than 7 days, the prediction will be less precise.",
+    "Enter your average luteal phase length if you know it (typically 12 to 16 days, with 14 being the default). The luteal phase is the time between ovulation and your next period. Women with consistently short luteal phases (under 10 days) may have fertility concerns.",
+    "Click Calculate to see your results. The tool displays your predicted ovulation date, fertile window (the 6 days when conception is most likely), and your next expected period date.",
+    "Use the fertile window for conception timing. Having intercourse every 1 to 2 days during the 5 days before ovulation and on ovulation day itself gives the highest probability of conception — roughly 25 to 30 percent per cycle for healthy couples under 35.",
+    "Track your actual cycle against predictions over several months. If predictions consistently miss your real ovulation by more than 2 days, consider using ovulation predictor kits (OPKs) or basal body temperature (BBT) charting for more precision.",
+    "Note that stress, illness, travel, hormonal medications, and significant weight changes can shift ovulation earlier or later than predicted. The calculator provides estimates based on your historical pattern, not a guarantee for any single cycle."
+  ],
+  "faq": [
+    {
+      "q": "Can I get pregnant during my period?",
+      "a": "It is unlikely but not impossible. Sperm can survive up to 5 days in the reproductive tract, and if you have a short cycle (21 to 24 days) and ovulate early (day 7 to 10), intercourse toward the end of your period could result in pregnancy. This is more common in women with irregular cycles. For those trying to avoid pregnancy, the calendar method alone is not considered reliable enough — typical use failure rate is around 24 percent per year. Combine with cervical mucus observation or barrier methods for better protection."
+    },
+    {
+      "q": "How do I know if I actually ovulated?",
+      "a": "The most accessible signs are: changes in cervical mucus (becomes clear, stretchy, and egg-white-like around ovulation), a slight rise in basal body temperature (0.3 to 0.5 degrees Celsius) sustained for at least 3 days after ovulation, mild pelvic pain or twinges (mittelschmerz) on one side, and increased libido. Ovulation predictor kits (OPKs) detect the LH surge 24 to 36 hours before ovulation and are the most reliable home method. Blood tests measuring progesterone levels (above 3 ng/mL confirms ovulation occurred) are the clinical gold standard."
+    },
+    {
+      "q": "My cycles are irregular. Can I still use this calculator?",
+      "a": "You can, but predictions will be less accurate. Irregular cycles (varying by more than 7 to 9 days) make calendar-based prediction unreliable. If your cycles are consistently irregular, consider tracking basal body temperature daily, using ovulation predictor kits, or consulting a gynecologist to rule out conditions like PCOS, thyroid disorders, or hypothalamic amenorrhea. Women with PCOS often have long, unpredictable cycles and may ovulate infrequently, making natural timing methods particularly challenging."
+    },
+    {
+      "q": "What is the best time to have intercourse for conception?",
+      "a": "Research from the New England Journal of Medicine shows that the highest conception rates occur with intercourse on the 2 days immediately before ovulation (ovulation day minus 2 and minus 1). Having sex every other day throughout the fertile window (days 10 to 15 of a typical 28-day cycle) is a practical approach that balances sperm quality with timing. Daily intercourse during the fertile window is also fine — sperm count does not drop significantly with daily ejaculation in healthy men. The key is not to wait until the exact ovulation day, as the egg only survives 12 to 24 hours."
+    },
+    {
+      "q": "Can stress delay ovulation?",
+      "a": "Yes, significantly. Physical or emotional stress activates the hypothalamic-pituitary-adrenal (HPA) axis, which can suppress the release of gonadotropin-releasing hormone (GnRH) from the hypothalamus. Without adequate GnRH signaling, the LH surge that triggers ovulation may be delayed or absent entirely. This is why women under chronic stress, those who have experienced rapid weight loss, or those training for endurance athletics often experience delayed ovulation or missed periods (functional hypothalamic amenorrhea). Once the stressor is removed, cycles typically return to normal within 1 to 3 months."
+    }
+  ],
+  "disclaimer": "This period and ovulation calculator is intended for general informational and educational purposes only. It is not a substitute for professional medical advice, diagnosis, or fertility treatment. Calendar-based fertility awareness methods have a typical-use failure rate of 12 to 24 percent for pregnancy prevention. This calculator cannot detect actual ovulation — it only estimates based on cycle history. Women with irregular cycles, PCOS, endometriosis, or other reproductive health conditions should consult a gynecologist or reproductive endocrinologist for personalized fertility guidance. If you have been trying to conceive for 12 months (or 6 months if over 35) without success, seek professional fertility evaluation.",
+  "keywords": [
+    "ovulation calculator online",
+    "fertile window calculator",
+    "period tracker calculator",
+    "ovulation calendar",
+    "most fertile days calculator",
+    "conceive calculator",
+    "ovulation cycle calculator",
+    "period cycle tracker",
+    "ovulation test calculator",
+    "fertility calendar online",
+    "next period calculator",
+    "ovulation day calculator",
+    "irregular period ovulation",
+    "conception window",
+    "female cycle tracker",
+    "ovulation predictor",
+    "fertile days after period",
+    "menstrual cycle calculator"
+  ],
+  "examples": [
+    {
+      "input": "Last period: 2026-01-01; cycle: 28 days",
+      "calculation": "Ovulation = Jan 1 + 14 days; fertile window = Jan 10 to Jan 16; next period = Jan 1 + 28 days",
+      "result": "Ovulation Jan 15; fertile Jan 10–16; next period Jan 29"
+    }
+  ]
+}

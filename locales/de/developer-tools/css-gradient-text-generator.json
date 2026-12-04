@@ -1,0 +1,72 @@
+{
+  "title": "CSS-Textverlaufsgenerator",
+  "seoTitle": "CSS-Textverlaufsgenerator",
+  "seoDescription": "Kostenloser Online-CSS-Textverlaufsgenerator. Erstellen Sie schöne Verlaufstexteffekte mit benutzerdefinierten Farben, Richtungen und Codevorschau.",
+  "seoKeywords": "CSS-Verlaufstext, Verlaufstextgenerator, Textverlaufseffekt, CSS-Textfarbverlauf, Verlaufsschrifteffekt, Webtextstyling",
+  "intro": "Erstellen Sie atemberaubende Verlaufstexteffekte für Ihre Webprojekte mit unserem kostenlosen Online-CSS-Verlaufstextgenerator. Mit diesem leistungsstarken Tool können Sie schöne, anpassbare Verlaufsfarben generieren, die mit reinem CSS auf Text angewendet werden. Egal, ob Sie auffällige Überschriften, Call-to-Action-Buttons oder kreative Typografie für Ihre Website entwerfen, mit diesem Generator können Sie unglaublich einfach professionelle Ergebnisse erzielen, ohne manuell Code schreiben zu müssen. Wählen Sie einfach Ihre Farben aus, passen Sie die Richtung und den Spread an und erhalten Sie sofort eine produktionsbereite CSS-Ausgabe. Das Werkzeug unterstützt lineare Verläufe, radiale Verläufe und konische Verläufe mit vollständiger Kontrolle über Farbstopps, Winkel und Deckkraft. Perfekt für Designer, Entwickler und Vermarkter, die ihren Webinhalten ein visuelles Flair verleihen möchten.",
+  "whatIs": "Der CSS-Verlaufstextgenerator ist ein spezialisiertes Webtool, das CSS-Code zum Anwenden von Verlaufsfarben auf Textelemente erstellt. Im Gegensatz zu einfarbigem Text wechselt Verlaufstext reibungslos zwischen zwei oder mehr Farben und erzeugt visuell auffällige Effekte, die jedes Design hervorheben können. Das Tool generiert CSS mithilfe der Hintergrundclip: Text-Technik in Kombination mit Farbe: transparent, der browserübergreifenden Standardmethode zum Erzielen von Verlaufstexteffekten. Es unterstützt mehrere Verlaufstypen, einschließlich linearer Verläufe mit anpassbaren Winkeln von 0 bis 360 Grad, radialer Verläufe mit Optionen für Kreis- und Ellipsenformen und konischer Verläufe für kreisdiagrammartige Farbverteilungen. Benutzer können unbegrenzt viele Farbstopps hinzufügen, ihre Positionen anpassen und die gesamte Verlaufsstreuung steuern. Das generierte CSS enthält Herstellerpräfixe für maximale Browserkompatibilität und unterstützt Chrome, Firefox, Safari, Edge und Opera.",
+  "howToUse": [
+    "Öffnen Sie das CSS—Textverlaufsgenerator-Tool in Ihrem Webbrowser - keine Installation oder Konto erforderlich.",
+    "Wählen Sie Ihren Verlaufstyp: Wählen Sie Linear, Radial oder Konisch aus der Auswahl des Verlaufstyps aus.",
+    "Wählen Sie Ihre Verlaufsfarben mit der Farbauswahl aus — fügen Sie mehrere Farbstopps hinzu, indem Sie auf die Schaltfläche Hinzufügen klicken und jede Stoppposition anpassen.",
+    "Passen Sie die Verlaufsrichtung an, indem Sie den Winkelregler ziehen oder einen bestimmten Gradwert (0-360 Grad) für eine präzise Steuerung eingeben.",
+    "Passen Sie zusätzliche Einstellungen wie Verlaufsform, -größe und -position für radiale und konische Verläufe an.",
+    "Kopieren Sie den generierten CSS-Code mit der Ein-Klick-Kopierschaltfläche und fügen Sie ihn in Ihr Stylesheet ein."
+  ],
+  "faq": [
+    {
+      "q": "Ist der CSS Gradient Text Generator kostenlos zu benutzen?",
+      "a": "Ja, dieses Tool ist völlig kostenlos, ohne versteckte Gebühren, Abonnements oder Nutzungsbeschränkungen. Sie können ohne Einschränkungen so viele Verlaufstexteffekte generieren, wie Sie benötigen. Es ist keine Kontoerstellung erforderlich und alle Funktionen sind sofort nach dem Öffnen des Tools in Ihrem Browser verfügbar."
+    },
+    {
+      "q": "Welche Browser unterstützen CSS-Verlaufstexteffekte?",
+      "a": "CSS-Verlaufstexteffekte werden in allen modernen Browsern unterstützt, einschließlich Chrome 4+, Firefox 3.6+, Safari 4+, Edge 12+, Opera 12+ und iOS Safari 3.2+. Das generierte CSS enthält geeignete Herstellerpräfixe, um maximale Kompatibilität zu gewährleisten. Bei älteren Browsern wird der Text elegant auf eine Volltonfarbe zurückgesetzt, ohne das Design zu beeinträchtigen."
+    },
+    {
+      "q": "Kann ich das generierte CSS in kommerziellen Projekten verwenden?",
+      "a": "Absolut. Der gesamte von diesem Tool generierte CSS-Code kann kostenlos in persönlichen, kommerziellen und Unternehmensprojekten verwendet werden, ohne dass eine Zuordnung erforderlich ist. Es gibt keine Lizenzbeschränkungen — Sie können die Ausgabe in Kundenprojekten, SaaS-Anwendungen und anderen kommerziellen Bestrebungen verwenden."
+    },
+    {
+      "q": "Wie mache ich meinen Verlaufstext zugänglich?",
+      "a": "Um die Barrierefreiheit zu gewährleisten, überprüfen Sie immer, ob Ihr Verlaufstext einen ausreichenden Kontrast zum Hintergrund aufweist. Verwenden Sie ein Kontrastprüfungstool, um zu überprüfen, ob der hellste Teil Ihres Verlaufs den WCAG 2.1 AA-Standards entspricht (Verhältnis 4,5: 1 für normalen Text, 3: 1 für großen Text). Vermeiden Sie Farben, die in der Leuchtdichte zu ähnlich sind."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen linearen, radialen und konischen Gradienten?",
+      "a": "Lineare Verläufe übertragen Farben entlang einer geraden Linie in einem bestimmten Winkel. Radiale Gradienten strahlen von einem zentralen Punkt in einem kreisförmigen oder elliptischen Muster nach außen ab. Konische Verläufe drehen Farben um einen zentralen Punkt wie ein Farbrad oder ein Kreisdiagramm. Jeder Typ erzeugt einen unterschiedlichen visuellen Effekt für verschiedene Designzwecke."
+    },
+    {
+      "q": "Verarbeitet dieses Tool Daten auf einem Server?",
+      "a": "Nein, die gesamte Verarbeitung erfolgt vollständig in Ihrem Browser mit JavaScript. Es werden keine Farbauswahl, Verlaufskonfigurationen oder andere Daten an einen Server übertragen. Dies gewährleistet vollständige Privatsphäre und bedeutet, dass das Tool auch dann funktioniert, wenn Sie offline sind."
+    }
+  ],
+  "keywords": [
+    "CSS Verlaufstext",
+    "Verlaufstextgenerator",
+    "textverlaufseffekt",
+    "CSS-Textfarbe",
+    "verlaufsschrift",
+    "Webtextgestaltung",
+    "text mit Farbverlauf",
+    "CSS Hintergrund-Clip",
+    "Verlaufsüberschrift",
+    "texteffekt CSS",
+    "mehrfarbiger Farbverlauf",
+    "radialer Verlaufstext",
+    "linearer Verlaufstext",
+    "CSS-Textgestaltung",
+    "Verlaufstypografie"
+  ],
+  "disclaimer": "Generierter CSS-Code wird unverändert bereitgestellt. Testen Sie vor dem produktiven Einsatz immer in Zielbrowsern.",
+  "examples": [
+    {
+      "input": "Linear 135deg: #667eea → #764ba2",
+      "calculation": "Define angle 135° → Interpolate between 2 colors → Apply to text",
+      "result": "background:linear-gradient(135deg,#667eea,#764ba2); -webkit-background-clip:text; color:transparent"
+    },
+    {
+      "input": "Radial circle: #f093fb 0%, #f5576c 100%",
+      "calculation": "Radial gradient from center → Color stops at 0% and 100% → Mask to text",
+      "result": "background:radial-gradient(circle,#f093fb 0%,#f5576c 100%); background-clip:text; -webkit-text-fill-color:transparent"
+    }
+  ]
+}

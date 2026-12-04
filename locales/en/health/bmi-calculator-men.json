@@ -1,0 +1,69 @@
+{
+  "title": "BMI Calculator for Men",
+  "seoTitle": "BMI Calculator for Men",
+  "seoDescription": "Free BMI calculator for men with muscle mass context, waist-to-height ratio, and age-adjusted healthy weight guidelines. Know your real health numbers.",
+  "seoKeywords": "BMI calculator, body mass index, BMI checker, healthy weight range, BMI chart, calculate BMI online, BMI formula, overweight checker, obesity calculator, weight health tool, BMI for men, men's healthy weight, male BMI calculator, muscle mass BMI, waist to height ratio, men's body composition",
+  "intro": "Most BMI calculators treat everyone the same — but men carry more muscle and less body fat than women at the same BMI, which means the standard categories can be misleading for guys. Our BMI calculator for men adds context that matters: waist-to-height ratio guidelines, muscle mass considerations, and male-specific health risk thresholds. For men, abdominal fat is the real danger — a BMI in the normal range can mask dangerous visceral fat if your waist circumference is too high. This tool combines BMI with additional male health indicators so you get a clearer picture than BMI alone can provide. Whether you are a gym regular, a weekend warrior, or just getting started on fitness, know your numbers in the context of men's health.",
+  "whatIs": "BMI for men follows the same formula as everyone else — weight divided by height squared — but interpretation differs. Men typically have 10-20% more muscle mass and lower body fat than women at identical BMI values. Research suggests the optimal BMI range for men may be slightly higher, around 20-25 for younger men and 22-27 for men over 50. The waist-to-height ratio is particularly important for men: keeping your waist circumference below half your height significantly reduces cardiovascular and diabetes risk. Men tend to accumulate fat around the abdomen (visceral fat), which is metabolically active and linked to higher risks of heart disease, type 2 diabetes, and certain cancers — even at BMIs that appear normal. This is why doctors now recommend the waist-to-height ratio alongside BMI for men.",
+  "howToUse": [
+    "Select male as your biological sex to get male-adjusted reference ranges.",
+    "Enter your age — recommendations vary by age group for men.",
+    "Choose metric or imperial units and enter your height precisely.",
+    "Enter your current weight, ideally from a morning weigh-in.",
+    "Optionally enter your waist circumference for a waist-to-height ratio calculation.",
+    "Click Calculate to see your BMI alongside the male-specific context and health risk assessment."
+  ],
+  "faq": [
+    {
+      "q": "How much does muscle mass affect BMI in men?",
+      "a": "Significantly. Muscle is denser than fat, so very muscular men often register as overweight or even obese on the BMI scale despite having low body fat. Studies show up to 30% of men classified as overweight by BMI have healthy body fat percentages. If you lift weights regularly or play strength sports, consider tracking body fat percentage and waist circumference alongside BMI for a more accurate health picture. A muscular man with a BMI of 26 may have a lower mortality risk than a sedentary man with a BMI of 23."
+    },
+    {
+      "q": "What waist-to-height ratio should men aim for?",
+      "a": "The rule of thumb for men is to keep your waist circumference below 50% of your height. So a 6-foot (72-inch) man should keep his waist below 36 inches. More recent research suggests even stricter targets: below 46% of height for optimal metabolic health, and above 55% significantly increases risk of hypertension, type 2 diabetes, and cardiovascular disease. This ratio predicts health risk better than BMI alone because it captures the dangerous visceral fat that accumulates around abdominal organs."
+    },
+    {
+      "q": "At what BMI should men be concerned about health risks?",
+      "a": "For men, research shows the lowest all-cause mortality occurs around BMI 22-25 for younger men and 24-27 for men over 65. A BMI above 30 carries significantly increased risk regardless of age for metabolic syndrome, heart disease, and certain cancers. A BMI below 20 in men may indicate underweight-related issues like weakened immunity and bone loss. But remember — BMI is just one piece. Combine it with waist circumference, blood pressure, fasting glucose, and lipid panel for a complete risk assessment."
+    },
+    {
+      "q": "How often should men check their BMI?",
+      "a": "Adult men should check BMI at least once a year during routine health screenings. More frequent monitoring is recommended if you are actively losing or gaining weight, starting a new exercise program, or managing a weight-related condition like metabolic syndrome or pre-diabetes. Tracking BMI trends over time gives more useful information than any single measurement — a steady increase of 1-2 BMI points per decade warrants lifestyle adjustments before it becomes a clinical concern."
+    }
+  ],
+  "disclaimer": "This BMI calculator is intended for general informational and educational purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment. BMI is a screening tool with known limitations — it does not directly measure body fat, account for muscle mass, bone density, or fat distribution. Always consult a qualified healthcare provider before making decisions about your weight, diet, or exercise routine. If your BMI falls outside the normal range, please seek personalized guidance from a doctor or registered dietitian.",
+  "keywords": [
+    "bmi calculator",
+    "body mass index",
+    "bmi checker",
+    "healthy weight",
+    "weight calculator",
+    "bmi chart",
+    "bmi formula",
+    "obesity check",
+    "underweight check",
+    "fitness tool",
+    "metabolic health",
+    "weight status",
+    "bmi categories",
+    "bmi ranges",
+    "body composition"
+  ],
+  "examples": [
+    {
+      "input": "Weight: 75 kg, Height: 175 cm",
+      "calculation": "BMI=75/(1.75)²=24.5",
+      "result": "BMI=24.5 → Normal"
+    },
+    {
+      "input": "Weight: 60 kg, Height: 162 cm",
+      "calculation": "BMI=60/(1.62)²=22.9",
+      "result": "BMI=22.9 → Normal"
+    },
+    {
+      "input": "Weight: 90 kg, Height: 170 cm",
+      "calculation": "BMI=90/(1.7)²=31.1",
+      "result": "BMI=31.1 → Obese"
+    }
+  ]
+}

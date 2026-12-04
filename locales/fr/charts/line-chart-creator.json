@@ -1,0 +1,72 @@
+{
+  "title": "Graphique linéaire en ligne",
+  "seoTitle": "Graphique linéaire en ligne — Créateur gratuit",
+  "quickAnswer": "Saisissez un libellé et une valeur par point : la ligne passe par chaque point, avec un point et un libellé sous chacun, et se redessine à chaque frappe. Une seule série, aucun fichier envoyé.",
+  "seoDescription": "Créez un graphique linéaire en ligne : un libellé et une valeur par point, la courbe se redessine aussitôt. Gratuit, sans inscription.",
+  "seoKeywords": "graphique linéaire, graphique linéaire en ligne, créer un graphique linéaire, diagramme linéaire, graphique de tendance",
+  "intro": "Tracez une série de valeurs et lisez la tendance d'un coup d'œil. Chaque ligne du tableau est un point : le libellé se place sous l'axe horizontal, la valeur détermine sa hauteur. Une semaine de trafic ou dix ans de prix deviennent une courbe lisible en quelques secondes. L'échelle verticale est recalculée à partir de la valeur maximale saisie et chaque modification redessine le graphique immédiatement. Tout se passe dans la page : rien n'est envoyé à un serveur et aucune inscription n'est nécessaire.",
+  "whatIs": "Un graphique linéaire place des points sur deux axes et les relie par des segments droits : la direction et la pente sont donc ce que l'œil remarque d'abord. Cet outil reste volontairement minimal. Il ne gère qu'une seule série, tracée en une ligne bleue avec un point sur chaque valeur, l'axe horizontal portant vos libellés et l'axe vertical allant de 0 jusqu'à la valeur la plus haute. Comme l'échelle part toujours de zéro, comparer deux jeux de données demande de lire les nombres plutôt que de superposer deux graphiques. Pour plusieurs séries, une légende ou des aires colorées, utilisez plutôt le graphique en aires ou le diagramme en barres.",
+  "howToUse": [
+    "Saisissez un libellé dans le premier champ — un jour, une date ou un nom de catégorie — puis le nombre correspondant dans le second, et appuyez sur Ajouter.",
+    "Répétez l'opération pour chaque point : la ligne se redessine après chaque modification, vous pouvez donc construire la série valeur par valeur.",
+    "Modifiez un libellé ou une valeur dans la liste ci-dessous, ou supprimez une ligne avec le bouton ✕ : le tracé suit immédiatement.",
+    "Lisez la tendance : la hauteur de chaque point vaut sa valeur divisée par la plus grande valeur saisie, donc le segment le plus raide correspond au plus grand écart.",
+    "Faites une capture d'écran ou imprimez la page pour réutiliser le graphique dans un document : cette version n'a pas de bouton d'export d'image."
+  ],
+  "faq": [
+    {
+      "q": "Comment faire un graphique linéaire en ligne ?",
+      "a": "Saisissez un libellé d'axe horizontal puis la valeur correspondante, et répétez pour chaque point. Le tracé se met à jour à chaque frappe, sans bouton de validation : la ligne apparaît dès qu'il y a au moins deux points."
+    },
+    {
+      "q": "Comment l'échelle verticale est-elle calculée ?",
+      "a": "L'axe vertical va toujours de 0 jusqu'à la valeur maximale de vos données, et la hauteur d'un point vaut sa valeur divisée par ce maximum. La forme reste donc comparable entre deux graphiques, mais une petite variation paraît plate lorsqu'une valeur domine largement les autres."
+    },
+    {
+      "q": "Peut-on tracer plusieurs séries sur le même graphique ?",
+      "a": "Non, cet outil ne trace qu'une seule ligne. Pour comparer deux jeux de données, tracez-les l'un après l'autre en gardant la même échelle, ou utilisez le constructeur de graphique en aires qui distingue visuellement les séries."
+    },
+    {
+      "q": "Peut-on lisser la courbe ou ajouter des marqueurs ?",
+      "a": "Non : la ligne est toujours composée de segments droits entre vos points, avec un point sur chacun. Le segment droit montre la valeur exacte, alors qu'une courbe lissée suggérerait des données intermédiaires que vous n'avez pas saisies."
+    },
+    {
+      "q": "Peut-on exporter le graphique en image ?",
+      "a": "Cette version dessine le graphique directement en SVG dans la page et ne propose pas de téléchargement d'image. Une capture d'écran ou la boîte de dialogue d'impression du navigateur suffit pour le réutiliser dans un rapport. Pour intégrer l'outil interactif complet sur votre site, le bloc « Intégrer cet outil » en bas de page fournit un extrait iframe."
+    }
+  ],
+  "keywords": [
+    "graphique linéaire",
+    "graphique linéaire en ligne",
+    "créer un graphique linéaire",
+    "diagramme linéaire",
+    "graphique de tendance",
+    "visualisation de données"
+  ],
+  "examples": [
+    {
+      "input": "Libellés Lun à Ven, valeurs 3, 7, 5, 12, 9",
+      "calculation": "Le maximum est 12 : la valeur de vendredi (9) se place aux trois quarts de la hauteur, celle de jeudi (12) touche le sommet",
+      "result": "Une seule ligne qui monte de 3 à 12 puis redescend à 9, avec un point et un libellé à chaque étape"
+    },
+    {
+      "input": "Libellés 2020 à 2024, valeurs 120, 150, 110, 180, 160",
+      "calculation": "Le maximum est 180 : la baisse de 2022 (110) est tracée à 61 % de la hauteur, le pic de 2023 (180) au sommet",
+      "result": "La baisse de 2022 et le pic de 2023 forment les deux segments les plus raides du graphique"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/fr/charts/bar-graph-generator/",
+      "label": "Générateur de diagramme en barres"
+    },
+    {
+      "href": "/fr/charts/area-chart-builder/",
+      "label": "Constructeur de graphique en aires"
+    },
+    {
+      "href": "/fr/charts/pie-chart-maker/",
+      "label": "Créateur de graphique circulaire"
+    }
+  ]
+}

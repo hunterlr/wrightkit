@@ -1,0 +1,85 @@
+{
+  "title": "Image Cropper",
+  "seoTitle": "Image Cropper",
+  "seoDescription": "Crop an image to an exact pixel rectangle in your browser: type X, Y, width and height, preview the result, then download a PNG. Nothing is uploaded.",
+  "seoKeywords": "image cropper, crop image, photo crop, picture cropper, Canvas API",
+  "intro": "This cropper takes a different route from the usual one: instead of dragging a selection box, you type four numbers — the top-left corner X and Y, plus the width and height, all in pixels. That suits the case where you already know which block you want, such as turning a 1920x1080 screenshot into a 1080x1080 square, or cutting a table out of a scanned page. The image is processed in the browser and never uploaded.",
+  "whatIs": "Under the hood it is the standard nine-argument canvas drawImage call: drawImage(img, sx, sy, sw, sh, 0, 0, sw, sh). The first four values describe the source rectangle, the last four the destination canvas; because they match, the crop does no scaling — one source pixel becomes one output pixel. The origin is the top-left of the image, X grows to the right and Y downwards, and the unit is the pixel, matching the dimensions you see in any image viewer. After upload the four fields are pre-filled with the full image size, so downloading without touching them returns a PNG the same size as the original. The two buttons do different jobs: Preview only paints the result onto the page so you can look at it, while Download actually builds the file, named cropped_yourfile.png. Preview never overwrites the original and never changes the numbers you typed. What it does not have: no drag-to-select box and no corner handles to pull; no aspect-ratio lock, so a square means typing the same width and height yourself; no rotation; no undo button — to get back to the whole image, re-upload the file, or type the original dimensions back in. Values are not clamped to the image. If X or Y falls outside it, or the width and height are larger than the source, the canvas is still created at the size you asked for and the part beyond the original is transparent. Check the preview before downloading rather than discovering a transparent strip afterwards. Output is always PNG, which means cropping a small region out of a JPEG can produce a file no smaller than the original; run the result through the image compressor if size matters.",
+  "howToUse": [
+    "Upload an image. The four fields fill in automatically as X=0, Y=0 and the full width and height.",
+    "Work out which block you want to keep and type its top-left corner into X and Y, measured from the top-left of the image.",
+    "Type the width and height of that block into Width and Height, in pixels.",
+    "Press Preview to see the result on the page; adjust the numbers and press it again if it is wrong.",
+    "Press Download to save cropped_yourfile.png.",
+    "To start over from the whole image, re-upload the file — that restores the default numbers."
+  ],
+  "seeAlso": [
+    { "href": "/image-tools/image-watermark/", "label": "Add a watermark" },
+    { "href": "/image-tools/image-resizer/", "label": "Resize an image" },
+    { "href": "/image-tools/image-converter/", "label": "Convert image format" },
+    { "href": "/image-tools/image-flip-rotate/", "label": "Flip or rotate an image" }
+  ],
+  "faq": [
+    {
+      "q": "Can I drag a box to select the crop area?",
+      "a": "No. This version has four number fields and no drag-select box or corner handles. Typing coordinates is faster when you know them and awkward when you do not."
+    },
+    {
+      "q": "Can I lock a 1:1 or 16:9 ratio?",
+      "a": "No. There is no ratio lock: for a square, type the same number for width and height; for 16:9, work the numbers out yourself."
+    },
+    {
+      "q": "Why is the output always a PNG?",
+      "a": "Because the download goes through the canvas PNG encoder. Cropping a small region from a JPEG can give you a PNG bigger than the original; run the compressor over it afterwards if that matters."
+    },
+    {
+      "q": "What if the numbers go past the edge of the image?",
+      "a": "The canvas is still created at the size you entered and anything beyond the original is transparent. Nothing is rejected or corrected, so look at the preview first."
+    },
+    {
+      "q": "Is there an undo?",
+      "a": "No undo button. You can retype the numbers at any time, and re-uploading the file restores the whole-image default."
+    },
+    {
+      "q": "Where does X and Y start from?",
+      "a": "From the top-left corner of the image, X to the right and Y downwards, counted in pixels of the original resolution."
+    },
+    {
+      "q": "Does cropping change the resolution?",
+      "a": "No. One source pixel maps to one output pixel, with no scaling. Use the image resizer if you also need to change the size."
+    },
+    {
+      "q": "Can I crop several images at once?",
+      "a": "No, one at a time. There is no batch queue."
+    },
+    {
+      "q": "Is the original file modified?",
+      "a": "No. The file you uploaded stays untouched; the download is a new file."
+    }
+  ],
+  "examples": [
+    {
+      "input": "1920x1080 screenshot, want a 1080x1080 square",
+      "calculation": "X=420, Y=0, W=1080, H=1080",
+      "result": "cropped_screenshot.png, 1080x1080"
+    },
+    {
+      "input": "800x600 image, want the top-left 400x300",
+      "calculation": "X=0, Y=0, W=400, H=300",
+      "result": "cropped_photo.png, 400x300"
+    },
+    {
+      "input": "300x200 image, width typed as 500 by mistake",
+      "calculation": "X=0, Y=0, W=500, H=200",
+      "result": "500x200 output with a transparent strip on the right"
+    }
+  ],
+  "keywords": [
+    "image cropper",
+    "crop images",
+    "photo crop",
+    "image trimming",
+    "picture cropper",
+    "online image tool"
+  ]
+}

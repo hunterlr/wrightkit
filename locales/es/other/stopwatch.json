@@ -1,0 +1,67 @@
+{
+  "title": "Cronómetro en línea",
+  "seoTitle": "Cronómetro en línea",
+  "seoDescription": "Use un cronómetro y cronómetro en línea gratuito con conteo de vueltas, tiempos divididos y precisión de milisegundos.",
+  "seoKeywords": "cronómetro en línea",
+  "intro": "A veces solo necesitas un cronómetro simple y confiable — sin funciones adicionales, sin desorden, solo iniciar, detener y reiniciar. Nuestro cronómetro en línea gratuito funciona directamente en tu navegador con precisión de milisegundos y una pantalla limpia y fácil de leer. Cronometra tus entrenamientos, registra cuánto tiempo toman las tareas, mide tus splits de speedrunning, o simplemente mira qué tan rápido puedes resolver ese rompecabezas. Funciona sin conexión después de cargarse, se inicia al instante y sigue funcionando incluso si cambias de pestaña o minimizas el navegador. Sin descargas, sin registros, sin tonterías.",
+  "whatIs": "Un cronómetro es una herramienta de seguimiento del tiempo que mide el tiempo transcurrido desde que lo inicias hasta que lo detienes. A diferencia de un temporizador de cuenta regresiva que funciona hacia atrás desde una duración establecida, un cronómetro cuenta hacia arriba desde cero, permitiéndote medir exactamente cuánto tiempo lleva algo. Nuestro cronómetro en línea muestra el tiempo en horas, minutos, segundos y milisegundos, brindándote precisión hasta la milésima de segundo. La herramienta funciona completamente en tu navegador usando las funciones de sincronización de JavaScript, lo que significa que se inicia instantáneamente, funciona sin conexión a internet después de cargar la página y no requiere instalación de software. Las personas usan cronómetros para una enorme variedad de actividades: cronometrar intervalos de ejercicio, medir cuánto tiempo toman las tareas de trabajo, medir tiempos de cocción, registrar divisiones de speedrunning, cronometrar presentaciones, hacer seguimiento de sesiones de estudio e incluso resolver debates sobre quién puede hacer algo más rápido. La simplicidad es el punto — un cronómetro hace una cosa y la hace bien, sin distracciones ni funciones innecesarias que se interpongan.",
+  "howToUse": [
+    "Haga clic en el botón de inicio para comenzar a cronometrar — la pantalla comienza inmediatamente a contar desde cero en horas, minutos, segundos y milisegundos.",
+    "Use el botón de vuelta o división para registrar tiempos intermedios sin detener el temporizador general, perfecto para rastrear intervalos o tiempos de segmento.",
+    "Pausa el cronómetro en cualquier momento presionando el botón de detener, luego reanuda exactamente donde lo dejaste sin perder ningún tiempo transcurrido.",
+    "Reinicia el cronómetro a cero cuando estés listo para comenzar una nueva sesión de tiempo, borrando todos los tiempos y vueltas anteriores.",
+    "Mantén el cronómetro funcionando en segundo plano — continúa midiendo el tiempo incluso si cambias a otra pestaña o minimizas la ventana del navegador."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tan preciso es este cronómetro?",
+      "a": "Nuestro cronómetro muestra el tiempo hasta el milisegundo (una milésima de segundo), lo cual es lo suficientemente preciso para prácticamente cualquier necesidad de medición de tiempo. La precisión real depende de tu navegador y dispositivo, pero las funciones de temporización de JavaScript son fiables con un margen de unos pocos milisegundos. Para una precisión de grado científico necesitarías equipo especializado, pero para entrenamientos, cocina, juegos y mediciones cotidianas, la precisión de milisegundos es más que suficiente."
+    },
+    {
+      "q": "¿Puedo registrar tiempos de vuelta?",
+      "a": "Sí — presiona el botón de vuelta mientras el cronómetro está funcionando para registrar el tiempo transcurrido actual sin detener el temporizador. Cada vuelta se guarda con su tiempo parcial y tiempo total transcurrido, lo que facilita la comparación de intervalos. Esto es especialmente útil para seguir vueltas de carrera, cronometrar rondas de entrenamiento o medir segmentos de una actividad más larga."
+    },
+    {
+      "q": "¿El cronómetro sigue funcionando si cierro la pestaña?",
+      "a": "El cronómetro sigue funcionando mientras la pestaña del navegador permanezca abierta, incluso si cambias a otra pestaña o minimizas el navegador. Sin embargo, si cierras la pestaña por completo, el temporizador se reinicia. Para mediciones de larga duración, mantén la pestaña abierta en segundo plano. La mayoría de los navegadores modernos mantienen las pestañas en segundo plano lo suficientemente activas para una medición precisa."
+    },
+    {
+      "q": "¿Cuál es el tiempo máximo que puede contar el cronómetro?",
+      "a": "El cronómetro puede contar indefinidamente — no hay límite superior. Seguirá contando horas, minutos, segundos y milisegundos mientras la pestaña permanezca abierta. Ya sea que estés midiendo un sprint de 10 segundos o un viaje por carretera de 10 horas, el cronómetro lo maneja sin problemas."
+    },
+    {
+      "q": "¿Puedo usar este cronómetro sin conexión?",
+      "a": "Sí — una vez que la página se ha cargado, el cronómetro funciona completamente sin conexión. Todo el tiempo es manejado por JavaScript que se ejecuta en tu navegador, sin necesidad de comunicación con el servidor. Esto lo hace perfecto para situaciones donde no tienes acceso a internet pero aún necesitas un cronometraje confiable, como medir entrenamientos en el gimnasio o actividades al aire libre."
+    }
+  ],
+  "keywords": [
+    "cronómetro en línea",
+    "cronómetro digital",
+    "cronómetro de vueltas",
+    "cronómetro gratuito",
+    "temporizador web",
+    "tiempo parcial",
+    "temporizador de precisión",
+    "temporizador deportivo",
+    "temporizador de cocina",
+    "temporizador de entrenamiento",
+    "cronómetro de milisegundos",
+    "cronómetro de cuenta ascendente",
+    "temporizador de juego",
+    "temporizador de experimento",
+    "temporizador de intervalos"
+  ],
+  "disclaimer": "La precisión del cronometraje depende del rendimiento del navegador y del sistema operativo. Para aplicaciones críticas que requieren precisión absoluta (investigación científica, competición deportiva oficial), utilice hardware de cronometraje dedicado. Esta herramienta está destinada a fines de cronometraje casual, educativo y personal.",
+  "examples": [
+    {
+      "input": "Duración: 5 minutos con 3 vueltas",
+      "calculation": "Iniciar temporizador, luego registrar tiempos de vuelta, luego detener, luego mostrar parciales",
+      "result": "Total: 5:00.32, Vueltas: 1:40.15, 1:39.88, 1:40.29"
+    },
+    {
+      "input": "Comparar: 2 cronómetros lado a lado",
+      "calculation": "Ejecutar dos cronómetros de forma independiente y luego resaltar la diferencia",
+      "result": "Cronómetro A: 3:21.45, Cronómetro B: 3:19.87 (diferencia: 1.58s)"
+    }
+  ]
+}

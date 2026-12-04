@@ -1,0 +1,80 @@
+{
+  "title": "Discount Calculator",
+  "seoTitle": "Discount Calculator",
+  "quickAnswer": "Find the sale price and the amount saved from an original price and discount percentage. Enter both values to see the final price instantly.",
+  "seeAlso": [
+    {
+      "href": "/finance/percentage-calculator/",
+      "label": "Percentage calculator"
+    },
+    {
+      "href": "/finance/tip-calculator/",
+      "label": "Tip calculator"
+    }
+  ],
+  "seoDescription": "Find the sale price and the amount saved from an original price and one or more stacked discounts, with the final price shown instantly.",
+  "seoKeywords": "discount calculator, sale price, savings calculator, discount percentage, how much you save",
+  "intro": "Shopping for a deal or running a sale on your products and want to know exactly how much you will save? Our Discount Calculator makes it fast and easy to figure out the final price after a discount, how much cash you actually keep in your pocket, and even the original price before the markdown. Whether you are a bargain hunter clipping coupons during a seasonal sale, a small business owner setting promotional prices for clearance events, or just trying to verify that the advertised discount at checkout matches what you expected, this tool gives you a clear answer in seconds. Simply enter the original price and the discount percentage, and the calculator instantly shows you the amount saved and the price you will pay. No mental math, no guesswork, just straightforward results you can trust every single time you use it.",
+  "whatIs": "A discount is a reduction applied to the original or listed price of a product or service, typically expressed as a percentage. When a store advertises 30 percent off, it means you only pay 70 percent of the original price. The core formula is simple: Discount Amount equals Original Price times Discount Percentage divided by 100, and the final price equals the original price minus that discount amount. But discounts in the real world can get more complicated than they first appear. Stores often stack multiple discounts, like a 20 percent member discount on top of a 15 percent seasonal sale, and many shoppers assume the total discount is 35 percent when in reality the second discount applies to the already reduced price, making the true combined discount slightly less. Some retailers also use misleading reference prices or fake markdowns to make deals look bigger than they actually are. A discount calculator removes all this confusion by doing the math precisely according to standard commercial practice. It lets you compare deals quickly, understand the true savings, and avoid being tricked by marketing tactics that exaggerate how much you are saving.",
+  "formula": [
+    "Saved = price × discount% ÷ 100",
+    "Final price = price − saved"
+  ],
+  "howToUse": [
+    "Enter the original price of the item or service before any discount is applied, making sure to use the genuine list price rather than an inflated reference price.",
+    "Type in the discount percentage being offered, which could be a single discount or the combined result of multiple stacked promotions.",
+    "Optionally enter a second discount percentage if the store is running layered promotions like a site wide sale plus a member exclusive code.",
+    "Hit calculate to instantly see the discount amount you will save and the final price you actually need to pay at checkout.",
+    "Review the breakdown to verify the math matches what the retailer charged you and compare it against other competing offers available elsewhere."
+  ],
+  "faq": [
+    {
+      "q": "Can I calculate multiple stacked discounts at once?",
+      "a": "Absolutely. When a store offers a 20 percent site-wide sale plus an additional 10 percent off coupon, the discounts are applied sequentially not added together. The first brings your 100 dollar item down to 80 dollars, and the second 10 percent applies to that reduced 80 dollars bringing it to 72 dollars for a true combined discount of 28 percent rather than 30 percent. This tool handles that sequential calculation for you automatically so you always know the real final price."
+    },
+    {
+      "q": "What is the difference between a discount and a cashback offer?",
+      "a": "A discount reduces the price you pay upfront at the moment of purchase, while cashback returns a portion of your money after the transaction is complete, often as points, credits, or a bank transfer. A 20 percent direct discount saves you 20 dollars on a 100 dollar purchase right away, while a 20 percent cashback gives you the full 100 dollars charge now and returns 20 dollars later. Discounts are simpler and more predictable, whereas cashback offers sometimes come with conditions like minimum redemption thresholds or expiration dates."
+    },
+    {
+      "q": "How do I find the original price if I only know the sale price and discount percentage?",
+      "a": "You can reverse the calculation by dividing the sale price by one minus the discount percentage as a decimal. For example, if an item is on sale for 70 dollars after a 30 percent discount, divide 70 by 0.70 to get the original price of 100 dollars. This reverse lookup is useful when you suspect a retailer has inflated the reference price before applying the discount to make the deal look better than it really is."
+    },
+    {
+      "q": "Is a bigger discount always the better deal?",
+      "a": "Not necessarily. A 50 percent discount on a overpriced item might still cost more than a 20 percent discount on a fairly priced alternative. Always compare final prices across brands and stores rather than just chasing the highest percentage off. Also consider factors like return policies, warranty coverage, and shipping costs which can easily wipe out the savings from a deep discount."
+    },
+    {
+      "q": "Do taxes apply to the original price or the discounted price?",
+      "a": "In most jurisdictions, sales tax or VAT is calculated on the final transaction price after all discounts have been applied. So if your item costs 100 dollars but you get a 20 percent discount bringing it to 80 dollars, you pay tax on 80 dollars not the original 100. However, some regions have special rules for certain types of rebates or manufacturer coupons, so it is always worth checking your local tax regulations if you are making a large purchase."
+    }
+  ],
+  "disclaimer": "This discount calculator provides estimates based on standard arithmetic and is intended for general informational purposes only. Actual prices may vary due to rounding differences, store-specific policies, promotional conditions, or jurisdiction-specific tax rules. Always verify the final amount with the retailer before completing your purchase. We are not responsible for any financial decisions made based on these calculations.",
+  "keywords": [
+    "discount calculator online",
+    "calculate discount percentage",
+    "sale price calculator",
+    "percent off calculator",
+    "discount amount calculator",
+    "original price calculator",
+    "multiple discount calculator",
+    "coupon discount calculator",
+    "black friday discount",
+    "discount rate calculator",
+    "save money calculator",
+    "final price calculator",
+    "percentage off tool",
+    "retail discount calculator",
+    "clearance sale calculator",
+    "bulk discount calculator",
+    "discount savings calculator",
+    "price reduction calculator"
+  ],
+  "examples": [
+    {
+      "input": "Price: 2,000; discount: 25%",
+      "calculation": "Saved = 2,000×25÷100 = 500; final = 2,000−500",
+      "result": "You save 500; final price 1,500"
+    }
+  ]
+}

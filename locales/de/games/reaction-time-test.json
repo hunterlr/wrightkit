@@ -1,0 +1,92 @@
+{
+  "title": "Reaktionstest – Reaktionszeit in Millisekunden messen",
+  "seoTitle": "Reaktionstest – Reflexe in Millisekunden",
+  "seoDescription": "Reaktionszeit kostenlos messen: zufällig langes Signalfenster, 3 bis 10 Durchgänge sowie Bestwert, Mittelwert, Median und Standardabweichung in einer Tabelle.",
+  "seoKeywords": "reaktionstest online,reaktionszeit messen,reflexe testen,reaktionszeit in millisekunden,visuelle reaktionszeit messen,einfacher reaktionstest,klicktest reflexe,theorie der signalerkennung,psychomotorische geschwindigkeit messen,reaktionstest ohne anmeldung,schnellste reaktion messen,reflexmessung browser",
+  "intro": "Der Reaktionstest auf WrightKit misst die kürzeste denkbare Verzögerung zwischen einem Signal und Ihrer Reaktion. Sie drücken auf die große Fläche, sobald sie grün wird und das Wort „Now!“ erscheint, und die verstrichene Zeit in Millisekunden wird sofort ausgewiesen. Gemessen wird mit performance.now(), einer monotonen hochauflösenden Uhr, die weder von einer automatischen Systemzeitreferenzierung noch von einem Wechsel der Zeitzone oder der Sommerzeit beeinflusst wird; Ihre Werte sind also echte verstrichene Zeit und keine auf Animationsbilder gerundeten Schätzungen. Das gesamte Test läuft client-side in Ihrem Browser: kein Konto, keine Installation und kein Weg über einen Server, was hier entscheidend ist, denn schon wenige Millisekunden Netzwerklatenz wären von den Unterschieden, die Sie messen wollen, nicht mehr zu unterscheiden. Wählen Sie vor dem Start im Feld Number of rounds, ob Sie 3, 5, 7 oder 10 Durchgänge fahren; die Auswahl wird mit dem ersten Ergebnis gesperrt, damit ein Lauf vergleichbar bleibt. Das Signalfenster ist jedes Mal unterschiedlich lang und liegt zwischen 1,2 und 5 Sekunden, Sie können den Beginn also nicht aus einem festen Takt ableiten. Läuft das Fenster ab, ohne dass Sie gedrückt haben, meldet die Fläche „Too early“ und der Durchgang wird als abgebrochen protokolliert, nicht als Zeit gewertet. Am Ende zeigt die Tabelle Zusammenfassung den besten und schlechtesten gültigen Wert, den Mittelwert, den Median, die Standardabweichung und die Zahl der abgebrochenen Runden.",
+  "whatIs": "Reaktionszeit ist das Intervall zwischen dem Eintreffen eines Reizes und dem Beginn der darauf folgenden Reaktion, und sie gehört zu den am besten reproduzierbaren Messungen der experimentellen Psychologie, weil sie so kurz und so eng begrenzt ist. Sie ist kein Intelligenztest, aber ein echter Index für die Verarbeitungsgeschwindigkeit des zentralen Nervensystems. Eine einfache visuelle Reaktionszeit liegt bei gesunden Erwachsenen meist zwischen 200 und 300 Millisekunden, und diese Zahl zerfällt in benennbare Stufen. An der Spitze steht die Transduktion: Die Lichtrezeptoren der Netzhaut wandeln Licht in elektrische Signale um, von denen ein Teil bereits entsteht, bevor Sie überhaupt bewusst etwas sehen. Es folgt die perzeptive Verarbeitung, also der Transport des Signals über den Sehnerv in den visuellen Kortex und die Auswertung von Ort, Kontrast und Bedeutung; für einfache Reize existiert zusätzlich eine schnelle, unbewusste Bahnung über den superioren Colliculus, die erklärt, warum selbst sehr einfache Signale nicht unter etwa 100 Millisekunden bis 120 Millisekunden liegen. Dann kommt die Entscheidungsstufe, in der das Signal mit der Handlungsvorgabe „drücken“ abgeglichen und die motorische Hemmung des Arms gelöst wird; sie kostet typischerweise den größten Einzelanteil. Zuletzt die motorische Antwort, also das Aussenden des Befehls, die Leitung zum Unterarm, der neuromuskuläre Übergang und das tatsächliche Absinken des Fingers, wofur noch einmal rund 60 bis 120 Millisekunden anfallen. Weil die peripheren Stufen vergleichsweise langsam sind, lässt sich eine visuelle Reaktionszeit auch mit maximaler Konzentration auf den meisten Geräten kaum unter die 200-Millisekunden-Marke drücken. Um diese Untergrenze ehrlich zu messen, müssen Störgrößen beherrscht werden, und genau darauf ist dieser Test ausgelegt. Die erste ist die Anticipation: Bei einem festen Intervall wäre die beste Strategie, im Takt zu klicken statt auf das Signal zu reagieren, und das Ergebnis würde nur das Metronomfolgen messen. Daszufällige Fenster von 1,2 bis 5 Sekunden zerstört jeden Rhythmus, weil Sie weder Beginn noch Dauer vorhersagen können. Die zweite Störgröße ist der Fehlstart, der nicht als unrealistisch kurzer Wert in den Statistiken landet, sondern als abgebrochene Runde gesondert ausgewiesen wird. Die dritte ist die Messpräzision, und hier kommt performance.now() ins Spiel: Diese Uhr ist monoton wachsend, misst in Bruchteilen einer Millisekunde und lässt sich von einer Systemzeitreferenzierung nicht verschieben, während new Date().getTime() bei einer Automatikumstellung schlagartig springen kann. Ein solcher Sprung würde eine ganze Messreihe entwerten. Schließlich ist eine einzelne Messung wertlos, weil Reaktionszeiten eine Verteilung und keine Größe sind, und zwar rechtsschief verteilt: Die meisten Werte liegen nahe dem schnellen Ende, während einzelne Durchgänge durch einen Aufmerksamkeitsmoment, ein Blinzeln oder ein Systembild weit langsamer ausfallen. Genau deshalb nennt die Zusammenfassung Median und Mittelwert gemeinsam und berechnet die Standardabweichung als Streuungsmaß über alle gültigen Durchgänge.",
+  "howToUse": [
+    "Stellen Sie das Feld Number of rounds vor dem Start auf 3, 5, 7 oder 10; die Auswahl wird mit dem ersten Ergebnis gesperrt, damit der gesamte Lauf einheitlich bleibt.",
+    "Klicken Sie auf die große Fläche, solange sie „Click to begin“ anzeigt; sie wechselt in Grün und zeigt „Now!“.",
+    "Drücken Sie die Fläche ein zweites Mal, so schnell Sie können: Genau dieser zweite Druck wird über performance.now() in Millisekunden seit Rundenbeginn gemessen.",
+    "Bleiben Sie ruhig sitzen und fixieren Sie die Fläche, statt mitzuzählen; ein zufällig langes Signalfenster macht jeden Rhythmus unbrauchbar.",
+    "Läuft das grüne Fenster ab, ohne dass Sie gedrückt haben, zeigt die Fläche rot „Too early“; der nächste Klick protokolliert den Durchgang als abgebrochen und geht zur nächsten Runde.",
+    "Nutzen Sie Restart, um alle Ergebnisse zu löschen und einen völlig neuen Lauf zu beginnen, oder Next round, um sofort einen weiteren Versuch zu starten.",
+    "Verfolgen Sie die Liste Results während des Laufs und achten Sie auf einen Aufwärmeffekt: Die erste Runde ist meist die langsamste.",
+    "Lesen Sie zum Schluss die Tabelle Zusammenfassung: Best gegen Worst vergleichen und Mean mit Median abgleichen, um Ausreißer zu erkennen.",
+    "Prüfen Sie vor jedem Rekord die Standardabweichung und die Zahl der abgebrochenen Runden, denn ein schneller Mittelwert mit großer Streuung ist meist Zufall."
+  ],
+  "faq": [
+    {
+      "q": "Was ist eine normale Reaktionszeit für einen Menschen?",
+      "a": "Eine einfache visuelle Reaktionszeit liegt bei einem gesunden Erwachsenen üblicherweise zwischen etwa 200 und 300 Millisekunden. Rund 60 bis 100 Millisekunden entfallen auf Signalweg und Transduktion, ungefähr 100 Millisekunden auf die kortikale Verarbeitung und die Entscheidung, und die letzten 60 bis 120 Millisekunden auf den motorischen Befehl bis zum abgeschlossenen Fingerdruck. Da die peripheren Stufen vergleichsweise langsam sind, ist diese Untergrenze kaum zu unterbieten. Alles deutlich unter 180 Millisekunden sollten Sie als Anticipationsartefakt behandeln und nicht als übermenschliches Ergebnis."
+    },
+    {
+      "q": "Warum hält der Test jedes Mal eine unterschiedlich lange Zeit, bevor die Fläche grün wird?",
+      "a": "Weil eine vorhersagbare Dauer das Reagieren durch Raten ersetzt. Bei einem festen Intervall wäre die beste Strategie, mitzuzählen und im Takt zu drücken, und das Ergebnis würde Ihre Fähigkeit messen, einem Metronom zu folgen, nicht Ihre Reflexe. Das zufällige Fenster zwischen 1,2 und 5 Sekunden macht sowohl den Beginn als auch das Ende unberechenbar, sodass nur eine echte Reaktion auf das sichtbare Signal eine gültige Zeit liefert. Genau darin liegt der eigentliche Messwert: die Verzögerung zwischen dem Farbwechsel und Ihrem Druck."
+    },
+    {
+      "q": "Ist eine niedrigere Zeit immer besser, oder kann zu schnell auch ein Problem sein?",
+      "a": "Niedriger ist nur dann besser, wenn die Reaktion legitim zustande kam. Ein sehr kleiner Wert entsteht, wenn Sie drücken, bevor Sie den Farbwechsel überhaupt registriert haben, und beschreibt dann kein Nervensystem, sondern einen Fehlstart. Solche Durchgänge tauchen als Ausreißer in der Liste auf und drücken Mittelwert und Standardabweichung in die Irre. Belastbar ist ein Lauf, in dem Best, Worst, Mean und Median dicht beieinanderliegen und die Standardabweichung klein bleibt."
+    },
+    {
+      "q": "Warum nennt die Zusammenfassung sowohl Mittelwert als auch Median?",
+      "a": "Reaktionszeiten sind rechtsschief verteilt, deshalb kann eine einzelne auffällig langsame Runde den arithmetischen Mittelwert spürbar nach oben ziehen, während der Median nur von der Reihenfolge der Werte abhängt und deshalb stehen bleibt. Liegen Mean und Median dicht beieinander, war Ihr Lauf gleichmäßig und der Mittelwert ist belastbar. Liegt der Mittelwert deutlich über dem Median, gab es einen Ausreißer, und der Median beschreibt Ihre typische Reaktion ehrlicher."
+    },
+    {
+      "q": "Was sagt mir die Standardabweichung?",
+      "a": "Sie beschreibt, wie stark Ihre Durchgänge um den Mittelwert streuen. Eine Standardabweichung im niedrigen zweistelligen Millisekundenbereich bedeutet gleichmäßige Werte, bei denen der Mittelwert Sie gut repräsentiert. Werte nahe hundert Millisekunden zeigen, dass Ihre Aufmerksamkeit zwischen den Runden gewandert ist, was bei mehr als zehn Durchgängen in einer Sitzung häufig vorkommt. Berechnet wird die Populationsvarianz, also über alle gültigen Durchgänge ohne Korrektur, was für einen kurzen persönlichen Test die passende Wahl ist."
+    },
+    {
+      "q": "Braucht der Test eine Internetverbindung oder werden meine Daten gespeichert?",
+      "a": "Nein und nein. Der komplette Test ist client-side im Browser implementiert, und die Zeiten stammen aus der hochauflösenden monotonen Uhr des Browsers selbst, nicht von einem Server. Es wird nichts hochgeladen, kein Konto ist nötig, und nach dem Schließen des Tabs ist keine Ergebnisliste mehr vorhanden. Die einzige Einschränkung, die Sie kennen sollten: Gemessen wird Ihre Reaktion auf ein optisches Signal an einem bestimmten Bildschirm und Eingabegerät, nicht der rein neuronale Anteil Ihrer Reaktionszeit."
+    },
+    {
+      "q": "Wie komme ich legitim auf einen besseren Wert?",
+      "a": "Sorgen Sie für Schlaf, arbeiten Sie in einem ruhigen Raum und benutzen Sie eine Maus statt eines Trackpads. Halten Sie den Finger locker auf der Fläche, damit nur der abschließende Druck gemessen wird, und versteifen Sie das Handgelenk nicht, weil das einen mechanischen Anteil in die Messung einmischt. Fahren Sie lieber mehrere Sitzungen mit je fünf Runden als eine lange Sitzung mit zehn, weil Aufmerksamkeitsschwankungen mit der Dauer zunehmen und die ersten Runden jeder Sitzung als Aufwärmung gelten."
+    }
+  ],
+  "keywords": [
+    "reaktionstest",
+    "reaktionszeit messen",
+    "reflexe testen",
+    "reaktionszeit millisekunden",
+    "visuelle reaktionszeit",
+    "einfacher reaktionstest",
+    "schnellste reaktion",
+    "klicktest",
+    "reflexmessung",
+    "psychomotorik",
+    "signalerkennung",
+    "aufmerksamkeit testen",
+    "kognitive geschwindigkeit",
+    "nervensystem testen",
+    "kostenloser reaktionstest",
+    "browser reaktionstest",
+    "reaktionszeit verbessern",
+    "schnellklicktest",
+    "messung ohne anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "5 Runden, alle gültig: 218, 244, 231, 402, 226 ms",
+      "calculation": "Sortiert 218/226/231/244/402; Median = 3. Wert; Mean = 1321 / 5; SD aus den quadrierten Abweichungen / 5",
+      "result": "Best 218 ms, Worst 402 ms, Mean 264 ms, Median 231 ms, SD 69 ms, 0 abgebrochene Runden"
+    },
+    {
+      "input": "10 Runden mit Aufwärmeffekt: 196, 203, 189, 215, 198, 210, 201, 199, 188, 194 ms",
+      "calculation": "Mean = 1993 / 10 = 199,3; Median = 6. sortierter Wert = 199; SD = sqrt(652,1 / 10) = 8,1",
+      "result": "Best 188 ms, Worst 215 ms, Mean 199 ms, Median 199 ms, SD 8 ms, 0 abgebrochene Runden"
+    },
+    {
+      "input": "3 Runden, Runde 2 lief ab, ohne dass gedrückt wurde: 249, 0, 265 ms",
+      "calculation": "Der 0-ms-Eintrag gilt als abgebrochene Runde und fällt aus der Statistik; gültig bleiben 2 Werte: Mean = 514 / 2, Median = 2. sortierter Wert",
+      "result": "Best 249 ms, Worst 265 ms, Mean 257 ms, Median 265 ms, SD 8 ms, 1 Runde abgebrochen"
+    },
+    {
+      "input": "5 Runden: 233, 0 (abgebrochen), 251, 268, 240 ms",
+      "calculation": "Gültige Menge 233/240/251/268; Mean = 992 / 4 = 248; Median = 3. sortierter Wert = 251; SD = sqrt(698 / 4) = 13,2",
+      "result": "Best 233 ms, Worst 268 ms, Mean 248 ms, Median 251 ms, SD 13 ms, 1 Runde abgebrochen"
+    }
+  ]
+}

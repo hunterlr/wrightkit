@@ -1,0 +1,72 @@
+{
+  "title": "Editor de HTML / CSS / JS",
+  "seoTitle": "Editor de HTML / CSS / JS",
+  "seoDescription": "Editor gratuito de HTML, CSS y JavaScript en línea con vista previa en vivo. Codifique, pruebe y comparta proyectos web al instante en su navegador.",
+  "seoKeywords": "Editor HTML CSS JS, editor de código en línea, editor de vista previa en vivo, editor web, espacio aislado de código, editor frontend, herramienta de desarrollo web",
+  "intro": "Codifique, obtenga una vista previa y experimente con HTML, CSS y JavaScript en tiempo real utilizando nuestro editor gratuito en línea HTML-CSS-JS. Este entorno de desarrollo interactivo le permite escribir código en tres paneles y ver el resultado renderizado al instante en un panel de vista previa en vivo. Perfecto para crear prototipos de componentes web, probar fragmentos de código, aprender desarrollo web o compartir ejemplos de código. El editor presenta resaltado de sintaxis para los tres idiomas, autocompletado, detección de errores, modos de vista previa receptivos y la capacidad de guardar y compartir su trabajo a través de URL. No se requiere configuración: comience a codificar inmediatamente en su navegador.",
+  "whatIs": "El editor HTML-CSS-JS es un entorno de desarrollo integrado (IDE) en línea que combina tres editores de código con un panel de vista previa en vivo para un rápido desarrollo web. Proporciona paneles separados para marcado HTML, estilos CSS y código JavaScript, con cambios en cualquier panel reflejados instantáneamente en el área de vista previa. Las características clave incluyen: resaltado de sintaxis con esquemas de color específicos del idioma, sangría automática y coincidencia de corchetes, modos de vista previa receptivos (tamaños de ventana gráfica de escritorio, tableta, móvil), captura de salida de consola para depuración de JavaScript, compatibilidad con bibliotecas y marcos populares a través de enlaces CDN, persistencia de almacenamiento local para que su código se guarde entre sesiones y uso compartido de URL que codifica todo el proyecto en el hash de URL para facilitar la colaboración. El editor utiliza contentEditable y espacio aislado de iframe para proporcionar un entorno de vista previa aislado y seguro.",
+  "howToUse": [
+    "Abra el editor HTML-CSS-JS en su navegador; no es necesario instalarlo ni registrarse.",
+    "Escriba su código HTML en el panel superior: esto define la estructura y el contenido de su página.",
+    "Agregue estilos CSS en el panel central para controlar la apariencia visual y el diseño de sus elementos HTML.",
+    "Escriba JavaScript en el panel inferior para agregar interactividad, comportamiento dinámico y lógica.",
+    "El panel de vista previa en vivo se actualiza instantáneamente a medida que escribe; vea sus cambios en tiempo real sin actualizarlos.",
+    "Use el botón compartir para generar una URL con su código o guarde su proyecto para editarlo más tarde."
+  ],
+  "faq": [
+    {
+      "q": "¿Es gratuito el editor HTML-CSS-JSS?",
+      "a": "Sí, esta herramienta es de uso completamente gratuito con todas las funciones disponibles de inmediato. No hay niveles premium, límites de uso ni requisitos de cuenta. Puede crear proyectos ilimitados, usar todas las funciones del editor y compartir su trabajo sin restricciones."
+    },
+    {
+      "q": "¿Puedo usar bibliotecas y marcos externos?",
+      "a": "Sí, puede incluir cualquier biblioteca CSS o JavaScript externa a través de enlaces CDN en su HTML. Se admiten marcos populares como Bootstrap, Tailwind CSS, React, Vue, jQuery y muchos otros. Simplemente agregue el enlace CDN en su sección HTML head y use la biblioteca en su código."
+    },
+    {
+      "q": "¿Admite preprocesadores como Sass o TypeScript?",
+      "a": "El editor proporciona resaltado de sintaxis para Sass, SCSS, Less, TypeScript y CoffeeScript, pero no los compila.  Para lenguajes compilados, necesitaría usar la salida compilada. La vista previa en vivo solo ejecuta HTML, CSS y JavaScript estándar."
+    },
+    {
+      "q": "¿Se guarda mi código automáticamente?",
+      "a": "Sí, su código se guarda automáticamente en el almacenamiento local de su navegador a medida que escribe. Cuando regrese al editor, se restaurará su trabajo anterior. Para almacenar y compartir de forma permanente, use el botón compartir para generar una URL que contenga su código."
+    },
+    {
+      "q": "¿Puedo exportar mi proyecto?",
+      "a": "Puede copiar el código de cada panel para usarlo en sus propios proyectos, o usar la URL compartida para guardar un enlace a su trabajo. La URL compartida codifica los tres paneles de código en el hash de la URL, lo que facilita marcarlos como favoritos o enviarlos a otros. Para exportar el proyecto completo, copie el HTML, CSS y JavaScript en archivos separados."
+    },
+    {
+      "q": "¿Funciona sin conexión?",
+      "a": "Una vez que se carga la página, el editor funciona completamente sin conexión. La edición de código, la representación de vista previa y el almacenamiento local funcionan sin conexión a Internet. Las únicas funciones en línea son la carga de la biblioteca CDN y el uso compartido de URL, que requieren conectividad."
+    }
+  ],
+  "keywords": [
+    "Editor HTML CSS JS",
+    "editor de código en línea",
+    "vista previa en vivo",
+    "sandbox de código web",
+    "editor frontend",
+    "desarrollo web en línea",
+    "Editor HTML",
+    "patio de código",
+    "creación de prototipos web",
+    "IDE en línea",
+    "uso compartido de código",
+    "vista previa adaptable",
+    "editor de navegador de sintaxis",
+    "Probador de HTML",
+    "herramienta web"
+  ],
+  "disclaimer": "Este editor es para fines de desarrollo y prueba. Utilice un IDE adecuado para aplicaciones de producción.",
+  "examples": [
+    {
+      "input": "HTML: <h1>Hello</h1> + CSS: h1{color:red} + JS: alert(1)",
+      "calculation": "Combine 3 code panels → Sandbox in iframe → Live render output",
+      "result": "Live preview showing red 'Hello' heading"
+    },
+    {
+      "input": "Responsive test: viewport 375px vs 1024px",
+      "calculation": "Set iframe dimensions → Re-render at different breakpoints",
+      "result": "Side-by-side comparison of mobile vs desktop rendering"
+    }
+  ]
+}

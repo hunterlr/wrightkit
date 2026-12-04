@@ -1,0 +1,62 @@
+{
+  "title": "Formateador JSON",
+  "intro": "Formatee, embellezca y valide los datos JSON al instante con nuestra herramienta gratuita en línea. Pegue JSON sin formato para obtener una versión correctamente sangrada, resaltada en la sintaxis y legible por humanos con detección e informes completos de errores. Ya sea que esté depurando respuestas de API, limpiando archivos de configuración, analizando datos de registro, preparando JSON para documentación o aprendiendo la estructura JSON, este formateador proporciona resultados instantáneos con niveles de sangría personalizables. El validador incorporado detecta errores de sintaxis con indicadores precisos de líneas y columnas para una rápida resolución de problemas.",
+  "whatIs": "JSON Formatter es una herramienta integral de desarrollo y análisis de datos que transforma cadenas JSON (JavaScript Object Notation) en bruto en documentos bien formateados y legibles para humanos, con sangría adecuada, resaltado de sintaxis y validación estructural. JSON se ha convertido en el estándar de facto para el intercambio de datos en servicios web, archivos de configuración, bases de datos NoSQL y comunicación de API, pero el JSON en bruto a menudo se transmite en formato compacto de una sola línea, extremadamente difícil de leer y depurar para los humanos. Nuestra herramienta soluciona esto analizando la entrada JSON y reformateándola con sangría consistente (espacios o tabulaciones configurables), resaltado de sintaxis por colores que distingue claves, valores de cadena, números, booleanos, valores nulos y corchetes estructurales, secciones de árbol colapsables para navegar por estructuras profundamente anidadas, detección completa de errores con informe exacto de línea, columna y posición de carácter, y sugerencias automáticas de reparación para problemas comunes como comas finales y comillas faltantes. El formateador admite la especificación JSON (RFC 8259), JSON5 (con comentarios, comas finales y sintaxis relajada) y el formato JSON Lines (JSONL). Para documentos grandes, la herramienta procesa de manera eficiente en el navegador sin idas y vueltas al servidor, garantizando la privacidad de los datos.",
+  "howToUse": [
+    "Pega tu cadena JSON sin procesar en el área de entrada, sube un archivo .json desde tu sistema local, o carga JSON desde una URL usando la opción fetch",
+    "Selecciona tu estilo de sangría preferido: 2 espacios, 4 espacios, caracteres de tabulación, o compacto (sin sangría) para tu salida formateada",
+    "Haga clic en el botón Formatear o Embellecer para procesar su JSON y generar un resultado correctamente indentado y resaltado de sintaxis en el panel de salida.",
+    "Si tu JSON contiene errores, revisa el panel de diagnóstico que muestra el número de línea exacto, la posición de la columna y la descripción de cada problema de sintaxis encontrado",
+    "Use la vista de árbol colapsable para navegar por estructuras profundamente anidadas, luego copie el JSON formateado o descárguelo como un archivo .json"
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es JSON y por qué necesita formato?",
+      "a": "JSON (Notación de Objetos JavaScript) es un formato de intercambio de datos ligero y basado en texto que es fácil de leer y escribir para los humanos, y fácil de analizar y generar para las máquinas. Aunque JSON está diseñado para ser legible, a menudo se transmite o almacena en forma compacta, sin espacios en blanco adicionales, para ahorrar ancho de banda y espacio de almacenamiento. Esta forma compacta es extremadamente difícil de leer, depurar y modificar manualmente para los desarrolladores. El formateo agrega sangría consistente, saltos de línea y estructura visual que hace que la jerarquía de datos sea inmediatamente evidente. Esto es esencial para depurar respuestas de API (donde los errores pueden estar ocultos en estructuras anidadas profundas), revisar archivos de configuración (donde un solo error tipográfico puede causar fallos en la aplicación), analizar datos de registro (donde los registros formateados en JSON deben ser buscables y comprensibles) y crear ejemplos de documentación (donde la claridad es primordial)."
+    },
+    {
+      "q": "¿Qué tipos de errores de sintaxis JSON puede detectar esta herramienta?",
+      "a": "Esta herramienta detecta errores completos de sintaxis JSON, incluyendo: comas faltantes o adicionales entre elementos de arreglo o propiedades de objeto, comas finales (la última coma antes de un corchete o llave de cierre), nombres de propiedad sin comillas o con comillas incorrectas (JSON requiere comillas dobles), corchetes o llaves de apertura o cierre faltantes (desajuste estructural), literales de cadena no cerrados (falta la comilla de cierre), secuencias de escape inválidas en cadenas (como \\q que no es una secuencia válida), claves duplicadas dentro del mismo objeto (técnicamente válido pero a menudo no intencionado), formatos de número inválidos (como 1.2.3 o puntos decimales finales), tokens o caracteres no reconocidos fuera de la sintaxis JSON válida, y caracteres BOM (Marca de Orden de Bytes) que interfieren con el análisis. Para cada error, la herramienta reporta el número de línea exacto, la posición de columna y una descripción clara de lo que está mal, con sugerencias sobre cómo corregirlo."
+    },
+    {
+      "q": "¿Puedo formatear JSON que contenga comentarios o comas finales?",
+      "a": "El JSON estándar (RFC 8259) no permite comentarios ni comas finales, por lo que la validación JSON pura marcará estos como errores. Sin embargo, muchos formatos JSON prácticos como JSON5 y archivos de configuración (TypeScript tsconfig.json, configuraciones de ESLint, configuraciones de VS Code) utilizan comentarios y comas finales. Nuestra herramienta detecta cuándo estas características no estándar están presentes y ofrece un modo 'Parse as JSON5' que maneja correctamente comentarios de una línea (//), comentarios de varias líneas (/* */), comas finales en arreglos y objetos, claves sin comillas, cadenas con comillas simples y cadenas de varias líneas. Esto permite formatear y validar estos archivos correctamente. Después de formatear como JSON5, opcionalmente puede convertir a JSON estándar estricto eliminando comentarios y comas finales para entornos que requieran cumplimiento estricto."
+    },
+    {
+      "q": "¿Cómo maneja la herramienta los archivos JSON muy grandes?",
+      "a": "Para archivos JSON de hasta aproximadamente 5 MB, la herramienta procesa todo en tu navegador sin ninguna carga al servidor, asegurando que tus datos nunca abandonen tu máquina. Para archivos más grandes, el analizador basado en el navegador puede ralentizarse dependiendo de la memoria y la potencia de procesamiento de tu dispositivo. El formateador utiliza análisis JSON en streaming para manejar entradas grandes de manera eficiente, y la vista de árbol solo renderiza los nodos visibles para mantener el DOM ligero. Si experimentas problemas de rendimiento con archivos muy grandes, intenta habilitar el 'Modo compacto' que desactiva el resaltado de sintaxis, o procesa el archivo en secciones más pequeñas. Para documentos JSON extremadamente grandes (más de 50 MB), considera usar herramientas de línea de comandos como jq para un filtrado inicial antes de formatear subconjuntos en nuestra herramienta."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre JSON, JSON5 y el formato JSON Lines?",
+      "a": "JSON (RFC 8259) es el estándar estricto: solo cadenas entre comillas dobles, los nombres de propiedad deben estar entre comillas, sin comentarios, sin comas al final. JSON5 es una extensión que relaja estas reglas para ser más amigable para los humanos: permite comillas simples y dobles, claves sin comillas (si son identificadores válidos), comentarios (de una sola línea y de varias líneas), comas finales, y puntos decimales al inicio o al final de los números. JSON5 se usa comúnmente para archivos de configuración. JSON Lines (JSONL) es un formato donde cada línea es un valor JSON válido separado (normalmente un objeto), utilizado para archivos de registro, datos en streaming y grandes conjuntos de datos donde cada registro debe ser analizable de forma independiente. Nuestra herramienta detecta el formato automáticamente y proporciona reglas de análisis y formato apropiadas para cada uno. Los archivos JSONL se formatean con un objeto JSON bien impreso por línea, manteniendo la estructura delimitada por líneas mientras se agrega sangría dentro de cada objeto."
+    }
+  ],
+  "keywords": [
+    "formateador JSON",
+    "embellecer json",
+    "embellecer JSON",
+    "validador JSON",
+    "analizador JSON",
+    "formatear JSON",
+    "resaltado de sintaxis JSON",
+    "visor JSON",
+    "imprimir JSON con formato",
+    "editor JSON"
+  ],
+  "seoTitle": "Formateador JSON",
+  "quickAnswer": "Pega JSON para formatearlo y sangrarlo, validar la sintaxis con la ubicación de los errores, y minificarlo o copiar el resultado. Todo se ejecuta en tu navegador.",
+  "seoDescription": "Formatea, valida y embellece tus datos JSON. Formateador y validador JSON en línea gratuito con resaltado de sintaxis y detección de errores.",
+  "seoKeywords": "Formatea, valida y embellece tus datos JSON. Formateador y validador JSON en línea gratuito con resaltado de sintaxis y detección de errores.",
+  "examples": [
+    {
+      "input": "JSON: {\"name\":\"John\",\"age\":30,\"city\":\"NYC\"}",
+      "calculation": "Analizar JSON → Aplicar sangría de 2 espacios → Resaltado de sintaxis",
+      "result": "{\\n  \"name\": \"John\",\\n  \"age\": 30,\\n  \"city\": \"NYC\"\\n}"
+    },
+    {
+      "input": "Array minimizado: [1,2,3,4,5]",
+      "calculation": "Expandir a varias líneas → Aplicar sangría a elementos",
+      "result": "[\\\\n  1,\\\\n  2,\\\\n  3,\\\\n  4,\\\\n  5\\\\n]"
+    }
+  ]
+}

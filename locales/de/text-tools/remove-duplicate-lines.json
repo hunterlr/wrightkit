@@ -1,0 +1,77 @@
+{
+  "title": "Doppelte Zeilen entfernen",
+  "seoTitle": "Doppelte Zeilen entfernen",
+  "seoDescription": "Pro Zeile einen Eintrag einfügen und Duplikate entfernen, optional mit Groß-/Kleinschreibung und getrimmten Leerzeichen, sortiert nach Original.",
+  "seoKeywords": [
+    "remove duplicate lines",
+    "remove duplicate lines online",
+    "remove duplicate lines free",
+    "remove duplicate lines calculator",
+    "remove duplicate lines tool",
+    "free remove duplicate lines",
+    "online remove duplicate lines",
+    "remove calculator",
+    "duplicate calculator",
+    "lines calculator"
+  ],
+  "intro": "Haben Sie eine Liste voller doppelter Einträge? Egal, ob es sich um E-Mail-Adressen, Produktnamen, URLs oder einen beliebigen Text mit wiederholten Zeilen handelt, dieses Tool bereinigt ihn sofort. Fügen Sie Ihren Text ein und es entfernt jede doppelte Zeile, so dass nur eindeutige Einträge übrig bleiben. Sie können die ursprüngliche Reihenfolge beibehalten oder die Ergebnisse alphabetisch sortieren. Es berücksichtigt auch die Groß- und Kleinschreibung - entscheiden Sie, ob Apple und Apple als dieselbe Zeile behandelt werden sollen. Kein manuelles Durchsuchen von Hunderten von Zeilen mehr auf der Suche nach Wiederholungen. Dieses Tool verarbeitet Tausende von Zeilen in einer Sekunde und eignet sich daher perfekt zum Bereinigen von Mailinglisten, zum Deduplizieren von Keyword-Recherchen, zum Entfernen wiederholter Einträge aus Protokollen oder für jede Situation, in der Sie schnell eine saubere, eindeutige Liste benötigen.",
+  "whatIs": "Das Entfernen doppelter Zeilen ist eine Textverarbeitungsaufgabe, die wiederholte Zeilen aus einem Textblock identifiziert und entfernt. Das Tool liest jede Zeile, vergleicht sie mit allen zuvor gesehenen Zeilen und gibt nur die aus, die zum ersten Mal angezeigt werden. Es gibt mehrere Optionen, die beeinflussen, wie dies funktioniert. Die Berücksichtigung der Groß- und Kleinschreibung bestimmt, ob Groß- und Kleinbuchstaben desselben Wortes als Duplikate behandelt werden. Das Trimmen von Leerzeichen entscheidet, ob führende oder nachfolgende Leerzeichen beim Vergleich ignoriert werden. Die Option zum Beibehalten der Reihenfolge steuert, ob die Ausgabe die ursprüngliche Reihenfolge beibehält oder die Ergebnisse alphabetisch sortiert. Hinter den Kulissen verwendet das Tool eine Hash-Set-Datenstruktur für effiziente Suchvorgänge, was bedeutet, dass es sehr große Texte schnell verarbeiten kann - sogar Zehntausende von Zeilen in weniger als einer Sekunde. Dies ist wesentlich schneller als die manuelle Deduplizierung und eliminiert den menschlichen Fehler fehlender Duplikate beim visuellen Scannen.",
+  "howToUse": [
+    "Fügen Sie Ihren Text mit doppelten Zeilen in den Eingabebereich ein.",
+    "Wählen Sie Ihre Optionen: Groß- und Kleinschreibung beachten oder nicht beachten und ob die ursprüngliche Reihenfolge beibehalten werden soll.",
+    "Klicken Sie auf Duplikate entfernen, um Ihren Text sofort zu verarbeiten.",
+    "Überprüfen Sie die Ausgabe, in der nur eindeutige Zeilen angezeigt werden, und zählen Sie, wie viele Duplikate entfernt wurden.",
+    "Kopieren Sie den bereinigten Text oder laden Sie ihn als Datei zur Verwendung in Ihrem Projekt herunter."
+  ],
+  "faq": [
+    {
+      "q": "Entfernt dieses Tool alle Duplikate oder nur aufeinanderfolgende?",
+      "a": "Standardmäßig werden alle doppelten Zeilen im gesamten Text entfernt, nicht nur aufeinanderfolgende. Wenn Apple in Zeile 1 und Zeile 50 angezeigt wird, wird das zweite Vorkommen entfernt. Es gibt auch eine Option, nur aufeinanderfolgende Duplikate zu entfernen, wenn Sie dies benötigen - nützlich zum Bereinigen von Text, bei dem wiederholte benachbarte Zeilen das Problem darstellen."
+    },
+    {
+      "q": "Kann ich damit eine Liste von E-Mail-Adressen duplizieren?",
+      "a": "Absolut. Dies ist einer der häufigsten Anwendungsfälle. Fügen Sie Ihre E-Mail-Liste ein, verwenden Sie die Groß- und Kleinschreibung (seit Email@domain.com und email@domain.com sind die gleiche Adresse), und Sie erhalten eine saubere eindeutige Liste. Es ist perfekt zum Bereinigen von Mailinglisten vor E-Mail-Kampagnen."
+    },
+    {
+      "q": "Was passiert mit Leerzeilen in meinem Text?",
+      "a": "Leerzeilen werden wie alle anderen Zeilen behandelt. Wenn Sie mehrere Leerzeilen haben, werden diese in eine einzelne Leerzeile dedupliziert. Wenn Sie alle Leerzeilen vollständig entfernen möchten, suchen Sie nach einer separaten Option zum Entfernen von Leerzeilen oder führen Sie den Text zuerst über ein Zeilenbereinigungstool aus."
+    },
+    {
+      "q": "Gibt es eine Begrenzung für die Anzahl der Zeilen, die ich verarbeiten kann?",
+      "a": "Das Tool verarbeitet die meisten praktischen Listen ohne Probleme. Sehr große Texte (Hunderttausende von Zeilen) können einen Moment länger dauern, aber dennoch schnell verarbeitet werden, da der Algorithmus effizient ist. Für extrem große Datensätze (Millionen von Zeilen) ist möglicherweise ein Befehlszeilentool oder eine Datenbankabfrage geeigneter."
+    },
+    {
+      "q": "Ändert das Tool den Inhalt meiner Zeilen, entfernt nur Duplikate?",
+      "a": "Das Werkzeug entfernt nur ganze doppelte Zeilen - es ändert nicht den Inhalt einer verbleibenden Zeile. Ihre eindeutigen Zeilen bleiben genau so erhalten, wie sie waren, einschließlich Formatierung, Abstand oder Sonderzeichen innerhalb der Zeile."
+    }
+  ],
+  "keywords": [
+    "doppelte Zeilen entfernen",
+    "doppelte Zeilen online entfernen",
+    "doppelte Zeilen kostenlos entfernen",
+    "rechner zum Entfernen doppelter Zeilen",
+    "werkzeug zum Entfernen doppelter Zeilen",
+    "kostenlos doppelte Zeilen entfernen",
+    "online doppelte Zeilen entfernen",
+    "rechner entfernen",
+    "duplikatrechner",
+    "linienrechner",
+    "doppelte Textzeilen entfernen",
+    "einzigartiger Linienextraktor",
+    "werkzeug wiederholte Zeilen löschen",
+    "eindeutige Textzeilen frei",
+    "redundanz-Tool online entfernen"
+  ],
+  "examples": [
+    {
+      "input": "Lines: apple, banana, apple, cherry, banana",
+      "calculation": "Hashe jede Zeile, behalte dann das erste Vorkommen bei und entferne nachfolgende Duplikate",
+      "result": "apple, banana, cherry (3 unique lines from 5)"
+    },
+    {
+      "input": "Case-insensitive: Hello, hello, HELLO",
+      "calculation": "Normalize to lowercase then compare then keep first",
+      "result": "Hello (case-insensitive dedup, 1 unique line)"
+    }
+  ]
+}

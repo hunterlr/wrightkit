@@ -1,0 +1,66 @@
+{
+  "title": "Clasificador de Texto",
+  "seoTitle": "Clasificador de Texto-Herramienta Gratuita en Línea",
+  "seoDescription": "Ordena las líneas de texto alfabéticamente, numéricamente o por longitud. Invierta la ordenación, elimine duplicados y aleatorice con un solo clic.",
+  "seoKeywords": "clasificador de texto, ordenar líneas alfabéticamente, ordenar texto en línea, clasificador de líneas, ordenar alfabéticamente, organizador de texto, herramienta de lista de clasificación",
+  "intro": "¿Tienes una lista desordenada que necesita organizarse? Este clasificador de texto organiza sus líneas de texto en orden alfabético o numérico al instante. Pegue su lista y se ordenará de la A a la Z, de la Z a la A, o por número whatever lo que necesite. Maneja nombres, palabras, URL, números y contenido mixto con una lógica de clasificación inteligente. Ya sea que esté organizando una lista de contactos, ordenando alfabéticamente las referencias, clasificando palabras clave para SEO o poniendo cualquier lista en orden, esta herramienta le ahorra la molestia de la clasificación manual. También ofrece clasificación única para eliminar duplicados al ordenar, y opciones que distinguen entre mayúsculas y minúsculas para cuando la capitalización es importante.",
+  "whatIs": "La clasificación de texto organiza las líneas de texto de acuerdo con un orden definido. La herramienta admite múltiples modos de clasificación: alfabético (Az), alfabético inverso (ZA), numérico (de menor a mayor) y basado en la longitud (de la línea más corta a la más larga). La clasificación alfabética utiliza el orden lexicográfico estándar, comparando los caracteres de izquierda a derecha. La ordenación numérica detecta números dentro del texto y los ordena por su valor numérico en lugar de su representación de cadena, por lo que 2 aparece antes que 10, lo que no sucede con la ordenación alfabética pura. La herramienta también ofrece opciones que distinguen entre mayúsculas y minúsculas y no distinguen entre mayúsculas y minúsculas. La clasificación sensible a mayúsculas y minúsculas coloca todas las mayúsculas antes de las minúsculas (A, B, C, a, b, c), mientras que la distinción entre mayúsculas y minúsculas las trata por igual. Para las listas con duplicados, la opción solo único ordena y desduplica en un solo paso. El algoritmo de clasificación es eficiente y maneja miles de líneas al instante.",
+  "howToUse": [
+    "Pegue su lista de líneas de texto en el área de entrada; cada línea se ordenará individualmente.",
+    "Elija su orden de clasificación: alfabético de la A a la Z, inverso de la Z A, numérico o por longitud de línea.",
+    "Establezca opciones: distingue entre mayúsculas y minúsculas o insensibles a mayúsculas y minúsculas, y si desea eliminar líneas duplicadas.",
+    "Haga clic en Ordenar para reordenar instantáneamente su lista de acuerdo con los criterios seleccionados.",
+    "Copie la lista ordenada o descárguela como un archivo para usarla en su proyecto."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo ordenar los números correctamente,no solo alfabéticamente? ",
+      "a": "Sí. La herramienta tiene un modo de clasificación numérica que reconoce números y los ordena por valor. Esto significa que 2 viene antes de 10, lo cual es matemáticamente correcto. La clasificación alfabética pura pondría 10 antes de 2 porque 1 viene antes de 2 alfabéticamente. Utilice el modo numérico para listas que contengan números."
+    },
+    {
+      "q": "¿Qué sucede con el contenido mixto some algunas líneas son palabras, otras son números? ",
+      "a": "La herramienta maneja el contenido mixto con gracia. En modo alfabético, todo está ordenado como cadenas. En el modo numérico, las líneas que contienen números se ordenan numéricamente, mientras que las líneas no numéricas se ordenan alfabéticamente. Para obtener los mejores resultados con contenido mixto, considere separar los elementos numéricos y de texto en listas diferentes."
+    },
+    {
+      "q": "¿Puedo ordenar por la longitud de cada línea?",
+      "a": "Sí, la herramienta admite la clasificación basada en la longitud que ordena las líneas de la más corta a la más larga o viceversa. Esto es útil para organizar el contenido por tamaño, encontrar las entradas más largas o cortas en una lista o preparar datos donde la longitud de la línea es importante."
+    },
+    {
+      "q": "¿La clasificación elimina duplicados automáticamente?",
+      "a": "No por defecto sorting ordenar solo reordena líneas. Sin embargo, hay una opción para eliminar duplicados al ordenar, lo que le brinda una lista ordenada con solo entradas únicas. Esto es esencialmente ordenar más desduplicar en una sola operación."
+    },
+    {
+      "q": "¿Hay un límite en la cantidad de líneas que puedo ordenar?",
+      "a": "La herramienta maneja miles de líneas sin problemas. Las listas muy grandes (decenas de miles de líneas) pueden tardar un momento más, pero aún así se procesan rápidamente. Para conjuntos de datos extremadamente grandes, una aplicación de hoja de cálculo o una consulta de base de datos pueden ofrecer más funciones, pero para la mayoría de las necesidades de clasificación de listas, esta herramienta es rápida y conveniente."
+    }
+  ],
+  "keywords": [
+    "clasificador de texto",
+    "ordenar líneas alfabéticamente",
+    "ordenar texto en línea",
+    "herramienta de orden alfabético",
+    "organizador de línea",
+    "herramienta de clasificación de texto",
+    "ordenar la lista alfabéticamente",
+    "ordenar texto numérico",
+    "ordenar por longitud",
+    "aleatorizar líneas de texto",
+    "eliminar líneas duplicadas",
+    "organizador de texto",
+    "clasificador de listas",
+    "ordenar párrafos",
+    "herramienta de disposición de texto"
+  ],
+  "examples": [
+    {
+      "input": "Lines: banana, apple, cherry, date",
+      "calculation": "Alphabetical sort then output sorted list",
+      "result": "apple, banana, cherry, date"
+    },
+    {
+      "input": "Numbers: 42, 7, 100, 23",
+      "calculation": "Ordenar numéricamente (no lexicográficamente) y luego generar",
+      "result": "7, 23, 42, 100"
+    }
+  ]
+}

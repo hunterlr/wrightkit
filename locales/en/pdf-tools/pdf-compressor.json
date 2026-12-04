@@ -1,0 +1,59 @@
+{
+  "title": "PDF Compressor",
+  "seoTitle": "PDF Compressor",
+  "seoDescription": "Free online PDF compressor tool. Reduce PDF file size while maintaining quality. Compress PDFs instantly in your browser.",
+  "seoKeywords": "PDF compressor, compress PDF, reduce PDF size, PDF optimizer, online PDF compression",
+  "intro": "Compress your PDF files instantly with our free online PDF Compressor. Reduce file size while maintaining document quality — perfect for email attachments, web uploads, and storage optimization. The tool processes everything locally in your browser for complete privacy.",
+  "whatIs": "The PDF Compressor is an online tool that reduces the file size of PDF documents by optimizing images, removing redundant data, and applying efficient compression algorithms. It supports multiple compression levels from light compression (minimal quality loss) to maximum compression (smallest file size). The tool handles text-heavy documents, image-rich PDFs, and mixed content files. All compression is performed client-side using JavaScript, ensuring your documents never leave your device.",
+  "howToUse": [
+    "Open the PDF Compressor in your browser — no installation or registration needed.",
+    "Upload your PDF file by dragging and dropping it onto the upload area or click to browse.",
+    "Select your desired compression level: Light, Medium, or Maximum.",
+    "Click the 'Compress PDF' button to start the compression process.",
+    "Wait for the progress indicator to complete — compression typically takes a few seconds.",
+    "Download your compressed PDF file and compare the size reduction."
+  ],
+  "faq": [
+    {
+      "q": "Is the PDF Compressor free to use?",
+      "a": "Yes, this tool is completely free with no usage limits. You can compress unlimited PDF files of any size. All processing happens locally in your browser."
+    },
+    {
+      "q": "Will compression reduce my PDF quality?",
+      "a": "Light compression preserves near-original quality. Medium compression offers a good balance between size and quality. Maximum compression reduces quality more noticeably but produces the smallest files."
+    },
+    {
+      "q": "Is my document kept private?",
+      "a": "Absolutely. All compression is performed locally in your browser using JavaScript. No file data is transmitted to any server, making it safe for confidential documents."
+    },
+    {
+      "q": "What is the maximum file size I can compress?",
+      "a": "The tool can process files of any size limited by your browser's available memory. For files over 50MB, processing may take longer."
+    },
+    {
+      "q": "What compression levels are available?",
+      "a": "Three levels are available: Light (10-20% size reduction, minimal quality loss), Medium (30-50% size reduction, acceptable quality), and Maximum (50-70% size reduction, noticeable quality loss on images)."
+    }
+  ],
+  "keywords": [
+    "PDF compress",
+    "compress PDF online",
+    "reduce PDF size",
+    "PDF optimizer",
+    "shrink PDF",
+    "PDF file compressor",
+    "free PDF compression"
+  ],
+  "examples": [
+    {
+      "input": "File: report.pdf (15 MB)",
+      "calculation": "Compress at 70% quality",
+      "result": "report-compressed.pdf (4.2 MB, -72%)"
+    },
+    {
+      "input": "File: scan.pdf (8 MB)",
+      "calculation": "Compress at 50% quality",
+      "result": "scan-compressed.pdf (2.1 MB, -74%)"
+    }
+  ]
+}

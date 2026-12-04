@@ -1,0 +1,83 @@
+{
+  "title": "Calculadora de alcohol en sangre (BAC)",
+  "seoTitle": "Calculadora de alcohol en sangre (BAC) - Estima tu nivel",
+  "seoDescription": "Calculadora de BAC gratis. Estima tu nivel de alcohol en sangre a partir de las bebidas, tu peso y el tiempo, y calcula cuánto tardas en soberingarte.",
+  "seoKeywords": "calculadora de alcohol en sangre, calculadora bac, calcular bac según bebidas, cuánto tarda el cuerpo en desintoxicarse, ritmo de metabolismo del alcohol, calculadora de bac por peso, estimar el alcohol en la sangre, cuántas bebidas puedo tomar, límite legal de alcohol al volante, calculadora de alcohol tras la cena, calculadora de tiempo sobrio, calculadora de unidades de alcohol, porcentaje de alcohol en sangre, cuánto tarda el alcohol en eliminarse, calcular bac para conducir, estimador de tolerancia al alcohol",
+  "intro": "Una calculadora de alcohol en sangre responde a las dos preguntas que la gente quiere responder al final de una noche larga: cuánto alcohol tengo aproximadamente en el cuerpo ahora mismo, y cuánto falta para que llegue a cero. Ambas respuestas son estimaciones, y entender por qué es justo lo importante. El hígado elimina casi todo el alcohol a un ritmo bastante constante de unos 7 a 10 gramos por hora en la mayoría de los adultos, lo que significa que el tiempo es la única variable fiable. Nada de lo que hagas acelera significativamente el proceso, porque el café, una ducha fría, la comida, el ejercicio y un paseo apresurado apenas influyen en el proceso enzimático hepático que metaboliza el etanol. Esta herramienta toma los datos que necesita, aplica la estimación estándar de Widmark ajustada por masa corporal y te muestra la curva proyectada para las horas siguientes. Esa curva suele ser el resultado más útil, porque hace visible el ritmo del metabolismo y evita que la gente adivine. También indica el número de bebidas estándar consumidas, que es una unidad más fiable que el vaso, ya que una copa grande de vino puede contener tres bebidas estándar por sí sola. Usa el resultado como una estimación de planificación y nunca como una medición. Solo un alcoholímetro calibrado o un análisis de sangre de laboratorio pueden indicarte tu BAC real, y para todo lo que implique conducción, trabajo o seguridad debes atenerse siempre a eso y errar por exceso de precaución.",
+  "whatIs": "El alcohol en sangre es la concentración de alcohol presente en la sangre, expresada como porcentaje en volumen o en miligramos por cada 100 mililitros, y es la principal medida que se utiliza para evaluar el deterioro por alcohol. El nivel de BAC en sí no provoca ese deterioro directamente. Lo que deteriora el juicio, el tiempo de reacción y la coordinación es el alcohol que llega al cerebro, y como esa concentración va con retraso respecto a la concentración en sangre durante un breve intervalo, quien acaba de terminar de beber siempre da un resultado más bajo de lo que se siente. El BAC sube rápidamente durante el consumo, alcanzando normalmente un pico entre 30 y 90 minutos después de la última bebida, y luego desciende de forma gradual mientras el hígado convierte el etanol en acetaldehído y después en acetato. La estimación estándar usa la ecuación de Widmark, que multiplica la cantidad de alcohol consumida en gramos por un factor de distribución del agua corporal y la divide entre el peso corporal, y luego aplica una corrección por el tiempo transcurrido desde la última bebida. El factor de agua corporal es la variable clave y difiere entre personas: suele rondar 0,68 en hombres y 0,55 en mujeres, lo que refleja que las mujeres tienen en general una mayor proporción de grasa corporal y por tanto menos agua corporal total por kilo. Por eso el mismo número de bebidas produce un BAC más alto en la mayoría de las mujeres. Dos matices adicionales importan. Primero, ninguna ecuación es fiable por debajo de aproximadamente 0,02, donde la estimación queda dominada por la variación natural entre individuos. Segundo, el ritmo hepático no es fijo y puede ralentizarse por distintas razones, lo que significa que el intervalo seguro que hay que esperar siempre es más largo de lo que sugiere la estimación.",
+  "howToUse": [
+    "Abre la Calculadora de BAC en tu navegador. Se ejecuta localmente y no transmite nada de lo que introduzcas.",
+    "Introduce tu peso corporal en la unidad que tengas disponible, kilogramos o libras, y selecciona tu sexo para que se aplique el factor de agua corporal correcto.",
+    "Registra cada bebida consumida con el selector de bebidas estándar, que cubre cerveza, vino, licores y cócteles premezclados, ajustando el tamaño cuando la porción típica sea menor que una medida completa.",
+    "Indica el tiempo transcurrido desde tu última bebida. Si sigues bebiendo, pon cero y recuerda que la proyección asume que paras ahora.",
+    "Lee el BAC estimado junto con la curva proyectada para las horas siguientes, que muestra el pico y el tiempo estimado hasta volver a cero.",
+    "Compara la estimación con el límite legal de tu jurisdicción, teniendo en cuenta que los límites varían según el país, la comunidad autónoma e incluso según el tipo de conductor.",
+    "Trata el resultado como una ayuda de planificación y nunca como sustituto de un dispositivo calibrado, y no conduzcas si tienes dudas."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto tarda mi cuerpo en desintoxicarse por completo?",
+      "a": "Después de dejar de beber, el hígado elimina el alcohol a un ritmo bastante constante de unos 7 a 10 gramos por hora en un adulto típico, equivalente aproximadamente a una bebida estándar por hora. Ese ritmo no depende de cuánto bebiste, de lo en forma que estés ni de cuánto te gustaría que terminara, porque las enzimas que metabolizan el etanol operan a una capacidad fija. También explica por qué los llamados trucos no funcionan: el café, la ducha fría, el ejercicio, la comida y la ansiedad cambian cómo te sientes sin cambiar el ritmo de eliminación hepática. La implicación práctica es que una persona con un BAC de 0,08 necesita del orden de cuatro a cinco horas para volver a cero, y una bebida más fuerte o de mayor graduación alarga ese plazo. Como los ritmos individuales varían, trata siempre la estimación como un límite inferior y espera más tiempo del que indica el número."
+    },
+    {
+      "q": "¿Por qué mi BAC es más alto de lo esperado para el número de bebidas que tomé?",
+      "a": "Hay varias razones habituales y rara vez se trata de un recuento equivocado. El tamaño corporal domina, porque el BAC se expresa por unidad de masa, así que una persona de 55 kilogramos puede alcanzar el doble de BAC que otra de 110 tras beber lo mismo. El sexo es el segundo factor, ya que la corrección estándar usa una constante de agua corporal de unos 0,55 para mujeres y 0,68 para hombres, lo que refleja que la mayoría de las mujeres tiene una mayor proporción de grasa corporal y por tanto menos agua en la que distribuir el alcohol. La comida también cuenta: beber con el estómago vacío acelera la absorción y produce un pico más alto. La graduación de las bebidas se subestima con frecuencia, porque una copa grande de vino o un licor doble equivalen fácilmente a dos o tres bebidas estándar. Por último, el tiempo transcurrido suele calcularse por debajo, porque el pico ocurre bastante después de la última bebida y no durante el consumo."
+    },
+    {
+      "q": "¿Puedo acelerar el metabolismo del alcohol para poder conducir?",
+      "a": "No, y es importante dejar claro que nada de lo que hagas cambia el ritmo de forma significativa. El hígado metaboliza el etanol a través de una vía enzimática concreta con una capacidad fija, y la cafeína, el agua fría, una ducha, el ejercicio, comer, los antiácidos, las vitaminas y el pánico dejan ese ritmo esencialmente igual. Lo que sí cambian algunas de esas intervenciones es tu sensación subjetiva de alerta, y eso es precisamente peligroso: sentirse despierto no significa que tu BAC haya bajado. Quien se ha dado una ducha fría o un café fuerte suele sentirse bien mientras su concentración de alcohol en sangre sigue muy por encima del límite. Las dos únicas variables fiables son el tiempo y la cantidad consumida, y solo el paso del tiempo reduce tu BAC. Si necesitas conducir, la decisión correcta no es beber antes, ni intentar desintoxicarte rápido."
+    },
+    {
+      "q": "¿Qué cuenta como una bebida estándar?",
+      "a": "Una bebida estándar se define por la cantidad de alcohol puro que contiene y no por el tamaño del vaso, y eso es lo que hace que los recuentos de bebidas sean tan poco fiables entre distintos locales y países. En Estados Unidos una bebida estándar son 14 gramos de alcohol, que equivalen a unos 12 onzas de cerveza al 5 %, 5 onzas de vino al 12 % o 1,5 onzas de licor al 40 %. La bebida estándar australiana son 10 gramos, y en Reino Unido la unidad son 10 mililitros de alcohol puro. La diferencia entre medidas es lo bastante grande como para importar: una copa de 250 mililitros de vino al 14 % contiene unos 28 gramos de alcohol, que son dos bebidas estándar, mientras una pinta grande de 400 mililitros de lager al 5 % se acerca a tres. Comprueba siempre el porcentaje de alcohol y el volumen en lugar de contar vasos."
+    },
+    {
+      "q": "¿Por qué el BAC sigue subiendo después de que dejo de beber?",
+      "a": "Porque durante un tiempo tras la última bebida la velocidad de absorción puede superar a la de eliminación. Si has estado bebiendo de forma constante, el alcohol puede seguir saliendo de tu estómago e intestino delgado más rápido de lo que el hígado lo elimina de la sangre, así que tu concentración continúa subiendo un rato después de la última copa. El pico suele aparecer entre 30 y 90 minutos después de que paras, que es precisamente el momento en el que mucha gente cree por error que ya está en condiciones de conducir. Este es el hecho más importante para quien considera conducir tras haber bebido, porque la intuición común de que estás bien en cuanto te sientes sobrio es doblemente errónea: la sensación de sobriedad llega antes del pico, y estar por debajo del límite después exige esperar varias horas más. Si piensas conducir, organiza desde el principio un conductor sobrio o un taxi."
+    },
+    {
+      "q": "¿Qué precisión tiene esta estimación frente a un alcoholímetro policial?",
+      "a": "Es razonable como estimación y no como medición. Las ecuaciones de este tipo arrastran un error de varias décimas de tanto por ciento, y el margen se amplía en los extremos: por debajo de unos 0,02 la variación natural entre individuos supera el valor calculado, y por encima de unos 0,20 una estimación aproximada tiene poca utilidad práctica. Los alcoholímetros tienen además márgenes de error de alrededor de 0,03 y pueden verse afectados por el alcohol residual en la boca durante un breve periodo tras beber, por lo que a menudo se pide un enjuague bucal o una espera de unos quince minutos. Un análisis de sangre de laboratorio mide la concentración en una muestra extraída y sigue siendo el método de referencia. Trata la cifra que produce esta herramienta como una estimación de planificación para saber aproximadamente cuánto tiempo necesitas, nunca como una prueba sobre si puedes conducir, trabajar o manejar maquinaria con seguridad."
+    }
+  ],
+  "keywords": [
+    "calculadora de bac",
+    "alcohol en sangre",
+    "nivel de alcohol en sangre",
+    "calcular el bac por bebidas",
+    "cuanto tarda en desintoxicarse",
+    "ritmo de metabolismo del alcohol",
+    "bebidas estandar",
+    "bac por peso",
+    "estimar el alcohol en la sangre",
+    "estimacion para conducir sobrio",
+    "limite legal de alcohol",
+    "calculadora de unidades de alcohol",
+    "porcentaje de alcohol en sangre",
+    "tiempo para eliminar el alcohol",
+    "conversion bebidas a bac",
+    "ecuacion de widmark",
+    "es seguro conducir",
+    "ritmo de absorcion del alcohol",
+    "factor de agua corporal",
+    "cuantas bebidas puedo tomar"
+  ],
+  "examples": [
+    {
+      "input": "Hombre de 75 kg, 2 bebidas estándar, 1 hora desde la última bebida",
+      "calculation": "Widmark con factor de agua corporal 0,68, 14 g por bebida estándar",
+      "result": "BAC estimado ≈ 0,05 %, bajando alrededor de 0,015 % por hora"
+    },
+    {
+      "input": "Mujer de 60 kg, 3 copas de vino al 14 % (250 ml cada una), 1,5 horas",
+      "calculation": "Cada copa ≈ 28 g de alcohol; factor de agua corporal 0,55",
+      "result": "BAC estimado ≈ 0,16 % — por encima de la mayoría de límites legales de conducción"
+    },
+    {
+      "input": "Hombre de 80 kg, BAC estimado 0,08 % en el momento del cálculo",
+      "calculation": "Ritmo de eliminación ≈ 7–10 g por hora, unos 0,015 % de BAC por hora",
+      "result": "Tiempo estimado para volver a 0,00 % ≈ 5–6 horas, posiblemente más"
+    }
+  ],
+  "disclaimer": "Esta calculadora de BAC ofrece una estimación matemática aproximada con fines educativos y de planificación. No es un dispositivo médico, no está calibrada y no puede medir tu concentración real de alcohol en sangre. El metabolismo individual varía mucho según la ingesta de alimentos, la medicación, la función hepática, la distribución del peso y los hábitos de consumo, así que la cifra real puede diferir notablemente de la estimación. Nunca uses esta herramienta para decidir si es seguro conducir, manejar maquinaria, trabajar, volar o realizar cualquier actividad que requiera criterio despejado, y nunca la consideres una garantía frente a la conducción bajo los efectos del alcohol. Solo un alcoholímetro calibrado o un análisis de sangre de laboratorio pueden establecer tu concentración real de alcohol, y la ley de cualquier jurisdicción prevalece sobre cualquier estimación que se produzca aquí."
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Reading Time Calculator",
+  "seoTitle": "Reading Time Calculator",
+  "seoDescription": "Estimate how long it takes to read any text. Free online reading time calculator for writers, editors, and content creators.",
+  "seoKeywords": "Estimate how long it takes to read any text. Free online reading time calculator for writers, editors, and content creators.",
+  "intro": "How long will it take someone to read your blog post, article, or essay? This reading time calculator gives you an accurate estimate based on word count and average reading speed. Most adults read prose at about 200-250 words per minute, but the actual time varies by content complexity and audience. This tool lets you adjust reading speed to match your specific audience -- from slow careful reading at 150 wpm to fast skimming at 400 wpm. Whether you want to display a read time estimate at the top of your article, plan your content length for a presentation, or figure out how long a book chapter will take, this calculator gives you a reliable estimate. Many popular blogs and news sites show read time because it helps readers decide whether to commit.",
+  "whatIs": "Reading time estimation is based on research into how fast different types of readers process text. The commonly cited average of 200-250 words per minute comes from extensive studies on adult reading speed for standard prose. However, several factors influence actual reading speed. Technical vocabulary slows readers down. Longer sentences require more cognitive processing. Non-native readers often read more slowly. Skimming is much faster than careful reading. Children read slower than adults. This calculator uses word count divided by reading speed (in words per minute) to produce an estimate. You can adjust the speed parameter to match your context: 200 wpm for careful reading of complex material, 250 wpm for general web content, 300+ wpm for light fiction or familiar topics. The tool also accounts for images and scanning time if you want a more precise estimate for content-heavy pages.",
+  "howToUse": [
+    "Paste your text into the input field -- the tool automatically counts the words.",
+    "Select your estimated audience reading speed: slow (150 wpm), average (250 wpm), or fast (350 wpm).",
+    "Click Calculate to get the estimated reading time in minutes and seconds.",
+    "Adjust the reading speed and recalculate to see a range of possible read times.",
+    "Use the estimated time to add a read-time badge to your article header or to plan content length."
+  ],
+  "faq": [
+    {
+      "q": "How accurate are reading time estimates?",
+      "a": "They are estimates, not precise measurements. Real reading time varies significantly between individuals. The estimate gives you a useful ballpark -- most readers will finish within about 20-30% of the estimated time. For content planning purposes, the estimate is reliable enough. For displaying on articles, readers appreciate the transparency even if the actual time varies."
+    },
+    {
+      "q": "What words-per-minute speed should I use?",
+      "a": "For general blog content, 200-250 wpm is standard. For technical or academic content, use 150-200 wpm since complex material requires slower reading. For light entertainment or news, 250-300 wpm is reasonable. If your audience includes non-native speakers, reduce the estimate by 20-30%. Most major publications use 200-250 wpm as their default."
+    },
+    {
+      "q": "Does this include time for looking at images?",
+      "a": "The basic calculation only accounts for text. If your article has many images, charts, or videos, the actual time a reader spends with your content will be longer. Some publishers add 10-12 seconds per image to their read time estimate. You can factor this in manually for a more accurate total if your content is image-heavy."
+    },
+    {
+      "q": "Should I display reading time on my blog?",
+      "a": "Yes, it is considered a best practice for online publishing. Reading time helps readers decide whether to start your article now or save it for later. It sets expectations and reduces the anxiety of facing an unknown time commitment. Articles with read-time badges tend to get better engagement because readers appreciate the transparency."
+    },
+    {
+      "q": "How does reading time affect SEO?",
+      "a": "Reading time itself is not a direct ranking factor, but it influences metrics that are. If read time helps more people engage with your content and stay on the page longer, that improved engagement signals can indirectly boost your rankings. Dwell time and pages-per-session are known ranking signals, and read-time badges can positively influence both by helping readers choose content that matches their available time."
+    }
+  ],
+  "disclaimer": "Reading time is an estimate. Actual reading speed varies based on content complexity and individual reader ability.",
+  "keywords": [
+    "reading time calculator",
+    "read time estimator",
+    "article reading time",
+    "blog reading time",
+    "word count to time",
+    "minutes to read",
+    "reading speed calculator",
+    "content time estimator",
+    "post reading time",
+    "text reading duration",
+    "how long to read",
+    "reading length calculator",
+    "article time estimator",
+    "blog post duration",
+    "wpm calculator",
+    "reading pace tool",
+    "words to minutes",
+    "content planning tool"
+  ],
+  "examples": [
+    {
+      "input": "Text: 1000 words, difficulty: normal (200 wpm)",
+      "calculation": "1000 words / 200 wpm = 5 minutes reading time",
+      "result": "Reading time: 5 minutes (at average speed)"
+    },
+    {
+      "input": "Text: 2500 words, technical content (150 wpm)",
+      "calculation": "2500 / 150 = 16.7 minutes, add 20% for technical terms",
+      "result": "Reading time: 20 minutes (technical, slower pace)"
+    }
+  ]
+}

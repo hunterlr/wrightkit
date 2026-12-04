@@ -1,0 +1,58 @@
+{
+  "title": "JSON to TypeScript Converter",
+  "intro": "Convert JSON data to TypeScript interfaces and types automatically with our free online transformer. Paste any JSON object to generate accurate TypeScript type definitions with proper typing for all properties. Whether you are integrating APIs into TypeScript projects, creating type-safe data models from API responses, building frontend applications that consume JSON data, setting up database entity type definitions, or ensuring type safety for configuration objects, this converter produces clean, well-formatted TypeScript code including interfaces, type aliases, enums for union types, and proper handling of optional fields and nested structures.",
+  "whatIs": "JSON to TypeScript Converter is a development tool that automatically generates TypeScript type definitions from JSON data samples. TypeScript, a typed superset of JavaScript developed by Microsoft, adds static type definitions to JavaScript, enabling compile-time type checking, IDE autocompletion, and refactoring support. The converter analyzes your JSON structure to determine the appropriate TypeScript type for each property: strings become string types, numbers become number types, booleans become boolean types, null becomes null or undefined types, arrays become typed arrays (ArrayType[]), and objects become nested interfaces or type aliases. The tool also handles optional properties (fields not present in all objects), union types (fields that hold different types across samples), enum candidates (string fields with consistent value sets), and readonly modifiers (for immutable data structures). Generated TypeScript follows best practices with exported interfaces for top-level types, PascalCase naming conventions, and JSDoc comments for field descriptions.",
+  "howToUse": [
+    "Paste your JSON sample data into the input area or upload a .json file with example data representing the structure you want to type in TypeScript",
+    "Configure output options: choose between interface or type alias style, set interface name prefix/suffix, toggle readonly modifiers, and select how to handle optional fields",
+    "Click the Generate TypeScript button to analyze your JSON structure and produce equivalent TypeScript type definitions in the output panel",
+    "Review the generated TypeScript code showing properly typed interfaces with appropriate TypeScript types for each property including nested interfaces for sub-objects",
+    "Copy the generated TypeScript code to your clipboard or download as a .ts file for direct use in your TypeScript project"
+  ],
+  "faq": [
+    {
+      "q": "What TypeScript types are generated from different JSON value types?",
+      "a": "The converter maps JSON types to TypeScript types as follows: JSON strings become string; JSON numbers become number (with a warning about lack of integer-specific types in TypeScript); JSON booleans become boolean; JSON null becomes null or undefined depending on your configuration (with null asserting the value can be null, meaning the value must be explicitly set, while undefined means the property may be absent); JSON arrays become Array<T> or T[] where T is the deduced item type (mixed arrays use union types); JSON objects become nested interfaces with PascalCase names derived from the context. The converter also detects: enum candidates (string fields that always have the same set of values become string literal union types), readonly candidates (fields unchanged across samples), and optional fields (properties present in only some array elements)."
+    },
+    {
+      "q": "Should I use interface or type alias for generated TypeScript types?",
+      "a": "Both interface and type alias have their advantages. Interface is preferred for object-shaped types because: it can be extended (extends keyword for inheritance), it supports declaration merging (useful when augmenting existing types), it produces clearer error messages in most compilers, and it is the conventional choice for API data shapes. Type alias (type) is preferred when you need: union types (A | B), intersection types (A & B), mapped types, conditional types, or to name primitives and tuples. For API data modeling (the most common use case), interface is generally the better choice because API response shapes are typically object types that benefit from extension capabilities. However, if you plan to combine your generated types with union or conditional types, type alias may be more flexible. The converter can generate either form based on your preference."
+    },
+    {
+      "q": "How does the converter handle optional fields and nullable values in TypeScript?",
+      "a": "The converter uses a distinction between optional (may be absent) and nullable (present but may be null) based on the JSON sample data. If a property appears in some objects but not others in your sample array, it is marked optional with the ? modifier in TypeScript (address?: string). If a property sometimes holds null, the type becomes a union with null (address: string | null). If a property is both optionally present AND can be null when present, it becomes address?: string | null. For projects using strict null checks in tsconfig.json (highly recommended), these distinctions are crucial: optional properties must be checked with if (obj.address) or optional chaining (obj.address?.city), while nullable non-optional properties must be checked even when the property is definitely present in the object."
+    },
+    {
+      "q": "Can I generate types from multiple JSON samples to cover more variations?",
+      "a": "Yes, you can paste multiple JSON objects in an array to help the converter detect variations. When you provide multiple samples: properties present in all objects are marked as required, properties present in only some objects are marked as optional with ?, properties with different types across samples are marked with union types, and array item types are determined from all items across all samples rather than just one. For example, with one sample {name: string, age: number} you get all required fields; with two samples where one has {name: string, email: string} and the other {name: string, phone: string}, the converter produces name: string (required), email?: string (optional), phone?: string (optional). This is particularly useful for APIs where different endpoints or response conditions return different subsets of fields."
+    },
+    {
+      "q": "How can I use the generated TypeScript types in my project with API calls?",
+      "a": "The generated types can be used with HTTP client libraries for type-safe API calls. With fetch: define the response type and use await response.json() as ApiResponseType. With axios: use generics like axios.get<ApiResponseType>(url). With React Query or SWR: pass the type to the hook useQuery<ApiResponseType>(key, fetcher). With GraphQL codegen: the generated types can serve as a base for your GraphQL schema types. After copying the types into your project, you get: compile-time errors if you access non-existent properties on API responses, IDE autocompletion for all response fields with inline documentation, type-safe refactoring (rename a field once and all usages update), and confidence that matches the actual API structure. Remember to update your types when the API changes — the converter makes this quick by just pasting the latest JSON sample."
+    }
+  ],
+  "keywords": [
+    "json to typescript",
+    "json to ts",
+    "typescript interface from json",
+    "generate types from json",
+    "json typescript types",
+    "typescript type generator",
+    "json schema to typescript"
+  ],
+  "seoTitle": "JSON to TypeScript Converter",
+  "seoDescription": "Free online JSON to TypeScript converter. Generate TypeScript interfaces and types from JSON objects instantly.",
+  "seoKeywords": "JSON to TypeScript, TypeScript generator, JSON interface, type definition generator, TypeScript types, JSON schema to TS",
+  "examples": [
+    {
+      "input": "JSON: {\"name\":\"John\",\"age\":30,\"active\":true}",
+      "calculation": "Infer TS types → Generate interface → Add optional markers",
+      "result": "interface Root { name: string; age: number; active: boolean; }"
+    },
+    {
+      "input": "Nested: {user:{address:{city:string}}}",
+      "calculation": "Create nested interfaces → Name parent + child",
+      "result": "interface User { address: Address; } interface Address { city: string; }"
+    }
+  ]
+}

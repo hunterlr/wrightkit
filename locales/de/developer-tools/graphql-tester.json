@@ -1,0 +1,60 @@
+{
+  "title": "GraphQL-Tester",
+  "intro": "Testen und debuggen Sie GraphQL-Abfragen sofort mit unserem kostenlosen Online-GraphQL-Tester. Schreiben, validieren und führen Sie GraphQL-Abfragen und -Mutationen für jeden GraphQL-Endpunkt mit einer sauberen, entwicklerfreundlichen Oberfläche aus. Dieses Tool bietet Syntaxhervorhebung, automatische Vervollständigung, Schema-Introspektion, Unterstützung für Abfragevariablen und detaillierte Fehlerberichte. Egal, ob Sie GraphQL lernen, eine GraphQL-API entwickeln oder Produktionsprobleme debuggen, dieser Tester optimiert Ihren Workflow. Zu den Funktionen gehören Abfrageverlauf, anpassbare Header, Antwortformatierung und die Möglichkeit, das API-Schema interaktiv zu erkunden. Perfekt für Frontend-Entwickler, die GraphQL-APIs verwenden, Backend-Entwickler, die Resolver erstellen, und QA-Ingenieure, die das API-Verhalten validieren.",
+  "whatIs": "Der GraphQL Tester ist eine interaktive webbasierte IDE zum Schreiben, Validieren und Ausführen von GraphQL-Abfragen und -Mutationen. Es verbindet sich mit jedem GraphQL-Endpunkt über HTTP oder WebSocket und bietet eine umfassende Entwicklungsumgebung ähnlich wie GraphiQL oder Postman. Zu den wichtigsten Funktionen gehören: Syntaxhervorhebung in Echtzeit mit GraphQL-fähiger Analyse und Fehlererkennung, automatische Vervollständigung basierend auf dem introspektierten Schema des Endpunkts, eine geteilte Fensteransicht mit Abfrageeditor auf der linken und formatierter JSON-Antwort auf der rechten Seite, Unterstützung für Abfragevariablen und Operationsnamen, HTTP-Header-Konfiguration für Authentifizierung und benutzerdefinierte Header, Schema-Dokumentations-Explorer mit allen Typen, Feldern, Abfragen, Mutationen und Abonnements, Abfrageverlauf mit der Möglichkeit, aktuelle Abfragen erneut auszuführen, und Antwortformatierung mit reduzierbarer JSON-Baumansicht. Das Tool überprüft das Endpunktschema bei der Verbindung, um genaue Typinformationen und Validierung bereitzustellen.",
+  "howToUse": [
+    "Öffnen Sie den GraphQL-Tester in Ihrem Browser — keine Installation oder Konto erforderlich.",
+    "Geben Sie die GraphQL-Endpunkt-URL in die Adressleiste oben in der Benutzeroberfläche ein.",
+    "Konfigurieren Sie alle erforderlichen HTTP-Header wie Autorisierungstoken oder Content-Type für Ihren Endpunkt.",
+    "Introspektieren Sie das Schema, indem Sie auf die Registerkarte 'Docs' oder 'Schema' klicken, um verfügbare Typen, Abfragen und Mutationen zu erkunden.",
+    "Schreiben Sie Ihre GraphQL-Abfrage im Editor-Bereich — nutzen Sie Auto-Vervollständigung und Syntaxhervorhebung, um genaue Abfragen zu erstellen.",
+    "Fügen Sie alle erforderlichen Abfragevariablen im Variablenbereich hinzu, klicken Sie dann auf die Schaltfläche 'Ausführen', um die Anfrage zu senden und die formatierte Antwort anzuzeigen."
+  ],
+  "faq": [
+    {
+      "q": "Ist der GraphQL Tester kostenlos?",
+      "a": "Ja, dieses Tool ist völlig kostenlos nutzbar, mit unbegrenzten Abfragen, ohne Kontoerfordernis und ohne Premium-Funktionen. Sie können jeden GraphQL-Endpoint testen, Schemas abfragen und alle Debugging-Funktionen ohne Kosten oder Nutzungseinschränkungen verwenden."
+    },
+    {
+      "q": "Unterstützt es alle GraphQL-Funktionen?",
+      "a": "Ja, der Tester unterstützt Queries, Mutations, Subscriptions, Fragments, Inline-Fragments, Direktiven, Variablen, Aliase und die gesamte Standard-GraphQL-Syntax. Außerdem werden Schema-Introspection-Queries und die Erkundung von Dokumentationen unterstützt. WebSocket-Verbindungen werden für Echtzeit-Subscription-Tests unterstützt."
+    },
+    {
+      "q": "Welche Authentifizierungsmethoden werden unterstützt?",
+      "a": "Sie können jeden für die Authentifizierung benötigten HTTP-Header hinzufügen, einschließlich Bearer-Tokens, API-Schlüssel in Headern, Cookies und benutzerdefinierte Autorisierungsschemata. Die Header werden lokal in Ihrem Browser gespeichert und mit jeder Anfrage gesendet. Wir empfehlen die Verwendung umgebungsspezifischer Endpoints und das Vermeiden von Commits mit Anmeldedaten in der Versionskontrolle."
+    },
+    {
+      "q": "Kann ich lokale oder private Endpunkte testen?",
+      "a": "Ja, Sie können sich mit localhost-Endpoints (http://localhost:4000/graphql) und allen netzwerkerreichbaren Endpoints verbinden. Für private APIs hinter VPNs oder Firewalls stellen Sie sicher, dass das Tool auf einem Rechner mit Netzwerkzugang zum Endpoint läuft. Einige Browser blockieren möglicherweise gemischte Inhalte (HTTP von HTTPS-Seiten)."
+    },
+    {
+      "q": "Wie funktioniert die Auto-Vervollständigung?",
+      "a": "Die Auto-Vervollständigung nutzt die Introspection-Abfrage des Endpoints, um die vollständige Schema-Definition abzurufen. Sie versteht alle Typen, Felder, Argumente, Enums und Eingabetypen, die im Schema definiert sind. Während der Eingabe erscheinen Vorschläge (Typeahead), die Feldnamen mit ihren Beschreibungen und erwarteten Argumenttypen anzeigen."
+    },
+    {
+      "q": "Sind meine API-Daten bei Verwendung dieses Tools sicher?",
+      "a": "Alle Abfragen werden direkt von Ihrem Browser an den GraphQL-Endpunkt gesendet – das Tool fungiert als Client und speichert oder proxyt Ihre Daten nicht. Es werden keine Abfrageinhalte, Header oder Antworten auf einem Server gespeichert. Das Tool kann Ihre Endpunkt-URL und Header lokal in Ihrem Browser speichern, aber diese Daten verlassen niemals Ihr Gerät."
+    }
+  ],
+  "keywords": [
+    "graphql-Datenbank",
+    "Abfragetester",
+    "GraphQL-Client",
+    "graphql-Datenbank"
+  ],
+  "seoTitle": "GraphQL-Tester",
+  "seoDescription": "Testen Sie GraphQL-Abfragen und -Mutationen online. Senden Sie Anforderungen mit Variablen und Headern an einen beliebigen GraphQL-Endpunkt.",
+  "seoKeywords": "GraphQL-Tester, GraphQL-Client, GraphQL online testen, GraphQL-Abfrage, GraphQL-Spielplatz-Alternative",
+  "examples": [
+    {
+      "input": "Query: { user(id:1) { name email posts { title } } }",
+      "calculation": "Abfrage-AST parsen → Schema validieren → Resolver ausführen → JSON zurückgeben",
+      "result": "{Benutzer:{Name:John,Email:john@x.com,Beiträge:[{Titel:Hello}]}}"
+    },
+    {
+      "input": "Mutation: createUser(Eingabe:{Name:Alice}) { id }",
+      "calculation": "Eingabe validieren → Mutations-Resolver ausführen → Datensatz einfügen → Neue ID zurückgeben",
+      "result": "{createUser:{id:42}}"
+    }
+  ]
+}

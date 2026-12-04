@@ -1,0 +1,64 @@
+{
+  "title": "Visor de CSV",
+  "seoTitle": "Visor de CSV",
+  "seoDescription": "El Visor de CSV es una herramienta en línea que analiza y muestra archivos de valores separados por comas (CSV) en un formato de tabla interactivo y limpio.",
+  "seoKeywords": "analizador de tablas csv viewer",
+  "intro": "Vea, analice y explore datos CSV en línea con nuestra herramienta gratuita CSV Viewer. Simplemente pegue o cargue su archivo CSV para visualizarlo instantáneamente como una tabla de datos interactiva formateada. Esta herramienta maneja archivos CSV grandes de manera eficiente, admite delimitadores personalizados, detecta automáticamente los tipos de columnas y proporciona capacidades de clasificación, filtrado y búsqueda. Perfecto para desarrolladores que analizan respuestas de API, científicos de datos que exploran conjuntos de datos, analistas de negocios que revisan informes y cualquier persona que necesite inspeccionar rápidamente datos CSV sin instalar software de hoja de cálculo. La herramienta también admite la exportación de datos en múltiples formatos, incluidos subconjuntos filtrados.",
+  "whatIs": "El Visor de CSV es una herramienta en línea que analiza y muestra archivos de valores separados por comas (CSV) en un formato de tabla interactivo y limpio. Va más allá de la simple visualización de texto al detectar automáticamente los tipos de datos de columna (números, fechas, texto), habilitar la clasificación de columnas con un clic, proporcionar búsqueda y filtrado de texto y admitir paginación para archivos grandes. La herramienta maneja variaciones comunes de CSV que incluyen diferentes delimitadores( coma, punto y coma, tabulación, barra vertical), varios estilos de cotización y diferentes formatos de finalización de línea. Admite la detección y conversión de codificación de caracteres para datos internacionales. El visor muestra los datos en una tabla HTML adaptable con opciones para mostrar/ocultar columnas, ajustar el ancho de las columnas y exportar los resultados filtrados. Para archivos grandes, implementa el desplazamiento virtual para mantener un rendimiento fluido incluso con miles de filas.",
+  "howToUse": [
+    "Abra la herramienta CSV Viewer en su navegador web — no se necesita instalación ni cuenta.",
+    "Cargue su archivo CSV con el selector de archivos o pegue los datos CSV directamente en el área de texto.",
+    "Configure las opciones del analizador si es necesario: seleccione carácter delimitador, codificación y si la primera fila contiene encabezados.",
+    "La herramienta analizará y mostrará automáticamente sus datos en un formato de tabla interactiva.",
+    "Use encabezados de columna para ordenar los datos y el cuadro de búsqueda para filtrar filas que coincidan con texto específico.",
+    "Exporte o copie los datos mostrados en el formato deseado."
+  ],
+  "faq": [
+    {
+      "q": "¿Es gratuito el visor de CSV?",
+      "a": "Sí, el visor CSV es de uso completamente gratuito, sin límites de tamaño de archivo, sin necesidad de una cuenta y sin funciones premium. Puede ver archivos CSV ilimitados y todo el procesamiento se realiza localmente en su navegador, lo que garantiza que sus datos nunca salgan de su dispositivo."
+    },
+    {
+      "q": "¿Cuál es el tamaño máximo de archivo?",
+      "a": "Dado que el procesamiento se realiza en su navegador, el límite depende de la memoria disponible de su dispositivo. La mayoría de las computadoras modernas pueden manejar archivos CSV de hasta varios cientos de megabytes. Para archivos extremadamente grandes (más de 1 GB), considere dividirlos en fragmentos más pequeños o usar una aplicación de escritorio dedicada."
+    },
+    {
+      "q": "¿Mis datos se mantienen privados?",
+      "a": "Absolutamente. Todo el análisis y visualización de CSV se realiza localmente en su navegador mediante JavaScript. No se cargan datos en ningún servidor, lo que hace que esta herramienta sea segura para datos confidenciales, registros financieros, información personal y cualquier información confidencial que no deba salir de su dispositivo."
+    },
+    {
+      "q": "¿Qué formatos CSV son compatibles?",
+      "a": "La herramienta admite valores separados por comas estándar, así como formatos TSV (separados por tabulaciones), con punto y coma y con barras verticales. Maneja campos entre comillas, comillas escapadas, campos de varias líneas y distintas codificaciones de caracteres, incluidas UTF-8, UTF-16 y varias codificaciones regionales."
+    },
+    {
+      "q": "¿Puedo exportar los datos visualizados?",
+      "a": "Sí, puede exportar los datos mostrados actualmente, incluidos los filtros y la clasificación aplicados. Los formatos de exportación incluyen CSV, TSV y JSON. También puede copiar los datos seleccionados directamente en el portapapeles para pegarlos en otras aplicaciones."
+    },
+    {
+      "q": "¿Maneja caracteres que no están en inglés?",
+      "a": "Sí, la herramienta admite conjuntos de caracteres internacionales que incluyen Chino, Japonés, Coreano, Árabe, Cirílico y otros caracteres Unicode. Detecta automáticamente codificaciones comunes y permite la selección manual de codificación si falla la detección automática."
+    }
+  ],
+  "keywords": [
+    "csv",
+    "visor",
+    "cuadro",
+    "analizador",
+    "visor de csv",
+    "gratis en línea",
+    "herramienta de navegador",
+    "sin registro"
+  ],
+  "examples": [
+    {
+      "input": "CSV: name,age,city\nAlice,30,NYC\nBob,25,LA",
+      "calculation": "Parse rows by newline → Split by comma → Render as HTML table → Auto-detect headers",
+      "result": "Table with 3 columns (name, age, city) and 2 data rows"
+    },
+    {
+      "input": "TSV with tab delimiter: col1\\tcol2\\tcol3",
+      "calculation": "Detect tab delimiter → Parse columns → Format with proper spacing",
+      "result": "Correctly parsed 3-column table from TSV input"
+    }
+  ]
+}

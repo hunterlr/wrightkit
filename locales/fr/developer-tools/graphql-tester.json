@@ -1,0 +1,60 @@
+{
+  "title": "Testeur GraphQL",
+  "intro": "Testez et déboguez instantanément les requêtes GraphQL avec notre testeur GraphQL en ligne gratuit. Écrivez, validez et exécutez des requêtes et des mutations GraphQL sur n'importe quel point de terminaison GraphQL avec une interface propre et conviviale pour les développeurs. Cet outil fournit la coloration syntaxique, l'auto-complétion, l'introspection de schéma, la prise en charge des variables de requête et des rapports d'erreurs détaillés. Que vous appreniez GraphQL, développiez une API GraphQL ou déboguiez des problèmes de production, ce testeur rationalise votre flux de travail. Les fonctionnalités incluent l'historique des requêtes, des en-têtes personnalisables, le formatage des réponses et la possibilité d'explorer le schéma de l'API de manière interactive. Parfait pour les développeurs frontend utilisant des API GraphQL, les développeurs backend créant des résolveurs et les ingénieurs QA validant le comportement des API.",
+  "whatIs": "Le testeur GraphQL est un IDE interactif basé sur le Web pour l'écriture, la validation et l'exécution de requêtes et de mutations GraphQL. Il se connecte à n'importe quel point de terminaison GraphQL via HTTP ou WebSocket et fournit un environnement de développement complet similaire à GraphiQL ou Postman. Les principales fonctionnalités incluent: la coloration syntaxique en temps réel avec analyse syntaxique et détection d'erreurs prenant en charge GraphQL, l'auto-complétion basée sur le schéma introspecté du point de terminaison, une vue à volet partagé avec éditeur de requêtes à gauche et réponse JSON formatée à droite, prise en charge des variables de requête et des noms d'opération, configuration des en-têtes HTTP pour l'authentification et les en-têtes personnalisés, explorateur de documentation de schéma affichant tous les types, champs, requêtes, mutations et abonnements, historique des requêtes avec possibilité de réexécuter les requêtes récentes et formatage des réponses avec vue arborescente JSON pliable. L'outil analyse le schéma du point de terminaison lors de la connexion pour fournir des informations de type et une validation précises.",
+  "howToUse": [
+    "Ouvrez le testeur GraphQL dans votre navigateur - aucune installation ni compte requis.",
+    "Entrez l'URL du point de terminaison GraphQL dans la barre d'adresse en haut de l'interface.",
+    "Configurez tous les en-têtes HTTP requis tels que les jetons d'autorisation ou le type de contenu pour votre point de terminaison.",
+    "Examinez le schéma en cliquant sur l'onglet Documents ou Schéma pour explorer les types, requêtes et mutations disponibles.",
+    "Écrivez votre requête GraphQL dans le panneau de l'éditeur-utilisez l'auto-complétion et la coloration syntaxique pour créer des requêtes précises.",
+    "Ajoutez toutes les variables de requête nécessaires dans le panneau Variables, puis cliquez sur le bouton Exécuter pour envoyer la demande et afficher la réponse formatée."
+  ],
+  "faq": [
+    {
+      "q": "Le testeur GraphQL est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit à utiliser avec des requêtes illimitées, aucun compte requis et aucune fonctionnalité premium. Vous pouvez tester n'importe quel point de terminaison GraphQL, introspecter des schémas et utiliser toutes les fonctionnalités de débogage sans aucune restriction de coût ou d'utilisation."
+    },
+    {
+      "q": "Prend - il en charge toutes les fonctionnalités de GraphQL?",
+      "a": "Oui, le testeur prend en charge les requêtes, les mutations, les abonnements, les fragments, les fragments en ligne, les directives, les variables, les alias et toute la syntaxe GraphQL standard. Il prend également en charge les requêtes d'introspection de schéma et l'exploration de la documentation. Les connexions WebSocket sont prises en charge pour les tests d'abonnement en temps réel."
+    },
+    {
+      "q": "Quelles méthodes d'authentification sont prises en charge?",
+      "a": "Vous pouvez ajouter n'importe quel en-tête HTTP nécessaire à l'authentification, y compris des jetons de support, des clés API dans les en-têtes, des cookies et des schémas d'autorisation personnalisés. Les en-têtes sont stockés localement dans votre navigateur et envoyés à chaque demande. Nous vous recommandons d'utiliser des points de terminaison spécifiques à l'environnement et de ne jamais valider les informations d'identification dans le contrôle de version."
+    },
+    {
+      "q": "Puis-je tester avec des points de terminaison locaux ou privés?",
+      "a": "Oui, vous pouvez vous connecter aux points de terminaison localhost (http://localhost:4000/graphql) et tout point de terminaison accessible par le réseau. Pour les API privées derrière des VPN ou des pare-feu, assurez-vous que l'outil s'exécute sur une machine disposant d'un accès réseau au point de terminaison. Certains navigateurs peuvent bloquer le contenu mixte (HTTP à partir de pages HTTPS)."
+    },
+    {
+      "q": "Comment fonctionne l'auto-complétion?",
+      "a": "L'auto-complétion utilise la requête d'introspection du point de terminaison pour récupérer la définition complète du schéma. Il comprend tous les types, champs, arguments, énumérations et types d'entrée définis dans le schéma. Des suggestions d'en-tête apparaissent au fur et à mesure que vous tapez, affichant les noms des champs avec leurs descriptions et les types d'arguments attendus."
+    },
+    {
+      "q": "Mes données API sont-elles sécurisées lors de l'utilisation de cet outil?",
+      "a": "Toutes les requêtes sont envoyées directement depuis votre navigateur vers le point de terminaison GraphQL — l'outil agit en tant que client et ne proxy ni ne stocke vos données. Aucun contenu de requête, en-têtes ou réponses n'est stocké sur un serveur. L'outil peut stocker l'URL et les en-têtes de votre point de terminaison localement dans votre navigateur pour plus de commodité, mais ces données ne quittent jamais votre appareil."
+    }
+  ],
+  "keywords": [
+    "graphql",
+    "testeur de requêtes",
+    "client graphique",
+    "graphql"
+  ],
+  "seoTitle": "Testeur GraphQL",
+  "seoDescription": "Testez les requêtes et mutations GraphQL en ligne. Envoyez des requêtes à n'importe quel point de terminaison GraphQL avec des variables et des en-têtes.",
+  "seoKeywords": "testeur graphql, client graphql, testez graphql en ligne, requête graphql, alternative au terrain de jeu graphql",
+  "examples": [
+    {
+      "input": "Requête: { utilisateur (id: 1) {nom messages électroniques { titre }}}",
+      "calculation": "Parse query AST → Validate schema → Execute resolver → Return JSON",
+      "result": "{utilisateur: {nom: John,email:john@x.com, messages: [{titre:Bonjour}]}}"
+    },
+    {
+      "input": "Mutation: createUser (entrée: {nom: Alice}) { identifiant }",
+      "calculation": "Validate input → Run mutation resolver → Insert record → Return new ID",
+      "result": "{Créer un utilisateur: {id: 42}}"
+    }
+  ]
+}

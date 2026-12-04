@@ -1,0 +1,59 @@
+{
+  "title": "Editor de SVG",
+  "seoTitle": "Editor de SVG",
+  "seoDescription": "Un Editor SVG es una herramienta basada en web que te permite crear, modificar y optimizar archivos de Gráficos Vectoriales Escalables (SVG) sin necesidad de software de…",
+  "seoKeywords": "editor de gráficos vectoriales SVG",
+  "intro": "Crea, edita y optimiza gráficos SVG directamente en tu navegador con nuestro editor SVG gratuito en línea. Ya seas un desarrollador web creando iconos escalables, un diseñador creando ilustraciones vectoriales, o un comercial preparando logotipos nítidos para cualquier tamaño de pantalla, esta herramienta proporciona una interfaz intuitiva para todas tus necesidades de SVG. Edita código SVG en tiempo real con vista previa visual instantánea, manipula formas y trazados, ajusta colores y degradados, y exporta archivos SVG limpios y optimizados. El editor admite tanto una vista de código para un control preciso como un modo de edición visual para ajustes rápidos. Importa SVG existentes para modificarlos, o comienza desde cero con herramientas de formas integradas. El optimizador incorporado limpia metadatos innecesarios, elimina grupos vacíos y minimiza tu salida SVG para una carga de página más rápida.",
+  "whatIs": "Un Editor SVG es una herramienta basada en web que te permite crear, modificar y optimizar archivos de Gráficos Vectoriales Escalables (SVG) sin necesidad de software de escritorio como Adobe Illustrator o Inkscape. SVG es un formato de imagen vectorial basado en XML que utiliza ecuaciones matemáticas para definir formas, trazados, texto y degradados, lo que permite que las imágenes sean infinitamente escalables sin pérdida de calidad. A diferencia de los formatos raster (PNG, JPEG) que almacenan datos de píxeles, los archivos SVG contienen código legible por humanos que se puede editar directamente en un editor de texto o manipular mediante programación. Nuestro Editor SVG gratuito en línea proporciona una interfaz de doble vista: un editor de código con resaltado de sintaxis para la manipulación directa del marcado SVG, y un panel de vista previa en vivo que se actualiza instantáneamente mientras escribes. Las características clave incluyen herramientas de creación de formas (rectángulos, círculos, elipses, líneas, polígonos y trazados libres), edición de color y degradados, operaciones de transformación (trasladar, rotar, escalar, sesgar), gestión de capas y un motor de optimización que reduce el tamaño del archivo sin perder calidad visual. Toda la edición ocurre localmente en tu navegador, por lo que tus gráficos permanecen privados y se cargan al instante.",
+  "howToUse": [
+    "Comience pegando código SVG existente en el editor o utilizando las herramientas de forma para crear nuevos gráficos desde cero en el editor visual.",
+    "Edite el marcado SVG directamente en el panel de código con resaltado de sintaxis, o use los controles visuales para manipular formas, colores y transformaciones.",
+    "Usa el panel de vista previa en vivo para ver tus cambios reflejados instantáneamente mientras modificas el código o los elementos visuales.",
+    "Ajuste los colores, degradados, ancho del trazo, opacidad y otras propiedades de estilo utilizando el panel de propiedades o editando directamente los atributos SVG.",
+    "Haga clic en el botón de descargar o copiar para exportar su archivo SVG terminado, o use el optimizador para reducir el tamaño del archivo antes de guardarlo."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es un archivo SVG?",
+      "a": "SVG (Gráficos Vectoriales Escalables) es un formato de imagen vectorial basado en XML para gráficos bidimensionales. A diferencia de las imágenes rasterizadas (PNG, JPEG, GIF) que almacenan información de color para cada píxel, SVG utiliza fórmulas matemáticas para definir formas, trazados y texto. Esto significa que las imágenes SVG se pueden escalar a cualquier tamaño, desde un pequeño favicon hasta un enorme cartel publicitario, sin pérdida de calidad ni nitidez. Los archivos SVG son legibles por humanos, se pueden editar en cualquier editor de texto y son compatibles de forma nativa con todos los navegadores web modernos."
+    },
+    {
+      "q": "¿En qué se diferencia SVG de PNG o JPEG?",
+      "a": "La diferencia fundamental es que SVG es un formato vectorial, mientras que PNG y JPEG son formatos rasterizados. Los gráficos vectoriales utilizan ecuaciones matemáticas para definir formas, lo que permite escalarlos infinitamente sin perder calidad. Las imágenes rasterizadas están compuestas por una cuadrícula fija de píxeles, por lo que al ampliarlas se vuelven borrosas y pixeladas. SVG es ideal para iconos, logotipos, gráficos e ilustraciones con líneas limpias y colores sólidos. PNG y JPEG son mejores para fotografías e imágenes complejas con transiciones de color graduales. Los archivos SVG suelen ser más pequeños y se pueden manipular con CSS y JavaScript."
+    },
+    {
+      "q": "¿Puedo convertir PNG o JPEG a SVG?",
+      "a": "Convertir imágenes rasterizadas (PNG, JPEG) a SVG es posible mediante un proceso llamado trazado o vectorización, que detecta bordes y formas en la imagen rasterizada y los recrea como trazados vectoriales. Esto funciona bien para logotipos e iconos simples con colores sólidos, pero produce archivos complejos y sobredimensionados para fotografías. Nuestro editor SVG se enfoca en crear y editar SVG desde cero. Para la conversión de raster a vector, herramientas dedicadas como trazadores en línea o software de vectores de escritorio producirán mejores resultados para imágenes complejas."
+    },
+    {
+      "q": "¿Funcionará el SVG en todos los navegadores?",
+      "a": "Sí, SVG es compatible con todos los navegadores web modernos, incluidos Chrome, Firefox, Safari, Edge y Opera. SVG ha sido un estándar web desde finales de la década de 1990 y hoy en día tiene un soporte casi universal en los navegadores. Las formas básicas, trazados, texto, degradados y animaciones funcionan de manera consistente en todos los navegadores. Algunas funciones avanzadas como los filtros SVG o ciertas interacciones CSS pueden tener diferencias menores en navegadores más antiguos, pero se pueden implementar alternativas para elementos visuales críticos."
+    },
+    {
+      "q": "¿Cómo reduzco el tamaño de mi archivo SVG?",
+      "a": "Los archivos SVG a menudo contienen metadatos innecesarios, comentarios, grupos vacíos, atributos redundantes y números decimales demasiado precisos que aumentan el tamaño del archivo sin mejorar la calidad visual. Nuestro optimizador integrado aborda estos problemas eliminando metadatos del editor, eliminando comentarios y elementos vacíos, redondeando la precisión decimal, convirtiendo formas a rutas cuando sea apropiado y minimizando la salida. Las técnicas de optimización manual incluyen el uso de colores hexadecimales más cortos, la reutilización de elementos con la etiqueta <use> y la simplificación de rutas complejas."
+    }
+  ],
+  "keywords": [
+    "svg",
+    "editor",
+    "vector",
+    "gráfico",
+    "editor SVG",
+    "gratuito en línea",
+    "herramienta de navegador",
+    "sin registro"
+  ],
+  "examples": [
+    {
+      "input": "Forma: rect x=10 y=20 width=100 height=50 fill=#3b82f6",
+      "calculation": "Analizar atributos → Renderizar elemento SVG → Actualizar lienzo",
+      "result": "Rectángulo azul renderizado en (10,20) tamaño 100x50"
+    },
+    {
+      "input": "Ruta: M10 80 C 40 10, 65 10, 95 80 S 150 150, 180 80",
+      "calculation": "Analizar comandos de ruta SVG → Curvas Bézier cúbicas → Renderizar",
+      "result": "Curva S suave renderizada con puntos de control"
+    }
+  ]
+}

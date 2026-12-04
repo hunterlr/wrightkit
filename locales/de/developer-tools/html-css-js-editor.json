@@ -1,0 +1,72 @@
+{
+  "title": "HTML-/CSS-/JS-Editor",
+  "seoTitle": "HTML-/CSS-/JS-Editor",
+  "seoDescription": "Kostenloser Online-Editor für HTML, CSS und JavaScript mit Live-Vorschau. Codieren, testen und teilen Sie Webprojekte sofort in Ihrem Browser.",
+  "seoKeywords": "HTML-CSS-JS-Editor, Online-Code-Editor, Live-Vorschau-Editor, Web-Editor, Code-Sandbox, Frontend-Editor, Webentwicklungstool",
+  "intro": "Codieren, Vorschau und Experimentieren mit HTML, CSS und JavaScript in Echtzeit mit unserem kostenlosen Online-HTML-CSS-JS-Editor. Diese interaktive Entwicklungsumgebung ermöglicht es Ihnen, Code in drei Fenstern zu schreiben und die gerenderte Ausgabe sofort in einem Live-Vorschaufenster zu sehen. Perfekt zum Prototyping von Webkomponenten, Testen von Codeausschnitten, Erlernen der Webentwicklung oder Teilen von Codebeispielen. Der Editor bietet Syntaxhervorhebung für alle drei Sprachen, automatische Vervollständigung, Fehlererkennung, reaktionsfähige Vorschaumodi und die Möglichkeit, Ihre Arbeit über eine URL zu speichern und zu teilen. Keine Einrichtung erforderlich — beginnen Sie sofort mit dem Codieren in Ihrem Browser.",
+  "whatIs": "Der HTML-CSS-JS-Editor ist eine integrierte Online-Entwicklungsumgebung (IDE), die drei Code-Editoren mit einem Live-Vorschaufenster für schnelle Webentwicklung kombiniert. Er bietet separate Bereiche für HTML-Markup, CSS-Stile und JavaScript-Code, wobei Änderungen in einem Bereich sofort im Vorschaubereich angezeigt werden. Zu den wichtigsten Funktionen gehören: Syntax-Highlighting mit sprachspezifischen Farbschemata, automatische Einrückung und Klammerpaarung, responsive Vorschaumodi (Desktop-, Tablet-, Mobil-Viewport-Größen), Konsolenausgabe für das JavaScript-Debugging, Unterstützung gängiger Bibliotheken und Frameworks über CDN-Links, lokale Speicherpersistenz, damit Ihr Code zwischen den Sitzungen gespeichert bleibt, sowie URL-Freigabe, die das gesamte Projekt im URL-Hash kodiert und so die Zusammenarbeit erleichtert. Der Editor verwendet contentEditable und iframe-Sandboxing, um eine sichere, isolierte Vorschau-Umgebung zu schaffen.",
+  "howToUse": [
+    "Öffnen Sie den HTML-CSS-JS-Editor in Ihrem Browser — keine Installation oder Registrierung erforderlich.",
+    "Schreiben Sie Ihren HTML-Code im oberen Bereich — dieser definiert die Struktur und den Inhalt Ihrer Seite.",
+    "Fügen Sie CSS-Stile im mittleren Bereich hinzu, um das visuelle Erscheinungsbild und Layout Ihrer HTML-Elemente zu steuern.",
+    "Schreiben Sie JavaScript im unteren Panel, um Interaktivität, dynamisches Verhalten und Logik hinzuzufügen.",
+    "Der Live-Vorschaubereich wird sofort während der Eingabe aktualisiert — sehen Sie Ihre Änderungen in Echtzeit ohne Aktualisierung.",
+    "Verwenden Sie die Teilen-Schaltfläche, um eine URL mit Ihrem Code zu generieren, oder speichern Sie Ihr Projekt zur späteren Bearbeitung."
+  ],
+  "faq": [
+    {
+      "q": "Ist der HTML-CSS-JSS-Editor kostenlos?",
+      "a": "Ja, dieses Tool ist vollständig kostenlos nutzbar, alle Funktionen sind sofort verfügbar. Es gibt keine Premium-Stufen, Nutzungsbeschränkungen oder Kontenanforderungen. Sie können unbegrenzt Projekte erstellen, alle Editor-Funktionen nutzen und Ihre Arbeit ohne Einschränkungen teilen."
+    },
+    {
+      "q": "Kann ich externe Bibliotheken und Frameworks verwenden?",
+      "a": "Ja, Sie können jede externe CSS- oder JavaScript-Bibliothek über CDN-Links in Ihrem HTML einbinden. Beliebte Frameworks wie Bootstrap, Tailwind CSS, React, Vue, jQuery und viele andere werden unterstützt. Fügen Sie einfach den CDN-Link im head-Bereich Ihres HTML hinzu und verwenden Sie die Bibliothek in Ihrem Code."
+    },
+    {
+      "q": "Unterstützt es Präprozessoren wie Sass oder TypeScript?",
+      "a": "Der Editor bietet Syntaxhervorhebung für Sass, SCSS, Less, TypeScript und CoffeeScript, kompiliert sie jedoch nicht. Für kompilierte Sprachen müssten Sie die kompilierte Ausgabe verwenden. Die Live-Vorschau führt nur standardmäßiges HTML, CSS und JavaScript aus."
+    },
+    {
+      "q": "Wird mein Code automatisch gespeichert?",
+      "a": "Ja, Ihr Code wird beim Tippen automatisch im lokalen Speicher Ihres Browsers gespeichert. Wenn Sie zum Editor zurückkehren, wird Ihre vorherige Arbeit wiederhergestellt. Für dauerhafte Speicherung und Teilen verwenden Sie die Teilen-Schaltfläche, um eine URL mit Ihrem Code zu generieren."
+    },
+    {
+      "q": "Kann ich mein Projekt exportieren?",
+      "a": "Sie können den Code aus jedem Bereich kopieren, um ihn in eigenen Projekten zu verwenden, oder die Freigabe-URL nutzen, um einen Link zu Ihrer Arbeit zu speichern. Die Freigabe-URL kodiert alle drei Code-Bereiche im URL-Hash, sodass Sie sie leicht als Lesezeichen speichern oder an andere senden können. Für den vollständigen Projektexport kopieren Sie HTML, CSS und JavaScript in separate Dateien."
+    },
+    {
+      "q": "Funktioniert es offline?",
+      "a": "Sobald die Seite geladen ist, arbeitet der Editor vollständig offline. Codebearbeitung, Vorschau-Rendering und lokaler Speicher funktionieren alle ohne Internetverbindung. Die einzigen Online-Funktionen sind das Laden von CDN-Bibliotheken und die URL-Freigabe, die eine Verbindung erfordern."
+    }
+  ],
+  "keywords": [
+    "HTML CSS JS Editor",
+    "Online-Code-Editor",
+    "Live-Vorschau",
+    "Web-Code-Sandbox",
+    "Frontend-Editor",
+    "Webentwicklung online",
+    "HTML-Editor",
+    "Code-Playground",
+    "Web-Prototyping",
+    "Online-IDE",
+    "Code-Sharing",
+    "Responsive-Vorschau",
+    "Syntax-Browser-Editor",
+    "HTML-Tester",
+    "Web-Tool"
+  ],
+  "disclaimer": "Dieser Editor dient Entwicklungs- und Testzwecken. Verwenden Sie für Produktionsanwendungen eine geeignete IDE.",
+  "examples": [
+    {
+      "input": "HTML: <h1>Hallo</h1> + CSS: h1{color:red} + JS: alert(1)",
+      "calculation": "Kombiniere 3 Code-Panels → Sandbox im iframe → Live-Render-Ausgabe",
+      "result": "Live-Vorschau mit roter 'Hallo'-Überschrift"
+    },
+    {
+      "input": "Responsive-Test: Viewport 375px vs 1024px",
+      "calculation": "Setze iframe-Abmessungen → Neu rendern bei verschiedenen Breakpoints",
+      "result": "Nebeneinander-Vergleich von Mobile- und Desktop-Rendering"
+    }
+  ]
+}

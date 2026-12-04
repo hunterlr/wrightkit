@@ -1,0 +1,66 @@
+{
+  "title": "CSV a JSON",
+  "seoTitle": "CSV a JSON-Herramienta de Texto en Línea Gratuita",
+  "seoDescription": "Herramienta gratuita de herramientas de texto csv a json en línea. Convierta datos CSV a formato JSON con soporte para campos cotizados.",
+  "seoKeywords": "convertidor csv a json, csv json en línea, convertidor csv a json, analizador csv",
+  "intro": "Convertir CSV a JSON no tiene por qué ser un dolor de cabeza. Ya sea que esté trabajando con datos de hojas de cálculo exportados, preparando un archivo de configuración para una aplicación o simplemente tratando de dar sentido a un volcado de datos desordenado, esta herramienta toma sus valores separados por comas y los convierte en JSON limpio y estructurado en segundos. No se requiere codificación, no es necesario instalar software complejo; simplemente pegue su CSV, presione convertir y listo. Maneja las cosas complicadas automáticamente: campos entrecomillados, comas dentro de los valores, diferentes finales de línea e incluso encabezados que no se alinean del todo. Si alguna vez ha intentado reformatear manualmente un archivo CSV en JSON, sabe cuántas pequeñas cosas pueden salir mal. Esta herramienta le ahorra esa frustración y le brinda JSON formateado correctamente en todo momento.",
+  "whatIs": "CSV (Valores separados por comas) es uno de los formatos más comunes para almacenar datos tabulares. Es lo que obtienes cuando exportas desde Excel, Hojas de cálculo de Google o la mayoría de las bases de datos. Cada fila es una línea y cada columna está separada por una coma. Lo suficientemente simple, hasta que necesite usar esos datos en una aplicación web, una API o una base de datos NoSQL. Ahí es donde entra JSON. JSON (Notación de objetos JavaScript) es el lenguaje de la web. Es lo que esperan las API, lo que consumen las aplicaciones JavaScript y lo que las bases de datos modernas almacenan de forma nativa. La conversión entre estos dos formatos es una de las tareas de transformación de datos más comunes en programación. El proceso de conversión lee la primera fila como encabezados( claves), luego asigna los valores de cada fila subsiguiente a esas claves, creando una matriz de objetos. Nuestra herramienta maneja casos extremos que rompen convertidores simples: campos que contienen comas entre comillas, valores de varias líneas, celdas vacías y recuentos de columnas inconsistentes. También le permite elegir si desea una matriz plana de objetos o una estructura anidada, según lo que necesite su aplicación posterior.",
+  "howToUse": [
+    "Pegue sus datos CSV en el cuadro de entrada o cargue un .archivo csv directamente desde su computadora.",
+    "Verifique que la primera fila contenga los encabezados de sus columnas; estos se convertirán en las claves JSON.",
+    "Elija su formato de salida: matriz de objetos (más común) u objeto con clave.",
+    "Haga clic en el botón Convertir y observe cómo el JSON aparece instantáneamente en el área de salida.",
+    "Copie el resultado en su portapapeles o descárguelo como .archivo json para usar en su proyecto."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo volver a convertir JSON a CSV con esta herramienta?",
+      "a": "Esta herramienta específica está diseñada solo para la conversión de CSV a JSON. Sin embargo, muchos desarrolladores lo usan junto con un convertidor JSON a CSV cuando necesitan mover datos en ambas direcciones. Los dos formatos tienen propósitos diferentes: CSV es ideal para hojas de cálculo y tablas legibles por humanos, mientras que JSON es mejor para API y acceso programático a datos."
+    },
+    {
+      "q": "¿Qué sucede si mi CSV tiene comas dentro de un valor de campo?",
+      "a": "No hay problema. La herramienta maneja adecuadamente los campos entrecomillados: si un valor está entre comillas dobles en su CSV, las comas dentro de esas comillas se tratan como parte del valor, no como separadores. Este es el comportamiento estándar de CSV (RFC 4180), y nuestro analizador lo sigue correctamente para que sus datos permanezcan intactos."
+    },
+    {
+      "q": "¿Hay un límite de tamaño de archivo para la conversión?",
+      "a": "La herramienta maneja la mayoría de los archivos CSV típicos sin problemas, pero los archivos extremadamente grandes (decenas de miles de filas) pueden ralentizar su navegador ya que la conversión ocurre en el lado del cliente. Para conjuntos de datos muy grandes, considere dividir el archivo en fragmentos más pequeños o usar una herramienta de línea de comandos, aunque para la gran mayoría de los casos de uso, esta herramienta funciona perfectamente."
+    },
+    {
+      "q": "¿Necesito instalar algo para usar esta herramienta?",
+      "a": "En absoluto. Todo se ejecuta en su navegador — sin necesidad de instalar software, sin necesidad de crear una cuenta y sin enviar datos a ningún servidor. Sus datos CSV permanecen en su dispositivo todo el tiempo, lo que los hace seguros para la información confidencial o patentada que no desea cargar en ningún lado."
+    },
+    {
+      "q": "¿Puedo usar el JSON convertido directamente en mi código JavaScript?",
+      "a": "Absolutamente. El resultado es JSON válido que puede pegar directamente en un archivo JavaScript, enviar en el cuerpo de una solicitud de API o almacenar en una base de datos. Solo asegúrese de validarlo primero si su CSV tenía un formato inusual; la herramienta maneja la mayoría de los casos, pero una verificación rápida de cordura nunca está de más cuando envía a producción."
+    }
+  ],
+  "keywords": [
+    "convertidor de csv a json",
+    "csv json en línea",
+    "convertir csv a json",
+    "analizador csv",
+    "json desde csv",
+    "herramienta csv a json",
+    "conversión de datos",
+    "delimitador csv",
+    "convertidor csv gratuito",
+    "herramienta gratuita en línea",
+    "calculadora",
+    "convertidor",
+    "herramienta de conversión json",
+    "transformación de datos en línea",
+    "procesamiento de archivos csv"
+  ],
+  "examples": [
+    {
+      "input": "CSV: name,age Alice,30 Bob,25",
+      "calculation": "Parse headers → Map each row to key-value → Wrap in array",
+      "result": "[{name:Alice,age:30},{name:Bob,age:25}]"
+    },
+    {
+      "input": "CSV with quoted commas: 'Smith, Jr.',42",
+      "calculation": "Handle quoted fields → Do not split inside quotes → Parse correctly",
+      "result": "[{name:Smith, Jr.,age:42}]"
+    }
+  ]
+}

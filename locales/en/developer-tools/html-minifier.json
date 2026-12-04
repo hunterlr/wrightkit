@@ -1,0 +1,63 @@
+{
+  "title": "HTML Minifier",
+  "seoTitle": "HTML Minifier",
+  "seoDescription": "Shrink HTML by removing whitespace, comments, and optional attributes at safe, moderate, or aggressive levels while keeping the page rendering the same.",
+  "seoKeywords": "html minifier compress",
+  "intro": "Compress and optimize your HTML code with our free online HTML Minifier. Remove unnecessary whitespace, comments, redundant attributes, and optional tags to reduce file size while preserving rendering behavior. This essential optimization tool helps web developers improve page load times, reduce bandwidth usage, and boost SEO performance. Whether you are preparing production builds, cleaning up exported HTML from editors, or optimizing templates for faster delivery, this minifier delivers reliable compression. The tool handles HTML5, inline CSS/JS, conditional comments, and various HTML quirks with multiple optimization levels.",
+  "whatIs": "The HTML Minifier is a code compression tool that reduces the file size of HTML documents by removing unnecessary characters and attributes without affecting how browsers render the content. It applies multiple optimization techniques including: removing all unnecessary whitespace and line breaks while preserving pre/code/textarea content, removing HTML comments (optionally keeping conditional comments for IE), removing optional closing tags per HTML5 spec, removing redundant attributes (e.g., type=text from input elements), minifying inline CSS and JavaScript using built-in minifiers, collapsing boolean attributes, removing empty attributes where safe, shortening hex color values, and removing optional quotes around safe attribute values. The minifier offers multiple optimization levels — safe (conservative changes only), moderate (standard optimizations), and aggressive (maximum compression with potentially breaking changes) — to suit different risk tolerances.",
+  "howToUse": [
+    "Open the HTML Minifier in your browser — no installation or account needed.",
+    "Paste your HTML code into the input area or upload an HTML file.",
+    "Select the optimization level: Safe for conservative changes, Moderate for standard compression, or Aggressive for maximum reduction.",
+    "Configure additional options such as preserving comments, collapsing whitespace, and minifying inline CSS/JS.",
+    "Click the Minify button — the compressed HTML appears instantly in the output area.",
+    "Copy the minified HTML or download it, and verify the file size reduction in the statistics panel."
+  ],
+  "faq": [
+    {
+      "q": "Is the HTML Minifier free to use?",
+      "a": "Yes, this tool is completely free with no usage limits, no account required, and no premium tier. You can minify unlimited HTML files of any size. All processing happens locally in your browser, ensuring your code stays private and secure."
+    },
+    {
+      "q": "Will minification break my HTML?",
+      "a": "At Safe and Moderate levels, minification should not break your rendering. The tool removes only unnecessary characters and attributes per the HTML5 specification. Aggressive mode may remove elements that some browsers rely on — always test your minified output before deploying to production. We recommend keeping original unminified HTML for development and version control."
+    },
+    {
+      "q": "What size reduction can I expect?",
+      "a": "Typical HTML minification achieves 10-30% file size reduction. Documents with many comments, extensive whitespace, or redundant attributes will see higher savings. Combined with Gzip compression on your server, the total bandwidth savings can reach 50-70% of the original file size."
+    },
+    {
+      "q": "Can it minify inline CSS and JavaScript?",
+      "a": "Yes, when the option is enabled, the minifier processes CSS within style tags and JavaScript within script tags using dedicated minifiers. This provides complete document optimization in a single pass. You can disable this option if your inline code is already minified or if you prefer to handle CSS/JS separately."
+    },
+    {
+      "q": "Is the minified HTML still valid?",
+      "a": "Yes, at Safe and Moderate levels, the minified output is valid HTML5 that renders identically to the original. The tool follows the HTML5 specification for optional tags and attributes it can safely remove. The output may look different in a text editor but will display the same in browsers."
+    },
+    {
+      "q": "How does this differ from an HTML compressor?",
+      "a": "Minification refers to removing unnecessary characters (whitespace, comments, optional syntax) without changing encoding. Compression (Gzip, Brotli) uses algorithms to further reduce transfer size. Use both for best results: minify first to remove bloat, then enable server-side compression for additional bandwidth savings during transfer."
+    }
+  ],
+  "keywords": [
+    "html",
+    "minifier",
+    "compress",
+    "html minifier",
+    "free online",
+    "browser tool",
+    "no signup"
+  ],
+  "examples": [
+    {
+      "input": "HTML: <div>  <p>  Hello  </p>  </div>",
+      "calculation": "Remove whitespace between tags → Strip comments → Collapse spaces",
+      "result": "<div><p>Hello</p></div>"
+    },
+    {
+      "input": "HTML with comments: <!--nav--><nav><a href='/'>Home</a></nav><!--/nav-->",
+      "calculation": "Strip HTML comments → Remove optional tags → Minify attributes",
+      "result": "<nav><a href='/'>Home</a></nav>"
+    }
+  ]
+}

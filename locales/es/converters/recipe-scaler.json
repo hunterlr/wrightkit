@@ -1,0 +1,67 @@
+{
+  "title": "Escalador y Convertidor de Recetas",
+  "seoTitle": "Escalador y Convertidor de Recetas",
+  "seoDescription": "Escala recetas hacia arriba o hacia abajo y convierte medidas de cocina al instante. Ajusta cantidades de ingredientes para cualquier número de porciones",
+  "seoKeywords": "escalador de recetas, convertidor de recetas, medición de cocción, escalador de ingredientes, ajustador de recetas, convertidor métrico imperial, multiplicador de recetas, ajustador del tamaño de la porción",
+  "intro": "Encontraste una receta increíble de galletas que hace 24 galletas, pero necesitas 60 para la venta de pasteles de la escuela. O tal vez tienes una receta de risotto perfecta para dos y estás cocinando la cena para seis. Escalar recetas hacia arriba o hacia abajo suena simple:solo multiplique o divida, ¿verdad?  Pero las cosas se complican con los números impares. ¿Qué son dos tercios de 375°F? ¿Cómo se miden 0,375 cucharaditas de sal? Y algunas recetas no se escalan linealmente en absoluto: los tiempos de cocción, el tamaño de las bandejas y los agentes leudantes a menudo necesitan ajustes no obvios. El Escalador de recetas elimina las matemáticas y las conjeturas al cambiar el tamaño de las recetas. Ingrese las cantidades de la receta original, establezca el tamaño de porción deseado o el factor de escala y obtenga cantidades de ingredientes ajustadas instantáneamente con redondeo inteligente a medidas prácticas.",
+  "whatIs": "Un escalador de recetas es una herramienta de cálculo especializada que ajusta las cantidades de ingredientes cuando desea hacer más o menos porciones de las que una receta produce originalmente. A diferencia de la multiplicación simple, un buen escalador de recetas comprende que las medidas de cocina no siempre son perfectamente lineales. Cuando escala de 4 porciones a 10, multiplica cada ingrediente por 2.5. Pero el escalador también maneja el redondeo práctico: en lugar de decirle que use 0.375 cucharaditas de algo, podría sugerir 3/8 de cucharadita o redondear a una medida más práctica. La herramienta admite varios sistemas de unidades (tazas/cucharas EE.UU., gramos/ml métricos) y puede convertirlos durante el escalado. Funciona tanto para escalar hacia arriba (hacer más para un evento) como para escalar hacia abajo (reducir una receta grande para uso personal). El escalado de recetas es esencial para cocineros caseros que desean adaptar recetas familiares, catering que necesita multiplicar recetas para grandes eventos, panaderos que deben mantener proporciones precisas, preparadores de comidas que quieren cocinar en lote eficientemente y cualquiera que haya arruinado un plato calculando a ojo las cantidades.",
+  "howToUse": [
+    "Busque una receta que desee escalar e identifique el rendimiento original (número de porciones, piezas o cantidad total) y el rendimiento deseado.",
+    "Ingrese la cantidad de cada ingrediente y su unidad en el escalador de recetas. Por ejemplo: 2 tazas de harina, 1 cucharadita de sal, 3 huevos.",
+    "Establezca su factor de escala. Puede especificar el número deseado de porciones (por ejemplo, escalar de 4 a 10 porciones) o un multiplicador directo (por ejemplo, 2.5 x).",
+    "La herramienta muestra las cantidades escaladas para cada ingrediente. Los valores se redondean a medidas prácticas de cocción siempre que sea posible.",
+    "Revise la receta a escala y cocine con confianza. Recuerde que los tiempos y temperaturas de cocción pueden necesitar un ajuste por separado (generalmente, los lotes más grandes necesitan una cocción un poco más larga a la misma temperatura o al mismo tiempo a una temperatura ligeramente más baja)."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo escalar recetas para hornear de la misma manera que las recetas de cocina normales?",
+      "a": "Las recetas para hornear son más sensibles a las incrustaciones que la cocción normal porque dependen de proporciones químicas precisas entre los ingredientes. Al escalar recetas para hornear, preste especial atención a los agentes leudantes (polvo de hornear, bicarbonato de sodio); estos no siempre se escalan linealmente. Por ejemplo, si duplica una receta, es posible que necesite un poco menos del doble de agente leudante. De manera similar, es posible que no sea necesario escalar la sal y las especias en la proporción completa. Para obtener los resultados más precisos, use una báscula de cocina para pesar los ingredientes al escalar recetas para hornear, especialmente para harina y azúcar."
+    },
+    {
+      "q": "¿Cómo ajusto el tiempo de cocción al escalar una receta?",
+      "a": "El tiempo de cocción depende de la relación volumen-área de superficie, que cambia cuando escala. Para la mayoría de los platos, cuando duplica una receta, no duplica el tiempo de cocción; en cambio, es posible que necesite entre un 25 y un 50% más de tiempo. El ajuste exacto depende de lo que estés cocinando. Las cazuelas y los productos horneados generalmente necesitan aproximadamente un 25% más de tiempo cuando se duplican. Al cambiar el tamaño de las bandejas (como usar una fuente para hornear más grande), la capa más delgada se cocina más rápido, por lo que es posible que necesite menos tiempo. El mejor enfoque es usar el tiempo de la receta escalada como punto de partida y verificar si está lista usando señales visuales, sondas de temperatura o pruebas con palillos de dientes."
+    },
+    {
+      "q": "¿Qué pasa con los ingredientes medidos en huevos? ¿Cómo escalo 1,5 huevos?",
+      "a": "Los huevos son uno de los ingredientes más difíciles de escalar porque no puedes usar fácilmente fracciones de un huevo en forma de cáscara. Para escalar que resulte en huevos fraccionados (como 1.5 huevos), tiene algunas opciones: batir un huevo y usar aproximadamente la mitad, o ajustar al huevo entero más cercano y ajustar ligeramente el líquido en la receta para compensar. Para hornear a pequeña escala, puede separar el huevo y pesar lo que necesite (un huevo grande pesa unos 50 g en total, con unos 30 g de clara y 20 g de yema). Cuando la precisión es importante, pesar huevos le brinda los resultados más precisos. El escalador de recetas puede sugerir la cantidad de huevo más cercana a la práctica junto con una nota sobre cómo ajustar los líquidos."
+    },
+    {
+      "q": "¿Debo convertir a métrica al escalar recetas?",
+      "a": "Usar métricas (gramos y mililitros) para escalar es más preciso que usar tazas y cucharadas porque las mediciones de peso no se ven afectadas por la firmeza con la que empaques un ingrediente, la humedad o el método de recolección. Una taza de harina puede variar en un 30% o más según la técnica. Si está escalando significativamente (3 veces o más), convertir a medidas de peso usando una báscula de cocina le dará resultados mucho más consistentes. El escalador de recetas puede mostrarle medidas de volumen y peso, para que pueda elegir su método preferido o usar el peso para mayor precisión y el volumen para mayor comodidad."
+    },
+    {
+      "q": "¿Puedo usar el escalador de recetas para recetas no alimentarias?",
+      "a": "Absolutamente. Los mismos principios de escalado se aplican a cualquier mezcla similar a una receta en la que necesite ajustar las cantidades proporcionalmente. Esto incluye mezclar colores de pintura, mezclar cócteles, preparar soluciones de limpieza, mezclar tierra de jardín o fertilizantes, diluir concentrados e incluso ampliar recetas artesanales como hacer jabón, hacer velas o limo. Cada vez que tenga un conjunto de proporciones que deba mantenerse mientras cambia la cantidad total, el escalador de recetas hace los cálculos por usted."
+    }
+  ],
+  "keywords": [
+    "escalador de recetas",
+    "convertidor de recetas",
+    "escalador de ingredientes",
+    "calculadora de recetas",
+    "receta de escala",
+    "convertidor de medición de cocción",
+    "multiplicador de recetas",
+    "convertidor del tamaño de la porción",
+    "cocina métrica a imperial",
+    "ajuste de la receta",
+    "calculadora de cocina",
+    "herramienta de medición de recetas",
+    "escalador de recetas de alimentos",
+    "calculadora de doble receta",
+    "herramienta de receta a la mitad"
+  ],
+  "disclaimer": "Los cálculos de escalado son estimaciones matemáticas y no tienen en cuenta todas las variables de cocina, incluyendo tamaño de sartén, distribución de calor y tasas de evaporación. Los ajustes de sazonado son sugerencias: siempre pruebe y ajuste a su gusto.",
+  "examples": [
+    {
+      "input": "Original: 4 porciones, Objetivo: 2 porciones, Receta: 200 g de harina, 2 huevos, 100 ml de leche",
+      "calculation": "Relación: 2/4=0,5. Harina: 200×0.5 = 100 g, Huevos: 2×0.5 = 1, Leche: 100×0.5=50 ml",
+      "result": "100 g de harina, 1 huevo, 50 ml de leche"
+    },
+    {
+      "input": "Original: 6 porciones, Objetivo: 12 porciones, Receta: 300 g de pasta, 400 g de tomates",
+      "calculation": "Proporción: 12/6=2. Pasta: 300×2=600 g, Tomates: 400×2=800 g",
+      "result": "600 g de pasta, 800 g de tomates"
+    }
+  ]
+}

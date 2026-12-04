@@ -1,0 +1,69 @@
+{
+  "title": "Recherche DNS",
+  "seoTitle": "Recherche DNS",
+  "seoDescription": "Recherche DNS en ligne gratuite.  dns, recherche, domaine, enregistrement.",
+  "seoKeywords": "enregistrement de domaine de recherche dns",
+  "intro": "Effectuez des recherches DNS instantanées avec notre outil de recherche DNS en ligne gratuit. Interrogez n'importe quel nom de domaine pour récupérer ses enregistrements DNS, y compris les enregistrements A, AAAA, CNAME, MX, NS, TXT, SOA et SRV. Cet outil de diagnostic réseau essentiel aide les développeurs à dépanner les configurations DNS, à vérifier les paramètres de domaine, à vérifier les enregistrements du serveur de messagerie et à déboguer les problèmes de connectivité. Que vous configuriez un nouveau domaine, migriez des serveurs, configuriez des e-mails ou enquêtiez sur un problème lié au DNS, cet outil fournit des informations complètes sur les enregistrements dans un format propre et lisible. Aucune installation requise : entrez simplement un nom de domaine et cliquez sur Rechercher. Les requêtes passent en DNS sur HTTPS vers des résolveurs publics — AliDNS d'abord, puis Cloudflare et Google Public DNS s'il ne répond pas —, les noms de domaine saisis sont donc transmis au résolveur qui répond.",
+  "whatIs": "L'outil de recherche DNS interroge les enregistrements du Système de noms de domaine pour n'importe quel domaine spécifié, affichant les résultats dans un format organisé et lisible par l'homme. Il prend en charge l'interrogation de plus de 15 types d'enregistrements DNS : A (adresse IPv4), AAAA (adresse IPv6), CNAME (nom canonique), MX (échange de courrier), NS (serveur de noms), TXT (enregistrements texte, y compris SPF, DKIM, DMARC), SOA (début de l'autorité), SRV (localisateur de service), PTR (DNS inversé), CAA (autorisation de l'autorité de certification), etc. L'outil envoie de véritables requêtes DNS sur HTTPS (DoH) à des résolveurs récursifs publics : il essaie AliDNS d'abord, puis bascule sur Cloudflare (1.1.1.1) et Google Public DNS si le précédent ne répond pas. Les résultats reflètent ce que renvoie le résolveur qui a répondu — souvent depuis son cache — et le TTL affiché correspond à la durée de vie restante dans le cache de ce résolveur ; son nom apparaît sous le tableau. Des modifications DNS très récentes peuvent ne pas s'être encore propagées. Le résolveur qui répond reçoit le nom de domaine interrogé : chaque recherche est donc une requête adressée à un tiers. Chaque section d'enregistrement affiche les valeurs TTL, la priorité le cas échéant et les données d'enregistrement complètes. Ceci est inestimable pour diagnostiquer les problèmes de livraison des e-mails, vérifier les configurations des certificats SSL, vérifier les configurations CDN et comprendre l'infrastructure DNS complète de votre domaine.",
+  "howToUse": [
+    "Ouvrez l'outil de recherche DNS dans votre navigateur - aucune installation ni inscription n'est nécessaire.",
+    "Entrez le nom de domaine que vous souhaitez rechercher (par exemple, example.com) dans le champ de saisie.",
+    "Sélectionnez éventuellement un type d'enregistrement spécifique à interroger, ou choisissez All pour interroger les 16 types pris en charge à la fois.",
+    "Cliquez sur le bouton de recherche : l'outil interroge des résolveurs publics en DNS sur HTTPS et affiche les résultats, avec le nom du résolveur qui a répondu sous le tableau.",
+    "Passez en revue les résultats organisés montrant chaque type d'enregistrement avec ses valeurs, TTL et priorité.",
+    "Utilisez le bouton de copie des résultats pour copier le tableau des résultats (type, valeur, TTL) à des fins de dépannage ou de documentation."
+  ],
+  "faq": [
+    {
+      "q": "L'outil de recherche DNS est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit et aucun compte n'est requis. Vous pouvez effectuer des recherches DNS à des fins personnelles, commerciales et éducatives sans frais. Les requêtes passent par des résolveurs publics gratuits, qui peuvent appliquer leurs propres limites de débit en cas d'usage intensif."
+    },
+    {
+      "q": "Quelle est la précision des résultats DNS?",
+      "a": "L'outil interroge des résolveurs récursifs publics via DNS sur HTTPS — AliDNS d'abord, puis Cloudflare (1.1.1.1) et Google Public DNS en cas d'échec — ; les résultats reflètent ce que renvoie le résolveur qui répond, éventuellement depuis son cache, et le TTL affiché est la durée de cache restante de ce résolveur. Notez que les modifications de propagation DNS peuvent prendre jusqu'à 48 heures pour être visibles globalement, de sorte que les modifications récentes peuvent ne pas encore apparaître."
+    },
+    {
+      "q": "Quels types d'enregistrements DNS puis - je interroger?",
+      "a": "Vous pouvez interroger les enregistrements A, AAAA, CNAME, MX, NS, TXT, SOA, SRV, PTR, CAA, DNSKEY, DS, NAPTR, TLSA, SSHFP et LOC. Sélectionnez Tout pour récupérer tous les types d'enregistrements disponibles, ou choisissez des types spécifiques pour vous concentrer sur des aspects particuliers de la configuration DNS du domaine."
+    },
+    {
+      "q": "Puis-je rechercher DNS pour n'importe quel domaine?",
+      "a": "Oui, vous pouvez rechercher n'importe quel nom de domaine public. Les domaines privés derrière des pare-feu ou des domaines de réseau internes peuvent ne pas être accessibles. L'outil interroge du point de vue de l'Internet public, de la même manière qu'un visiteur externe résoudrait le DNS de votre domaine."
+    },
+    {
+      "q": "Pourquoi dois-je vérifier les enregistrements DNS?",
+      "a": "Les recherches DNS sont essentielles pour résoudre les problèmes de connectivité du site Web, vérifier les configurations du serveur de messagerie (enregistrements MX), vérifier les paramètres SSL/TLS, valider la propriété du domaine (enregistrements TXT), diagnostiquer les problèmes de CDN et garantir une configuration DNS correcte après les migrations ou les modifications."
+    },
+    {
+      "q": "Mon activité de recherche est-elle enregistrée ou suivie?",
+      "a": "Une journalisation minimale est utilisée pour la fiabilité du service et la prévention des abus, mais les requêtes et les résultats réels du domaine ne sont pas stockés à long terme ou partagés. Votre activité de recherche est traitée dans un souci de confidentialité — nous ne créons pas de profils à partir de vos requêtes."
+    }
+  ],
+  "keywords": [
+    "DNS",
+    "recherche",
+    "domaine",
+    "enregistrement",
+    "recherche dns",
+    "gratuit en ligne",
+    "outil de navigation",
+    "pas d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "Domaine: google.com, Tapez: Un",
+      "calculation": "Query DNS resolver → Request A record → Return IPv4 address(es)",
+      "result": "142.250.80.46 (TTL: 300 secondes)"
+    },
+    {
+      "input": "Domaine: google.com, Tapez: MX",
+      "calculation": "Query MX records → Sort by priority → List mail servers",
+      "result": "smtp.google.com (priorité: 10)"
+    },
+    {
+      "input": "Domaine: github.com, Tapez: CNAME",
+      "calculation": "Follow CNAME chain → Resolve alias → Final target",
+      "result": "github.com → No CNAME (direct A record)"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "Calculadora de BMR",
+  "seoTitle": "Calculadora de BMR",
+  "seoDescription": "Calcula tu TMB (Tasa Metabólica Basal) usando la ecuación de Mifflin-St Jeor. Descubre cuántas calorías quema tu cuerpo en reposo y en diferentes activi...",
+  "seoKeywords": "Calculadora de TMB, tasa metabólica basal, Mifflin-St Jeor, TDEE, calorías quemadas en reposo",
+  "intro": "¿Alguna vez te has preguntado cuántas calorías quema tu cuerpo solo por estar vivo? Sin hacer ejercicio, sin comer, sin hacer nada en absoluto, solo existir. Ese número es tu Tasa Metabólica Basal, y es mucho más interesante de lo que piensas. Nuestra calculadora de TMB utiliza la ecuación de Mifflin-St Jeor, la fórmula estándar de oro respaldada por la Academia de Nutrición y Dietética, para darte una estimación personalizada en segundos. Ingresa tu edad, sexo, peso y altura, y obtendrás dos números poderosos: tu TMB (calorías quemadas en reposo completo) y tu GCT (calorías diarias totales incluyendo toda la actividad). Ya sea que estés tratando de perder grasa, ganar músculo, mantener tu peso actual o simplemente entender mejor tu cuerpo, conocer tu TMB es el punto de partida más inteligente. Sin registros, sin necesidad de correo electrónico, sin almacenamiento de datos. Solo resultados instantáneos respaldados por la ciencia que realmente puedes usar.",
+  "whatIs": "BMR significa Tasa Metabólica Basal — la cantidad mínima de calorías que tu cuerpo necesita para mantenerte vivo mientras no haces absolutamente nada. Estamos hablando de la energía necesaria para respirar, circular la sangre, mantener la temperatura corporal, crecer y reparar células, y mantener cada órgano funcionando. Incluso acostado en la cama todo el día viendo Netflix, tu cuerpo está quemando calorías solo para mantener las luces encendidas. La BMR típicamente representa del 60 al 75 por ciento de tu gasto calórico diario total.\n\nLa ecuación de Mifflin-St Jeor, publicada en 1990, es actualmente considerada la fórmula más precisa para predecir la BMR en adultos sanos. Así es como funciona: para hombres, BMR = (10 x peso en kg) + (6.25 x altura en cm) - (5 x edad en años) + 5. Para mujeres, BMR = (10 x peso en kg) + (6.25 x altura en cm) - (5 x edad en años) - 161. La diferencia de género tiene en cuenta que los hombres tienden a tener más masa muscular magra y menos porcentaje de grasa corporal al mismo peso. A 70 kg, 175 cm, 30 años, la BMR de un hombre es aproximadamente 1,648 calorías, la de una mujer alrededor de 1,482 calorías.\n\nTu BMR está influenciada por varios factores más allá de la fórmula: la genética puede causar hasta un 10 por ciento de variación, la masa muscular la aumenta (el músculo quema más calorías en reposo que la grasa), y las dietas extremas pueden suprimirla temporalmente hasta en un 15 a 20 por ciento (el llamado modo de inanición). La función tiroidea también juega un papel importante — el hipertiroidismo puede elevar la BMR significativamente, mientras que el hipotiroidismo la reduce. Después de conocer tu BMR, multiplicarla por un factor de actividad (1.2 para sedentario, 1.375 para ligeramente activo, 1.55 para moderadamente activo, 1.725 para muy activo) te da tu TDEE — el número real a usar para planificar la dieta.",
+  "howToUse": [
+    "Selecciona tu género. Esto es importante porque la ecuación de Mifflin-St Jeor usa constantes diferentes para hombres y mujeres debido a diferencias en la composición corporal promedio y los perfiles hormonales.",
+    "Ingrese su edad actual en años. La BMR disminuye naturalmente con la edad — aproximadamente del 1 al 2 por ciento por década después de los 20 años — ya que la masa muscular tiende a disminuir y la masa grasa aumenta.",
+    "Ingrese su peso actual en kilogramos o libras. Use su medida más precisa, idealmente tomada por la mañana después de ir al baño y antes de comer o beber algo.",
+    "Ingrese su altura en centímetros o pies/pulgadas. La postura y la hora del día pueden afectar ligeramente la medición de la altura, así que párese derecho contra una pared para obtener la lectura más precisa.",
+    "Haga clic en el botón Calcular. Sus resultados muestran su TMB estimada en calorías por día (kcal/día) utilizando la ecuación de Mifflin-St Jeor junto con una nota de confianza.",
+    "Revise su TDEE en cada nivel de actividad. La calculadora muestra los gastos calóricos diarios proyectados para estilos de vida sedentario, ligeramente activo, moderadamente activo y muy activo.",
+    "Use estos números de calorías para planificar su nutrición. Para perder peso, busque un déficit de 300 a 500 calorías por debajo de su TDEE. Para ganar músculo, consuma de 200 a 300 calorías por encima."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es un rango normal de TMB?",
+      "a": "Para la mayoría de las mujeres adultas sanas, la TMB se encuentra entre 1,200 y 1,600 calorías por día, mientras que los hombres adultos generalmente oscilan entre 1,500 y 1,900 calorías por día. Sin embargo, lo normal varía significativamente según el tamaño corporal, la masa muscular, la edad y la genética. Una mujer de 5 pies y 4 pulgadas y 130 libras tendrá una TMB mucho más baja que un hombre de 6 pies y 2 pulgadas y 200 libras. En lugar de comparar su número con una tabla, el enfoque más útil es realizar un seguimiento de su TMB personal a lo largo del tiempo y ver cómo cambia a medida que gana músculo, pierde grasa o envejece. Una TMB que aumenta con los meses suele ser una señal de que ha desarrollado tejido muscular metabólicamente activo."
+    },
+    {
+      "q": "¿Qué tan precisa es la ecuación de Mifflin-St Jeor?",
+      "a": "En estudios de validación, la ecuación de Mifflin-St Jeor predice la TMB dentro de aproximadamente el 10 por ciento de los valores medidos para la mayoría de los adultos sanos no obesos. Eso significa que si su TMB calculada es de 1,500 calorías, su TMB real probablemente se encuentre entre 1,350 y 1,650 calorías. Es más precisa que la ecuación más antigua de Harris-Benedict, especialmente para personas con sobrepeso u obesidad. Para una precisión clínica o de nivel de competencia, la calorimetría indirecta (una prueba de respiración realizada en un laboratorio) sigue siendo el estándar de oro."
+    },
+    {
+      "q": "¿Puedo aumentar mi TMB?",
+      "a": "Sí, aunque los cambios suelen ser graduales. La estrategia más eficaz es desarrollar músculo mediante el entrenamiento de resistencia, ya que cada libra de músculo quema entre 6 y 7 calorías por día en reposo, en comparación con aproximadamente 2 calorías por libra de grasa. El entrenamiento de intervalos de alta intensidad puede elevar su tasa metabólica hasta 24 horas después del ejercicio. Consumir proteínas adecuadas le brinda un ligero impulso metabólico a través del efecto térmico de los alimentos (la proteína cuesta del 20 al 30 por ciento de sus calorías para digerir, frente al 5 al 10 por ciento para los carbohidratos y del 0 al 3 por ciento para las grasas). Mantenerse hidratado, dormir bien y evitar las dietas estrictas prolongadas también ayudan a mantener su metabolismo activo."
+    },
+    {
+      "q": "¿Por qué mi TMB es más baja de lo que esperaba?",
+      "a": "Un BMR más bajo de lo esperado generalmente se debe a un tamaño corporal más pequeño, ser mujer (debido a un porcentaje de grasa corporal típicamente más alto), edad avanzada, baja masa muscular o una dieta extremadamente baja en calorías. Cuando reduces drásticamente las calorías durante períodos prolongados, tu cuerpo se adapta disminuyendo el BMR para conservar energía — esto se llama termogénesis adaptativa o adaptación metabólica. Otras causas potenciales incluyen tiroides hipoactiva (hipotiroidismo), ciertos medicamentos y la falta constante de sueño. Si sospechas que tu metabolismo es anormalmente lento, un análisis de sangre que verifique la función tiroidea es un buen punto de partida con tu médico."
+    },
+    {
+      "q": "¿Debo comer según mi BMR o mi TDEE?",
+      "a": "Esto depende de tu objetivo. Si deseas perder peso, comer por debajo de tu TDEE pero por encima de tu BMR es la estrategia más segura a largo plazo — generalmente un déficit de 300 a 500 calorías por debajo del TDEE. Reducir hasta el BMR o por debajo corre el riesgo de pérdida muscular, deficiencias nutricionales y adaptación metabólica. Si estás manteniendo tu peso, come según tu TDEE. Si intentas ganar músculo, come de 200 a 500 calorías por encima del TDEE mientras entrenas progresivamente. Comer exactamente en tu BMR es esencialmente un combustible de nivel sedentario y solo es apropiado para personas en reposo estricto."
+    }
+  ],
+  "disclaimer": "Esta calculadora de BMR proporciona estimaciones basadas en la ecuación de Mifflin-St Jeor y está destinada únicamente a fines educativos e informativos generales. No constituye asesoramiento, diagnóstico o tratamiento médico. Las tasas metabólicas individuales varían según la genética, el estado hormonal, la composición corporal y las condiciones de salud que esta calculadora no puede tener en cuenta. Siempre consulta a un profesional de la salud calificado o a un dietista registrado antes de realizar cambios significativos en tu dieta, rutina de ejercicios o plan de control de peso. Nunca uses los números de BMR o TDEE de ninguna calculadora como sustituto del asesoramiento nutricional profesional.",
+  "keywords": [
+    "Calculadora de BMR",
+    "tasa metabólica basal",
+    "Mifflin-St Jeor",
+    "Calculadora de TDEE",
+    "calorías quemadas en reposo",
+    "tasa metabólica",
+    "necesidades calóricas diarias",
+    "fórmula de TMB",
+    "tasa metabólica en reposo",
+    "herramienta gratuita en línea",
+    "calculadora",
+    "convertidor",
+    "calculadora de calorías",
+    "herramienta de control de peso",
+    "calculadora de fitness"
+  ],
+  "examples": [
+    {
+      "input": "Hombre: 75kg, 175cm, 30años",
+      "calculation": "BMR=1699 kcal/día",
+      "result": "BMR=1699 kcal/día (metabolismo en reposo)"
+    },
+    {
+      "input": "Mujer: 60kg, 162cm, 25 años",
+      "calculation": "BMR=1327 kcal/día",
+      "result": "BMR=1327 kcal/día (metabolismo en reposo)"
+    },
+    {
+      "input": "Hombre: 85kg, 180cm, 45 años",
+      "calculation": "BMR=1755 kcal/día",
+      "result": "BMR=1755 kcal/día (metabolismo en reposo)"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "PDF zu Bild",
+  "seoTitle": "PDF zu Bild - Kostenloses Online-PDF zu Bild",
+  "seoDescription": "Kostenloser Online-Konverter von PDF zu Bild. Konvertieren Sie PDF-Seiten in PNG- oder JPG-Bilder.",
+  "seoKeywords": "PDF in Bild, PDF in Bild konvertieren, PDF in PNG, PDF in JPG, PDF-Seiten in Bildern, Online-PDF-Konverter",
+  "intro": "Konvertieren Sie PDF-Seiten sofort in Bilder mit unserem kostenlosen Online-PDF-zu-Bild-Tool. Verwandeln Sie jede PDF-Seite in hochwertige PNG- oder JPG-Bilder - perfekt für Präsentationen, soziale Medien, Miniaturansichten und mehr. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser.",
+  "whatIs": "Der PDF-zu-Bild-Konverter ist ein Online-Tool, das PDF-Dokumente in Bilddateien umwandelt. Jede Seite der PDF-Datei wird als separates Bild entweder im PNG-Format (verlustfreier, transparenter Hintergrund) oder im JPG-Format (komprimiert, kleinere Dateigröße) gerendert. Sie können die Ausgabeauflösung (DPI) anpassen, um die Bildqualität und die Dateigröße zu steuern. Das Tool unterstützt die Konvertierung aller Seiten oder die Auswahl bestimmter Seiten für die Konvertierung. Dies ist nützlich, um Miniaturansichten zu erstellen, Dokumentseiten in sozialen Medien freizugeben, PDF-Inhalte in Präsentationen einzubetten oder Dokumente als Bilder zu archivieren.",
+  "howToUse": [
+    "Öffnen Sie den PDF-zu-Bild-Konverter in Ihrem Browser.",
+    "Laden Sie Ihre PDF-Datei hoch, indem Sie sie ziehen und ablegen oder zum Durchsuchen klicken.",
+    "Wählen Sie das Ausgabebildformat: PNG (hohe Qualität) oder JPG (kleinere Größe).",
+    "Wählen Sie die DPI (Auflösung): 72 DPI (Web), 150 DPI (Standard) oder 300 DPI (Druckqualität).",
+    "Wählen Sie die zu konvertierenden Seiten aus: alle Seiten oder bestimmte Seitenzahlen.",
+    "Klicken Sie auf 'Konvertieren' und laden Sie die resultierenden Bilder einzeln oder als ZIP-Datei herunter."
+  ],
+  "faq": [
+    {
+      "q": "Welche Bildformate werden unterstützt?",
+      "a": "Das Tool unterstützt die Formate PNG und JPG. PNG bietet verlustfreie Qualität mit Transparenzunterstützung. JPG erzeugt kleinere Dateien, verwendet jedoch verlustbehaftete Komprimierung."
+    },
+    {
+      "q": "Kann ich die Bildqualität wählen?",
+      "a": "Ja, Sie können die DPI (Punkte pro Zoll) für Ausgabebilder einstellen. 72 DPI sind für den Webgebrauch geeignet, 150 DPI für die Standardqualität und 300 DPI für die Ausgabe in Druckqualität."
+    },
+    {
+      "q": "Bekomme ich ein Bild pro Seite?",
+      "a": "Ja, jede PDF-Seite wird in eine separate Bilddatei konvertiert. Sie können Bilder einzeln oder als ZIP-Archiv mit allen Seiten herunterladen."
+    },
+    {
+      "q": "Gibt es eine Begrenzung für die Anzahl der Seiten?",
+      "a": "Es gibt keine harte Grenze. Das Tool kann PDFs mit einer beliebigen Anzahl von Seiten konvertieren, die nur durch den verfügbaren Speicher Ihres Browsers begrenzt ist. Die Verarbeitung großer Dokumente kann länger dauern."
+    },
+    {
+      "q": "Werden meine PDF-Dateien auf einen Server hochgeladen?",
+      "a": "Nein. Die gesamte Konvertierung erfolgt lokal in Ihrem Browser mit JavaScript. Ihre Dateien verlassen niemals Ihr Gerät und gewährleisten absolute Privatsphäre und Sicherheit."
+    }
+  ],
+  "keywords": [
+    "PDF zu Bild",
+    "PDF in PNG konvertieren",
+    "PDF zu JPG",
+    "PDF-Seiten zu Bildern",
+    "PDF-Bildkonverter",
+    "online PDF zu Bild",
+    "PDF zu Bild"
+  ],
+  "examples": [
+    {
+      "input": "Datei: slides.pdf (10 Seiten)",
+      "calculation": "Konvertieren Sie jede Seite in PNG bei 150 DPI",
+      "result": "slides-page-01.png … slides-page-10.png"
+    },
+    {
+      "input": "Datei: letter.pdf (1 Seite)",
+      "calculation": "In JPG mit 200 DPI konvertieren",
+      "result": "letter.jpg (einzelnes hochauflösendes Bild)"
+    }
+  ]
+}

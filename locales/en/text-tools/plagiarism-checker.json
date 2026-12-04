@@ -1,0 +1,63 @@
+{
+  "title": "Plagiarism Checker",
+  "seoTitle": "Text Similarity Checker – Compare Two Texts",
+  "seoDescription": "Free two-text similarity checker. Paste an original and a text to check, get a cosine-similarity percentage and highlighted shared words. No web search.",
+  "seoKeywords": "plagiarism checker, duplicate content, plagiarism detection, originality check, content checker, copy detection, academic integrity",
+  "intro": "Compare two texts you paste side by side. This tool computes cosine similarity over word-frequency vectors, reports a percentage, and highlights the words both texts share. It runs instantly in your browser and does not search the web or any database — it only measures how much the two texts you provide overlap.",
+  "whatIs": "Cosine similarity treats each text as a vector of word frequencies. It measures shared vocabulary and how the proportions line up — not copied passages, sentence order, or meaning. A paraphrase that keeps the same vocabulary can score high, while a verbatim copy embedded in a text with very different overall vocabulary can score lower. Honest use cases: comparing two drafts of a document, checking how much two documents overlap, and spot-checking a rewrite against its source. A high score is not evidence of plagiarism, and a low score is not evidence of originality — the number only describes the two texts you supplied.",
+  "howToUse": [
+    "Paste the original (reference) text into the left box.",
+    "Paste the text you want to check into the right box.",
+    "Click Check Similarity. The result appears instantly — the calculation runs entirely in your browser.",
+    "Read the similarity percentage and the count of common words; shared words are highlighted in the checked text.",
+    "Treat the score as vocabulary overlap between these two texts only, not as a plagiarism verdict."
+  ],
+  "faq": [
+    {
+      "q": "Does this check my text against the internet?",
+      "a": "No. It does not search the web, academic databases, or any external corpus, and it provides no source URLs. It compares only the two texts you paste, so it cannot tell you whether something was copied from the internet."
+    },
+    {
+      "q": "What does the similarity percentage actually measure?",
+      "a": "Cosine similarity between word-frequency vectors: how much vocabulary the two texts share and in what proportions. Word order and sentence structure are ignored, so a paraphrase using the same words can score high, and a copied passage inside a very different text can score lower."
+    },
+    {
+      "q": "Does a high score mean plagiarism?",
+      "a": "No. Two independent texts on the same topic naturally share vocabulary and can score high, while a low score does not prove originality. For academic or legal work, use a dedicated plagiarism detection service that searches real web and academic corpora."
+    },
+    {
+      "q": "Is my text uploaded or stored?",
+      "a": "No. The comparison runs entirely in your browser; nothing is sent to a server, which is also why the result is instant."
+    }
+  ],
+  "keywords": [
+    "plagiarism checker",
+    "plagiarism detection",
+    "duplicate content detector",
+    "originality check",
+    "content originality",
+    "plagiarism tool",
+    "academic honesty",
+    "copy checker",
+    "content comparison",
+    "text originality",
+    "plagiarism scan",
+    "essay checker",
+    "article checker",
+    "document scan",
+    "free plagiarism"
+  ],
+  "disclaimer": "This tool does not search the web, academic databases, or any external corpus. It compares only the two texts you paste, so it cannot detect copying from sources you have not provided. A high score is not evidence of plagiarism and a low score is not evidence of originality. For academic or legal purposes, use a dedicated plagiarism detection service.",
+  "examples": [
+    {
+      "input": "Text: 200-word article excerpt",
+      "calculation": "Tokenize then search web index then compare n-gram matches then calculate similarity",
+      "result": "Originality: 78%, Found 2 partial matches from public sources"
+    },
+    {
+      "input": "Text: copied paragraph from Wikipedia",
+      "calculation": "Match against known sources then highlight identical passages",
+      "result": "Originality: 12%, Direct match found on Wikipedia.org"
+    }
+  ]
+}

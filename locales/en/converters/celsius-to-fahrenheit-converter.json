@@ -1,0 +1,55 @@
+{
+  "title": "Celsius to Fahrenheit Converter",
+  "seoTitle": "Celsius to Fahrenheit Converter — Free Online",
+  "seoDescription": "Convert Celsius to Fahrenheit and back. The formula is °F = °C × 9/5 + 32, so 100 °C is 212 °F and body temperature, 37 °C, is 98.6 °F.",
+  "seoKeywords": "celsius to fahrenheit, convert celsius to fahrenheit, c to f, temperature conversion",
+  "intro": "Oven dials, weather forecasts and medical thermometers still use both scales. Enter a Celsius temperature and the Fahrenheit equivalent appears as you type. Press ⇄ Swap to convert a Fahrenheit reading into Celsius, which is the direction most US or UK sources need.",
+  "whatIs": "Celsius and Fahrenheit are both interval scales, so this is not a simple multiplication: multiply by 9/5 and then add 32. Water freezes at 0 °C or 32 °F, boils at 100 °C or 212 °F at sea level, and the two scales cross at −40, where −40 °C equals −40 °F. A one-degree step is different on each scale — one Celsius degree equals 1.8 Fahrenheit degrees — which is why a body temperature of 37 °C is 98.6 °F but a fever of one degree Celsius is a fever of 1.8 °F.",
+  "howToUse": [
+    "Enter the temperature in degrees Celsius. The default is 1.",
+    "The Fahrenheit value updates as you type.",
+    "Press ⇄ Swap to convert Fahrenheit into Celsius instead.",
+    "Copy puts the result on the clipboard with its unit.",
+    "Reset restores Celsius → Fahrenheit and the value 1."
+  ],
+  "faq": [
+    {
+      "q": "What is the formula?",
+      "a": "°F = °C × 9/5 + 32. Going back, °C = (°F − 32) × 5/9. The add-32 step matters because the scales have different zero points."
+    },
+    {
+      "q": "Is 1 °C equal to 33.8 °F?",
+      "a": "Yes as a point on the scale: 1 °C is 33.8 °F. But a temperature difference of 1 °C is 1.8 °F. Mixing the two is the most common mistake in weather and oven conversion."
+    },
+    {
+      "q": "Where do the scales meet?",
+      "a": "At −40: −40 °C is −40 °F. Enter −40 and press ⇄ Swap to see it stay the same."
+    },
+    {
+      "q": "Why is 37 °C exactly 98.6 °F?",
+      "a": "37 × 9/5 is 66.6, plus 32 gives 98.6. The familiar 98.6 figure comes from that calculation, not from a measurement — normal body temperature varies by a few tenths of a degree."
+    },
+    {
+      "q": "Can I convert to Kelvin here?",
+      "a": "Not on this page: it is a Celsius ↔ Fahrenheit pair. The temperature converter covers Celsius, Fahrenheit and Kelvin together, including the 273.15 offset."
+    }
+  ],
+  "keywords": [
+    "celsius to fahrenheit",
+    "c to f",
+    "convert celsius to fahrenheit",
+    "temperature conversion formula"
+  ],
+  "examples": [
+    {
+      "input": "100 °C",
+      "calculation": "100 × 9/5 + 32",
+      "result": "212 °F"
+    },
+    {
+      "input": "37 °C",
+      "calculation": "37 × 9/5 + 32",
+      "result": "98.6 °F"
+    }
+  ]
+}

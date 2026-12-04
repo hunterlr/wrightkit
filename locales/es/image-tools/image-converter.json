@@ -1,0 +1,50 @@
+{
+  "title": "Conversor de imágenes",
+  "seoTitle": "Convertidor de imágenes",
+  "seoDescription": "Conversor de imágenes en línea gratuito: convierta entre formatos JPEG, PNG, WebP, BMP al instante. Conversión por lotes.",
+  "seoKeywords": "convertidor de imágenes, convertir imágenes, conversión de formato, JPEG a PNG, PNG a WebP, Canvas API",
+  "intro": "Convierta imágenes entre formatos JPEG, PNG, WebP y BMP con nuestro conversor de imágenes en línea gratuito. Convierta varios archivos por lotes y descárguelos al instante. Todo el procesamiento ocurre localmente en su navegador.",
+  "whatIs": "El convertidor de imágenes transforma imágenes entre JPEG (con pérdida, fotos), PNG (sin pérdida, transparencia), WebP (compresión moderna) y BMP (sin comprimir) utilizando la API de Canvas.",
+  "howToUse": [
+    "Abre el Conversor de Imágenes en tu navegador.",
+    "Sube una o más imágenes.",
+    "Seleccione el formato de salida objetivo (JPEG, PNG, WebP, BMP).",
+    "Ajustar calidad para JPEG/WebP.",
+    "Descargar imágenes convertidas."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué formato debo elegir?",
+      "a": "JPEG para fotos, PNG para transparencia/gráficos, WebP para compresión web."
+    },
+    {
+      "q": "¿Se reducirá la calidad?",
+      "a": "PNG/BMP conservan la calidad. JPEG/WebP pueden reducirla según la configuración."
+    },
+    {
+      "q": "¿Conversión por lotes?",
+      "a": "Sí, sube varias imágenes a la vez."
+    }
+  ],
+  "keywords": [
+    "convertidor de imágenes",
+    "convertir imágenes",
+    "conversión de formato",
+    "JPEG a PNG",
+    "PNG a WebP",
+    "herramienta de formato de imagen",
+    "herramienta de imágenes en línea"
+  ],
+  "examples": [
+    {
+      "input": "Imagen: logo.svg (vector)",
+      "calculation": "Convertir SVG → PNG (1024px)",
+      "result": "logo.png (PNG, fondo transparente)"
+    },
+    {
+      "input": "Imagen: photo.heic (desde iPhone)",
+      "calculation": "Convertir HEIC → JPEG",
+      "result": "photo.jpg (JPEG, 85% calidad)"
+    }
+  ]
+}

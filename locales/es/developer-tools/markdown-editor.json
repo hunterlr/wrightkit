@@ -1,0 +1,57 @@
+{
+  "title": "Editor de Rebajas",
+  "intro": "Bienvenido a nuestro editor Markdown en línea gratuito — la herramienta definitiva para escribir, editar y previsualizar Markdown en tiempo real. Ya sea que estés redactando publicaciones de blog, escribiendo documentación, componiendo archivos README o formateando contenido para tu sitio web, este editor ofrece una experiencia de vista previa en vivo sin interrupciones con resaltado de sintaxis, atajos de barra de herramientas y renderizado HTML instantáneo. No se requiere instalación de software — solo abre tu navegador, empieza a escribir y ve tu resultado formateado al instante. Perfecto para desarrolladores, escritores técnicos, creadores de contenido y cualquier persona que necesite trabajar con Markdown de manera eficiente.",
+  "whatIs": "Markdown es un lenguaje de marcado ligero creado por John Gruber en 2004 que permite formatear texto plano con sintaxis simple. Se ha convertido en el formato estándar para escribir documentación en GitHub, archivos README, publicaciones en foros, artículos de blog y muchas otras plataformas. Nuestro Editor Markdown es una aplicación basada en navegador que te permite escribir sintaxis Markdown y ver instantáneamente el resultado renderizado en paralelo. Soporta todas las características estándar de Markdown, incluyendo encabezados, texto en negrita y cursiva, listas ordenadas y desordenadas, bloques de código con resaltado de sintaxis, citas en bloque, reglas horizontales, enlaces, imágenes y tablas. Además, soporta características extendidas como listas de tareas, texto tachado y códigos cortos de emoji. El editor cuenta con un panel de vista previa en vivo que se actualiza en tiempo real mientras escribes, una barra de herramientas de formato para operaciones comunes, números de línea, contador de palabras y la capacidad de exportar tu trabajo como Markdown o HTML. Ya seas un principiante aprendiendo sintaxis Markdown o un desarrollador experimentado escribiendo documentación técnica, este editor optimiza tu flujo de trabajo y elimina la necesidad de software de escritorio.",
+  "howToUse": [
+    "Abre el Editor de Markdown en tu navegador — no se requiere registro ni inicio de sesión para empezar a escribir.",
+    "Escriba o pegue su contenido Markdown en el panel del editor izquierdo usando la sintaxis estándar de Markdown como # para encabezados, **negrita**, *cursiva*, - para listas y `código`.",
+    "Observa cómo el panel de vista previa en vivo en el lado derecho renderiza instantáneamente tu Markdown en HTML formateado mientras escribes.",
+    "Usa los botones de la barra de herramientas en la parte superior para insertar rápidamente sintaxis de formato común sin memorizar atajos.",
+    "Exporte su contenido terminado usando los botones de descarga o copia — guarde como archivo .md, copie HTML o copie la salida renderizada.",
+    "Usa el contador de palabras y el indicador de tiempo de lectura para estimar cuánto tiempo tardará en leer tu contenido."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es Markdown y por qué debería usarlo?",
+      "a": "Markdown es un lenguaje de marcado ligero que utiliza una sintaxis de formato de texto plano para convertir texto en HTML. Se usa ampliamente porque es fácil de leer y escribir incluso en su forma cruda, lo que lo hace perfecto para documentación, publicaciones de blog, notas y archivos README. A diferencia de los procesadores de texto complejos, los archivos Markdown son texto plano, lo que significa que son portátiles, compatibles con control de versiones y funcionan con cualquier editor de texto. Esto hace que Markdown sea ideal para desarrolladores, escritores y cualquier persona que quiera centrarse en el contenido en lugar del formato."
+    },
+    {
+      "q": "¿Qué funciones de Markdown admite este editor?",
+      "a": "Este editor admite todas las características estándar de CommonMark, incluidos encabezados (H1-H6), texto en negrita y cursiva, listas ordenadas y no ordenadas, citas en bloque, código en línea, bloques de código delimitados con resaltado de sintaxis, reglas horizontales, enlaces e imágenes. También admite características extendidas como listas de tareas, texto tachado, tablas y códigos cortos de emojis. El panel de vista previa renderiza todos estos elementos al instante mientras escribes."
+    },
+    {
+      "q": "¿Puedo exportar mi Markdown a otros formatos?",
+      "a": "Sí, puedes exportar tu contenido Markdown en varios formatos. Puedes descargar el archivo Markdown sin procesar (.md), copiar la salida HTML renderizada para pegarla en páginas web o correos electrónicos, o copiar el texto formateado directamente. Esto facilita la transferencia de tu trabajo a otras plataformas como GitHub, sistemas de gestión de contenido o clientes de correo electrónico."
+    },
+    {
+      "q": "¿Este editor es gratuito?",
+      "a": "Sí, este Editor de Markdown es completamente gratuito, sin limitaciones. No se requiere registro, no hay límites de palabras, no hay funciones premium ocultas detrás de un muro de pago y no se añaden marcas de agua a tu contenido. Puedes usarlo tanto como quieras, para proyectos personales o comerciales."
+    },
+    {
+      "q": "¿Puedo usar este editor sin conexión o en dispositivos móviles?",
+      "a": "El editor es una herramienta basada en la web que requiere una carga inicial en tu navegador. Sin embargo, una vez cargado, la funcionalidad principal de edición y vista previa funciona sin conexión a internet, ya que todo el procesamiento ocurre localmente en tu navegador. El diseño responsive funciona bien en tabletas y portátiles, aunque para la mejor experiencia en teléfonos móviles, recomendamos usar un dispositivo con una pantalla más grande o conectar un teclado externo."
+    }
+  ],
+  "keywords": [
+    "editor de Markdown",
+    "markdown en línea",
+    "vista previa de markdown",
+    "herramienta markdown gratuita",
+    "markdown para vista previa"
+  ],
+  "seoTitle": "Editor de Rebajas",
+  "seoDescription": "Editor de markdown gratuito en línea.  markdown, editor, vista previa.",
+  "seoKeywords": "vista previa del editor markdown",
+  "examples": [
+    {
+      "input": "MD: # Encabezado\\n**negrita** y *cursiva* texto",
+      "calculation": "Analizar markdown → Convertir a HTML → Vista previa en vivo",
+      "result": "La vista previa muestra encabezado H1, texto en negrita y cursiva"
+    },
+    {
+      "input": "Tabla: |Col1|Col2|\\n|A|B|",
+      "calculation": "Analizar sintaxis de tuberías → Construir tabla HTML → Aplicar bordes",
+      "result": "Tabla renderizada de 2x2 con fila de encabezado"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Réorganiser les Pages PDF - Déplacer et Supprimer",
+  "seoTitle": "Réorganiser les Pages PDF",
+  "seoDescription": "Réorganisez ou supprimez les pages d'un PDF sans rien installer. Déplacez les pages, enregistrez un nouveau document, l'original reste intact.",
+  "seoKeywords": "réorganiser les pages d'un pdf,changer l'ordre des pages pdf,supprimer des pages d'un pdf,remettre les pages dans l'ordre,ranger les pages d'un pdf,pdf pages dans le désordre,ranger un pdf scanné,supprimer une page blanche pdf,inverser l'ordre des pages pdf,réordonner un pdf gratuitement,organiser les pages pdf en ligne,réorganiser pdf sans adobe,extraire des pages d'un pdf,trier les pages d'un pdf,remettre un duplex dans l'ordre,outil pdf pages en ligne,réorganiser des pages pdf,page pdf déplacer en ligne",
+  "intro": "Dès qu'un PDF arrive dans le désordre, presque rien de ce que vous possédez ne peut le corriger. La plupart des lecteurs gratuits proposent une boîte de dialogue d'impression et un champ de plage de pages, ce qui permet d'obtenir une impression correcte tout en laissant le fichier exactement tel quel, et les outils de gestion des pages dans Acrobat, Preview ou un éditeur de bureau payant sont généralement réservés aux abonnés ou à une installation que vous ne souhaitez pas faire pour une seule tâche. Pire, les documents qui arrivent en vrac ne sont presque jamais petits. Un numérisation recto verso d'un rapport de quarante pages sort avec toutes les pages impaires d'un bloc et les pages paires derrière. Deux chapitres exportés d'un traitement de texte se retrouvent dans la mauvaise séquence. Un lot de formulaires signés arrive avec une page blanche intercalée entre chaque paire. Réparer cela à la main, c'est compter les pages, glisser chacune à sa place et enregistrer un export, document par document, et c'est le comptage qui provoque l'erreur. Cet outil de réorganisation des pages PDF transforme tout cela en une liste lisible : une fois le fichier chargé, chaque page apparaît comme une ligne numérotée qui indique à la fois sa nouvelle position et le numéro de page d'origine dont elle provient, si bien que la séquence que vous construisez ne repose jamais sur une supposition. Utilisez les flèches haut et bas d'une ligne pour amener une page à sa place une étape à la fois, ou appuyez sur la croix à droite pour écarter une page dont vous ne voulez pas, et une ligne d'état sous le nom du fichier tient le compte du nombre de pages d'origine encore présentes. Quand l'ordre vous convient, Enregistrer le nouveau PDF écrit un document neuf et le télécharge avec un suffixe de réorganisation ; le fichier que vous avez ouvert n'est jamais modifié, donc une séquence mal jugée ne vous coûte rien. Les octets d'origine sont lus par les API de fichiers du navigateur lui-même et le nouveau document est assemblé dans le même onglet, si bien qu'un contrat, un dossier médical ou un bail déjà signé ne quitte jamais votre machine.",
+  "whatIs": "Un PDF ne stocke pas ses pages dans un ordre imprimé. Il stocke un arbre d'objets de page : le catalogue pointe vers un nœud racine de pages, et chaque nœud de cet arbre porte un tableau Kids qui liste ses enfants ainsi qu'un Count. Un document important découpe cet arbre en sous-arbres équilibrés de deux, quatre pages ou davantage afin qu'un lecteur puisse ouvrir une seule page sans analyser le fichier entier, et c'est pourquoi les numéros d'objet à l'intérieur du fichier ont rarement à voir avec les numéros de page que vous voyez. L'ordre affiché par une visionneuse est le parcours en profondeur de cet arbre, et rien dans le flux d'octets ne l'impose : deux documents dont les objets de page sont presque identiques peuvent présenter leurs pages dans des ordres complètement différents. Au-dessus de tout cela se trouve la table de références croisées, un index qui associe chaque numéro d'objet au décalage d'octets où il réside, plus un trailer qui indique où se trouvent le catalogue et la racine de l'arbre de pages. Une table de références croisées ne met rien en ordre : c'est une table de correspondance qui permet d'atteindre un objet sans parcourir tout le fichier, et c'est précisément pourquoi réorganiser un document n'exige de réécrire ni de déplacer le moindre flux de contenu. Les fichiers linéarisés ajoutent une complication supplémentaire : un PDF linéarisé est volontairement écrit dans un ordre de lecture approximatif, comme optimisation pour l'affichage web, et cet ordre physique d'écriture est totalement indépendant de l'arbre logique des pages. Ici la réorganisation procède à l'inverse d'une édition sur place : au lieu de réécrire le graphe d'objets d'origine, l'outil lit le document source, crée un document de destination vide et copie les pages une à une dans la séquence que vous avez construite. Une page copiée arrive avec son flux de contenu, qui contient les opérateurs de dessin traçant le texte, les tracés vectoriels et les images incorporées, ainsi que toutes les ressources que ce flux référence, comme les programmes de police, les XObject d'image et les définitions d'espace colorimétrique. C'est précisément pour cela que la mise en page ne bouge pas lorsque les pages changent de place : rien n'est rastérisé, rien n'est recomposé et rien n'est réencodé ; le dictionnaire de page et son dictionnaire de ressources voyagent comme une seule unité avec le flux de contenu. Ce qui ne voyage pas, en revanche, est ce qui appartient au document et non à la page. Le plan, c'est-à-dire l'arbre de signets avec ses titres et ses destinations, appartient au catalogue et n'est pas reconduit, si bien qu'un signet qui pointait vers la page quatre désignera désormais la page occupant la quatrième position. Les valeurs des champs de formulaire résident dans une structure AcroForm de niveau document et peuvent ne pas survivre, ce qui laisse un formulaire d'apparence vide alors que ses cases restent cliquables. Les actions JavaScript incorporées, les scripts de niveau document et les comportements interactifs disparaissent également, tout comme les pièces jointes, le dictionnaire d'informations du document avec son auteur et son titre, les métadonnées XMP, les étiquettes de page et l'historique des mises à jour incrémentales. Les signatures numériques sont invalidées par toute modification structurelle : une copie réorganisée d'un document signé n'est donc plus un document signé. Rien de tout cela n'endommage les pages ; c'est la différence entre un contenu propre à la page, qui migre de façon fiable, et un échafaudage de niveau document, qu'il faut reconstruire délibérément.",
+  "howToUse": [
+    "Ouvrez l'outil de réorganisation des pages PDF dans votre navigateur. L'analyse et l'écriture se font en local, le document n'est pas envoyé et aucune copie n'atteint un serveur.",
+    "Cliquez sur le sélecteur « Choisir un PDF » puis choisissez le document. Les fichiers chiffrés ou protégés par mot de passe ne peuvent pas être lus et l'outil l'indique à la place d'afficher la liste des pages.",
+    "Vérifiez la ligne d'état sous le sélecteur, qui confirme le nombre de pages chargées, ainsi que la ligne de résumé qui nomme le fichier et indique combien de pages d'origine subsistent.",
+    "Parcourez la liste numérotée : chaque ligne affiche la nouvelle position sous la forme #1, #2, suivie du numéro de page d'origine, et les lignes déplacées portent la mention déplacé.",
+    "Appuyez sur la flèche vers le haut d'une ligne pour remonter cette page d'un cran, ou sur la flèche vers le bas pour la descendre. La première et la dernière ligne ont leur flèche extérieure estompée, faute de place au-delà.",
+    "Appuyez sur la croix à l'extrémité droite d'une ligne pour retirer cette page du résultat. C'est le moyen le plus rapide de supprimer intercalaires, pages de garde ou numérisations en double.",
+    "Si l'ordre dérape, appuyez sur Réinitialiser l'ordre pour ramener toutes les pages d'un coup à leur position initiale, puis reconstruisez la séquence plus tranquillement.",
+    "Appuyez sur Enregistrer le nouveau PDF. L'outil écrit un nouveau document selon votre séquence et le télécharge sous le nom d'origine suivi du suffixe de réorganisation.",
+    "Relisez la ligne d'état : elle indique combien de pages contient le nouveau document et, si vous en avez supprimé, combien ont été retirées."
+  ],
+  "faq": [
+    {
+      "q": "Réorganiser les pages peut-il abîmer la mise en page, les polices ou les images ?",
+      "a": "Non. Les pages sont copiées et non redessinées : chacune arrive dans le nouveau document avec son flux de contenu intact et avec toutes les ressources que ce flux référence, à savoir les programmes de police incorporés, les XObject d'image, les définitions d'espace colorimétrique et l'état graphique. Comme il n'y a ni rastérisation, ni recomposition, ni réencodage, les positions des glyphes, l'interlettrage, les courbes vectorielles, la résolution et les couleurs restent exactement ce qu'ils étaient, et une page qui s'affichait correctement avant s'affiche à l'identique après. Les pages de formats mêlés, comme une couverture portrait suivie de doubles pages paysage, sont également conservées, chaque page gardant sa propre MediaBox. Ce qu'il faut vérifier ensuite, en revanche, est tout ce qui se trouve hors de la page elle-même, comme les signets qui pointaient vers des pages précises."
+    },
+    {
+      "q": "Pourquoi mon PDF affichait-il ses pages dans un ordre différent de celui du fichier ?",
+      "a": "Parce qu'un PDF stocke un arbre de pages, pas une séquence imprimée. Le catalogue pointe vers un nœud racine Pages, chaque nœud porte un tableau Kids de ses enfants et un Count, et l'ordre affiché par le lecteur est le parcours en profondeur de cet arbre. Les numéros d'objet dans le fichier sont attribués au fur et à mesure de la création des objets : la page modifiée en dernier peut donc être le premier objet du flux d'octets, et les documents importants découpent l'arbre en sous-arbres équilibrés pour permettre au lecteur d'atteindre une page sans tout analyser. La table de références croisées coexiste comme correspondance entre numéro d'objet et décalage d'octets : elle localise les objets sans les ordonner. Les PDF linéarisés vont plus loin et écrivent volontairement les objets dans un ordre de lecture approximatif pour le web, si bien que l'ordre physique du fichier ne dit presque rien de l'ordre des pages."
+    },
+    {
+      "q": "Qu'est-ce qui ne survit pas quand les pages sont copiées dans un nouveau document ?",
+      "a": "Tout ce qui appartient au document plutôt qu'à la page ne survit pas. Le plan, c'est-à-dire l'arbre de signets avec ses titres et ses destinations, est rattaché au catalogue et n'est pas reconduit : un signet qui pointait vers la page quatre désignera la page placée en quatrième position. Les valeurs de champs de formulaire résident dans une structure AcroForm de niveau document et peuvent ne pas être conservées, laissant un formulaire dont les cases restent cliquables mais vides. Les actions JavaScript incorporées et les comportements interactifs, les pièces jointes, le dictionnaire d'informations du document avec son auteur et son titre, les métadonnées XMP, les étiquettes de page et l'historique des mises à jour incrémentales sont eux aussi abandonnés. Les signatures numériques sont invalidées par toute modification structurelle, si bien qu'une copie réorganisée n'est plus un document signé. Le contenu des pages, les images, les polices et les annotations référencées par la page elle-même sont ce qui migre de façon fiable."
+    },
+    {
+      "q": "Puis-je l'utiliser pour supprimer les pages blanches d'une numérisation ?",
+      "a": "Oui, et c'est l'une des raisons les plus fréquentes de venir ici. Chargez le document, puis appuyez sur la croix à droite de chaque ligne à supprimer : pages de garde, versos blancs, intercalaires laissés par le chargeur recto verso, ou première page dupliquée par le numériseur. La ligne d'état sous le nom du fichier suit le nombre de pages d'origine restantes et la ligne de résumé affiche le total en cours, ce qui permet de confirmer que vous avez retiré trois pages et non quatre. Après l'enregistrement, la ligne d'état confirme le résultat sous la forme du nombre de pages du nouveau document suivi du nombre de pages supprimées. Les pages écartées ne sont simplement pas reprises dans le nouveau fichier : votre document d'origine sur le disque n'est jamais modifié, et si vous supprimez la mauvaise ligne il suffit de recharger l'original."
+    },
+    {
+      "q": "Combien de pages puis-je réorganiser ?",
+      "a": "La limite réelle est la mémoire et non un nombre de pages imposé, car le document entier et la sortie assemblée sont conservés simultanément en mémoire du navigateur. Les documents de quelques centaines de pages, y compris les numérisations et rapports habituels, fonctionnent sans difficulté sur un ordinateur portable ordinaire, et le travail par page est une opération de dictionnaire plutôt qu'un redessin, ce qui reste rapide même sur de gros fichiers. Les très grandes archives numérisées, en particulier celles qui contiennent des centaines de mégaoctets d'images, ont davantage de chances de rencontrer une limite de mémoire ou de marquer un temps d'arrêt notable pendant l'écriture du nouveau fichier. Si cela arrive, découpez le document en parties plus petites, réorganisez chacune puis combinez-les ensuite, ou libérez de la mémoire en fermant d'autres onglets avant de commencer."
+    },
+    {
+      "q": "Mon PDF est-il envoyé quelque part lorsque je réorganise les pages ?",
+      "a": "Pas avec cet outil. Le fichier est lu par les API de fichiers du navigateur lui-même, analysé en un modèle de document dans l'onglet, puis réécrit dans ce même onglet sous forme de téléchargement : les octets ne voyagent jamais vers une machine distante et aucun tiers ne détient le document. Cette distinction compte pour les fichiers que l'on réorganise le plus souvent : baux et contrats signés, dossiers médicaux et juridiques, relevés bancaires, déclarations fiscales, preuves versées à un dossier public, rapports internes et tout ce qui relève d'un accord de confidentialité. Un service fondé sur l'envoi exposerait chacun d'eux à celui qui l'exploite, quelles que soient les promesses de suppression faites sur sa page de confidentialité. Vérifiez que l'outil que vous utilisez traite bien côté client avant de lui confier un document que vous n'avez pas le droit de partager."
+    }
+  ],
+  "keywords": [
+    "réorganiser pages pdf",
+    "ordre des pages pdf",
+    "supprimer page pdf",
+    "déplacer une page pdf",
+    "trier les pages pdf",
+    "pdf pages désordre",
+    "supprimer page blanche",
+    "inverser pages pdf",
+    "réorganiser pdf en ligne",
+    "scanner pages ordre",
+    "réorganiser sans adobe",
+    "modifier pages pdf gratuit",
+    "retirer une page pdf",
+    "ranger pdf en ligne",
+    "réparer ordre pdf",
+    "outil pages pdf",
+    "remettre pages dans l'ordre",
+    "pdf réorganisé"
+  ],
+  "examples": [
+    {
+      "input": "Numérisation recto verso d'un rapport de 24 pages, impaires et paires en blocs séparés",
+      "calculation": "Monter d'un cran chaque ligne impaire jusqu'à ce que les deux blocs se rejoignent",
+      "result": "24 pages dans l'ordre de lecture, enregistrées sous rapport-reorganise.pdf, mise en page intacte"
+    },
+    {
+      "input": "Lot de formulaires signés avec 3 intercalaires blancs et une page de garde en double",
+      "calculation": "Appuyer sur la croix des lignes 1, 5 et 12 puis enregistrer",
+      "result": "La ligne d'état indique : enregistré, 9 pages dans le nouvel ordre, 4 supprimées ; l'original est intact"
+    },
+    {
+      "input": "Trois chapitres exportés séparément et fusionnés dans l'ordre 3, 1, 2",
+      "calculation": "Monter la page d'origine 13 au-dessus de la page 1, puis descendre la page d'origine 25 en fin de liste",
+      "result": "Chapitres dans l'ordre numérique, chacun démarrant sur sa page d'origine"
+    },
+    {
+      "input": "Rapport de ventes protégé par mot de passe sur le portail client",
+      "calculation": "Tentative de chargement du fichier, qui échoue dès l'étape d'analyse",
+      "result": "Le message indique que les fichiers chiffrés ne peuvent pas être réorganisés : retirez d'abord le mot de passe"
+    }
+  ]
+}

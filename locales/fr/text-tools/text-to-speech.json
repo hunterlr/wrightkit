@@ -1,0 +1,76 @@
+{
+  "title": "Synthèse vocale",
+  "seoTitle": "Synthèse vocale",
+  "seoDescription": "Faites lire un texte par les voix de votre navigateur. Réglez vitesse, hauteur et volume, choisissez une voix, puis lecture, pause, reprise ou arrêt.",
+  "seoKeywords": [
+    "text to speech",
+    "text to speech online",
+    "text to speech free",
+    "text to speech calculator",
+    "text to speech tool",
+    "free text to speech",
+    "online text to speech",
+    "text calculator",
+    "speech calculator"
+  ],
+  "intro": "Transformez n'importe quel texte écrit en audio parlé avec cet outil de synthèse vocale. Collez votre texte et écoutez-le lire à haute voix d'une voix naturelle. Que vous relisiez à l'oreille (en détectant les erreurs que vos yeux ont manquées), que vous créiez des versions audio de votre contenu, que vous aidiez les utilisateurs malvoyants à accéder au texte ou que vous préfériez simplement écouter plutôt que lire, cet outil vous facilite la tâche. Vous pouvez ajuster le débit vocal, choisir parmi différentes voix et télécharger l'audio au format MP3. Il fonctionne directement dans votre navigateur sans logiciel à installer-il suffit de taper, de cliquer sur Lecture et d'écouter.",
+  "whatIs": "La technologie de synthèse vocale (TTS) convertit le texte écrit en audio parlé à l'aide de voix synthétiques. Les systèmes TTS modernes utilisent des réseaux de neurones profonds pour produire une parole à consonance naturelle qui imite étroitement l'intonation, le rythme et la prononciation humains. L'outil prend en charge plusieurs langues et options vocales, vous permettant de choisir une voix qui correspond à votre contenu. Le contrôle de la fréquence vocale vous permet d'accélérer pour une écoute rapide ou de ralentir pour une meilleure compréhension. La technologie sous-jacente décompose le texte en phonèmes (les plus petites unités sonores) et applique des règles linguistiques pour l'accentuation, l'intonation et le rythme. Le résultat est un son remarquablement naturel par rapport aux anciens systèmes TTS à consonance robotique. Cet outil utilise l'API de synthèse vocale intégrée à votre navigateur, ce qui signifie qu'il fonctionne hors ligne après le chargement initial de la page et ne nécessite aucun traitement du serveur.",
+  "howToUse": [
+    "Collez ou tapez le texte que vous souhaitez convertir en parole dans la zone de saisie.",
+    "Sélectionnez votre voix et votre langue préférées parmi les options disponibles.",
+    "Ajustez le débit vocal: plus lent pour une écoute attentive, plus rapide pour un examen rapide.",
+    "Cliquez sur Lecture pour entendre votre texte lu à haute voix via vos haut-parleurs ou vos écouteurs.",
+    "Téléchargez l'audio sous forme de fichier MP3 si vous souhaitez l'enregistrer et le partager."
+  ],
+  "faq": [
+    {
+      "q": "À quel point le discours sonne-t-il naturel?",
+      "a": "Le TTS moderne basé sur un navigateur sonne remarquablement naturel, bien mieux que les anciens systèmes robotiques de synthèse vocale. Les voix gèrent l'intonation, les pauses et les schémas de stress de manière convaincante. Cependant, ils peuvent encore parfois mal prononcer des mots, des noms ou des termes techniques inhabituels. Pour la plupart des textes standard cependant, la qualité est impressionnante et parfaitement utilisable."
+    },
+    {
+      "q": "Puis-je l'utiliser pour des langues autres que l'anglais?",
+      "a": "Oui, la synthèse vocale du navigateur prend en charge de nombreuses langues. La qualité varie selon la langue - les principales langues comme l'espagnol, le Français, l'Allemand et le mandarin ont une excellente prise en charge vocale. Les langues moins courantes peuvent avoir moins d'options vocales ou une prononciation moins naturelle. Sélectionnez la langue correspondante pour votre texte pour de meilleurs résultats."
+    },
+    {
+      "q": "Mon texte est-il envoyé à un serveur pour traitement?",
+      "a": "Non. Cet outil utilise la synthèse vocale intégrée à votre navigateur, ce qui signifie que tout le traitement se fait localement sur votre appareil. Votre texte n'est jamais envoyé à aucun serveur, ce qui le rend privé et sécurisé. Il fonctionne également hors ligne après le chargement initial de la page."
+    },
+    {
+      "q": "Puis-je utiliser l'audio à des fins commerciales?",
+      "a": "La sortie de synthèse vocale du navigateur est généralement gratuite, mais vérifiez les conditions d'utilisation de votre navigateur pour connaître les politiques d'utilisation commerciale. Si vous avez besoin de droits commerciaux garantis, envisagez des services TTS dédiés tels que Google Cloud TTS ou Amazon Polly, qui ont des conditions de licence claires."
+    },
+    {
+      "q": "Pourquoi l'outil prononce-t-il mal certains mots?",
+      "a": "Les systèmes TTS utilisent des dictionnaires et des règles de prononciation, mais ils peuvent tomber sur des noms propres, du jargon technique, des abréviations et des mots avec des prononciations inhabituelles. Si vous rencontrez des erreurs de prononciation constantes, essayez d'épeler le mot phonétiquement ou d'ajouter des espaces entre les lettres pour les abréviations. Certains outils vous permettent d'ajouter des règles de prononciation personnalisées."
+    }
+  ],
+  "keywords": [
+    "synthèse vocale",
+    "synthèse vocale en ligne",
+    "synthèse vocale gratuite",
+    "calculatrice de synthèse vocale",
+    "outil de synthèse vocale",
+    "synthèse vocale gratuite",
+    "synthèse vocale en ligne",
+    "calculatrice de texte",
+    "calculateur de parole",
+    "synthèse vocale en ligne gratuite",
+    "outil de lecture de texte en ligne",
+    "outil énoncer du texte à haute voix",
+    "convertisseur de texte audio gratuit",
+    "lecteur de voix naturelle en ligne",
+    "outil web gratuit"
+  ],
+  "examples": [
+    {
+      "input": "Texte: Bienvenue à WrightKit, Voix: Anglais féminin",
+      "calculation": "Envoyez du texte au moteur TTS puis diffusez la sortie audio",
+      "result": "Lecture audio de Welcome to WrightKit en voix féminine"
+    },
+    {
+      "input": "Texte: 12345, Vitesse: 1,5 x",
+      "calculation": "Ajustez le débit vocal puis rendez les nombres sous forme de chiffres",
+      "result": "Dicton audio rapide 1 2 3 4 5"
+    }
+  ]
+}

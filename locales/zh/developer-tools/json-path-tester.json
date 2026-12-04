@@ -1,0 +1,65 @@
+{
+  "title": "JSONPath测试工具",
+  "intro": "使用我们的免费在线评估工具即时测试JSONPath表达式与您的JSON数据。编写JSONPath查询以从复杂JSON结构中提取特定数据元素，并实时查看结果。无论您是在学习JSONPath语法、调试API响应提取、配置数据管道、构建自动化规则，还是探索嵌套JSON文档，此交互式测试器都会实时提供反馈并在文档树中高亮显示匹配的值。支持所有标准JSONPath功能，包括过滤表达式、递归下降、数组切片和通配符选择。",
+  "whatIs": "JSONPath测试器是一个交互式开发工具，用于实时编写、测试和调试针对JSON文档的JSONPath表达式。JSONPath是一种用于JSON的查询语言，类似于XML的XPath，提供简洁的语法来导航和提取JSON数据结构的特定部分。它最初由Stefan Goessner设计，此后在各种编程语言的标准实现中得到标准化（Java的Jayway JsonPath、Python的jsonpath-ng、JavaScript的JSONPath Plus）。我们的测试器支持完整的JSONPath规范：根选择($)、子选择(.key或['key'])、通配符(*表示所有元素)、递归下降(..搜索所有级别)、数组索引([n])、数组切片([start:end:step])、过滤表达式(@.field == value)、脚本表达式以及并集操作。工具提供JSONPath表达式的语法验证，在评估前高亮无效表达式，并以数组格式和树视图显示结果。",
+  "howToUse": [
+    "在页面左侧的 JSON 数据编辑面板中粘贴或输入您的 JSON 文档，支持任意大小和复杂度的格式。",
+    "在 JSONPath 表达式输入框中输入您要测试的查询表达式，如 $.store.book[0].title 或标准语法。",
+    "观察实时匹配结果，工具会即时高亮显示 JSON 数据中所有符合表达式的节点和对应的值。",
+    "浏览匹配值结果面板，查看表达式执行后返回的确切结果数组，帮助您验证查询的正确性。",
+    "尝试示例 JSONPath 表达式来学习和理解语法，然后修改它们以适应您的特定数据结构。"
+  ],
+  "faq": [
+    {
+      "q": "什么是JSONPath？什么时候应该使用它而不是原生代码？",
+      "a": "JSONPath是一种JSON查询语言，可以编写简洁的表达式来选择、过滤和提取嵌套JSON结构中的数据，无需编写循环和条件逻辑。当需要在外部文件、工具或声明式规范中配置数据提取规则而非在应用程序中硬编码时，应使用JSONPath。常见用例包括：配置API网关响应转换（如AWS API网关映射模板）、为ETL管道编写数据提取规则、在仪表板和报告工具中实现动态过滤、在自动化测试中从复杂JSON选择测试数据构建器，以及构建低代码/无代码工具。"
+    },
+    {
+      "q": "基本和高级JSONPath表达式的语法是什么？",
+      "a": "基本JSONPath表达式以$（根）开头，使用.key进行对象子访问、使用[*]表示数组通配符、使用..表示递归下降。高级表达式包括过滤谓词[@.price > 10按条件筛选数组]、数组切片[0:5:2表示start:end:step]、并集运算符[0,2,4多个索引]和括号表示法['key']用于包含特殊字符的键。例如：$.store.book[?(@.price < 10)].title选择价格低于$10的书籍的标题，$..[?(@.category == fiction)]选择任何嵌套级别category字段等于fiction的所有对象。"
+    },
+    {
+      "q": "JSONPath与XPath和JSON Pointer有何不同？",
+      "a": "JSONPath受XPath（用于XML）启发，但为JSON的更简单数据模型而简化：JSONPath使用$表示根而非XPath的/，使用.child而非XPath的/child轴，支持..进行递归下降，包括过滤表达式。JSON Pointer（RFC 6901）是一个简单得多的标准，使用/分隔的键识别JSON文档中的单个特定值。与JSONPath可以返回多个值并过滤结果不同，JSON指针始终返回恰好一个值或失败。JSONPath适合需要提取多个匹配值、导航递归、过滤结果或动态指定查询时使用。"
+    },
+    {
+      "q": "我可以在不同的编程语言中使用JSONPath吗？",
+      "a": "可以，大多数主流编程语言都有JSONPath库。值得注意的实现包括：Java的Jayway JsonPath、Python的jsonpath-ng、JavaScript的JSONPath Plus、Go的GoJSONGo、Ruby的jsonpath-ruby以及Perl的JSON::Path。大多数实现遵循相同的语法，但在过滤表达式支持、递归下降行为和边缘情况处理方面存在细微差别。在语言之间移植JSONPath表达式时，由于过滤表达式中的复杂条件可能表现不同，请彻底测试。一些实现更接近原始的Goessner规范，而另一些遵循2024年2月发布的较新IETF RFC 9535 JSONPath标准。"
+    },
+    {
+      "q": "为什么我的JSONPath表达式返回空结果？",
+      "a": "JSONPath空结果的常见原因包括：路径遍历不正确、大小写敏感（JSON键区分大小写）、缺少递归下降步骤、错误的数组索引（JSON数组为零基索引）、缺少括号表示法中的引号、过滤表达式语法错误（使用@而非$引用当前节点）以及结果节点为null或未定义。通过将表达式简化为基本路径来开始并验证它返回结果，然后逐渐添加复杂性。"
+    }
+  ],
+  "keywords": [
+    "jsonpath",
+    "json path测试",
+    "jsonpath求值器",
+    "jsonpath查询",
+    "jsonpath表达式",
+    "json数据提取",
+    "json查询语言",
+    "json过滤"
+  ],
+  "seoTitle": "JSONPath测试工具",
+  "seoDescription": "粘贴 JSON，输入以 $ 开头的 JSONPath 表达式，匹配结果随输入实时更新，便于学习语法或调试接口返回。",
+  "seoKeywords": [
+    "JSON Path测试器",
+    "json",
+    "path",
+    "query",
+    "expression"
+  ],
+  "examples": [
+    {
+      "input": "JSON: {store:{book:[{title:A},{title:B}]}} 路径: $.store.book[*].title",
+      "calculation": "导航root.store.book → 通配符*所有项 → 提取.title",
+      "result": "[\"A\", \"B\"]"
+    },
+    {
+      "input": "路径: $..price (递归下降)",
+      "calculation": "递归搜索所有层级 → 匹配键'price' → 收集值",
+      "result": "[9.99, 14.50, 7.00]"
+    }
+  ]
+}

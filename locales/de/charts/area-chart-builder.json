@@ -1,0 +1,57 @@
+{
+  "title": "Flächendiagramm-Generator",
+  "seoTitle": "Flächendiagramm-Generator — gefüllte Linie aus Werten",
+  "seoDescription": "Pro Punkt eine Beschriftung und einen Wert eingeben und ein Flächendiagramm erhalten: Farbverlauf unter der Linie, Punkt an jedem Wert, Achsenbeschriftung. Kostenlos.",
+  "seoKeywords": "Flächendiagramm Generator, Flächendiagramm online, gefülltes Liniendiagramm, kumulativer Verlauf, Flächendiagramm kostenlos",
+  "quickAnswer": "Füge pro Zeile eine Beschriftung und einen Wert hinzu: Die Punkte werden mit geraden Linien verbunden, der Raum darunter mit einem Farbverlauf gefüllt. Jeder Punkt bekommt einen Kreis und eine Beschriftung an der Achse. Eine Reihe, kein Stapeln, neu gezeichnet bei jedem Tastendruck.",
+  "intro": "Ein Flächendiagramm ist ein Liniendiagramm mit gefüllter Fläche darunter, wodurch das Volumen so sichtbar wird wie die Richtung: Eine steigende Linie ist auch eine wachsende Fläche. Tippe deine Punkte ein, und die Form steht sofort da — gerade Segmente, ein Punkt pro Wert, ein weicher Verlauf unter der Linie. Nützlich für Bestände, Personalstand, Traffic oder kumulierte Umsätze: überall dort, wo Bewegung und Größenordnung der Zahl gleich wichtig sind.",
+  "whatIs": "Dieser Generator führt eine einzelne Reihe und zeichnet sie als geschlossene Fläche: Die Linie verbindet jeden Punkt geradlinig mit dem nächsten, und der Bereich zwischen dieser Linie und der Grundlinie wird mit einem senkrechten Verlauf gefüllt. Es gibt einen Kreis und eine Achsenbeschriftung pro Punkt. Die Höhen sind relativ: Jeder Punkt sitzt bei Wert ÷ größter Wert der Flächenhöhe, der höchste Punkt reicht also bis zum oberen Rand, und die senkrechte Achse trägt keine Zahlenskala; exakte Werte stehen in der Tabelle, nicht im Bild. Alles ist eine Reihe: kein gestapelter oder 100-%-gestapelter Modus, keine Überlappung zweier Reihen, keine Glättung, keine Treppenfüllung und keine Möglichkeit, den Verlauf abzuschalten. Werte müssen positiv sein, weil die Füllung von der Grundlinie nach oben berechnet wird. Das Diagramm ist eingebettetes SVG und wird bei jedem Tastendruck neu berechnet: kein Zeichnen-Button, kein Upload, kein Konto.",
+  "howToUse": [
+    "Trage eine Beschriftung (ein Datum, einen Monat, einen Namen) und einen Wert ein und drücke Hinzufügen. Die Tabelle startet mit A, B, C und D, es ist also sofort ein Diagramm zu sehen.",
+    "Füge die übrigen Punkte in der gewünschten Reihenfolge hinzu: Die Linie folgt der Zeilenreihenfolge, nicht der numerischen Ordnung der Beschriftungen — sortiere selbst, wenn die Achse chronologisch sein soll.",
+    "Bearbeite eine Beschriftung oder einen Wert in der Liste darunter — die Fläche wird beim Tippen neu gezeichnet — und lösche eine Zeile mit ✕.",
+    "Lies die Höhe ab: Jeder Punkt liegt bei Wert ÷ größtem Wert, die Oberkante der Fläche ist also immer dein Maximum, und die Form zeigt die Unterschiede zwischen den Punkten.",
+    "Halte das Ergebnis mit einem Screenshot oder dem Druckdialog des Browsers (Strg/Cmd + P) fest; einen Bildexport gibt es nicht."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen Flächen- und Liniendiagramm?",
+      "a": "Gleiche Daten, anderer Akzent. Ein Liniendiagramm zeigt Richtung und Steigung; ein Flächendiagramm füllt den Raum unter der Linie, was zusätzlich die Größenordnung zeigt und das Diagramm wie ein Volumen wirken lässt — gut für kumulierte Zahlen. Diese Seite bietet beides aus derselben Art Tabelle: den Liniendiagramm-Generator für die reine Linie, diese Seite für die gefüllte Variante."
+    },
+    {
+      "q": "Kann ich zwei Reihen stapeln oder 100 % Zusammensetzung zeigen?",
+      "a": "Nein. Es gibt eine Wertespalte, also auch nur eine Fläche. Gestapelte und 100-%-gestapelte Diagramme brauchen mindestens zwei Reihen plus eine Summe, und diese Seite macht bewusst eine Reihe auf einmal. Um zwei Datensätze zu vergleichen, erstelle sie getrennt oder nutze den Balkendiagramm-Generator für Kategorien nebeneinander."
+    },
+    {
+      "q": "Warum wirkt die Kurve eckig?",
+      "a": "Weil die Segmente gerade Linien zwischen deinen Punkten sind. Glättung würde Werte erfinden, die du nie eingegeben hast, und das ist bei Daten irreführend — das gerade Segment ist die ehrliche Interpolation. Einen Schalter für Glättung gibt es in dieser Version nicht."
+    },
+    {
+      "q": "Gibt es eine Zahlenskala an der senkrechten Achse?",
+      "a": "Nein. Die senkrechte Achse ist eine reine Linie ohne Teilstriche: Jeder Punkt liegt bei seinem Wert geteilt durch das Maximum, du kannst also relative Höhe und Veränderung ablesen, aber keinen exakten Wert. Die Zahlen stehen in der Tabelle über dem Diagramm."
+    },
+    {
+      "q": "Kann ich das Diagramm herunterladen oder die Farben ändern?",
+      "a": "Es gibt keinen Download-Button und keine Farbwahl: Die Fläche nutzt immer denselben Cyan-Verlauf mit passender Linie und Punkten auf weißer Karte. Für eine Kopie mach einen Screenshot oder drucke die Seite als PDF."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Q1 40, Q2 55, Q3 48, Q4 70",
+      "calculation": "Der größte Wert 70 setzt die Flächenhöhe, die Quartale liegen also bei 57 %, 79 %, 69 % und 100 %",
+      "result": "Eine Linie, die zu Q2 steigt, bei Q3 nachgibt und bei Q4 den oberen Rand erreicht, darunter der füllende Verlauf"
+    },
+    {
+      "input": "Jan 1200, Feb 1450, Mär 1380, Apr 1700, Mai 1900",
+      "calculation": "1900 ist das Maximum, die 1450 im Februar werden also bei 76 % der Höhe gezeichnet",
+      "result": "Ein Aufwärtstrend mit einem Rückgang im März und dem steilsten Anstieg zwischen April und Mai"
+    }
+  ],
+  "keywords": [
+    "Flächendiagramm Generator",
+    "gefülltes Liniendiagramm",
+    "Flächendiagramm online",
+    "kumulativer Verlauf",
+    "Flächendiagramm kostenlos"
+  ]
+}

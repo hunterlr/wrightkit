@@ -1,0 +1,55 @@
+{
+  "title": "Convertidor de Gramos a Tazas",
+  "seoTitle": "Convertidor de Gramos a Tazas — Agua y Líquidos",
+  "seoDescription": "Convierte gramos a tazas y al revés tomando el agua como referencia: 1 taza son 236,59 g, así que 200 g son 0,845 tazas. Para harina o azúcar hay que usar su densidad.",
+  "seoKeywords": "gramos a tazas, convertir gramos a tazas, g a tazas, medidas de cocina",
+  "intro": "Gramos y tazas solo se convierten sin más datos cuando sabes qué hay en la taza, porque una taza de harina pesa mucho menos que una de miel. Esta página usa agua como referencia: 1 taza son 236,59 g. Escribe un valor en gramos y el equivalente en tazas aparece mientras escribes; con ⇄ Invertir pasas de tazas a gramos.",
+  "whatIs": "La conversión es un factor fijo, 1 g = 0,00422675 tazas, correcto para el agua a temperatura ambiente y para cualquier líquido de densidad parecida: caldo, leche y zumo quedan dentro de un pequeño margen. No sirve para ingredientes secos: una taza estadounidense de harina de trigo ronda los 125 g, la de azúcar granulada unos 200 g, la de mantequilla 227 g y la de arroz crudo unos 185 g. Para esos casos pesa el ingrediente o divide los gramos por el peso de su taza. Los valores por debajo de 1 taza se muestran con tres cifras significativas, así que 200 g aparecen como 0,845 tazas.",
+  "howToUse": [
+    "Escribe los gramos en el campo de entrada. Empieza en 1.",
+    "El valor en tazas se actualiza con cada tecla, usando la densidad del agua.",
+    "Pulsa ⇄ Invertir para convertir tazas en gramos.",
+    "Copiar lleva el resultado y su unidad al portapapeles.",
+    "Restablecer vuelve a gramos → tazas con el valor 1."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos gramos tiene una taza de agua?",
+      "a": "236,59 g. Pulsa ⇄ Invertir y escribe 1 para verlo. Una taza estadounidense son 236,588 mL y 1 mL de agua pesa 1 g, así que el número coincide."
+    },
+    {
+      "q": "¿Por qué 200 g de harina no son 0,845 tazas?",
+      "a": "Porque la harina no es agua. Una taza de harina de trigo pesa unos 125 g, así que 200 g son más o menos 1,6 tazas, casi el doble de la cifra del agua. La página indica qué densidad usa para que el resultado sea predecible y no un error silencioso."
+    },
+    {
+      "q": "¿Cuánto pesa una taza de cada ingrediente?",
+      "a": "Harina de trigo unos 125 g, azúcar granulada unos 200 g, azúcar moreno unos 220 g, mantequilla 227 g, arroz blanco crudo unos 185 g, copos de avena unos 90 g. Divide los gramos por la cifra correspondiente."
+    },
+    {
+      "q": "¿Es una taza estadounidense o métrica?",
+      "a": "Estadounidense, 236,588 mL. La taza métrica de Australia, Nueva Zelanda y Canadá son 250 mL, unos 250 g de agua: un 5,7 % más."
+    },
+    {
+      "q": "¿Puedo convertir onzas o cucharadas aquí?",
+      "a": "No en esta página. El convertidor de unidades general tiene una categoría de volumen con mililitros, cucharaditas, cucharadas, onzas líquidas, tazas y pintas en la misma herramienta."
+    }
+  ],
+  "keywords": [
+    "gramos a tazas",
+    "convertir gramos a tazas",
+    "tazas a gramos",
+    "conversión de medidas de repostería"
+  ],
+  "examples": [
+    {
+      "input": "200 g de agua",
+      "calculation": "200 × 0,00422675",
+      "result": "0.845 cups"
+    },
+    {
+      "input": "500 g de agua",
+      "calculation": "500 × 0,00422675",
+      "result": "2.11 cups"
+    }
+  ]
+}

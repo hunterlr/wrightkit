@@ -1,0 +1,49 @@
+{
+  "title": "Paleta de Colores de la Imagen",
+  "seoTitle": "Paleta de Colores de la Imagen",
+  "seoDescription": "Herramienta gratuita de paleta de colores de imágenes en línea: extraiga los colores dominantes de cualquier imagen.",
+  "seoKeywords": "paleta de colores de imagen, selector de color de imagen, extraer colores, colores dominantes, Canvas API",
+  "intro": "Extrae los colores dominantes de las imágenes con nuestra herramienta gratuita en línea de Paleta de Colores de Imágenes. Haz clic en cualquier parte de una imagen para obtener valores de color instantáneos en formatos HEX, RGB y HSL. Genera una paleta completa de colores dominantes.",
+  "whatIs": "Image Color Palette analiza imágenes para extraer colores dominantes y colores de píxeles individuales. Usando la selección por clic, obtienes valores de color precisos desde cualquier punto. Genera automáticamente una paleta de los colores más frecuentes.",
+  "howToUse": [
+    "Abre la herramienta de paleta de colores de imagen en tu navegador.",
+    "Sube tu imagen.",
+    "Haga clic en cualquier parte de la imagen para seleccionar un color.",
+    "Ver el color seleccionado en HEX, RGB y HSL.",
+    "Generar una paleta automática de colores dominantes."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo funciona la extracción de colores?",
+      "a": "Usa la API Canvas para leer datos de píxeles y convertir RGBA a HEX/RGB/HSL."
+    },
+    {
+      "q": "¿Cuántos colores hay en la paleta?",
+      "a": "Por defecto 8 colores dominantes, ajustable de 4 a 16."
+    },
+    {
+      "q": "¿Puedo copiar los valores de color?",
+      "a": "Sí, haz clic en cualquier muestra para copiar el HEX al portapapeles."
+    }
+  ],
+  "keywords": [
+    "paleta de colores de imagen",
+    "selector de color de imagen",
+    "extraer colores de una foto",
+    "colores dominantes",
+    "generador de paletas de colores",
+    "herramienta de imágenes en línea"
+  ],
+  "examples": [
+    {
+      "input": "Imagen: sunset.png (1920×1080)",
+      "calculation": "Extraer colores dominantes (k-means agrupamiento)",
+      "result": "#FF6B35, #2E4057, #F7C331, #8FB8DE, #4C5C68"
+    },
+    {
+      "input": "Imagen: logo.png (512×512)",
+      "calculation": "Extraer colores dominantes (k-means agrupamiento)",
+      "result": "#3366CC, #99CCFF, #0D47A1, #B3D4FF"
+    }
+  ]
+}

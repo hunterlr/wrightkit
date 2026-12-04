@@ -1,0 +1,76 @@
+{
+  "title": "Calculadora CAGR",
+  "seoTitle": "Calculadora CAGR – Tasa de Crecimiento Anual Compuesto",
+  "seoDescription": "Calculadora CAGR gratis para acciones, fondos mutuos e inversiones. Ingresa valor inicial, final y años para obtener la tasa de crecimiento anual compuesta.",
+  "seoKeywords": "Calculadora CAGR, tasa de crecimiento anual compuesta, rendimiento de la inversión, rendimiento anualizado, calculadora de tasa de crecimiento, rendimiento de la inversión",
+  "intro": "Cuando inviertes en acciones, fondos mutuos o cualquier activo vinculado al mercado, un número te cuenta la historia real de cómo se desempeñó tu inversión: la Tasa de Crecimiento Anual Compuesto. Nuestra Calculadora CAGR atraviesa el ruido de las subidas y bajadas anuales y te da una sola cifra de rendimiento anual suavizada que revela el verdadero desempeño de tu cartera en cualquier período de tiempo. Ya sea que quieras comparar el desempeño de dos fondos mutuos que mantuviste por diferentes duraciones, evaluar cómo le fue realmente a una acción que compraste hace cinco años, o establecer expectativas de rendimiento realistas para tus metas financieras, CAGR es la métrica que hace posibles las comparaciones justas.",
+  "whatIs": "La Tasa de Crecimiento Anual Compuesto o CAGR representa la tasa de crecimiento anual media de una inversión durante un período especificado más largo de un año, asumiendo que la inversión crece a una tasa constante cada año. Suaviza la volatilidad de los rendimientos año a año para darte una sola tasa de crecimiento comparable. La fórmula es CAGR = (Valor Final / Valor Inicial)^(1/n) - 1, donde n es el número de años. Por ejemplo, si invertiste $10,000 en un fondo mutuo y creció a $18,000 en 5 años, el CAGR es (18,000/10,000)^(1/5) - 1 = 12.47 por ciento. Esto no significa que tu inversión creció exactamente 12.47 por ciento cada año, probablemente fluctuó salvajemente con algunos años subiendo 30 por ciento y otros bajando 15 por ciento. CAGR te da la tasa constante equivalente que te llevaría de principio a fin. Esto lo hace invaluable para comparar inversiones mantenidas por diferentes períodos. Una inversión que se duplicó en 5 años tiene un CAGR de aproximadamente 14.87 por ciento, mientras que una que tardó 7 años en duplicarse tiene solo 10.41 por ciento de CAGR. Es el número más honesto para describir el desempeño histórico de una inversión.",
+  "howToUse": [
+    "Ingrese el valor inicial o la cantidad que invirtió originalmente al comienzo del período que desea analizar",
+    "Ingrese el valor final o actual de su inversión, incluidos los dividendos o distribuciones que se hayan reinvertido",
+    "Especifique el período de tiempo total en años entre su inversión inicial y el valor actual. Para períodos inferiores a un año, puede utilizar años decimales",
+    "La calculadora calculará instantáneamente la CAGR como un porcentaje, mostrándole la tasa de crecimiento anual suavizada de su inversión",
+    "Utilice el resultado para comparar diferentes inversiones, evaluar si su cartera está alcanzando sus rendimientos objetivo o evaluar el desempeño de los administradores de fondos",
+    "Pruebe diferentes escenarios ajustando el valor final para ver qué CAGR necesitaría para lograr objetivos financieros específicos dentro de su horizonte temporal"
+  ],
+  "faq": [
+    {
+      "q": "¿En qué se diferencia la CAGR del rendimiento anual promedio?",
+      "a": "El rendimiento anual promedio simplemente suma el rendimiento porcentual de cada año y lo divide por el número de años, lo que puede ser extremadamente engañoso. Si una inversión gana un 50 por ciento en el primer año y pierde un 50 por ciento en el segundo, el rendimiento promedio es del 0 por ciento, pero su inversión real se redujo un 25 por ciento porque perdió el 50 por ciento de una cantidad mayor en el segundo año. CAGR explica correctamente este efecto compuesto y le da la verdadera tasa de crecimiento. En este ejemplo, la CAGR sería negativa del 13.4 por ciento, lo que refleja con precisión que perdió dinero. Utilice siempre la CAGR en lugar del rendimiento promedio al evaluar el rendimiento de la inversión durante varios años."
+    },
+    {
+      "q": "¿Qué es una buena CAGR para fondos mutuos?",
+      "a": "Para los fondos mutuos de capital indio, una tasa compuesta anual del 12 al 15 por ciento durante 5 a 10 años se considera buena y coincide aproximadamente con los promedios históricos a largo plazo. Los fondos de gran capitalización suelen ofrecer del 10 al 13 por ciento, los fondos de mediana capitalización del 12 al 16 por ciento y los fondos de pequeña capitalización pueden ofrecer del 15 al 20 por ciento, pero con una volatilidad significativamente mayor. Los fondos mutuos de deuda generalmente devuelven una tasa compuesta anual del 6 al 9 por ciento, según el entorno de las tasas de interés. Cualquier cifra consistentemente superior al 15 por ciento CAGR durante una década en fondos de renta variable indica una gestión excepcional de los fondos, pero tenga cuidado con los fondos que muestran tasas CAGR inusualmente altas a corto plazo, ya que pueden estar asumiendo un riesgo excesivo. Compare siempre la CAGR de un fondo con su índice de referencia durante el mismo período."
+    },
+    {
+      "q": "¿Se puede usar CAGR para predecir rendimientos futuros?",
+      "a": "La CAGR describe el desempeño histórico y no debe extrapolarse ciegamente al futuro. Los mercados son cíclicos, y un fondo que obtuvo una tasa compuesta anual del 18 por ciento en los últimos 5 años puede ofrecer rendimientos muy diferentes en los próximos 5 años debido a las cambiantes condiciones del mercado, el tamaño del fondo o la deriva de la estrategia. Sin embargo, la CAGR es útil para establecer expectativas realistas. Si el mercado de valores de la India ha generado aproximadamente una tasa compuesta anual del 14 por ciento en los últimos 20 años, es razonable utilizar del 12 al 15 por ciento para la planificación financiera a largo plazo. Para una planificación conservadora, use el extremo inferior de los rangos históricos. La idea clave es que CAGR lo ayuda a comprender lo que se ha logrado históricamente, lo que informa pero no garantiza resultados futuros. "
+    },
+    {
+      "q": "¿Cómo calculo la CAGR para inversiones con múltiples flujos de efectivo?",
+      "a": "La fórmula CAGR estándar solo funciona para una única inversión inicial sin contribuciones o retiros adicionales. Si ha estado invirtiendo regularmente a través de SIP o ha realizado retiros parciales, debe usar XIRR en lugar de CAGR. XIRR o Tasa Interna Extendida de Rendimiento representa el momento y el tamaño de cada flujo de efectivo, lo que le brinda una cifra de rendimiento más precisa para inversiones irregulares. La mayoría de los programas de hojas de cálculo, incluidos Excel y Google Sheets, tienen una función XIRR incorporada. Para una inversión única de suma global mantenida durante varios años sin flujos de efectivo intermedios, la CAGR sigue siendo la medida más simple y apropiada."
+    },
+    {
+      "q": "¿Cuáles son las limitaciones del uso de CAGR?",
+      "a": "La CAGR tiene varias limitaciones importantes a tener en cuenta. En primer lugar, ignora por completo la volatilidad, por lo que dos inversiones con la misma CAGR pueden tener perfiles de riesgo muy diferentes. En segundo lugar, asume un crecimiento suave que nunca ocurre en la realidad, por lo que puede crear una falsa sensación de previsibilidad. En tercer lugar, la CAGR es sensible a las fechas de inicio y finalización que elija, por lo que alguien puede seleccionar períodos para que el rendimiento se vea mejor o peor. En cuarto lugar, no tiene en cuenta los impuestos, las tarifas ni la inflación, todo lo cual reduce su poder adquisitivo real. Finalmente, CAGR no dice nada sobre el camino que tomó su inversión, y la secuencia de rendimientos es enormemente importante para los inversionistas que agregan o retiran dinero regularmente."
+    }
+  ],
+  "disclaimer": "Esta calculadora CAGR proporciona cálculos basados en la fórmula estándar de tasa de crecimiento anual compuesta solo con fines educativos y de planificación. CAGR es una medida histórica que suaviza rendimientos pasados y no predice ni garantiza rendimientos futuros. Los rendimientos de inversión reales están sujetos a riesgos de mercado, volatilidad y varios factores externos. Esta herramienta no tiene en cuenta impuestos, tarifas, inflación o flujos de efectivo intermedios. Consulte a un asesor financiero calificado para análisis y consejos de inversión personalizados.",
+  "keywords": [
+    "calculadora cagr en línea",
+    "tasa de crecimiento anual compuesto",
+    "calculadora de tasa de crecimiento de la inversión",
+    "fórmula cagr",
+    "calcular rendimiento anualizado",
+    "cagr vs retorno absoluto",
+    "cagr para existencias",
+    "cagr para fondos mutuos",
+    "calculadora cagr de 5 años",
+    "calculadora de tasa de crecimiento empresarial",
+    "herramienta de inversión cagr",
+    "calculadora de rendimiento anual",
+    "cagr en excel",
+    "significado de cagr",
+    "calculadora de CAGR de inversión",
+    "calculadora de crecimiento de ingresos",
+    "porcentaje cagr",
+    "calculadora de rendimiento anual promedio"
+  ],
+  "examples": [
+    {
+      "input": "Cost: ₹1,00,000, Value: ₹1,50,000",
+      "calculation": "ROI=(1,50,000-1,00,000)/1,00,000×100=50.0%",
+      "result": "ROI=50.0%, Net: ₹50,000"
+    },
+    {
+      "input": "Cost: ₹50,000, Value: ₹80,000",
+      "calculation": "ROI=(80,000-50,000)/50,000×100=60.0%",
+      "result": "ROI=60.0%, Net: ₹30,000"
+    },
+    {
+      "input": "Cost: ₹2,00,000, Value: ₹3,00,000",
+      "calculation": "ROI=(3,00,000-2,00,000)/2,00,000×100=50.0%",
+      "result": "ROI=50.0%, Net: ₹1,00,000"
+    }
+  ]
+}

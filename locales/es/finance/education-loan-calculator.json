@@ -1,0 +1,63 @@
+{
+  "title": "Calculadora de Préstamos Educativos",
+  "seoTitle": "Calculadora de Préstamos Educativos",
+  "seoDescription": "Calcula el EMI de tu préstamo educativo, el interés total y el calendario de pagos al instante. Planifica tus pagos de préstamos estudiantiles para colegio",
+  "seoKeywords": "calculadora de préstamos educativos, EMI de préstamos estudiantiles, calculadora de préstamos universitarios, interés de préstamos educativos, reembolso de préstamos estudiantiles, calculadora de préstamos universitarios, planificador financiero educativo, calculadora de deuda estudiantil, plazo de préstamo educativo, amortización de préstamos estudiantiles",
+  "intro": "¿Planeas financiar tu educación o la universidad de tu hijo y te preguntas cómo serán los pagos mensuales? Nuestra Calculadora de Préstamos Educativos te brinda un desglose instantáneo y preciso de tu EMI del préstamo estudiantil — sin hojas de cálculo ni cálculos manuales. Solo ingresa tres números simples: el monto del préstamo, la tasa de interés y el plazo de pago. En segundos, verás exactamente cuánto pagarás cada mes, cuánto interés total pagarás durante la vigencia del préstamo y un cronograma de amortización completo que muestra cómo cada pago reduce tu capital. Ya sea que estés comparando ofertas de diferentes prestamistas, planificando tu presupuesto mensual después de la graduación o simplemente tengas curiosidad por ese programa de grado que has estado mirando, esta herramienta te ayuda a tomar decisiones de préstamo más inteligentes con números reales, no con suposiciones.",
+  "whatIs": "Un préstamo educativo es un producto financiero especializado diseñado para ayudar a los estudiantes a cubrir el costo de la educación superior, incluyendo matrícula, alojamiento, libros y gastos de manutención. A diferencia de los préstamos personales regulares, los préstamos educativos a menudo ofrecen plazos de pago flexibles; muchos prestamistas otorgan un período de moratoria (también llamado período de gracia) durante el cual el estudiante no necesita realizar ningún pago, que generalmente dura la duración del curso más 6 a 12 meses adicionales. Dependiendo del prestamista y del tipo de préstamo, los intereses pueden acumularse o no durante este período.\n\nLa fórmula estándar de EMI utilizada para préstamos educativos es la misma que para otros préstamos: EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), donde P = principal, r = tasa de interés mensual y n = número total de pagos mensuales. Por ejemplo, un préstamo educativo de $30,000 al 8.5% de interés anual durante 10 años (120 meses) da r = 0.007083 y resulta en una EMI de aproximadamente $374. El reembolso total sería de $44,880, lo que significa que pagaría $14,880 en intereses puros durante la década. Comprender estos números de antemano ayuda a las familias a presupuestar de manera efectiva y evitar asumir más deuda de la que pueden pagar cómodamente después de la graduación.",
+  "howToUse": [
+    "Ingrese el monto total del préstamo educativo que necesita (por ejemplo, $30,000 para una carrera de 4 años o $80,000 para estudios de posgrado)",
+    "Ingrese la tasa de interés anual ofrecida por su prestamista (por ejemplo, 8.5% — consulte la carta de oferta de préstamo para obtener la tasa exacta)",
+    "Elija el plazo de amortización en meses o años (opciones comunes: 5, 10, 15 o 20 años después del período de moratoria)",
+    "Haga clic en Calcular para ver su EMI mensual exacto, el interés total a pagar y el monto total adeudado",
+    "Revise el cronograma detallado de amortización — muestra mes a mes cuánto de cada pago se destina al capital versus los intereses",
+    "Pruebe diferentes escenarios: aumente el plazo para ver una EMI más baja (pero más interés total), o agregue un monto de prepago para ver cuántos meses se reducirán"
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula la EMI de un préstamo educativo? ¿Cuál es la fórmula exacta?",
+      "a": "Los préstamos educativos usan la fórmula de amortización estándar: EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), donde P es el monto principal, r es la tasa de interés mensual (tasa anual dividida entre 12 y luego entre 100), y n es el número total de pagos mensuales. Por ejemplo, un préstamo de $25,000 al 9% de interés anual durante 8 años (96 meses) da r = 0.0075, resultando en una EMI de aproximadamente $366. El pago total sería $35,136, lo que significa que $10,136 se destinan a intereses. Las calculadoras en línea y la función PMT de Excel usan esta misma fórmula."
+    },
+    {
+      "q": "¿Qué es un período de moratoria en los préstamos educativos?",
+      "a": "Un período de moratoria (también llamado período de gracia o período de carencia) es un lapso durante el cual el prestatario no está obligado a realizar pagos de EMI. Para préstamos educativos, esto generalmente cubre toda la duración del curso más un adicional de 6 a 12 meses después de la finalización. Durante este período, los intereses pueden o no acumularse según el tipo de préstamo — algunos préstamos subsidiados por el gobierno eximen los intereses durante la moratoria, mientras que los préstamos privados generalmente acumulan intereses que se añaden al capital. Esta característica da tiempo a los graduados para encontrar empleo antes de que comience el pago."
+    },
+    {
+      "q": "¿Puedo pagar por adelantado mi préstamo educativo? ¿Me ahorrará dinero?",
+      "a": "Sí, la mayoría de los prestamistas permiten el prepago de préstamos educativos, y puede ahorrarle una cantidad significativa de intereses. Cuando realiza un prepago, el monto se destina directamente a reducir el saldo de capital. Dado que los intereses se calculan sobre el capital restante, un saldo más bajo significa que se acumulan menos intereses cada mes. Por ejemplo, en un préstamo de $40,000 al 8.5% durante 10 años, un prepago único de $5,000 al inicio del plazo de pago podría ahorrarle aproximadamente $6,000-$8,000 en intereses totales y reducir de 1 a 2 años su plazo. Sin embargo, algunos prestamistas cobran una penalización por prepago (generalmente del 1-3%), así que siempre revise su contrato de préstamo."
+    },
+    {
+      "q": "¿Qué factores afectan más a la EMI de mi préstamo educativo?",
+      "a": "Su EMI está determinada por tres variables: el monto del préstamo (capital), la tasa de interés y el plazo de pago. El monto del préstamo tiene un efecto directamente proporcional — pida prestado un 20% más, pague aproximadamente un 20% más cada mes. La tasa de interés tiene un efecto compuesto: una diferencia aparentemente pequeña del 0.5% en un préstamo educativo a 10 años puede sumar miles en intereses adicionales. El plazo tiene una relación inversa: un plazo más largo significa EMIs mensuales más bajas pero significativamente más interés total. Por ejemplo, un préstamo de $30,000 al 9% cuesta aproximadamente $380/mes durante 10 años (interés total $15,600) vs. $283/mes durante 15 años (interés total $20,940)."
+    },
+    {
+      "q": "¿El interés del préstamo educativo es deducible de impuestos?",
+      "a": "En muchos países, el interés de los préstamos educativos es deducible de impuestos, lo que puede generar ahorros significativos. En los Estados Unidos, puede deducir hasta $2,500 por año en intereses de préstamos estudiantiles si su ingreso bruto ajustado modificado está por debajo del umbral. En India, según la Sección 80E, el interés total pagado en un préstamo educativo es deducible hasta por 8 años consecutivos a partir del año en que comienza a pagar. Esta deducción está disponible para préstamos tomados para usted, su cónyuge o sus hijos. Siempre consulte a un profesional de impuestos para comprender las reglas específicas en su jurisdicción y maximizar sus beneficios fiscales."
+    },
+    {
+      "q": "¿Debería elegir un plazo de pago más corto o más largo para mi préstamo educativo?",
+      "a": "Depende de sus expectativas de ingresos después de la graduación y su presupuesto mensual. Un plazo más corto significa pagos mensuales más altos, pero pagará mucho menos en intereses en general y estará libre de deudas más pronto. Un plazo más largo mantiene los pagos mensuales manejables, pero pagará significativamente más durante la vida del préstamo. Una regla general: mantenga sus pagos totales (todos los préstamos combinados) por debajo del 40-50% de sus ingresos mensuales netos. Si espera un trabajo bien remunerado después de la graduación, elija el plazo más corto que pueda manejar. Si su campo tiene salarios iniciales modestos, opte por un plazo más largo y realice pagos anticipados periódicos cuando tenga fondos extra."
+    }
+  ],
+  "disclaimer": "Esta calculadora de préstamos educativos proporciona estimaciones basadas en fórmulas de amortización estándar. Los montos reales del EMI pueden variar según los términos específicos de su prestamista, las tarifas de procesamiento, los requisitos de seguro y las convenciones de redondeo. Las cifras mostradas no constituyen asesoramiento financiero ni una oferta de préstamo. Consulte con un asesor financiero calificado y su institución crediticia para obtener cálculos precisos antes de tomar decisiones de préstamo.",
+  "keywords": [
+    "calculadora de préstamos educativos",
+    "EMI de préstamo estudiantil",
+    "calculadora de préstamos universitarios",
+    "interés de préstamo educativo",
+    "pago de préstamos estudiantiles",
+    "calculadora de préstamos universitarios",
+    "planificador financiero educativo",
+    "calculadora de deuda estudiantil",
+    "plazo del préstamo educativo",
+    "amortización de préstamos estudiantiles",
+    "pago anticipado de préstamos educativos",
+    "tasa de interés de préstamos estudiantiles",
+    "préstamo para matrícula universitaria",
+    "préstamo para estudios de posgrado",
+    "moratoria de préstamos educativos",
+    "pago mensual del préstamo estudiantil",
+    "elegibilidad para préstamo educativo",
+    "comparación de préstamos estudiantiles"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "JSON Validator",
+  "intro": "Validate JSON data for syntax errors instantly with our free online validator and linter. Paste any JSON string to get immediate feedback on whether it is valid, with precise error location reporting including line numbers, column positions, and exact character offsets. Whether you are verifying configuration files, debugging API request/response payloads, checking data exports, validating user-submitted JSON, or enforcing JSON format compliance in CI/CD pipelines, this tool provides comprehensive validation following the RFC 8259 JSON specification with helpful error messages and quick-fix suggestions.",
+  "whatIs": "JSON Validator is a comprehensive syntax checking and validation tool that verifies whether JSON data conforms to the RFC 8259 JSON specification (the official standard for JSON format). Unlike simple parse-and-display tools, our validator provides detailed diagnostic information about validation failures: exact line numbers where errors occur, column positions highlighting the problematic character, description of what went wrong (missing comma, trailing comma, unclosed string, invalid escape sequence, etc.), suggestions for how to fix common issues, and before/after comparison showing the corrected JSON. The validator supports both strict mode (strict RFC 8259 compliance with no trailing comments or comments) and lenient mode (allowing JSON5 features like comments, trailing commas, unquoted keys, and single quotes). For valid JSON, it displays a success indicator along with the parsed structure summary (number of keys, nesting depth, total size). For invalid JSON, it catches and reports all error types from the JSON specification with maximum detail to accelerate debugging.",
+  "howToUse": [
+    "Paste your JSON data into the large input text area, upload a .json file from your local machine, or drag and drop a file directly into the input zone",
+    "Select validation mode: strict (RFC 8259 exact compliance) or lenient (allowing JSON5 features like comments and trailing commas), then click the Validate button",
+    "Review the validation result panel: a green checkmark with structural summary indicates valid JSON, while a red error indicator shows specific error details for invalid JSON",
+    "If errors are found, examine the error report showing exact line number, column position, and description of each syntax error with suggested fixes",
+    "Use the suggested fix button to apply automatic corrections where possible, or copy the formatted valid JSON for use in your application"
+  ],
+  "faq": [
+    {
+      "q": "What are the most common JSON syntax errors and how does the validator help fix them?",
+      "a": "The most common JSON syntax errors include: trailing commas (the last comma before ] or } which is not allowed in strict JSON), missing commas between array elements or object properties (forgetting the comma separator), unquoted or single-quoted property names (JSON requires double quotes for all keys), unclosed string literals (missing the terminating quote, often due to special characters), invalid escape sequences (\\q, \\x without hex digits, etc.), missing or mismatched brackets and braces (structural mismatch between [/{ and ]/}), and unexpected tokens (like JavaScript undefined, NaN, or function calls which are not valid JSON). The validator pinpoints each error with exact line and column, explains what went wrong, and for many common errors offers an automatic fix that you can apply with one click."
+    },
+    {
+      "q": "What is the difference between strict and lenient validation modes?",
+      "a": "Strict mode enforces exact RFC 8259 compliance: only double-quoted strings, property names must be double-quoted, no comments allowed, no trailing commas, no trailing content after the root value, and only null is allowed (not undefined or NaN). This is the mode to use when validating JSON for APIs, databases, and production systems that require absolute standard compliance. Lenient mode (JSON5-compatible) allows: comments (both // single-line and /* */ multi-line), trailing commas in arrays and objects, unquoted keys (if valid JavaScript identifiers), single-quoted strings, multi-line strings, leading or trailing decimal points in numbers, and additional number formats (hexadecimal, positive infinity). Use lenient mode for configuration files (TypeScript tsconfig.json, ESLint, VS Code settings) and situations where humans write JSON by hand and benefit from relaxed syntax."
+    },
+    {
+      "q": "How does the validator handle JSON data containing special characters and encodings?",
+      "a": "The validator handles all UTF-8/Unicode characters and encodes them appropriately in error reporting. Common scenarios include: escaped characters inside strings (\\n, \\t, \\\\, \\\", \\/ and \\uXXXX Unicode escapes must be valid), literal Unicode characters (Chinese, Japanese, Arabic, emoji are valid in JSON strings without escaping), BOM (Byte Order Mark) characters at the start of files often break parsing (validator detects and reports BOM presence), and invalid UTF-8 byte sequences (validator catches these before JSON parsing begins). For error reporting, the tool normalizes the error position to account for multi-byte characters so column numbers are accurate even with mixed-language content. When fixing errors, the validator properly escapes any characters that need escaping in JSON strings."
+    },
+    {
+      "q": "Can I integrate this JSON validation into my CI/CD pipeline or development workflow?",
+      "a": "Yes, JSON validation should be part of every development workflow. For CI/CD pipelines, use command-line validators like ajv-cli for Python jsonschema or eslint-plugin-json for pre-commit hooks that validate JSON files before commit. For our online validator, you can use it as a quick manual check. For programmatic use, embed JSON validation in your application with fast JSON parsing libraries (JSON.parse in JavaScript, json.Unmarshal in Go, json.loads in Python) which throw clear errors on invalid input. In code editors, use JSON language support (VS Code has built-in JSON validation with JSON Schema support) which provides real-time error highlighting and IntelliSense. For API development, enforce JSON validation at the gateway level: API frameworks like Express.js, FastAPI, and Spring Boot can validate incoming JSON against schemas before reaching your business logic."
+    },
+    {
+      "q": "What should I do if validation passes but my JSON does not work in my application?",
+      "a": "If validation passes but your application still fails to use the JSON correctly, the issue is likely beyond syntax: type mismatches (the JSON is valid but your code expects a number where a string is provided), schema violations (the JSON is syntactically valid but does not match the expected structure, like missing required fields or wrong nesting), encoding issues (the file may parse correctly but the application receives it with wrong encoding specification), size limitations (very large JSON may exceed HTTP body size limits or database field sizes), semantic errors (valid JSON but invalid data like an email field containing not-an-email), and version mismatches (the JSON structure changed but your code expects the old schema). To debug these issues: validate against a JSON Schema (not just syntax), check that the Content-Type header is application/json when sending over HTTP, verify that field types match what your code expects, and test with the exact JSON your application receives (not a reformatted version)."
+    }
+  ],
+  "keywords": [
+    "json validator",
+    "json lint",
+    "validate json",
+    "json syntax check",
+    "json error check",
+    "json format validator",
+    "json parser",
+    "json checker"
+  ],
+  "seoTitle": "JSON Validator",
+  "seoDescription": "Validate, format, and beautify JSON data online. Detect errors instantly with precise line and column numbers. Free JSON linter, no signup needed.",
+  "seoKeywords": "json validator, json formatter, json linter, validate json online, json beautifier, json parser",
+  "examples": [
+    {
+      "input": "JSON: {\"name\":\"John\",\"age\":30}",
+      "calculation": "Parse with JSON.parse → Catch syntax errors → Report line:column",
+      "result": "✓ Valid JSON (2 keys, 1 level)"
+    },
+    {
+      "input": "JSON: {name: \"John\"} (unquoted key)",
+      "calculation": "Detect missing quotes → Identify position → Error message",
+      "result": "✗ Invalid: Property names must be quoted (line 1, col 2)"
+    }
+  ]
+}

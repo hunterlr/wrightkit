@@ -1,0 +1,50 @@
+{
+  "title": "Bildkonverter",
+  "seoTitle": "Bildkonverter",
+  "seoDescription": "Kostenloser Online-Bildkonverter - Konvertieren Sie sofort zwischen den Formaten JPEG, PNG, WebP und BMP. Konvertier.",
+  "seoKeywords": "Bildkonverter, Bilder konvertieren, Formatkonvertierung, JPEG in PNG, PNG in WebP, Canvas API",
+  "intro": "Konvertieren Sie Bilder zwischen den Formaten JPEG, PNG, WebP und BMP mit unserem kostenlosen Online-Bildkonverter. Stapelkonvertierung mehrerer Dateien und sofortiger Download. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser.",
+  "whatIs": "Image Converter wandelt Bilder mithilfe der Canvas-API zwischen JPEG (verlustbehaftet, Fotos), PNG (verlustfrei, Transparenz), WebP (moderne Komprimierung) und BMP (unkomprimiert) um.",
+  "howToUse": [
+    "Öffnen Sie den Bildkonverter in Ihrem Browser.",
+    "Laden Sie ein oder mehrere Bilder hoch.",
+    "Wählen Sie das Ziel-Ausgabeformat (JPEG, PNG, WebP, BMP).",
+    "Qualität für JPEG/WebP anpassen.",
+    "Konvertierte Bilder herunterladen."
+  ],
+  "faq": [
+    {
+      "q": "Welches Format soll ich wählen?",
+      "a": "JPEG für Fotos, PNG für Transparenz/Grafiken, WebP für Webkomprimierung."
+    },
+    {
+      "q": "Wird die Qualität reduziert?",
+      "a": "PNG/BMP behalten die Qualität. JPEG/WebP können sie je nach Einstellung reduzieren."
+    },
+    {
+      "q": "Batch-Konvertierung?",
+      "a": "Ja, mehrere Bilder auf einmal hochladen."
+    }
+  ],
+  "keywords": [
+    "Bildkonverter",
+    "Bilder konvertieren",
+    "Formatkonvertierung",
+    "JPEG zu PNG",
+    "PNG zu WebP",
+    "Bildformat-Tool",
+    "Online-Bildtool"
+  ],
+  "examples": [
+    {
+      "input": "Bild: logo.svg (Vektor)",
+      "calculation": "Konvertieren SVG → PNG (1024px)",
+      "result": "logo.png (PNG, transparenter Hintergrund)"
+    },
+    {
+      "input": "Bild: photo.heic (vom iPhone)",
+      "calculation": "Konvertieren HEIC → JPEG",
+      "result": "photo.jpg (JPEG, 85% qualität)"
+    }
+  ]
+}

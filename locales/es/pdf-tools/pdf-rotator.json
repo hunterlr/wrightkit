@@ -1,0 +1,59 @@
+{
+  "title": "Rotador de PDF",
+  "seoTitle": "Rotador de PDF",
+  "seoDescription": "Herramienta rotadora de PDF en línea gratuita. Gire las páginas PDF 90°, 180° o 270°. Arregle páginas invertidas o laterales al instante.",
+  "seoKeywords": "Rotador de PDF, rotar PDF, rotación de PDF, rotar páginas PDF, corregir orientación de PDF, rotar PDF en línea",
+  "intro": "Gire páginas PDF al instante con nuestro rotador de PDF en línea gratuito. Corrija páginas orientadas incorrectamente, gire documentos completos o páginas específicas en 90°, 180° o 270°, todo procesado localmente en su navegador.",
+  "whatIs": "PDF Rotator es una herramienta en línea que le permite rotar páginas dentro de documentos PDF. Puede rotar todas las páginas a la vez o seleccionar páginas específicas para rotar. Los ángulos de rotación admitidos son 90° en el sentido de las agujas del reloj, 180° (al revés) y 270° en el sentido de las agujas del reloj (90 ° en sentido contrario a las agujas del reloj). Esta herramienta es especialmente útil para corregir documentos escaneados con orientación incorrecta, ajustar páginas de materiales de origen de orientación mixta o preparar documentos para imprimir. Todas las operaciones de rotación se realizan en el lado del cliente sin cargar archivos en ningún servidor.",
+  "howToUse": [
+    "Abra el rotador de PDF en su navegador.",
+    "Cargue el archivo PDF que desea rotar arrastrando y soltando o haciendo clic para navegar.",
+    "Seleccione qué páginas rotar: todas las páginas, solo la página actual o números de página específicos.",
+    "Elija el ángulo de rotación: 90 ° CW, 180° o 270° CW.",
+    "Utilice la vista previa para verificar el resultado de la rotación.",
+    "Haga clic en' Aplicar rotación ' y descargue su PDF corregido."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo rotar páginas específicas solamente?",
+      "a": "Sí, puede rotar todas las páginas, seleccionar páginas individuales o especificar rangos de páginas para la rotación. Esto es útil cuando solo algunas páginas del documento están mal orientadas."
+    },
+    {
+      "q": "¿La rotación de un PDF reducirá su calidad?",
+      "a": "No, la rotación es una operación sin pérdida. La calidad del contenido sigue siendo exactamente la misma: solo cambia la orientación de la página."
+    },
+    {
+      "q": "¿Puedo rotar un PDF protegido con contraseña?",
+      "a": "Los archivos PDF protegidos con contraseña deben desbloquearse antes de la rotación. Utilice primero una herramienta de desbloqueo si su archivo requiere una contraseña para abrirse."
+    },
+    {
+      "q": "¿Qué ángulos de rotación se admiten?",
+      "a": "La herramienta admite tres ángulos de rotación: 90° en sentido horario, 180° (voltear) y 270° en sentido horario (equivalente a 90° en sentido antihorario)."
+    },
+    {
+      "q": "¿Es la herramienta de uso gratuito?",
+      "a": "Sí, PDF Rotator es completamente gratuito y sin límites de uso. Todo el procesamiento se realiza localmente en su navegador."
+    }
+  ],
+  "keywords": [
+    "rotar PDF",
+    "Herramienta de rotación de PDF",
+    "rotar páginas PDF",
+    "corregir la orientación de PDF",
+    "Rotación de PDF en línea",
+    "pasar páginas PDF",
+    "Rotación de páginas PDF"
+  ],
+  "examples": [
+    {
+      "input": "Archivo: invoice.pdf, girar 90°",
+      "calculation": "Gire todas las páginas en el sentido de las agujas del reloj 90°",
+      "result": "invoice-rotated.pdf (todas las páginas 90 ° CW)"
+    },
+    {
+      "input": "Archivo: scan.pdf, página 3 → 180°",
+      "calculation": "Gire solo la página 3 180°",
+      "result": "scan-rotated.pdf (página 3 volteada)"
+    }
+  ]
+}

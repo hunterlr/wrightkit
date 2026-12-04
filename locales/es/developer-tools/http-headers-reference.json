@@ -1,0 +1,65 @@
+{
+  "title": "Referencia de Encabezados HTTP",
+  "seoTitle": "Referencia de Encabezados HTTP",
+  "seoDescription": "La Referencia de Encabezados HTTP es una base de conocimiento completa y buscable de campos de encabezados HTTP organizados por categoría y función.",
+  "seoKeywords": "referencia de encabezados http respuesta solicitud",
+  "intro": "Consulte los campos de encabezados HTTP y sus significados con nuestra completa y gratuita Referencia de Encabezados HTTP. Navegue y busque entre encabezados de respuesta, encabezados de solicitud y categorías comunes de encabezados, incluyendo almacenamiento en caché, seguridad, negociación de contenido y encabezados CORS. Cada entrada de encabezado incluye una descripción detallada, especificación de sintaxis, ejemplos prácticos, valores permitidos y referencias RFC relevantes. Esta guía de referencia es esencial para desarrolladores backend que configuran respuestas de servidor, desarrolladores frontend que depuran problemas de CORS, ingenieros DevOps que configuran proxies inversos y profesionales de seguridad que refuerzan configuraciones HTTP. Busque por nombre de encabezado o filtre por categoría para encontrar exactamente lo que necesita.",
+  "whatIs": "La Referencia de Encabezados HTTP es una base de conocimiento completa y buscable de campos de encabezados HTTP organizados por categoría y función. Cubre todos los encabezados HTTP estándar, incluyendo: Encabezados generales (Cache-Control, Connection, Date, Trailer, Transfer-Encoding, Upgrade, Via, Warning), Encabezados de solicitud (Accept, Accept-Charset, Accept-Encoding, Accept-Language, Authorization, Cookie, Expect, From, Host, If-Match, If-Modified-Since, If-None-Match, If-Range, If-Unmodified-Since, Max-Forwards, Proxy-Authorization, Range, Referer, TE, User-Agent), Encabezados de respuesta (Accept-Ranges, Age, ETag, Location, Proxy-Authenticate, Retry-After, Server, Vary, WWW-Authenticate), Encabezados de entidad (Allow, Content-Encoding, Content-Language, Content-Length, Content-Location, Content-MD5, Content-Range, Content-Type, Expires, Last-Modified) y Encabezados de seguridad (Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, X-XSS-Protection, Referrer-Policy, Permissions-Policy). Cada entrada proporciona descripción, sintaxis, directivas, ejemplos y compatibilidad con navegadores.",
+  "howToUse": [
+    "Abra la Referencia de Encabezados HTTP en su navegador — no se necesita instalación ni registro.",
+    "Explore los encabezados por categoría usando las pestañas de navegación: Seguridad, Caché, Contenido, CORS y Todos.",
+    "Use la barra de búsqueda para encontrar rápidamente un encabezado específico por nombre.",
+    "Haga clic en cualquier encabezado para expandir su página de referencia completa con descripción detallada y sintaxis.",
+    "Revise los ejemplos prácticos que muestran el uso correcto de los encabezados y las configuraciones comunes.",
+    "Copie las configuraciones de ejemplo directamente para usarlas en la configuración de su servidor."
+  ],
+  "faq": [
+    {
+      "q": "¿La Referencia de Encabezados HTTP es gratuita?",
+      "a": "Sí, esta herramienta de referencia es completamente gratuita con acceso total a todas las entradas de encabezados, sin necesidad de registro y sin funciones premium. Todo el contenido está disponible de inmediato, y puede navegar, buscar y copiar información sin restricciones ni costos."
+    },
+    {
+      "q": "¿Con qué frecuencia se actualiza la referencia?",
+      "a": "La referencia se actualiza regularmente para incluir nuevos encabezados HTTP, especificaciones RFC actualizadas e información actual de compatibilidad con navegadores. Monitoreamos las publicaciones de RFC de la IETF, las especificaciones de WHATWG y las recomendaciones del W3C para garantizar que la información se mantenga actualizada con los estándares web en evolución."
+    },
+    {
+      "q": "¿Cuáles son los encabezados de seguridad más importantes?",
+      "a": "Los encabezados de seguridad más críticos incluyen: Content-Security-Policy (CSP) para prevenir ataques XSS y de inyección, Strict-Transport-Security (HSTS) para exigir HTTPS, X-Content-Type-Options para evitar la detección de tipos MIME, X-Frame-Options (o frame-ancestors de CSP) para la prevención de clickjacking, Referrer-Policy para controlar la fuga de información de referente, y Permissions-Policy para restringir el acceso a funciones del navegador."
+    },
+    {
+      "q": "¿Puedo buscar un encabezado específico?",
+      "a": "Sí, use la barra de búsqueda en la parte superior de la página de referencia para encontrar rápidamente cualquier encabezado por nombre. La búsqueda no distingue entre mayúsculas y minúsculas y coincide con nombres parciales de encabezados, lo que facilita encontrar lo que busca incluso si solo recuerda parte del nombre."
+    },
+    {
+      "q": "¿La referencia cubre encabezados personalizados o no estándar?",
+      "a": "La referencia se centra principalmente en los encabezados HTTP estándar definidos por las especificaciones RFC y los estándares W3C/WHATWG. Se incluyen encabezados no estándar comunes (como los encabezados heredados con prefijo X-) donde son ampliamente utilizados. Para encabezados verdaderamente personalizados utilizados por APIs específicas, consulte la documentación de la API."
+    },
+    {
+      "q": "¿Los ejemplos de encabezados están listos para producción?",
+      "a": "Los ejemplos son puntos de partida educativos que demuestran la sintaxis correcta de los encabezados y configuraciones comunes. Para uso en producción, especialmente encabezados de seguridad, revise y personalice siempre los valores según los requisitos específicos de su aplicación. Las políticas CSP especialmente necesitan pruebas cuidadosas para evitar romper la funcionalidad legítima."
+    }
+  ],
+  "keywords": [
+    "http",
+    "encabezados",
+    "referencia",
+    "respuesta",
+    "solicitud",
+    "referencia de encabezados HTTP",
+    "gratuito en línea",
+    "herramienta de navegador",
+    "sin registro"
+  ],
+  "examples": [
+    {
+      "input": "Encabezado: Content-Type: application/json",
+      "calculation": "Identificar categoría de encabezado (Respuesta) → Explicar propósito → Mostrar sintaxis",
+      "result": "Indica al cliente el tipo de medio del cuerpo de la respuesta (JSON)"
+    },
+    {
+      "input": "Encabezado: Cache-Control: max-age=3600, public",
+      "calculation": "Analizar valores de directivas → Calcular TTL → Comportamiento de caché",
+      "result": "Respuesta almacenada en caché durante 3600s (1 hora), compartida entre usuarios"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Calculadora de Criptomonedas",
+  "seoTitle": "Calculadora de Criptomonedas",
+  "seoDescription": "Valora una tenencia de criptomonedas: multiplica la cantidad por el precio unitario y descuenta una comisión fija del 1,5 % para ver el valor neto.",
+  "seoKeywords": [
+    "cryptocurrency calculator",
+    "cryptocurrency calculator online",
+    "cryptocurrency calculator free",
+    "cryptocurrency calculator calculator",
+    "cryptocurrency calculator tool",
+    "free cryptocurrency calculator",
+    "online cryptocurrency calculator"
+  ],
+  "intro": "Invertir en criptomonedas puede resultar abrumador cuando intenta calcular sus ganancias o pérdidas reales después de todas las tarifas comerciales, las fluctuaciones de precios y la volatilidad del mercado. Una calculadora de criptomonedas lo ayuda a determinar el rendimiento real de sus inversiones en criptomonedas al tener en cuenta el precio de compra, el precio de venta, la cantidad y las tarifas de transacción asociadas. Ya sea que haya comprado Bitcoin a $30,000 y desee conocer su ganancia a $45,000, o si está tratando de calcular el precio de equilibrio de sus tenencias de Ethereum después de pagar las tarifas de cambio, esta herramienta le brinda números claros y precisos. Es útil para los comerciantes diarios que necesitan cálculos rápidos de ganancias, los tenedores a largo plazo que rastrean el desempeño de su cartera y cualquier persona que prepare sus declaraciones de impuestos anuales que necesite informar ganancias de capital de las transacciones criptográficas. La calculadora admite múltiples criptomonedas y puede manejar escenarios simples de compra-venta y cálculos más complejos que involucran múltiples compras a diferentes precios.",
+  "whatIs": "Una calculadora de criptomonedas es una herramienta digital diseñada para calcular las ganancias, pérdidas, porcentaje de rendimiento y precio de equilibrio de las inversiones en criptomonedas. En esencia, el cálculo es sencillo: la ganancia es igual al precio de venta menos el precio de compra, multiplicado por la cantidad retenida, menos las tarifas de transacción. Sin embargo, la herramienta se vuelve más poderosa cuando se trata de escenarios del mundo real, como compras múltiples a precios diferentes, donde calcula la base del costo promedio ponderado. Por ejemplo, si compró 0.5 Bitcoin a $30,000 y otros 0.3 Bitcoin a $40,000, su base de costo promedio es (0.5 veces 30,000 más 0.3 veces 40,000) dividido por 0.8, lo que equivale a $33,750 por Bitcoin. Si Bitcoin ahora se cotiza a $45,000, su ganancia por Bitcoin es de $11,250 y su ganancia total en 0.8 Bitcoin es de $9,000. La calculadora también determina el porcentaje de rendimiento dividiendo la ganancia neta por la base del costo total y multiplicando por 100. A efectos fiscales, le ayuda a calcular las ganancias de capital restando la base del costo de los ingresos, lo cual es esencial para una declaración fiscal precisa en jurisdicciones donde las ganancias en criptomonedas están sujetas a impuestos.",
+  "howToUse": [
+    "Ingrese la criptomoneda para la que está calculando, como Bitcoin, Ethereum o cualquier otra moneda o token",
+    "Ingrese el precio de compra por unidad y la cantidad que compró, incluidas las tarifas de transacción de entrada cobradas por el intercambio",
+    "Ingrese el precio de mercado actual o el precio al que planea vender sus tenencias de criptomonedas",
+    "Incluya cualquier tarifa de salida o tarifa de retiro que se deducirá cuando venda o transfiera su cripto",
+    "Haga clic en calcular para ver su ganancia o pérdida neta, el porcentaje de rendimiento y el precio de equilibrio de su inversión. ",
+    "Para compras múltiples, agregue cada transacción por separado para obtener un cálculo preciso de la base del costo promedio ponderado"
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calculan los beneficios de las criptomonedas a efectos fiscales?",
+      "a": "En la mayoría de las jurisdicciones, las ganancias de criptomonedas se tratan como ganancias de capital y se calculan como el precio de venta menos el precio de compra menos las tarifas de transacción permitidas. La tasa impositiva depende de cuánto tiempo mantuvo el activo, y las ganancias a corto plazo generalmente se gravan a una tasa más alta que las ganancias a largo plazo.  Algunos países le permiten elegir entre FIFO (primero en entrar, primero en salir) o métodos de identificación específicos para calcular la base de costos cuando tiene varias compras a precios diferentes. Siempre verifique sus regulaciones fiscales locales, ya que las reglas de criptoimpuestos varían significativamente entre países."
+    },
+    {
+      "q": "¿Puedo calcular las ganancias de varias criptomonedas a la vez?",
+      "a": "Esta calculadora maneja una criptomoneda a la vez para mayor precisión. Si tiene una cartera diversificada con Bitcoin, Ethereum y varias monedas alternativas, ejecutaría el cálculo de cada una por separado. Algunas aplicaciones de seguimiento de carteras ofrecen vistas de múltiples activos, pero para cálculos precisos de pérdidas y ganancias, el análisis de monedas individuales es más confiable."
+    },
+    {
+      "q": "¿Qué tarifas debo incluir en mi cálculo?",
+      "a": "Debe incluir todas las tarifas directamente relacionadas con la adquisición y disposición de la criptomoneda. Esto generalmente incluye tarifas de negociación de intercambio( tarifas de creador y receptor), tarifas de transacción de red o blockchain y cualquier tarifa de retiro. Algunas jurisdicciones también le permiten incluir tarifas de transferencia entre billeteras. Incluir todas las tarifas relevantes le brinda una cifra de ganancias netas más precisa y garantiza que no exagere sus ganancias a efectos fiscales."
+    },
+    {
+      "q": "¿Cómo calculo mi precio de equilibrio?",
+      "a": "El precio de equilibrio es el precio al que sus ingresos totales equivalen a sus costos totales, lo que resulta en cero ganancias. Se calcula como la base del costo total (incluidas todas las tarifas) dividido por la cantidad de criptomonedas que posee. Si compró 1 Bitcoin a $35,000 y pagó fees 500 en tarifas, su precio de equilibrio es de $35,500. La calculadora hace esto automáticamente, pero comprender el concepto lo ayuda a establecer objetivos de venta realistas."
+    },
+    {
+      "q": "¿Esta calculadora tiene en cuenta las recompensas de staking o los lanzamientos aéreos?",
+      "a": "Esta calculadora básica se enfoca en las ganancias y pérdidas de compra-venta. Las recompensas de staking y los airdrops generalmente se tratan como ingresos en el momento de la recepción en función del valor justo de mercado en ese momento, y luego cualquier cambio de precio posterior es una ganancia o pérdida de capital por separado. Para obtener informes integrales de criptoimpuestos que incluyan participación, préstamos e ingresos DeFi, es posible que necesite un software especializado en criptoimpuestos."
+    }
+  ],
+  "keywords": [
+    "calculadora de criptomonedas",
+    "calculadora de criptomonedas en línea",
+    "calculadora de criptomonedas gratis",
+    "calculadora de criptomonedas calculadora",
+    "herramienta de calculadora de criptomonedas",
+    "calculadora de criptomonedas gratuita",
+    "calculadora de criptomonedas en línea",
+    "calculadora criptográfica en línea",
+    "calculadora de valor de bitcoin ethereum",
+    "herramienta de conversión de criptomonedas",
+    "calculadora de precios de moneda digital",
+    "convertidor de valor de moneda gratis",
+    "herramienta web gratuita",
+    "herramienta de utilidad en línea",
+    "sin herramienta de registro"
+  ],
+  "disclaimer": "Esta calculadora proporciona estimaciones solo con fines informativos y no constituye asesoramiento financiero o fiscal. Las inversiones en criptomonedas conllevan un alto riesgo y los precios pueden ser extremadamente volátiles. El tratamiento fiscal de las criptomonedas varía según la jurisdicción. Siempre consulte con un profesional de impuestos calificado para obtener asesoramiento sobre cómo informar ganancias y pérdidas criptográficas."
+}

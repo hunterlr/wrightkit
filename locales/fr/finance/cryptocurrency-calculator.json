@@ -1,0 +1,64 @@
+{
+  "title": "Calculateur de Crypto-Monnaie",
+  "seoTitle": "Calculateur de Crypto-Monnaie",
+  "seoDescription": "Estimez un portefeuille crypto : quantité × prix unitaire, puis déduction de 1,5 % de frais fixes pour obtenir la valeur nette.",
+  "seoKeywords": [
+    "cryptocurrency calculator",
+    "cryptocurrency calculator online",
+    "cryptocurrency calculator free",
+    "cryptocurrency calculator",
+    "cryptocurrency calculator tool",
+    "free cryptocurrency calculator",
+    "online cryptocurrency calculator"
+  ],
+  "intro": "L'investissement en crypto-monnaie peut sembler écrasant lorsque vous essayez de déterminer vos profits ou pertes réels après tous les frais de négociation, les fluctuations des prix et la volatilité du marché. Un calculateur de crypto-monnaie vous aide à déterminer le rendement réel de vos investissements en crypto en tenant compte du prix d'achat, du prix de vente, de la quantité et des frais de transaction associés. Que vous ayez acheté du Bitcoin à 30 000 $ et que vous souhaitiez connaître votre profit à 45 000 $, ou que vous essayiez de calculer le seuil de rentabilité de vos avoirs Ethereum après avoir payé des frais de change, cet outil vous donne des chiffres clairs et précis. Il est utile pour les day traders qui ont besoin de calculs de bénéfices rapides, les détenteurs à long terme qui suivent la performance de leur portefeuille et tous ceux qui préparent leurs déclarations de revenus annuelles et qui doivent déclarer les gains en capital provenant des transactions cryptographiques. La calculatrice prend en charge plusieurs crypto-monnaies et peut gérer à la fois des scénarios d'achat-vente simples et des calculs plus complexes impliquant plusieurs achats à différents prix.",
+  "whatIs": "Un calculateur de crypto-monnaie est un outil numérique conçu pour calculer le profit, la perte, le pourcentage de rendement et le seuil de rentabilité des investissements en crypto-monnaie. À la base, le calcul est simple: le profit est égal au prix de vente moins le prix d'achat, multiplié par la quantité détenue, moins les frais de transaction éventuels. Cependant, l'outil devient plus puissant lorsqu'il s'agit de scénarios réels tels que des achats multiples à des prix différents, où il calcule la base de coût moyen pondéré. Par exemple, si vous avez acheté 0,5 Bitcoin à 30 000 $ et un autre 0,3 Bitcoin à 40 000 $, votre coût de base moyen est (0,5 fois 30 000 plus 0,3 fois 40 000) divisé par 0,8, ce qui équivaut à 33 750 $ par Bitcoin. Si Bitcoin se négocie maintenant à 45 000 $, votre profit par Bitcoin est de 11 250 $ et votre profit total sur 0,8 Bitcoin est de 9 000 $. Le calculateur détermine également le pourcentage de rendement en divisant le bénéfice net par la base du coût total et en multipliant par 100. À des fins fiscales, il vous aide à calculer les gains en capital en soustrayant la base des coûts du produit, ce qui est essentiel pour une déclaration fiscale précise dans les juridictions où les gains en crypto-monnaie sont imposables.",
+  "howToUse": [
+    "Entrez la crypto-monnaie pour laquelle vous calculez, telle que Bitcoin, Ethereum ou toute autre pièce ou jeton",
+    "Entrez le prix d'achat unitaire et la quantité que vous avez achetée, y compris les frais de transaction d'entrée facturés par la bourse",
+    "Entrez le prix actuel du marché ou le prix auquel vous envisagez de vendre vos avoirs en crypto-monnaie",
+    "Incluez tous les frais de sortie ou de retrait qui seront déduits lorsque vous vendez ou transférez votre crypto",
+    "Cliquez sur Calculer pour voir votre profit ou perte net, votre pourcentage de rendement et le seuil de rentabilité de votre investissement",
+    "Pour les achats multiples, ajoutez chaque transaction séparément pour obtenir un calcul précis du coût moyen pondéré"
+  ],
+  "faq": [
+    {
+      "q": "Comment les bénéfices des crypto-monnaies sont-ils calculés à des fins fiscales?",
+      "a": "Dans la plupart des juridictions, les bénéfices des crypto-monnaies sont traités comme des gains en capital et sont calculés comme le prix de vente moins le prix d'achat moins les frais de transaction admissibles. Le taux d'imposition dépend de la durée pendant laquelle vous détenez l'actif, les gains à court terme étant généralement imposés à un taux plus élevé que les gains à long terme. Certains pays vous permettent de choisir entre FIFO (premier entré, premier sorti) ou des méthodes d'identification spécifiques pour calculer la base de coûts lorsque vous avez plusieurs achats à des prix différents. Vérifiez toujours vos réglementations fiscales locales car les règles fiscales en matière de cryptographie varient considérablement d'un pays à l'autre."
+    },
+    {
+      "q": "Puis-je calculer les bénéfices de plusieurs crypto-monnaies à la fois?",
+      "a": "Cette calculatrice gère une crypto-monnaie à la fois pour plus de précision. Si vous avez un portefeuille diversifié avec Bitcoin, Ethereum et plusieurs altcoins, vous exécuterez le calcul pour chacun séparément. Certaines applications de suivi de portefeuille offrent des vues multi-actifs, mais pour des calculs précis des profits et pertes, l'analyse individuelle des pièces est plus fiable."
+    },
+    {
+      "q": "Quels frais dois-je inclure dans mon calcul?",
+      "a": "Vous devez inclure tous les frais directement liés à l'acquisition et à la cession de la crypto-monnaie. Cela comprend généralement les frais de négociation d'échange (frais de fabricant et de preneur), les frais de transaction de réseau ou de blockchain et tous les frais de retrait. Certaines juridictions vous permettent également d'inclure des frais de transfert entre les portefeuilles. L'inclusion de tous les frais pertinents vous donne un chiffre de bénéfice net plus précis et vous permet de ne pas surestimer vos gains à des fins fiscales."
+    },
+    {
+      "q": "Comment puis-je calculer mon seuil de rentabilité?",
+      "a": "Le seuil de rentabilité est le prix auquel votre produit total est égal à vos coûts totaux, ce qui entraîne un profit nul. Il est calculé comme la base du coût total (y compris tous les frais) divisée par la quantité de crypto-monnaie que vous détenez. Si vous avez acheté 1 Bitcoin à 35 000 $ et payé 500 $ de frais, votre seuil de rentabilité est de 35 500 $. La calculatrice le fait automatiquement, mais comprendre le concept vous aide à définir des objectifs de vente réalistes."
+    },
+    {
+      "q": "Ce calculateur tient-il compte des récompenses de jalonnement ou des parachutages?",
+      "a": "Cette calculatrice de base se concentre sur les profits et pertes d'achat-vente. Les récompenses de jalonnement et les parachutages sont généralement traités comme un revenu au moment de leur réception en fonction de la juste valeur marchande à ce moment-là, puis tout changement de prix ultérieur constitue un gain ou une perte en capital distinct. Pour des rapports fiscaux cryptographiques complets qui incluent le jalonnement, les prêts et les revenus DeFi, vous aurez peut-être besoin d'un logiciel spécialisé de fiscalité cryptographique."
+    }
+  ],
+  "keywords": [
+    "calculateur de crypto-monnaie",
+    "calculateur de crypto-monnaie en ligne",
+    "calculateur de crypto-monnaie gratuit",
+    "calculatrice de crypto-monnaie calculatrice",
+    "outil de calcul de crypto-monnaie",
+    "calculateur de crypto-monnaie gratuit",
+    "calculateur de crypto-monnaie en ligne",
+    "calculateur de crypto en ligne",
+    "calculateur de valeur bitcoin ethereum",
+    "outil de conversion de crypto-monnaie",
+    "calculateur de prix de devise numérique",
+    "convertisseur de valeur de pièce gratuit",
+    "outil web gratuit",
+    "outil utilitaire en ligne",
+    "aucun outil d'inscription"
+  ],
+  "disclaimer": "Ce calculateur fournit des estimations à titre informatif uniquement et ne constitue pas un conseil financier ou fiscal. Les investissements en crypto-monnaie comportent un risque élevé et les prix peuvent être extrêmement volatils. Le traitement fiscal de la crypto-monnaie varie selon la juridiction. Consultez toujours un fiscaliste qualifié pour obtenir des conseils sur la déclaration des gains et des pertes en cryptographie."
+}

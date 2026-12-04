@@ -1,0 +1,37 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+# AI answer engines and assistants are explicitly welcome.
+User-Agent: GPTBot
+Allow: /
+
+User-Agent: OAI-SearchBot
+Allow: /
+
+User-Agent: ChatGPT-User
+Allow: /
+
+User-Agent: PerplexityBot
+Allow: /
+
+User-Agent: ClaudeBot
+Allow: /
+
+User-Agent: Claude-Web
+Allow: /
+
+User-Agent: Google-Extended
+Allow: /
+
+User-Agent: Applebot-Extended
+Allow: /
+
+User-Agent: Bingbot
+Allow: /
+
+User-Agent: CCBot
+Allow: /
+
+# LLM guidance: https://wrightkit.com/llms.txt
+Sitemap: https://wrightkit.com/sitemap-index.xml

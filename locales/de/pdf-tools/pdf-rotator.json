@@ -1,0 +1,59 @@
+{
+  "title": "PDF-Rotator",
+  "seoTitle": "PDF-Rotator",
+  "seoDescription": "Kostenloses Online-PDF-Rotator-Tool. Drehen Sie PDF-Seiten um 90 °, 180 ° oder 270 °. Korrigieren Sie umgedrehte oder seitliche Seiten sofort.",
+  "seoKeywords": "PDF-Rotator, PDF drehen, PDF-Seiten drehen, PDF-Ausrichtung korrigieren, Online-PDF-Drehung",
+  "intro": "Drehen Sie PDF-Seiten sofort mit unserem kostenlosen Online-PDF-Rotator. Korrigieren Sie falsch ausgerichtete Seiten, drehen Sie ganze Dokumente oder bestimmte Seiten um 90 °, 180 ° oder 270 ° — alles lokal in Ihrem Browser verarbeitet.",
+  "whatIs": "Der PDF-Rotator ist ein Online-Tool, mit dem Sie Seiten in PDF-Dokumenten drehen können. Sie können alle Seiten gleichzeitig drehen oder bestimmte Seiten zum Drehen auswählen. Unterstützte Drehwinkel sind 90 ° im Uhrzeigersinn, 180 ° (umgedreht) und 270 ° im Uhrzeigersinn (90 ° gegen den Uhrzeigersinn). Dieses Werkzeug ist besonders nützlich, um gescannte Dokumente mit falscher Ausrichtung zu korrigieren, Seiten aus Quellmaterialien mit gemischter Ausrichtung anzupassen oder Dokumente für den Druck vorzubereiten. Alle Rotationsvorgänge werden clientseitig ausgeführt, ohne Dateien auf einen Server hochzuladen.",
+  "howToUse": [
+    "Öffnen Sie den PDF-Rotator in Ihrem Browser.",
+    "Laden Sie die PDF-Datei hoch, die Sie drehen möchten, indem Sie sie ziehen und ablegen oder zum Durchsuchen klicken.",
+    "Wählen Sie aus, welche Seiten gedreht werden sollen: alle Seiten, nur aktuelle Seite oder bestimmte Seitenzahlen.",
+    "Wählen Sie den Drehwinkel: 90° CW, 180° oder 270° CW.",
+    "Verwenden Sie die Vorschau, um das Rotationsergebnis zu überprüfen.",
+    "Klicken Sie auf 'Drehung anwenden' und laden Sie Ihr korrigiertes PDF herunter."
+  ],
+  "faq": [
+    {
+      "q": "Kann ich nur bestimmte Seiten drehen?",
+      "a": "Ja, Sie können alle Seiten drehen, einzelne Seiten auswählen oder Seitenbereiche für die Drehung angeben. Dies ist nützlich, wenn nur einige Seiten in Ihrem Dokument falsch ausgerichtet sind."
+    },
+    {
+      "q": "Verringert das Drehen einer PDF-Datei die Qualität?",
+      "a": "Nein, das Drehen ist ein verlustfreier Vorgang. Die Qualität des Inhalts bleibt genau gleich — nur die Seitenausrichtung ändert sich."
+    },
+    {
+      "q": "Kann ich ein passwortgeschütztes PDF drehen?",
+      "a": "Passwortgeschützte PDFs müssen vor der Rotation entsperrt werden. Bitte verwenden Sie zuerst ein Entsperr-Tool, wenn für das Öffnen Ihrer Datei ein Kennwort erforderlich ist."
+    },
+    {
+      "q": "Welche Drehwinkel werden unterstützt?",
+      "a": "Das Tool unterstützt drei Drehwinkel: 90° im Uhrzeigersinn, 180° (auf den Kopf stellen) und 270° im Uhrzeigersinn (entspricht 90° gegen den Uhrzeigersinn)."
+    },
+    {
+      "q": "Ist das Tool kostenlos zu benutzen?",
+      "a": "Ja, der PDF Rotator ist völlig kostenlos und ohne Nutzungsbeschränkungen. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser."
+    }
+  ],
+  "keywords": [
+    "PDF drehen",
+    "PDF-Rotationswerkzeug",
+    "PDF-Seiten drehen",
+    "PDF-Ausrichtung korrigieren",
+    "PDF online drehen",
+    "PDF-Seiten umblättern",
+    "PDF-Seitenrotation"
+  ],
+  "examples": [
+    {
+      "input": "Feile: invoice.pdf, um 90° drehen",
+      "calculation": "Alle Seiten im Uhrzeigersinn um 90° drehen",
+      "result": "invoice-rotated.pdf (alle Seiten 90° CW)"
+    },
+    {
+      "input": "Datei: scan.pdf, Seite 3 → 180°",
+      "calculation": "Nur Seite 3 um 180° drehen",
+      "result": "scan-rotated.pdf (Seite 3 umgedreht)"
+    }
+  ]
+}

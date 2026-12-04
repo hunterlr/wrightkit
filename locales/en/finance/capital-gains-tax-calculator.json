@@ -1,0 +1,80 @@
+{
+  "title": "Capital Gains Tax Calculator",
+  "seoTitle": "Capital Gains Tax Calculator",
+  "seoDescription": "Calculate your capital gains tax liability for stocks, mutual funds, real estate, and other assets. Supports both short-term and long-term gains",
+  "seoKeywords": "capital gains tax calculator, short term capital gains, long term capital gains, LTCG tax, STCG tax, capital gains exemption,Section 54 exemption, Section 54EC, indexation benefit, cost of acquisition, stamp duty value, equity LTCG, debt mutual fund gains, property capital gains, crypto tax",
+  "intro": "Sold stocks, mutual funds, property, or other assets and wondering how much tax you owe on the profit? Our Capital Gains Tax Calculator gives you a fast, accurate calculation of your capital gains tax liability — whether you're dealing with short-term or long-term gains. Simply enter your sale proceeds, purchase cost, holding period, and asset type. The calculator automatically determines whether your gain is short-term or long-term based on the asset class, applies the correct tax rate, and shows you your total tax payable. Whether you're an equity investor booking profits, a homeowner selling property, or a mutual fund investor redeeming units, this tool helps you plan your tax liability before you file. It also highlights available exemptions under Sections 54, 54EC, and 54F that could significantly reduce or even eliminate your tax burden.",
+  "whatIs": "Capital gains tax is the tax you pay on the profit earned from selling a capital asset — such as stocks, mutual funds, real estate, gold, or bonds. The gain is calculated as the difference between the sale price and the purchase price (adjusted for improvement costs and acquisition expenses). Capital gains are classified into two categories based on the holding period: Short-Term Capital Gains (STCG) and Long-Term Capital Gains (LTCG). The holding period threshold varies by asset type: for listed equity shares and equity mutual funds, it's 12 months (gains held longer are LTCG); for debt mutual funds and bonds, it's 24-36 months depending on the specific asset; for real estate and unlisted shares, it's 24 months (extended from 36 months in recent budgets); for gold and other assets, it's 36 months. STCG on listed equity is taxed at 20% (Section 111A), while LTCG on equity above Rs 1.25 lakh per year is taxed at 12.5% (Section 112A) without indexation. For non-equity assets, STCG is added to your income and taxed at your slab rate, while LTCG is taxed at 12.5% without indexation (for most assets post-FY 2024-25). Indexation — which adjusts your purchase cost for inflation using the Cost Inflation Index (CII) — was available on LTCG for non-equity assets until FY 2023-24 but has been removed for most assets from FY 2024-25, replaced by a flat 12.5% rate. Exemptions are available: Section 54 (reinvesting residential property gains into another residential property), Section 54EC (investing in specified bonds up to Rs 50 lakh), Section 54F (reinvesting sale proceeds of non-property assets into residential property), and the basic exemption limit of Rs 1.25 lakh per year on equity LTCG. Understanding these rules helps you time your sales strategically and minimize your tax liability.",
+  "howToUse": [
+    "Select the asset type you sold: listed equity shares, equity mutual funds, debt mutual funds, real estate, gold, bonds, or other capital assets",
+    "Enter the sale proceeds (total amount received from the sale, net of any brokerage or transaction charges)",
+    "Enter the purchase cost (original acquisition cost including brokerage, stamp duty, and any improvement costs incurred during ownership)",
+    "Enter the purchase date and sale date — the calculator automatically determines if your gain is short-term or long-term based on the asset class holding period rules",
+    "If applicable, enter any exemption amounts you plan to claim: Section 54 (property reinvestment), Section 54EC (bond investment), or Section 54F (non-property asset reinvestment)",
+    "Review the complete breakdown: your capital gain amount, applicable tax rate, tax liability before exemptions, exemption claimed, and final tax payable — all displayed clearly for your filing reference"
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between short-term and long-term capital gains?",
+      "a": "The distinction is based on how long you held the asset before selling it. For listed equity shares and equity-oriented mutual funds, gains on assets held for more than 12 months are long-term; 12 months or less are short-term. For real estate and unlisted shares, the threshold is 24 months. For gold, debt mutual funds, and other assets, it's 36 months. Short-term gains are generally taxed at higher rates (20% for equity STCG under Section 111A, or your income tax slab rate for non-equity STCG), while long-term gains benefit from lower rates (12.5% for most LTCG post-FY 2024-25). The holding period is calculated from the date of purchase to the date of sale, and different rules apply for bonus shares, rights issues, and inherited property."
+    },
+    {
+      "q": "How is capital gains tax calculated on property sale?",
+      "a": "When you sell a residential or commercial property held for more than 24 months, the gain is long-term and taxed at 12.5% (without indexation from FY 2024-25). The gain is calculated as: Sale Consideration minus (Indexed Cost of Acquisition + Cost of Improvement + Transfer Expenses). Previously, indexation using the Cost Inflation Index (CII) significantly reduced taxable gains by inflating the purchase cost to current values. From FY 2024-25, indexation benefit is removed for most assets, replaced by a flat 12.5% rate. You can claim exemption under Section 54 by reinvesting the capital gains in up to two residential properties (subject to conditions), or under Section 54EC by investing up to Rs 50 lakh in REC or NHAI bonds within 6 months of sale."
+    },
+    {
+      "q": "Is there any exemption on long-term capital gains?",
+      "a": "Yes, several exemptions are available. Under Section 112A, LTCG on listed equity shares and equity mutual funds up to Rs 1.25 lakh per financial year is completely tax-free. Gains above this threshold are taxed at 12.5%. For property sales, Section 54 exempts LTCG if you reinvest the gain in one or two residential houses in India (with conditions on purchase timing and amount). Section 54EC allows exemption up to Rs 50 lakh by investing in specified bonds within 6 months. Section 54F provides full exemption on sale of non-property assets if the entire sale consideration (not just the gain) is reinvested in a residential property. Additionally, the basic exemption limit (Rs 2.5 lakh under old regime, Rs 3 lakh under new regime) applies — if your total income including LTCG is below this limit, no tax is payable."
+    },
+    {
+      "q": "How are capital gains taxed on mutual funds?",
+      "a": "Mutual fund taxation depends on the fund type. Equity-oriented funds (with 65%+ equity allocation): STCG (held ≤12 months) taxed at 20%, LTCG (held >12 months) taxed at 12.5% above Rs 1.25 lakh/year. Debt-oriented funds: from FY 2024-25, all gains are taxed at your income tax slab rate regardless of holding period (the previous distinction between short-term and long-term with indexation has been removed for most debt funds). Hybrid funds are classified based on their equity allocation percentage. This change makes equity funds more attractive for long-term investors from a tax perspective, while debt funds have become less tax-efficient for higher-slab taxpayers."
+    },
+    {
+      "q": "Can I set off capital losses against capital gains?",
+      "a": "Yes, the Income Tax Act allows set-off and carry-forward of capital losses. Short-term capital losses (STCL) can be set off against both short-term and long-term capital gains. Long-term capital losses (LTCL) can only be set off against long-term capital gains. Any unabsorbed loss can be carried forward for 8 subsequent assessment years. However, to carry forward losses, you must file your income tax return before the due date. Losses from one asset class generally cannot be set off against gains from a different class (e.g., property loss against equity gain), though the specific rules vary. Proper loss set-off planning can significantly reduce your overall tax liability across multiple years."
+    },
+    {
+      "q": "What records should I keep for capital gains calculation?",
+      "a": "Maintain detailed records of all purchase and sale transactions: contract notes from your broker showing date, quantity, price, and brokerage; property registration documents with stamp duty and registration charges; improvement costs with receipts (for property); corporate action records (bonus shares, splits, mergers) that affect your cost basis; and proof of any exemptions claimed (bond certificates for Section 54EC, new property purchase documents for Section 54). For equity held in demat, your demat statement and broker contract notes serve as primary records. Keep these documents for at least 6 years from the end of the relevant assessment year, as the tax department may seek verification during assessments or scrutiny."
+    }
+  ],
+  "disclaimer": "This capital gains tax calculator provides estimates based on current tax provisions and may not reflect the latest amendments or notifications. Tax treatment varies by asset type, holding period, and individual circumstances. This tool does not constitute tax or investment advice. Please consult a qualified Chartered Accountant or tax professional for accurate capital gains computation and tax planning.",
+  "keywords": [
+    "capital gains tax calculator",
+    "short term capital gains",
+    "long term capital gains",
+    "LTCG tax",
+    "STCG tax",
+    "capital gains exemption",
+    "Section 54",
+    "Section 54EC",
+    "Section 54F",
+    "indexation benefit",
+    "cost inflation index",
+    "equity LTCG",
+    "debt mutual fund tax",
+    "property capital gains",
+    "capital gains on stocks",
+    "mutual fund taxation",
+    "capital loss set off",
+    "Section 112A"
+  ],
+  "examples": [
+    {
+      "input": "Equity: Buy Rs 2L, Sale Rs 3.5L, Held 18 months",
+      "calculation": "LTCG=3.5L-2L=1.5L. Exempt=1.25L. Taxable=25K. Tax=12.5%×25K",
+      "result": "Tax=Rs 3,125"
+    },
+    {
+      "input": "Property: Buy Rs 40L, Sale Rs 75L, Held 5 years",
+      "calculation": "LTCG=75L-40L=35L. No indexation. Tax=12.5%×35L",
+      "result": "Tax=Rs 4,37,500 (before exemptions)"
+    },
+    {
+      "input": "Debt MF: Buy Rs 5L, Sale Rs 5.8L, Held 2 years",
+      "calculation": "Gain=80K. Taxed at slab rate (assume 30%)=24K+cess",
+      "result": "Tax=Rs 24,960 (at 30% slab)"
+    }
+  ]
+}

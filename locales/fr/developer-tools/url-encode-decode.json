@@ -1,0 +1,70 @@
+{
+  "title": "Encodage d'URL Décoder",
+  "seoTitle": "Encodage d'URL Décoder",
+  "seoDescription": "Encodez ou décodez les URL et les paramètres de requête. Encodeur et décodeur d'URL en ligne gratuit pour les développeurs Web. Outil en ligne gratuit.",
+  "seoKeywords": "Encodez ou décodez les URL et les paramètres de requête. Encodeur et décodeur d'URL en ligne gratuit pour les développeurs Web.",
+  "intro": "Encodez et décodez les URL instantanément avec notre outil gratuit d'encodage/décodage d'URL en ligne. Que vous soyez un développeur Web gérant les paramètres de requête, un ingénieur API travaillant avec des requêtes HTTP, un analyste de données traitant des journaux Web ou toute personne ayant besoin de transmettre en toute sécurité des caractères spéciaux dans des URL, cet outil fournit une conversion instantanée et précise dans les deux sens. L'encodage d'URL convertit les caractères spéciaux en un format qui peut être transmis en toute sécurité sur Internet, tandis que le décodage d'URL inverse ce processus pour récupérer le texte d'origine. Collez simplement votre URL ou votre chaîne et obtenez le résultat encodé ou décodé en temps réel. L'outil gère les caractères Unicode, les espaces, les symboles et tous les caractères spéciaux définis dans la RFC 3986. Saisissez vos données et cliquez sur le bouton correspondant pour les transformer instantanément.",
+  "whatIs": "Un outil d'encodage/décodage d'URL convertit le texte entre sa forme d'origine et le format encodé en URL tel que défini par la RFC 3986 (Syntaxe d'identificateur de ressource uniforme). Le codage d'URL (également appelé codage en pourcentage) remplace les caractères non sécurisés ou réservés dans une URL par un signe de pourcentage ( % ) suivi de deux chiffres hexadécimaux représentant la valeur ASCII du caractère. Cela est nécessaire car les URL ne peuvent contenir qu'un ensemble limité de caractères de l'alphabet ASCII. Les caractères tels que les espaces, les esperluettes, les points d'interrogation, les signes égaux et les caractères non ASCII doivent être codés pour être inclus dans les URL sans changer leur signification. Notre outil gratuit d'encodage/décodage d'URL en ligne gère à la fois les opérations d'encodage et de décodage. Il prend en charge l'encodage de chaînes individuelles, d'URL complètes et de paramètres de requête. Le décodeur gère correctement le codage en pourcentage standard, plus les signes représentant les espaces (format application / x-www-form-urlencoded) et les caractères codés Unicode UTF-8. Tout le traitement se fait localement dans votre navigateur pour des résultats instantanés et une confidentialité totale — vos données ne quittent jamais votre appareil.",
+  "howToUse": [
+    "Collez votre URL ou votre chaîne de texte dans le champ de saisie. Pour l'encodage, il peut s'agir d'une URL brute avec des caractères spéciaux. Pour le décodage, collez la chaîne codée en pourcentage.",
+    "Cliquez sur le bouton encoder pour convertir les caractères spéciaux en leurs équivalents codés en pourcentage (%20 pour les espaces, %3F pour les points d'interrogation, etc.).",
+    "Ou cliquez sur le bouton décoder pour reconvertir les chaînes codées en pourcentage dans leur forme originale lisible.",
+    "Utilisez le bouton swap pour basculer rapidement entre les modes d'encodage et de décodage, en inversant l'entrée et la sortie actuelles.",
+    "Copiez le résultat dans votre presse-papiers en un clic ou effacez les deux champs pour lancer une nouvelle opération d'encodage ou de décodage."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que l'encodage d'URL et quand en ai-je besoin?",
+      "a": "Le codage d'URL (codage en pourcentage) convertit les caractères qui ont une signification particulière dans les URL en un format qui peut être transmis en toute sécurité. Vous avez besoin d'un codage d'URL chaque fois que vous incluez une entrée utilisateur dans les paramètres de requête, créez des URL dynamiquement avec un contenu variable, soumettez des données de formulaire via des requêtes GET ou transmettez des caractères spéciaux dans les points de terminaison d'API. Sans encodage approprié, des caractères comme&,=,?, # et les espaces peuvent casser les URL en étant interprétés comme une structure d'URL plutôt que comme des données. Par exemple, un espace dans une requête de recherche doit être codé en %20 ou + pour fonctionner correctement dans l'URL."
+    },
+    {
+      "q": "Quelle est la différence entre encodeURI et encodeURIComponent?",
+      "a": "encodeURI encode une URL complète mais conserve les caractères qui font partie de la syntaxe de l'URL (:/?#[]@!$&'()*+,;=). Il est utilisé lorsque vous avez une URL complète qui peut contenir des caractères nécessitant un encodage dans le chemin. encodeURIComponent code tout sauf les caractères les plus basiques (A-Z a-z 0-9 -_. ! ~ * '()), ce qui le rend approprié pour coder les valeurs des paramètres de requête où même les caractères réservés comme & et = doivent être échappés. Utilisez encodeURI pour les URL complètes et encodeURIComponent pour les paramètres de chaîne de requête et d'autres composants d'URL."
+    },
+    {
+      "q": "Comment l'encodage d'URL gère-t-il les espaces?",
+      "a": "Les espaces peuvent être encodés de deux manières dans les URL. L'encodage d'URL standard représente un espace sous la forme %20. Cependant, dans le format application / x-www-form-urlencoded utilisé par les formulaires HTML, les espaces sont représentés par des signes plus (+). Notre outil gère les deux conventions-l'encodage produit %20 par défaut et le décodage interprète correctement %20 et + comme des espaces. Lors de l'encodage des données de formulaire pour la soumission, le format + est plus approprié, tandis que %20 est standard pour les composants de chemin d'URL et les chaînes de requête."
+    },
+    {
+      "q": "Puis-je encoder des caractères non ASCII ou Unicode?",
+      "a": "Oui, notre outil prend entièrement en charge l'encodage Unicode et non ASCII. Les caractères de n'importe quelle langue ou écriture sont encodés sous forme de séquences d'octets UTF-8. Par exemple, le caractère chinois 中 est encodé %E4%B8%AD, le caractère japonais あ devient %E3%81%82 et un emoji comme 😀 devient %F0%9F%98%80. Le décodeur reconnaît et reconvertit correctement ces séquences encodées en pourcentage vers leurs caractères Unicode d'origine. Cela rend l'outil adapté aux URL internationales et aux applications multilingues."
+    },
+    {
+      "q": "L'encodage de l'URL est-il le même que l'encodage base64?",
+      "a": "Non, l'encodage d'URL (encodage en pourcentage) et l'encodage en base64 sont des méthodes complètement différentes. L'encodage d'URL remplace les caractères dangereux individuels par des équivalents codés en pourcentage tout en laissant les caractères sûrs inchangés. L'encodage Base64 convertit les données binaires en une chaîne de 64 caractères ASCII (A-Z, a-z, 0-9,+,/) et est généralement utilisé pour incorporer des données binaires comme des images dans des URI de données. Le codage d'URL est utilisé pour sécuriser les URL, tandis que base64 est utilisé pour la représentation des données. Si vous devez inclure des données binaires dans une URL, vous devez généralement l'encoder en base64, puis encoder le résultat en URL."
+    }
+  ],
+  "disclaimer": "Vérifiez toujours que les URL codées fonctionnent correctement dans votre application ou infrastructure spécifique avant le déploiement.",
+  "keywords": [
+    "Encodage d'URL",
+    "Décodage d'URL",
+    "Encodeur d'URL",
+    "Décodeur d'URL",
+    "pourcentage d'encodage",
+    "Encodage d'URL en ligne",
+    "décoder l'URL",
+    "encoder l'URL",
+    "Convertisseur d'URL",
+    "Échappement d'URL",
+    "URL échappatoire",
+    "encodeur de chaîne de requête",
+    "Outil d'URL",
+    "outil de développement web",
+    "Encodeur d'URI",
+    "Décodeur d'encodage d'URL",
+    "Outil de formatage d'URL",
+    "encodeur de paramètre"
+  ],
+  "examples": [
+    {
+      "input": "Encoder: bonjour le monde et au revoir",
+      "calculation": "Replace space→%20, &→%26, non-ASCII→percent-encoding",
+      "result": "bonjour%20monde%20% 26%20bonjour"
+    },
+    {
+      "input": "Décoder: %E4 % BD % A0 % E5 % A5 % BD % E4 % B8 % 96% E7 % 95% 8C",
+      "calculation": "Parse %hex pairs → Map to UTF-8 bytes → Decode to chars",
+      "result": "你好世界"
+    }
+  ]
+}

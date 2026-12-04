@@ -1,0 +1,61 @@
+{
+  "title": "Traducteur Binaire",
+  "intro": "Binary Translator est un outil en ligne gratuit qui convertit le texte en code binaire et le code binaire en texte instantanément. Chaque caractère que vous tapez est traduit dans sa représentation binaire 8 bits en utilisant la norme de codage ASCII/UTF-8. Cet outil est inestimable pour les développeurs, les étudiants en informatique et tous ceux qui apprennent comment les systèmes numériques représentent du texte lisible par l'homme sous forme de séquences de 0 et de 1. Vous pouvez convertir des phrases, des paragraphes, des caractères spéciaux et même des émojis en leurs équivalents binaires. L'opération inverse décode les chaînes binaires en texte lisible. Tout fonctionne dans votre navigateur-aucune donnée n'est transmise à l'extérieur, ce qui le rend sûr pour les besoins de conversion de texte sensibles.",
+  "whatIs": "Le traducteur binaire convertit entre le texte lisible par l'homme et le code binaire—le langage fondamental des ordinateurs qui n'utilise que deux symboles: 0 et 1. Dans les systèmes numériques, chaque information est finalement stockée et traitée sous forme de chiffres binaires (bits).\n\nComment fonctionne la conversion de texte en binaire:\nChaque caractère se voit attribuer un code numérique dans la table de codage ASCII (American Standard Code for Information Interchange) ou Unicode/UTF-8. Par exemple:\n- La lettre ' A ' a le code ASCII 65, qui est 01000001 en binaire\n- La lettre ' a ' a le code ASCII 97, qui est 01100001 en binaire\n- Le chiffre ' 0 ' a le code ASCII 48, qui est 00110000 en binaire\n- Un espace a le code ASCII 32, qui est 00100000 en binaire\n\nLe processus de conversion:\n1. Prenez chaque caractère de votre texte d'entrée\n2. Recherchez son code numérique dans la table d'encodage (ASCII pour le latin de base, UTF-8 pour les caractères internationaux)\n3. Convertissez ce nombre en une chaîne binaire de 8 bits\n4. Combinez éventuellement tous les bits en une chaîne continue ou conservez - les séparés par des espaces pour plus de lisibilité\n\nUtilisations pratiques:\n- Apprentissage des fondamentaux de l'informatique et de la représentation des données\n- Débogage des problèmes de transmission de données de bas niveau\n- Comprendre le fonctionnement des algorithmes de chiffrement et de compression\n- Création d'art binaire, d'énigmes ou de défis CTF (Capture du drapeau) \n- Démonstrations pédagogiques en cours de programmation\n- Travailler avec des systèmes embarqués et de la programmation matérielle (Arduino, Raspberry Pi)\n\nLa prise en charge UTF-8 signifie que l'outil peut gérer:\n- Caractères anglais et d'Europe occidentale (1 octet chacun)\n- Caractères chinois, japonais, coréens (3 octets chacun en UTF-8)\n- Caractères Emoji (4 octets chacun en UTF-8)\n- Symboles mathématiques et caractères spéciaux",
+  "howToUse": [
+    "Choisissez votre sens de traduction: sélectionnez \"Texte en binaire\" pour convertir du texte lisible en code binaire (séquences de 0 et 1), ou \"Binaire en texte\" pour décoder une chaîne binaire en texte lisible.",
+    "Pour le texte en binaire: tapez ou collez votre texte dans le champ de saisie. Vous pouvez saisir des mots simples, des phrases, des paragraphes ou tout contenu textuel. L'outil prend en charge tous les caractères Unicode, y compris les émojis, les lettres accentuées, les caractères chinois et les symboles mathématiques.",
+    "Pour binaire en texte: entrez une chaîne binaire composée de 0 et de 1. Vous pouvez saisir des bits sous forme de chaînes continues (par exemple, '0100100001101001') ou d'octets séparés par des espaces (par exemple, '01001000 01101001') — l'outil détecte automatiquement le format.",
+    "Configurer les préférences de sortie: choisissez d'afficher la sortie binaire avec des espaces entre chaque octet de 8 bits pour plus de lisibilité, ou sous forme de flux binaire continu. Vous pouvez également choisir de masquer ou d'afficher les zéros non significatifs dans chaque octet.",
+    "Cliquez sur le bouton \"Traduire\" ou laissez l'outil traduire automatiquement au fur et à mesure que vous tapez. La sortie apparaît instantanément dans la zone de résultat. Pour le texte en binaire, chaque caractère est converti et affiché en temps réel.",
+    "Copiez le résultat traduit dans votre presse-papiers en un clic ou téléchargez-le sous forme de fichier texte. Utilisez le bouton \"Effacer\" pour réinitialiser l'entrée et lancer une nouvelle conversion."
+  ],
+  "faq": [
+    {
+      "q": "Quel encodage de caractères l'outil utilise-t-il?",
+      "a": "L'outil utilise l'encodage UTF-8 par défaut, qui est la norme pour la représentation de texte moderne. UTF-8 est rétrocompatible avec l'ASCII-tous les caractères ASCII standard (codes 0-127) produisent la même sortie binaire dans les deux codages. Pour les caractères au-delà de l'ASCII (chinois, emoji, caractères accentués), UTF-8 utilise automatiquement 2 à 4 octets par caractère."
+    },
+    {
+      "q": "Puis-je convertir des paragraphes entiers ou de longs documents?",
+      "a": "Oui. L'outil gère le texte de n'importe quelle longueur pratique. Vous pouvez coller des paragraphes entiers, des extraits de code ou de courts documents pour la conversion binaire. Pour les textes très longs (plus de 10 000 caractères), la conversion est encore quasi instantanée mais la sortie peut être volumineuse. Vous pouvez télécharger le résultat sous forme de fichier texte pour une manipulation plus facile."
+    },
+    {
+      "q": "Comment l'outil gère-t-il les espaces et les sauts de ligne?",
+      "a": "Les espaces sont convertis comme n'importe quel autre caractère — un espace standard (ASCII 32) devient 00100000. Les sauts de ligne (caractères de nouvelle ligne) sont également convertis: \\n (saut de ligne, ASCII 10) devient 00001010 et \\r (retour chariot, ASCII 13) devient 00001101. Lors de la conversion à partir du binaire, ces caractères de contrôle sont fidèlement reproduits dans le texte de sortie."
+    },
+    {
+      "q": "Puis-je l'utiliser pour décoder des messages binaires ou des énigmes?",
+      "a": "Absolument! L'outil est parfait pour décoder des énigmes binaires, des défis d'escape room, des défis de compétition CTF (Capture du drapeau) ou des messages encodés en binaire. Collez simplement la chaîne binaire et elle sera reconvertie en texte. Si le texte encodé utilise un jeu de caractères non standard ou un schéma d'encodage personnalisé, vous aurez peut-être besoin d'étapes de décodage supplémentaires, mais le binaire UTF-8 standard est entièrement pris en charge."
+    },
+    {
+      "q": "Quelle est la différence entre ASCII et UTF-8 dans cet outil?",
+      "a": "L'ASCII couvre 128 caractères (codes 0-127) et utilise exactement 1 octet par caractère. UTF-8 est un surensemble d'ASCII qui prend en charge plus d'un million de caractères Unicode. Pour les caractères ASCII, les deux codages produisent une sortie binaire identique. La différence n'apparaît que pour les caractères au-dessus du code 127 (lettres accentuées, caractères chinois, emoji, etc.), où UTF-8 utilise des séquences multi-octets. L'outil utilise toujours UTF-8 car il gère tous les caractères de manière universelle."
+    }
+  ],
+  "keywords": [
+    "traducteur binaire",
+    "texte en binaire",
+    "binaire en texte",
+    "convertisseur binaire"
+  ],
+  "seoTitle": "Traducteur Binaire",
+  "seoDescription": "Convertissez instantanément du texte en binaire et binaire en texte. Traducteur binaire en ligne gratuit prenant en charge UTF-8, emojis et tous les caractères",
+  "seoKeywords": "traducteur binaire, texte en binaire, binaire en texte, convertisseur binaire, encodeur binaire, ascii en binaire, décodeur binaire",
+  "examples": [
+    {
+      "input": "Texte: ABC",
+      "calculation": "A=65=01000001, B=66=01000010, C=67=01000011 A = 65 = 01000001, B = 66 = 01000010, C = 67 = 01000011",
+      "result": "01000001 01000010 01000011"
+    },
+    {
+      "input": "Binaire: 01001000 01001001",
+      "calculation": "01001000=72 = H, 01001001=73=Je",
+      "result": "Salut"
+    },
+    {
+      "input": "Texte: 42",
+      "calculation": "4=52=00110100, 2=50=00110010",
+      "result": "00110100 00110010"
+    }
+  ]
+}

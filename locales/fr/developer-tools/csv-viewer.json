@@ -1,0 +1,64 @@
+{
+  "title": "Visionneuse CSV",
+  "seoTitle": "Visionneuse CSV",
+  "seoDescription": "Visionneuse csv en ligne gratuite.  csv, visionneuse, tableau, analyseur.",
+  "seoKeywords": "analyseur de table de visionneuse csv",
+  "intro": "Visualisez, analysez et explorez les données CSV en ligne avec notre outil de visualisation CSV gratuit. Collez ou téléchargez simplement votre fichier CSV pour le visualiser instantanément sous la forme d'un tableau de données interactif formaté. Cet outil gère efficacement les fichiers CSV volumineux, prend en charge les délimiteurs personnalisés, détecte automatiquement les types de colonnes et fournit des fonctionnalités de tri, de filtrage et de recherche. Idéal pour les développeurs analysant les réponses des API, les scientifiques des données explorant les ensembles de données, les analystes métier examinant les rapports et tous ceux qui ont besoin d'inspecter rapidement les données CSV sans installer de tableur. L'outil prend également en charge l'exportation de données dans plusieurs formats, y compris des sous-ensembles filtrés.",
+  "whatIs": "La visionneuse CSV est un outil en ligne qui analyse et affiche les fichiers CSV (valeurs séparées par des virgules) dans un format de tableau propre et interactif. Il va au-delà du simple affichage de texte en détectant automatiquement les types de données des colonnes (nombres, dates, texte), en activant le tri des colonnes en un clic, en fournissant une recherche et un filtrage de texte et en prenant en charge la pagination pour les fichiers volumineux. L'outil gère les variations CSV courantes, y compris différents délimiteurs (virgule, point-virgule, tabulation, barre oblique), divers styles de guillemets et différents formats de fin de ligne. Il prend en charge la détection et la conversion de codage de caractères pour les données internationales. La visionneuse affiche les données dans un tableau HTML réactif avec des options pour afficher/masquer les colonnes, ajuster la largeur des colonnes et exporter les résultats filtrés. Pour les fichiers volumineux, il implémente le défilement virtuel pour maintenir des performances fluides même avec des milliers de lignes.",
+  "howToUse": [
+    "Ouvrez l'outil de visualisation CSV dans votre navigateur Web - aucune installation ni compte requis.",
+    "Téléchargez votre fichier CSV à l'aide du sélecteur de fichiers ou collez les données CSV directement dans la zone de texte.",
+    "Configurez les options de l'analyseur si nécessaire — sélectionnez le caractère de délimitation, l'encodage et si la première ligne contient des en-têtes.",
+    "L'outil analysera et affichera automatiquement vos données dans un format de tableau interactif.",
+    "Utilisez les en-têtes de colonne pour trier les données et la zone de recherche pour filtrer les lignes correspondant à un texte spécifique.",
+    "Exportez ou copiez les données affichées dans le format souhaité."
+  ],
+  "faq": [
+    {
+      "q": "La visionneuse CSV est-elle gratuite?",
+      "a": "Oui, la visionneuse CSV est entièrement gratuite, sans limite de taille de fichier, sans compte requis et sans fonctionnalités premium. Vous pouvez afficher un nombre illimité de fichiers CSV, et tout le traitement se fait localement dans votre navigateur, garantissant que vos données ne quittent jamais votre appareil."
+    },
+    {
+      "q": "Quelle est la taille maximale du fichier?",
+      "a": "Étant donné que le traitement se fait dans votre navigateur, la limite dépend de la mémoire disponible de votre appareil. La plupart des ordinateurs modernes peuvent gérer des fichiers CSV jusqu'à plusieurs centaines de mégaoctets. Pour les fichiers extrêmement volumineux (plus de 1 Go), envisagez de les diviser en morceaux plus petits ou d'utiliser une application de bureau dédiée."
+    },
+    {
+      "q": "Mes données sont-elles confidentielles?",
+      "a": "Absolument. Toutes les analyses et visualisations CSV se font localement dans votre navigateur à l'aide de JavaScript. Aucune donnée n'est téléchargée sur un serveur, ce qui rend cet outil sûr pour les données confidentielles, les dossiers financiers, les informations personnelles et toute information sensible qui ne doit pas quitter votre appareil."
+    },
+    {
+      "q": "Quels formats CSV sont pris en charge?",
+      "a": "L'outil prend en charge les valeurs standard séparées par des virgules ainsi que les formats TSV (séparés par des tabulations), séparés par des points-virgules et séparés par des tuyaux. Il gère les champs entre guillemets, les guillemets échappés, les champs multilignes et différents encodages de caractères, y compris UTF-8, UTF-16 et divers encodages régionaux."
+    },
+    {
+      "q": "Puis-je exporter les données visualisées?",
+      "a": "Oui, vous pouvez exporter les données actuellement affichées, y compris les filtres et le tri appliqués. Les formats d'exportation incluent CSV, TSV et JSON. Vous pouvez également copier les données sélectionnées directement dans votre presse-papiers pour les coller dans d'autres applications."
+    },
+    {
+      "q": "Gère-t-il les caractères non anglais?",
+      "a": "Oui, l'outil prend en charge les jeux de caractères internationaux, y compris les caractères Chinois, Japonais, Coréens, Arabes, cyrilliques et autres caractères Unicode. Il détecte automatiquement les encodages courants et permet la sélection manuelle de l'encodage en cas d'échec de la détection automatique."
+    }
+  ],
+  "keywords": [
+    "fichier csv",
+    "visionneuse",
+    "tableau",
+    "analyseur",
+    "visionneuse csv",
+    "gratuit en ligne",
+    "outil de navigation",
+    "pas d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "CSV: nom, âge, ville\nAlice, 30 ans, New York\nBob, 25 ans, LA",
+      "calculation": "Parse rows by newline → Split by comma → Render as HTML table → Auto-detect headers",
+      "result": "Tableau avec 3 colonnes (nom, âge, ville) et 2 lignes de données"
+    },
+    {
+      "input": "TSV avec délimiteur de tabulation: col1 \\ tcol2\\tcol3",
+      "calculation": "Detect tab delimiter → Parse columns → Format with proper spacing",
+      "result": "Table à 3 colonnes correctement analysée à partir de l'entrée TSV"
+    }
+  ]
+}

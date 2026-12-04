@@ -1,0 +1,85 @@
+{
+  "title": "Essay Readability Analyzer",
+  "seoTitle": "Essay Readability Analyzer",
+  "seoDescription": "Paste an essay to count characters, words, sentences and paragraphs, see reading and speaking time, a Flesch ease score and grade level.",
+  "seoKeywords": [
+    "essay readability analyzer",
+    "essay counter readability analyzer",
+    "essay counter readability analyzer online",
+    "essay counter readability analyzer free",
+    "essay readability analyzer calculator",
+    "essay readability analyzer tool",
+    "essay counter readability analyzer calculator",
+    "essay counter readability analyzer tool",
+    "free essay readability analyzer",
+    "online essay readability analyzer",
+    "essay calculator",
+    "counter calculator",
+    "readability calculator",
+    "analyzer calculator"
+  ],
+  "intro": "Writing an essay and not sure if it hits the right length or reading level? This tool counts your words, sentences, and paragraphs while also analyzing how easy your text is to read. It calculates multiple readability scores — including Flesch-Kincaid, Gunning Fog, and Coleman-Liau — so you get a complete picture of your writing's complexity. Whether you're a student trying to meet a word count requirement, a teacher setting reading-level expectations, or a content writer optimizing for your audience, this analyzer gives you the numbers behind your prose. Just paste your essay and instantly see how it stacks up: total word count, average sentence length, readability grade level, and specific suggestions for simplification if needed.",
+  "whatIs": "Essay analysis combines two essential functions: basic counting and advanced readability assessment. The counting side tracks words, characters (with and without spaces), sentences, and paragraphs — the fundamental metrics every writer needs. The readability side goes deeper, using established formulas to estimate how difficult your text is to understand. Flesch-Kincaid looks at average sentence length and syllable count to produce a U.S. grade level. Gunning Fog considers complex words (those with three or more sentences) alongside sentence length. Coleman-Liau uses character count rather than syllables, making it more reliable for automated analysis. Together, these scores tell you whether your essay suits your intended audience. A college paper should score differently than a blog post. This tool runs all these calculations simultaneously and presents the results in a clear, actionable format that helps you understand not just how long your essay is, but how accessible your writing actually is to readers.",
+  "howToUse": [
+    "Copy your essay or text from your word processor and paste it into the analysis box.",
+    "Click the Analyze button — the tool will process your text instantly without any delay.",
+    "Review the word count, character count, sentence count, and paragraph count in the overview section.",
+    "Check your readability scores: Flesch-Kincaid Grade Level, Gunning Fog Index, and Coleman-Liau Index.",
+    "Use the detailed breakdown to identify overly long sentences or complex words that could be simplified."
+  ],
+  "faq": [
+    {
+      "q": "What reading level should my essay be at?",
+      "a": "It depends entirely on your audience. For general web content, aim for 8th-9th grade level. Academic papers naturally run higher, around 12th-14th grade. Children's content should be much lower, around 4th-6th grade. The key is matching your reader's expectations — there's no universally correct score, only what works for your specific situation."
+    },
+    {
+      "q": "Is a higher readability score better?",
+      "a": "Not necessarily. A higher score means the text is more complex and requires more education to understand. For technical writing or academic work, that's expected and appropriate. For marketing copy or general audience content, you want a lower score because it means more people can read and understand your message quickly. Context matters more than the number itself."
+    },
+    {
+      "q": "Does the tool work with languages other than English?",
+      "a": "The readability formulas used here (Flesch-Kincaid, Gunning Fog, Coleman-Liau) are specifically designed for English text. They rely on English syllable patterns and word structures. For other languages, the scores may not be accurate. However, the basic counting features — words, sentences, characters — work fine with any language that uses standard punctuation."
+    },
+    {
+      "q": "Can I use this to check if I've met my word count assignment?",
+      "a": "Absolutely. That's one of the most common uses. Just paste your essay and the tool tells you exactly how many words you've written. It's much more reliable than word processor counts because it uses consistent counting rules. Some instructors count hyphenated words or contractions differently — this tool gives you a transparent, repeatable count you can reference."
+    },
+    {
+      "q": "What's the ideal sentence length for readable writing?",
+      "a": "Research suggests an average of 15-20 words per sentence for general audiences. That doesn't mean every sentence should be exactly 17 words — variety is actually good for readability. Mix short, punchy sentences with longer explanatory ones. The tool shows your average sentence length, so if you're consistently above 25 words, consider breaking some sentences up for better flow."
+    }
+  ],
+  "keywords": [
+    "essay readability analyzer",
+    "essay counter readability analyzer",
+    "essay counter readability analyzer online",
+    "essay counter readability analyzer free",
+    "essay readability analyzer calculator",
+    "essay readability analyzer tool",
+    "essay counter readability analyzer calculator",
+    "essay counter readability analyzer tool",
+    "free essay readability analyzer",
+    "online essay readability analyzer",
+    "essay calculator",
+    "counter calculator",
+    "readability calculator",
+    "analyzer calculator",
+    "readability analyzer online",
+    "essay readability score",
+    "text grade level calculator",
+    "writing quality checker free",
+    "readability score tool"
+  ],
+  "examples": [
+    {
+      "input": "Essay: 300 words, avg sentence length 18 words",
+      "calculation": "Flesch-Kincaid formula → Grade level calculation",
+      "result": "Reading level: Grade 10, Flesch score: 52 (fairly difficult)"
+    },
+    {
+      "input": "Essay: short sentences, simple words",
+      "calculation": "Calculate metrics → Lower grade level means easier",
+      "result": "Reading level: Grade 4, Flesch score: 85 (very easy)"
+    }
+  ]
+}

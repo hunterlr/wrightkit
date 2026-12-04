@@ -1,0 +1,67 @@
+{
+  "title": "Meta Tag Generator",
+  "seoTitle": "Meta Tag Generator",
+  "seoDescription": "Generate SEO meta tags for any web page. Create optimized title tags, meta descriptions, Open Graph tags, Twitter Cards, and structured data markup",
+  "seoKeywords": "meta tag generator, seo meta tags, open graph tags, meta description generator, title tag generator, twitter card tags, seo tool, open graph generator",
+  "intro": "Meta tags are the behind-the-scenes heroes of every webpage. Search engines read them, social platforms display them, and they quietly decide how your content looks when shared online. Our meta tag generator lets you create the essential tags for your page in seconds — title tags, description tags, Open Graph tags, Twitter cards, and more. No coding required, no guessing what format things should be in. Just fill in your page details and copy the ready-to-use HTML. Better meta tags mean better click-through rates from Google, richer link previews on Facebook and WhatsApp, and a more professional presence everywhere your URL shows up.",
+  "whatIs": "A meta tag generator is a tool that helps you create the HTML meta tags that go in the head section of your webpage. These tags provide structured information about your page to search engines, social media platforms, browsers, and other services. Think of them as your page's ID card — they tell the world what your page is about, who created it, and how it should appear when shared. The most important meta tags include the title tag (which shows up as the clickable headline in Google), the meta description (the snippet text underneath), Open Graph tags (which control how your link looks on Facebook and LinkedIn), Twitter Card tags (for rich previews on X), and the robots tag (which tells search engines whether to index your page). Getting these tags right directly impacts your SEO because they influence both your rankings and your click-through rate. A page with a compelling title and description will get more clicks from the same position in search results than one with generic or missing tags. Social sharing tags matter too — without Open Graph tags shared links look plain and uninviting, which means fewer clicks from social media. A good meta tag generator takes the guesswork out of the process by giving you a simple form to fill in and outputting perfectly formatted HTML you can copy and paste into your site's head section.",
+  "howToUse": [
+    "Fill in your page title, making sure it's descriptive and includes your main keyword, typically between 50 and 60 characters for best display in search results.",
+    "Write a compelling meta description that summarizes what visitors will find on your page, ideally between 150 and 160 characters to avoid being cut off.",
+    "Add your Open Graph details including the title, description, and an image URL you want to appear when your page is shared on Facebook and LinkedIn.",
+    "Enter your Twitter-specific card details if you want custom previews when your link is shared on X (Twitter).",
+    "Copy the generated HTML code and paste it into the head section of your webpage's source code, then test it using Google's rich results test or Facebook's sharing debugger."
+  ],
+  "faq": [
+    {
+      "q": "What's the difference between a title tag and a meta description?",
+      "a": "The title tag is the clickable headline that appears in search engine results and browser tabs. It should be concise and keyword-rich, around 50-60 characters. The meta description is the short paragraph of text that appears below the title in search results. It's your chance to persuade someone to click through to your page. While the title tag directly impacts your search ranking, the meta description influences click-through rate, which indirectly affects rankings too."
+    },
+    {
+      "q": "Do I really need Open Graph tags if I'm not on social media?",
+      "a": "Even if you don't actively use social media, other people will likely share your content. Without Open Graph tags, your shared links appear as plain URLs with no image or description. With them, your links show a title, description, and featured image that makes people much more likely to click. It takes two minutes to set up and protects your brand's appearance across the entire internet."
+    },
+    {
+      "q": "Can I use the same meta tags for every page on my site?",
+      "a": "You can, but you shouldn't. Each page should have unique meta tags that accurately describe that specific page's content. Duplicate meta tags across pages confuse search engines and make it harder for them to understand what each page is about. If every page has the same title tag, visitors looking at search results can't tell the pages apart, and your click-through rates will suffer."
+    },
+    {
+      "q": "Do meta descriptions affect my Google ranking?",
+      "a": "Meta descriptions are not a direct ranking factor, but they have a huge indirect impact. A well-written description gets more clicks from search results, and higher click-through signals to Google that your page is relevant. Google also bolds search queries within your description that match what the user typed, making your result stand out more. So while the description itself doesn't move you up in rankings, it absolutely drives more organic traffic."
+    },
+    {
+      "q": "How often should I update my meta tags?",
+      "a": "Review your meta tags whenever you significantly update a page's content or if you notice declining click-through rates in Google Search Console. There's no need to change them arbitrarily, but an audit every few months can spot opportunities. Pages with high impressions but low clicks are prime candidates for a meta tag refresh — often a more compelling title and description can dramatically improve performance."
+    }
+  ],
+  "keywords": [
+    "meta tag generator",
+    "seo meta tags",
+    "open graph generator",
+    "meta description tool",
+    "title tag generator",
+    "twitter card generator",
+    "social media meta tags",
+    "seo head tags",
+    "facebook open graph",
+    "meta tags for website",
+    "search engine optimization",
+    "meta tag html",
+    "og tag generator",
+    "page meta tags",
+    "seo markup tool"
+  ],
+  "disclaimer": "Meta tag effectiveness depends on multiple factors beyond tag quality including content relevance, site authority, and search engine algorithm changes. This tool generates properly formatted tags but does not guarantee improved rankings. Social media platform preview behavior may change independently of your meta tag setup.",
+  "examples": [
+    {
+      "input": "Page: My Tool, Description: Best free online tool, Keywords: tool, free",
+      "calculation": "Generate title tag then meta description then Open Graph then Twitter Card",
+      "result": "title, description, og:title, og:description, twitter:card generated"
+    },
+    {
+      "input": "URL: example.com/page, Image: og.jpg",
+      "calculation": "Build OG tags with image dimensions then add structured data",
+      "result": "Complete meta tag set with OG image and dimensions"
+    }
+  ]
+}

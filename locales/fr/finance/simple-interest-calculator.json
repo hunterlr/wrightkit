@@ -1,0 +1,76 @@
+{
+  "title": "Calculateur D'Intérêt Simple",
+  "seoTitle": "Calculateur D'Intérêt Simple",
+  "seoDescription": "Calculez facilement les intérêts simples. Entrez le capital, le taux et le temps pour voir le total des intérêts gagnés et le montant final.",
+  "seoKeywords": "calculateur d'intérêt simple, calcul des intérêts, formule d'intérêt simple, principal, taux d'intérêt, intérêt sur le prêt, intérêt sur l'épargne",
+  "intro": "L'intérêt simple est le moyen le plus simple de calculer le coût d'un prêt ou le rendement d'un investissement, et notre calculateur d'intérêt simple permet de déterminer sans effort exactement combien vous gagnerez ou devrez au cours d'une période donnée. Contrairement à l'intérêt composé qui croît de façon exponentielle, l'intérêt simple suit un calcul linéaire plat basé uniquement sur le montant principal d'origine, ce qui le rend facile à comprendre et à vérifier à la main. Cette calculatrice est parfaite pour évaluer les prêts à court terme, les dépôts fixes, les obligations, les prêts automobiles et les prêts personnels où les institutions utilisent souvent des formules d'intérêt simples pour déterminer vos obligations de remboursement.",
+  "whatIs": "L'intérêt simple est une méthode de calcul des intérêts imputés ou gagnés sur un prêt ou un investissement basée exclusivement sur le capital initial, sans composer avec les intérêts accumulés précédemment. La formule est remarquablement simple: Intérêt simple = P x R x T, où P est le montant principal, R est le taux d'intérêt annuel exprimé sous forme décimale et T est la période en années. Le montant total à la fin est simplement A = P + (P × R × T), ou plus brièvement A = P (1 + RT). Par exemple, si vous contractez un prêt personnel de 15 000 $ à un taux d'intérêt annuel de 10% pendant 3 ans, l'intérêt simple est de 15 000 × 0,10 × 3 = 4 500 $, ce qui fait que votre remboursement total est de 19 500 $. L'idée clé est que vous payez le même montant d'intérêts à chaque période, car le calcul ne change jamais en fonction des intérêts accumulés. Cela contraste fortement avec les intérêts composés où votre facture d'intérêts augmente avec le temps. L'intérêt simple est couramment utilisé pour les prêts automobiles, les prêts personnels à court terme, certains certificats de dépôt, les bons du Trésor et les obligations municipales. Cela profite aux emprunteurs puisque le coût total des intérêts est inférieur à ce que produirait la composition.",
+  "howToUse": [
+    "Entrez le montant principal, qui correspond soit à la somme initiale que vous avez empruntée, soit à l'argent initial que vous prévoyez d'investir ou de déposer",
+    "Entrez le taux d'intérêt annuel en pourcentage. Pour les prêts, il s'agit du coût d'emprunt, pour les investissements, il s'agit de votre taux de rendement attendu",
+    "Précisez la période pour le prêt ou l'investissement. Cela peut être en années, mois ou jours selon vos besoins de calcul",
+    "Choisissez votre devise de sortie et votre unité de temps préférées pour voir les résultats dans le format le plus pertinent pour votre situation",
+    "Cliquez sur Calculer pour voir instantanément le montant des intérêts simples, le montant total accumulé, capital compris, et la ventilation mensuelle ou annuelle",
+    "Comparez différents scénarios en ajustant le taux d'intérêt ou la période de temps pour comprendre comment les changements affectent votre charge d'intérêt totale ou votre rendement"
+  ],
+  "faq": [
+    {
+      "q": "Quand les banques et les prêteurs utilisent-ils les intérêts simples plutôt que les intérêts composés?",
+      "a": "La plupart des prêts automobiles utilisent des intérêts simples calculés quotidiennement sur le solde impayé, ce qui signifie que payer tôt ou effectuer des paiements supplémentaires réduit directement le coût total des intérêts. De nombreux prêts personnels à court terme de moins de 12 mois utilisent également des intérêts simples. Les certificats de dépôt et les comptes d'épargne utilisent généralement des intérêts composés, généralement composés mensuellement ou quotidiennement. Les cartes de crédit utilisent des intérêts composés calculés quotidiennement sur votre solde quotidien moyen, c'est pourquoi la dette de carte de crédit augmente si rapidement. Les prêts hypothécaires aux États-Unis utilisent une forme d'intérêt composé par amortissement, bien que le calcul mensuel ressemble à un simple intérêt sur le solde restant."
+    },
+    {
+      "q": "Comment puis-je calculer les intérêts simples pour des périodes de moins d'un an?",
+      "a": "Pour les périodes inférieures à un an, vous ajustez la variable temporelle T dans la formule. Pendant des mois, divisez par 12. Pour un prêt de 10 000 $ à un taux d'intérêt annuel de 12% pendant 6 mois, T = 6/12 = 0,5, donc intérêt = 10 000 × 0,12 × 0,5 = 600 $. Pour les jours, vous pouvez utiliser une année de 365 jours ou de 360 jours selon la convention du prêteur. De nombreuses institutions financières utilisent une année de 360 jours pour plus de simplicité, donc un prêt de 90 jours utiliserait T = 90/360 = 0,25. La méthode des 360 jours favorise légèrement le prêteur puisque vous payez 360 jours d'intérêts alors que la période réelle est de 365 jours."
+    },
+    {
+      "q": "L'intérêt simple est-il meilleur pour les emprunteurs ou les prêteurs?",
+      "a": "Les intérêts simples sont généralement meilleurs pour les emprunteurs car le total des intérêts payés est inférieur à ce que les intérêts composés produiraient sur la même période. Sur un prêt de 20 000 $ à 8% pendant 5 ans, les intérêts simples coûtent 8 000 $ au total, tandis que la capitalisation annuelle coûterait 9 332 $, soit une différence de 1 332 $. Pour les prêteurs, les intérêts composés génèrent plus de revenus, c'est pourquoi les banques les préfèrent pour les comptes d'épargne et les cartes de crédit. Cependant, les prêts à intérêt simples peuvent toujours être rentables pour les prêteurs sur de gros volumes et à court terme. La simplicité et la transparence des intérêts simples les rendent également attrayant pour les deux parties car les calculs sont faciles à vérifier."
+    },
+    {
+      "q": "Puis-je utiliser l'intérêt simple pour comparer différentes offres de prêt?",
+      "a": "Des calculs simples des intérêts sont excellents pour comparer les offres de prêt, surtout lorsque les conditions sont similaires. Si le prêteur A offre 25 000 $ à 7% pendant 4 ans et le prêteur B offre la même chose à 6,5% pendant 5 ans, la simple comparaison des intérêts montre que A coûte 7 000 $ d'intérêts tandis que B coûte 8 125 $, ce qui en fait l'option la moins chère malgré le court terme. Cependant, soyez prudent lorsque vous comparez des prêts avec différentes méthodes de composition. Un prêt annoncé à un taux d'intérêt simple de 8% n'est pas directement comparable à un prêt à un taux d'intérêt composé de 8%. Convertissez toujours sur la même base ou utilisez le TAP pour des comparaisons précises."
+    },
+    {
+      "q": "Quelle est la différence entre l'intérêt simple et le taux d'intérêt fixe?",
+      "a": "C'est une distinction cruciale qui manque à de nombreux emprunteurs. Les intérêts simples sont calculés sur le solde impayé, de sorte que lorsque vous remboursez le capital, vos intérêts diminuent. Le taux d'intérêt fixe, courant dans certains prêts personnels et commerciaux, calcule les intérêts sur le capital initial pour toute la durée du prêt, quel que soit le montant que vous avez déjà remboursé. Sur un prêt de 10 000 $ à 10% pendant 3 ans, des frais d'intérêt fixes de 3 000 $, même après avoir remboursé la moitié du capital. Le taux d'intérêt effectif sur un prêt à taux fixe est presque le double du taux indiqué. Demandez toujours à votre prêteur si le taux indiqué est simple ou fixe."
+    }
+  ],
+  "disclaimer": "Ce calculateur d'intérêts simple fournit des estimations basées sur la formule d'intérêt simple standard à des fins éducatives et de planification uniquement. Les conditions réelles du prêt, les calculs des intérêts et les calendriers de remboursement peuvent varier en fonction des politiques spécifiques du prêteur, des conventions de décompte des jours et des structures de frais. Certains produits financiers présentés comme des intérêts simples peuvent utiliser des méthodes de calcul différentes. Veuillez vérifier la méthode exacte de calcul des intérêts auprès de votre prêteur et consulter un conseiller financier pour obtenir des conseils personnalisés en matière d'emprunt ou de placement.",
+  "keywords": [
+    "calculateur d'intérêt simple en ligne",
+    "calculez les intérêts simples",
+    "formule d'intérêt simple",
+    "calculateur de prêt à intérêt simple",
+    "calculateur d'intérêt principal",
+    "intérêt simple ou composé",
+    "calculateur de taux d'intérêt simple",
+    "calculateur de temps et d'intérêts",
+    "intérêt simple pour l'épargne",
+    "intérêts simples mensuels",
+    "intérêt simple annuel",
+    "calculateur d'intérêt de prêt simple",
+    "outil d'intérêt simple",
+    "calculateur d'intérêt rapide",
+    "calculateur du montant des intérêts",
+    "investissement à intérêt simple",
+    "calculateur du coût d'emprunt",
+    "échéance des intérêts simples"
+  ],
+  "examples": [
+    {
+      "input": "Cost: ₹1,00,000, Value: ₹1,50,000",
+      "calculation": "ROI=(1,50,000-1,00,000)/1,00,000×100=50.0%",
+      "result": "ROI=50.0%, Net: ₹50,000"
+    },
+    {
+      "input": "Cost: ₹50,000, Value: ₹80,000",
+      "calculation": "ROI=(80,000-50,000)/50,000×100=60.0%",
+      "result": "ROI=60.0%, Net: ₹30,000"
+    },
+    {
+      "input": "Cost: ₹2,00,000, Value: ₹3,00,000",
+      "calculation": "ROI=(3,00,000-2,00,000)/2,00,000×100=50.0%",
+      "result": "ROI=50.0%, Net: ₹1,00,000"
+    }
+  ]
+}

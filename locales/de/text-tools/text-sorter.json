@@ -1,0 +1,66 @@
+{
+  "title": "Textsortierer",
+  "seoTitle": "Textsortierer - Kostenloses Online-Tool",
+  "seoDescription": "Sortieren Sie Textzeilen alphabetisch, numerisch oder nach Länge. Sortieren Sie rückwärts, entfernen Sie Duplikate und randomisieren Sie mit einem Klick.",
+  "seoKeywords": "textsortierer, Zeilen alphabetisch sortieren, Text online sortieren, Zeilensortierer, alphabetische Sortierung, Textorganisation, Sortierlistenwerkzeug",
+  "intro": "Haben Sie eine durcheinandergebrachte Liste, die organisiert werden muss? Dieser Textsortierer ordnet Ihre Textzeilen sofort in alphabetischer oder numerischer Reihenfolge an. Fügen Sie Ihre Liste ein und sie wird von A bis Z, von Z bis A oder nach Nummer sortiert - was immer Sie brauchen. Es verarbeitet Namen, Wörter, URLs, Zahlen und gemischte Inhalte mit intelligenter Sortierlogik. Egal, ob Sie eine Kontaktliste organisieren, Referenzen alphabetisch ordnen, Schlüsselwörter für SEO sortieren oder eine Liste in Ordnung bringen, dieses Tool erspart Ihnen die manuelle Sortierarbeit. Es bietet auch eine eindeutige Sortierung, um Duplikate bei der Bestellung zu eliminieren, und Optionen, bei denen zwischen Groß- und Kleinschreibung unterschieden wird.",
+  "whatIs": "Die Textsortierung ordnet Textzeilen in einer definierten Reihenfolge an. Das Tool unterstützt mehrere Sortiermodi: alphabetisch (A-Z), umgekehrt alphabetisch (Z-A), numerisch (vom kleinsten zum größten) und längenbasiert (von der kürzesten zur längsten Zeile). Die alphabetische Sortierung verwendet die lexikografische Standardreihenfolge und vergleicht Zeichen von links nach rechts. Numerische Sortierung erkennt Zahlen im Text und sortiert nach ihrem numerischen Wert und nicht nach ihrer Zeichenfolgendarstellung - also kommt 2 vor 10, was bei rein alphabetischer Sortierung nicht der Fall ist. Das Tool bietet auch Optionen, bei denen zwischen Groß- und Kleinschreibung unterschieden wird. Bei der Sortierung zwischen Groß- und Kleinschreibung werden alle Großbuchstaben vor Kleinbuchstaben (A, B, C, a, b, c) gesetzt, während die Groß- und Kleinschreibung nicht berücksichtigt wird. Bei Listen mit Duplikaten sortiert und dedupliziert die Option Nur eindeutig in einem Schritt. Der Sortieralgorithmus ist effizient und verarbeitet sofort Tausende von Zeilen.",
+  "howToUse": [
+    "Fügen Sie Ihre Textzeilenliste in den Eingabebereich ein - jede Zeile wird einzeln sortiert.",
+    "Wählen Sie Ihre Sortierreihenfolge: A-Z alphabetisch, Z-A umgekehrt, numerisch oder nach Zeilenlänge.",
+    "Legen Sie Optionen fest: Groß- und Kleinschreibung beachten oder nicht beachten und ob doppelte Zeilen entfernt werden sollen.",
+    "Klicken Sie auf Sortieren, um Ihre Liste sofort nach den ausgewählten Kriterien neu zu ordnen.",
+    "Kopieren Sie die sortierte Liste oder laden Sie sie als Datei zur Verwendung in Ihrem Projekt herunter."
+  ],
+  "faq": [
+    {
+      "q": "Kann ich Zahlen richtig sortieren, nicht nur alphabetisch?",
+      "a": "Ja. Das Tool verfügt über einen numerischen Sortiermodus, der Zahlen erkennt und nach Wert sortiert. Dies bedeutet, dass 2 vor 10 kommt, was mathematisch korrekt ist. Reine alphabetische Sortierung würde 10 vor 2 setzen, weil 1 alphabetisch vor 2 steht. Verwenden Sie den numerischen Modus für Listen, die Zahlen enthalten."
+    },
+    {
+      "q": "Was passiert mit gemischtem Inhalt - einige Zeilen sind Wörter, andere sind Zahlen?",
+      "a": "Das Tool verarbeitet gemischte Inhalte elegant. Im alphabetischen Modus wird alles als Zeichenfolgen sortiert. Im numerischen Modus werden Zeilen, die Zahlen enthalten, numerisch sortiert, während nicht numerische Zeilen alphabetisch sortiert werden. Für beste Ergebnisse mit gemischtem Inhalt sollten Sie numerische und Textelemente in verschiedene Listen aufteilen."
+    },
+    {
+      "q": "Kann ich nach der Länge jeder Zeile sortieren?",
+      "a": "Ja, das Tool unterstützt die längenbasierte Sortierung, bei der Zeilen von der kürzesten zur längsten oder umgekehrt sortiert werden. Dies ist nützlich, um Inhalte nach Größe zu organisieren, die längsten oder kürzesten Einträge in einer Liste zu finden oder Daten vorzubereiten, bei denen die Zeilenlänge wichtig ist."
+    },
+    {
+      "q": "Entfernt das Sortieren Duplikate automatisch?",
+      "a": "Nicht standardmäßig - beim Sortieren werden nur Zeilen neu sortiert. Es gibt jedoch eine Option zum Entfernen von Duplikaten beim Sortieren, wodurch Sie eine sortierte Liste mit nur eindeutigen Einträgen erhalten. Dies ist im Wesentlichen eine Sortier-Plus-Deduplizierung in einem Vorgang."
+    },
+    {
+      "q": "Gibt es ein Limit für die Anzahl der Zeilen, die ich sortieren kann?",
+      "a": "Das Tool verarbeitet Tausende von Zeilen ohne Probleme. Sehr große Listen (Zehntausende von Zeilen) können einen Moment länger dauern, aber dennoch schnell verarbeitet werden. Für extrem große Datensätze bietet eine Tabellenkalkulationsanwendung oder Datenbankabfrage möglicherweise mehr Funktionen, aber für die meisten Anforderungen zum Sortieren von Listen ist dieses Tool schnell und bequem."
+    }
+  ],
+  "keywords": [
+    "textsortierer",
+    "Zeilen alphabetisch sortieren",
+    "text online sortieren",
+    "alphabetisches Ordnungstool",
+    "linienorganisator",
+    "textsortierwerkzeug",
+    "liste alphabetisch sortieren",
+    "numerischer Sortiertext",
+    "sortieren nach Länge",
+    "textzeilen zufällig sortieren",
+    "doppelte Zeilen entfernen",
+    "text-Organizer",
+    "listensortierer",
+    "absätze sortieren",
+    "textanordnungswerkzeug"
+  ],
+  "examples": [
+    {
+      "input": "Lines: banana, apple, cherry, date",
+      "calculation": "Alphabetical sort then output sorted list",
+      "result": "apple, banana, cherry, date"
+    },
+    {
+      "input": "Numbers: 42, 7, 100, 23",
+      "calculation": "Numerische Sortierung (nicht lexikografisch), dann Ausgabe",
+      "result": "7, 23, 42, 100"
+    }
+  ]
+}

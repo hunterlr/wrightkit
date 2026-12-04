@@ -1,0 +1,65 @@
+{
+  "title": "Référence des en-têtes HTTP",
+  "seoTitle": "Référence des en-têtes HTTP",
+  "seoDescription": "La référence des en-têtes HTTP est une base de connaissances complète et consultable des champs d'en-tête HTTP organisés par catégorie et fonction.",
+  "seoKeywords": "requête de réponse de référence d'en-têtes http",
+  "intro": "Recherchez les champs d'en-tête HTTP et leur signification avec notre référence complète et gratuite sur les en-têtes HTTP. Parcourez et effectuez des recherches dans les en-têtes de réponse, les en-têtes de requête et les catégories d'en-têtes courantes, notamment la mise en cache, la sécurité, la négociation de contenu et les en-têtes CORS. Chaque entrée d'en-tête comprend une description détaillée, une spécification de syntaxe, des exemples pratiques, des valeurs autorisées et des références RFC pertinentes. Ce guide de référence est essentiel pour les développeurs backend configurant les réponses du serveur, les développeurs frontend déboguant les problèmes CORS, les ingénieurs DevOps configurant des proxys inverses et les professionnels de la sécurité renforçant les configurations HTTP. Recherchez par nom d'en-tête ou filtrez par catégorie pour trouver exactement ce dont vous avez besoin.",
+  "whatIs": "La référence des en-têtes HTTP est une base de connaissances complète et consultable des champs d'en-tête HTTP organisés par catégorie et fonction. Il couvre tous les en-têtes HTTP standard, y compris: Les en-têtes généraux (Cache-Control, Connection, Date, Trailer, Transfer-Encoding, Upgrade, Via, Warning), Les en-têtes de requête (Accept, Accept-Charset, Accept-Encoding, Accept-Language, Authorization, Cookie, Expect, From, Host, If-Match, If-Modified-Since, If-None-Match, If-Range, If-Unmodified-Since, Max-Forwards, Proxy-Authorization, Range, Referer, TE, User-Agent), Les en-têtes de réponse (Accept-Ranges, Age, ETag, Location, Proxy-Authentifier, Réessayer après, Serveur, Varier, WWW-Authentifier), En-têtes d'entité (Autoriser, Encodage du contenu, Langue du Contenu, Longueur du contenu, Emplacement du contenu, Contenu-MD5, Plage de contenu, Type de contenu, Expire, Dernière modification) et en-têtes de sécurité (Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options, X-Frame-Options, X-XSS-Protection, Referrer-Policy, Permissions-Policy). Chaque entrée fournit une description, une syntaxe, des directives, des exemples et la compatibilité du navigateur.",
+  "howToUse": [
+    "Ouvrez la référence des en-têtes HTTP dans votre navigateur - aucune installation ni inscription n'est nécessaire.",
+    "Parcourez les en-têtes par catégorie à l'aide des onglets de navigation: Sécurité, Mise en cache, Contenu, CORS et tout.",
+    "Utilisez la barre de recherche pour trouver rapidement un en-tête spécifique par son nom.",
+    "Cliquez sur n'importe quel en-tête pour développer sa page de référence complète avec une description détaillée et une syntaxe.",
+    "Passez en revue les exemples pratiques montrant l'utilisation correcte des en-têtes et les configurations courantes.",
+    "Copiez les exemples de configurations directement pour les utiliser dans la configuration de votre serveur."
+  ],
+  "faq": [
+    {
+      "q": "La référence des en-têtes HTTP est-elle libre d'utilisation?",
+      "a": "Oui, cet outil de référence est entièrement gratuit avec un accès complet à toutes les entrées d'en-tête, aucune inscription requise et aucune fonctionnalité premium. Tout le contenu est disponible immédiatement et vous pouvez parcourir, rechercher et copier des informations sans aucune restriction ni frais."
+    },
+    {
+      "q": "À quelle fréquence la référence est-elle mise à jour?",
+      "a": "La référence est régulièrement mise à jour pour inclure de nouveaux en-têtes HTTP, des spécifications RFC mises à jour et des informations de compatibilité de navigateur actuelles. Nous surveillons les publications RFC de l'IETF, les spécifications du WHATWG et les recommandations du W3C pour nous assurer que les informations restent à jour avec l'évolution des normes Web."
+    },
+    {
+      "q": "Quels sont les en-têtes de sécurité les plus importants?",
+      "a": "Les en-têtes de sécurité les plus critiques incluent: Content-Security-Policy (CSP) pour empêcher les attaques XSS et par injection, Strict-Transport-Security (HSTS) pour appliquer HTTPS, X-Content-Type-Options pour empêcher le reniflage de type MIME, X-Frame-Options (ou CSP Frame-ancestors) pour la prévention du détournement de clics, Referrer-Policy pour contrôler les fuites d'informations sur les référents et Permissions-Policy pour restreindre l'accès aux fonctionnalités du navigateur."
+    },
+    {
+      "q": "Puis-je rechercher un en-tête spécifique?",
+      "a": "Oui, utilisez la barre de recherche en haut de la page de référence pour trouver rapidement n'importe quel en-tête par son nom. La recherche est insensible à la casse et correspond à des noms d'en-tête partiels, ce qui facilite la recherche de ce que vous recherchez même si vous ne vous souvenez que d'une partie du nom."
+    },
+    {
+      "q": "La référence couvre-t-elle les en-têtes personnalisés ou non standard?",
+      "a": "La référence se concentre principalement sur les en-têtes HTTP standard définis par les spécifications RFC et les normes W3C / WHATWG. Les en-têtes non standard courants (comme les en - têtes hérités préfixés par X) sont inclus là où ils sont largement utilisés. Pour des en-têtes vraiment personnalisés utilisés par des API spécifiques, consultez la documentation de l'API."
+    },
+    {
+      "q": "Les exemples d'en-tête sont-ils prêts pour la production?",
+      "a": "Les exemples sont des points de départ pédagogiques qui démontrent la syntaxe d'en-tête correcte et les configurations courantes. Pour une utilisation en production, en particulier les en-têtes de sécurité, examinez et personnalisez toujours les valeurs en fonction des exigences spécifiques de votre application. Les stratégies CSP nécessitent en particulier des tests minutieux pour éviter de casser des fonctionnalités légitimes."
+    }
+  ],
+  "keywords": [
+    "http",
+    "en-têtes",
+    "référence",
+    "réponse",
+    "demande",
+    "référence des en-têtes http",
+    "gratuit en ligne",
+    "outil de navigation",
+    "pas d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "En-tête: Type de contenu: application / json",
+      "calculation": "Identify header category (Response) → Explain purpose → Show syntax",
+      "result": "Indique au client le type de média du corps de la réponse (JSON)"
+    },
+    {
+      "input": "En-tête: Contrôle du cache: âge maximum = 3600, public",
+      "calculation": "Parse directive values → Calculate TTL → Cache behavior",
+      "result": "Réponse mise en cache pendant 3600 secondes (1 heure), partagée entre les utilisateurs"
+    }
+  ]
+}

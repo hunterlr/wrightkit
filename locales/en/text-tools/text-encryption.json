@@ -1,0 +1,67 @@
+{
+  "title": "Text Encryption and Decryption",
+  "seoTitle": "Text Encryption and Decryption",
+  "seoDescription": "Free online text encryption and decryption tool. Encrypt sensitive text with password protection using AES-256 encryption.",
+  "seoKeywords": "text encryption, text decrypt, AES encryption, password protect text, secret message, encrypt text online, text cipher",
+  "intro": "Need to scramble a message so only the intended recipient can read it? This text encryption tool lets you encode and decode text using various cipher methods. From classic Caesar ciphers to modern AES encryption, you can transform readable text into gibberish that only makes sense with the right key. Whether you are teaching cryptography basics, creating puzzle games, protecting sensitive notes, or just having fun sending secret messages, this tool makes encryption accessible without any programming. Enter your text, choose a cipher, provide a key, and get instant encrypted output. Decryption works the same way in reverse -- enter the encrypted text with the same key to recover the original.",
+  "whatIs": "Text encryption transforms readable plaintext into unreadable ciphertext using mathematical algorithms and a key. The tool supports multiple encryption methods at different security levels. Caesar cipher shifts each letter by a fixed number of positions in the alphabet -- simple to understand but trivially breakable. Vigenere cipher uses a keyword to apply different shift amounts, making it harder to crack than Caesar. Base64 encoding is not true encryption but converts text into a format that is not human-readable without decoding. AES (Advanced Encryption Standard) is a modern symmetric encryption algorithm used worldwide for securing data -- it provides real security when used with a strong key. The tool handles both encryption (plaintext to ciphertext) and decryption (ciphertext back to plaintext). For serious security needs, always use AES with a strong, randomly generated key. The simpler ciphers are great for learning and puzzles but offer no real protection against determined attackers.",
+  "howToUse": [
+    "Enter the text you want to encrypt or decrypt in the input field.",
+    "Select your encryption method: Caesar cipher, Vigenere, Base64, or AES.",
+    "Enter your encryption key or shift value depending on the chosen method.",
+    "Click Encrypt to scramble the text or Decrypt to recover the original.",
+    "Copy the output and share it -- the recipient needs the same method and key to decrypt."
+  ],
+  "faq": [
+    {
+      "q": "Is the encryption provided by this tool secure?",
+      "a": "It depends on the method you choose. AES encryption with a strong key is genuinely secure and used by governments and banks. Caesar and Vigenere ciphers are not secure -- they can be broken in seconds by anyone with basic cryptography knowledge. Use AES for anything sensitive, and treat the classical ciphers as educational tools or for fun puzzles."
+    },
+    {
+      "q": "What happens if I lose my encryption key?",
+      "a": "For AES encryption, losing the key means the data is effectively unrecoverable. There is no backdoor or master key. This is by design -- strong encryption means only the key holder can decrypt. For simple ciphers like Caesar, you can try all possible keys (only 25 possibilities for Caesar) to brute-force the decryption. Always store your keys securely."
+    },
+    {
+      "q": "Can I encrypt text in languages other than English?",
+      "a": "Caesar and Vigenere ciphers work best with the Latin alphabet. For other scripts, Base64 and AES handle any Unicode text correctly. If you are encrypting non-English text, use AES for best results, as it operates on bytes rather than specific character sets."
+    },
+    {
+      "q": "What is the difference between encoding and encryption?",
+      "a": "Encoding (like Base64) transforms data into a different format without a secret key -- anyone can decode it. Encryption requires a key to reverse the transformation, providing actual security. Encoding is about representation; encryption is about confidentiality. Do not rely on Base64 to protect sensitive information."
+    },
+    {
+      "q": "Can I use this for password storage?",
+      "a": "No. Password storage requires one-way hashing algorithms (like bcrypt or Argon2), not reversible encryption. If you can decrypt a password, so can an attacker who gains access to your system. Use proper password hashing for any application that stores user credentials."
+    }
+  ],
+  "keywords": [
+    "text encryption",
+    "text decrypt",
+    "AES 256",
+    "password encryption",
+    "secret text",
+    "cipher",
+    "privacy tool",
+    "secure text",
+    "encrypt message",
+    "decrypt message",
+    "crypto tool",
+    "private encryption",
+    "web crypto",
+    "browser encryption",
+    "text security"
+  ],
+  "disclaimer": "Use strong unique passwords for important data. We cannot recover lost passwords or encrypted text.",
+  "examples": [
+    {
+      "input": "Text: hello, Cipher: Caesar shift 3",
+      "calculation": "Shift each letter by 3: h->k, e->h, l->o, o->r",
+      "result": "khoor"
+    },
+    {
+      "input": "Text: secret message, Cipher: Base64",
+      "calculation": "Convert to bytes then Base64 encode",
+      "result": "c2VjcmV0IG1lc3NhZ2U="
+    }
+  ]
+}

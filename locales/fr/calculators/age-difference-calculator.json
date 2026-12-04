@@ -1,0 +1,55 @@
+{
+  "title": "Calculateur De Différence d'Âge",
+  "seoTitle": "Calculateur De Différence d'Âge",
+  "quickAnswer": "Saisissez deux dates de naissance pour voir l'écart exact en années, mois, semaines et jours, avec un libellé de relation. Gratuit et privé : rien n'est envoyé.",
+  "seoDescription": "Calculez l'écart d'âge entre deux personnes en années, mois, semaines, jours. Outil en ligne gratuit avec des étiquettes de contexte relationnel.",
+  "seoKeywords": "calculateur de différence d'âge, écart d'âge, années entre, écart entre frères et sœurs, différence d'âge de la relation",
+  "intro": "Vous êtes-vous déjà demandé exactement combien d'années, de mois et de jours séparent deux anniversaires? Notre calculateur de différence d'âge facilite les choses. Entrez deux dates de naissance et voyez instantanément la différence de temps précise en années, mois, semaines, jours, heures et même minutes. Que vous vérifiiez l'écart d'âge entre vous et votre partenaire, que vous déterminiez exactement l'âge de votre frère ou sœur, que vous compariez les écarts générationnels entre les membres de la famille ou que vous satisfassiez la curiosité pure, cet outil vous donne la ventilation complète. Les étiquettes de contexte le rendent amusant aussi. Tous les calculs sont exécutés dans votre navigateur pour une confidentialité totale.",
+  "whatIs": "Un calculateur de différence d'âge calcule le temps exact écoulé entre deux dates de naissance, décomposé en années, mois, semaines, jours, heures et minutes. Contrairement à la simple soustraction des années, une calculatrice précise tient compte de la durée des mois, des années bissextiles et du nombre exact de jours. Le résultat peut être exprimé en nombre total de jours et en écart restant en mois et en jours au-delà des années complètes. Cet outil est utile dans la recherche généalogique familiale, la vérification de l'éligibilité à l'âge, la curiosité relationnelle et les contextes académiques ou RH nécessitant des différences d'âge validées.",
+  "howToUse": [
+    "Entrez la date de naissance de la première personne à l'aide du sélecteur de date ou saisissez-la au format JJ/MM/AAAA.",
+    "Entrez la date de naissance de la deuxième personne. L'ordre n'a pas d'importance.",
+    "Vous pouvez éventuellement saisir des dates de comparaison personnalisées si vous souhaitez que l'écart se situe à un moment passé ou futur spécifique.",
+    "Cliquez sur Calculer. Le panneau de résultats affiche l'écart décomposé en années mois semaines jours heures et minutes.",
+    "Affichez l'étiquette contextuelle qui catégorise l'écart entre la proximité d'âge et le saut de génération et au-delà.",
+    "Utilisez le bouton Partager ou Copier pour envoyer le résultat à quelqu'un d'autre."
+  ],
+  "faq": [
+    {
+      "q": "Puis-je calculer l'écart d'âge entre plus de deux personnes?",
+      "a": "Cette calculatrice gère deux dates de naissance par calcul. Pour comparer trois personnes ou plus, exécutez des calculs par paires. Pour les projets de généalogie, une simple feuille de calcul avec des dates de naissance et des formules par paires peut visualiser la structure par âge complète à la fois. Exécutez autant de calculs par paires que nécessaire. Chacun prend moins de dix secondes et fonctionne hors ligne une fois la page chargée."
+    },
+    {
+      "q": "Comment les années bissextiles sont-elles traitées dans le calcul?",
+      "a": "Le calculateur de différence d'âge tient pleinement compte des années bissextiles lors du calcul de l'écart précis. Si l'intervalle entre deux dates de naissance inclut le 29 février, le jour supplémentaire est inclus dans le décompte total. L'outil utilise l'algorithme du calendrier grégorien qui applique correctement la règle des quatre ans, l'exception des 100 ans et l'exception des 400 ans pour la détermination des années bissextiles. Les résultats sont exacts au jour le jour."
+    },
+    {
+      "q": "Pourquoi la calculatrice affiche-t-elle les mois et les jours en plus des années?",
+      "a": "Exprimer la différence d'âge en années seulement perd de sa précision et peut être trompeur. Considérons deux personnes nées le 15 mars 1990 et le 20 septembre 1992. Une simple soustraction donne 2 ans mais l'écart réel est de 2 ans 6 mois et 5 jours. Dans la recherche sur la famille, la vérification de l'âge légal et les études médicales, ce niveau de précision est important. La répartition complète en mois et en jours révèle également des tendances intéressantes. Le nombre de semaines est utile pour la planification des soins du nourrisson."
+    },
+    {
+      "q": "Que signifie l'étiquette contextuelle?",
+      "a": "Les étiquettes contextuelles sont des catégorisations légères basées sur la recherche démographique et non sur des jugements. À moins de 2 ans d'intervalle, il y a des pois en gousse. 2 à 5 ans est la fourchette classique des frères et sœurs reflétant l'espacement le plus courant dans les familles à deux enfants. de 5 à 15 ans, le mentor rencontre le mentoré où l'aîné prend souvent des conseils. 15 à 25 ans est un grand écart familial où les enfants s'étendent jusqu'aux années parentales ultérieures des parents. 25 à 35 ans est un écart de génération comparable à l'espacement parent-enfant. 35 ans et plus est une génération de bonus observée dans les relations avec les grands-parents. Ces étiquettes sont des déclencheurs de conversation."
+    }
+  ],
+  "disclaimer": "Cette calculatrice fournit uniquement des résultats mathématiques et n'est pas destinée à la documentation légale ou à la vérification officielle de l'âge.",
+  "keywords": [
+    "différence d'âge",
+    "calculateur d'écart d'âge",
+    "combien d'années",
+    "années entre",
+    "écart entre frères et sœurs"
+  ],
+  "examples": [
+    {
+      "input": "Personne A le 15 mars 1990 et Personne B le 20 septembre 1992",
+      "calculation": "2 ans 6 mois 5 jours",
+      "result": "Écart 2 ans 6 mois 5 jours"
+    },
+    {
+      "input": "Personne A 1er janvier 1975 et Personne B 1er janvier 2020",
+      "calculation": "45 ans",
+      "result": "Écart de 45 ans"
+    }
+  ]
+}

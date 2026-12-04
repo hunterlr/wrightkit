@@ -1,0 +1,59 @@
+{
+  "title": "Validateur JSON",
+  "intro": "Validez instantanément les données JSON pour les erreurs de syntaxe avec notre validateur et linter en ligne gratuits. Collez n'importe quelle chaîne JSON pour obtenir un retour immédiat sur sa validité, avec des rapports précis sur l'emplacement des erreurs, y compris les numéros de ligne, les positions des colonnes et les décalages de caractères exacts. Que vous vérifiiez des fichiers de configuration, déboguiez des charges utiles de demande/réponse d'API, vérifiiez les exportations de données, validiez JSON soumis par l'utilisateur ou appliquiez la conformité au format JSON dans les pipelines CI/CD, cet outil fournit une validation complète conformément à la spécification JSON RFC 8259 avec des messages d'erreur utiles et des suggestions de correctifs rapides.",
+  "whatIs": "JSON Validator est un outil complet de vérification et de validation de la syntaxe qui vérifie si les données JSON sont conformes à la spécification JSON RFC 8259 (la norme officielle pour le format JSON). Contrairement aux simples outils d'analyse et d'affichage, notre validateur fournit des informations de diagnostic détaillées sur les échecs de validation: numéros de ligne exacts où les erreurs se produisent, positions des colonnes mettant en évidence le caractère problématique, description de ce qui s'est mal passé (virgule manquante, virgule de fin, chaîne non fermée, séquence d'échappement invalide, etc.), des suggestions sur la façon de résoudre les problèmes courants et une comparaison avant/après montrant le JSON corrigé. Le validateur prend en charge à la fois le mode strict (conformité stricte à la RFC 8259 sans commentaires de fin ni commentaires) et le mode indulgent (autorisant les fonctionnalités JSON5 telles que les commentaires, les virgules de fin, les clés sans guillemets et les guillemets simples). Pour un JSON valide, il affiche un indicateur de réussite ainsi que le résumé de la structure analysée (nombre de clés, profondeur d'imbrication, taille totale). Pour JSON non valide, il intercepte et signale tous les types d'erreur de la spécification JSON avec un maximum de détails pour accélérer le débogage.",
+  "howToUse": [
+    "Collez vos données JSON dans la grande zone de texte d'entrée, téléchargez un .fichier json à partir de votre machine locale, ou faites glisser et déposez un fichier directement dans la zone de saisie",
+    "Sélectionnez le mode de validation: strict (conformité exacte à la RFC 8259) ou indulgent (autorisant les fonctionnalités JSON5 telles que les commentaires et les virgules de fin), puis cliquez sur le bouton Valider",
+    "Examinez le panneau des résultats de validation: une coche verte avec un résumé structurel indique un JSON valide, tandis qu'un indicateur d'erreur rouge indique les détails d'erreur spécifiques pour un JSON invalide",
+    "Si des erreurs sont détectées, examinez le rapport d'erreurs indiquant le numéro de ligne exact, la position de la colonne et la description de chaque erreur de syntaxe avec des suggestions de correctifs",
+    "Utilisez le bouton Correctif suggéré pour appliquer des corrections automatiques lorsque cela est possible, ou copiez le JSON valide formaté pour l'utiliser dans votre application"
+  ],
+  "faq": [
+    {
+      "q": "Quelles sont les erreurs de syntaxe JSON les plus courantes et comment le validateur aide-t-il à les corriger?",
+      "a": "Les erreurs de syntaxe JSON les plus courantes incluent: les virgules de fin (la dernière virgule avant ] ou } qui ne sont pas autorisées dans JSON strict), les virgules manquantes entre les éléments du tableau ou les propriétés de l'objet (oubli du séparateur de virgules), les noms de propriétés sans guillemets ou entre guillemets simples (JSON nécessite des guillemets doubles pour toutes les clés), littéraux de chaîne non fermés (il manque le guillemet de fin, souvent en raison de caractères spéciaux), séquences d'échappement invalides (\\q, \\x sans chiffres hexadécimaux, etc.), crochets et accolades manquants ou incompatibles (incompatibilité structurelle entre [/{ et]/}) et jetons inattendus (comme JavaScript indéfini, NaN ou appels de fonction qui ne sont pas JSON valides). Le validateur identifie chaque erreur avec la ligne et la colonne exactes, explique ce qui n'a pas fonctionné et, pour de nombreuses erreurs courantes, propose une correction automatique que vous pouvez appliquer en un seul clic."
+    },
+    {
+      "q": "Quelle est la différence entre les modes de validation stricts et indulgents?",
+      "a": "Le mode strict applique la conformité exacte à la RFC 8259: seules les chaînes entre guillemets doubles, les noms de propriété doivent être entre guillemets doubles, aucun commentaire autorisé, aucune virgule de fin, aucun contenu de fin après la valeur racine et seul null est autorisé (non indéfini ou NaN). C'est le mode à utiliser lors de la validation JSON pour les API, les bases de données et les systèmes de production qui nécessitent une conformité standard absolue. Le mode indulgent (compatible JSON5) autorise: les commentaires (à la fois // une seule ligne et / * * / plusieurs lignes), les virgules de fin dans les tableaux et les objets, les clés sans guillemets (si les identifiants JavaScript sont valides), les chaînes entre guillemets simples, les chaînes multilignes, les décimales de début ou de fin dans les nombres et les formats de nombres supplémentaires (hexadécimal, infini positif). Utilisez le mode indulgent pour les fichiers de configuration (TypeScript tsconfig.paramètres json, ESLint, VS Code) et des situations où les humains écrivent JSON à la main et bénéficient d'une syntaxe détendue."
+    },
+    {
+      "q": "Comment le validateur gère-t-il les données JSON contenant des caractères spéciaux et des encodages?",
+      "a": "Le validateur gère tous les caractères UTF-8 / Unicode et les encode de manière appropriée dans les rapports d'erreurs. Les scénarios courants incluent: les caractères échappés à l'intérieur des chaînes (\\n, \\t, \\\\, \\\", \\/ et \\uXXXX Les échappements Unicode doivent être valides), les caractères Unicode littéraux (Chinois, Japonais, Arabe, emoji sont valides dans les chaînes JSON sans échappement), les caractères de nomenclature (Marque d'ordre des octets) au début des fichiers interrompent souvent l'analyse (le validateur détecte et signale la présence de nomenclature) et les séquences d'octets UTF-8 invalides (le validateur les intercepte avant le début de l'analyse JSON). Pour les rapports d'erreurs, l'outil normalise la position de l'erreur pour tenir compte des caractères multioctets afin que les numéros de colonne soient exacts même avec un contenu multilingue. Lors de la correction des erreurs, le validateur échappe correctement tous les caractères qui doivent être échappés dans les chaînes JSON."
+    },
+    {
+      "q": "Puis-je intégrer cette validation JSON dans mon pipeline CI/CD ou mon workflow de développement?",
+      "a": "Oui, la validation JSON devrait faire partie de chaque flux de travail de développement. Pour les pipelines CI / CD, utilisez des validateurs de ligne de commande tels que ajv-cli pour Python jsonschema ou eslint-plugin-json pour les hooks de pré-validation qui valident les fichiers JSON avant la validation. Pour notre validateur en ligne, vous pouvez l'utiliser comme une vérification manuelle rapide. Pour une utilisation programmatique, intégrez la validation JSON dans votre application avec des bibliothèques d'analyse JSON rapides (JSON.analyser en JavaScript, json.Célibataire dans Go, json.charges en Python) qui jettent des erreurs claires sur une entrée invalide. Dans les éditeurs de code, utilisez la prise en charge du langage JSON (VS Code a une validation JSON intégrée avec la prise en charge du schéma JSON) qui fournit une mise en évidence des erreurs en temps réel et IntelliSense. Pour le développement d'API, appliquez la validation JSON au niveau de la passerelle: des frameworks d'API comme Express.js, FastAPI et Spring Boot peuvent valider JSON entrant par rapport aux schémas avant d'atteindre votre logique métier."
+    },
+    {
+      "q": "Que dois-je faire si la validation réussit mais que mon JSON ne fonctionne pas dans mon application?",
+      "a": "Si la validation réussit mais que votre application ne parvient toujours pas à utiliser correctement le JSON, le problème dépasse probablement la syntaxe: incompatibilités de type (le JSON est valide mais votre code attend un nombre lorsqu'une chaîne est fournie), violations de schéma (le JSON est syntaxiquement valide mais ne correspond pas à la structure attendue, comme des champs obligatoires manquants ou une imbrication incorrecte), problèmes d'encodage (le fichier peut être analysé correctement mais l'application le reçoit avec une spécification d'encodage incorrecte), limitations de taille (un JSON très volumineux peut dépasser les limites de taille corporelle HTTP ou la taille des champs de la base de données), erreurs sémantiques (JSON valide mais données invalides comme un champ d'e-mail contenant pas un e-mail) et les incompatibilités de version (la structure JSON a changé mais votre code attend l'ancien schéma). Pour déboguer ces problèmes: validez par rapport à un schéma JSON (pas seulement la syntaxe), vérifiez que l'en-tête Content-Type est application/json lors de l'envoi via HTTP, vérifiez que les types de champs correspondent à ce que votre code attend et testez avec le JSON exact que votre application reçoit (pas une version reformatée)."
+    }
+  ],
+  "keywords": [
+    "validateur json",
+    "peluche json",
+    "valider json",
+    "vérification de la syntaxe json",
+    "vérification des erreurs json",
+    "validateur de format json",
+    "analyseur json",
+    "vérificateur json"
+  ],
+  "seoTitle": "Validateur JSON",
+  "seoDescription": "Validez, formatez et embellissez les données JSON en ligne. Détectez instantanément les erreurs avec des numéros de ligne et de colonne précis.",
+  "seoKeywords": "validateur json, formateur json, linter json, valider json en ligne, embellisseur json, analyseur json",
+  "examples": [
+    {
+      "input": "JSON: {\"nom\": \"Jean\", \"âge\": 30 ans}",
+      "calculation": "Parse with JSON.parse → Catch syntax errors → Report line:column",
+      "result": "✓ Valid JSON (2 keys, 1 level)"
+    },
+    {
+      "input": "JSON: {nom: \"John\"} (clé non citée)",
+      "calculation": "Detect missing quotes → Identify position → Error message",
+      "result": "✗ Invalid: Property names must be quoted (line 1, col 2)"
+    }
+  ]
+}

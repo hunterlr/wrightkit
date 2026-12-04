@@ -1,0 +1,70 @@
+{
+  "title": "Convertisseur XML en JSON",
+  "seoTitle": "Convertisseur XML en JSON",
+  "seoDescription": "Convertissez instantanément les données XML au format JSON. Outil en ligne gratuit qui gère automatiquement les attributs, les éléments imbriqués",
+  "seoKeywords": "convertir xml en json, convertir xml en json, convertisseur xml json, xml2json, json à partir de xml, analyser xml en json",
+  "intro": "Vous travaillez avec des API héritées, des fichiers de configuration ou des exportations de données qui utilisent le format XML? Notre convertisseur XML en JSON transforme n'importe quel document XML valide en JSON propre et structuré — instantanément, entièrement dans votre navigateur. Que vous modernisiez une réponse de service basée sur SOAP, analysiez un flux RSS, convertissiez des ressources de chaîne Android ou essayiez simplement de donner un sens à un fichier de configuration XML détaillé, cet outil élimine les frictions liées à la traduction du format. Collez votre XML, cliquez sur Convertir et obtenez un JSON correctement formaté avec des attributs, du contenu textuel, des éléments imbriqués et des espaces de noms correctement gérés. Aucune donnée ne quitte jamais votre ordinateur — la conversion se fait côté client, ce qui la rend sûre pour les fichiers de configuration sensibles, les clés API ou les données personnelles.",
+  "whatIs": "XML (eXtensible Markup Language) et JSON (JavaScript Object Notation) sont deux des formats d'échange de données les plus utilisés sur le Web. XML utilise une structure hiérarchique basée sur des balises similaire à HTML, avec des balises d'ouverture et de fermeture, des attributs dans les balises et la prise en charge des espaces de noms et des sections CDATA. JSON utilise une structure de paire clé-valeur plus simple dérivée de la syntaxe d'objet JavaScript. Les deux peuvent représenter des données hiérarchiques, mais JSON est nettement plus compact et plus facile à analyser nativement pour les applications basées sur JavaScript.\n\nLa conversion entre les deux formats est une exigence courante dans le développement Web moderne. De nombreux systèmes d'entreprise hérités (API SOAP, assertions SAML, documents Microsoft Office, ressources XML Android) utilisent encore XML, tandis que les API REST modernes, les bases de données NoSQL et les frameworks frontaux préfèrent massivement JSON. La conversion n'est pas toujours un à un: les attributs XML deviennent des propriétés avec un préfixe (comme @attribute), le contenu textuel peut nécessiter sa propre propriété (comme #text), les éléments répétés deviennent des tableaux et les espaces de noms ajoutent de la complexité. Notre outil gère automatiquement tous ces cas extrêmes, produisant un JSON propre qui préserve la structure complète et les données de votre document XML d'origine.\n\nLa conversion s'exécute entièrement dans votre navigateur à l'aide d'un analyseur XML JavaScript pur — aucun téléchargement de serveur requis. Cela signifie que les données sensibles ne quittent jamais votre appareil, que la conversion est instantanée quelle que soit la taille du fichier (dans les limites de la mémoire du navigateur) et que vous pouvez utiliser l'outil hors ligne une fois la page chargée.",
+  "howToUse": [
+    "Collez votre contenu XML dans le panneau de gauche — vous pouvez le copier à partir d'un fichier, d'une réponse API ou de n'importe quelle source de texte",
+    "Assurez-vous que votre XML est bien formé (balises correctement imbriquées, éléments fermés — - un XML mal formé produira un message d'erreur",
+    "Cliquez sur le bouton \"Convertir en JSON\" pour transformer le XML en format JSON structuré",
+    "Affichez le JSON converti dans le panneau de droite — les attributs sont préfixés par@, le contenu textuel utilise #text, les balises répétées deviennent des tableaux",
+    "Utilisez le bouton Copier pour copier le résultat JSON dans votre presse-papiers ou le télécharger en tant que .fichier json",
+    "Si vous avez besoin de la transformation inverse, passez à notre outil JSON en XML pour reconvertir JSON au format XML"
+  ],
+  "faq": [
+    {
+      "q": "Qu'arrive-t-il aux attributs XML lors de la conversion?",
+      "a": "Les attributs XML (comme id='123' ou class='active' dans <element id='123' class='active'>) deviennent des propriétés JSON préfixées par le symbole @ par défaut. Par exemple, <book id= ' 42 'lang=' en ' > devient { '@id': '42', '@lang': 'en', ... } en JSON. Cette convention permet de distinguer les attributs des éléments enfants. Le contenu textuel d'un élément qui possède également des attributs est stocké dans une propriété spéciale # text. Ainsi, < name priority='high'>John < / name> devient { '@priority': 'high', '#text': 'John' }. Il s'agit de la convention standard utilisée par la plupart des bibliothèques XML vers JSON (y compris le nœud xml2js populaire.package js) et facilite la distinction entre les métadonnées d'un élément (attributs) et son contenu réel (texte)."
+    },
+    {
+      "q": "L'outil gère-t-il correctement les espaces de noms XML?",
+      "a": "Oui. Les espaces de noms XML (les déclarations xmlns: prefix= ' URI ' que vous voyez dans des documents tels que les enveloppes SOAP, les fichiers SVG ou les assertions SAML) sont conservés pendant la conversion. Un élément d'espace de noms comme < soap: Envelope xmlns: soap='http://schemas.xmlsoap.org/soap/envelope /' > les informations d'espace de noms seront conservées dans la sortie JSON. Le préfixe est conservé dans le nom de la clé (par exemple, 'soap: Envelope' reste tel quel ou est étendu à l'URI complet en fonction de la configuration). Les déclarations d'espace de noms apparaissant sous forme d'attributs (@xmlns: soap)sont traitées comme les autres attributs. Ceci est important lorsque vous travaillez avec des documents XML complexes tels que des fichiers WSDL, Microsoft Office Open XML ou le format KML de Google — qui dépendent tous fortement des espaces de noms pour l'identification des éléments."
+    },
+    {
+      "q": "Puis-je convertir des fichiers XML très volumineux?",
+      "a": "L'outil gère confortablement des fichiers jusqu'à plusieurs mégaoctets, mais des documents XML extrêmement volumineux (50 Mo et plus) peuvent entraîner des problèmes de mémoire du navigateur ou ralentir la conversion. Étant donné que l'analyse se fait entièrement dans votre navigateur à l'aide de JavaScript, les performances dépendent de la RAM et du PROCESSEUR disponibles sur votre appareil. Pour les cas d'utilisation typiques-réponses API (généralement inférieures à 500 Ko), fichiers de configuration, flux RSS, documents SVG-vous verrez une conversion quasi instantanée même pour les fichiers contenant des milliers d'éléments. Si vous atteignez des limites de performances avec des fichiers volumineux, essayez de diviser le XML en morceaux plus petits (par élément parent), ou utilisez un outil de ligne de commande comme xmlstarlet ou la bibliothèque xmltodict de Python pour le traitement côté serveur. Pour les conversions par lots de nombreux fichiers, envisagez de créer un script avec xmllint ou Saxon."
+    },
+    {
+      "q": "My XML uses CDATA sections — will those be preserved?",
+      "a": "Oui. Sections CDATA (<![CDATA [contenu pouvant contenir<, > et non échappé]]>) sont traités comme du contenu textuel normal lors de la conversion. Dans le JSON résultant, le contenu CDATA devient une simple valeur de chaîne sans les marqueurs CDATA. C'est un comportement attendu — CDATA est juste un moyen d'inclure du texte contenant des caractères qui auraient autrement besoin d'échappement XML. Le contenu réel est conservé exactement tel quel. Si votre application a spécifiquement besoin de suivre quel texte provient des sections CDATA (rare, mais certains systèmes hérités s'en soucient), vous auriez besoin d'un analyseur plus sophistiqué qui préserve ces métadonnées. Pour 99% des cas d'utilisation, traiter CDATA comme du contenu textuel normal est le comportement correct."
+    },
+    {
+      "q": "Mes données sont-elles en sécurité? Le XML est-il téléchargé n'importe où?",
+      "a": "Absolument pas. Toutes les conversions se font localement dans votre navigateur en utilisant JavaScript. Vos données XML ne sont jamais téléchargées sur un serveur, stockées dans une base de données ou transmises sur le réseau. Lorsque vous fermez l'onglet ou que vous vous éloignez, les données ont disparu. Cela rend l'outil sûr pour la conversion de documents contenant des informations sensibles: clés API dans les fichiers de configuration, données personnelles dans les exportations XML, informations d'identification système internes ou structures de données propriétaires. Vous pouvez le vérifier en ouvrant l'onglet Réseau de votre navigateur — vous ne verrez aucune demande lorsque vous cliquez sur Convertir. Pour une assurance de sécurité supplémentaire, vous pouvez vous déconnecter entièrement d'Internet et l'outil fonctionnera toujours parfaitement."
+    }
+  ],
+  "keywords": [
+    "xml à json",
+    "convertir du xml en json",
+    "convertisseur xml json",
+    "xml2json et",
+    "json à partir de xml",
+    "analyse xml",
+    "transformation xml",
+    "convertisseur de format de données",
+    "xml vers json en ligne",
+    "convertisseur xml gratuit",
+    "conversion de données xml",
+    "convertisseur json",
+    "conversion de données api",
+    "structure xml en json",
+    "outils de développement web",
+    "échange de données",
+    "analyseur xml en ligne",
+    "convertisseur de configuration"
+  ],
+  "examples": [
+    {
+      "input": "XML:<utilisateur> < nom>Jean< / nom> < âge>30< / âge > < / utilisateur>",
+      "calculation": "Parse XML DOM → Convert elements to key-value → Handle attributes",
+      "result": "{utilisateur: {nom: \"John\", âge:\"30\"}}"
+    },
+    {
+      "input": "XML avec attrs:<id d'élément=\"1\" actif=\"vrai\"> < nom>Widget< / nom > < / élément>",
+      "calculation": "Separate @attributes from child nodes → Map",
+      "result": "{élément: {@id: \"1\",@actif: \"vrai\", nom: \"Widget\"}}"
+    }
+  ]
+}

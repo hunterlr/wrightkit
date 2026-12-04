@@ -1,0 +1,62 @@
+{
+  "seoTitle": "CSS-Flexbox-Generator",
+  "seoDescription": "Erstellen Sie CSS-Flexbox-Layouts visuell. Legen Sie Richtung, Ausrichtung, Umbruch, Lücke und Reihenfolge fest.",
+  "seoKeywords": "css-Flexbox-Generator, Flexbox-Layout-Tool, Flexbox-CSS, Flexeigenschaften, Flexausrichtung, flexbox online",
+  "keywords": [
+    "CSS",
+    "Flexbox",
+    "Flex",
+    "Layout",
+    "Ausrichtung"
+  ],
+  "title": "CSS-Flexbox-Generator",
+  "intro": "Haben Sie Probleme mit der Flexbox-Ausrichtung? Unser kostenloser CSS Flexbox Generator ermöglicht es Ihnen, Flex-Container-Layouts visuell zu entwerfen und produktionsreifen CSS-Code zu exportieren. Stellen Sie einfach die Flex-Richtung, justify-content, align-items, flex-wrap, gap und andere Eigenschaften mit intuitiven Bedienelementen ein – eine Live-Vorschau aktualisiert sich sofort, sodass Sie genau sehen können, wie Ihr Layout aussehen wird. Egal, ob Sie eine Navigationsleiste, ein Kartenraster, ein Div zentrieren (endlich!) oder ein komplexes Dashboard-Layout erstellen – dieses Tool macht Flexbox vorhersehbar und lesbar. Kein Raten mehr über Werte oder Kämpfe mit Margin-Hacks. Ziehen Sie einfach, passen Sie an und kopieren Sie die saubere CSS-Ausgabe.",
+  "whatIs": "Flexbox (CSS Flexible Box Layout) ist eine eindimensionale Layout-Methode zum Anordnen von Elementen in Zeilen oder Spalten. Sie löst viele klassische CSS-Probleme: vertikale Zentrierung, gleich hohe Spalten, Neuanordnung von Elementen ohne Änderung des HTML-Codes und effiziente Verteilung von verbleibendem Platz.\n\nKernkonzepte:\n• Flex-Container – das Elternelement mit display: flex. Alle direkten Kinder werden zu Flex-Elementen.\n• Hauptachse – die primäre Richtung, entlang der die Elemente fließen, gesteuert durch flex-direction (row | row-reverse | column | column-reverse).\n• Querachse – die senkrechte Richtung. Die Ausrichtung hier wird durch align-items (für einzelne Zeilen) und align-content (für mehrzeilige) gesteuert.\n• justify-content – richtet Elemente entlang der Hauptachse aus. Optionen umfassen flex-start, flex-end, center, space-between, space-around, space-evenly.\n• align-items – richtet Elemente entlang der Querachse aus. Optionen umfassen stretch, flex-start, flex-end, center, baseline.\n• flex-wrap – steuert, ob Elemente in neue Zeilen umbrechen (nowrap | wrap | wrap-reverse).\n• gap – Abstand zwischen Elementen, ersetzt die Notwendigkeit von margin-Hacks.\n\nEinzelne Flex-Elemente können auch mit flex-grow, flex-shrink, flex-basis, align-self und order gesteuert werden. Die Kurzform flex: 1 entspricht flex: 1 1 0%.\n\nDie Browserunterstützung ist universell – alle modernen Browser unterstützen Flexbox ohne Präfixe. Die Spezifikation ist seit 2012 stabil und daher für den Produktionseinsatz sicher.",
+  "howToUse": [
+    "Öffnen Sie den CSS Flexbox Generator. Ein Beispielcontainer mit mehreren untergeordneten Elementen erscheint auf der Leinwand.",
+    "Legen Sie die Containereigenschaften fest: Wählen Sie flex-direction (row oder column), wählen Sie justify-content und align-items aus Dropdown-Menüs, aktivieren/deaktivieren Sie flex-wrap, wenn Elemente in neue Zeilen überlaufen sollen.",
+    "Abstand anpassen: Verwenden Sie den Abstandsschieberegler, um einen einheitlichen Abstand zwischen den Elementen festzulegen, oder legen Sie benutzerdefinierte Margin-/Padding-Werte für einzelne Elemente fest.",
+    "Konfigurieren Sie untergeordnete Elemente: Legen Sie für jedes Flex-Element die Werte flex-grow, flex-shrink, flex-basis fest oder verwenden Sie die Kurzschreibweise. Ändern Sie die Reihenfolge, um die visuelle Anordnung zu ändern, ohne das HTML zu berühren.",
+    "Experimentieren Sie mit Ausrichtungsüberschreibungen: Verwenden Sie align-self für einzelne Elemente, um die align-items-Einstellung des Containers für dieses spezifische Element zu überschreiben.",
+    "Kopieren Sie die generierte CSS-Ausgabe. Der Code enthält display: flex, alle konfigurierten Eigenschaften und optionale Herstellerpräfixe. Fügen Sie es in Ihr Stylesheet ein und Sie sind fertig."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen Flex und Grid?",
+      "a": "Flexbox ist eindimensional - es ordnet Elemente entlang einer einzelnen Achse (Zeile ODER Spalte) an. CSS Grid ist zweidimensional - es verarbeitet Zeilen UND Spalten gleichzeitig. Verwenden Sie Flexbox für lineare Layouts wie Navigationsleisten, Schaltflächengruppen oder zentrierende Inhalte. Verwenden Sie Grid für ganzseitige Layouts, komplexe Kartenraster oder jedes Design, das eine präzise Kontrolle über Zeilen und Spalten erfordert. Viele reale Layouts kombinieren beides: Raster für die gesamte Seitenstruktur, Flexbox für die Ausrichtung auf Komponentenebene."
+    },
+    {
+      "q": "Wie zentriere ich ein Div mit Flexbox?",
+      "a": "Wenden Sie display: flex auf den übergeordneten Container an und setzen Sie dann justify-content: center für horizontale Zentrierung und align-items: center für vertikale Zentrierung. Das war's — keine absolute Positionierung, keine negativen Ränder, kein JavaScript. Dies ist DER kanonische Anwendungsfall für Flexbox und funktioniert zuverlässig in allen Browsern. Wenn Sie ein einzelnes Kind zentrieren, ist dieser Ansatz einfacher und robuster als jede andere Methode."
+    },
+    {
+      "q": "Was bedeutet flex: 1 genau?",
+      "a": "flex: 1 ist eine Abkürzung für flex: 1 1 0% — bedeutet flex-grow: 1, flex-shrink: 1, flex-basis: 0%. Dies weist das Element an, nach Bedarf zu wachsen und zu schrumpfen, beginnend mit der Breite Null. Wenn mehrere Geschwister flex: 1 haben, erhalten sie jeweils einen gleichen Anteil des verbleibenden Platzes. Wenn ein Element flex: 2 und andere flex: 1 hat, erhält das erste Element den doppelten Anteil an freiem Speicherplatz im Vergleich zu seinen Geschwistern."
+    },
+    {
+      "q": "Wann sollte ich Lücke anstelle von Rand verwenden?",
+      "a": "Verwenden Sie gap (Zeilen- und Spaltenabstand), wenn Sie einen Abstand zwischen Flex-Elementen wünschen. Die Lücke gilt nur zwischen Geschwistern - sie schafft keinen zusätzlichen Platz an den Rändern des Containers. Dies ist ein wesentlicher Vorteil gegenüber dem Rand, der überall Platz schafft, einschließlich des ersten und letzten Elements. Mit gap benötigen Sie keine :last-child oder :not(:last-child) Selektoren mehr, um nachgestellte Ränder zu entfernen. Gap funktioniert seit 2021 in allen modernen Browsern."
+    },
+    {
+      "q": "Kann ich die visuelle Reihenfolge von Elementen ändern, ohne HTML zu ändern?",
+      "a": "Jawohl! Verwenden Sie die Bestelleigenschaft für Flex-Artikel. Der Standardauftragswert ist 0. Elemente mit niedrigeren Bestellwerten werden zuerst angezeigt, unabhängig von ihrer Position in der HTML-Quelle. Wenn Sie beispielsweise Reihenfolge: -1 festlegen, wird ein Element an den Anfang verschoben. Dies ist nützlich für responsives Design - möglicherweise möchten Sie, dass eine Seitenleiste unter dem Inhalt auf dem Handy, aber daneben auf dem Desktop angezeigt wird. Beachten Sie, dass die Reihenfolge nur die visuelle Darstellung ändert. Es ändert nicht die DOM-Reihenfolge oder die Tabulatorreihenfolge für die Tastaturnavigation."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Direction: row, Justify: space-between, Align: center, Gap: 16px",
+      "calculation": "Set main axis horizontal → Distribute items with equal spacing → Vertically center",
+      "result": "display:flex; flex-direction:row; justify-content:space-between; align-items:center; gap:16px"
+    },
+    {
+      "input": "Direction: column, Wrap: wrap, Align-items: stretch",
+      "calculation": "Vertical stacking → Allow wrapping → Stretch items to full width",
+      "result": "display:flex; flex-direction:column; flex-wrap:wrap; align-items:stretch"
+    },
+    {
+      "input": "3 items with flex-grow: 1, 2, 1",
+      "calculation": "Total grow ratio = 1+2+1=4 → Item1=25%, Item2=50%, Item3=25%",
+      "result": "Item widths: 25% | 50% | 25%"
+    }
+  ]
+}

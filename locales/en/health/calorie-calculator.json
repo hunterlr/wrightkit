@@ -1,0 +1,87 @@
+{
+  "title": "Calorie Calculator",
+  "seoTitle": "Calorie Calculator",
+  "quickAnswer": "Estimate daily calorie needs from weight, height, age, sex, and activity level using the Mifflin-St Jeor equation. The tool shows both BMR and TDEE for the selected activity level. Free, no signup, and everything runs in your browser.",
+  "seeAlso": [
+    {
+      "href": "/health/bmr-calculator/",
+      "label": "BMR calculator"
+    },
+    {
+      "href": "/health/tdee-macro-calculator/",
+      "label": "TDEE and macros"
+    },
+    {
+      "href": "/health/bmi-calculator/",
+      "label": "BMI calculator"
+    }
+  ],
+  "seoDescription": "Calculate your daily calorie needs for weight loss, maintenance, or muscle gain. Based on age, gender, weight, height, and activity level. Free TDEE calculator.",
+  "seoKeywords": "Calculate your daily calorie needs for weight maintenance, loss, or gain. Based on your age, gender, activity level, and goals.",
+  "intro": "Whether you want to shed a few pounds, fuel up for marathon training, or simply stop guessing how much you should eat, knowing your daily calorie needs is the foundation that everything else is built on. Our calorie calculator does the math for you — using the same evidence-based equations dietitians use — to tell you exactly how many calories your body needs to lose, maintain, or gain weight. Just tell us your age, gender, height, weight, how active you are, and what your goal is. In seconds, you get a personalized daily calorie target along with a realistic timeline. No confusing spreadsheets, no outdated charts, no generic advice that treats a 25-year-old athlete the same as a 55-year-old office worker. This tool gives you a number rooted in your actual life.",
+  "whatIs": "A calorie is a unit of energy — specifically, the amount of energy required to raise the temperature of one gram of water by one degree Celsius. In nutrition, we use kilocalories (kcal, often written as Calories with a capital C) to describe the energy content of food and the energy cost of bodily functions and physical activity. Your daily calorie needs represent the total energy expenditure required to maintain your current weight, accounting for your basal metabolic rate ( calories burned at rest), physical activity, and the thermic effect of food (calories burned digesting and processing what you eat).\n\nTo lose weight, you must create a calorie deficit — consuming fewer calories than your body expends. A deficit of 3,500 calories theoretically equals about one pound of fat, though real-world weight loss is rarely that linear. To gain weight, you need a calorie surplus. The size of your deficit or surplus determines the speed of change, but extreme deficits (below 1,200 calories for women or 1,500 for men without medical supervision) risk muscle loss, nutrient deficiencies, and metabolic slowdown.\n\nOur calculator estimates your Total Daily Energy Expenditure (TDEE) using the Mifflin-St Jeor BMR equation multiplied by an activity factor, then adjusts based on your goal. A moderate 500-calorie deficit produces about one pound of weight loss per week — sustainable for most people without excessive hunger or energy crashes. More aggressive deficits may work short term but often backfire through binge cycles and metabolic adaptation.",
+  "formula": [
+    "Men: BMR = 10 × kg + 6.25 × cm − 5 × age + 5",
+    "Women: BMR = 10 × kg + 6.25 × cm − 5 × age − 161",
+    "TDEE = BMR × activity factor (1.2 sedentary to 1.9 extra active)"
+  ],
+  "howToUse": [
+    "Enter your gender, age, height, and weight. These four inputs determine your Basal Metabolic Rate — the foundation upon which all additional calorie needs are calculated.",
+    "Select your activity level honestly. Sedentary means desk job with little exercise; lightly active is 1 to 3 days of exercise per week; moderately active is 3 to 5 days; very active is 6 to 7 days of hard training. Most people overestimate their activity level, so when in doubt, go with the lower option to avoid overfeeding.",
+    "Choose your weight goal: lose weight, maintain current weight, or gain weight (muscle). Each goal applies a different mathematical adjustment to your TDEE.",
+    "Select your preferred rate of change. A moderate pace (0.25 to 0.5 kg per week) minimizes muscle loss and is more sustainable long term. Aggressive rates (1 kg or more per week) may produce faster results but risk muscle catabolism and rebound weight gain.",
+    "Review your personalized result. The calculator displays your recommended daily calorie intake, macronutrient split suggestions, and an estimated timeline to reach your goal weight.",
+    "Put the number into practice using a food tracking app like MyFitnessPal, Cronometer, or Lose It. Weigh and log your food accurately for at least one to two weeks to calibrate your intuition before relying on eyeballing portions.",
+    "Reassess every four to six weeks. As your weight changes, so do your calorie needs. A person at 180 pounds burns fewer calories than the same person at 160 pounds. Adjust your intake downward as you lose weight (or upward as you gain) to keep progress moving."
+  ],
+  "faq": [
+    {
+      "q": "How many calories should I eat to lose weight?",
+      "a": "Start by calculating your TDEE and subtracting 300 to 500 calories. For a moderately active woman with a TDEE of 2,000 calories, a daily intake of 1,500 to 1,700 calories typically produces gradual, sustainable weight loss. For a moderately active man with a TDEE of 2,700 calories, aim for 2,200 to 2,400 calories. Never drop below 1,200 calories per day for women or 1,500 for men without medical supervision, as going lower risks nutrient deficiencies, muscle loss, gallstones, and hormonal disruption."
+    },
+    {
+      "q": "Do calories from different foods count equally?",
+      "a": "In terms of pure energy balance, a calorie is a calorie — 500 calories from broccoli and 500 calories from ice cream have the same energy content. But in terms of satiety, hormones, and body composition, they are vastly different. Protein and fiber keep you full longer, protein has a higher thermic effect (your body burns 20 to 30 percent of protein calories just digesting it), and ultra-processed foods are engineered to override your natural satiety signals. This is why 2,000 calories from whole foods tends to support fat loss while 2,000 calories from processed foods often does not."
+    },
+    {
+      "q": "Should I count calories every day forever?",
+      "a": "Not necessarily. Many people use calorie counting as a short-term education tool — tracking for 2 to 4 weeks teaches you what realistic portions look like and where hidden calories sneak in (cooking oils, sauces, beverages). After developing this awareness, some people transition to intuitive eating habits built on that foundation. Others prefer to continue tracking loosely, especially during aggressive diet phases. The key is that counting calories should serve your life, not consume it. If tracking triggers obsessive behavior, consider working with a registered dietitian instead."
+    },
+    {
+      "q": "Why am I not losing weight despite a calorie deficit?",
+      "a": "If the scale is not moving despite consistent tracking, the most common culprits are underestimating intake (not measuring oils, sauces, bites, licks, and tastes), water retention masking fat loss (common when starting a new exercise program or eating more sodium), or metabolic adaptation slowing your TDEE over time. Also, muscle gain alongside fat loss can keep weight stable while your body composition improves. If you have truly been in a deficit for three to four weeks with zero change, reassess your actual intake versus expenditure and consider consulting a healthcare provider to rule out hormonal issues like thyroid dysfunction or PCOS."
+    },
+    {
+      "q": "Can I eat anything as long as I stay within my calories?",
+      "a": "Technically yes for weight management, but not for overall health and body composition. Hitting your calorie target with nothing but processed food may produce weight loss on the scale but can leave you nutritionally depleted, hungry, and lacking essential micronutrients. Aim for 80 to 90 percent of your calories from whole, minimally processed foods — lean proteins, vegetables, fruits, whole grains, legumes, nuts, and seeds — and use the remaining 10 to 20 percent flexibly for whatever foods you enjoy. This 80/20 approach is sustainable for life while still delivering excellent results."
+    }
+  ],
+  "disclaimer": "This calorie calculator provides generalized estimates based on population-level equations and is intended for informational and educational purposes only. It is not a substitute for personalized dietary counseling from a registered dietitian or medical professional. Individual calorie needs vary based on metabolic health, medical conditions, medications, and other factors. Rapid or extreme caloric restriction without medical supervision may cause serious health complications. Always consult a healthcare provider before beginning any weight loss or weight gain program, especially if you are pregnant, nursing, have an eating disorder, diabetes, thyroid disease, or any chronic condition.",
+  "keywords": [
+    "calorie calculator online",
+    "daily calorie needs",
+    "calorie intake calculator",
+    "weight loss calorie calculator",
+    "maintenance calorie calculator",
+    "bmr calorie calculator",
+    "calorie counter online",
+    "how many calories per day",
+    "calorie deficit calculator",
+    "calorie surplus calculator",
+    "food calorie calculator",
+    "meal calorie calculator",
+    "calorie budget tool",
+    "daily energy needs",
+    "calorie target by activity",
+    "weight gain calorie calculator",
+    "calorie tracking tool",
+    "free calorie estimator"
+  ],
+  "examples": [
+    {
+      "input": "Male: 75 kg, 175 cm, 30 years, moderate activity (1.55)",
+      "calculation": "BMR = 10×75 + 6.25×175 − 5×30 + 5 = 1,698.75; TDEE = 1,698.75 × 1.55",
+      "result": "BMR ≈ 1,699 kcal/day; TDEE ≈ 2,633 kcal/day"
+    }
+  ]
+}

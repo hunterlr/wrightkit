@@ -1,0 +1,66 @@
+{
+  "title": "Verificador de palíndromos",
+  "seoTitle": "Verificador de palíndromos - Herramienta gratuita en línea",
+  "seoDescription": "Compruebe si una palabra, frase o número es un palíndromo. Ignora los espacios, la puntuación y el caso para obtener resultados precisos.",
+  "seoKeywords": "verificador de palíndromos, detector de palíndromos, palíndromo de verificación, validador de palíndromos, prueba de palíndromo, palíndromo de palabras",
+  "intro": "Un palíndromo lee lo mismo hacia adelante y hacia atrás like como un auto de carreras, una señora o un hombre, un plan, un canal de Panamá. Esta herramienta comprueba si alguna palabra, frase u oración es un palíndromo en un instante. Ignora los espacios, la puntuación y el uso de mayúsculas y minúsculas para que pueda verificar con precisión independientemente de cómo esté formateado el texto. Tanto si eres un entusiasta de los rompecabezas de palabras, un profesor que crea ejercicios de idiomas o simplemente tienes curiosidad por saber si esa frase inteligente en la que pensaste realmente funciona como un palíndromo, este verificador te da una respuesta definitiva con un solo clic. Ingrese cualquier texto e inmediatamente vea si es un palíndromo, junto con la versión limpia que se analizó para que pueda verificar el resultado usted mismo.",
+  "whatIs": "Un palíndromo es una palabra, frase, número o secuencia de caracteres que se lee de manera idéntica de izquierda a derecha y de derecha a izquierda. La palabra proviene de raíces griegas: palin (de nuevo) y dromos (dirección). Los palíndromos existen en prácticamente todos los idiomas y han fascinado a la gente durante miles de años. Los palíndromos más antiguos conocidos se remontan a la antigua Grecia, y la forma se ha utilizado en poesía, música, secuencias de ADN y matemáticas recreativas. Este verificador normaliza la entrada eliminando todos los caracteres no alfanuméricos y convirtiéndolos a minúsculas, luego compara la cadena limpia con su reverso. Esto significa que Racecar, racecar y R-A-C-E-C-A-R regresan como palíndromos. La herramienta maneja palabras sueltas, oraciones completas con signos de puntuación y espacios, e incluso palíndromos numéricos como 12321. También detecta casi palíndromos, texto que se convierte en un palíndromo con solo un cambio de carácter, lo que puede ser útil para la creación de acertijos.",
+  "howToUse": [
+    "Escriba o pegue la palabra, frase u oración que desea verificar en el campo de entrada.",
+    "Haga clic en el botón Verificar para analizar el texto en busca de propiedades de palíndromo.",
+    "Ver el resultado: la herramienta le indica si su texto es un palíndromo y muestra la versión normalizada.",
+    "Pruebe variaciones agregando o eliminando caracteres para ver cómo afecta el estado del palíndromo.",
+    "Utilice la pantalla inversa para comparar visualmente el texto hacia adelante y hacia atrás."
+  ],
+  "faq": [
+    {
+      "q": "¿Los espacios y la puntuación afectan la verificación del palíndromo?",
+      "a": "No, la herramienta elimina todos los espacios, signos de puntuación y caracteres especiales antes de comprobarlo. Esto significa un hombre, un plan, un canal: Panamá cuenta como un palíndromo, que es como se evalúan tradicionalmente las frases palindrómicas. Si desea una verificación estricta carácter por carácter que incluya espacios y puntuación, necesitaría un modo diferente, pero para la verificación estándar de palíndromos, ignorar los caracteres no alfanuméricos es la convención. "
+    },
+    {
+      "q": "¿Pueden los números ser palíndromos?",
+      "a": "Absolutamente. Los palíndromos numéricos como 12321 o 1331 son válidos y funcionan de la misma manera que los palíndromos de palabras. Algunas personas recopilan fechas palindrómicas (como 02/02/2020) o tiempos palindrómicos. La herramienta maneja tanto el texto como la entrada numérica a la perfección, por lo que puede verificar cualquier combinación de letras y números."
+    },
+    {
+      "q": "¿Cuál es el palíndromo más largo conocido en inglés?",
+      "a": "No hay un solo palíndromo más largo porque se pueden construir palíndromos arbitrariamente largos. El palíndromo de una sola palabra más largo conocido en inglés se considera saippuakivikauppias( un vendedor de jabón finlandés), aunque es prestado. Para frases construidas, los autores han creado palíndromos de miles de caracteres de largo. La herramienta puede manejar entradas muy largas, así que siéntete libre de probar creaciones ambiciosas."
+    },
+    {
+      "q": "¿Se usan los palíndromos en algo más que en rompecabezas de palabras?",
+      "a": "Sí, las estructuras palindrómicas aparecen en biología molecular (las secuencias palindrómicas de ADN son sitios de reconocimiento para enzimas de restricción), música (cánones de cangrejo que suenan igual hacia adelante y hacia atrás) y arquitectura. Los discos compactos leen datos en un patrón similar al palindrómico. Entonces, aunque esta herramienta es ideal para divertirse con el lenguaje, el concepto de palíndromos se extiende mucho más allá de los juegos de palabras."
+    },
+    {
+      "q": "¿Puedo usar esto para ayudar a crear palíndromos?",
+      "a": "La herramienta es un verificador, no un generador, pero sigue siendo útil para la creación. Comience con una palabra o frase, verifíquela y luego ajuste los caracteres según el resultado. Si la herramienta muestra que no es un palíndromo, puede ver dónde ocurre la falta de coincidencia y modificarla en consecuencia. Muchos creadores de palíndromos trabajan mediante iteración (escribir, verificar, revisar, repetir) y esta herramienta acelera ese ciclo."
+    }
+  ],
+  "keywords": [
+    "verificador de palíndromos",
+    "detector de palíndromos",
+    "compruebe palíndromo en línea",
+    "validador de palíndromos",
+    "herramienta de prueba de palíndromos",
+    "palíndromo de palabras",
+    "frase palíndromo",
+    "número palíndromo",
+    "buscador de palíndromos",
+    "verificación inversa de texto",
+    "herramienta palíndromo",
+    "palabra simétrica",
+    "juego de palíndromo",
+    "palíndromo del lenguaje",
+    "ejemplo de palíndromo"
+  ],
+  "examples": [
+    {
+      "input": "Text: racecar",
+      "calculation": "Compare position 0 vs 6, 1 vs 5, 2 vs 4, 3 is center, all match",
+      "result": "Palindrome confirmed, racecar reads same forwards and backwards"
+    },
+    {
+      "input": "Text: hello world",
+      "calculation": "Compare h vs d, mismatch at first comparison",
+      "result": "Not a palindrome (h does not equal d)"
+    }
+  ]
+}

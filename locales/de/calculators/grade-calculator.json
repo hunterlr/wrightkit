@@ -1,0 +1,77 @@
+{
+  "title": "Notenrechner",
+  "seoTitle": "Notenrechner – GPA & Abschlussprüfung",
+  "quickAnswer": "Noten von Aufgaben und Prüfungen samt Gewichtung eingeben, aktuellen Notendurchschnitt sehen und berechnen, welche Punktzahl in der Abschlussprüfung für ein Ziel nötig ist. Läuft im Browser, ohne Anmeldung.",
+  "seoDescription": "Kostenloser Notenrechner für Schüler und Lehrer. Berechne gewichtete Noten, GPA und die Mindestnote für die Abschlussprüfung.",
+  "seoKeywords": "Berechnen Sie Ihre Noten, Ihren Notendurchschnitt und die erforderliche Punktzahl für die Abschlussprüfung. Kostenloser Online-Notenrechner für Schüler und Lehrer.",
+  "intro": "Fragen Sie sich, was Sie in der Abschlussprüfung brauchen, um eine Eins zu bekommen? Versuchen Sie, Ihre aktuelle Note mitten im Semester herauszufinden? Unser Notenrechner nimmt Ihnen den Stress, Ihre akademische Leistung zu verfolgen. Geben Sie Ihre Aufgaben, Tests, Prüfungen und deren jeweilige Gewichtung oder Punkte ein, und der Rechner zeigt sofort Ihre aktuelle Gesamtnote an. Sie können auch eine Zielnote festlegen und genau erfahren, welche Punktzahl Sie bei den verbleibenden Bewertungen benötigen, um dieses Ziel zu erreichen. Ob Sie ein Schüler sind, der aufs College möchte, ein Student, der seinen Notendurchschnitt schützt, oder ein Elternteil, das Ihrem Kind hilft, den Überblick über seine Studien zu behalten – dieses Tool gibt Ihnen Klarheit und Kontrolle über Ihren akademischen Stand.",
+  "whatIs": "Ein Notenrechner ist ein akademisches Werkzeug, das die aktuelle Note eines Studenten in einem Kurs basierend auf den erhaltenen Noten für einzelne Aufgaben, Tests, Prüfungen und andere Bewertungen berechnet. Es gibt zwei Haupttypen: einen einfachen punktebasierten Rechner, der die Gesamtpunktzahl durch die maximal mögliche Punktzahl teilt, und einen gewichteten Notenrechner, der verschiedene Kategorien (wie Hausaufgaben, Zwischenprüfungen, Abschlussprüfungen) mit unterschiedlichen Prozentsätzen der Endnote berücksichtigt. Der gewichtete Ansatz ist in der Hochschulbildung üblicher, wo eine Abschlussprüfung 40% der Note ausmachen kann, während Hausaufgaben nur 10% ausmachen. Ein guter Notenrechner ermöglicht es Ihnen auch, zukünftige Noten zu prognostizieren, indem Sie hypothetische Punktzahlen für anstehende Arbeiten eingeben, was Ihnen hilft, Ihre Lernstrategie effektiv zu planen. Einige fortgeschrittene Notenrechner integrieren institutionelle Bewertungsskalen und ordnen Prozentwerte automatisch Buchstabennoten oder GPA-Punkten zu. Sie können auch rückwärts rechnen – bei einer gegebenen Zielendnote sagt Ihnen das Tool die Mindestpunktzahl, die Sie bei den verbleibenden Kursarbeiten benötigen. Diese Szenarioplanungsfähigkeit macht den Notenrechner während der Abschlusswoche und während des gesamten Semesters unverzichtbar.",
+  "howToUse": [
+    "Beginnen Sie mit der Eingabe der Notenskala, die Ihre Klasse verwendet (Prozent-, Buchstaben- oder GPa-Skala)",
+    "Fügen Sie jede Bewertung mit Namen hinzu, geben Sie die erhaltene Punktzahl und die maximal möglichen Punkte ein.",
+    "Wenn Ihr Kurs gewichtete Kategorien verwendet, ordnen Sie jede Bewertung ihrer Kategorie zu (Hausaufgaben, Quiz, Prüfung usw.).",
+    "Geben Sie das Gewicht jeder Kategorie ein, wie in Ihrem Kursplan angegeben",
+    "Zeigen Sie Ihre aktuelle Note sowohl als Prozent- als auch als Buchstabennote an",
+    "Nutzen Sie die Funktion 'Was brauche ich?', um eine Zielnote einzugeben und zu sehen, welche Punktzahl Sie bei den verbleibenden Arbeiten benötigen"
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen punktbasierter und gewichteter Benotung?",
+      "a": "In einem punktbasierten System hat jeder Punkt jeder Aufgabe das gleiche Gewicht – Sie teilen einfach die insgesamt erzielten Punkte durch die insgesamt möglichen Punkte. In einem gewichteten System tragen verschiedene Kategorien unterschiedliche Prozentsätze zu Ihrer Endnote bei. Zum Beispiel könnten Hausaufgaben 20%, Tests 30% und die Abschlussprüfung 50% ausmachen. Zwei Studenten könnten die gleiche Gesamtpunktzahl haben, aber unterschiedliche gewichtete Noten, wenn einer bei stark gewichteten Aufgaben besser abgeschnitten hat. Die meisten College-Kurse verwenden gewichtete Benotungen, weshalb das Verständnis Ihrer Kursaufschlüsselung entscheidend ist."
+    },
+    {
+      "q": "Kann ich berechnen, was ich in der Abschlussprüfung brauche?",
+      "a": "Ja, dies ist eine der beliebtesten Verwendungen des Notenrechners. Geben Sie alle Ihre aktuellen Noten und deren Gewichtungen ein, und legen Sie dann Ihre angestrebte Endnote fest. Der Rechner arbeitet rückwärts, um Ihnen die Mindestpunktzahl mitzuteilen, die Sie in der Abschlussprüfung (oder einer anderen verbleibenden Bewertung) benötigen, um dieses Ziel zu erreichen. Dies hilft Ihnen, Ihre Lernzeit zu priorisieren – wenn Sie bereits eine Eins haben, brauchen Sie vielleicht nur eine Drei in der Abschlussprüfung, um sie zu halten, aber wenn Sie an der Grenze liegen, wissen Sie genau, wie sehr Sie sich anstrengen müssen."
+    },
+    {
+      "q": "Wie gehe ich mit zusätzlichem Guthaben im Taschenrechner um?",
+      "a": "Bonuspunkte können als Aufgabe eingegeben werden, bei der die erzielten Punkte die möglichen Punkte überschreiten, oder als eigenständiger Bonus. Wenn Ihr Lehrer Bonuspunkte zu Ihrer Gesamtpunktzahl hinzufügt, geben Sie diese einfach als Aufgabe mit den Bonuspunkten ein. Wenn Bonuspunkte in eine vorhandene Aufgabe integriert sind (z. B. Bonuspunkte bei einem Test), geben Sie die tatsächliche Punktzahl inklusive Bonus ein. Der Rechner wird die Berechnung in beiden Fällen korrekt durchführen."
+    },
+    {
+      "q": "Funktioniert dies auch für die GPA-Berechnung?",
+      "a": "Während sich dieser Rechner auf einzelne Kursnoten konzentriert, kann die ausgegebene Buchstabenbewertung mithilfe der standardmäßigen 4.0-Skala (A=4.0, B=3.0 usw.) in GPA umgerechnet werden. Für den kumulativen GPA über mehrere Kurse hinweg müssten Sie die Kreditstunden für jeden Kurs berücksichtigen. Einige Versionen des Notenrechners enthalten einen GPA-Modus, in dem Sie alle Ihre Kurse, deren Kreditstunden und Buchstabennoten eingeben können, um Ihren Semester- oder kumulativen GPA zu berechnen."
+    },
+    {
+      "q": "Meine Schule verwendet eine andere Notenskala. Kann ich das trotzdem benutzen?",
+      "a": "Absolut. Der Notenrechner unterstützt benutzerdefinierte Benotungsskalen. Während standardmäßig die übliche US-Skala verwendet wird (90%=A, 80%=B usw.), können Sie den Mindestprozentsatz für jede Buchstaben-Note an die Richtlinien Ihrer Einrichtung anpassen. Manche Schulen verwenden eine 7-Punkte-Skala (93%+ für eine A), andere eine 10-Punkte-Skala. Internationale Nutzer können ihre eigenen Schwellenwerte festlegen, um Systeme wie die britische First Class/Upper Second-Klassifikation oder prozentbasierte Systeme, die in vielen Ländern verwendet werden, abzubilden."
+    }
+  ],
+  "disclaimer": "Dieser Notenrechner liefert Schätzungen. Die tatsächlichen Noten können je nach Benotungspolitik Ihrer Einrichtung abweichen.",
+  "keywords": [
+    "Notenrechner",
+    "GPA-Rechner",
+    "Endnotenrechner",
+    "gewichteter Notenrechner",
+    "Notenrechner online",
+    "Studentennotenrechner",
+    "Semesternotenrechner",
+    "Kursnotenrechner",
+    "College-Notenrechner",
+    "High-School-GPA-Rechner",
+    "Testnotenrechner",
+    "Prüfungsnotenrechner",
+    "Klassennotenrechner",
+    "Prozentnotenrechner",
+    "Notendurchschnittsrechner",
+    "Punktzahlrechner",
+    "Akademischer Rechner",
+    "Abschlussprüfungsrechner"
+  ],
+  "examples": [
+    {
+      "input": "125 × 4 + 68 ÷ 2",
+      "calculation": "PEMDAS: 125×4=500, 68÷2=34, 500+34=534",
+      "result": "534"
+    },
+    {
+      "input": "√144 + 3²",
+      "calculation": "√144=12, 3²=9, 12+9=21",
+      "result": "21"
+    },
+    {
+      "input": "15% von 240 + 8% von 350",
+      "calculation": "0.15×240=36, 0.08×350=28, 36+28=64",
+      "result": "64"
+    }
+  ]
+}

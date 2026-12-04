@@ -1,0 +1,76 @@
+{
+  "title": "Calculateur de TVA",
+  "seoTitle": "Calculateur de TVA",
+  "seoDescription": "Calculez les montants de TVA, les prix TTC et HT. Calculateur de TVA en ligne gratuit pour les entreprises et les consommateurs.",
+  "seoKeywords": "Calculez les montants de TVA, les prix TTC et HT. Calculateur de TVA en ligne gratuit pour les entreprises et les consommateurs.",
+  "intro": "Si vous dirigez une entreprise ou travaillez en tant qu'indépendant, la gestion de la Taxe sur la valeur ajoutée est une partie inévitable de votre vie financière. Un calculateur de TVA vous aide à déterminer rapidement le montant de TVA à ajouter à vos prix lors de la vente de biens ou de services, ou le montant de TVA inclus dans un prix que vous avez payé. Différents pays ont des taux de TVA différents et certains produits sont exonérés ou à taux réduit, ce qui peut rendre les calculs manuels confus et sujets aux erreurs. Que vous facturiez un client, remplissiez une déclaration de revenus ou essayiez simplement de comprendre le coût réel d'un achat, disposer d'un calculateur de TVA fiable vous fait gagner du temps et vous évite des erreurs coûteuses.",
+  "whatIs": "Un calculateur de TVA remplit deux fonctions principales : ajouter la TVA à un prix hors taxes pour obtenir le prix TTC, et extraire la TVA d'un prix TTC pour retrouver le prix hors taxes et le montant de la TVA. La formule pour ajouter la TVA est : prix TTC = prix HT × (1 + taux de TVA). Par exemple, si vous vendez un produit à 200 $ et que le taux de TVA est de 20 %, le prix TTC est de 200 $ × 1,20 = 240 $, dont 40 $ de TVA. Pour extraire la TVA d'un prix TTC, la formule est : montant de la TVA = prix TTC × (taux de TVA / (1 + taux de TVA)). Donc, si vous avez payé 240 $ TTC incluant 20 % de TVA, le montant de la TVA est de 240 $ × (20 / 120) = 40 $, et le prix HT est de 200 $. Les taux de TVA varient considérablement d'un pays à l'autre. Le Royaume-Uni applique un taux standard de 20 % et un taux réduit de 5 % pour certains biens. L'Allemagne facture 19 % au taux standard et 7 % au taux réduit. Certains pays comme les États-Unis n'ont pas de TVA fédérale mais appliquent des taxes de vente au niveau des États, qui fonctionnent différemment. Comprendre ces calculs est essentiel pour une facturation précise, la conformité fiscale et des rapports financiers corrects.",
+  "howToUse": [
+    "Saisissez le prix net du produit ou du service avant application de la TVA.",
+    "Sélectionnez le taux de TVA applicable dans la liste déroulante, par exemple 5%, 10%, 15% ou 20% selon votre pays et votre type de produit.",
+    "Cliquez sur le bouton Ajouter la TVA pour calculer le prix brut TTC de vos factures clients.",
+    "Vous pouvez également saisir un prix brut et utiliser la fonction Supprimer la TVA pour trouver le prix net et le montant de la TVA déjà inclus.",
+    "Consultez la ventilation indiquant le prix net, le montant de la TVA et le prix brut total pour vos dossiers.",
+    "Utilisez les résultats pour préparer des factures exactes, déposer des déclarations de TVA ou vérifier que les fournisseurs ont facturé le bon montant de TVA."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre la TVA et la taxe de vente?",
+      "a": "La TVA est collectée à chaque étape de la chaîne d'approvisionnement, les entreprises pouvant réclamer la TVA qu'elles paient sur leurs achats. La taxe de vente, courante aux États-Unis, n'est perçue qu'au point de vente final au consommateur final. Cela signifie que la TVA est finalement payée par le consommateur mais collectée progressivement, tandis que la taxe de vente est une taxe en une seule étape. Les systèmes de TVA génèrent généralement des recettes plus stables pour les gouvernements et sont plus difficiles à éluder."
+    },
+    {
+      "q": "Qui doit s'inscrire à la TVA?",
+      "a": "Les seuils d'enregistrement à la TVA varient selon les pays. Au Royaume-Uni, les entreprises doivent s'inscrire à la TVA lorsque leur chiffre d'affaires imposable dépasse 90 000£. Dans de nombreux pays de l'UE, le seuil est d'environ 35 000 à 85 000€. Certains pays n'ont pas de seuil et exigent que toutes les entreprises s'enregistrent. Même si vous êtes en dessous du seuil, l'enregistrement volontaire peut être avantageux si vous avez des dépenses importantes incluant la TVA, car vous pouvez récupérer la TVA que vous payez sur les achats professionnels."
+    },
+    {
+      "q": "Quels articles sont exonérés de TVA?",
+      "a": "Les articles courants exonérés de TVA comprennent les services financiers, les assurances, l'éducation, les soins de santé et certains produits alimentaires. Les articles détaxés sont techniquement taxables mais à un taux de 0%, ce qui signifie que vous pouvez toujours récupérer la TVA sur les achats associés. La distinction est importante car si vous vendez des articles exonérés, vous ne pouvez pas récupérer la TVA sur vos intrants commerciaux, alors qu'avec les articles détaxés, vous le pouvez. Vérifiez toujours les réglementations spécifiques de votre pays en matière de TVA pour connaître la classification exacte de vos produits ou services."
+    },
+    {
+      "q": "À quelle fréquence dois-je déposer des déclarations de TVA?",
+      "a": "La fréquence de dépôt des déclarations de TVA dépend de votre pays et de la taille de votre entreprise. Au Royaume-Uni, la plupart des entreprises déposent des déclarations de TVA trimestrielles. Certaines grandes entreprises déposent une déclaration mensuelle, tandis que les petites entreprises peuvent déposer une déclaration annuelle. Pour chaque déclaration, vous devez déclarer le total de vos ventes, la TVA à la sortie facturée, les achats et la TVA en amont payée. La différence entre la TVA en sortie et en entrée détermine si vous devez de l'argent à l'administration fiscale ou si vous devez un remboursement."
+    },
+    {
+      "q": "Puis-je utiliser un calculateur de TVA pour plusieurs pays?",
+      "a": "Oui, mais vous devez faire attention aux règles et tarifs spécifiques de chaque pays. Certains pays ont plusieurs taux de TVA pour différentes catégories de biens et de services. D'autres ont des règles spéciales pour les services numériques, les importations ou les petites entreprises. Vérifiez toujours les taux et réglementations en vigueur dans chaque juridiction dans laquelle vous opérez, car les règles de TVA changent fréquemment et les sanctions en cas de non-conformité peuvent être sévères."
+    }
+  ],
+  "disclaimer": "Ce calculateur de TVA fournit des estimations basées sur les taux et les entrées que vous fournissez. Les taux et réglementations de TVA varient d'un pays à l'autre et changent fréquemment. Les résultats ne doivent être utilisés qu'à titre indicatif et peuvent ne pas refléter le traitement exact de la TVA requis pour vos transactions spécifiques. Veuillez consulter un fiscaliste qualifié ou votre administration fiscale locale pour des calculs précis de la TVA et des conseils en matière de conformité.",
+  "keywords": [
+    "Calculateur de TVA",
+    "calculateur de taxe sur la valeur ajoutée",
+    "Calculateur de taux de TVA",
+    "Calculateur TVA comprise",
+    "Calculateur hors TVA",
+    "calculateur brut à net",
+    "calculateur net à brut",
+    "calculateur de taxe de vente",
+    "Calculateur de TVA européenne",
+    "Calculateur de TVA britannique",
+    "Calculateur de TPS",
+    "Calculateur de montant de TVA",
+    "prix toutes taxes comprises",
+    "prix hors taxes",
+    "calculateur de taxe professionnelle",
+    "Calculateur de déclaration de TVA",
+    "Calculateur de déduction de TVA",
+    "calculateur de TVA inversé"
+  ],
+  "examples": [
+    {
+      "input": "18% de 1 50 000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% de 1,50,000=27000,00"
+    },
+    {
+      "input": "15% de 5 000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% de 5 000=750,00"
+    },
+    {
+      "input": "33,33% de 25 000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33,33% de 25 000=8332,50"
+    }
+  ]
+}

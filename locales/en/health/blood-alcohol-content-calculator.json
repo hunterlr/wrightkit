@@ -1,0 +1,83 @@
+{
+  "title": "Blood Alcohol Content (BAC) Calculator",
+  "seoTitle": "BAC Calculator",
+  "seoDescription": "Estimate your blood alcohol level from drinks, weight and time, and see how long sobering up takes.",
+  "seoKeywords": "bac calculator, blood alcohol content calculator, blood alcohol level calculator, calculate bac from drinks, how long to sober up, alcohol metabolism rate, bac weight calculator, estimate blood alcohol after drinking, how many drinks can i drink, drink driving limit calculator, bac after dinner calculator, sobriety time calculator, alcohol units calculator, blood alcohol percentage, legal drink limit by country, how long does alcohol stay in your system, calculate bac for driving, alcohol tolerance estimator, blood alcohol estimator",
+  "intro": "A blood alcohol content calculator answers the two questions people actually want answered at the end of a long evening: roughly how much alcohol is in my system right now, and how long until that reaches zero. Both answers are estimates, and understanding why is the point. Alcohol is cleared almost entirely by the liver at a roughly constant rate of about 7 to 10 grams per hour for most adults, which means time is the only reliable variable. Nothing you can do speeds it up significantly, because coffee, a cold shower, food, exercise and a brisk walk do almost nothing to the hepatic enzyme process that metabolises ethanol. This tool takes the details it needs, applies the standard Widmark estimate adjusted for body mass, and shows you the projected curve over the following hours. That curve is often the most useful output, because it makes the pace of metabolism visible and stops people from guessing. It also reports the number of standard drinks consumed, which is a more reliable unit than a glass, since a large glass of wine can contain three standard drinks on its own. Use the result as a planning estimate rather than a measurement. Only a calibrated breathalyser or a laboratory blood test can tell you your actual BAC, and for anything involving driving, work or safety you should always defer to that and err well on the side of caution.",
+  "whatIs": "Blood alcohol content is the concentration of alcohol in the blood, expressed either as a percentage by volume or as milligrams per 100 millilitres, and it is the primary measure used to assess alcohol impairment. The BAC level itself does not cause impairment directly. What impairs judgement, reaction time and coordination is the alcohol reaching the brain, and because that concentration lags the blood concentration by a short delay, a person who has just finished drinking always tests lower than they feel. BAC rises quickly during drinking, typically reaching a peak somewhere between 30 and 90 minutes after the last drink, and then falls gradually as the liver converts ethanol to acetaldehyde and then to acetate. The standard estimate uses the Widmark equation, which multiplies the quantity of alcohol consumed in grams by a body-water distribution factor and divides by body weight, then applies a correction for the time since the last drink. The body water factor is the key variable and it differs between people: it is typically around 0.68 for men and 0.55 for women, reflecting that women generally have a higher proportion of body fat and therefore less total body water per kilogram. This is why the same number of drinks produces a higher BAC in most women. Two further caveats matter. First, no equation is reliable below roughly 0.02, where the estimate is dominated by natural variation between individuals. Second, the liver rate is not fixed and can slow for various reasons, which means the safe interval to wait is always longer than the estimate suggests.",
+  "howToUse": [
+    "Open the BAC Calculator in your browser. It runs locally and does not transmit anything you enter.",
+    "Enter your body weight in the unit you have available, kilograms or pounds, and select your sex so the correct body-water factor is applied.",
+    "Record each drink you consumed using the standard drink selector, which covers beer, wine, spirits and premixed cocktails, adjusting the size where a typical serving is smaller than a full measure.",
+    "Set the time since your last drink. If you are still drinking, set it to zero and remember the projection assumes you stop now.",
+    "Read the estimated BAC together with the projected curve for the hours ahead, which shows the peak and the estimated time to return to zero.",
+    "Compare the estimate against the legal limit for your jurisdiction, recognising that limits vary by country, state and even by driving category.",
+    "Treat the result as a planning aid only and never as a substitute for a calibrated device, and do not drive if you are unsure."
+  ],
+  "faq": [
+    {
+      "q": "How long does it take your body to sober up completely?",
+      "a": "After you stop drinking, the liver clears alcohol at a fairly constant rate of roughly 7 to 10 grams per hour for a typical adult, which is equivalent to about one standard drink per hour. That rate does not depend on how much you drank, how fit you are, or how urgently you would like it to be over, because the enzymes that metabolise ethanol operate at a fixed capacity. It also explains why the so-called remedies do not work: coffee, cold showers, exercise, food and anxiety all change how you feel without changing the hepatic clearance rate. The practical implication is that a person at a BAC of 0.08 needs on the order of four to five hours before it returns to zero, and a heavier or higher-percentage drink extends that further. Because individual rates vary, always treat the estimate as a lower bound and wait longer than the number suggests."
+    },
+    {
+      "q": "Why is my BAC higher than expected for the number of drinks I had?",
+      "a": "There are several common reasons and it is rarely a miscount. Body size dominates, because BAC is expressed per unit of body mass, so a person weighing 55 kilograms can reach twice the BAC of someone weighing 110 after identical drinking. Sex is the second factor, since the standard correction uses a body-water constant of about 0.55 for women and 0.68 for men, reflecting that most women have a higher proportion of body fat and therefore less water to distribute the alcohol through. Food matters too: drinking on an empty stomach speeds absorption and produces a higher peak. Drink strength is frequently underestimated, because a large glass of wine or a double spirit can easily be two or three standard drinks. Finally, elapsed time is often undercounted, because the peak occurs well after the last drink rather than during it."
+    },
+    {
+      "q": "Can I speed up alcohol metabolism to be able to drive?",
+      "a": "No, and it is important to be clear that nothing you do changes the rate meaningfully. The liver metabolises ethanol through a specific enzymatic pathway with a fixed capacity, and caffeine, cold water, a shower, exercise, eating, antacids, vitamins and panic all leave that rate essentially unchanged. What some of these interventions do change is your subjective sense of alertness, which is genuinely dangerous, because feeling sharp does not mean your BAC has fallen. A driver who has taken a cold shower or strong coffee often feels fine while their blood alcohol concentration remains well above the limit. The only two reliable inputs are time and the quantity consumed, and only the passage of time reduces your BAC. If you need to drive, the correct decision is not to drink beforehand, not to try to sober up quickly."
+    },
+    {
+      "q": "What counts as one standard drink?",
+      "a": "A standard drink is defined by the quantity of pure alcohol it contains rather than by the size of the glass, which is what makes drink counts so unreliable across different venues and countries. In the United States a standard drink is 14 grams of alcohol, which corresponds to about 12 ounces of 5 percent beer, 5 ounces of 12 percent wine, or 1.5 ounces of 40 percent spirits. The Australian standard drink is 10 grams, about 0.42 Australian standard drinks being the common measure there, and the UK unit is 10 millilitres of pure alcohol. The gap between measures is large enough to matter: a 250 millilitre glass of 14 percent wine contains roughly 28 grams of alcohol, which is two standard drinks, while a large 400 millilitre pint of 5 percent lager is close to three. Always check the alcohol percentage and the volume rather than counting glasses."
+    },
+    {
+      "q": "Why does BAC keep rising after I stop drinking?",
+      "a": "Because the rate of absorption can be faster than the rate of elimination for a period after the last drink. If you have been drinking steadily, alcohol may still be leaving your stomach and small intestine faster than your liver can clear it from the blood, so your concentration continues to climb for a while after the final drink. The peak typically occurs somewhere between 30 and 90 minutes after you stop, which is precisely when many people wrongly assume they are clear. This is the single most important fact for anyone considering driving after drinking, because the common intuition that you are fine once you feel sober is doubly wrong: feeling sober arrives before the peak, and being below the limit afterwards requires waiting several additional hours. If you intend to drive, plan for a sober driver or a taxi from the outset."
+    },
+    {
+      "q": "How accurate is this estimate compared with a police breathalyser?",
+      "a": "Reasonable as an estimate and not as a measurement. Equations of this kind carry an error of several tenths of a percent, and the margin widens at the extremes: below about 0.02 the natural variation between individuals exceeds the calculated value, and above roughly 0.20 a rough estimate is of little practical use. Breathalysers themselves have error margins of around 0.03 and can be affected by residual alcohol in the mouth for a short period after drinking, which is why a mouth rinse or a wait of about fifteen minutes is often requested. A laboratory blood test measures the concentration in a drawn sample and remains the reference method. Treat the figure produced here as a planning estimate to answer roughly how long you need, never as evidence about whether you are safe to drive, work or operate equipment."
+    }
+  ],
+  "keywords": [
+    "bac calculator",
+    "blood alcohol content",
+    "blood alcohol level",
+    "calculate bac from drinks",
+    "how long to sober up",
+    "alcohol metabolism rate",
+    "standard drinks",
+    "bac weight calculator",
+    "estimate blood alcohol",
+    "sober driving estimate",
+    "legal drink limit",
+    "alcohol units calculator",
+    "blood alcohol percentage",
+    "time to clear alcohol",
+    "drinks to bac conversion",
+    "widmark equation",
+    "safe to drive estimate",
+    "alcohol absorption rate",
+    "body water factor",
+    "how many drinks calculator"
+  ],
+  "examples": [
+    {
+      "input": "75 kg male, 2 standard drinks, 1 hour since last drink",
+      "calculation": "Widmark with body water factor 0.68, 14 g per standard drink",
+      "result": "Estimated BAC ≈ 0.05%, declining roughly 0.015% per hour"
+    },
+    {
+      "input": "60 kg female, 3 glasses of 14% wine (250 ml each), 1.5 hours",
+      "calculation": "Each glass ≈ 28 g alcohol; body water factor 0.55",
+      "result": "Estimated BAC ≈ 0.16% — above most legal driving limits"
+    },
+    {
+      "input": "80 kg male, estimated BAC 0.08% at time of calculation",
+      "calculation": "Clearance rate ≈ 7–10 g per hour, roughly 0.015% BAC per hour",
+      "result": "Estimated time to return to 0.00% ≈ 5–6 hours, possibly longer"
+    }
+  ],
+  "disclaimer": "This BAC calculator provides a rough mathematical estimate for educational and planning purposes only. It is not a medical device, it is not calibrated, and it cannot measure your actual blood alcohol concentration. Individual metabolism varies substantially with food intake, medications, liver function, weight distribution and drinking patterns, so the real figure may differ considerably from the estimate. Never use this tool to decide whether you are safe to drive, operate machinery, work, fly or undertake any activity requiring clear judgement, and never rely on it as a safeguard against drink driving. Only a calibrated breathalyser or a laboratory blood test can establish your true blood alcohol concentration, and the law in every jurisdiction takes precedence over any estimate produced here."
+}

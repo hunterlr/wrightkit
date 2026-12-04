@@ -1,0 +1,77 @@
+{
+  "title": "Marca de agua para imágenes",
+  "seoTitle": "Marca de agua para imágenes",
+  "seoDescription": "Pon una marca de agua de texto sobre una foto en el navegador: nueve posiciones fijas, 12-80 px, opacidad 5-100 %, color y giro de ±90°, salida en PNG.",
+  "seoKeywords": "marca de agua de imagen, herramienta de marca de agua, marca de agua para fotos, añadir marca de agua, marca de agua de texto",
+  "intro": "Para firmar una foto no hace falta subirla al servidor de nadie. Esta herramienta dibuja una línea de texto sobre la imagen dentro del navegador: nueve posiciones (cuatro esquinas, cuatro puntos medios de los bordes y el centro), tamaño de letra de 12 a 80 píxeles, opacidad de 5 % a 100 %, color libre y un giro de hasta ±90° en cualquier sentido. Cualquier cambio redibuja la vista previa al instante, y la imagen no sale de tu equipo.",
+  "whatIs": "La implementación es directa: la imagen se dibuja en un lienzo a su tamaño original, fillText pinta el texto encima con mezcla alfa y el lienzo se exporta como archivo. Como el texto se mezcla en lugar de pegarse como un bloque, una marca semitransparente deja ver la foto que hay debajo. Las nueve posiciones son fijas y el margen es siempre de 30 píxeles. El texto se centra en su punto de anclaje, así que elegir «abajo a la derecha» deja 30 píxeles hasta el borde derecho e inferior, y una cadena larga crece hacia la izquierda en vez de recortarse. El tamaño de letra se aplica a los píxeles de la imagen original, no a los de la pantalla, que es el error más habitual: a 32 px sobre una foto de 4000 píxeles de ancho el texto ocupa menos del 1 % del ancho y casi no se ve en la miniatura. En imágenes grandes, empieza por 60 u 80 y vuelve a mirar. El giro va de −90° a 90° alrededor del anclaje del texto, no del centro de la imagen. Lo que no hace: solo texto, sin logotipo ni marca de imagen; sin mosaico, solo las nueve posiciones; sin arrastrar la marca a un punto cualquiera; sin procesar por lotes; y la fuente es la sans-serif del sistema, sin elegir familia ni grosor. La salida es siempre PNG a la resolución original, con el nombre watermarked_tuarchivo.png. Al ser PNG sin pérdida, un JPEG bien comprimido puede salir varias veces más grande: es el precio de que los bordes del texto no lleven ruido de compresión. Al recodificar también se pierden los EXIF, de modo que la fecha de captura, el modelo de cámara y las coordenadas GPS no acompañan a los píxeles al archivo nuevo.",
+  "howToUse": [
+    "Sube una imagen pulsando la zona de carga o arrastrando un archivo. El original nunca se modifica.",
+    "Escribe el texto en el campo Watermark Text; también funciona con alfabetos no latinos.",
+    "Arrastra el control Font Size (12-80 px). En una foto grande, prueba primero 60 o más.",
+    "Ajusta Opacity (5-100 %) y elige un color: el texto oscuro se lee mejor sobre una foto clara y al revés.",
+    "Elige una de las nueve posiciones y, si quieres el texto inclinado, usa Rotation (−90° a 90°).",
+    "La vista previa se actualiza con cada cambio; pulsa Download Watermarked para guardar el PNG."
+  ],
+  "seeAlso": [
+    { "href": "/es/image-tools/image-cropper/", "label": "Recortar una imagen" },
+    { "href": "/es/image-tools/image-resizer/", "label": "Cambiar el tamaño de una imagen" },
+    { "href": "/es/image-tools/image-converter/", "label": "Convertir el formato" },
+    { "href": "/es/image-tools/image-compressor/", "label": "Comprimir una imagen" }
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo usar un logotipo o una imagen como marca de agua?",
+      "a": "No. La herramienta solo dibuja texto; no hay superposición de imágenes ni modo de mosaico."
+    },
+    {
+      "q": "¿Por qué casi no se ve la marca de agua?",
+      "a": "Porque el tamaño de letra se aplica a los píxeles originales, no a la miniatura que ves. A 32 px sobre una foto de 4000 píxeles de ancho el texto cubre el 0,8 % del ancho. Súbelo a 60-80 y mira otra vez."
+    },
+    {
+      "q": "¿Se puede repetir la marca por toda la imagen?",
+      "a": "No. Hay nueve posiciones fijas con un margen fijo de 30 píxeles, sin repetición y sin poder arrastrarla a coordenadas arbitrarias."
+    },
+    {
+      "q": "¿En qué formato se descarga?",
+      "a": "Siempre PNG a la resolución original, con el nombre watermarked_tuarchivo.png. La imagen no se reduce."
+    },
+    {
+      "q": "¿Por qué el archivo pesa más después?",
+      "a": "Porque la salida es PNG sin pérdida. Un JPEG de alta calidad suele multiplicar su tamaño al recodificarse; eso es lo que mantiene limpios los bordes del texto. Si importa el peso, pásalo luego por el compresor."
+    },
+    {
+      "q": "¿Se puede quitar la marca de agua?",
+      "a": "No. El texto se pinta dentro de los píxeles, no queda como una capa que se pueda apagar, así que conserva el archivo original."
+    },
+    {
+      "q": "¿Se conservan los EXIF o el GPS de la foto?",
+      "a": "No. Al recodificar a PNG solo quedan los píxeles; la fecha de captura, el modelo de cámara y la ubicación no se escriben en el archivo nuevo."
+    },
+    {
+      "q": "¿Se pueden procesar varias imágenes a la vez?",
+      "a": "No, de una en una. No hay cola por lotes."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Foto de 2400×1600, texto «© wrightkit.com»",
+      "calculation": "posición abajo a la derecha, 64 px, 60 % de opacidad, blanco",
+      "result": "watermarked_foto.png, 2400×1600, texto a 30 px del borde derecho e inferior"
+    },
+    {
+      "input": "Tarjeta de 1200×628, texto «EJEMPLO»",
+      "calculation": "posición central, 48 px, 35 % de opacidad, girado −20°",
+      "result": "watermarked_banner.png con el texto inclinado y semitransparente en el centro"
+    }
+  ],
+  "keywords": [
+    "marca de agua de imagen",
+    "herramienta de marca de agua",
+    "marca de agua para fotos",
+    "añadir marca de agua",
+    "marca de agua de texto",
+    "marca de copyright",
+    "herramienta de imagen online"
+  ]
+}

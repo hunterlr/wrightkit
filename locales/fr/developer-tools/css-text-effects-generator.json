@@ -1,0 +1,64 @@
+{
+  "title": "Générateur d'Effets de Texte CSS",
+  "seoTitle": "Générateur d'Effets de Texte CSS",
+  "seoDescription": "Générateur d'effets de texte css en ligne gratuit.  css, texte, effet, générateur.",
+  "seoKeywords": "générateur d'effets de texte css",
+  "intro": "Améliorez votre typographie avec notre générateur d'effets de texte CSS en ligne gratuit. Créez une grande variété d'effets de style de texte accrocheurs, notamment des ombres, des contours, des lueurs, du néon, de la 3D, du gaufrage, de la gravure, du flou et bien plus encore. Cet outil polyvalent est parfait pour les concepteurs Web, les développeurs et les créateurs de contenu qui souhaitent faire ressortir leurs titres et leurs éléments de texte. Sélectionnez simplement l'effet souhaité, personnalisez les paramètres et obtenez instantanément du code CSS prêt à être copié et collé dans votre projet. L'outil fournit un aperçu en temps réel afin que vous puissiez expérimenter différentes combinaisons et voir les résultats immédiatement. Tous les effets sont obtenus en utilisant du CSS pur sans JavaScript ni dépendances externes requises.",
+  "whatIs": "Le Générateur d'effets de texte CSS est un outil complet qui produit du code CSS pour appliquer divers effets décoratifs aux éléments de texte HTML. Il prend en charge une vaste bibliothèque d'effets, y compris des ombres de texte (ombres simples et multiples en couches), des contours de texte à l'aide de-webkit-text-stroke, des effets de néon et de lueur à l'aide d'ombres floues en couches, du texte 3D à l'aide de plusieurs ombres décalées, des effets de gaufrage et de gravure à l'aide d'ombres claires et sombres contrastées, du texte flou à l'aide d'une ombre de texte avec une couleur transparente, du texte dégradé à l'aide d'un clip d'arrière-plan et des effets animés à l'aide d'images clés CSS. Chaque effet est livré avec des paramètres réglables tels que la couleur, la distance de décalage, l'intensité du flou et l'opacité. Le CSS généré est compatible avec tous les navigateurs et utilise une amélioration progressive pour garantir que le texte reste lisible même lorsque les effets ne sont pas entièrement pris en charge.",
+  "howToUse": [
+    "Ouvrez le générateur d'effets de texte CSS dans votre navigateur — aucune installation ni inscription requise.",
+    "Parcourez et sélectionnez parmi les catégories d'effets de texte disponibles, notamment ombre, lueur, néon, 3D, etc.",
+    "Personnalisez les paramètres de l'effet à l'aide des commandes fournies — ajustez les couleurs, les distances, les valeurs de flou et l'opacité.",
+    "Utilisez l'aperçu en temps réel pour voir à quoi ressemble votre effet de texte lorsque vous ajustez les paramètres.",
+    "Affinez l'effet jusqu'à ce que vous soyez satisfait du résultat visuel.",
+    "Copiez le code CSS généré dans votre presse-papiers et appliquez-le à vos éléments de texte dans votre feuille de style."
+  ],
+  "faq": [
+    {
+      "q": "Le générateur d'effets de texte CSS est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit, sans compte requis, sans limite d'utilisation et sans niveau premium. Tous les effets de texte sont disponibles immédiatement et vous pouvez générer des variations illimitées pour n'importe quel projet — personnel, commercial ou d'entreprise."
+    },
+    {
+      "q": "Quels effets de texte puis-je créer?",
+      "a": "Vous pouvez créer de nombreux effets, notamment des ombres de texte standard, des ombres multicouches pour la profondeur, des effets de lueur néon, du texte d'extrusion 3D, des effets de gaufrage et de gravure, du texte de contour/contour, des effets de flou, des remplissages dégradés, des animations vibrantes/ tremblantes, des animations néon scintillantes et des styles de texte rétro/vintage. Chaque effet est entièrement personnalisable."
+    },
+    {
+      "q": "Ces effets fonctionnent-ils dans tous les navigateurs?",
+      "a": "La plupart des effets fonctionnent dans tous les navigateurs modernes (Chrome, Firefox, Safari, Edge). Certains effets comme-webkit-text-stroke et background-clip: text peuvent nécessiter des préfixes de fournisseur pour une compatibilité totale. Le CSS généré inclut les préfixes appropriés et se dégrade gracieusement dans les anciens navigateurs."
+    },
+    {
+      "q": "Puis-je combiner plusieurs effets de texte?",
+      "a": "Oui, de nombreux effets peuvent être combinés en modifiant manuellement le CSS généré. Par exemple, vous pouvez ajouter une ombre subtile avec un effet de lueur, ou combiner un texte dégradé avec un contour fin. L'outil fournit chaque effet individuellement, vous donnant les éléments de base pour créer des combinaisons personnalisées."
+    },
+    {
+      "q": "Comment puis-je m'assurer que les effets de texte sont accessibles?",
+      "a": "Maintenez toujours un contraste de couleur suffisant entre votre texte et votre arrière-plan. Des effets tels qu'un flou important ou des ombres très subtiles peuvent réduire la lisibilité. Testez votre texte avec des lecteurs d'écran pour vous assurer qu'il reste accessible. Les directives WCAG recommandent un rapport de contraste minimum de 4,5:1 pour le texte normal et de 3:1 pour le texte volumineux."
+    },
+    {
+      "q": "Des données sont-elles envoyées aux serveurs?",
+      "a": "Non, tout le traitement se fait entièrement dans votre navigateur. Aucune saisie de texte, sélection de couleurs ou configuration d'effets n'est transmise à un serveur. L'outil fonctionne hors ligne après le chargement initial de la page, garantissant une confidentialité totale."
+    }
+  ],
+  "keywords": [
+    "css",
+    "texte",
+    "effet",
+    "générateur",
+    "générateur d'effets de texte css",
+    "gratuit en ligne",
+    "outil de navigation",
+    "pas d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "Lueur: ombre de texte avec 0 0 10 pixels #00f, 0 0 20 pixels #00f, 0 0 30 pixels #00f",
+      "calculation": "Layer 3 shadows → Increasing blur 10/20/30px → Same color → Glow effect",
+      "result": "ombre de texte: 0 0 10 pixels #00f, 0 0 20 pixels #00f, 0 0 30 pixels #00f"
+    },
+    {
+      "input": "Rétro: 4 ombres aux décalages 1-4px dans des couleurs assombrissantes",
+      "calculation": "Offset each shadow 1px more → Darken color progressively → 3D letterpress",
+      "result": "texte-ombre:1 x 1 x 0 #555, 2 x 2 x 0 #444, 3 x 3 x 0 #333, 4 x 4 x 0 #222"
+    }
+  ]
+}

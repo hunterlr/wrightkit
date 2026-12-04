@@ -1,0 +1,69 @@
+{
+  "title": "SQL Formatierer",
+  "seoTitle": "SQL Formatierer",
+  "seoDescription": "Formatieren und verschönern Sie SQL-Abfragen sofort. Unterstützung für MySQL, PostgreSQL, SQL Server und mehr. Kostenloser Online-SQL-Formatierer.",
+  "seoKeywords": "sql-Formatierer, SQL-Verschönerer, Formatieren von SQL-Abfragen, SQL-Verschönerer, SQL-Einzug, erweitertes SQL, SQL-Code-Formatierer",
+  "intro": "Verwandeln Sie unordentliche, unlesbare SQL-Abfragen mit unserem kostenlosen Online-SQL-Formatierer in sauberen, gut formatierten Code. Unabhängig davon, ob Sie eine komplexe Abfrage debuggen, SQL für Ihr Team freigeben, ältere Datenbankskripte bereinigen oder Abfragen für die Dokumentation vorbereiten, erleichtert die sofortige Formatierung das Lesen und Verwalten Ihres Codes. Das Tool unterstützt alle wichtigen SQL-Dialekte, einschließlich MySQL, PostgreSQL, SQLite, SQL Server, Oracle und Standard-SQL. Passen Sie Einrückungen, Groß- und Kleinschreibung für Schlüsselwörter und Kennungen, Zeilenumbrüche und andere Formatierungsoptionen an die Codierungsstandards Ihres Teams an. Fügen Sie Ihr unformatiertes SQL ein und erhalten Sie in Sekundenschnelle eine perfekt formatierte Ausgabe. Der Formatierer verarbeitet verschachtelte Unterabfragen, komplexe Verknüpfungen, CASE-Anweisungen, Fensterfunktionen und alle gängigen SQL-Konstrukte.",
+  "whatIs": "Ein SQL-Formatierer ist ein Entwicklertool, das rohen, unformatierten SQL-Code in ein sauberes, lesbares und einheitlich gestaltetes Format umwandelt. SQL-Abfragen sind oft schwer zu lesen, wenn sie schnell geschrieben oder von mehreren Entwicklern mit unterschiedlichen Formatierungsgewohnheiten geändert werden. Ein guter SQL-Formatierer wendet konsistente Regeln für Einrückungen und Zeilenumbrüche, Großschreibung von SQL-Schlüsselwörtern im Vergleich zu Bezeichnern, Abstände um Operatoren und Kommas, Ausrichtung von JOIN- und WHERE-Klauseln und ordnungsgemäße Verschachtelung von Unterabfragen und Klammern an. Unser kostenloser Online-SQL-Formatierer geht über die grundlegende Formatierung hinaus, indem er mehrere SQL-Dialekte (MySQL, PostgreSQL, SQLite, SQL Server, Oracle und ANSI SQL) unterstützt und Anpassungsoptionen für die Einrückungsgröße, die Groß- und Kleinschreibung von Schlüsselwörtern und Kennungen bietet. Es verarbeitet komplexe Abfragen mit verschachtelten Unterabfragen, Common Table Expressions (CTEs), Fensterfunktionen, CASE-Ausdrücken und String-Verkettungen. Das Tool wird vollständig in Ihrem Browser ausgeführt, sodass Ihr SQL—Code niemals an einen Server gesendet wird - ideal zum Formatieren von Abfragen, die vertrauliche Daten oder proprietäre Schemainformationen enthalten.",
+  "howToUse": [
+    "Fügen Sie Ihre unformatierte SQL-Abfrage in den Eingabebereich ein. Der Formatierer verarbeitet SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, DROP und alle gängigen SQL-Anweisungen.",
+    "Wählen Sie Ihren SQL-Dialekt aus den verfügbaren Optionen aus, einschließlich MySQL, PostgreSQL, SQLite, SQL Server, Oracle oder Standard-ANSI-SQL.",
+    "Passen Sie Formatierungsoptionen an, z. B. die Einrückungsgröße, ob SQL-Schlüsselwörter in Großbuchstaben geschrieben werden sollen und wie mit der Groß- und Kleinschreibung von Bezeichnern umgegangen wird.",
+    "Klicken Sie auf die Schaltfläche Formatieren, um Ihr SQL sofort in sauberen, konsistent gestalteten Code mit korrekter Einrückung umzuwandeln.",
+    "Kopieren Sie die formatierte SQL-Ausgabe mit der Schaltfläche Kopieren oder laden Sie sie als herunter .SQL-Datei zur Verwendung in Ihren Datenbankverwaltungstools."
+  ],
+  "faq": [
+    {
+      "q": "Welche SQL-Dialekte werden unterstützt?",
+      "a": "Unser SQL-Formatierer unterstützt alle gängigen Datenbankdialekte, einschließlich MySQL, PostgreSQL, SQLite, Microsoft SQL Server, Oracle-Datenbank und Standard-ANSI-SQL. Jeder Dialekt hat seine eigenen Syntaxvariationen und eindeutigen Schlüsselwörter, und der Formatierer passt sich entsprechend an. Wenn Sie sich nicht sicher sind, welchen Dialekt Sie wählen sollen, funktioniert die Standard-ANSI-SQL-Option für die meisten Abfragen gut, da sie dem universellen SQL-Standard folgt, den alle Datenbanken mindestens unterstützen."
+    },
+    {
+      "q": "Überprüft der Formatierer meine SQL-Syntax?",
+      "a": "Der Hauptzweck dieses Tools ist die Formatierung, nicht die Validierung. Es erkennt jedoch viele häufige Syntaxprobleme und warnt Sie, wenn beim Formatieren Probleme auftreten. Verwenden Sie für eine vollständige Syntaxvalidierung den integrierten Parser Ihrer Datenbank oder einen dedizierten SQL-Linter. Die Fehlererkennung des Formatierers kann Ihnen jedoch dabei helfen, fehlende Schlüsselwörter, nicht übereinstimmende Klammern und andere strukturelle Probleme in Ihren Abfragen zu erkennen."
+    },
+    {
+      "q": "Kann ich sehr lange SQL-Abfragen formatieren?",
+      "a": "Ja, der Formatierer kann SQL-Abfragen im Wesentlichen beliebiger Länge verarbeiten, von einfachen einzeiligen Anweisungen bis hin zu komplexen mehrseitigen Skripten mit Hunderten von Zeilen. Das Tool ist auf Leistung optimiert und kann selbst lange Abfragen in Sekundenbruchteilen formatieren, da die gesamte Verarbeitung lokal in Ihrem Browser erfolgt. Es gibt keine serverseitige Verarbeitungsbeschränkung, daher ist die einzige praktische Einschränkung der verfügbare Speicher Ihres Browsers für extrem große Dateien."
+    },
+    {
+      "q": "Wird mein SQL-Code privat gehalten?",
+      "a": "Ja, absolut. Alle Formatierungen werden lokal in Ihrem Browser mit JavaScript durchgeführt. Ihr SQL-Code wird niemals an einen Server übertragen, in einer Datenbank gespeichert oder in irgendeiner Weise protokolliert. Sie können dies überprüfen, indem Sie die Netzwerkaktivität Ihres Browsers überprüfen, während Sie das Tool verwenden — keine Daten verlassen Ihr Gerät. Dies macht die Verwendung zum Formatieren von Abfragen, die vertrauliche Tabellenstrukturen, Geschäftslogik oder persönliche Daten enthalten, absolut sicher."
+    },
+    {
+      "q": "Kann ich den Formatierungsstil anpassen?",
+      "a": "Ja, der Formatierer bietet verschiedene Anpassungsoptionen, die Ihrem bevorzugten Codierungsstil entsprechen. Sie können die Einrückungsgröße (Anzahl der Leerzeichen oder Tabulatoren) anpassen, auswählen, ob SQL-Schlüsselwörter in Groß- oder Kleinbuchstaben angezeigt werden, die Schreibweise von Bezeichnern (Tabellen- und Spaltennamen) steuern und andere Formatierungseinstellungen konfigurieren. Diese Einstellungen werden lokal gespeichert, sodass Sie sie nicht bei jeder Verwendung des Tools neu konfigurieren müssen. Der Formatierer merkt sich Ihre Einstellungen für eine konsistente Erfahrung über Sitzungen hinweg."
+    }
+  ],
+  "keywords": [
+    "sql Formatierer",
+    "sql-Verschönerer",
+    "formatieren von SQL",
+    "sql prettifier",
+    "SQL-Abfrageformatierer",
+    "sql-Einzug",
+    "aufgeräumtes SQL",
+    "mysql Formatierer",
+    "postgresql Formatierer",
+    "sql Server Formatierer",
+    "oracle-SQL-Format",
+    "SQL-Code verschönern",
+    "SQL-Formatierungswerkzeug",
+    "formatieren von SQL online",
+    "SQL-Abfrage-Verschönerer",
+    "datenbankabfrageformat",
+    "SQL-Entwicklertools",
+    "SQL-Werkzeuge online"
+  ],
+  "examples": [
+    {
+      "input": "SQL: SELECT id,name FROM users WHERE active=1 ORDER BY name",
+      "calculation": "Tokenize keywords → Capitalize → Indent clauses → Align",
+      "result": "SELECT id, name\\nFROM users\\nWHERE active = 1\\nORDER BY name"
+    },
+    {
+      "input": "Subquery: SELECT * FROM (SELECT id FROM t) sub",
+      "calculation": "Identify nesting → Increase indent → Format inner query",
+      "result": "SELECT *\\nFROM (\\n  SELECT id\\n  FROM t\\n) sub"
+    }
+  ]
+}

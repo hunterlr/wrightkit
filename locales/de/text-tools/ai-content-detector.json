@@ -1,0 +1,61 @@
+{
+  "title": "KI-Inhaltsdetektor",
+  "seoTitle": "KI-Inhaltsdetektor — Heuristische Stilprüfung",
+  "seoDescription": "Deterministische, browserbasierte Stil-Heuristik: bewertet Überleitungen, Satzlängenvariation, Wortvielfalt und umgangssprachliche Merkmale. Kein verifizierter KI-Detektor.",
+  "seoKeywords": "ki-Inhalte erkennen gpt generiert",
+  "intro": "Eine grobe Stil-Selbstprüfung für Ihre eigenen Texte. Sie läuft vollständig im Browser, ohne Modell, ohne API und ohne Zufall – derselbe Text ergibt also immer dieselbe Punktzahl. Sie verrechnet vier oberflächliche Signale – Dichte von Überleitungen, Variation der Satzlängen, Wortvielfalt (Type-Token-Verhältnis) und umgangssprachliche Merkmale – zu einem heuristischen Wert. Das ist kein Beweis, dass ein Text von einer KI stammt, und darf niemals dazu benutzt werden, jemanden zu beschuldigen.",
+  "whatIs": "KI-Inhaltsdetektoren versuchen zu erraten, ob ein Text von einem Menschen geschrieben oder von einem Modell erzeugt wurde. Seriöse Detektoren stützen sich meist auf ein trainiertes Sprachmodell und statistische Maße wie die Perplexität; selbst sie liefern falsch-positive und falsch-negative Ergebnisse, und keiner ist zuverlässig genug, um die Urheberschaft zu beweisen. Dieses Tool ist anders: Es ist eine deterministische Oberflächen-Stilheuristik ohne Modell, ohne Trainingsdaten und ohne Netzwerkaufruf. Es zählt nur vier beobachtbare Signale – Überleitungen (furthermore, moreover, in conclusion, delve, leverage und ähnliche), wie gleichmäßig die Satzlängen sind, die Wortvielfalt (einzigartige Wörter geteilt durch Gesamtwörter) und umgangssprachliche Merkmale (Kurzformen, Füllwörter, Ausrufe- und Fragezeichen). Die Listen für Überleitungen und Kurzformen sind englisch, daher tragen in anderen Sprachen vor allem die Signale zu Satzlänge und Wortschatz bei. Formelles menschliches Schreiben – wissenschaftliche oder berufliche Texte – verwendet genau diese Überleitungen und gleichmäßigen Sätze und kann daher hoch punkten, während lockerer oder bearbeiteter KI-Text niedrig punkten kann. Falsch-positive und falsch-negative Ergebnisse sind häufig, und aus diesem Wert lässt sich keine zuverlässige Schlussfolgerung darüber ziehen, wer einen Text geschrieben hat.",
+  "howToUse": [
+    "Fügen Sie mindestens 10 Wörter Ihres eigenen Textes in das Feld ein – einen Aufsatz, Artikel, eine E-Mail oder einen beliebigen Entwurf zur Selbstprüfung.",
+    "Klicken Sie auf die Erkennen-Schaltfläche. Alles wird lokal in Ihrem Browser berechnet; es wird nichts hochgeladen.",
+    "Lesen Sie den heuristischen Wert (2–98) und das Urteil: ab 70 „Wahrscheinlich KI-generiert“, 40–69 „Unsicher“, unter 40 „Wahrscheinlich von einem Menschen geschrieben“. Das ist ein Stilsignal, keine Wahrscheinlichkeit.",
+    "Öffnen Sie die Signalaufschlüsselung, um jedes der vier Signale, seinen Messwert und die +/- Punkte zu sehen, die es zum Basiswert von 40 beigetragen hat.",
+    "Sehen Sie sich die Liste der markierten Sätze an (bis zu 8). Sätze werden nur markiert, weil sie eine Überleitung enthalten oder ihre Länge nahe am Durchschnitt liegt – sie sind nicht nach Wahrscheinlichkeit einer KI-Erzeugung geordnet."
+  ],
+  "faq": [
+    {
+      "q": "Kann ich damit beweisen, dass ein Text von einer KI stammt?",
+      "a": "Nein. Das ist eine deterministische Oberflächen-Stilheuristik, kein verifizierter Detektor. Sie hat weder Modell noch Trainingsdaten, und sowohl falsch-positive als auch falsch-negative Ergebnisse sind häufig. Ein hoher Wert ist kein Beweis für KI-Urheberschaft und darf niemals dazu benutzt werden, einen Schüler, Autor oder sonst jemanden zu beschuldigen. Betrachten Sie ihn nur als grobe Selbstprüfung Ihrer eigenen Texte."
+    },
+    {
+      "q": "Warum ergibt derselbe Text jetzt immer denselben Wert?",
+      "a": "Weil es keinen Zufall, keinen Netzwerkaufruf und kein Modell gibt. Der Wert wird aus vier festen Regeln berechnet – Dichte der Überleitungen, Variation der Satzlängen (Variationskoeffizient), Wortvielfalt (Type-Token-Verhältnis) und umgangssprachliche Merkmale – ausgehend von einem Basiswert von 40. Dieselbe Eingabe liefert immer dieselbe Ausgabe."
+    },
+    {
+      "q": "Warum kann formelles menschliches Schreiben hoch punkten?",
+      "a": "Die Signale belohnen genau die Gewohnheiten formaler Prosa: Überleitungen wie „furthermore“, „moreover“ und „in conclusion“ sowie gleichmäßige Satzlängen und wiederholter Wortschatz. Wissenschaftliches und berufliches menschliches Schreiben vereint oft all das und kann daher im Bereich „Wahrscheinlich KI-generiert“ landen, obwohl es ein Mensch verfasst hat. Das ist ein bekannter falsch-positiver Befund, kein Beweis."
+    },
+    {
+      "q": "Was bedeuten die Urteile und der Wert?",
+      "a": "Der Wert reicht von 2 bis 98. Ab 70 lautet das Urteil „Wahrscheinlich KI-generiert“, 40–69 „Unsicher“ und unter 40 „Wahrscheinlich von einem Menschen geschrieben“. Das sind heuristische Stilbereiche, keine Wahrscheinlichkeiten und keine kalibrierte Genauigkeit. Die Signalaufschlüsselung zeigt, welches der vier Signale den Wert nach oben oder unten getrieben hat."
+    },
+    {
+      "q": "Wird mein Text gespeichert oder irgendwohin gesendet?",
+      "a": "Nein. Die Analyse läuft vollständig in Ihrem Browser, ohne API, ohne Upload und ohne Datenbank. Ihr Text wird von niemandem erfasst, gespeichert oder eingesehen."
+    }
+  ],
+  "disclaimer": "Heuristische Schätzung, die nur auf oberflächlichen Stilsignalen beruht. Sie ist keine verifizierte KI-Erkennung und darf nicht dazu benutzt werden, jemanden der Nutzung von KI zu beschuldigen.",
+  "keywords": [
+    "ai",
+    "Inhalt",
+    "erkennen",
+    "gpt",
+    "generierte",
+    "ki-Inhaltsdetektor",
+    "kostenlos online",
+    "browser-Werkzeug",
+    "keine Anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "Text: 'Der schnelle Braunfuchs springt immer wieder über den faulen Hund und zeigt seine Beweglichkeit mit bemerkenswerter Konsequenz während der gesamten Dauer der Demonstration.'",
+      "calculation": "Analyze perplexity + burstiness + pattern regularity → Compare human vs AI distributions",
+      "result": "AI Probability: 87% (low perplexity, uniform sentence length)"
+    },
+    {
+      "input": "Text: 'Also rief ich meinen Freund an, Alter, dieser Film war verrückt! Ehrlich gesagt ergab das Ende keinen Sinn...'",
+      "calculation": "Detect irregularities + contractions + slang + emotional variance",
+      "result": "Human Probability: 92% (high burstiness, colloquial patterns)"
+    }
+  ]
+}

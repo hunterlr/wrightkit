@@ -1,0 +1,66 @@
+{
+  "title": "Diferencia de Texto",
+  "seoTitle": "Diferencia de Texto-Herramienta de Texto en Línea Gratuita",
+  "seoDescription": "Herramienta gratuita de herramientas de texto diff-text en línea. Compare dos textos y vea las diferencias resaltadas línea por línea.",
+  "seoKeywords": "diferencia de texto, comparar dos textos, verificador de diferencias de texto, herramienta de diferencias, comparación línea por línea",
+  "intro": "El diff de texto es la forma más rápida de ver exactamente qué cambió entre dos versiones de texto. A diferencia de una herramienta de comparación general, esta utilidad de diff se enfoca en producir una salida de diferencias limpia y mínima que muestra las ediciones precisas — nada más, nada menos. Utiliza el mismo algoritmo que impulsa Git diff y otros sistemas de control de versiones, optimizado para encontrar el conjunto más pequeño de cambios que transforma un texto en otro. Ya sea que seas un desarrollador revisando cambios de código, un editor rastreando revisiones de documentos, o un escritor comparando versiones de borradores, esta herramienta te brinda una vista clara e inequívoca de lo que se agregó, se eliminó y permaneció sin cambios.",
+  "whatIs": "La comparación de texto (diff) se basa en el algoritmo de Myers o en algoritmos similares de subsecuencia común más larga (LCS). Estos algoritmos encuentran el número mínimo de ediciones necesarias para transformar un texto en otro, produciendo lo que se llama el script de edición más corto. El resultado es una lista de operaciones: insertar (agregar texto), eliminar (quitar texto) e igual (texto sin cambios). Esto es fundamentalmente diferente de una simple comparación lado a lado: diff produce una vista fusionada que muestra el texto original con los cambios en línea. El algoritmo es óptimo en el sentido de que encuentra la menor cantidad posible de ediciones, lo que significa que la salida es lo más concisa posible. Es por eso que Git y otros sistemas de control de versiones lo usan: los desarrolladores pueden ver exactamente qué cambió sin tener que revisar contenido sin cambios. La herramienta admite tanto el formato diff unificado (compacto, que muestra contexto alrededor de los cambios) como la vista dividida (lado a lado).",
+  "howToUse": [
+    "Ingrese el texto original en el primer campo y el texto cambiado en el segundo campo.",
+    "Seleccione su formato de salida preferido: diff unificado para una salida compacta o vista dividida para una vista lado a lado.",
+    "Haga clic en Generate Diff para calcular las diferencias entre los dos textos.",
+    "Revise la salida: las eliminaciones se marcan con signos menos o en rojo, las adiciones con signos más o en verde.",
+    "Copie el resultado del diff para usarlo en revisiones de código, documentación o seguimiento de versiones."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre text-diff y text-compare-tool?",
+      "a": "Text-diff se enfoca en producir un guión de edición mínimo y preciso: el conjunto más pequeño de cambios entre dos textos. Está optimizado para mostrar exactamente lo que se añadió y eliminó en un formato compacto. Text-compare-tool se enfoca en la comparación visual lado a lado con resaltado. Use diff cuando quiera un resumen conciso de cambios; use compare cuando quiera una visión general visual de las diferencias."
+    },
+    {
+      "q": "¿Por qué a veces el diff muestra cambios que parecen más grandes de lo esperado?",
+      "a": "El algoritmo diff encuentra el conjunto mínimo matemático de ediciones, pero esto no siempre coincide con la intuición humana. Si mueve un párrafo del final al principio, el diff podría mostrarlo como una eliminación al final más una adición al principio, en lugar de un movimiento. Esto es normal: los algoritmos diff detectan inserciones y eliminaciones, no movimientos."
+    },
+    {
+      "q": "¿Puedo usar text-diff para idiomas distintos del inglés?",
+      "a": "Sí, el algoritmo diff funciona con cualquier texto independientemente del idioma. Opera con caracteres y palabras, no con características específicas del idioma. Sin embargo, para idiomas que no usan espacios entre palabras (como el chino o el japonés), el diff a nivel de palabras puede no funcionar como se espera. Use la comparación a nivel de caracteres para esos idiomas."
+    },
+    {
+      "q": "¿Qué es el formato diff unificado?",
+      "a": "El diff unificado es un formato compacto que muestra cambios con algunas líneas de contexto alrededor de cada cambio. Utiliza signos más (+) para las adiciones y signos menos (-) para las eliminaciones. Este formato se usa ampliamente en el desarrollo de software para revisiones de código y parches. Si alguna vez ha visto una solicitud de extracción de GitHub, ha visto el formato diff unificado."
+    },
+    {
+      "q": "¿Puedo generar un archivo de parche a partir del resultado del diff?",
+      "a": "La salida de diff se puede usar como entrada para herramientas de parche si está en un formato compatible. La salida de diff unificada estándar se puede aplicar usando el comando patch de Unix. Esto es útil para aplicar cambios de código en diferentes versiones de archivos. Verifique que su salida coincida con el formato de parche esperado para su caso de uso específico."
+    }
+  ],
+  "keywords": [
+    "diff de texto en línea",
+    "comparar dos textos",
+    "comprobador de diferencias de texto",
+    "herramienta diff",
+    "comparación línea por línea",
+    "herramienta de comparación de texto",
+    "diff de código",
+    "comparación de documentos",
+    "encontrar cambios de texto",
+    "herramienta en línea gratuita",
+    "calculadora",
+    "convertidor",
+    "fusionar texto en línea",
+    "registro de cambios de texto",
+    "diferencia lado a lado"
+  ],
+  "examples": [
+    {
+      "input": "Antiguo: Hola Mundo, Nuevo: Hola Allí Mundo",
+      "calculation": "algoritmo LCS luego detectar inserciones y eliminaciones",
+      "result": "Hola +Allí Mundo (insertado Allí)"
+    },
+    {
+      "input": "Antiguo: centro de color, Nuevo: centro de color",
+      "calculation": "Diferencia a nivel de caracteres y luego resaltar el cambio ortográfico",
+      "result": "center (ortografía estadounidense) marcado como cambio"
+    }
+  ]
+}

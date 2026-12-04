@@ -1,0 +1,67 @@
+{
+  "title": "Des robots.générateur de txt",
+  "seoTitle": "Des robots.générateur de txt",
+  "seoDescription": "Générez des robots SEO-friendly.fichiers txt pour n'importe quel site Web. Créez des robots appropriés.directives txt pour contrôler le comportement",
+  "seoKeywords": "des robots.générateur txt, créateur de fichiers robots, exploration des moteurs de recherche, fichier de robots seo, directives de robot, robots de plan du site, délai d'exploration, règles de l'agent utilisateur",
+  "intro": "Les robots.le fichier txt est l'une des premières choses que les robots des moteurs de recherche regardent lorsqu'ils visitent votre site Web, et se tromper peut accidentellement empêcher vos meilleures pages d'apparaître dans les résultats de recherche. Nos robots.txt generator vous aide à créer un fichier correctement formaté sans avoir à mémoriser la syntaxe ni à vous soucier des fautes de frappe qui cassent tout. Sélectionnez simplement les moteurs de recherche à autoriser ou à bloquer, spécifiez les dossiers à exclure, pointez sur votre sitemap et obtenez un robot prêt à télécharger.fichier txt en quelques secondes. Aucun codage requis, aucune supposition sur le format.",
+  "whatIs": "Un robot.txt generator est un outil qui crée les robots.fichier txt - un simple fichier texte placé dans le répertoire racine de votre site Web qui indique aux robots des moteurs de recherche les pages auxquelles ils sont autorisés et interdits d'accès. Le fichier suit le Protocole d'exclusion des Robots, une norme largement respectée utilisée par Google, Bing, Yahoo et pratiquement tous les autres moteurs de recherche. Les robots.le fichier txt fonctionne comme un ensemble d'instructions: vous pouvez dire à tous les robots de rester en dehors de certains répertoires, bloquer des robots spécifiques de l'ensemble de votre site ou tout autoriser sauf quelques dossiers privés. Le fichier utilise une syntaxe simple avec des directives telles que User-agent (à quel robot vous parlez), Disallow (chemins à bloquer), Allow (chemins à autoriser) et Sitemap (où réside votre sitemap). Obtenir ce fichier correctement est important car une erreur peut avoir de graves conséquences. Une faute de frappe dans une ligne d'interdiction pourrait accidentellement bloquer l'intégralité de votre site de Google. D'un autre côté, des robots bien configurés.txt peut empêcher l'indexation du contenu fin ou en double, réduire la charge du serveur due à une exploration excessive et garder les zones privées comme les panneaux d'administration hors des résultats de recherche.",
+  "howToUse": [
+    "Choisissez votre stratégie d'accès par défaut, que vous souhaitiez autoriser tous les robots à explorer votre site ou que vous commenciez par une approche plus restrictive.",
+    "Ajoutez des règles spécifiques pour les robots des moteurs de recherche individuels si vous souhaitez différents niveaux d'accès pour Google, Bing ou d'autres robots d'exploration.",
+    "Spécifiez les répertoires ou les types de fichiers que vous souhaitez empêcher l'exploration, tels que les dossiers d'administration, les zones privées ou les sections de contenu en double.",
+    "Ajoutez l'URL de votre sitemap pour aider les moteurs de recherche à découvrir et à indexer vos pages importantes plus efficacement.",
+    "Copiez les robots générés.contenu txt et téléchargez-le dans le répertoire racine de votre site Web, puis testez-le à l'aide des robots de Google Search Console.outil de test txt."
+  ],
+  "faq": [
+    {
+      "q": "Que se passe-t-il si je n'ai pas de robots.fichier txt?",
+      "a": "Sans robots.fichier txt, tous les robots des moteurs de recherche supposent qu'ils sont autorisés à tout explorer sur votre site. Pour la plupart des petits sites Web, c'est bien — cela signifie simplement que Google et Bing essaieront d'indexer tout ce qu'ils peuvent trouver. Cependant, si vous avez des zones privées, des pages en double ou des URL générées dynamiquement qui créent un contenu fin, celles-ci seront également indexées. Avoir au moins un robot de base.txt qui pointe vers votre plan du site est considéré comme une bonne pratique."
+    },
+    {
+      "q": "Peut robots.txt empêcher les gens de voir mes pages?",
+      "a": "Non-des robots.txt n'instruit que les robots des moteurs de recherche. Il ne bloque pas les visiteurs humains et n'empêche personne d'accéder directement à une URL. Si vous avez besoin de garder les pages vraiment privées, utilisez une protection par mot de passe ou une authentification. Tout le monde peut voir vos robots.fichier txt en visitant yourdomain.com/robots.txt, alors ne comptez pas dessus pour masquer des informations sensibles ou des URL de pages secrètes."
+    },
+    {
+      "q": "Bloquera une page dans les robots.comment supprimer txt de Google?",
+      "a": "Blocage d'une page dans les robots.txt empêche Google de l'explorer, mais il ne garantit pas sa suppression. Si Google a déjà indexé la page, l'URL peut toujours apparaître dans les résultats de recherche sans description. Pour supprimer rapidement une page des résultats de recherche, utilisez l'outil de suppression de Google Search Console ou ajoutez une balise meta noindex à la page. Pour un résultat optimal, utilisez à la fois noindex et une demande de suppression."
+    },
+    {
+      "q": "Comment savoir si mes robots.txt fonctionne?",
+      "a": "Utilisez les robots de la Console de recherche Google.outil de test txt - il vous montre exactement comment Googlebot interprète votre fichier et signale les erreurs ou problèmes de syntaxe. Vous pouvez également tester des URL spécifiques pour voir si elles sont bloquées ou autorisées. Bing Webmaster Tools propose un testeur similaire. En vérifiant régulièrement, vous vous assurez que vos règles fonctionnent comme prévu et qu'elles n'ont pas été enfreintes par des modifications."
+    },
+    {
+      "q": "Quelle est la différence entre les robots.txt et une balise sans index?",
+      "a": "Des robots.txt indique aux robots d'exploration de ne pas visiter du tout une page, tandis qu'une balise meta noindex permet l'exploration mais indique aux moteurs de recherche de ne pas inclure la page dans les résultats de recherche. La principale différence est que les robots.txt bloque l'accès au contenu de la page lui-même pendant l'exploration, ce qui signifie que Google pourrait ne pas voir de balise noindex si les robots.txt bloque la page en premier. Pour une exclusion garantie des résultats de recherche, utilisez une balise noindex sur la page elle-même."
+    }
+  ],
+  "keywords": [
+    "des robots.générateur de txt",
+    "créateur de fichiers robots",
+    "fichier txt de robots",
+    "règles d'exploration des moteurs de recherche",
+    "règles d'interdiction des robots d'exploration",
+    "plan du site robots txt",
+    "outil de budget d'exploration",
+    "règles de l'agent utilisateur",
+    "les robots excluent",
+    "bloquez les robots d'exploration",
+    "fichier de robots seo",
+    "directives du robot d'exploration",
+    "robots de plan de site xml",
+    "règles d'exploration du site",
+    "empêcher l'indexation de la recherche"
+  ],
+  "disclaimer": "Des robots.txt est une requête adressée aux robots d'exploration, pas un mécanisme de sécurité. Les robots malveillants peuvent ignorer les robots.directives txt entièrement. Le contenu sensible doit être protégé par une authentification plutôt que par des robots.SMS. Vérifiez toujours vos robots.txt fonctionne correctement en utilisant les outils de test des moteurs de recherche après le déploiement.",
+  "examples": [
+    {
+      "input": "Autoriser: tous, Plan du site: oui",
+      "calculation": "Générer l'étoile de l'agent utilisateur puis aucune interdiction puis directive Sitemap",
+      "result": "Agent utilisateur: star Interdire: Plan du site: https://example.com/sitemap.xml"
+    },
+    {
+      "input": "Interdire: / admin et / privé",
+      "calculation": "Bloquer les chemins d'administration et privés puis autoriser le repos",
+      "result": "Agent utilisateur: star Interdire :/ admin Interdire: / autorisation privée: /"
+    }
+  ]
+}

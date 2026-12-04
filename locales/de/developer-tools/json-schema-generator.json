@@ -1,0 +1,59 @@
+{
+  "title": "JSON-Schemagenerator",
+  "intro": "Generieren Sie automatisch JSON-Schema-Definitionen aus jeder JSON-Dateninstanz. Dieses Tool analysiert die Struktur, Datentypen und Eigenschaften Ihres JSON-Dokuments, um ein gültiges JSON-Schema (Entwurf 2020-12) zu erstellen, das das Datenformat beschreibt und validiert. Ob Sie APIs mit Schema-Validierung erstellen, Dokumentation für Datenverträge verfassen, TypeScript-Schnittstellen generieren, Formularvalidierungen einrichten oder Datenformate über Dienste hinweg standardisieren – dieser Generator liefert präzise Schemas mit entsprechenden Typanmerkungen, Erkennung erforderlicher Felder, Musterbeschränkungen und verschachtelten Objektdefinitionen. Fügen Sie einfach Ihr JSON ein und erhalten Sie sofort ein produktionsreifes Schema.",
+  "whatIs": "JSON Schema Generator ist ein leistungsstarkes Entwicklungswerkzeug, das automatisch JSON-Schema-Definitionen aus Beispiel-JSON-Dateninstanzen erstellt. JSON Schema ist eine deklarative Sprache zur Annotation und Validierung von JSON-Dokumenten, standardisiert durch die IETF (derzeit Draft 2020-12). Der Generator analysiert eingegebenes JSON, um alle Eigenschaftsnamen und deren Typen (String, Number, Integer, Boolean, null, Array, Object) zu bestimmen, zu identifizieren, welche Eigenschaften erforderlich (in allen Beispielobjekten vorhanden) versus optional (in einigen, aber nicht allen vorhanden) sind, Muster in String-Werten (E-Mail, Datum, URI, UUID-Formate) zu erkennen, numerische Bereiche und Einschränkungen zu ermitteln, Array-Elementtypen sowie minimale/maximale Anzahlen abzuleiten und rekursiv Sub-Schemas für verschachtelte Objekte und Arrays zu generieren. Die Ausgabe folgt dem JSON-Schema-Standard mit korrekten Typdefinitionen, Titel- und Beschreibungsvorschlägen basierend auf Eigenschaftsnamen, Standardwerten, Enum-Einschränkungen für Felder mit konsistenten Wertesets und Beispielwerten aus den Eingabedaten. Das generierte Schema dient als Blaupause zur Validierung zukünftiger JSON-Dokumente, die derselben Struktur entsprechen, und ermöglicht automatisierte Tests, API-Anfrage-/Antwortvalidierung, Dokumentationsgenerierung und clientseitige Formularvalidierung.",
+  "howToUse": [
+    "Fügen Sie ein repräsentatives JSON-Beispiel in den Eingabebereich ein oder laden Sie eine .json-Datei hoch, die Beispieldaten enthält, die die von Ihnen zu beschreibende Struktur widerspiegeln.",
+    "Konfigurieren Sie die Generierungsoptionen: Wählen Sie die JSON-Schema-Entwurfsversion (2020-12 empfohlen), schalten Sie um, ob alle Felder als erforderlich markiert oder aus den Daten erkannt werden sollen, und aktivieren Sie die Formatableitung.",
+    "Klicken Sie auf die Schaltfläche 'Schema generieren', um Ihre JSON-Struktur zu analysieren und eine entsprechende JSON-Schema-Definition im Ausgabebereich zu erstellen.",
+    "Überprüfen Sie das generierte Schema, das Typdefinitionen für jede Eigenschaft, ein Array von erforderlichen Feldern, verschachtelte Objektschemata und alle erkannten Formatmuster anzeigt.",
+    "Kopieren Sie das generierte Schema zur Verwendung in API-Validierungsbibliotheken, TypeScript-Typgenerierungswerkzeugen oder Dokumentationen, oder laden Sie es als eigenständige .json-Schemadatei herunter."
+  ],
+  "faq": [
+    {
+      "q": "Was ist JSON Schema und was sind seine Hauptanwendungsfälle?",
+      "a": "JSON Schema ist ein Vokabular, mit dem Sie JSON-Dokumente annotieren und validieren können. Es definiert die Struktur, Datentypen, Einschränkungen und Dokumentation für JSON-Daten in einem maschinenlesbaren Format. Zu den wichtigsten Anwendungsfällen gehören: API-Anfrage- und Antwortvalidierung (fehlerhafte Eingaben vor der Verarbeitung ablehnen), Dokumentationsgenerierung (Tools wie Swagger/OpenAPI verwenden JSON Schema, um API-Datenmodelle zu beschreiben), Formulargenerierung (automatisches Erstellen von HTML-Formularen aus Schemas mit Validierungsregeln), Vertragstests (Überprüfen, ob Dienste gültige Datenstrukturen liefern), Daten-Serialisierungsvalidierung (sicherstellen, dass persistierte Daten das erwartete Schema einhalten) und Konfigurationsdatei-Validierung (Konfigurationsdateien beim Start validieren, um Fehler frühzeitig zu erkennen). JSON Schema ist sprachunabhängig und wird von Validierungsbibliotheken in praktisch jeder Programmiersprache unterstützt."
+    },
+    {
+      "q": "Wie leitet der Generator Typen und erforderliche Felder aus JSON-Beispielen ab?",
+      "a": "Der Generator führt eine strukturelle Analyse Ihrer JSON-Beispiele durch. Für die Typableitung: Er prüft den JavaScript-Laufzeittyp jedes Eigenschaftswerts (String, Zahl, Ganzzahl vs. Gleitkommazahl, Boolean, null, Array, Objekt), sucht nach konsistenten Mustern in Zeichenfolgen (Datums-/Zeitformat, E-Mail-Muster, URI-Format), erkennt Arrays mit homogenen Elementtypen und untersucht rekursiv verschachtelte Objektstrukturen. Für die Erkennung erforderlicher Felder: Wenn Sie mehrere Beispielobjekte bereitstellen, vergleicht der Generator das Vorhandensein jeder Eigenschaft über alle Beispiele hinweg – Eigenschaften, die in allen Beispielen vorhanden sind, werden als erforderlich markiert, solche, die nur in einigen vorkommen, als optional. Wenn Sie nur ein einzelnes Beispiel bereitstellen, markiert das Standardverhalten alle Felder als erforderlich (da der Generator nicht aus einem Beispiel ableiten kann, ob etwas optional ist), es sei denn, Sie aktivieren den Modus 'Optionalität erkennen' mit mehreren Beispielen."
+    },
+    {
+      "q": "Welche JSON-Schema-Entwürfe werden unterstützt und welchen sollte ich verwenden?",
+      "a": "Unser Generator unterstützt Entwurf 4, Entwurf 6, Entwurf 7, Entwurf 2019-09 und Entwurf 2020-12. Entwurf 2020-12 ist die neueste stabile Version und wird für neue Projekte empfohlen, da sie verbesserte Vokabulare für Validierung, Annotation und Hypermedia enthält. Hauptunterschiede: Entwurf 2019-09 führte annotierungsabhängige Validierung ($data-Referenz) und verbessertes Format-Assertion-Verhalten ein; Entwurf 2020-12 verfeinerte die Vokabulare weiter, führte dynamisches Ankern hinzu und setzte Format-Assertionen standardmäßig nur auf Annotationen (nicht Validierung). Entwurf 7 wird immer noch von den meisten Validierungsbibliotheken unterstützt; wenn maximale Bibliothekskompatibilität erforderlich ist, wählen Sie Entwurf 7. Entwurf 2020-12 ist die beste Wahl für neue Projekte, da er den aktuellen Standard darstellt und alle wichtigen Validierungsbibliotheken die Unterstützung dafür hinzugefügt haben oder gerade hinzufügen."
+    },
+    {
+      "q": "Kann der Generator Schemata für komplexe verschachtelte JSON-Strukturen erstellen?",
+      "a": "Ja, der Generator verarbeitet beliebig verschachtelte JSON-Strukturen, einschließlich tief verschachtelter Objekte, Arrays von Objekten, Arrays von Arrays und gemischte Arrays. Für verschachtelte Objekte erstellt er separate Schema-Definitionen, die denselben Typableitungsregeln rekursiv folgen. Für Arrays analysiert er alle Elemente, um einen gemeinsamen Elementtyp zu bestimmen (oder verwendet 'anyOf', wenn Elemente unterschiedliche Typen haben). Für polymorphe Strukturen, bei denen dieselbe Eigenschaft je nach Kontext unterschiedliche Typen enthalten kann (wie ein Statusfeld, das manchmal ein String und manchmal ein Objekt ist), verwendet der Generator 'oneOf' oder 'anyOf', um den Vereinigungs-Typ auszudrücken. Für extrem komplexe Strukturen mit zirkulären Verweisen oder stark variablen Schemata erstellt der Generator ein Basisschema, das die gemeinsame Struktur abdeckt, wobei additionalProperties auf true gesetzt ist, um Flexibilität für variable Teile zu ermöglichen."
+    },
+    {
+      "q": "Welche Einschränkungen gibt es bei der automatischen Schemaerstellung aus JSON-Beispielen?",
+      "a": "Die automatische Schemaerstellung hat inhärente Einschränkungen, da sie das Schema aus Dateninstanzen ableitet und nicht aus dem beabsichtigten Design. Zu den wichtigsten Einschränkungen gehören: Das generierte Schema ist nur so vollständig wie Ihre Beispieldaten – optionale Felder, die in der Stichprobe nicht vorhanden sind, werden übersehen; Randfallbeschränkungen (wie Mindestpasswortlänge oder benutzerdefinierte Formate) können nicht allein aus Werten abgeleitet werden; Validierungsregeln der Geschäftslogik (wie bedingte Feldabhängigkeiten) erfordern manuelle Ergänzungen; Enum-Werte werden nur erkannt, wenn sie in der Stichprobe vorkommen; und die semantische Bedeutung von Feldern (wie 'E-Mail' vs. 'Benutzername', die beide Strings sein können) wird nicht automatisch bestimmt. Das generierte Schema sollte als Ausgangspunkt betrachtet werden, den Sie manuell basierend auf Ihren tatsächlichen Datenanforderungen und Geschäftsregeln verfeinern."
+    }
+  ],
+  "keywords": [
+    "JSON-Schema-Generator",
+    "JSON-Schema generieren",
+    "JSON-Schema aus JSON",
+    "JSON-Schema-Inferenz",
+    "Schema-Validierung",
+    "JSON-Validierungsschema",
+    "JSON Draft 2020",
+    "API-Schema"
+  ],
+  "seoTitle": "JSON-Schemagenerator",
+  "seoDescription": "Kostenloser Online-JSON-Schema-Generator.  json, Schema, generieren, validieren.",
+  "seoKeywords": "JSON-Schema generieren validieren",
+  "examples": [
+    {
+      "input": "JSON: {\"id\":1,\"name\":\"Alice\",\"active\":true}",
+      "calculation": "Typen ableiten: id→integer name→string active→boolean → Schema generieren",
+      "result": "{type:object,properties:{id:{type:integer},name:{type:string},active:{type:boolean}}}"
+    },
+    {
+      "input": "Array: [{\\\"x\\\":1},{\\\"x\\\":2}]",
+      "calculation": "Array-Typ erkennen → Element-Schema ableiten → arrayOf generieren",
+      "result": "{type:array,items:{type:object,properties:{x:{type:integer}}}}"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Test de Tiempo de Reacción - Mide tus Reflejos",
+  "seoTitle": "Test de Reacción",
+  "seoDescription": "Mide tu tiempo de reacción en milisegundos gratis. Retardos aleatorios y estadísticas de mejor, peor, media, mediana y desviación en hasta 10 rondas.",
+  "seoKeywords": "test de tiempo de reacción,test de reflejos online,medir tiempo de reacción,reacción visual,velocidad de reacción,prueba de reacción,reflejos humanos,test de atención,reacción en milisegundos,juego de reflejos gratis",
+  "intro": "El tiempo de reacción es la prueba más breve posible de con qué rapidez tu sistema nervioso convierte una señal en movimiento. Pulsa el panel grande, espera a que se vuelva verde y aparezca la palabra Now!, y vuelve a pulsarlo lo antes posible. El intervalo se mide en milisegundos con performance.now(), un reloj monotónico de alta resolución inmune a los cambios del reloj del sistema, de modo que los números que ves son tiempo transcurrido real y no fotogramas de animación redondeados. Todo el test se ejecuta en el navegador: no hay cuenta, no hay descarga y ninguna ida y vuelta al servidor, algo que importa porque incluso unos pocos milisegundos de latencia serían indistinguibles de las diferencias que intentas medir. El desplegable Number of rounds, elegido antes de empezar, determina si harás 3, 5, 7 o 10 ensayos. El detalle de diseño decisivo es el retardo aleatorio: cada ronda espera entre 1,2 y 5 segundos antes de dar la señal, así que no puedes adquirir un ritmo y anticipar el momento. Pulsar antes de la señal anula esa ronda, se registra como una pulsación anticipada en lugar de un tiempo, y se cuenta aparte en el resumen. Al terminar, la tabla Summary indica tu mejor y peor tiempo válido, la media aritmética, la mediana, la desviación típica y cuántas rondas anulaste, un conjunto que dice mucho más sobre tus reflejos que una única cifra.",
+  "whatIs": "El tiempo de reacción es el intervalo entre la llegada de un estímulo y el comienzo de una respuesta, y es una de las mediciones más reproducibles de la psicología experimental precisamente porque es tan corta y tan restringida. No es una prueba de inteligencia, pero sí un índice válido de la velocidad de procesamiento del sistema nervioso central. En un adulto sano, un tiempo de reacción visual simple suele situarse entre 200 y 300 milisegundos, y esa cifra se descompone en etapas identificables: unos 60 a 100 milisegundos para que la señal viaje de la retina a la corteza visual, alrededor de 100 milisegundos de procesamiento cortical y de la decisión de pulsar el botón, y los 60 a 120 milisegundos restantes para que la orden motora alcance los músculos del antebrazo y el dedo complete el movimiento. Como la fase periférica es comparativamente lenta, ningún grado de concentración permite bajar un tiempo de reacción visual por debajo de unos 200 milisegundos en la mayoría de equipos. Medir ese suelo con honestidad exige controlar varios factores de confusión, y esta herramienta se ocupa de los más importantes. El primero es la anticipación: si la espera fuera un intervalo fijo, la mejor estrategia consistiría en pulsar al ritmo del intervalo en lugar de responder a la señal, y la puntuación resultante no mediría nada más que la capacidad de seguir el metrónomo. El retardo aleatorio de entre 1,2 y 5 segundos elimina esa regularidad. El segundo factor de confusión es la salida en falso, que se gestiona anulando la ronda en vez de registrar un tiempo carente de sentido. El tercero es la precisión de la medición, de la que se encarga performance.now(). Por último, un ensayo único no vale nada. Los tiempos de reacción son una distribución, no una cantidad, y están sesgados a la derecha: la mayoría de los ensayos se agrupa en el extremo rápido mientras una minoría tarda mucho más debido a un lapse de atención, un parpadeo o un ruido breve en el sistema. Por eso el resumen ofrece la mediana junto a la media, ya que la mediana resiste mucho mejor esos valores atípicos, y por eso muestra la desviación típica, porque una dispersión de unos pocos milisegundos indica un evaluador estable y descansado mientras una de cien sugiere fatiga o distracción. Un test de pulsación guiado visualmente como este pertenece además a la familia de paradigmas construida sobre la teoría de detección de señales, donde la cuestión nunca es la velocidad bruta sino dónde sitúas tu criterio para actuar dado que no puedes tener certeza de si la señal ya ha ocurrido.",
+  "howToUse": [
+    "Elige 3, 5, 7 o 10 rondas en el desplegable Number of rounds antes de empezar. El control se bloquea en cuanto se registra el primer resultado, para que la serie completa sea coherente.",
+    "Pulsa una vez el panel grande cuando muestre Click to begin. El panel pasa a azul e inicia una espera impredecible de entre 1,2 y 5 segundos.",
+    "Quédate quieto y mira el panel, no el reloj. Cuando parpadee en verde y muestre Now!, púlsa otra vez lo más rápido posible: esa segunda pulsación es la que se cronometra.",
+    "Si pulsas antes de que el panel se vuelva verde, anulas la ronda. Queda registrada como pulsación anticipada y la serie continúa donde estaba, sin reiniciarse.",
+    "Usa el botón Restart para borrar todos los resultados y empezar una serie nueva, o el botón Next round para saltarte la pausa y comenzar el ensayo siguiente al instante.",
+    "Lee la lista de resultados por ronda mientras avanzas para detectar el efecto de calentamiento: el primer ensayo suele ser el más lento y los dos o tres últimos los más rápidos.",
+    "Cuando se hayan registrado todas las rondas, estudia la tabla Summary: compara Best con Worst y usa Mean y Median juntas para ver si algún valor atípico desvió la media.",
+    "Revisa Standard deviation y Rounds forfeited antes de celebrar una media baja. Una media rápida con mucha dispersión suele significar dos o tres pulsaciones con suerte, no un sistema nervioso genuinamente más veloz."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es un tiempo de reacción normal en una persona?",
+      "a": "En un adulto sano, un tiempo de reacción visual simple se sitúa normalmente entre 200 y 300 milisegundos. Uns 60 a 100 milisegundos de esa cifra son el trayecto de la señal hasta la corteza visual, alrededor de 100 milisegundos son el procesamiento cortical y la decisión de mover el dedo, y los últimos 60 a 120 milisegundos son la orden motora hasta el antebrazo y la pulsación completa. Como esas fases periféricas son lentas, el suelo es difícil de superar por concentrarse, y cualquier marca muy por debajo de 180 milisegundos debe considerarse un artefacto de anticipación y no un resultado sobrehumano."
+    },
+    {
+      "q": "¿Por qué el test espera un tiempo aleatorio antes de ponerse verde?",
+      "a": "Porque un intervalo predecible te permite dejar de reaccionar y empezar a adivinar. Si el panel siempre cambiase de color tras exactamente dos segundos, la estrategia óptima consistiría en contar y pulsar en el tercer pulso, y la puntuación resultante mediría tu capacidad de seguir el metrónomo y no tus reflejos. Aleatorizar la espera entre 1,2 y 5 segundos elimina el ritmo, de modo que la única jugada ganadora es una respuesta genuina a la señal en el momento en que aparece."
+    },
+    {
+      "q": "¿Siempre es mejor un resultado más bajo, o ir demasiado rápido es un problema?",
+      "a": "Más bajo solo es mejor si la respuesta es legítima. Pulsar antes de que el panel se vuelva verde no genera una puntuación rápida: anula la ronda, que queda registrada como una pulsación anticipada y se excluye de los valores de mejor, peor, media, mediana y desviación típica. Se contabiliza aparte como ronda anulada para que la impaciencia quede visible en lugar de esconderse dentro de una media injustamente baja."
+    },
+    {
+      "q": "¿Por qué el resumen ofrece tanto la media como la mediana?",
+      "a": "Los tiempos de reacción están sesgados a la derecha, así que unos pocos ensayos anormalmente lentos pueden elevar bastante la media aritmética. La mediana, que depende únicamente del orden de los valores, no se mueve. Si Mean y Median están cerca, la serie fue consistente y la media es fiable; si la media queda claramente por encima de la mediana, hubo al menos un valor atípico y la mediana describe con más honestidad tu respuesta típica."
+    },
+    {
+      "q": "¿Qué me dice la desviación típica?",
+      "a": "Describe cuánta dispersión hubo entre tus ensayos. Una desviación de unas decenas de milisegundos significa que fuiste constante y que la media te representa bien. Una desviación cercana a cien milisegundos significa que tu atención se desvaneció entre rondas, algo frecuente cuando se hacen más de 10 ensayos en una sola sesión. Como se calcula como desviación poblacional, utiliza todos los ensayos válidos sin corrección de muestra, que es lo adecuado para una prueba personal breve."
+    },
+    {
+      "q": "¿Necesita conexión a internet o envía mis resultados a algún sitio?",
+      "a": "Ninguna de las dos cosas. Todo el test está implementado en el navegador y las mediciones provienen del propio reloj monotónico de alta resolución del navegador, no de ningún servidor. No se sube nada, no hace falta cuenta y no se guarda ninguna puntuación. La única salvedad relevante es que esto mide la velocidad de tu respuesta a una señal visual en una pantalla y un dispositivo de entrada concretos, no el componente puramente neural de tu tiempo de reacción."
+    },
+    {
+      "q": "¿Cómo puedo conseguir legítimamente una mejor marca?",
+      "a": "Duerme bien, siéntate en una habitación silenciosa, usa un ratón en lugar de un panel táctil y deja el dedo apoyado sobre el panel para que solo se cronometre la pulsación final. No inmovilices la muñeca de forma rígida, porque eso añade un componente mecánico a la medición. Es mejor hacer varias sesiones de 5 rondas que una sola sesión larga de 10, ya que los lapsos de atención se acumulan y las primeras rondas de cualquier serie actúan como calentamiento."
+    }
+  ],
+  "keywords": [
+    "tiempo de reacción",
+    "test de reacción",
+    "reflejos",
+    "velocidad de reacción",
+    "medir reflejos",
+    "reacción visual",
+    "reacción en milisegundos",
+    "tiempo de respuesta",
+    "velocidad de reflejos",
+    "test de reflejos",
+    "reacción simple",
+    "psicomotricidad",
+    "atención y reacción",
+    "velocidad mental",
+    "prueba de reacción gratis",
+    "entrenar reflejos",
+    "reaction time",
+    "test neurológico"
+  ],
+  "examples": [
+    {
+      "input": "5 rondas, todas válidas: 218, 244, 231, 402, 226 ms",
+      "calculation": "Orden: 218/226/231/244/402; mediana = 3.er valor; media = 1321 / 5; desviación con las desviaciones al cuadrado divididas entre 5",
+      "result": "Mejor 218 ms, peor 402 ms, media 264 ms, mediana 231 ms, desviación 69 ms, 0 rondas anuladas"
+    },
+    {
+      "input": "10 rondas con calentamiento, todas válidas: 196, 203, 189, 215, 198, 210, 201, 199, 188, 194 ms",
+      "calculation": "Media = 1993 / 10 = 199,3; mediana = 6.º de los 10 valores ordenados; desviación = sqrt(652,1 / 10)",
+      "result": "Mejor 188 ms, peor 215 ms, media 199 ms, mediana 199 ms, desviación 8 ms, 0 rondas anuladas"
+    },
+    {
+      "input": "3 rondas donde la ronda 2 se pulsó antes de la señal verde",
+      "calculation": "La entrada de 0 ms se guarda como pulsación anticipada y se descarta, quedan 2 ensayos válidos: media = 514 / 2, mediana = 2.º de 2 valores ordenados",
+      "result": "Mejor 249 ms, peor 265 ms, media 257 ms, mediana 265 ms, desviación 8 ms, 1 ronda anulada"
+    },
+    {
+      "input": "5 rondas: 233, 0 (demasiado pronto), 251, 268, 240 ms",
+      "calculation": "Conjunto válido = 233/240/251/268; media = 992 / 4 = 248; mediana = 3.er valor de 4 ordenados = 251; desviación = sqrt(698 / 4)",
+      "result": "Mejor 233 ms, peor 268 ms, media 248 ms, mediana 251 ms, desviación 13 ms, 1 ronda anulada"
+    }
+  ]
+}

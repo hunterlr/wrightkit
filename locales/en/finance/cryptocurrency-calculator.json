@@ -1,0 +1,64 @@
+{
+  "title": "Cryptocurrency Calculator",
+  "seoTitle": "Cryptocurrency Calculator",
+  "seoDescription": "Value a crypto holding: multiply the amount by the price per unit, then deduct a fixed 1.5% fee to see the net value you would receive.",
+  "seoKeywords": [
+    "cryptocurrency calculator",
+    "cryptocurrency calculator online",
+    "cryptocurrency calculator free",
+    "cryptocurrency calculator calculator",
+    "cryptocurrency calculator tool",
+    "free cryptocurrency calculator",
+    "online cryptocurrency calculator"
+  ],
+  "intro": "Cryptocurrency investing can feel overwhelming when you are trying to figure out your actual profits or losses after all the trading fees, price fluctuations, and market volatility. A cryptocurrency calculator helps you determine the real return on your crypto investments by factoring in the purchase price, selling price, quantity, and any associated transaction fees. Whether you bought Bitcoin at $30,000 and want to know your profit at $45,000, or you are trying to calculate the breakeven price for your Ethereum holdings after paying exchange fees, this tool gives you clear, accurate numbers. It is useful for day traders who need quick profit calculations, long-term holders tracking their portfolio performance, and anyone preparing their annual tax returns who needs to report capital gains from crypto transactions. The calculator supports multiple cryptocurrencies and can handle both simple buy-sell scenarios and more complex calculations involving multiple purchases at different price points.",
+  "whatIs": "A cryptocurrency calculator is a digital tool designed to compute the profit, loss, percentage return, and breakeven price of cryptocurrency investments. At its core, the calculation is straightforward: profit equals the selling price minus the purchase price, multiplied by the quantity held, minus any transaction fees. However, the tool becomes more powerful when dealing with real-world scenarios like multiple purchases at different prices, where it calculates the weighted average cost basis. For example, if you bought 0.5 Bitcoin at $30,000 and another 0.3 Bitcoin at $40,000, your average cost basis is (0.5 times 30,000 plus 0.3 times 40,000) divided by 0.8, which equals $33,750 per Bitcoin. If Bitcoin is now trading at $45,000, your profit per Bitcoin is $11,250 and your total profit on 0.8 Bitcoin is $9,000. The calculator also determines the percentage return by dividing the net profit by the total cost basis and multiplying by 100. For tax purposes, it helps you calculate capital gains by subtracting the cost basis from the proceeds, which is essential for accurate tax reporting in jurisdictions where cryptocurrency gains are taxable.",
+  "howToUse": [
+    "Enter the cryptocurrency you are calculating for, such as Bitcoin, Ethereum, or any other coin or token",
+    "Input the purchase price per unit and the quantity you bought, including any entry transaction fees charged by the exchange",
+    "Enter the current market price or the price at which you plan to sell your cryptocurrency holdings",
+    "Include any exit fees or withdrawal fees that will be deducted when you sell or transfer your crypto",
+    "Click calculate to see your net profit or loss, percentage return, and the breakeven price for your investment",
+    "For multiple purchases, add each transaction separately to get an accurate weighted average cost basis calculation"
+  ],
+  "faq": [
+    {
+      "q": "How are cryptocurrency profits calculated for tax purposes?",
+      "a": "In most jurisdictions, cryptocurrency profits are treated as capital gains and are calculated as the selling price minus the purchase price minus any allowable transaction fees. The tax rate depends on how long you held the asset, with short-term gains typically taxed at a higher rate than long-term gains. Some countries allow you to choose between FIFO (first in, first out) or specific identification methods for calculating cost basis when you have multiple purchases at different prices. Always check your local tax regulations as crypto tax rules vary significantly between countries."
+    },
+    {
+      "q": "Can I calculate profits for multiple cryptocurrencies at once?",
+      "a": "This calculator handles one cryptocurrency at a time for accuracy. If you have a diversified portfolio with Bitcoin, Ethereum, and several altcoins, you would run the calculation for each one separately. Some portfolio tracking apps offer multi-asset views, but for precise profit and loss calculations, individual coin analysis is more reliable."
+    },
+    {
+      "q": "What fees should I include in my calculation?",
+      "a": "You should include all fees directly related to acquiring and disposing of the cryptocurrency. This typically includes exchange trading fees (both maker and taker fees), network or blockchain transaction fees, and any withdrawal fees. Some jurisdictions also allow you to include transfer fees between wallets. Including all relevant fees gives you a more accurate net profit figure and ensures you do not overstate your gains for tax purposes."
+    },
+    {
+      "q": "How do I calculate my breakeven price?",
+      "a": "The breakeven price is the price at which your total proceeds equal your total costs, resulting in zero profit. It is calculated as the total cost basis (including all fees) divided by the quantity of cryptocurrency you hold. If you bought 1 Bitcoin at $35,000 and paid $500 in fees, your breakeven price is $35,500. The calculator does this automatically, but understanding the concept helps you set realistic sell targets."
+    },
+    {
+      "q": "Does this calculator account for staking rewards or airdrops?",
+      "a": "This basic calculator focuses on buy-sell profit and loss. Staking rewards and airdrops are typically treated as income at the time of receipt based on the fair market value at that moment, and then any subsequent price change is a separate capital gain or loss. For comprehensive crypto tax reporting that includes staking, lending, and DeFi income, you may need specialized crypto tax software."
+    }
+  ],
+  "keywords": [
+    "cryptocurrency calculator",
+    "cryptocurrency calculator online",
+    "cryptocurrency calculator free",
+    "cryptocurrency calculator calculator",
+    "cryptocurrency calculator tool",
+    "free cryptocurrency calculator",
+    "online cryptocurrency calculator",
+    "crypto calculator online",
+    "bitcoin ethereum value calculator",
+    "cryptocurrency converter tool",
+    "digital currency price calculator",
+    "coin value converter free",
+    "free web tool",
+    "online utility tool",
+    "no sign-up tool"
+  ],
+  "disclaimer": "This calculator provides estimates for informational purposes only and does not constitute financial or tax advice. Cryptocurrency investments carry high risk and prices can be extremely volatile. Tax treatment of cryptocurrency varies by jurisdiction. Always consult with a qualified tax professional for advice on reporting crypto gains and losses."
+}

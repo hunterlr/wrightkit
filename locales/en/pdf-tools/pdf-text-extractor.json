@@ -1,0 +1,59 @@
+{
+  "title": "PDF Text Extractor",
+  "seoTitle": "PDF Text Extractor",
+  "seoDescription": "Free online PDF text extractor. Extract text content from PDF files instantly. Copy or download extracted text without software.",
+  "seoKeywords": "PDF text extractor, extract text from PDF, PDF to text, PDF text extraction, get text from PDF, online PDF extractor",
+  "intro": "Extract text from PDF files instantly with our free online PDF Text Extractor. Pull out all text content from your PDF documents for editing, analysis, or reuse — all processed locally in your browser for complete privacy.",
+  "whatIs": "The PDF Text Extractor is an online tool that reads and extracts all text content from PDF documents. It processes text-based PDFs (not scanned images) and outputs clean, readable text. The tool supports extraction from all pages or specific page ranges, with options for preserving original formatting or outputting plain text. It handles multiple languages, special characters, and various font encodings. All extraction happens locally in your browser, ensuring your document content remains private and secure.",
+  "howToUse": [
+    "Open the PDF Text Extractor in your browser.",
+    "Upload your PDF file by dragging and dropping or clicking the upload area.",
+    "Select extraction options: all pages or custom page range.",
+    "Choose output format: plain text or preserved formatting.",
+    "Click 'Extract Text' to begin processing.",
+    "Copy the extracted text to your clipboard or download it as a .txt file."
+  ],
+  "faq": [
+    {
+      "q": "Can I extract text from scanned PDFs?",
+      "a": "No, this tool extracts text from text-based PDFs only. Scanned PDFs contain images of text and require OCR (Optical Character Recognition) technology to extract text content."
+    },
+    {
+      "q": "Does it preserve formatting and layout?",
+      "a": "The tool offers two modes: plain text (removes all formatting) and preserved formatting (maintains paragraph structure and basic layout). Complex layouts like multi-column text may not extract perfectly."
+    },
+    {
+      "q": "What languages are supported?",
+      "a": "The tool supports text extraction in all languages including English, Chinese, Japanese, Korean, Arabic, and other Unicode-compatible languages."
+    },
+    {
+      "q": "Is there a file size limit?",
+      "a": "The tool can process PDF files of any size limited by your browser's available memory. Very large documents (100+ pages) may take longer to process."
+    },
+    {
+      "q": "Can I extract text from specific pages only?",
+      "a": "Yes, you can specify page ranges (e.g., '1-5, 10, 15-20') to extract text from only those pages. This is useful for large documents where you need specific sections."
+    }
+  ],
+  "keywords": [
+    "extract text from PDF",
+    "PDF to text",
+    "PDF text extraction",
+    "get PDF text",
+    "PDF text puller",
+    "online PDF text extractor",
+    "copy text from PDF"
+  ],
+  "examples": [
+    {
+      "input": "File: contract.pdf (12 pages)",
+      "calculation": "Extract all text layers",
+      "result": "contract.txt (complete text, 3,420 words)"
+    },
+    {
+      "input": "File: form.pdf (1 page)",
+      "calculation": "Extract form field values",
+      "result": "form.txt (all field names + values)"
+    }
+  ]
+}

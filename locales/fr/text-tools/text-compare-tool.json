@@ -1,0 +1,77 @@
+{
+  "title": "Outil de Comparaison de Texte",
+  "seoTitle": "Outil de Comparaison de Texte",
+  "seoDescription": "Comparez deux textes ligne par ligne : les lignes présentes seulement dans le second cadre sont marquées ajoutées, celles du premier seulement supprimées.",
+  "seoKeywords": [
+    "text compare tool",
+    "text compare tool online",
+    "text compare tool free",
+    "text compare tool calculator",
+    "text compare tool tool",
+    "free text compare tool",
+    "online text compare tool",
+    "text calculator",
+    "compare calculator",
+    "tool calculator"
+  ],
+  "intro": "Besoin de repérer les différences entre deux morceaux de texte? Cet outil de comparaison met deux textes côte à côte et met en évidence exactement ce qui a changé-mots ajoutés, mots supprimés et phrases modifiées. C'est comme avoir un correcteur personnel qui ne manque jamais un changement. Que vous compariez des versions de documents, vérifiiez les modifications entre les brouillons, vérifiiez les modifications apportées au contrat ou que vous soyez simplement curieux de savoir en quoi deux textes similaires diffèrent, cet outil fait ressortir visuellement les différences. Plus besoin de plisser les yeux sur deux documents en essayant de repérer ce qui est différent. L'outil gère tout, des phrases simples aux paragraphes complets, vous montrant les ajouts dans une couleur et les suppressions dans une autre pour une clarté instantanée.",
+  "whatIs": "La comparaison de texte, également connue sous le nom d'analyse diff (différence), est une technique de calcul qui identifie les différences exactes entre deux chaînes de texte. L'algorithme fonctionne en trouvant la plus longue sous-séquence commune - la plus longue séquence de caractères qui apparaît dans les deux textes dans le même ordre-puis en marquant tout le reste comme un ajout ou une suppression. C'est la même approche fondamentale utilisée par les systèmes de contrôle de version comme Git pour afficher les modifications de code. Le résultat est une représentation visuelle où le texte inchangé apparaît normalement, le texte supprimé est surligné en rouge et le texte ajouté est surligné en vert. Certains outils prennent également en charge les modes de comparaison au niveau des mots et au niveau des lignes. La comparaison au niveau des mots montre les changements au niveau de la granularité des mots individuels, ce qui est plus lisible pour la prose. La comparaison au niveau de la ligne traite chaque ligne comme une unité, ce qui est préférable pour le code ou le texte structuré. Cet outil prend en charge les deux modes afin que vous puissiez choisir la granularité qui correspond à votre tâche de comparaison.",
+  "howToUse": [
+    "Collez votre texte original dans la première zone de saisie et le texte modifié dans la seconde.",
+    "Choisissez le mode de comparaison: au niveau des caractères pour des différences précises ou au niveau des mots pour des changements lisibles.",
+    "Cliquez sur Comparer pour générer la vue des différences côte à côte.",
+    "Examinez les différences mises en évidence: rouge pour les suppressions, vert pour les ajouts, texte inchangé dans un style normal.",
+    "Utilisez les statistiques récapitulatives pour voir le total des ajouts, suppressions et pourcentages de similarité en un coup d'œil."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre la comparaison au niveau des caractères et au niveau des mots?",
+      "a": "La comparaison au niveau des caractères montre les changements au niveau des caractères individuels-si vous changez chat en chats, cela met en évidence uniquement le s ajouté. La comparaison au niveau des mots traite chaque mot comme une unité - le même changement mettrait en évidence le mot entier. Le niveau des caractères est plus précis mais peut être plus difficile à lire pour les changements importants. Le niveau Word est plus intuitif pour comparer la prose et les documents."
+    },
+    {
+      "q": "Puis-je comparer plus de deux textes à la fois?",
+      "a": "Cet outil compare deux textes à la fois. Si vous avez plusieurs versions à comparer, comparez-les par paires: première vs deuxième, puis deuxième vs troisième, et ainsi de suite. Certains outils de comparaison avancés prennent en charge la comparaison à trois voies (utile pour les conflits de fusion), mais pour la plupart des cas d'utilisation, la comparaison par paires est suffisante."
+    },
+    {
+      "q": "L'outil fonctionne-t-il avec de longs documents?",
+      "a": "Oui, l'outil gère bien les documents de longueur raisonnable. Les documents très longs (des dizaines de milliers de mots) peuvent prendre un moment à traiter et la différence visuelle peut être plus difficile à naviguer. Pour les documents extrêmement longs, envisagez de les diviser en sections et de comparer section par section."
+    },
+    {
+      "q": "Puis-je l'utiliser pour comparer des fichiers de code?",
+      "a": "Absolument. La comparaison de code est l'une des utilisations les plus courantes. Utilisez le mode au niveau de la ligne pour le code, car il traite chaque ligne comme une unité qui correspond à la façon dont les développeurs pensent aux changements de code. L'outil met en évidence les lignes ajoutées, les lignes supprimées et les lignes modifiées, ce qui facilite l'examen des modifications du code."
+    },
+    {
+      "q": "Existe-t-il un moyen d'exporter ou d'enregistrer les résultats de la comparaison?",
+      "a": "Vous pouvez copier le texte comparé avec des surlignages ou prendre une capture d'écran pour la documentation. Certains outils proposent l'exportation au format HTML ou texte formaté. Si vous devez suivre les modifications apportées au document au fil du temps, envisagez d'utiliser un logiciel de contrôle de version comme Git, qui conserve un historique complet des modifications."
+    }
+  ],
+  "keywords": [
+    "outil de comparaison de texte",
+    "outil de comparaison de texte en ligne",
+    "outil de comparaison de texte gratuit",
+    "calculatrice de l'outil de comparaison de texte",
+    "outil de comparaison de texte",
+    "outil de comparaison de texte libre",
+    "outil de comparaison de texte en ligne",
+    "calculatrice de texte",
+    "calculatrice de comparaison",
+    "calculatrice d'outils",
+    "comparez deux textes en ligne",
+    "outil de recherche des différences de texte",
+    "vérificateur de différences en ligne",
+    "outil de comparaison de chaînes gratuit",
+    "recherche de différences de documents"
+  ],
+  "examples": [
+    {
+      "input": "Texte A: Le renard brun rapide, Texte B: Le renard brun rapide",
+      "calculation": "Algorithme de Diff puis marquer les différences au niveau des caractères",
+      "result": "Le renard brun rapide vs Le renard brun rapide (rapide != rapide)"
+    },
+    {
+      "input": "Ligne par ligne: deux extraits de code",
+      "calculation": "Diviser en lignes puis comparer chacune puis surligner les modifications",
+      "result": "Ligne 3 modifiée, lignes 5-7 ajoutées, total 4 différences"
+    }
+  ]
+}

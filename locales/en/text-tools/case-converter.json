@@ -1,0 +1,71 @@
+{
+  "title": "Case Converter",
+  "seoTitle": "Case Converter",
+  "seoDescription": "Convert text between uppercase, lowercase, title case, sentence case, and more. Free online case converter tool.",
+  "seoKeywords": "Convert text between uppercase, lowercase, title case, sentence case, and more. Free online case converter tool.",
+  "intro": "Spent ten minutes manually fixing the capitalization of a headline? Accidentally left CAPS LOCK on for an entire paragraph? Our Case Converter instantly transforms your text between any capitalization style — UPPERCASE, lowercase, Title Case, Sentence case, tOGGLE cASE, and more. Paste your text, pick your target case, and get the result in a millisecond. It's one of those tools you don't think you need until you actually use it, and then you wonder how you ever lived without it. Perfect for writers, developers, data entry professionals, and anyone who works with text regularly.",
+  "whatIs": "A Case Converter is a text tool that changes the capitalization (letter case) of your text from one style to another. Common case types include: UPPERCASE (all capital letters), lowercase (all small letters), Title Case (first letter of each word capitalized), Sentence case (first letter of first word capitalized), aLtErNaTiNg cAsE (alternating upper and lower), and tOGGLE cASE (reversing the current case of each letter). Case conversion is essential in programming (variable naming conventions), publishing (headline formatting), data processing (standardizing text fields), and general writing (fixing accidental caps). The tool processes text instantly regardless of length, making it far more efficient than manual find-and-replace. Beyond basic transformations, advanced case converters handle camelCase and PascalCase (used in JavaScript and Java), snake_case (Python, Ruby), kebab-case (CSS, URLs), and MACRO_CASE (constants in C and Go). They can also auto-detect the input case, convert programming identifiers between conventions, and batch-process entire documents or code files without breaking formatting, escape sequences, or embedded code blocks.",
+  "howToUse": [
+    "Paste or type your text into the input area — any length from a single word to multiple paragraphs works",
+    "Select your desired output case style from the available options (UPPERCASE, lowercase, Title Case, etc.)",
+    "The conversion happens instantly as you select — no need to click a separate button",
+    "Review the output in the results area to ensure it matches your expectations",
+    "Click the copy button to copy the converted text to your clipboard",
+    "Use the swap button to quickly flip between uppercase and lowercase versions"
+  ],
+  "faq": [
+    {
+      "q": "What's the difference between Title Case and Sentence case?",
+      "a": "Title Case capitalizes the first letter of every major word (like a book or article title). Sentence case only capitalizes the first letter of the first word and any proper nouns, just like a regular sentence. For example, 'the quick brown fox' becomes 'The Quick Brown Fox' in Title Case but 'The quick brown fox' in Sentence case. The choice depends on your context — use Title Case for headings and titles, Sentence case for regular body text."
+    },
+    {
+      "q": "Does it handle special characters and numbers?",
+      "a": "Yes, the Case Converter handles all characters including numbers, symbols, punctuation, and accented letters. Numbers and symbols remain unchanged (they have no case), while letters are converted according to your selected style. Accented characters like e, n, u are properly converted to their uppercase equivalents (E, N, U). The tool works with all major language scripts that have case distinctions."
+    },
+    {
+      "q": "Can I convert case in multiple languages?",
+      "a": "The tool works with any language that uses case distinctions, including English, French, German, Spanish, and others. Languages without case distinctions (like Chinese, Japanese, or Arabic) will show no change when converting case since their characters don't have upper/lowercase forms. For German, special handling ensures that the eszett (ss) is properly converted. The tool preserves all characters that don't have case equivalents."
+    },
+    {
+      "q": "Is there a limit on how much text I can convert?",
+      "a": "There's no practical limit. The Case Converter processes text entirely in your browser, so even very long documents convert instantly. Whether you're converting a single sentence or an entire book chapter, the tool handles it without delay. The only limitation is your browser's memory, which typically allows for hundreds of thousands of characters without issue."
+    },
+    {
+      "q": "Can I use this for programming variable naming?",
+      "a": "Absolutely. Developers frequently use case converters to switch between naming conventions: camelCase (myVariableName), snake_case (my_variable_name), PascalCase (MyVariableName), and kebab-case (my-variable-name). While our tool handles the basic UPPERCASE, lowercase, and Title Case conversions, for specific programming conventions you may need to do additional formatting. The Case Converter is a great first step in standardizing your code's naming conventions."
+    }
+  ],
+  "disclaimer": "This case converter is a formatting tool. Always proofread converted text for proper nouns and special cases.",
+  "keywords": [
+    "case converter",
+    "uppercase converter",
+    "lowercase converter",
+    "title case converter",
+    "sentence case converter",
+    "text case changer",
+    "capitalization tool",
+    "toggle case",
+    "text transformer",
+    "online case converter",
+    "capitalize text",
+    "letter case converter",
+    "text formatting tool",
+    "case changer online",
+    "convert text case",
+    "proper case converter",
+    "case conversion tool",
+    "text case inverter"
+  ],
+  "examples": [
+    {
+      "input": "Text: 'hello world', Mode: Title Case",
+      "calculation": "Split by space → Capitalize first letter of each word → Join",
+      "result": "Hello World"
+    },
+    {
+      "input": "Text: 'Some Random Text', Mode: snake_case",
+      "calculation": "Lowercase all → Replace spaces with underscores",
+      "result": "some_random_text"
+    }
+  ]
+}

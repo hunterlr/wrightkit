@@ -1,0 +1,77 @@
+{
+  "title": "Herramienta de comparación de texto",
+  "seoTitle": "Herramienta de comparación de texto",
+  "seoDescription": "Compara dos textos línea por línea: las líneas que solo están en el segundo cuadro se marcan como añadidas, las que solo están en el primero como eliminadas.",
+  "seoKeywords": [
+    "herramienta de comparación de texto",
+    "herramienta de comparación de texto en línea",
+    "herramienta de comparación de texto gratuita",
+    "calculadora de herramienta de comparación de texto",
+    "herramienta de comparación de texto herramienta",
+    "herramienta gratuita de comparación de texto",
+    "herramienta de comparación de texto en línea",
+    "calculadora de texto",
+    "calculadora de comparación",
+    "calculadora de herramientas"
+  ],
+  "intro": "¿Necesitas identificar las diferencias entre dos fragmentos de texto? Esta herramienta de comparación coloca dos textos lado a lado y resalta exactamente lo que cambió: palabras añadidas, palabras eliminadas y frases modificadas. Es como tener un revisor personal que nunca pasa por alto un cambio. Ya sea que estés comparando versiones de documentos, revisando cambios entre borradores, verificando modificaciones en contratos o simplemente tengas curiosidad sobre cómo dos textos similares difieren, esta herramienta hace que las diferencias se destaquen visualmente. No más entrecerrar los ojos tratando de ver qué es diferente en dos documentos. La herramienta maneja desde oraciones simples hasta párrafos completos, mostrando las adiciones en un color y las eliminaciones en otro para una claridad instantánea.",
+  "whatIs": "La comparación de textos, también conocida como análisis diff (diferencia), es una técnica computacional que identifica las diferencias exactas entre dos cadenas de texto. El algoritmo funciona encontrando la subsecuencia común más larga —la secuencia más larga de caracteres que aparece en ambos textos en el mismo orden— y luego marca todo lo demás como una adición o eliminación. Este es el mismo enfoque fundamental utilizado por sistemas de control de versiones como Git para mostrar cambios en el código. El resultado es una representación visual donde el texto sin cambios aparece normal, el texto eliminado se resalta en rojo y el texto añadido en verde. Algunas herramientas también admiten modos de comparación a nivel de palabra y a nivel de línea. La comparación a nivel de palabra muestra los cambios con granularidad de palabra individual, lo que es más legible para prosa. La comparación a nivel de línea trata cada línea como una unidad, lo que es mejor para código o texto estructurado. Esta herramienta admite ambos modos para que puedas elegir la granularidad que se adapte a tu tarea de comparación.",
+  "howToUse": [
+    "Pega tu texto original en el primer cuadro de entrada y el texto modificado en el segundo.",
+    "Elige el modo de comparación: nivel de caracteres para un diff preciso o nivel de palabras para cambios legibles.",
+    "Haz clic en Comparar para generar la vista de diferencias lado a lado.",
+    "Revisa las diferencias resaltadas: rojo para eliminaciones, verde para adiciones, texto sin cambios en estilo normal.",
+    "Usa las estadísticas de resumen para ver el total de adiciones, eliminaciones y el porcentaje de similitud de un vistazo."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre la comparación a nivel de caracteres y a nivel de palabras?",
+      "a": "La comparación a nivel de caracteres muestra cambios a nivel de caracteres individuales: si cambias 'cat' a 'cats', resalta solo la 's' añadida. La comparación a nivel de palabras trata cada palabra como una unidad; el mismo cambio resaltaría la palabra completa. El nivel de caracteres es más preciso, pero puede ser más difícil de leer para cambios grandes. El nivel de palabras es más intuitivo para comparar prosa y documentos."
+    },
+    {
+      "q": "¿Puedo comparar más de dos textos a la vez?",
+      "a": "Esta herramienta compara dos textos a la vez. Si tienes varias versiones para comparar, compáralas en pares: primera vs segunda, luego segunda vs tercera, y así sucesivamente. Algunas herramientas avanzadas de diff admiten comparación a tres bandas (útil para conflictos de fusión), pero para la mayoría de los casos, la comparación por pares es suficiente."
+    },
+    {
+      "q": "¿La herramienta funciona con documentos largos?",
+      "a": "Sí, la herramienta maneja bien documentos de longitud razonable. Documentos muy largos (decenas de miles de palabras) pueden tardar un momento en procesarse y la diferencia visual puede ser más difícil de navegar. Para documentos extremadamente largos, considera dividirlos en secciones y comparar sección por sección."
+    },
+    {
+      "q": "¿Puedo usar esto para comparar archivos de código?",
+      "a": "Absolutamente. La comparación de código es uno de los usos más comunes. Usa el modo a nivel de líneas para código, ya que trata cada línea como una unidad, lo que coincide con cómo los desarrolladores piensan sobre los cambios de código. La herramienta resalta líneas añadidas, líneas eliminadas y líneas modificadas, facilitando la revisión de cambios de código."
+    },
+    {
+      "q": "¿Hay alguna forma de exportar o guardar los resultados de la comparación?",
+      "a": "Puedes copiar el texto comparado con resaltados o tomar una captura de pantalla para la documentación. Algunas herramientas ofrecen exportación a HTML o texto formateado. Si necesitas rastrear cambios de documentos a lo largo del tiempo, considera usar software de control de versiones como Git, que mantiene un historial completo de cambios."
+    }
+  ],
+  "keywords": [
+    "herramienta de comparación de textos",
+    "herramienta de comparación de textos en línea",
+    "herramienta de comparación de textos gratuita",
+    "calculadora de herramienta de comparación de textos",
+    "herramienta de comparación de textos herramienta",
+    "herramienta gratuita de comparación de textos",
+    "herramienta en línea de comparación de textos",
+    "calculadora de texto",
+    "calculadora de comparación",
+    "calculadora de herramientas",
+    "comparar dos textos en línea",
+    "herramienta para encontrar diferencias de texto",
+    "verificador de diferencias en línea",
+    "herramienta de comparación de cadenas gratis",
+    "buscador de diferencias de documentos"
+  ],
+  "examples": [
+    {
+      "input": "Texto A: El zorro marrón rápido, Texto B: El zorro marrón veloz",
+      "calculation": "Algoritmo de diferencias luego marcar diferencias a nivel de caracteres",
+      "result": "El zorro marrón rápido vs El zorro marrón veloz (rápido != veloz)"
+    },
+    {
+      "input": "Línea por línea: dos fragmentos de código",
+      "calculation": "Dividir en líneas luego comparar cada una luego resaltar cambios",
+      "result": "Línea 3 cambiada, Líneas 5-7 añadidas, total 4 diferencias"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Créateur de graphiques d'aire",
+  "seoTitle": "Créateur de graphiques d'aire — Courbe remplie",
+  "seoDescription": "Saisissez un libellé et une valeur par point et obtenez un graphique d'aire : dégradé sous la ligne, un point par valeur et des libellés sur l'axe. Gratuit.",
+  "seoKeywords": "créateur de graphiques d'aire, graphique d'aire en ligne, courbe remplie, tendance cumulée, graphique d'aire gratuit",
+  "quickAnswer": "Ajoutez un libellé et une valeur par ligne : les points sont reliés par une ligne droite et l'espace en dessous est rempli d'un dégradé. Chaque point a son cercle et son libellé sur l'axe. Une seule série, pas d'empilement, redessinée à chaque frappe.",
+  "intro": "Un graphique d'aire est un graphique en courbe dont la surface sous la ligne est remplie, ce qui rend le volume aussi visible que la direction : une ligne qui monte est aussi une aire qui grandit. Saisissez vos points et la forme apparaît aussitôt — segments droits, un cercle par valeur, un dégradé doux sous la ligne. Utile pour des stocks, des effectifs, du trafic ou des ventes cumulées : tout ce où le mouvement et l'ordre de grandeur comptent autant l'un que l'autre.",
+  "whatIs": "Ce créateur ne contient qu'une série et la dessine comme une aire fermée : la ligne relie chaque point au suivant par un segment droit et la région entre cette ligne et la base est remplie d'un dégradé vertical. Il y a un cercle et un libellé d'axe par point. Les hauteurs sont relatives : chaque point se place à valeur ÷ la plus grande valeur de la hauteur de la zone, le point le plus haut touche donc le bord supérieur et l'axe vertical ne porte aucune échelle chiffrée ; les chiffres exacts sont dans le tableau, pas dans le dessin. Tout est une seule série : pas de mode empilé ni 100 % empilé, pas de chevauchement de deux séries, pas de lissage, pas de remplissage en escalier et aucun moyen de désactiver le dégradé. Les valeurs doivent être positives, car le remplissage est calculé depuis la base vers le haut. Le graphique est un SVG dans la page, recalculé à chaque frappe : pas de bouton de rendu, pas d'envoi, pas de compte.",
+  "howToUse": [
+    "Saisissez un libellé (une date, un mois, un nom) et une valeur, puis cliquez sur Ajouter. Le tableau démarre avec A, B, C et D déjà remplis, il y a donc un graphique à l'écran dès le départ.",
+    "Ajoutez les autres points dans l'ordre : la ligne suit l'ordre des lignes du tableau, pas l'ordre numérique des libellés, triez-les vous-même si l'axe doit être chronologique.",
+    "Modifiez un libellé ou une valeur dans la liste en dessous — l'aire se redessine pendant la frappe — et utilisez la ✕ pour supprimer une ligne.",
+    "Lisez la hauteur : chaque point est placé à valeur ÷ la plus grande valeur, le haut de la zone est donc toujours votre maximum et la forme montre les écarts entre points.",
+    "Gardez le résultat avec une capture d'écran ou la boîte d'impression du navigateur (Ctrl/Cmd + P) ; il n'y a pas d'export d'image."
+  ],
+  "faq": [
+    {
+      "q": "Quelle différence entre un graphique d'aire et une courbe ?",
+      "a": "Mêmes données, accent différent. Une courbe montre la direction et la pente ; un graphique d'aire remplit l'espace sous la ligne, ce qui montre aussi la magnitude et fait lire le graphique comme un volume, utile pour des chiffres cumulés. Ce site propose les deux à partir du même type de tableau : le créateur de graphiques en courbe pour la ligne simple, cette page pour la version remplie."
+    },
+    {
+      "q": "Puis-je empiler deux séries ou afficher une composition à 100 % ?",
+      "a": "Non. Il n'y a qu'une colonne de valeurs, donc qu'une seule aire. Les graphiques empilés et à 100 % demandent au moins deux séries et un total, et cette page fait volontairement une série à la fois. Pour comparer deux jeux, créez-les séparément ou utilisez le générateur de graphiques à barres pour des catégories côte à côte."
+    },
+    {
+      "q": "Pourquoi la courbe est-elle anguleuse ?",
+      "a": "Parce que les segments sont des droites entre vos points. Un lissage inventerait des valeurs que vous n'avez pas saisies, ce qui trompe sur les données : le segment droit est l'interpolation honnête. Cette version n'a pas d'interrupteur de lissage."
+    },
+    {
+      "q": "Y a-t-il une échelle chiffrée sur l'axe vertical ?",
+      "a": "Non. L'axe vertical est une simple ligne sans graduations : chaque point est placé à sa valeur divisée par le maximum, vous pouvez donc lire une hauteur et une variation relatives, mais pas un chiffre exact. Les nombres restent dans le tableau, au-dessus du graphique."
+    },
+    {
+      "q": "Puis-je télécharger le graphique ou changer les couleurs ?",
+      "a": "Pas de bouton de téléchargement ni de sélecteur de couleur : l'aire utilise toujours le même dégradé cyan avec ligne et points assortis, sur une carte blanche. Pour une copie, faites une capture d'écran ou imprimez la page en PDF."
+    }
+  ],
+  "examples": [
+    {
+      "input": "T1 40, T2 55, T3 48, T4 70",
+      "calculation": "La plus grande valeur, 70, fixe la hauteur de la zone : les trimestres se placent à 57 %, 79 %, 69 % et 100 %",
+      "result": "Une ligne qui monte jusqu'à T2, redescend en T3 et atteint le haut en T4, le dégradé remplissant l'espace en dessous"
+    },
+    {
+      "input": "Jan 1200, Fév 1450, Mar 1380, Avr 1700, Mai 1900",
+      "calculation": "1900 est le maximum, les 1450 de février sont donc dessinés à 76 % de la hauteur",
+      "result": "Une tendance à la hausse avec un creux en mars et la montée la plus forte entre avril et mai"
+    }
+  ],
+  "keywords": [
+    "créateur de graphiques d'aire",
+    "courbe remplie",
+    "graphique d'aire en ligne",
+    "tendance cumulée",
+    "graphique d'aire gratuit"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "PDF Metadata Remover — लेखक, शीर्षक और गुण हटाएँ",
+  "seoTitle": "PDF Metadata Remover — लेखक व गुण हटाएँ",
+  "seoDescription": "मुफ्त PDF metadata remover — author, title, subject, keywords, creator और producer डेटा ऑनलाइन हटाएँ, ताकि बिना निजी जानकारी लीक किए साझा कर सकें।",
+  "seoKeywords": "pdf metadata remover, remove pdf metadata online, strip pdf author and title, delete pdf properties, pdf privacy cleaner, remove pdf creator producer, clean pdf metadata free, sanitize pdf before sharing, pdf exif remover, remove personal information from pdf, pdf document properties remover, scrub pdf metadata, remove pdf keywords subject, pdf info remover tool, anonymise pdf metadata, remove pdf creation date, pdf privacy scrubber, bulk pdf metadata cleaner, remove producer pdf, pdf hidden data remover, anonymize pdf online",
+  "intro": "जिस PDF को आपने कभी text editor में नहीं खोखा, वह भी आपके बारे में चौंकाने वाली जानकारी लिए होती है। हर दस्तावेज़ में लेखक, शीर्षक, विषय, keywords, वह application जिसने उसे बनाया, बनने की तारीख़, और अक्सर पूरा संशोधन इतिहास, वह कंपनी जहाँ से आया, और शामिल software संस्करण दर्ज होते हैं। यह जानकारी फ़ाइल पाने वाले किसी भी व्यक्ति को दिखती है, पेज कंटेंट हटाने की हर कोशिश से बच जाती है, और सार्वजनिक रूप से दस्तावेज़ साझा करते समय यही आपकी पहचान उजागर करती है। Metadata इस बात की भी वजह है कि आपने जिस दस्तावेज़ को साफ़ कर लिया था, वह फिर भी आपकी मशीन को पहचान सकता है। यह मुफ्त PDF metadata remover एक ही चरण में ये गुण हटा देता है: दस्तावेज़ की संरचना पढ़ता है, उसे पहचानने वाले fields हटाकर दोबारा लिखता है, और आपको ऐसी फ़ाइल लौटाता है जो दिखने में मूल फ़ाइल जैसी ही है पर अपनी उत्पत्ति के बारे में चुप रहती है। किसी समझौते को दूसरी पक्षकार को email करने से पहले, कोई रिपोर्ट प्रकाशित करने से पहले, सार्वजनिक case file में साक्ष्य अपलोड करने से पहले, किसी क्लाइंट ticket में तैयार deliverable जोड़ने से पहले, या कोई internal दस्तावेज़ forum पर डालने से पहले यही टूल काम आता है। पूरी प्रक्रिया आपके ब्राउज़र में होती है, यानी गोपनीय मसौदे किसी तीसरे पक्ष तक पहुँचते ही नहीं।",
+  "whatIs": "PDF metadata वह document information dictionary है, जिसे PDF specification में औपचारिक रूप से Info object कहा जाता है, साथ ही फ़ाइल के साथ चलने वाली कुछ संबंधित संरचनाएँ। मानक Info dictionary में Title, Author, Subject, Keywords, Creator, Producer, CreationDate और ModDate होते हैं, और अधिकांश desktop व web tools इन्हें बिना पूछे स्वतः भर देते हैं। इन fields के अलावा, PDF में XMP metadata packet, authored bookmark titles वाला document outline, embedded JavaScript, attached files, redaction के लिए इस्तेमाल होने वाले optional content groups, पहले के संशोधनों को सहेजने वाला incremental update history, और historical text रखने वाले thumbnails या form field values भी हो सकते हैं। व्यावहारिक परिणाम यह है कि पेज पर दिखने वाला कंटेंट हटाने से इनमें से कुछ भी नहीं हटता, क्योंकि इनमें से कोई भी सूचना पेज कंटेंट नहीं है। किसी सामान्य editor में PDF खोलकर सेव करने पर metadata आम तौर पर आपके अपने username और मौजूदा timestamp के साथ दोबारा बन जाता है, इसलिए सही तरीका fields हटाना है, न कि हाथ से साफ़ करना। यहाँ हटाने का तरीका यह है कि दस्तावेज़ लोड किया जाता है, document info dictionary पर मौजूद पहचानने वाले properties खाली किए जाते हैं, उन्हें दोहराने वाला XMP packet हटा दिया जाता है, और एक नई साफ़ प्रति लिखी जाती है जिसमें एक ही साफ़ संशोधन होता है। दिखने वाला कंटेंट, पेज संख्या और फ़ाइल संरचना सुरक्षित रहती है, इसलिए परिणाम बिल्कुल मूल फ़ाइल जैसा खुलता और छपता है। टूल यह भी बताता है कि उसे क्या मिला और उसने क्या हटाया, जो उपयोगी है: अगर किसी दस्तावेज़ में कोई internal project का नाम और तीन सहकर्मियों की सूची दिखती है, तो आपको पता चल जाता है कि यह फ़ाइल भेजने के लिए सही थी ही नहीं।",
+  "howToUse": [
+    "PDF Metadata Remover को अपने ब्राउज़र में खोलें। यह दस्तावेज़ों को आपके डिवाइस पर ही संसाधित करता है, इसलिए कुछ भी अपलोड नहीं होता और कोई फ़ाइल आपके डिवाइस से बाहर नहीं जाती।",
+    "जिस PDF को साफ़ करना है उसे चुनें — या तो ब्राउज़ करने के लिए क्लिक करके, या फ़ाइल को drop क्षेत्र पर खींचकर।",
+    "मिला हुआ metadata सूची देखें, जिसमें कुछ भी हटाए जाने से पहले दस्तावेज़ में पाए गए author, title, subject, keywords, creator, producer और dates दिखते हैं।",
+    "चुनें कि कौन सी श्रेणियाँ हटानी हैं। फ़ाइल सार्वजनिक रूप से साझा करने की योजना हो तो सभी पहचानने वाले fields हटाना ही समझदार default है।",
+    "दस्तावेज़ संसाधित करने के लिए Remove Metadata पर क्लिक करें। टूल फ़ाइल को पहचानने वाले fields हटाकर दोबारा लिखता है और पेज कंटेंट सुरक्षित रखता है।",
+    "साफ़ की गई PDF डाउनलोड करें और यह जाँचें कि आकार उचित है, फिर उसे एक बार खोलकर देख लें कि पेज और images अब भी सही दिखते हैं।",
+    "बाहर भेजे जाने वाले हर PDF को भेजने से पहले इसी टूल से गुज़ारने की आदत बनाएँ, क्योंकि अधिकांश desktop editors फ़ाइल दोबारा सेव होते ही आपका metadata वापस जोड़ देते हैं।"
+  ],
+  "faq": [
+    {
+      "q": "PDF फ़ाइल मेरे बारे में क्या जानकारी संग्रहीत करती है?",
+      "a": "मानक document information dictionary में आम तौर पर Title, Author, Subject, Keywords, Creator application, Producer application, और creation तथा modification की तारीख़ें दर्ज होती हैं। फ़ाइल जिस तरह बनी थी उसके अनुसार उसमें author field में पूरा नाम या username, आपकी कंपनी का नाम, दस्तावेज़ का internal project या client, पहले संशोधनों का editing history, bookmark और outline के शीर्षक, form field की सामग्री, embedded JavaScript, attached files, और एक XMP packet भी हो सकता है जो यही विवरण machine readable रूप में दोहराता है। चूँकि इनमें से कोई भी चीज़ पेज कंटेंट नहीं है, पूरा टेक्स्ट चुनकर हटाने से इनमें से एक भी नहीं हटता। इनमें से कोई भी field आपको, आपके नियोक्ता को या आपके client को किसी अजनबी के सामने पहचान सकता है जिसे दस्तावेज़ मिल जाए।"
+    },
+    {
+      "q": "PDF edit करने के बाद metadata क्यों वापस आ जाता है?",
+      "a": "क्योंकि अधिकांश editors आपके हटाए metadata को सुरक्षित नहीं रखते, उसे बदल देते हैं। Word, Google Docs, LibreOffice और ऐसे ही applications हर बार सेव करने पर author को मौजूदा user name से और producer को अपनी application string से दोबारा ब्रांड करते हैं, और ऐसा करते समय एक नया modification timestamp भी लिख देते हैं। ऐसा कोई भी edit जो अर्थपूर्ण रूप से कुछ न बदले, फिर भी उन fields को ताज़ा कर देता है, इसलिए आपने जिस दस्तावेज़ को ध्यान से साफ़ किया था वह एक बार editor से गुज़रते ही फिर पहचानने योग्य हो जाता है। इसीलिए सही क्रम यह है कि सारे editing पहले कीजिए और metadata साझा करने से ठीक पहले सबसे अंत में हटाइए। यदि साफ़ करने के बाद edit करना ज़रूरी हो, तो दोबारा हटाइए, इस मान कर कि पिछली साफ़ हालत बची रही होगी।"
+    },
+    {
+      "q": "क्या metadata हटाने से PDF का दिखना या छपना बदल जाता है?",
+      "a": "नहीं। Document information dictionary और XMP packet page content stream से अलग रखे जाते हैं, इसलिए उन्हें हटाने से हर glyph, image, vector drawing, table और layout बिल्कुल वहीं रहता है जहाँ था। पेज संख्या, पेज आकार और rotation सुरक्षित रहते हैं, और फ़ाइल किसी भी मान्य conforming reader में मूल फ़ाइल जैसी ही खुलती और छपती है। आप जो खोते हैं वह सिर्फ़ फ़ाइल के बारे में वर्णनात्मक जानकारी है, जैसे reader के properties panel में दिखने वाला शीर्षक और author सूची। यदि कोई दस्तावेज़ embedded JavaScript action या attached file के चलने पर निर्भर है, तो उसे हटाना metadata परिवर्तन नहीं बल्कि जानबूझकर सामग्री में बदलाव है, इसलिए उन श्रेणियों को अलग से संभालें और ध्यान रखें कि प्रभावित interactive व्यवहार अब नहीं चलेगा।"
+    },
+    {
+      "q": "metadata हटाते समय क्या मेरा PDF किसी server पर अपलोड होता है?",
+      "a": "इस टूल के साथ नहीं। दस्तावेज़ ब्राउज़र की अपनी file APIs से पढ़ा जाता है और client-side JavaScript से दोबारा लिखा जाता है, इसलिए bytes आपके डिस्क से पेज में और वहाँ से download में जाते हैं, किसी दूरस्थ server से होकर नहीं। गोपनीय सामग्री के लिए यह अंतर महत्वपूर्ण है: समझौते, चिकित्सा रिकॉर्ड, कानूनी discovery, जारी नहीं की गई वित्तीय रिपोर्टिंग और NDA के तहत आने वाली कोई भी चीज़ upload आधारित service में तीसरे पक्ष को सामने आ जाएगी, भले ही वह service बाद में फ़ाइल मिटाने का दावा करे। किसी भी टूल में यह जाँच लें कि वह processing client-side करता है, और संवेदनशील दस्तावेज़ों के लिए upload का अभाव एक अच्छी चीज़ नहीं, आवश्यक शर्त मानें।"
+    },
+    {
+      "q": "क्या मुझे साझा किए जाने वाले हर PDF से metadata हटाना चाहिए?",
+      "a": "आपके संस्थान से बाहर जाने वाली हर चीज़ के लिए हाँ, और इसका नकारात्मक पहलू बहुत कम है। Metadata रखने का एकमात्र कारण यह है कि जानकारी देना चाहिए यदि वर्णनात्मक fields किसी उपयोगी काम के हों — जैसे प्रकाशित white paper में अर्थपूर्ण title और author, जहाँ लेखकत्व सार्वजनिक रूप से दिखना चाहिए, या कोई internal document library जो files को उनके title property से index करती हो। समझौतों, invoices, चिकित्सा और कानूनी रिकॉर्ड, सार्वजनिक docket में जमा साक्ष्य, resumes, blind review वाली academic submissions, bug reports और internal मसौदों के लिए fields हटाना ही सही default है। फ़ाइल संलग्न करने से पहले बीस सेकंड निकाल लें, क्योंकि दस्तावेज़ साझा होने के बाद leak पता लगाने की कीमत उससे कहीं अधिक होती है जो पहले साफ़ करने में लगती है।"
+    },
+    {
+      "q": "क्या metadata हटाना PDF को गुमनाम या अनपtraceable बना देता है?",
+      "a": "नहीं, और यह स्पष्ट करना उचित है। Metadata हटाना उन पहचानने वाले fields को हटाता है जो आम साझा करने में उजागर होते हैं, पर PDF में ऐसी पहचानने योग्य सामग्री फिर भी हो सकती है जिसका Info dictionary से कोई संबंध नहीं — जैसे page content में आपके चेहरे का text या image, signature image, incremental update section में बचा हुआ metadata, embedded fonts या colour profiles में छिपी पहचान, और आंतरिक संरचना में मूल फ़ाइल के चिह्न। अधिकांश रोज़मर्रा की साझेदारी के लिए metadata साफ़ करना यथार्थ जोखिम दूर कर देता है। वास्तव में संवेदनशील सामग्री के लिए इस चरण को हर पेज की दृश्य समीक्षा के साथ जोड़ें, और जाँचें कि दस्तावेज़ में हस्तलिखित टिप्पणियाँ या स्कैन किए गए पेज तो नहीं हैं जो fields से कहीं ज़्यादा बताते हों।"
+    }
+  ],
+  "keywords": [
+    "PDF मेटाडेटा रिमूवर",
+    "PDF मेटाडेटा हटाएं",
+    "PDF लेखक हटाएं",
+    "PDF प्रॉपर्टी मिटाएं",
+    "PDF शीर्षक हटाएं",
+    "PDF निर्माता और उत्पादक",
+    "PDF गोपनीयता क्लीनर",
+    "साझा करने से पहले PDF साफ करें",
+    "PDF कीवर्ड हटाएं",
+    "PDF विषय हटाएं",
+    "PDF निर्माण तिथि हटाएं",
+    "PDF अनाम करें",
+    "PDF प्रॉपर्टी स्क्रब करें",
+    "PDF जानकारी रिमूवर",
+    "PDF छिपा डेटा",
+    "PDF XMP मेटाडेटा",
+    "PDF से लेखक हटाएं",
+    "PDF दस्तावेज़ प्रॉपर्टी",
+    "भेजने से पहले PDF साफ करें",
+    "ऑनलाइन PDF मेटाडेटा मुक्त",
+    "PDF से व्यक्तिगत जानकारी हटाएं"
+  ],
+  "examples": [
+    {
+      "input": "Contract_Draft_v4.pdf — Author: J. Smith, Creator: Microsoft Word 2019",
+      "calculation": "Info dictionary के fields खाली करें, XMP packet हटाएँ",
+      "result": "साफ़ की गई PDF — कोई author, creator, producer या timestamps नहीं, page content अपरिवर्तित"
+    },
+    {
+      "input": "invoice-8842.pdf — Title: Project Falcon Budget Q3, Producer: wkhtmltopdf",
+      "calculation": "Title, Producer, CreationDate हटाएँ; कोई revision history न रखें",
+      "result": "साफ़ की गई PDF — internal project name अब recipient को नहीं दिखता"
+    },
+    {
+      "input": "evidence-upload.pdf — Keywords: pending-litigation, Author: j.smith@firm.com",
+      "calculation": "सार्वजनिक दाखिले से पहले Author और Keywords हटाएँ",
+      "result": "साफ़ की गई PDF — सार्वजनिक case file के लिए सुरक्षित, कोई internal keywords उजागर नहीं"
+    }
+  ]
+}

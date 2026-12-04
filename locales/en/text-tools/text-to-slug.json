@@ -1,0 +1,70 @@
+{
+  "title": "Text to Slug",
+  "seoTitle": "Text to Slug Converter",
+  "seoDescription": "Convert any text into a clean SEO-friendly URL slug. Free online slug generator for blog posts, articles, and web pages.",
+  "seoKeywords": "Convert any text into a clean SEO-friendly URL slug. Free online slug generator for blog posts, articles, and web pages.",
+  "intro": "Need to turn a heading or title into a URL-friendly slug? This tool converts any text into a clean, lowercase, hyphen-separated slug that is perfect for URLs, filenames, and identifiers. It removes special characters, converts spaces to hyphens, strips accents from letters, and ensures the result contains only lowercase alphanumeric characters and hyphens. Whether you are a developer creating SEO-friendly URLs, a blogger organizing post slugs, or a content manager standardizing file names, this tool handles the conversion instantly. No more manually retyping titles in lowercase with hyphens -- just paste and get a clean slug in milliseconds.",
+  "whatIs": "A slug is the part of a URL that identifies a specific page in a human-readable way. For example, in the URL example.com/blog/my-awesome-post, the slug is my-awesome-post. Slugs should be short, descriptive, contain only lowercase letters, numbers, and hyphens, and avoid special characters or spaces. This tool converts any text into a proper slug format by performing several transformations: converting to lowercase, replacing spaces and underscores with hyphens, removing special characters and punctuation, stripping diacritical marks (converting accented characters like e to e), removing consecutive hyphens, and trimming leading/trailing hyphens. The result is a clean string that works perfectly in URLs, as filenames, database keys, or any context where you need a readable but standardized identifier.",
+  "howToUse": [
+    "Type or paste your heading or title into the input field.",
+    "Click Convert to generate the slug version of your text instantly.",
+    "Review the output -- it will be lowercase, hyphen-separated, and free of special characters.",
+    "Copy the slug to your clipboard with a single click.",
+    "Use the slug in your URL, filename, or identifier as needed."
+  ],
+  "faq": [
+    {
+      "q": "What makes a good slug?",
+      "a": "A good slug is short, descriptive, and contains only lowercase letters, numbers, and hyphens. It should give readers and search engines a clear idea of what the page is about. Avoid unnecessary words, keep it under 60 characters for SEO purposes, and make it human-readable. A slug like how-to-make-sourdough-bread is perfect; one like post123 or article-5 is not helpful."
+    },
+    {
+      "q": "Why convert text to slug format for URLs?",
+      "a": "Search engines prefer clean, readable URLs that include relevant keywords. Slugs with actual words perform better in search results than URLs with random IDs or special characters. Users also trust and remember readable URLs more. A good slug improves both SEO and user experience."
+    },
+    {
+      "q": "Can I convert non-English text to a slug?",
+      "a": "Yes, the tool handles Unicode text. Accented characters are converted to their unaccented equivalents. However, for non-Latin scripts, the transliteration may not always produce intuitive slugs. For best results with non-English content, consider translating to English first or using a dedicated transliteration tool for your specific language."
+    },
+    {
+      "q": "Should I update old slugs on my website?",
+      "a": "Generally no. Changing an existing slug breaks any links pointing to that page. If you must change a slug, set up a 301 redirect from the old URL to the new one to preserve SEO value and avoid broken links. Only change slugs on old content if the benefit outweighs the redirect setup effort."
+    },
+    {
+      "q": "What is the difference between a slug and a filename?",
+      "a": "Both use similar conventions (lowercase, hyphens, no special characters), but filenames include an extension like .html or .jpg. A slug is specifically the URL path component. You can use this tool to generate both slugs and clean filenames -- just add the appropriate extension to a slug and you have a URL-friendly filename."
+    }
+  ],
+  "disclaimer": "This tool generates slug suggestions. Verify that the final slug works correctly with your CMS or web framework.",
+  "keywords": [
+    "text to slug",
+    "URL slug generator",
+    "slug converter",
+    "SEO friendly URL",
+    "permalink generator",
+    "clean URL generator",
+    "blog slug generator",
+    "article URL generator",
+    "urlify",
+    "text to URL",
+    "hyperlink slug",
+    "wordPress slug",
+    "slug maker online",
+    "page slug generator",
+    "title to URL",
+    "SEO tool",
+    "content management tool",
+    "URL optimization"
+  ],
+  "examples": [
+    {
+      "input": "Text: Hello World and Welcome",
+      "calculation": "Lowercase then replace spaces with hyphens then strip special chars",
+      "result": "hello-world-and-welcome"
+    },
+    {
+      "input": "Text: What is SEO? (Complete Guide)",
+      "calculation": "Remove punctuation then lowercase then hyphenate",
+      "result": "what-is-seo-complete-guide"
+    }
+  ]
+}

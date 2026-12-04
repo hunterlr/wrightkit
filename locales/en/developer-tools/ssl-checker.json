@@ -1,0 +1,52 @@
+{
+  "title": "SSL Checker",
+  "intro": "Enter a domain and this checker looks up the certificates issued to it in the public Certificate Transparency logs. You get the issuer, the validity dates, how many days are left and whether the certificate was revoked — read from the logs, not from a connection to the server.",
+  "whatIs": "Certificate Transparency (CT) is a public, append-only record: every certificate a publicly trusted CA issues is submitted to log servers, and those logs can be queried by anyone. This tool asks Cert Spotter for the entries for your domain, keeps the ones whose names actually cover the host (an exact match, or a wildcard that covers exactly one label, per RFC 6125) and sorts them newest first. What you see is the issuance record: issuer, valid-from, valid-to, days remaining, a revocation flag and every name on the certificate. What you do not see is the live server: the chain it sends, the TLS versions and ciphers it negotiates, OCSP stapling or HSTS. A certificate can be logged and still be deployed wrongly, so treat this as the history view. For the live handshake open your browser's certificate viewer; for a graded report on chain, protocols and ciphers use SSL Labs at ssllabs.com/ssltest.",
+  "howToUse": [
+    "Type a domain such as example.com. A scheme, path or port is stripped automatically.",
+    "Press Check certificate. The lookup queries the public CT logs and usually answers in a second or two.",
+    "Read the newest entry: issuer, valid-from and valid-to, days remaining, and whether it was revoked.",
+    "Open Certificates found in the log to see earlier issuances, for example before a renewal or a move to another CA.",
+    "If the newest certificate is expired or revoked, renew it with your CA. To check the live chain and protocol support as well, run the same host through ssllabs.com/ssltest."
+  ],
+  "faq": [
+    {
+      "q": "Does this connect to my server?",
+      "a": "No. It only reads public CT logs. A missing intermediate certificate, a TLS 1.0-only server or a wrong SNI configuration would all look fine here — use SSL Labs or your browser for the live handshake."
+    },
+    {
+      "q": "Why are there so many certificates for my domain?",
+      "a": "Every renewal and every subdomain adds entries, and a wildcard certificate appears once with a *.example.com name. Certificates issued before mid-2018 may be missing, because CT logging only became mandatory then."
+    },
+    {
+      "q": "What does revoked mean here?",
+      "a": "The CA recorded a revocation for that certificate in the log. Browsers check revocation separately with OCSP or a CRL, and a revoked certificate may still be served until it is replaced, so a revoked flag on the newest entry is a reason to reissue now."
+    },
+    {
+      "q": "The newest entry has expired. Is my site broken?",
+      "a": "Not necessarily. Entries are sorted by issue date, so an expired certificate further down the list is just history. Only the newest entry, or an expired one with nothing newer above it, tells you what is probably being served."
+    }
+  ],
+  "keywords": [
+    "ssl checker",
+    "ssl certificate",
+    "tls certificate",
+    "certificate transparency",
+    "certificate expiry"
+  ],
+  "seoTitle": "SSL Certificate Checker — Issuer, Expiry and Revocation",
+  "seoDescription": "Enter a domain to see the certificates logged for it in public Certificate Transparency logs: issuer, validity dates, days remaining and revocation status.",
+  "seoKeywords": "ssl checker, certificate transparency, ssl expiry, tls certificate checker, certificate issuer, cert spotter",
+  "examples": [
+    {
+      "input": "Domain: example.com",
+      "calculation": "Query CT logs → keep names covering the host → sort by issue date",
+      "result": "Newest: Let's Encrypt R11, valid 2026-11-10 → 2027-02-08, 77 days left, not revoked"
+    },
+    {
+      "input": "Domain: expired.badssl.com",
+      "calculation": "Look up every log entry for the host",
+      "result": "The newest logged certificate expired in 2015 — the host serves an expired certificate"
+    }
+  ]
+}

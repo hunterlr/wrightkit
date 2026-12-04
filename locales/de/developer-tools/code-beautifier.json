@@ -1,0 +1,56 @@
+{
+  "title": "Code-Verschönerer",
+  "intro": "Code Beautifier ist ein kostenloses Online-Tool, das Ihren Quellcode formatiert und verschönert, um die Lesbarkeit und den einheitlichen Stil zu verbessern. Fügen Sie unordentlichen, minimierten oder schlecht formatierten Code ein und erhalten Sie in Sekundenschnelle eine perfekt eingerückte, sauber strukturierte Ausgabe zurück. Unterstützt eine Vielzahl von Programmiersprachen, darunter JavaScript, TypeScript, HTML, CSS, JSON, XML, SQL, Python, PHP und mehr. Der Verschönerer wendet konsistente Einrückungen, korrekte Zeilenumbrüche, Abstände um Operatoren und andere Formatierungskonventionen an, um unlesbaren Code in eine gut organisierte, professionell aussehende Quelle umzuwandeln. Perfekt, um minimierten Produktionscode zu bereinigen, den Teamcode-Stil zu standardisieren oder Code-Snippets für Dokumentationen und Tutorials vorzubereiten.",
+  "whatIs": "Codeverschönerung (auch Codeformatierung oder hübsches Drucken genannt) ist der Prozess der Umwandlung von Quellcode aus einem beliebigen Format in eine konsistent gestaltete, für Menschen lesbare Darstellung. Ein Codeverschönerer analysiert die syntaktische Struktur Ihres Codes und wendet Formatierungsregeln an, um eine saubere, standardisierte Ausgabe zu erzeugen.\n\nWie Codeverschönerung funktioniert:\n1. Lexikalische Analyse: Der Verschönerer tokenisiert Ihren Quellcode in Token (Schlüsselwörter, Operatoren, Bezeichner, Literale usw.).)\n2. Parsen: Es erstellt einen abstrakten Syntaxbaum (AST), der die Struktur des Codes darstellt\n3. Formatierung: Der AST wird durchlaufen und die Ausgabe wird mit konsistenten Einrückungen, Abständen und Zeilenumbrüchen generiert\n4. Ausgabe: Der formatierte Code wird mit allen ursprünglichen Funktionen zurückgegeben\n\nUnterstützte Sprachen und ihre Formatierungsfunktionen:\n- JavaScript / TypeScript: ES6 + Syntax, Pfeilfunktionen, Template-Literale, asynchrone / wartende Formatierung\n- HTML: Korrekte Tag-Verschachtelung, Attributformatierung, Inline-vs. Blockelementbehandlung\n- CSS / SCSS: Eigenschaftseinzug, Selektorformatierung, @ Regelbehandlung\n- JSON: Sortieroptionen für Schlüssel, Einrückungsebene, Behandlung von nachgestellten Kommas\n- XML: Tag-Formatierung, Attributumbruch, Namespace-Behandlung\n- SQL: Großschreibung von Schlüsselwörtern, JOIN-Formatierung, Einzug von Unterabfragen\n- Python: PEP 8-Konformität, Einrückung (Leerzeichen vs Tabulatoren), Zeilenlängenverwaltung\n- PHP: PSR-12-Konformität, Platzierung von Klammern, Array-Formatierung\n\nWarum einen Code-Verschönerer verwenden:\n- Lesbarkeit: Gut formatierter Code ist leichter zu verstehen und zu debuggen\n- Code-Reviews: Konsistente Formatierung macht Diffs sauberer und Reviews schneller\n- Onboarding: Neue Teammitglieder können Code schneller lesen und verstehen\n- Dokumentation: Saubere Codeschnipsel sehen in Dokumenten und Tutorials professionell aus\n- Minimierte Codewiederherstellung: Verschönern Sie minimiertes JavaScript / CSS, um Produktionsprobleme zu beheben\n\nDas Tool behält die gesamte Codefunktionalität bei - nur Leerzeichen und Formatierungsänderungen, niemals die Logik oder das Verhalten.",
+  "howToUse": [
+    "Wählen Sie Ihre Programmiersprache aus dem Dropdown-Menü. Wählen Sie aus JavaScript, TypoSkript, HTML, CSS, JSON, XML, SQL, Python, PHP und mehr. Der Verschönerer verwendet sprachspezifische Formatierungsregeln für optimale Ergebnisse.",
+    "Fügen Sie Ihren Code in den Eingabeeditor ein. Sie können minimierten einzeiligen Code, schlecht formatierten Code aus E-Mails oder Foren oder jeden Code einfügen, der bereinigt werden muss. Der Editor unterstützt Syntaxhervorhebung zur leichteren Identifizierung.",
+    "Passen Sie bei Bedarf die Formatierungsoptionen an: Legen Sie die Einrückungsgröße fest (2 oder 4 Leerzeichen), wählen Sie zwischen Tabulatoren und Leerzeichen, konfigurieren Sie die maximale Zeilenlänge und schalten Sie Optionen wie nachgestellte Kommas oder Semikoloneinfügung um.",
+    "Klicken Sie auf die Schaltfläche 'Verschönern' oder 'Formatieren', um Ihren Code zu verarbeiten. Die formatierte Ausgabe wird sofort im rechten Bereich angezeigt. Bei großen Dateien (über 10.000 Zeilen) kann die Verarbeitung einige Sekunden dauern.",
+    "Überprüfen Sie den formatierten Code im Ausgabebereich. Der verschönerte Code behält alle ursprünglichen Funktionen mit verbesserter Einrückung, konsistentem Abstand und korrekten Zeilenumbrüchen bei.",
+    "Kopieren Sie den formatierten Code mit der Schaltfläche 'Kopieren' in Ihre Zwischenablage oder laden Sie ihn als Datei mit der entsprechenden Erweiterung herunter. Verwenden Sie den Umschalter 'Vergleichen', um einen direkten Vergleich des ursprünglichen und des formatierten Codes anzuzeigen."
+  ],
+  "faq": [
+    {
+      "q": "Ändert der Verschönerer die Funktionalität meines Codes?",
+      "a": "Nein. Der Verschönerer ändert nur Leerzeichen (Leerzeichen, Tabulatoren, Zeilenumbrüche) und Formatierungen. Es ändert niemals Variablennamen, Logik, Funktionsaufrufe oder ausführbaren Code. Der formatierte Code verhält sich identisch zum Original. Der Verschönerer analysiert Ihren Code in einen AST (Abstrakter Syntaxbaum) und generiert ihn mit konsistenter Formatierung neu, sodass die Ausgabe semantisch mit der Eingabe identisch ist."
+    },
+    {
+      "q": "Kann ich minimiertes JavaScript oder CSS verschönern?",
+      "a": "Jawohl! Dies ist einer der häufigsten Anwendungsfälle. Fügen Sie minimierten Code ein (einzeilig, kein Leerzeichen), und der Verschönerer erweitert ihn zu lesbarem, ordnungsgemäß eingerücktem Code. Dies ist äußerst nützlich zum Debuggen von Produktions-JavaScript, das durch Tools wie Terser, UglifyJS oder Webpack minimiert wurde. Bei CSS, das durch cssnano oder clean-css minimiert wurde, stellt der Verschönerer die lesbare Formatierung wieder her."
+    },
+    {
+      "q": "Welchen Formatierungsstil verwendet das Tool?",
+      "a": "Das Tool folgt den beliebtesten Community-Styleguides für jede Sprache: JavaScript folgt StandardJS / Prettier-Konventionen, Python folgt PEP 8, PHP folgt PSR-12, CSS folgt einer nach gemeinsamen Eigenschaften sortierten Formatierung. Sie können die Einrückungsgröße, die Platzierung der Klammern und andere Einstellungen anpassen. Die Standardeinstellungen entsprechen dem, was die meisten Entwickler von modernen Codeformatierern erwarten."
+    },
+    {
+      "q": "Gibt es eine Begrenzung der Codegröße?",
+      "a": "Das Tool verarbeitet clientseitig Code beliebiger praktischer Länge. Bei Dateien mit bis zu etwa 50.000 Zeichen erfolgt die Formatierung nahezu augenblicklich. Bei größeren Dateien (bis zu ~ 500 KB) kann die Verarbeitung je nach Leistung Ihres Browsers einige Sekunden dauern. Sehr große Dateien (über 1 MB) können zu einer Verlangsamung des Browsers führen.erwägen Sie, sie in kleinere Teile aufzuteilen. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser, sodass es kein Server-Upload-Limit gibt."
+    },
+    {
+      "q": "Kann ich dies als Ersatz für eine schönere oder eslintere Formatierung verwenden?",
+      "a": "Für schnelle, einmalige Formatierungsaufgaben funktioniert dieses Tool hervorragend. Für Teamprojekte bieten dedizierte Tools wie Prettier, ESLint oder Black (Python) jedoch mehr Konfigurationsoptionen, Editorintegration und CI / CD-Automatisierung. Dieser Verschönerer eignet sich am besten für schnelle Formatierungsanforderungen, zum Bereinigen von Code aus externen Quellen oder für Situationen, in denen Sie keine lokalen Tools installieren können. Es verwendet ähnliche Formatierungsregeln wie Prettier für die meisten Sprachen."
+    }
+  ],
+  "keywords": [
+    "code-Verschönerer",
+    "code-Formatierer",
+    "hübscher Druck",
+    "formatcode"
+  ],
+  "seoTitle": "Code-Verschönerer",
+  "seoDescription": "Verschönern und formatieren Sie Ihren Code kostenlos online. Unterstützt JavaScript, HTML, CSS, JSON, SQL, Python und mehr.",
+  "seoKeywords": "code-Verschönerer, Code-Formatierer, hübscher Druck, Code online formatieren, Javascript-Formatierer, CSS-Verschönerer, JSON-Formatierer, SQL-Formatierer",
+  "examples": [
+    {
+      "input": "function test(){var x=1;var y=2;return x+y;}",
+      "calculation": "Parse JS → Apply formatting → Indent + line breaks",
+      "result": "function test() {\n  var x = 1;\n  var y = 2;\n  return x + y;\n}"
+    },
+    {
+      "input": "{\"name\":\"John\",\"age\":30}",
+      "calculation": "Parse JSON → 2-space indent",
+      "result": "{\n  \"name\": \"John\",\n  \"age\": 30\n}"
+    }
+  ]
+}

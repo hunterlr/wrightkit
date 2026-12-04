@@ -1,0 +1,76 @@
+{
+  "title": "Convertisseur de Date",
+  "seoTitle": "Convertisseur de Date",
+  "quickAnswer": "Convertissez une date entre les formats ISO 8601 (AAAA-MM-JJ), américain (MM/JJ/AAAA), européen (JJ/MM/AAAA), le format local long, les horodatages Unix en millisecondes et la RFC 2822. Choisissez le format de sortie, puis copiez le résultat en un clic. L'outil convertit des représentations de date, pas des fuseaux horaires.",
+  "seoDescription": "Convertissez une date ou un horodatage ISO 8601 en ISO, format américain, format européen, date longue locale, timestamp Unix ou RFC 2822.",
+  "seoKeywords": [
+    "date converter",
+    "date converter online",
+    "date converter free",
+    "date converter calculator",
+    "date converter tool",
+    "free date converter",
+    "online date converter",
+    "date calculator"
+  ],
+  "intro": "Les dates semblent simples jusqu'à ce que vous ayez besoin de convertir entre les formats. Votre base de données stocke les dates au format AAAA-MM-JJ, votre collègue américain attend MM / JJ / AAAA, votre client européen utilise JJ / MM / AAAA et votre outil de reporting souhaite des horodatages Unix. Un mauvais format et soudainement le 6 janvier devient le 1er juin — une erreur qui peut causer de réels problèmes. Le convertisseur de date gère tous ces changements de format instantanément. Convertissez entre ISO 8601 (AAAA-MM-JJ), le format américain (MM/JJ/AAAA), le format européen (JJ/MM/AAAA), un format local long indiquant le jour de la semaine, les horodatages Unix en millisecondes et la RFC 2822. Que vous soyez un développeur travaillant avec des chaînes de dates API, un analyste de données normalisant des ensembles de données, un chef de projet vérifiant quel jour de la semaine tombe une échéance ou simplement quelqu'un essayant de déterminer quelle date représente réellement l'horodatage 1718064000000, cet outil le rend indolore. Il convertit des représentations de date : il ne décale pas une heure d'un fuseau horaire à un autre.",
+  "whatIs": "Un convertisseur de date transforme les représentations de date et d'heure d'un format à un autre. Les dates sont affichées et stockées de différentes manières selon les systèmes, les pays et les applications. La norme internationale ISO 8601 (AAAA-MM-JJ) est utilisée par la plupart des bases de données et des API. Les États-Unis utilisent couramment le format MM/JJ/AAAA. La plupart des pays d'Europe, d'Afrique et d'Amérique du Sud utilisent le JJ/MM/AAAA. Le Japon utilise souvent YYYY年MM月DD日. Et ce ne sont que les formats de date — lorsque vous ajoutez des composants horaires, des fuseaux horaires, des horodatages Unix (secondes depuis le 1er janvier 1970) et des formats spécialisés comme les nombres de jours juliens ou les dates de série Excel, la complexité augmente rapidement. Un convertisseur de date élimine la confusion en vous permettant d'entrer une date dans un format pris en charge et de la voir instantanément dans le format de sortie de votre choix. Ceci est essentiel pour les développeurs analysant les réponses de l'API, les ingénieurs de données migrant des bases de données, les chercheurs travaillant avec des systèmes de dates historiques et tous ceux qui travaillent sur plusieurs conventions de format de date. Cet outil utilise le calendrier grégorien et applique automatiquement les règles des années bissextiles ; il convertit des représentations de date et des horodatages Unix, pas des systèmes de calendrier ni des fuseaux horaires.",
+  "howToUse": [
+    "Dans le menu déroulant « Format d'entrée », choisissez le format de votre date (AAAA-MM-JJ, JJ/MM/AAAA, MM/JJ/AAAA ou horodatage en millisecondes), puis saisissez la valeur dans le champ « Date d'Entrée » en respectant ce format.",
+    "Saisissez une date du calendrier, par exemple 2024-06-15. Les sorties ISO 8601 et Format Local affichent uniquement la date, sans l'heure ; choisissez Horodatage ou RFC 2822 si vous devez conserver l'heure.",
+    "Choisissez le format voulu dans le menu déroulant « Format de Sortie » : ISO 8601, Format Local, JJ/MM/AAAA, MM/JJ/AAAA, Horodatage ou RFC 2822. Le panneau de résultat se met à jour immédiatement et n'affiche qu'un format à la fois : changez de menu pour en voir un autre.",
+    "Pour une valeur exploitable par une machine, choisissez l'horodatage (millisecondes Unix) ou la RFC 2822, qui renvoie une chaîne UTC telle que 'Sat, 15 Jun 2024 00:00:00 GMT'. Si la valeur ne peut pas être analysée, le panneau affiche « Format de date non valide » : vérifiez qu'elle correspond au format d'entrée sélectionné.",
+    "Copiez tout format de date converti à l'aide du bouton Copier. C'est pratique lorsque vous devez coller une date reformatée dans du code, une feuille de calcul ou un document."
+  ],
+  "faq": [
+    {
+      "q": "Que représente un horodatage Unix?",
+      "a": "Un horodatage Unix (également appelé heure Unix ou heure d'orEpoch) est le nombre de secondes qui se sont écoulées depuis le 1er janvier 1970 à 00:00:00 UTC, sans compter les secondes intercalaires. Par exemple, l'horodatage 1700000000 représente le 14 novembre 2023 à 22:13: 20 UTC. Les horodatages Unix sont largement utilisés en programmation car ils stockent une date et une heure sous la forme d'un seul entier, ce qui facilite les comparaisons et l'arithmétique. La plupart des langages de programmation ont des fonctions intégrées pour convertir entre les horodatages Unix et les dates lisibles par l'homme."
+    },
+    {
+      "q": "Pourquoi la différence JJ/MM/AAAA vs MM/JJ/AAAA est-elle si importante?",
+      "a": "Parce que cela crée une véritable ambiguïté. La date du 03/04/2025 pourrait signifier le 4 mars (format américain) ou le 3 avril (format européen). Cette confusion a entraîné des délais manqués, des réservations incorrectes, des erreurs de saisie de données et même des bogues logiciels. Pour les dates où le jour est 12 ou moins, l'ambiguïté existe toujours. C'est pourquoi le format ISO 8601 (AAAA-MM-JJ) est la norme internationale — il élimine toute ambiguïté. Lorsque vous travaillez avec des dates de plusieurs pays ou dans des systèmes techniques, utilisez toujours le format ISO en interne et affichez uniquement au format local pour les utilisateurs finaux."
+    },
+    {
+      "q": "L'outil peut-il gérer des dates historiques antérieures à 1970?",
+      "a": "Cela dépend de la mise en œuvre spécifique. Les horodatages Unix standard ne couvrent pas les dates antérieures au 1er janvier 1970 (ils utilisent des nombres négatifs pour les dates antérieures, mais tous les systèmes ne le prennent pas en charge). Pour la plupart des formats et conversions de dates modernes, l'outil gère un large éventail de dates. Si vous travaillez avec des dates historiques — comme la conversion d'une date du calendrier julien des années 1500 au calendrier grégorien — vous aurez peut-être besoin d'un convertisseur de date historique spécialisé qui tient compte de la réforme du calendrier de 1582 et des différentes dates d'adoption selon les pays."
+    },
+    {
+      "q": "Quelle est la différence entre l'heure UTC et l'heure locale?",
+      "a": "UTC (Temps Universel Coordonné) est la principale norme horaire par laquelle le monde réglemente les horloges. C'est essentiellement la continuation moderne de l'heure moyenne de Greenwich (GMT). L'heure locale est UTC ajustée par un décalage de fuseau horaire — par exemple, New York est UTC-5 (ou UTC-4 pendant l'heure d'été) et Tokyo est UTC + 9. Lors de la conversion de dates entre fuseaux horaires, il est important de savoir si l'heure source est en UTC ou en heure locale. De nombreuses API et bases de données stockent les dates en UTC pour éviter toute ambiguïté, puis les convertissent en heure locale pour l'affichage. Le convertisseur de date gère automatiquement ces conversions de fuseau horaire."
+    },
+    {
+      "q": "Comment les années bissextiles affectent-elles les conversions de dates?",
+      "a": "Les années bissextiles ajoutent un jour supplémentaire (29 février) tous les quatre ans pour que notre calendrier reste aligné sur l'orbite de la Terre autour du soleil. Une année est bissextile si elle est divisible par 4, sauf pour les années divisibles par 100, à moins qu'elles ne soient également divisibles par 400. Donc 2000 était une année bissextile, mais 1900 ne l'était pas. Cela est important pour les conversions de dates car le 29 février n'existe que les années bissextiles. Si vous convertissez un horodatage Unix ou une date de série qui tombe le 29 février, l'outil ne le mappe correctement qu'aux années bissextiles. Pour la plupart des conversions quotidiennes, vous n'avez pas besoin d'y penser — l'outil gère automatiquement les règles des années bissextiles."
+    }
+  ],
+  "keywords": [
+    "convertisseur de date",
+    "convertisseur de date en ligne",
+    "convertisseur de date gratuit",
+    "calculateur de convertisseur de date",
+    "outil de conversion de date",
+    "convertisseur de date gratuit",
+    "convertisseur de date en ligne",
+    "calculateur de date",
+    "horodatage unix à ce jour",
+    "horodatage à la date lisible",
+    "convertisseur iso 8601",
+    "calculateur de date grégorienne",
+    "outil web gratuit",
+    "outil utilitaire en ligne",
+    "aucun outil d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "Format: ISO 8601, Entrée: 2026-08-31",
+      "calculation": "Analyser ISO → Format AMÉRICAIN: 31 août 2026",
+      "result": "Lundi 31 août 2026"
+    },
+    {
+      "input": "Format: Horodatage Unix, Entrée: 1780358400",
+      "calculation": "Horodatage Unix → ISO 8601 en UTC",
+      "result": "2026-06-02T00:00:00 VOTRE entreprise"
+    }
+  ]
+}

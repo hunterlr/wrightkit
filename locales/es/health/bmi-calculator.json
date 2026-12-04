@@ -1,0 +1,78 @@
+{
+  "title": "Calculadora de IMC",
+  "seoTitle": "Calculadora de IMC Gratuita",
+  "quickAnswer": "Calcula el IMC con altura y peso en sistema métrico o imperial y consulta en qué categoría de peso se sitúa el resultado. Gratis, sin registro y no se sube nada.",
+  "seoDescription": "Calcule su IMC en segundos con nuestra calculadora gratuita de Índice de Masa Corporal en línea. Admite unidades métricas e imperiales .",
+  "seoKeywords": "Calculadora de IMC, índice de masa corporal, verificador de IMC, rango de peso saludable, tabla de IMC, calcular IMC en línea, fórmula de IMC, verificador de sobrepeso, calculadora de obesidad, herramienta de salud del peso",
+  "intro": "¿Alguna vez se subió a una báscula y se preguntó qué significa realmente ese número para su salud? Nuestra calculadora de IMC elimina las conjeturas de la ecuación. En menos de 30 segundos, sabrá su Índice de Masa Corporal, un número que le indica si su peso se encuentra en un rango saludable para su estatura. Sin jerga médica confusa, sin esperar una cita con el médico. Simplemente escriba su altura y peso, presione calcular y obtenga un resultado instantáneo que lo clasifique en una de cuatro categorías: bajo peso, peso normal, sobrepeso u obesidad. Ya sea que esté comenzando un viaje de acondicionamiento físico, rastreando el progreso a lo largo del tiempo o simplemente sintiendo curiosidad por saber cuál es su posición, esta herramienta le brinda un punto de partida claro. Es gratis, es privado, nada se almacena en nuestros servidores y funciona en cualquier dispositivo. Millones de personas usan el IMC como primer control; ahora usted también puede hacerlo, sin problemas.",
+  "whatIs": "El IMC, o Índice de Masa Corporal, es una fórmula matemática simple desarrollada por el estadístico belga Adolphe Quetelet en la década de 1830. Divide su peso en kilogramos por el cuadrado de su altura en metros: IMC = peso(kg) / altura(m) al cuadrado. Para las unidades imperiales, la fórmula se ajusta a IMC = [peso(libras) / altura(pulgadas cuadradas)] multiplicado por 703. Entonces, si pesas 70 kg y mides 1,75 m de altura, tu IMC es 70 dividido por (1,75 por 1,75) = 22,9, justo en el rango normal — \n\nLa Organización Mundial de la Salud utiliza el IMC como una herramienta de detección a nivel de población porque es barata, no invasiva y se correlaciona razonablemente bien con el porcentaje de grasa corporal en grupos grandes. Las categorías estándar son: menos de 18,5 (bajo peso), de 18,5 a 24,9 (normal), de 25,0 a 29,9 (sobrepeso) y de 30,0 o más (obesidad). La obesidad se divide además en Clase I (30 a 34.9), Clase II (35 a 39.9) y Clase III (40 plus).\n\nPero aquí está la cuestión: el IMC no mide directamente la grasa corporal. No puede diferenciar entre una libra de músculo y una libra de grasa. Un atleta musculoso puede tener un IMC de 27 y ser increíblemente delgado, mientras que alguien con un IMC normal de 22 puede tener demasiada grasa visceral alrededor de sus órganos. Es por eso que el IMC se usa mejor como punto de partida, no como veredicto final. Combínalo con mediciones de la circunferencia de la cintura, porcentaje de grasa corporal y análisis de sangre para obtener una imagen más completa de tu salud metabólica.",
+  "howToUse": [
+    "Elija su sistema de unidades preferido: métrico — kilogramos y centímetros) o imperial(libras y pies/pulgadas). La calculadora maneja la conversión automáticamente.",
+    "Ingrese su altura actual. Para métrica, escriba su altura en centímetros (por ejemplo, 175). Para imperial, ingrese pies y pulgadas por separado (por ejemplo, 5 pies y 9 pulgadas).",
+    "Ingrese su peso actual. Use el número más preciso que tenga: el peso matutino después de ir al baño tiende a ser el más constante.",
+    "Haga clic en el botón Calcular. Su número de IMC aparece instantáneamente junto con la categoría en la que se encuentra.",
+    "Lea su resultado y marque la categoría codificada por colores: azul para bajo peso, verde para normal, naranja para sobrepeso o rojo para obesidad.",
+    "Use el resultado como un tema de conversación con su proveedor de atención médica, especialmente si se encuentra fuera del rango normal. El IMC es una herramienta de detección, no un diagnóstico."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es un rango de IMC saludable para adultos?",
+      "a": "Para la mayoría de los adultos, un IMC entre 18,5 y 24,9 se considera el rango de peso normal o saludable. Por debajo de 18.5, indica bajo peso, lo que puede indicar deficiencias nutricionales o problemas de salud subyacentes. Un IMC de 25.0 a 29.9 cae en la categoría de sobrepeso, y 30.0 o más se clasifica como obeso. Tenga en cuenta que estos rangos se basan en promedios de población; su ideal personal puede diferir según la masa muscular — la densidad ósea y el origen étnico. Por ejemplo, algunas poblaciones asiáticas enfrentan mayores riesgos para la salud con un IMC más bajo, por lo que su límite de sobrepeso a menudo se establece en 23 en lugar de 25."
+    },
+    {
+      "q": "¿Es preciso el IMC para atletas y culturistas?",
+      "a": "En realidad no, el IMC tiende a sobreestimar la grasa corporal en personas con gran masa muscular. Un culturista que mide 5 pies 10 y pesa 210 libras de músculo en su mayoría podría tener un IMC de 30.1, lo que los coloca en la categoría de obesos a pesar de tener muy poca grasa corporal. Del mismo modo, los atletas de élite en deportes como el rugby, el fútbol o el levantamiento de pesas a menudo se registran como obesos o con sobrepeso en la escala de IMC mientras se encuentran en la mejor condición física. Si eres muy activo y tienes una gran cantidad de músculos, considera usar calibradores de grasa corporal, escáneres DEXA o la relación cintura-cadera junto con el IMC para obtener una imagen más precisa."
+    },
+    {
+      "q": "¿Puedo usar esta calculadora de IMC para niños y adolescentes?",
+      "a": "El IMC funciona de manera diferente para las personas menores de 20 años. Los niños y adolescentes usan percentiles específicos de edad y sexo en lugar de las categorías fijas de adultos. Un IMC que es normal para un niño de 12 años podría tener bajo peso para un niño de 16 años. El IMC pediátrico se representa en gráficos de crecimiento para ver dónde cae un niño en comparación con sus pares: por debajo del percentil 5 tiene bajo peso, del 5 al 85 está sano, del 85 al 95 tiene sobrepeso y por encima del 95 es obeso. En el caso de los niños, siempre consulte a un pediatra que pueda interpretar el IMC en el contexto de los patrones de crecimiento, la etapa de la pubertad y los antecedentes familiares."
+    },
+    {
+      "q": "Mi IMC dice que tengo sobrepeso, pero me siento bien. ¿Debería preocuparme?",
+      "a": "El IMC es una herramienta de detección, no de diagnóstico. Muchas personas con un IMC en el rango de sobrepeso son metabólicamente saludables: su presión arterial, azúcar en la sangre, colesterol y marcadores de inflamación son normales. Sin embargo, la investigación muestra que un IMC más alto se asocia estadísticamente con un mayor riesgo de diabetes tipo 2, enfermedades cardíacas, apnea del sueño y ciertos cánceres a lo largo del tiempo. El mejor enfoque es observar la imagen completa: circunferencia de la cintura( más de 40 pulgadas para los hombres o 35 pulgadas para las mujeres genera preocupación), resultados de análisis de sangre, antecedentes familiares y factores de estilo de vida. Si su IMC es elevado, vale la pena hablar con su médico, incluso si se siente bien en este momento."
+    },
+    {
+      "q": "¿Con qué frecuencia debo controlar mi IMC?",
+      "a": "Para la mayoría de los adultos, controlar el IMC una vez cada pocos meses es suficiente. Su peso fluctúa naturalmente día a día debido a la retención de líquidos, la ingesta de alimentos y los cambios hormonales, por lo que los pesajes diarios pueden ser engañosos. Si está tratando activamente de perder o aumentar de peso, un registro semanal a la misma hora del día( mañana, después del baño, antes de comer) le da una tendencia más confiable. Los cambios rápidos, perder o aumentar más de 2 libras por semana sin intentarlo, justifican una conversación con su proveedor de atención médica, ya que pueden indicar afecciones médicas subyacentes."
+    },
+    {
+      "q": "¿El IMC explica las diferencias étnicas?",
+      "a": "Las categorías estándar de IMC de la OMS se desarrollaron en gran medida utilizando datos de poblaciones blancas europeas, lo cual es una limitación conocida. La investigación muestra que las personas de ascendencia asiática tienden a tener mayores porcentajes de grasa corporal con un IMC más bajo y enfrentan diabetes elevada y riesgo cardiovascular con un IMC tan bajo como 23. Debido a esto, algunos países usan límites más bajos: en Japón, el sobrepeso comienza en 23, y en China, comienza en 24. Las poblaciones de las islas del Pacífico, por otro lado, pueden tener más masa muscular y ósea con IMC más altos, lo que significa que los límites estándar podrían sobreestimar su riesgo para la salud. Interprete siempre el IMC en el contexto de su origen étnico y perfil de salud individual."
+    }
+  ],
+  "disclaimer": "Esta calculadora de IMC está destinada únicamente a fines informativos y educativos generales. No es un sustituto del consejo, diagnóstico o tratamiento médico profesional. El IMC es una herramienta de detección con limitaciones conocidas — no mide directamente la grasa corporal, ni tiene en cuenta la masa muscular, la densidad ósea o la distribución de la grasa. Siempre consulte a un proveedor de atención médica calificado antes de tomar decisiones sobre su peso, dieta o rutina de ejercicios. Si su IMC cae fuera del rango normal, busque orientación personalizada de un médico o dietista registrado.",
+  "keywords": [
+    "calculadora de imc",
+    "índice de masa corporal",
+    "comprobador de imc",
+    "peso saludable",
+    "calculadora de peso",
+    "tabla de imc",
+    "fórmula del imc",
+    "chequeo de obesidad",
+    "control de peso insuficiente",
+    "herramienta de fitness",
+    "salud metabólica",
+    "estado de peso",
+    "categorías de imc",
+    "rangos de imc",
+    "composición corporal"
+  ],
+  "examples": [
+    {
+      "input": "Weight: 75 kg, Height: 175 cm",
+      "calculation": "BMI=75/(1.75)²=24.5",
+      "result": "BMI=24.5 → Normal"
+    },
+    {
+      "input": "Weight: 60 kg, Height: 162 cm",
+      "calculation": "BMI=60/(1.62)²=22.9",
+      "result": "BMI=22.9 → Normal"
+    },
+    {
+      "input": "Weight: 90 kg, Height: 170 cm",
+      "calculation": "BMI=90/(1.7)²=31.1",
+      "result": "BMI=31.1 → Obese"
+    }
+  ]
+}

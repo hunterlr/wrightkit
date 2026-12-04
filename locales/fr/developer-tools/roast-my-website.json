@@ -1,0 +1,52 @@
+{
+  "title": "Rôtir Mon Site Web",
+  "seoTitle": "Roast My Website : un audit brut mais réel",
+  "seoDescription": "Saisissez une URL et obtenez un audit noté de la vraie page : code de statut, longueur du titre et de la description, balises OG, en-têtes de sécurité, DNS et expiration du certificat.",
+  "seoKeywords": "roast my website, audit de site, revue de site web, vérifier les en-têtes de sécurité, longueur du titre, outil de critique de site",
+  "quickAnswer": "Il récupère la page, lit ses balises meta et ses en-têtes de réponse, résout son DNS et consulte son certificat, puis note ce qu'il a trouvé. Les vannes sont dans le ton ; chaque ligne du rapport est calculée à partir d'une vraie réponse.",
+  "intro": "Saisissez une URL et cette page l'audite réellement : elle récupère la page, lit le titre, la description et les balises sociales, inspecte les en-têtes de réponse, résout le DNS et vérifie quand le certificat expire. Ensuite elle note le résultat sur 100 et liste ce qui est passé, ce qui est bancal et ce qui est cassé. Le ton est brut ; les constats ne sont pas inventés.",
+  "whatIs": "Quatre sources alimentent un seul rapport. Microlink charge la page et renvoie le statut HTTP, le titre, la meta description, og:title, og:description, og:image, le lien canonique, le lang du html et la balise viewport. HackerTarget renvoie les en-têtes de réponse, où sont vérifiés Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options et Referrer-Policy. Un résolveur DNS-over-HTTPS public confirme que l'hôte a un enregistrement A, et Cert Spotter indique quand expire le certificat enregistré le plus récent. Chaque contrôle est noté réussi, avertissement ou échec ; la note est (réussites + la moitié des avertissements) ÷ contrôles totaux × 100. Elle mesure donc l'hygiène, pas le design : elle ne voit ni votre mise en page, ni vos images, ni vos textes, ni vos Core Web Vitals, et elle ne peut pas vous faire mieux classer sur Google. Les seuils sont des règles empiriques — 15 à 60 caractères pour un titre, 50 à 160 pour une description — pas des facteurs de classement. Pour la performance, utilisez Lighthouse ou PageSpeed Insights, pour l'accessibilité axe ou WAVE, et observez quelques vrais utilisateurs essayer d'accomplir une tâche ; cette page ne couvre rien de tout cela.",
+  "howToUse": [
+    "Collez l'URL complète d'une page publique — https:// est ajouté si vous l'omettez — et appuyez sur Lancer l'audit.",
+    "Attendez le rapport. La page est récupérée, ses en-têtes lus, le DNS résolu et le journal des certificats interrogé : les pages lentes prennent quelques secondes.",
+    "Lisez la note, puis la liste : les éléments verts sont passés, les orange méritent une correction, les rouges sont des bases manquantes.",
+    "Corrigez les rouges et les orange, puis relancez l'audit. Si un contrôle d'en-têtes ou de certificat a été ignoré, la raison est affichée sous la liste."
+  ],
+  "faq": [
+    {
+      "q": "Est-ce qu'il regarde l'apparence de mon site ?",
+      "a": "Non. Il ne prend pas de capture et n'utilise aucun modèle de vision : il contrôle le code de statut, les balises meta, les en-têtes de sécurité, le DNS et l'expiration du certificat. Le design, les textes et la vitesse sont hors de son périmètre."
+    },
+    {
+      "q": "La note est-elle un facteur de classement Google ?",
+      "a": "Non. C'est une note d'hygiène aux pondérations arbitraires : une réussite vaut 1, un avertissement 0,5, un échec 0. Google ne l'utilise pas, et 100 ici ne signifie pas que vous vous classez."
+    },
+    {
+      "q": "Pourquoi certains contrôles ont-ils été ignorés ?",
+      "a": "Le service d'en-têtes et le journal des certificats sont des API publiques gratuites avec des limites de débit. Quand l'une refuse, l'audit le dit et ne note que les contrôles réellement exécutés, au lieu d'inventer une réponse."
+    },
+    {
+      "q": "Puis-je auditer un site local ou privé ?",
+      "a": "Non. La page doit être joignable depuis l'internet public, car Microlink, HackerTarget et les journaux CT la récupèrent depuis l'extérieur de votre réseau."
+    }
+  ],
+  "keywords": [
+    "roast my website",
+    "audit de site",
+    "en-têtes de sécurité",
+    "longueur du titre",
+    "revue de site"
+  ],
+  "examples": [
+    {
+      "input": "URL : https://example.com",
+      "calculation": "Récupérer la page → lire les balises → lire les en-têtes → résoudre le DNS → vérifier le certificat",
+      "result": "Note 71 : titre et description corrects ; HSTS et CSP manquants ; certificat valide encore 68 jours"
+    },
+    {
+      "input": "URL : http://example.com",
+      "calculation": "Mêmes contrôles, saisie en http non chiffré",
+      "result": "Note 46 : servie en http, pas de balise viewport, pas de lien canonique, HSTS absent"
+    }
+  ]
+}

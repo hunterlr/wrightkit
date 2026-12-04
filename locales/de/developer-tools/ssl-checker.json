@@ -1,0 +1,52 @@
+{
+  "title": "SSL-Prüfung",
+  "intro": "Gib eine Domain ein, und dieser Prüfer sucht in den öffentlichen Certificate-Transparency-Protokollen die dafür ausgestellten Zertifikate. Du bekommst Aussteller, Gültigkeitsdaten, verbleibende Tage und ob das Zertifikat widerrufen wurde – gelesen aus den Protokollen, nicht aus einer Verbindung zum Server.",
+  "whatIs": "Certificate Transparency (CT) ist ein öffentliches, nur anhängendes Register: Jedes Zertifikat, das eine öffentlich vertrauenswürdige CA ausstellt, wird an Log-Server übermittelt, und diese Protokolle kann jeder abfragen. Dieses Tool fragt Cert Spotter nach den Einträgen für deine Domain, behält nur die, deren Namen den Host tatsächlich abdecken (exakte Übereinstimmung oder ein Platzhalter, der genau eine Ebene abdeckt, nach RFC 6125) und sortiert sie neu nach alt. Was du siehst, ist der Ausstellungsverlauf: Aussteller, gültig ab, gültig bis, verbleibende Tage, Widerrufsmarkierung und alle Namen des Zertifikats. Was du nicht siehst, ist der Live-Server: die Kette, die er sendet, die ausgehandelten TLS-Versionen und Cipher Suites, OCSP-Stapling oder HSTS. Ein Zertifikat kann protokolliert und trotzdem falsch ausgeliefert werden, sieh es also als historische Ansicht. Für den echten Handshake öffne die Zertifikatsanzeige deines Browsers; für einen benoteten Bericht zu Kette, Protokollen und Cipher Suites nutze SSL Labs unter ssllabs.com/ssltest.",
+  "howToUse": [
+    "Gib eine Domain wie example.com ein. Schema, Pfad und Port werden automatisch entfernt.",
+    "Drücke Zertifikat prüfen. Die Abfrage geht an die öffentlichen CT-Protokolle und antwortet meist in ein bis zwei Sekunden.",
+    "Lies den neuesten Eintrag: Aussteller, gültig ab und bis, verbleibende Tage und ob er widerrufen wurde.",
+    "Öffne Im Protokoll gefundene Zertifikate, um frühere Ausstellungen zu sehen, zum Beispiel vor einer Verlängerung oder einem Wechsel der CA.",
+    "Ist das neueste Zertifikat abgelaufen oder widerrufen, verlängere es bei deiner CA. Um zusätzlich die echte Kette und die Protokolle zu prüfen, führe denselben Host durch ssllabs.com/ssltest."
+  ],
+  "faq": [
+    {
+      "q": "Verbindet sich das mit meinem Server?",
+      "a": "Nein. Es liest nur öffentliche CT-Protokolle. Ein fehlendes Zwischenzertifikat, ein Server, der nur TLS 1.0 spricht, oder eine falsche SNI-Konfiguration sähen hier alle in Ordnung aus – nutze SSL Labs oder deinen Browser für den echten Handshake."
+    },
+    {
+      "q": "Warum gibt es so viele Zertifikate für meine Domain?",
+      "a": "Jede Verlängerung und jede Subdomain fügt Einträge hinzu, und ein Wildcard-Zertifikat erscheint einmal mit dem Namen *.example.com. Zertifikate, die vor Mitte 2018 ausgestellt wurden, können fehlen, weil die CT-Protokollierung erst dann Pflicht wurde."
+    },
+    {
+      "q": "Was bedeutet hier widerrufen?",
+      "a": "Die CA hat für dieses Zertifikat einen Widerruf im Protokoll vermerkt. Browser prüfen den Widerruf separat per OCSP oder CRL, und ein widerrufenes Zertifikat kann noch ausgeliefert werden, bis es ersetzt ist. Eine Widerrufsmarkierung am neuesten Eintrag ist also ein Grund, sofort neu auszustellen."
+    },
+    {
+      "q": "Der neueste Eintrag ist abgelaufen. Ist meine Website kaputt?",
+      "a": "Nicht unbedingt. Einträge sind nach Ausstellungsdatum sortiert, ein abgelaufenes Zertifikat weiter unten ist also nur Geschichte. Nur der neueste Eintrag, oder ein abgelaufener ohne neueren darüber, sagt dir, was wahrscheinlich ausgeliefert wird."
+    }
+  ],
+  "keywords": [
+    "ssl prüfen",
+    "ssl zertifikat",
+    "tls zertifikat",
+    "certificate transparency",
+    "zertifikat ablauf"
+  ],
+  "seoTitle": "SSL-Zertifikat prüfen – Aussteller, Ablauf und Widerruf",
+  "seoDescription": "Domain eingeben und die in den öffentlichen Certificate-Transparency-Protokollen erfassten Zertifikate sehen: Aussteller, Gültigkeitsdaten, verbleibende Tage und Widerrufsstatus.",
+  "seoKeywords": "ssl prüfen, certificate transparency, ssl ablauf, tls zertifikat prüfen, zertifikat aussteller, cert spotter",
+  "examples": [
+    {
+      "input": "Domain: example.com",
+      "calculation": "CT-Protokolle abfragen → Namen behalten, die den Host abdecken → nach Ausstellungsdatum sortieren",
+      "result": "Neuestes: Let's Encrypt R11, gültig 2026-11-10 bis 2027-02-08, 77 Tage übrig, nicht widerrufen"
+    },
+    {
+      "input": "Domain: expired.badssl.com",
+      "calculation": "Alle Protokolleinträge für den Host nachschlagen",
+      "result": "Das neueste protokollierte Zertifikat lief 2015 ab – der Host liefert tatsächlich ein abgelaufenes Zertifikat"
+    }
+  ]
+}

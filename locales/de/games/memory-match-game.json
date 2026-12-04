@@ -1,0 +1,92 @@
+{
+  "title": "Memory Match – Konzentrationsspiel für Paare und Gedächtnis",
+  "seoTitle": "Memory Match – Konzentrationsspiel online",
+  "seoDescription": "Memory Match kostenlos online spielen: 8, 12 oder 18 Paare finden, dabei Züge, Zeit und Genauigkeit messen und die eigene Bestzeit schlagen.",
+  "seoKeywords": "memory match online,merkspiel kostenlos,konzentrationsspiel online,paare finden memory spiel,gedächtnistest online,visuelles gedächtnis testen,arbeitsgedächtnis training online,karten paare zuordnen spiel,logikspiel für erwachsene,gedächtnis training browser,freies memoriespiel ohne download,symbolkarten paare zuordnen,konzentration trainieren spiel",
+  "intro": "Memory Match auf WrightKit läuft vollständig in Ihrem Browser-Tab: Es gibt nichts zu installieren, kein Konto und keine Daten, die Ihr Gerät verlassen. Beim Laden der Seite wird ein Stapel aus Symbolpaaren mit dem Fisher-Yates-Verfahren gemischt und verdeckt ausgelegt. Ihre Aufgabe ist es, jeweils zwei Karten aufzudecken und gleichartige Paare zu finden, während Sie möglichst viel vom Feld im Kopf behalten. Über dem Kartengitter läuft eine Statuszeile mit der Zahl der Züge, dem Fortschritt als Paare 3/8, der verstrichenen Zeit im Format mm:ss und einer Genauigkeitsquote, gemessen am theoretischen Minimum von genau einem Zug pro Paar. Sobald Sie ein Brett gelöst haben, steht Ihre Bestzeit für diese Stufe als Vergleichswert daneben. Die Auswahl Difficulty bietet drei Stufen: Easy (8 pairs) legt 8 Paare aus, Medium (12 pairs) legt 12 Paare und Hard (18 pairs) legt 18 Paare. Das Gitter setzt die Spaltenzahl dabei automatisch passend zur verfügbaren Breite, damit jede Karte auch auf einem Telefon groß genug zum Antippen bleibt. Weil eine verdeckte Karte erst dann merkbar wird, wenn sie mindestens einmal aufgedeckt war, prüft das Spiel das Abrufen aus dem Gedächtnis und nicht den bloßen Vergleich zweier Formen. Haben Sie alle Paare gefunden, erscheint eine Abschlussmeldung mit Zugzahl und Zeit, und der Durchlauf kann sofort mit einem neu gemischten Brett wiederholt werden.",
+  "whatIs": "Das Memory-Spiel, im Handel als Pairs, Memory oder Konzentration bekannt, ist im Kern ein Abruftest, der sich als Kartenspiel verkleidet. Die Regeln sind bewusst minimalistisch: ein Feld verdeckter Karten, zwei Aufdeckzüge pro Zug und die Pflicht, ein gefundenes Paar offen liegen zu lassen, während ein Fehlversuch nach etwa drei Viertelsekunden wieder verschwindet. Psychologisch interessant ist, was dabei tatsächlich gemessen wird. Sie dürfen nie zwei verdeckte Karten vergleichen, das Brett lässt sich also nicht durch Formvergleich lösen. Stattdessen müssen Sie jedes aufgedeckte Symbol zusammen mit seiner Position im Raster kodieren und diese Verknüpfung von Inhalt und Ort so lange halten, bis sie wieder gebraucht wird. Genau das ist die Aufgabe des visuospatialen Notizblocks im Arbeitsgedächtnis nach Baddeleys Modell. Wie viele solche Ortsbindungen ein Mensch zuverlässig gleichzeitig halten kann, ist gering: Kapazitätsschätzungen der Arbeitsgedächtnisforschung liegen bei etwa vier Chunkelementen, unter Zeitdruck meist deutlich darunter. Das 8-Paare-Feld liegt knapp an dieser Grenze und lässt sich oft ohne jede Strategie lösen, das 18-Paare-Feld verlangt dagegen, 36 Positionen zu verwalten, und erzwingt Chunking, also das Bündeln etwa nach Zeilen, oder schlicht Mehrfachlernen. Zwei weitere Effekte prägen das Ergebnis. Erstens die Serienpositionskurve: früh aufgedeckte Karten werden besser erinnert als spät aufgedeckte, weil sie mehr Wiederholung erhalten und beim Abruf noch präsent sind. Zweitens proaktive und retroaktive Interferenz, bei der jedes neu aufgedeckte Paar ein älteres aus derselben Rasterumgebung verdrängt. Daraus folgt auch die Definition der Genauigkeit hier: Jedes gefundene Paar kostet mindestens einen Zug, jeder Fehlversuch kostet genau einen zusätzlichen Zug, der nichts Neues preisgibt. Paare geteilt durch Züge ergibt also eine Kennzahl für den Anteil des Brettes, den Sie ohne Fehlversuch gelöst haben, und ein perfektes Spiel ist genau ein Zug pro Paar. Dass die Information nur über das Aufdecken in das Gedächtnis gelangt, erklärt außerdem, warum das ikonische beziehungsweise visuelle Gedächtnis und das Arbeitsgedächtnis hier zusammenspielen: Der Reiz muss kurzfristig im Klarbildpuffer liegen und sofort in eine abrufbare Ortsbindung überführt werden. Weil zwischen Lernen und Abruf immer mehrere Züge liegen, wirkt das Spiel zudem als Spacing-Effekt, der die Abrufwahrscheinlichkeit erhöht. Genau deshalb ist es ein Training für geordnetes Erinnern und nicht für schnelles Raten.",
+  "howToUse": [
+    "Öffnen Sie die Auswahl Difficulty oben rechts in der Spielkarte und wählen Sie Easy (8 pairs), Medium (12 pairs) oder Hard (18 pairs); das Brett wird sofort neu gemischt und ausgelegt.",
+    "Lesen Sie die Statuszeile über dem Gitter: Sie zählt Moves (Züge), Pairs (Paare) gegen die Stufenzahl, Time als mm:ss und Accuracy in Prozent, nach dem ersten gelösten Brett ergänzt um Best on this level.",
+    "Klicken Sie auf eine verdeckte Karte und danach auf eine zweite Karte; diese beiden Klicks zählen gemeinsam als ein Zug, egal ob die beiden Symbole zusammenpassen.",
+    "Ein passendes Paar bleibt offen liegen und wird farblich abgesetzt, ein Fehlversuch dreht sich nach rund 0,75 Sekunden automatisch wieder um.",
+    "Verfolgen Sie den Accuracy-Wert während des Spiels: Perfektes Spielen bedeutet genau einen Zug pro Paar, also 8 Züge auf dem 8-Paare-Brett für 100 Prozent.",
+    "Drücken Sie New game für ein frisch gemischtes Brett in der aktuellen Stufe; Uhr und Zugzähler stehen dann wieder auf null.",
+    "Räumen Sie alle Paare ab, um die Abschlussmeldung mit Zugzahl und Zeit zu sehen, und vergleichen Sie sie anschließend mit Ihrer Bestzeit dieser Stufe.",
+    "Arbeiten Sie auf dem 18-Paare-Brett in einer festen Zeilen- oder Spaltenfolge statt zu springen, weil nur eine systematische Reihenfolge vom Serienpositionseffekt profitiert."
+  ],
+  "faq": [
+    {
+      "q": "Ist Memory Match ein echter Gedächtnistest oder nur ein Spiel?",
+      "a": "Es ist eine echte Abrufaufgabe, die in ein Spiel verpackt ist. Sie dürfen nie zwei verdeckte Karten vergleichen, deshalb bleibt der einzige Erfolgsweg, jedes aufgedeckte Symbol zusammen mit seiner Rasterposition zu kodieren und diese Bindung bis zum nächsten Bedarf zu halten. Genau diese Verknüpfung von Inhalt und Ort ist eine Arbeitsgedächtnis-Operation, weshalb sich Ergebnisse innerhalb einer Sitzung merklich verbessern lassen und warum das Spiel auch bei wissenschaftlich interessanten Fragestellungen eingesetzt wird."
+    },
+    {
+      "q": "Was misst der Accuracy-Wert genau?",
+      "a": "Genauigkeit ist die Paarzahl geteilt durch die Zahl der Züge, gedeckelt bei 100 Prozent. Perfektes Spielen braucht genau einen Zug pro Paar, Sie erreichen also 100 Prozent, wenn Sie jedes Paar sofort finden. In der Praxis verbrennt jeder Fehlversuch einen Zug, der nichts Neues gelehrt hat: 12 Paare in 15 Zügen ergeben 80 Prozent, 18 Paare in 25 Zügen ergeben 72 Prozent. Die Kennzahl beschreibt also, welcher Anteil des Brettes ohne vergebliche Aufdeckung gelöst wurde."
+    },
+    {
+      "q": "Warum ist Hard so viel schwerer, obwohl nur mehr Karten da sind?",
+      "a": "Easy legt 8 Paare aus, also 16 Positionen, und liegt damit knapp an der Zahl der räumlichen Chunks, die die meisten Erwachsenen gleichzeitig halten können. Hard legt 18 Paare aus, also 36 Positionen, die über ein breites Feld verteilt sind. Das liegt um ein Vielfaches über der gesicherten Kapazität des visuospatialen Notizblocks. Ab dort geht es nicht mehr darum, das ganze Brett zu behalten, sondern darum, es zu bündeln, in fester Reihenfolge abzuklopfen und zu akzeptieren, dass frühe Karten durch Interferenz verloren gehen."
+    },
+    {
+      "q": "Welche Strategien verbessern das Ergebnis wirklich?",
+      "a": "Am zuverlässigsten hilft ein systematisches Absuchen: eine Zeile nach der anderen abarbeiten, statt springen zu lassen. Hilfreich ist außerdem, die Position einer aufgedeckten Karte bewusst einmal zu wiederholen, statt nur flüchtig hinzusehen. Vermeiden Sie ein innerliches Foto des ganzen Brettes, denn ein flaches Bild liefert Ihnen keine Abrufhilfen; eine Liste aus Position und Symbol funktioniert deutlich besser."
+    },
+    {
+      "q": "Braucht das Spiel eine Internetverbindung, ein Konto oder eine App?",
+      "a": "Weder das eine noch das andere noch eine Installation. Die Seite ist statisch erzeugt, und das Spiel selbst läuft client-side in Ihrem Browser: Mischen, Timer, Aufdecklogik und Wertung passieren auf Ihrem eigenen Gerät. Es gibt keine Anmeldung, es wird nichts hochgeladen, und Ihre persönliche Bestzeit wird nur für den aktuellen Besuch gehalten. Nach dem Laden funktioniert die Seite sogar offline weiter, ein Neuladen liefert eine völlig neue Mischung."
+    },
+    {
+      "q": "Wie viel Zeit ist auf den einzelnen Stufen gut?",
+      "a": "Es gibt keinen einzigen richtigen Wert, weil Menschen sehr unterschiedlich schnell sind. Der beste Maßstab ist die Bestzeit, die das Spiel je Stufe selbst ausweist. Als grobe Orientierung lösen geübte Spieler das 8-Paare-Brett meist deutlich unter einer Minute, das 12-Paare-Brett in ein bis zwei Minuten und das 18-Paare-Brett in mehreren Minuten. Vergleichen Sie vor allem Ihre eigenen Durchläufe und beobachten Sie dabei immer auch die Genauigkeit neben der Uhr."
+    },
+    {
+      "q": "Was passiert, wenn zwei Karten nicht zusammenpassen?",
+      "a": "Beide Karten bleiben kurz offen liegen, damit Sie den Fehlversuch bewusst sehen können, und drehen sich dann automatisch wieder um. Der Zug zählt trotzdem, denn er hat zwei Karten aufgedeckt und damit potenziell zwei neue Positionen preisgegeben, selbst wenn kein Paar dabei war. Je öfter das passiert, desto stärker sinkt die Genauigkeitsquote, während die Zeit weiterläuft und am Ende in die Bestzeit dieser Stufe eingeht."
+    }
+  ],
+  "keywords": [
+    "memory match",
+    "merkspiel",
+    "konzentrationsspiel",
+    "konzentration trainieren",
+    "gedächtnis testen",
+    "visuelles gedächtnis",
+    "arbeitsgedächtnis",
+    "gedächtnistraining",
+    "paare finden",
+    "memory game deutsch",
+    "kartenspiel online",
+    "kostenloses gedächtnisspiel",
+    "logikspiel online",
+    "hirntraining",
+    "merkfähigkeit",
+    "gedächtnis üben",
+    "symbolkarten zuordnen",
+    "online puzzle ohne download",
+    "gedächtnis challenge",
+    "konzentrationsfähigkeit"
+  ],
+  "examples": [
+    {
+      "input": "Stufe Easy (8 Paare), jedes Paar beim ersten Versuch gefunden",
+      "calculation": "Perfektes Spiel = genau ein Zug pro Paar: Genauigkeit = 8 Paare / 8 Züge × 100",
+      "result": "Gelöst in 8 Zügen, Genauigkeit 100 %, Zeit 00:22, Bestzeit für Easy gespeichert"
+    },
+    {
+      "input": "Stufe Medium (12 Paare) mit drei Fehlversuchen",
+      "calculation": "12 erfolgreiche Züge + 3 vergebliche Züge = 15 Züge; Genauigkeit = 12 / 15 × 100 = 80",
+      "result": "Gelöst in 15 Zügen, Genauigkeit 80 %, Zeit 01:47"
+    },
+    {
+      "input": "Stufe Hard (18 Paare) nach 25 Zügen abgeschlossen",
+      "calculation": "Genauigkeit = 18 / 25 × 100 = 72; bei 100 gedeckelt, damit die Quote die Obergrenze nie überschreitet",
+      "result": "Gelöst in 25 Zügen, Genauigkeit 72 %, 36 Karten im automatisch gesetzten Raster"
+    },
+    {
+      "input": "Stufe Hard nach 7 Paaren in 90 Sekunden abgebrochen",
+      "calculation": "Paare 7/18 bei 11 Zügen; Genauigkeit = 7 / 11 × 100 = 64",
+      "result": "Durchlauf unvollständig: 64 % Genauigkeit, neues Brett erst über New game"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Générateur de Morphisme de Verre CSS",
+  "seoTitle": "Générateur de Morphisme de Verre CSS",
+  "seoDescription": "Générateur de morphisme de verre css en ligne gratuit.  css, morphisme de verre, effet.",
+  "seoKeywords": "effet de morphisme de verre css",
+  "intro": "Créez de superbes effets de verre dépoli (glassmorphisme) pour vos conceptions Web avec notre générateur de glassmorphisme CSS en ligne gratuit. Cet outil intuitif vous aide à créer de superbes effets d'arrière — plan translucides avec du flou, de la transparence et des bordures subtiles-la tendance de conception du morphisme du verre popularisée par les systèmes d'exploitation et les interfaces Web modernes. Ajustez simplement le rayon de flou, l'opacité de l'arrière-plan, la couleur de la bordure et les paramètres d'ombre pour obtenir l'effet de verre parfait. Utilisez-le pour créer des cartes élégantes, des barres de navigation, des superpositions modales et des éléments de tableau de bord qui se démarquent. Que vous soyez un concepteur d'interface utilisateur, un développeur frontal ou un chef de produit, ce générateur vous permet de prototyper des conceptions glassmorphism en quelques secondes sans écrire manuellement des CSS complexes.",
+  "whatIs": "Le générateur CSS Glassmorphism est un outil de conception spécialisé qui crée du code CSS implémentant le modèle de conception glassmorphism. Le morphisme du verre est un style visuel caractérisé par des effets de verre dépoli: des arrière-plans semi-transparents avec un effet de flou appliqué au contenu derrière eux, créant de la profondeur et une hiérarchie visuelle. La technique de base utilise backdrop-filter: blur() combiné avec une couleur d'arrière-plan semi-transparente et une bordure blanche subtile pour simuler l'aspect du verre dépoli. Cette tendance de conception a été popularisée par macOS Big Sur et Windows 11, et est depuis devenue un incontournable de la conception Web moderne. Notre générateur offre un contrôle précis sur tous les aspects de l'effet: intensité du flou (de 2 pixels subtils à 30 pixels dramatiques), couleur et opacité de l'arrière-plan, épaisseur et couleur de la bordure, rayon de la bordure et ombre de la boîte. Le CSS généré inclut-webkit-backdrop-filter pour la compatibilité Safari avec la propriété standard backdrop-filter. L'outil fournit un aperçu en temps réel avec un exemple d'arrière-plan afin que vous puissiez voir exactement à quoi ressemblera votre effet de verre lorsqu'il sera superposé sur différents types de contenu.",
+  "howToUse": [
+    "Ouvrez le générateur CSS Glassmorphism - il fonctionne entièrement dans votre navigateur sans installation nécessaire.",
+    "Ajustez le curseur Flou pour contrôler l'intensité du glaçage — des valeurs plus élevées créent plus de flou et un aspect givré.",
+    "Définissez la couleur d'arrière — plan et l'opacité à l'aide du sélecteur de couleurs-les couleurs blanches ou claires semi-transparentes fonctionnent mieux pour l'effet de verre.",
+    "Personnalisez la bordure en choisissant une bordure subtile blanche ou de couleur claire pour améliorer l'apparence du bord du verre.",
+    "Configurez le rayon de la bordure en fonction de vos besoins de conception — les coins arrondis sont typiques des cartes glassmorphism.",
+    "Ajoutez une ombre de boîte subtile pour la profondeur et copiez le CSS généré à utiliser dans votre projet."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que le glassmorphisme dans la conception de l'interface utilisateur?",
+      "a": "Le morphisme du verre est un style de conception visuelle qui imite les effets de verre dépoli dans les interfaces utilisateur. Il comporte des calques d'arrière-plan semi-transparents avec des effets de flou (backdrop-filter: blur ()) appliqués au contenu derrière eux, créant une impression de profondeur et de hiérarchie des couches. Le style utilise généralement des arrière-plans clairs et semi-transparents, des bordures blanches subtiles et des ombres douces. Il a été popularisé par macOS Big Sur d'Apple et est devenu une tendance de conception largement adoptée dans les interfaces Web et mobiles."
+    },
+    {
+      "q": "Le générateur CSS Glassmorphism est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit, sans création de compte, sans limite d'utilisation et sans fonctionnalités premium. Vous pouvez générer des effets de morphisme de verre illimités et utiliser la sortie CSS dans n'importe quel projet — personnel, commercial ou d'entreprise — sans aucune restriction de licence ni exigence d'attribution."
+    },
+    {
+      "q": "Quels navigateurs prennent en charge le flou du filtre en toile de fond?",
+      "a": "backdrop-filter est pris en charge dans Chrome 76+, Edge 76+, Firefox 103+, Safari 9+ (avec le préfixe-webkit) et Opera 64+. Pour les anciennes versions de Firefox, vous devrez peut-être activer l'indicateur dans about:config. Le CSS généré inclut-webkit-backdrop-filter pour une compatibilité maximale. En guise de solution de repli, envisagez de définir une couleur d'arrière-plan légèrement plus opaque pour les navigateurs sans prise en charge du filtre d'arrière-plan."
+    },
+    {
+      "q": "Puis-je l'utiliser dans des projets commerciaux?",
+      "a": "Absolument. Tout le code CSS généré par cet outil est libre d'utilisation dans n'importe quel projet sans restrictions. Il n'y a aucun problème de droit d'auteur, aucune exigence d'attribution et aucune limitation de l'utilisation commerciale. Vous pouvez utiliser la sortie en toute confiance dans le travail client, les produits SaaS, les modèles et tout autre contexte professionnel."
+    },
+    {
+      "q": "Comment optimiser les performances du morphisme de verre?",
+      "a": "De grandes valeurs de rayon de flou et plusieurs éléments de filtre d'arrière-plan empilés peuvent entraîner des problèmes de performances sur les appareils bas de gamme. Les meilleures pratiques incluent le maintien des valeurs de flou sous 20 pixels, la limitation du nombre d'éléments de filtre d'arrière-plan à l'écran simultanément, l'utilisation de will-change: transform pour promouvoir les éléments sur leur propre couche GPU et les tests sur les appareils cibles. Pour les appareils mobiles, envisagez de réduire le rayon de flou ou de fournir un repli de requête multimédia avec une opacité plus élevée et aucun flou."
+    },
+    {
+      "q": "Mes données de conception restent-elles confidentielles?",
+      "a": "Oui, la confidentialité totale est garantie. Tout le traitement se fait localement dans votre navigateur en utilisant JavaScript. Aucune valeur de couleur, aucun paramètre de flou ou aucune donnée de conception n'est jamais transmis à un serveur. L'outil fonctionne entièrement hors ligne une fois chargé, garantissant que vos choix de conception restent sur votre appareil à tout moment."
+    }
+  ],
+  "keywords": [
+    "css",
+    "morphisme du verre",
+    "effet",
+    "générateur de morphisme de verre css",
+    "gratuit en ligne",
+    "outil de navigation",
+    "pas d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "Arrière-plan: rgba (255,255,255,0.15), Flou: 12 pixels, Bordure: 1 pixels rgba solide(255,255,255,0. 25)",
+      "calculation": "Semi-transparent white bg → Backdrop blur 12px → Subtle border → Glass effect",
+      "result": "arrière-plan: rgba(255,255,255,0. 15); filtre d'arrière-plan:flou (12px); bordure: 1px rgba solide(255,255,255,0.25)"
+    },
+    {
+      "input": "Mode sombre: bg rgba(0,0,0,0. 3), flou: 16 pixels, ombre: 0 8 pixels 32 pixels rgba (0,0,0,0. 3)",
+      "calculation": "Dark semi-transparent → Strong blur → Deep shadow → Dark glass",
+      "result": "arrière-plan: rgba (0,0,0,0.3); filtre de fond:flou (16 pixels); boîte-ombre:0 8 pixels 32 pixels rgba (0,0,0,0. 3)"
+    }
+  ]
+}

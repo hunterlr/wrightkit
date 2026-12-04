@@ -1,0 +1,59 @@
+{
+  "title": "SVG Editor",
+  "seoTitle": "SVG Editor",
+  "seoDescription": "Paste SVG code or draw shapes in a visual editor, adjust the markup with syntax highlighting, and export clean, scalable SVG graphics.",
+  "seoKeywords": "svg editor vector graphic",
+  "intro": "Create, edit, and optimize SVG graphics directly in your browser with our free online SVG Editor. Whether you are a web developer crafting scalable icons, a designer creating vector illustrations, or a marketer preparing crisp logos for any screen size, this tool provides an intuitive interface for all your SVG needs. Edit SVG code in real-time with instant visual preview, manipulate shapes and paths, adjust colors and gradients, and export clean, optimized SVG files. The editor supports both a code view for precise control and a visual editing mode for quick adjustments. Import existing SVGs to modify them, or start from scratch with built-in shape tools. The built-in optimizer cleans up unnecessary metadata, removes empty groups, and minifies your SVG output for faster page loading.",
+  "whatIs": "An SVG Editor is a web-based tool that allows you to create, modify, and optimize Scalable Vector Graphics (SVG) files without requiring desktop software like Adobe Illustrator or Inkscape. SVG is an XML-based vector image format that uses mathematical equations to define shapes, paths, text, and gradients, making images infinitely scalable without quality loss. Unlike raster formats (PNG, JPEG) that store pixel data, SVG files contain human-readable code that can be edited directly in a text editor or manipulated programmatically. Our free online SVG Editor provides a dual-view interface: a code editor with syntax highlighting for direct SVG markup manipulation, and a live preview pane that updates instantly as you type. Key features include shape creation tools (rectangles, circles, ellipses, lines, polygons, and freeform paths), color and gradient editing, transform operations (translate, rotate, scale, skew), layer management, and an optimization engine that reduces file size while preserving visual quality. All editing happens locally in your browser, so your graphics remain private and load instantly.",
+  "howToUse": [
+    "Start by either pasting existing SVG code into the editor or using the shape tools to create new graphics from scratch in the visual editor.",
+    "Edit the SVG markup directly in the code panel with syntax highlighting, or use the visual controls to manipulate shapes, colors, and transformations.",
+    "Use the live preview pane to see your changes reflected instantly as you modify the code or visual elements.",
+    "Adjust colors, gradients, stroke width, opacity, and other styling properties using the property panel or by editing the SVG attributes directly.",
+    "Click the download or copy button to export your finished SVG file, or use the optimizer to reduce file size before saving."
+  ],
+  "faq": [
+    {
+      "q": "What is an SVG file?",
+      "a": "SVG (Scalable Vector Graphics) is an XML-based vector image format for two-dimensional graphics. Unlike raster images (PNG, JPEG, GIF) that store color information for each pixel, SVG uses mathematical formulas to define shapes, paths, and text. This means SVG images can be scaled to any size — from a tiny favicon to a massive billboard — without any loss of quality or sharpness. SVG files are human-readable, can be edited in any text editor, and are natively supported by all modern web browsers."
+    },
+    {
+      "q": "How is SVG different from PNG or JPEG?",
+      "a": "The fundamental difference is that SVG is a vector format while PNG and JPEG are raster formats. Vector graphics use mathematical equations to define shapes, making them infinitely scalable without quality loss. Raster images are made of a fixed grid of pixels, so enlarging them causes blurriness and pixelation. SVG is ideal for icons, logos, charts, and illustrations with clean lines and solid colors. PNG and JPEG are better for photographs and complex images with gradual color transitions. SVG files are often smaller in size and can be manipulated with CSS and JavaScript."
+    },
+    {
+      "q": "Can I convert PNG or JPEG to SVG?",
+      "a": "Converting raster images (PNG, JPEG) to SVG is possible through a process called tracing or vectorization, which detects edges and shapes in the raster image and recreates them as vector paths. This works well for simple logos and icons with solid colors but produces complex, oversized files for photographs. Our SVG editor focuses on creating and editing SVG from scratch. For raster-to-vector conversion, dedicated tools like online tracers or desktop vector software will produce better results for complex images."
+    },
+    {
+      "q": "Will the SVG work in all browsers?",
+      "a": "Yes, SVG is supported by all modern web browsers including Chrome, Firefox, Safari, Edge, and Opera. SVG has been a web standard since the late 1990s and has near-universal browser support today. Basic shapes, paths, text, gradients, and animations work consistently across browsers. Some advanced features like SVG filters or certain CSS interactions may have minor differences in older browsers, but fallbacks can be implemented for critical visual elements."
+    },
+    {
+      "q": "How do I reduce my SVG file size?",
+      "a": "SVG files often contain unnecessary metadata, comments, empty groups, redundant attributes, and overly precise decimal numbers that increase file size without improving visual quality. Our built-in optimizer addresses these issues by removing editor metadata, stripping comments and empty elements, rounding decimal precision, converting shapes to paths where appropriate, and minifying the output. Manual optimization techniques include using shorter hex colors, reusing elements with the <use> tag, and simplifying complex paths."
+    }
+  ],
+  "keywords": [
+    "svg",
+    "editor",
+    "vector",
+    "graphic",
+    "svg editor",
+    "free online",
+    "browser tool",
+    "no signup"
+  ],
+  "examples": [
+    {
+      "input": "Shape: rect x=10 y=20 width=100 height=50 fill=#3b82f6",
+      "calculation": "Parse attributes → Render SVG element → Update canvas",
+      "result": "Blue rectangle rendered at (10,20) size 100x50"
+    },
+    {
+      "input": "Path: M10 80 C 40 10, 65 10, 95 80 S 150 150, 180 80",
+      "calculation": "Parse SVG path commands → Cubic Bézier curves → Render",
+      "result": "Smooth S-curve rendered with control points"
+    }
+  ]
+}

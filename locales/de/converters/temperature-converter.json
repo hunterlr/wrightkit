@@ -1,0 +1,135 @@
+{
+  "title": "Temperaturwandler",
+  "seoTitle": "Temperaturumrechner — °C, °F und Kelvin",
+  "quickAnswer": "Rechnen Sie zwischen Celsius, Fahrenheit und Kelvin in beide Richtungen um. Ein Wert genügt, die beiden anderen Skalen aktualisieren sich sofort.",
+  "seoDescription": "Celsius, Fahrenheit und Kelvin sofort umrechnen: Wert eingeben, die beiden anderen Skalen folgen beim Tippen. Mit Bezugswerten von Gefrier- bis Siedepunkt.",
+  "seoKeywords": "temperaturumrechner, celsius in fahrenheit, fahrenheit in celsius, celsius in kelvin, kelvin in celsius, temperatur umrechnen, ofentemperatur umrechnen, körpertemperatur in fahrenheit",
+  "intro": "Du folgst einem Rezept aus einem britischen Ofen, das 180 °C angibt, aber dein amerikanischer Ofen zeigt nur Fahrenheit an. Oder du siehst dir eine US-Wettervorhersage an, die 95 °F angibt, und du hast keine Ahnung, ob das nach deinen Maßstäben heiß oder kalt ist. Oder du machst ein Chemieexperiment, das Temperaturen in Kelvin erfordert. Die Temperaturumrechnung ist eine der häufigsten Einheitenumrechnungen, die Menschen benötigen, und der Temperaturumrechner macht es mühelos. Rechne sofort zwischen Celsius, Fahrenheit und Kelvin um. Ob du kochst, reist, Naturwissenschafts-Hausaufgaben machst, das Wetter beobachtest oder in einem Bereich arbeitest, der Temperaturmessungen umfasst – dieses Tool liefert dir jedes Mal die richtige Zahl in der richtigen Skala.",
+  "whatIs": "Ein Temperaturkonverter übersetzt Temperaturmessungen zwischen den drei weltweit verwendeten Skalen: Celsius (°C), Fahrenheit (°F) und Kelvin (K). Celsius ist der metrische Standard, der von den meisten Ländern für alltägliche Temperaturmessungen, Wissenschaft und Kochen verwendet wird. Wasser gefriert bei 0°C und siedet bei 100°C. Fahrenheit wird hauptsächlich in den Vereinigten Staaten, ihren Territorien und einigen karibischen Staaten verwendet. Wasser gefriert bei 32°F und siedet bei 212°F. Kelvin ist die SI-Basiseinheit für Temperatur, die in wissenschaftlichen Kontexten verwendet wird, in denen absolute Messungen wichtig sind. Sie beginnt beim absoluten Nullpunkt (-273,15°C, der theoretisch niedrigsten möglichen Temperatur) und jede Kelvin-Einheit entspricht einem Grad Celsius. Die Umrechnungsformeln lauten: °F = (°C × 9/5) + 32, °C = (°F - 32) × 5/9, K = °C + 273,15, °C = K - 273,15, °F = (K - 273,15) × 9/5 + 32, K = (°F - 32) × 5/9 + 273,15. Das Tool deckt alle sechs Richtungen zwischen diesen drei Skalen ab, rechnet bei jeder Eingabe neu und rundet jedes Ergebnis auf zwei Nachkommastellen; Rankine ist nicht enthalten.",
+  "howToUse": [
+    "Temperatur ins Feld eingeben — Dezimalzahlen (37.5) und negative Werte (-40) sind erlaubt.",
+    "Ausgangs- und Zielskala wählen (Celsius, Fahrenheit oder Kelvin). Das Ergebnis aktualisiert sich bei jeder Eingabe, es gibt nichts zu bestätigen.",
+    "Auf einen Bezugswert klicken — Gefrierpunkt, Raumtemperatur, Körpertemperatur, Siedepunkt — um den Wert in Celsius zu übernehmen.",
+    "Die große Zahl ist die Zielskala; darunter stehen die beiden anderen Skalen, auf zwei Nachkommastellen gerundet.",
+    "Kopieren legt den Zielwert mit Einheit in die Zwischenablage."
+  ],
+  "faq": [
+    {
+      "q": "Warum verwenden die USA und der Großteil der Welt unterschiedliche Temperaturskalen?",
+      "a": "Die Fahrenheit-Skala wurde 1724 von Daniel Gabriel Fahrenheit entwickelt und in englischsprachigen Ländern weitgehend übernommen. Die Celsius-Skala wurde 1742 von Anders Celsius vorgeschlagen und wurde in den meisten Ländern mit metrischem System zum Standard. Die Vereinigten Staaten versuchten in den 1970er Jahren, das metrische System einzuführen („Metric Conversion Act“ von 1975), aber die Bemühungen waren freiwillig und wurden nie vollständig umgesetzt, teilweise aufgrund des öffentlichen Widerstands und der Kosten der Umstellung. Infolgedessen verwenden die USA immer noch Fahrenheit für Wettervorhersagen, Kochtemperaturen und alltägliche Temperaturangaben, während in den USA in Wissenschaft und Medizin Celsius verwendet wird."
+    },
+    {
+      "q": "Bei welcher Temperatur zeigen Celsius und Fahrenheit den gleichen Wert an?",
+      "a": "Bei -40 Grad sind Celsius und Fahrenheit genau gleich: -40 °C = -40 °F. Dies ist der einzige Punkt, an dem sich die beiden Skalen schneiden. Sie können dies überprüfen: Setzen Sie -40 in die Umrechnungsformel ein: (-40 × 9/5) + 32 = -72 + 32 = -40. Diese interessante Tatsache wird oft als einprägsamer Lehrpunkt in Mathematik- und Naturwissenschaftsklassen verwendet, um den Schülern zu helfen zu verstehen, dass die beiden Skalen zwar unterschiedlich sind, aber bei genau einer Temperatur konvergieren."
+    },
+    {
+      "q": "Was ist der absolute Nullpunkt und warum beginnt Kelvin dort?",
+      "a": "Der absolute Nullpunkt (-273,15 °C, -459,67 °F, 0 K) ist die theoretisch niedrigstmögliche Temperatur, bei der die Molekularbewegung ihr Minimum erreicht. Er kann in der Praxis nicht erreicht werden, obwohl Wissenschaftler bis auf Milliardstel Grad herangekommen sind. Kelvin beginnt beim absoluten Nullpunkt, weil es sich um eine absolute Temperaturskala handelt – jedes Kelvin-Grad repräsentiert die gleiche Energieänderung, wobei Null keine thermische Energie bedeutet. Dies macht Kelvin unverzichtbar für wissenschaftliche Berechnungen, die Gasgesetze, Thermodynamik und Quantenmechanik betreffen, bei denen Verhältnisse von Temperaturen wichtig sind. Zum Beispiel bedeutet das Verdoppeln einer Temperatur von 200 K auf 400 K eine Verdopplung der thermischen Energie, aber das Verdoppeln von 200 °C auf 400 °C verdoppelt die thermische Energie NICHT, weil Celsius nicht bei null Energie beginnt."
+    },
+    {
+      "q": "Was ist eine angenehme Raumtemperatur in jeder Skala?",
+      "a": "Als angenehme Raumtemperatur gelten allgemein: 20–22 °C (68–72 °F), was 293–295 K entspricht. Zum Schlafen wird eine etwas kühlere Temperatur empfohlen: 18–20 °C (65–68 °F). Beim Kochen sind übliche Ofentemperaturen: 150 °C (300 °F) für langsames Garen, 180 °C (350 °F) für allgemeines Backen, 200 °C (400 °F) zum Braten und 230 °C (450 °F) für starkes Backen. Die menschliche Körpertemperatur beträgt etwa 37 °C (98,6 °F), 310 K. Fieber wird allgemein als Körpertemperatur über 38 °C (100,4 °F) definiert. Diese Referenzpunkte helfen Ihnen, schnell abzuschätzen, ob ein Temperaturumrechnungsergebnis sinnvoll ist."
+    },
+    {
+      "q": "Wie rechnet man Celsius und Fahrenheit ohne Hilfsmittel um?",
+      "a": "Für schnelle Überschlagsrechnungen: Um Celsius grob in Fahrenheit umzurechnen, verdoppeln Sie den Celsius-Wert und addieren Sie 30 (exakte Formel: × 9/5 + 32). Also 20°C → 20×2+30 = 70°F (exakte Antwort: 68°F — für Reisezwecke nah genug). Um Fahrenheit grob in Celsius umzurechnen, subtrahieren Sie 30 und halbieren Sie dann: 86°F → (86-30)/2 = 28°C (exakte Antwort: 30°C). Diese Näherungen liegen für typische Wetter- und Kochtemperaturen innerhalb weniger Grad. Für exakte Umrechnungen — wissenschaftliche Arbeiten, medizinische Temperaturen oder präzises Kochen — verwenden Sie die exakten Formeln oder diesen Umrechner. Denken Sie daran: Die genauen Formeln lauten °F = (°C × 9/5) + 32 und °C = (°F - 32) × 5/9."
+    }
+  ],
+  "keywords": [
+    "Temperaturumrechner",
+    "Celsius in Fahrenheit",
+    "Fahrenheit in Celsius",
+    "Kelvin in Celsius Umrechner",
+    "Online-Temperaturumrechner",
+    "Temperatureinheiten umrechnen",
+    "Körpertemperaturumrechnung",
+    "Ofentemperaturumrechnung",
+    "Celsius-in-Fahrenheit-Umrechner",
+    "f in c Umrechnung",
+    "Temperatur-Einheiten-Rechner",
+    "kostenloser Temp-Umrechner",
+    "Wettertemperatur-Umrechnung",
+    "Kochtemperatur-Umrechner",
+    "Digitalthermometer-Umrechnung",
+    "celsius fahrenheit tabelle",
+    "Absoluttemperatur-Umrechner",
+    "Temperaturskalen-Umrechner"
+  ],
+  "examples": [
+    {
+      "input": "100°C in °F",
+      "calculation": "100×9/5+32=212",
+      "result": "100°C=212°F"
+    },
+    {
+      "input": "32°F in °C",
+      "calculation": "(32-32)×5/9=0",
+      "result": "32°F=0°C"
+    },
+    {
+      "input": "37°C in °F",
+      "calculation": "37×9/5+32=98.6",
+      "result": "37°C=98.6°F"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Bezugstemperaturen in °C, °F und K",
+      "body": "Alle drei Skalen messen dieselbe Größe auf unterschiedlicher Einteilung: 1 °C Unterschied entspricht 1 K und 1.8 °F, nur der Nullpunkt verschiebt sich. Kelvin kennt keine negativen Werte — 0 K ist der absolute Nullpunkt, die tiefstmögliche Temperatur. Mit der Tabelle lässt sich ein Ergebnis prüfen: 37 °C Körpertemperatur müssen 98.6 °F und 310.15 K ergeben.",
+      "table": {
+        "head": [
+          "Bezug",
+          "°C",
+          "°F",
+          "K"
+        ],
+        "rows": [
+          [
+            "Absoluter Nullpunkt",
+            "-273.15",
+            "-459.67",
+            "0"
+          ],
+          [
+            "Wasser gefriert",
+            "0",
+            "32",
+            "273.15"
+          ],
+          [
+            "Raumtemperatur",
+            "21",
+            "69.8",
+            "294.15"
+          ],
+          [
+            "Körpertemperatur",
+            "37",
+            "98.6",
+            "310.15"
+          ],
+          [
+            "Wasser siedet",
+            "100",
+            "212",
+            "373.15"
+          ]
+        ]
+      }
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/de/converters/unit-converter/",
+      "label": "Einheitenumrechner"
+    },
+    {
+      "href": "/de/converters/cooking-measurement-converter/",
+      "label": "Küchenmaße umrechnen"
+    },
+    {
+      "href": "/de/converters/celsius-to-fahrenheit-converter/",
+      "label": "Celsius in Fahrenheit"
+    }
+  ]
+}

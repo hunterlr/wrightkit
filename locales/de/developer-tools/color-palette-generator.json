@@ -1,0 +1,57 @@
+{
+  "title": "Farbpalettengenerator",
+  "intro": "Farbpalettengenerator ist ein kostenloses Online-Tool, das sofort harmonische Farbpaletten für Ihre Designprojekte erstellt. Generieren Sie Paletten, indem Sie eine Grundfarbe eingeben, vordefinierte Harmonieregeln (komplementär, analog, triadisch, tetradisch, monochrom) verwenden, Farben aus einem Bild extrahieren oder zufällig kuratierte Paletten durchsuchen. Jede Palette enthält mehrere Farbvariationen, Hex-Codes, RGB / HSL-Werte und Vorschau-Farbfelder. Perfekt für UI-Designer, Webentwickler, Markendesigner und alle, die konsistente, ästhetisch ansprechende Farbschemata für ihre Projekte benötigen.",
+  "whatIs": "Der Farbpalettengenerator erzeugt Farbsätze, die nach etablierten Prinzipien der Farbtheorie gut zusammenarbeiten. Farben sind mehr als nur ästhetische Entscheidungen — sie beeinflussen die Emotionen der Benutzer, die Lesbarkeit, die Markenwahrnehmung und die Zugänglichkeit.\n\nHarmonieregeln erklärt:\n- Monochromatisch: Variationen eines einzelnen Farbtons mit unterschiedlicher Helligkeit / Sättigung. Erzeugt einen zusammenhängenden, eleganten Look.\n- Analog: Farben neben dem Farbkreis (innerhalb von 30 Grad). Natürlich und harmonisch.\n- Komplementär: Farben gegenüber auf dem Rad (180 Grad auseinander). Hoher Kontrast und visuelle Wirkung.\n- Split-Komplementär: Grundfarbe plus zwei Farben neben ihrem Komplement. Weniger Spannung als voll komplementär.\n- Triadisch: Drei Farben in gleichem Abstand auf dem Rad (120 Grad). Lebendig und ausgewogen.\n- Tetradic (Double Split): Vier Farben, zwei komplementäre Paare. Reichhaltig und komplex.\n- Quadrat: Vier Farben in gleichem Abstand (90 Grad voneinander entfernt).\n\nBildfarbextraktion:\nLaden Sie ein Bild hoch und das Tool analysiert die Pixeldaten, um dominante Farben mithilfe der Farbquantisierung (Medianschnittalgorithmus) zu identifizieren. Auf diese Weise können Sie Paletten erstellen, die von Fotos, Kunstwerken oder Markenbildern inspiriert sind.\n\nDie Palettenausgabe umfasst:\n- 5 aufeinander abgestimmte Farbtöne (von hell bis dunkel)\n- HEX-, RGB-, HSL- und CSS-Werte für jede Farbe\n- Barrierefreiheitsvorschau mit Kontrastverhältnissen zwischen Palettenfarben\n- Visualisierung, wie Farben auf UI-Komponenten (Schaltflächen, Karten, Text) angewendet aussehen\n\nExportformat:\n- CSS-Variablen (--color-primary: #...;) oder SCSS-Variablen ($color-primary: #...;)\n- Rückenwind CSS-Konfigurationsformat\n- Adobe ASE, Skizze, Figma-kompatibles JSON\n- Bild (PNG) mit Palettenmustern\n- Kopieren Sie einzelne Hex-Codes oder ganze Palette als Liste",
+  "howToUse": [
+    "Wählen Sie eine Erstellungsmethode: Geben Sie eine Grundfarbe ein (Hex, RGB oder verwenden Sie den Farbwähler), wählen Sie eine Harmonieregel aus, laden Sie ein Bild zur Extraktion hoch, oder klicken Sie auf 'Zufällig' für eine kuratierte Zufallspalette.",
+    "Wenn Sie eine Basisfarbmethode verwenden: Geben Sie Ihre Farbe in das Eingabefeld ein. Das Tool generiert eine vollständige Palette basierend auf der ausgewählten Harmonieregel. Probieren Sie verschiedene Harmonieregeln aus, um zu sehen, welche am besten zur Stimmung Ihres Projekts passt.",
+    "Wenn Sie aus einem Bild extrahieren: Laden Sie ein JPG-, PNG- oder WebP-Bild hoch. Das Tool analysiert die dominanten Farben und erstellt eine Palette. Passen Sie die Extraktionsempfindlichkeit an, um mehr oder weniger deutliche Farben zu erhalten.",
+    "Überprüfen Sie die generierte Palette mit beschrifteten Farbtönen (z. B. 50, 100, 200...900, wie in Designsystemen verwendet). Jeder Farbton zeigt seinen Hex-Code, RGB- und HSL-Werte.",
+    "Testen Sie die Barrierefreiheit, indem Sie die Kontrastmatrix überprüfen, die zeigt, welche Palettenfarben für Text-Hintergrund-Kombinationen gut zusammenwirken. Passen Sie einzelne Farben mit dem integrierten Farbwähler bei Bedarf an.",
+    "Sperren Sie die Farben, die Ihnen gefallen, und generieren Sie den Rest der Palette neu, um Komplementärfarben zu finden, die Ihre gesperrten Auswahlen ergänzen. Feineinstellungen einzelner Farben mit HSL-Schiebereglern.",
+    "Exportieren Sie die Palette in Ihrem gewählten Format (CSS-Variablen, SCSS, Tailwind-Konfiguration oder Bild). Kopieren Sie einzelne Farbwerte oder die gesamte Palettenliste mit einem Klick."
+  ],
+  "faq": [
+    {
+      "q": "Was ist die beste Farbharmonie für eine professionelle Website?",
+      "a": "Für professionelle Websites eignen sich monochrome oder analoge Harmonien am besten. Beginnen Sie mit der Primärfarbe Ihrer Marke und generieren Sie dann hellere Tönungen für Hintergründe und dunklere Schattierungen für Texte. Verwenden Sie Komplementärfarben sparsam für Call-to-Action-Buttons oder Akzente. Vermeiden Sie triadische/tetradische Schemata für konservative Branchen (Finanzen, Gesundheitswesen, Recht), da sie verspielt wirken. Technologie-Startups und Kreativagenturen können zu lebendigeren Harmonien greifen."
+    },
+    {
+      "q": "Kann ich eine Farbpalette aus meinem Logo extrahieren?",
+      "a": "Ja. Laden Sie Ihr Logo-Bild hoch (PNG mit transparentem Hintergrund funktioniert am besten) und das Tool erkennt die dominanten Farben. Verwenden Sie den Empfindlichkeitsregler, um zu steuern, wie viele verschiedene Farben extrahiert werden. Für ein einfaches Logo mit 2-3 Farben ist eine niedrigere Empfindlichkeit am besten. Bei komplexen Illustrationen mit Farbverläufen erhöhen Sie die Empfindlichkeit, um mehr Farbvielfalt zu erfassen."
+    },
+    {
+      "q": "Wie erstelle ich eine Dunkelmodus-Palette aus meinen Hellmodus-Farben?",
+      "a": "Beginnen Sie mit Ihrer bestehenden Hellmodus-Palette als Basis. Für den Dunkelmodus kehren Sie die Zuordnung um: Ihr heller Hintergrund wird zum dunklen Hintergrund (aber etwas heller) und Ihr heller Text wird zu dunklem Text. Ein gängiger Ansatz ist, Ihre primäre Markenfarbe zu nehmen und eine Version mit 20-30% höherer Helligkeit für Dunkelmodus-Hintergründe zu generieren. Die Schattengenerierung des Tools hilft, systematische Hell/Dunkel-Zuordnungen zu erstellen."
+    },
+    {
+      "q": "Sind die generierten Paletten farbenblindfreundlich?",
+      "a": "Das Tool enthält eine Farbenblind-Simulationsvorschau, die zeigt, wie Ihre Palette unter Protanopie, Deuteranopie und Tritanopie erscheint. Farbkombinationen, die ausschließlich auf Farbtonunterschieden beruhen, können bei Farbfehlsichtigkeit (CVD) ununterscheidbar werden. Verwenden Sie die Kontrastmatrix, um ausreichende Helligkeitsunterschiede zwischen kritischen Farbpaaren sicherzustellen. Blau/Orange ist eine sichere, farbenblindfreundliche Kombination."
+    },
+    {
+      "q": "Kann ich meine Paletten speichern und später wieder aufrufen?",
+      "a": "Sie können Paletten als JSON-Dateien exportieren und später wieder hochladen. Das Tool generiert auch eine eindeutige URL für jede erstellte Palette, die Sie mit Lesezeichen versehen und mit Teammitgliedern teilen können. Für Teams ermöglicht der Export im CSS-Variablen-Format eine konsistente Palettennutzung in der gesamten Codebasis."
+    }
+  ],
+  "keywords": [
+    "Farbpalettengenerator",
+    "Farbschema",
+    "Farbharmonie",
+    "Palettengenerator"
+  ],
+  "seoTitle": "Farbpalettengenerator",
+  "seoDescription": "Generieren Sie sofort wunderschöne Farbpaletten. Wählen Sie aus Farbharmonie-Regeln, extrahieren Sie aus Bildern oder erhalten Sie zufällige Paletten.",
+  "seoKeywords": "Farbpalettengenerator, Farbschema, Farbharmonie, Palettengenerator, Farbpalette, Farbschema-Generator, Designfarben, UI-Palette",
+  "examples": [
+    {
+      "input": "Basis: #3B82F6 (Blau), Schema: Komplementär",
+      "calculation": "HSL-Farbton + 180° → Generieren Sie eine 5-Farben-Palette",
+      "result": "#3B82F6, #82A7F6, #F6A53B, #6E3BF6, #BFC9D9"
+    },
+    {
+      "input": "Basis: #10B981 (Grün), Schema: Analog",
+      "calculation": "HSL Farbton ± 30° → Analoge Farben",
+      "result": "#10B981, #10B9A8, #10B95E, #34D399, #047857"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Binär-Übersetzer",
+  "intro": "Binär-Übersetzer ist ein kostenloses Online-Tool, das Text sofort in Binärcode und Binärcode zurück in Text umwandelt. Jedes eingegebene Zeichen wird mithilfe der ASCII/UTF-8-Kodierung in seine 8-Bit-Binärdarstellung übersetzt. Dieses Tool ist unverzichtbar für Entwickler, Informatikstudenten und alle, die lernen, wie digitale Systeme menschenlesbaren Text als Folgen von 0en und 1en darstellen. Sie können Sätze, Absätze, Sonderzeichen und sogar Emojis in ihre binären Entsprechungen umwandeln. Die umgekehrte Operation dekodiert Binärstrings zurück in lesbaren Text. Alles läuft in Ihrem Browser — es werden keine Daten extern übertragen, was es für die Umwandlung sensibler Texte sicher macht.",
+  "whatIs": "Der Binär-Übersetzer wandelt zwischen menschenlesbarem Text und Binärcode um – der fundamentalen Sprache von Computern, die nur zwei Symbole verwendet: 0 und 1. In digitalen Systemen werden alle Informationen letztendlich als Binärziffern (Bits) gespeichert und verarbeitet.\n\nSo funktioniert die Umwandlung von Text in Binär:\nJedem Zeichen wird ein numerischer Code in der ASCII- (American Standard Code for Information Interchange) oder Unicode/UTF-8-Kodierungstabelle zugewiesen. Zum Beispiel:\n- Der Buchstabe 'A' hat den ASCII-Code 65, was binär 01000001 ist\n- Der Buchstabe 'a' hat den ASCII-Code 97, was binär 01100001 ist\n- Die Ziffer '0' hat den ASCII-Code 48, was binär 00110000 ist\n- Ein Leerzeichen hat den ASCII-Code 32, was binär 00100000 ist\n\nDer Umwandlungsprozess:\n1. Nehmen Sie jedes Zeichen in Ihrem Eingabetext\n2. Schlagen Sie seinen numerischen Code in der Kodierungstabelle nach (ASCII für lateinische Grundzeichen, UTF-8 für internationale Zeichen)\n3. Wandeln Sie diese Zahl in einen 8-Bit-Binärstring um\n4. Optional können Sie alle Bits zu einem durchgehenden String kombinieren oder zur Lesbarkeit mit Leerzeichen trennen\n\nPraktische Anwendungen:\n- Erlernen von Informatikgrundlagen und Datendarstellung\n- Debugging von Datenübertragungsproblemen auf niedriger Ebene\n- Verständnis der Funktionsweise von Verschlüsselungs- und Komprimierungsalgorithmen\n- Erstellung von Binärkunst, Rätseln oder CTF-Herausforderungen (Capture The Flag)\n- Bildungsdemonstrationen in Programmierkursen\n- Arbeiten mit eingebetteten Systemen und Hardwareprogrammierung (Arduino, Raspberry Pi)\n\nUTF-8-Unterstützung bedeutet, dass das Werkzeug Folgendes verarbeiten kann:\n- Englische und westeuropäische Zeichen (1 Byte pro Zeichen)\n- Chinesische, japanische, koreanische Zeichen (3 Bytes pro Zeichen in UTF-8)\n- Emoji-Zeichen (4 Bytes pro Zeichen in UTF-8)\n- Mathematische Symbole und Sonderzeichen",
+  "howToUse": [
+    "Wählen Sie Ihre Übersetzungsrichtung: Wählen Sie „Text zu Binär“, um lesbaren Text in Binärcode (Folgen von 0en und 1en) umzuwandeln, oder „Binär zu Text“, um einen Binärstring zurück in lesbaren Text zu dekodieren.",
+    "Für Text-zu-Binär: Geben Sie Ihren Text in das Eingabefeld ein oder fügen Sie ihn ein. Sie können einzelne Wörter, Sätze, Absätze oder beliebige Textinhalte eingeben. Das Tool unterstützt alle Unicode-Zeichen, einschließlich Emojis, Akzentbuchstaben, chinesischer Zeichen und mathematischer Symbole.",
+    "Für Binär-zu-Text: Geben Sie einen Binärstring bestehend aus 0en und 1en ein. Sie können Bits als durchgehende Zeichenfolge (z. B. '0100100001101001') oder als durch Leerzeichen getrennte Bytes (z. B. '01001000 01101001') eingeben – das Tool erkennt das Format automatisch.",
+    "Konfigurieren Sie Ihre Ausgabeeinstellungen: Wählen Sie, ob die binäre Ausgabe zur besseren Lesbarkeit mit Leerzeichen zwischen jedem 8-Bit-Byte oder als durchgehender Bitstrom angezeigt werden soll. Sie können auch wählen, ob die führenden Nullen in jedem Byte angezeigt oder ausgeblendet werden sollen.",
+    "Klicken Sie auf die Schaltfläche „Übersetzen“ oder lassen Sie das Tool während der Eingabe automatisch übersetzen. Die Ausgabe erscheint sofort im Ergebnisbereich. Bei Text-zu-Binär wird jedes Zeichen in Echtzeit umgewandelt und angezeigt.",
+    "Kopieren Sie das übersetzte Ergebnis mit einem Klick in die Zwischenablage oder laden Sie es als Textdatei herunter. Verwenden Sie die Schaltfläche „Löschen“, um die Eingabe zurückzusetzen und eine neue Umwandlung zu starten."
+  ],
+  "faq": [
+    {
+      "q": "Welche Zeichenkodierung verwendet das Tool?",
+      "a": "Das Tool verwendet standardmäßig die UTF-8-Kodierung, die der Standard für die moderne Textdarstellung ist. UTF-8 ist abwärtskompatibel zu ASCII — alle standardmäßigen ASCII-Zeichen (Codes 0-127) erzeugen in beiden Kodierungen die gleiche binäre Ausgabe. Für Zeichen jenseits von ASCII (Chinesisch, Emojis, akzentuierte Zeichen) verwendet UTF-8 automatisch 2-4 Bytes pro Zeichen."
+    },
+    {
+      "q": "Kann ich ganze Absätze oder lange Dokumente konvertieren?",
+      "a": "Ja. Das Tool verarbeitet Texte jeder praktischen Länge. Sie können ganze Absätze, Codeausschnitte oder kurze Dokumente zur binären Konvertierung einfügen. Bei sehr langen Texten (über 10.000 Zeichen) ist die Konvertierung dennoch nahezu sofortig, aber die Ausgabe kann groß sein. Sie können das Ergebnis als Textdatei herunterladen, um es einfacher zu handhaben."
+    },
+    {
+      "q": "Wie behandelt das Tool Leerzeichen und Zeilenumbrüche?",
+      "a": "Leerzeichen werden wie jedes andere Zeichen konvertiert — ein normales Leerzeichen (ASCII 32) wird zu 00100000. Zeilenumbrüche (Newline-Zeichen) werden ebenfalls konvertiert: \\n (Zeilenvorschub, ASCII 10) wird zu 00001010 und \\r (Wagenrücklauf, ASCII 13) wird zu 00001101. Bei der Rückkonvertierung aus Binär werden diese Steuerzeichen im Ausgabetext originalgetreu wiedergegeben."
+    },
+    {
+      "q": "Kann ich dies zum Dekodieren von binären Nachrichten oder Rätseln verwenden?",
+      "a": "Absolut! Das Tool ist perfekt zum Dekodieren von binären Rätseln, Escape-Room-Herausforderungen, CTF-Wettbewerbsaufgaben (Capture The Flag) oder in Binär kodierten Nachrichten. Fügen Sie einfach die Binärzeichenfolge ein, und sie wird zurück in Text konvertiert. Wenn der kodierte Text einen nicht standardmäßigen Zeichensatz oder ein benutzerdefiniertes Kodierungsschema verwendet, sind möglicherweise zusätzliche Dekodierungsschritte erforderlich, aber standardmäßige UTF-8-Binär wird vollständig unterstützt."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen ASCII und UTF-8 in diesem Tool?",
+      "a": "ASCII umfasst 128 Zeichen (Codes 0-127) und verwendet genau 1 Byte pro Zeichen. UTF-8 ist eine Obermenge von ASCII, die über 1 Million Unicode-Zeichen unterstützt. Für ASCII-Zeichen erzeugen beide Kodierungen identische binäre Ausgaben. Der Unterschied zeigt sich nur bei Zeichen über Code 127 (akzentuierte Buchstaben, chinesische Zeichen, Emojis usw.), bei denen UTF-8 Multibyte-Sequenzen verwendet. Das Tool verwendet immer UTF-8, da es alle Zeichen universell verarbeitet."
+    }
+  ],
+  "keywords": [
+    "Binär-Übersetzer",
+    "Text zu Binär",
+    "Binär zu Text",
+    "Binär-Konverter"
+  ],
+  "seoTitle": "Binär-Übersetzer",
+  "seoDescription": "Konvertieren Sie Text in Binär und Binär in Text sofort. Kostenloser Online-Binärübersetzer, der UTF-8, Emojis und alle Unicode-Zeichen unterstützt.",
+  "seoKeywords": "Binärübersetzer, Text zu Binär, Binär zu Text, Binär-Konverter, Binär-Kodierer, ASCII zu Binär, Binär-Dekodierer",
+  "examples": [
+    {
+      "input": "Text: ABC",
+      "calculation": "A=65=01000001, B=66=01000010, C=67=01000011",
+      "result": "01000001 01000010 01000011"
+    },
+    {
+      "input": "Binär: 01001000 01001001",
+      "calculation": "01001000=72=H, 01001001=73=I",
+      "result": "HALLO"
+    },
+    {
+      "input": "Text: 42",
+      "calculation": "4=52=00110100, 2=50=00110010",
+      "result": "00110100 00110010"
+    }
+  ]
+}

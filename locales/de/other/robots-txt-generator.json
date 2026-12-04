@@ -1,0 +1,67 @@
+{
+  "title": "Roboter.Textgeneratoren",
+  "seoTitle": "Roboter.Textgeneratoren",
+  "seoDescription": "Generieren Sie SEO-freundliche robots.txt-Dateien für jede Website. Erstellen Sie geeignete robots.txt-Direktiven, um das Crawling-Verhalten von Suchmaschinen",
+  "seoKeywords": "Roboter.Textgeneratoren",
+  "intro": "Die robots.txt-Datei ist eines der ersten Dinge, die Suchmaschinen-Crawler überprüfen, wenn sie Ihre Website besuchen. Wenn Sie sie falsch erstellen, können Sie versehentlich Ihre besten Seiten blockieren, sodass sie nicht in den Suchergebnissen erscheinen. Unser robots.txt-Generator hilft Ihnen, eine korrekt formatierte Datei zu erstellen, ohne dass Sie die Syntax auswendig lernen oder sich Sorgen machen müssen, dass Tippfehler alles zerstören. Wählen Sie einfach aus, welche Suchmaschinen Sie zulassen oder blockieren möchten, geben Sie an, welche Ordner ausgeschlossen werden sollen, verweisen Sie auf Ihre Sitemap und erhalten Sie in Sekundenschnelle eine fertige robots.txt-Datei zum Hochladen. Keine Programmierkenntnisse erforderlich, kein Rätselraten über das Format.",
+  "whatIs": "Ein Robots.txt-Generator ist ein Tool, das die robots.txt-Datei erstellt — eine einfache Textdatei, die im Stammverzeichnis Ihrer Website platziert wird und Suchmaschinen-Crawlern mitteilt, auf welche Seiten sie zugreifen dürfen und welche nicht. Die Datei folgt dem Robots Exclusion Protocol, einem weit verbreiteten Standard, der von Google, Bing, Yahoo und praktisch jeder anderen Suchmaschine verwendet wird. Die robots.txt-Datei funktioniert wie eine Reihe von Anweisungen: Sie können allen Bots den Zugriff auf bestimmte Verzeichnisse verbieten, bestimmte Bots von Ihrer gesamten Website ausschließen oder alles erlauben, außer einigen privaten Ordnern. Die Datei verwendet eine unkomplizierte Syntax mit Direktiven wie User-agent (mit welchem Bot Sie sprechen), Disallow (zu blockierende Pfade), Allow (zuzulassende Pfade) und Sitemap (wo sich Ihre Sitemap befindet). Die korrekte Erstellung dieser Datei ist wichtig, da ein Fehler schwerwiegende Folgen haben kann. Ein Tippfehler in einer Disallow-Zeile könnte versehentlich Ihre gesamte Website von Google ausschließen. Auf der anderen Seite kann eine gut konfigurierte robots.txt verhindern, dass dünne oder doppelte Inhalte indexiert werden, die Serverlast durch übermäßiges Crawling reduzieren und private Bereiche wie Admin-Panels aus den Suchergebnissen heraushalten.",
+  "howToUse": [
+    "Wählen Sie Ihre Standard-Zugriffsrichtlinie — ob Sie allen Bots erlauben möchten, Ihre Website zu crawlen, oder mit einem restriktiveren Ansatz beginnen.",
+    "Fügen Sie spezifische Regeln für einzelne Suchmaschinen-Bots hinzu, wenn Sie unterschiedliche Zugriffsberechtigungen für Google, Bing oder andere Crawler wünschen.",
+    "Geben Sie an, welche Verzeichnisse oder Dateitypen Sie vom Crawling ausschließen möchten, wie z.B. Admin-Ordner, private Bereiche oder Abschnitte mit doppeltem Inhalt.",
+    "Fügen Sie Ihre Sitemap-URL hinzu, um Suchmaschinen dabei zu helfen, Ihre wichtigen Seiten effizienter zu entdecken und zu indizieren.",
+    "Kopieren Sie den generierten robots.txt-Inhalt und laden Sie ihn in das Stammverzeichnis Ihrer Website hoch. Testen Sie ihn dann mit dem robots.txt-Tester-Tool der Google Search Console."
+  ],
+  "faq": [
+    {
+      "q": "Was passiert, wenn ich keine Roboter habe.txt-Datei haben?",
+      "a": "Ohne eine robots.txt-Datei gehen alle Suchmaschinen-Crawler davon aus, dass sie alles auf Ihrer Website crawlen dürfen. Für die meisten kleinen Websites ist das in Ordnung – es bedeutet lediglich, dass Google und Bing versuchen, alles zu indexieren, was sie finden können. Wenn Sie jedoch private Bereiche, doppelte Seiten oder dynamisch generierte URLs haben, die dünnen Inhalt erzeugen, werden auch diese indexiert. Es gilt als bewährte Praxis, mindestens eine grundlegende robots.txt zu haben, die auf Ihre Sitemap verweist."
+    },
+    {
+      "q": "Kann Roboter.txt verhindern, dass Leute meine Seiten sehen?",
+      "a": "Nein – robots.txt weist nur Suchmaschinen-Crawler an. Es blockiert keine menschlichen Besucher und verhindert nicht, dass jemand eine URL direkt aufruft. Wenn Sie Seiten wirklich privat halten möchten, verwenden Sie einen Passwortschutz oder eine Authentifizierung. Jeder kann Ihre robots.txt-Datei einsehen, indem er yourdomain.com/robots.txt aufruft. Verlassen Sie sich daher nicht darauf, vertrauliche Informationen oder geheime Seiten-URLs zu verbergen."
+    },
+    {
+      "q": "Wird eine Seite aus Google entfernt, wenn ich sie in der Roboter.txt blockieren?",
+      "a": "Das Blockieren einer Seite in der robots.txt verhindert, dass Google sie crawlt, garantiert aber keine Entfernung. Wenn Google die Seite bereits indexiert hat, kann die URL weiterhin in den Suchergebnissen erscheinen, jedoch ohne Beschreibung. Um eine Seite schnell aus den Suchergebnissen zu entfernen, verwenden Sie das Entfernungstool der Google Search Console oder fügen Sie ein noindex-Meta-Tag auf der Seite hinzu. Für das sauberste Ergebnis kombinieren Sie noindex mit einer Entfernungsanfrage."
+    },
+    {
+      "q": "Wie erkenne ich, ob meine Roboter.txt funktioniert?",
+      "a": "Nutzen Sie das robots.txt-Tester-Tool der Google Search Console – es zeigt Ihnen genau, wie Googlebot Ihre Datei interpretiert, und meldet Syntaxfehler oder Probleme. Sie können auch bestimmte URLs testen, um zu sehen, ob sie blockiert oder erlaubt sind. Die Bing Webmaster Tools bieten einen ähnlichen Tester. Regelmäßige Überprüfungen stellen sicher, dass Ihre Regeln wie gewünscht funktionieren und nicht durch Bearbeitungen beschädigt wurden."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Robotern.txt und einem noindex-Tag?",
+      "a": "Robots.txt weist Crawler an, eine Seite überhaupt nicht zu besuchen, während ein Noindex-Meta-Tag das Crawlen erlaubt, aber Suchmaschinen mitteilt, die Seite nicht in die Suchergebnisse aufzunehmen. Der Hauptunterschied besteht darin, dass robots.txt den Zugriff auf den Seiteninhalt selbst während des Crawlings blockiert, was bedeutet, dass Google ein Noindex-Tag möglicherweise nicht sieht, wenn robots.txt die Seite zuerst blockiert. Für eine garantierte Ausschließung aus den Suchergebnissen verwenden Sie ein Noindex-Tag auf der Seite selbst."
+    }
+  ],
+  "keywords": [
+    "robots.txt-Generator",
+    "robots-Datei-Ersteller",
+    "robots.txt-Datei",
+    "Suchmaschinen-Crawling-Regeln",
+    "Crawler-Disallow-Regeln",
+    "sitemap robots.txt",
+    "Crawl-Budget-Tool",
+    "User-Agent-Regeln",
+    "robots-Ausschluss",
+    "Crawler blockieren",
+    "SEO-Robots-Datei",
+    "Crawler-Direktiven",
+    "XML-Sitemap-Robots",
+    "Website-Crawling-Regeln",
+    "Suchindexierung verhindern"
+  ],
+  "disclaimer": "Robots.txt ist eine Anforderung an Crawler, kein Sicherheitsmechanismus. Bösartige Bots können robots.txt-Direktiven vollständig ignorieren. Sensible Inhalte sollten durch Authentifizierung geschützt werden, nicht durch robots.txt. Überprüfen Sie nach der Bereitstellung stets mit Suchmaschinen-Testtools, ob Ihre robots.txt korrekt funktioniert.",
+  "examples": [
+    {
+      "input": "Allow: alle, Sitemap: ja",
+      "calculation": "Generieren Sie User-agent: *, dann kein Disallow, dann Sitemap-Direktive.",
+      "result": "User-agent: *  Disallow:  Sitemap: https://example.com/sitemap.xml"
+    },
+    {
+      "input": "Disallow: /admin und /private",
+      "calculation": "Admin- und private Pfade blockieren, dann den Rest erlauben",
+      "result": "User-agent: star  Disallow: /admin  Disallow: /private  Allow: /"
+    }
+  ]
+}

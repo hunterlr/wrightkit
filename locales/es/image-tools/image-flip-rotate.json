@@ -1,0 +1,87 @@
+{
+  "title": "Voltear y Rotar Imágenes - Corrige fotos de lado",
+  "seoTitle": "Voltear y Rotar Imágenes",
+  "seoDescription": "Gira o refleja cualquier imagen en tu navegador. Corrige fotos de lado, voltea un selfie y descarga el resultado. Gratis y sin subir archivos.",
+  "seoKeywords": "voltear y rotar imagen,girar imagen online,voltear imagen gratis,reflejar imagen horizontalmente,foto de lado corregir,rotar jpeg sin perder calidad,herramienta voltear foto,girar imagen 90 grados,rotar foto en el navegador,selfie invertido corregir,escaneo orientación corregir,voltear imagen verticalmente,invertir imagen izquierda derecha,girar imagen y descargar,rotar imagen sin subir archivo,corregir orientación de fotos,editor de imágenes online gratis",
+  "intro": "Las fotos de un móvil, de un escáner plano o de una cámara de documentos nacen a menudo torcidas, y la dificultad para arreglarlo depende por completo del programa que tengas instalado. Una foto vertical hecha con el teléfono en horizontal se guarda tumbada. Una hoja introducida al revés en el escáner sale con el texto corriendo por el lado largo. Un selfie guardado por una aplicación que muestra la imagen espejada queda invertido y sigue invertido en cualquier otro sitio. Corregir cada caso a mano significa abrir un editor completo, buscar el comando de rotación, guardar una exportación y elegir un formato, una y otra vez por archivo, y por eso nadie se molesta cuando hay cuarenta. Esta herramienta de voltear y rotar imágenes resuelve la corrección en un par de clics: carga la imagen y pulsa Rotar 90, Rotar 180, Rotar 270, Voltear horizontal o Voltear vertical tantas veces como haga falta. Las operaciones se aplican en el orden en el que las pulsas en lugar de fundirse en un único ángulo, y eso importa porque Rotar 90 seguido de Voltear horizontal no produce la misma imagen que Voltear horizontal seguido de Rotar 90. La vista previa sobre el lienzo se redibuja después de cada pulsación, y la línea de lectura que hay debajo muestra el ancho por alto actual en píxeles junto con la cadena de operaciones. Deshacer el último paso quita un único eslabón de esa cadena cada vez, así que un doble clic accidental cuesta un clic y no todo el trabajo. Decodificar, redibujar y volver a codificar ocurre dentro de la pestaña del navegador: el archivo se lee de tu disco, se transforma en memoria y vuelve a ti como descarga sin pasar por ningún servidor.",
+  "whatIs": "Una imagen de mapa de bits no tiene sentido del arriba. Lo que un archivo JPEG, PNG o WebP contiene realmente es una rejilla rectangular de valores de color con un ancho y un alto, más lo que el codificador haya decidido registrar aparte. Nada en esa rejilla indica qué lado es el norte, y dos archivos con píxeles idénticos se ven idénticos sin importar cómo sujetes la pantalla. Por eso la orientación tiene que expresarse como una instrucción aparte, y existen dos lugares fundamentalmente distintos donde colocar esa instrucción. El primero es en el momento de dibujar: se indica al visor que aplique una matriz de transformación mientras pinta la imagen, los píxeles almacenados se quedan tal como los escribió la cámara y la rotación se recalcula cada vez que se abre el archivo. El segundo es dentro de los propios píxeles: la rejilla se trasponga, filas y columnas se intercambian y el resultado es un conjunto de números distinto que no necesita ninguna instrucción para mostrarse correctamente. Esa versión incrustada es la que produce cualquier editor de imágenes cuando confirmas una rotación, y es la razón por la que una aplicación que no sabe nada de metadatos puede mostrar la imagen bien. Eso mismo explica por qué girar una imagen un múltiplo impar de noventa grados intercambia ancho y alto. Un cuarto de vuelta lleva el eje horizontal al vertical y el vertical al horizontal negativo, de modo que las cuatro esquinas acaban en posiciones que ya no caben en el rectángulo original: una fotografía de 4000 por 3000 se convierte en 3000 por 4000 tras un solo giro recto, mientras que 180 grados deja la forma intacta porque esa rotación es simétrica respecto al centro. Dos cuartos de vuelta intercambian los ejes dos veces y vuelven al ancho y alto originales. Las cámaras digitales añaden otra complicación porque el sensor está casi siempre montado en orientación horizontal, se admire el cuerpo en la dirección que se admire. Al disparar en vertical, el sensor lee la escena tumbada respecto a lo que ves, y en lugar de pagar un búfer y una rotación en cada fotograma, la cámara guarda la rejilla girada y escribe una única etiqueta en el bloque de metadatos EXIF indicando hacia qué lado hay que girarla. La etiqueta de orientación EXIF tiene ocho valores legales: el uno y el ocho conservan el orden almacenado, el tres y el seis son medias vueltas y los valores impares significan un cuarto de vuelta más un espejo. Los móviles actuales y la mayoría del software respetan esa etiqueta, y por eso la misma foto se ve derecha en tu teléfono y tumbada en un formulario de subida o en el controlador de una impresora que la ignora. Editar los píxeles destruye el sentido de la etiqueta: en cuanto rotas la rejilla por tu cuenta, la instrucción antigua sigue ahí diciendo a cualquier lector correcto que gire otra vez tu resultado, y un visor que se comporta bien deshará tu trabajo sin pestañear. Los navegadores y esta herramienta evitan el problema no incrustando EXIF en el resultado, que es justo lo que se quiere en una imagen corregida, aunque conviene saberlo si dependes de que sobrevivan las coordenadas de la cámara, las etiquetas GPS o la hora de captura. Recodificar es la otra mitad de la operación. PNG guarda exactamente cada valor de píxel que recibe, así que un giro o volteo ahí es sin pérdidas: el archivo pesa más, tarda más en cargar y es visualmente idéntico a una vista girada del original. WebP puede configurarse de las dos maneras, con un modo sin pérdidas que se comporta como PNG y uno con pérdidas que intercambia fidelidad por tamaño. JPEG no tiene modo sin pérdidas en absoluto: su cadena de transformación y cuantización descarta información que el ojo apenas nota, y por eso un JPEG que se gira y se guarda otra vez queda muy ligeramente más blando y muy ligeramente distinto en color que en su primera guardado. Cada ciclo de decodificación y codificación cuesta un poco, así que conservar el formato original suele ser mejor que convertir a otro. La gestión de color hace visible ese coste. Las cámaras registran el color en un espacio, normalmente sRGB, y los JPEG pueden además llevar un perfil ICC que describe otro espacio como Adobe RGB o Display P3. Cuando un archivo así se decodifica y se dibuja en un lienzo sin que su perfil sea tenido en cuenta, el navegador asume sRGB y al recodificar escribe lo que cree que significan esos valores. Si los valores originales no eran sRGB, la conversión se aplica una vez y los colores se desplazan: los tonos de piel se calientan un poco y los azules y verdes saturados se mueven. Girar un PNG es totalmente seguro porque los números se copian tal cual; girar un JPEG puede deslocar ligeramente el color en el viaje de ida y vuelta, y girar un JPEG de gamut amplio sin tratar su perfil puede desplazarlo más de lo que esperarías.",
+  "howToUse": [
+    "Abre la herramienta de voltear y rotar imágenes en tu navegador. La decodificación y el redibujado ocurren en local, así que no se sube nada y el archivo no sale del dispositivo.",
+    "Haz clic en el selector «Elegir una imagen» y elige la foto que quieres corregir. Se acepta cualquier formato que el navegador pueda decodificar: PNG, JPEG, WebP y GIF entre otros.",
+    "Si la decodificación falla verás un aviso bajo el selector en lugar de una vista previa, lo que significa que el archivo no es una imagen que el navegador sepa leer.",
+    "Pulsa Rotar 90, Rotar 180 o Rotar 270 para girar la imagen, o Voltear horizontal y Voltear vertical para reflejarla. Cada pulsación añade una operación al final de la cadena en lugar de sustituir lo anterior.",
+    "Observa la vista previa del lienzo: se redibuja tras cada pulsación, y la línea inferior se actualiza con el ancho por alto actual en píxeles seguido de las operaciones en el orden aplicado.",
+    "Fíjate en cuándo se intercambian los números: un único giro de 90 o 270 grados convierte una imagen horizontal de 4000 por 3000 en una vertical de 3000 por 4000, y eso es correcto, no un fallo.",
+    "Si te has equivocado, pulsa Deshacer el último paso para quitar solo la última operación, o Restablecer para borrar toda la cadena y volver a la imagen original intacta.",
+    "Pulsa Descargar para guardar el resultado. El nombre del archivo registra las operaciones aplicadas y se conserva el formato original, así que un JPEG corregido se vuelve a guardar como JPEG.",
+    "Abre el archivo guardado una vez en un visor o en la vista previa de impresión para confirmar que la orientación se quedo fija, sobre todo si va a un sistema que ignora EXIF."
+  ],
+  "faq": [
+    {
+      "q": "¿Girar o voltear una imagen reduce su calidad?",
+      "a": "Depende enteramente del formato, porque una rotación solo reubica píxeles y nunca vuelve a muestrear, de modo que la vuelta no crea ni descarta detalle por sí sola. Guardar como PNG es sin pérdidas: la rejilla se copia valor a valor y el resultado es idéntico a una vista girada del original. WebP puede ir en ambos sentidos, porque ofrece un modo sin pérdidas y otro con pérdidas, y los navegadores suelen elegir el con pérdidas al codificar la salida de un lienzo. JPEG siempre es con pérdidas, ya que su cadena cuantiza y descarta información que el ojo apenas nota, así que un JPEG decodificado y vuelto a escribir queda muy ligeramente más blando que el original. La solución es sencilla: conserva el formato que ya tenías y prefiere PNG si el archivo va a pasar por muchas más ediciones."
+    },
+    {
+      "q": "¿Por qué girar 90 grados intercambia el ancho y el alto?",
+      "a": "Porque un cuarto de vuelta no conserva la forma como sí lo hace una rotación de 180 grados. Al girar 90 grados, el eje horizontal se lleva al vertical y el vertical al horizontal negativo, de modo que la esquina superior izquierda acaba en el extremo opuesto de un lado. La imagen ya no cabe en el rectángulo original, su proporción respecto a la pantalla cambia de orientación y las dimensiones se intercambian: 4000 por 3000 pasa a ser 3000 por 4000. En cambio, 180 grados es simétrico respecto al centro y devuelve cada esquina a la esquina opuesta del mismo rectángulo, por eso los números no se mueven. Dos cuartos de vuelta intercambian los ejes dos veces y restauran el ancho y el alto originales."
+    },
+    {
+      "q": "¿Qué ocurre con mis datos EXIF, la geolocalización y la fecha de captura?",
+      "a": "No sobreviven como metadatos en el archivo que genera esta herramienta. Las cámaras registran la escena en la orientación en la que está montado el sensor y guardan por separado el ángulo de visualización en una etiqueta EXIF, y por eso una foto puede verse recta en un programa y tumbada en otro. Cuando los píxeles se editan directamente, esa instrucción guardada pasa a ser incorrecta en lugar de desaparecer, así que un visor que la sirva le dará la vuelta a tu imagen corregida y devolverá exactamente la versión tumbada que pretendías quitar. Incrustar la nueva orientación en la rejilla y descartar el bloque EXIF evita la contradicción entera y es la opción más segura para cualquier imagen que vaya a enviarse. El precio es que las coordenadas de cámara, las etiquetas GPS, la hora de captura, el modelo de cámara y cualquier campo de derechos de autor se van con ellas, así que conserva el original si necesitas esa información."
+    },
+    {
+      "q": "¿El orden en el que pulso los botones cambia el resultado?",
+      "a": "Sí, y es deliberado, no una limitación. Los botones añaden operaciones a una cadena en lugar de combinarlas en un único ángulo, porque la rotación y la simetría no conmutan. Pulsar Rotar 90 y después Voltear horizontal da una imagen distinta que pulsar Voltear horizontal y después Rotar 90, y una herramienta que combinara ambas en silencio te entregaría de vez en cuando la incorrecta. Mantener el orden visible en la línea de operaciones bajo la vista previa te permite ver exactamente qué produjo lo que tienes en pantalla. Deshacer el último paso retira un eslabón del final de la cadena, así que puedes salir de una pulsación equivocada sin perder las anteriores, y Restablecer borra la cadena entera y vuelve al original decodificado."
+    },
+    {
+      "q": "¿Sirve para PNG con transparencia, capturas de pantalla y documentos escaneados?",
+      "a": "Sí a los tres. La transparencia se conserva porque la herramienta vuelve a dibujar sobre un lienzo que conserva el canal alfa, así que un logotipo sobre fondo transparente sigue siendo transparente en lugar de acquire una caja blanca alrededor, y una captura de pantalla mantiene sus bordes nítidos porque en ningún momento hay escalado. Los documentos escaneados y los recibos son el caso para el que más se usa esta herramienta, y poner el texto en su orientación correcta es precisamente para lo que están estos botones. Para un escaneo conviene preferir PNG si tienes la opción, porque los bordes del texto en un formato con pérdidas pueden adquirir artefactos de resonancia que sobreviven a cada guardado posterior. Un escaneo realmente torcido unos pocos grados sigue necesitando otra corrección, ya que estos botones solo permiten giros de noventa grados."
+    },
+    {
+      "q": "¿Se sube mi imagen a algún servidor al girarla?",
+      "a": "No. El archivo se lee con la API de archivos del propio navegador, se decodifica en un lienzo en memoria, se transforma y se vuelve a codificar antes de llegar a la descarga, y esos bytes nunca viajan a una máquina remota. Eso importa más de lo que parece para las imágenes que la gente trae a esta herramienta: escaneos de pasaportes y carnés, imágenes médicas, fotos de menores, capturas de paneles internos, fotografías de producto sin publicar y todo lo que esté bajo un acuerdo de confidencialidad. Un servicio basado en subida expondría todo eso a quien lo opere, diga lo que diga su página de privacidad sobre el borrado posterior. Como la herramienta además descarta el EXIF, una rotación sirve de paso como pequeña limpieza de privacidad: el GPS y los identificadores de cámara no viajan con la copia corregida."
+    }
+  ],
+  "keywords": [
+    "voltear imagen",
+    "rotar imagen",
+    "girar imagen online",
+    "imagen espejo",
+    "reflejar imagen",
+    "rotar jpeg",
+    "foto de lado",
+    "invertir imagen",
+    "foto selfie invertida",
+    "girar foto 90 grados",
+    "corregir orientación foto",
+    "orientación escaneo",
+    "rotar imagen sin subir",
+    "rotar y descargar imagen",
+    "rotar sin pérdida calidad",
+    "editor de imágenes gratis",
+    "voltear imagen png",
+    "corregir foto tumbada"
+  ],
+  "examples": [
+    {
+      "input": "Foto vertical de móvil almacenada en 4032 × 3024 y tumbada",
+      "calculation": "Pulsa Rotar 90: un cuarto de vuelta intercambia los ejes",
+      "result": "Vertical de 3024 × 4032 px, recta en cualquier visor y sin EXIF"
+    },
+    {
+      "input": "Selfie guardado por una aplicación con vista previa espejada, 1080 × 1920",
+      "calculation": "Pulsa Voltear horizontal: la reflexión no cambia ancho ni alto",
+      "result": "1080 × 1920 px con textos y logotipos en la orientación correcta"
+    },
+    {
+      "input": "Escaneo de un recibo introducido al revés, 1654 × 2339",
+      "calculation": "Pulsa Rotar 180: media vuelta simétrica respecto al centro",
+      "result": "1654 × 2339 px con el texto recto y exactamente las mismas dimensiones"
+    },
+    {
+      "input": "Recorte de periódico con el pie de foto en espejo, 3000 × 2000",
+      "calculation": "Rotar 270 y después Voltear horizontal: dos operaciones en una cadena",
+      "result": "2000 × 3000 px, orientación y espejo corregidos, deshacer paso a paso"
+    }
+  ]
+}

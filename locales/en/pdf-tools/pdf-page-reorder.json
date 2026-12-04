@@ -1,0 +1,88 @@
+{
+  "title": "PDF Page Reorder - Move, Resequence & Delete Pages",
+  "seoTitle": "PDF Page Reorder",
+  "seoDescription": "Reorder or delete pages in a PDF without installing anything. Move pages up and down, save a new document and keep the original untouched.",
+  "seoKeywords": "reorder pdf pages,pdf page reorder online,move pages in pdf,delete pages from pdf,rearrange pdf pages free,pdf page order change,change pdf page sequence,fix scanned pdf page order,pdf page sorter,put pdf pages in order,remove blank pages from pdf,sort pdf pages online,reverse pdf pages,pdf page reorder tool,fix duplex scan pdf,pdf pages out of order,how to reorder pdf pages,move pdf page online free,pdf edit pages in browser,sort pages pdf free",
+  "intro": "The moment a PDF arrives in the wrong order, almost nothing you own can fix it. Most free readers offer a print dialog and a page-range box, which lets you produce a correct printout but leaves the file itself exactly as it was, and the full page-management tools in Acrobat, Preview or a paid desktop editor usually sit behind a subscription or an install you do not want for a single job. Worse, the documents that arrive broken are almost never small. A duplex scan of a forty-page report comes out with the odd pages in one block and the even pages behind them. Two chapters exported from a word processor end up in the wrong sequence. A bundle of signed forms arrives with a blank divider page wedged between every pair. Fixing these by hand means counting pages, dragging each one into position and saving an export, once per document, and the counting is the part people get wrong. This PDF Page Reorder turns that into a list you can read. Load the file and every page appears as a numbered row showing both its new position and the original page number it came from, so the arrangement you build is never guesswork. Use the up and down arrows on a row to walk it into position one step at a time, or press the cross on its right to drop a page you do not want, and a status line under the file name keeps count of how many of the original pages are still there. When the sequence looks right, Save new PDF writes a fresh document and downloads it with a reordered suffix on the name; the file you opened is never modified, so a misjudged sequence costs you nothing. The original bytes are read with the browser's own file API and the new document is assembled in the same tab, which means a contract, a medical record or a signed lease never leaves your machine.",
+  "whatIs": "A PDF does not store pages in a printed sequence. It stores a tree of page objects, rooted at a Pages node that the catalog points to, and each node in that tree carries a Kids array listing the children beneath it along with a Count. A large document splits this into balanced subtrees of two, four or more pages so that a reader can open a single page without parsing the entire file, which is why the object numbers inside the file are frequently nothing like the page numbers you see. The order a viewer shows is the depth-first walk of that tree, and nothing in the byte stream dictates it. Two documents with almost the same page objects can present their pages in completely different orders. On top of that sits the cross-reference table, an index mapping object numbers to the byte offsets where each object lives, plus a trailer recording where the catalog and the page tree root are found. A cross-reference table does not sequence anything; it is a lookup table that lets a reader jump to an object without scanning the whole file, which is exactly why reordering a document does not require rewriting or relocating a single content stream. Linearised files add a further wrinkle, because a linearised PDF is deliberately written in a rough reading order as an optimisation for web view, and that physical write order is completely independent of the logical page tree. Here the reordering works the other way around from editing in place: rather than rewriting the original object graph, the tool reads the source document, creates an empty destination document and copies the pages into it one at a time in the sequence you built. A copied page arrives with its content stream, which holds the drawing operators that paint text, vector outlines and embedded images, together with every resource that stream references, such as font programs, image XObjects and colour space definitions. That is precisely why the layout does not shift when pages move: nothing is rasterised, nothing is reflowed and nothing is re-encoded, the page dictionary and its resource dictionary travel with the content stream as a unit. What does not travel is anything attached to the document rather than to the page. The outline, meaning the bookmark tree with its titles and destinations, belongs to the catalog and is not carried across, so a bookmark pointing at page four may end up pointing at whatever now sits at position four. Form field values live in an AcroForm structure at document level and may not survive, which leaves a form looking blank even though its boxes are still clickable. Embedded JavaScript actions, document level scripts and interactive behaviour are likewise dropped, as are file attachments, the document information dictionary and XMP metadata describing the original title and author, page labels and incremental update history. Digital signatures are invalidated by any structural change, so a reordered copy of a signed document is no longer a signed document. None of this is damage to the pages themselves; it is the difference between per-page content, which moves reliably, and per-document scaffolding, which has to be rebuilt deliberately.",
+  "howToUse": [
+    "Open the PDF Page Reorder tool in your browser. Parsing and writing happen locally, so the document is never uploaded and no copy reaches a server.",
+    "Click the Choose a PDF file input and select the document. Encrypted or password-protected files cannot be read, and the tool reports that instead of a page list.",
+    "Check the status line under the picker, which confirms how many pages were loaded, and the summary line that names the file and shows how many of the original pages are still present.",
+    "Work through the numbered list. Every row shows the new position as #1, #2 and so on, followed by the original page number, and any row that is out of place is marked as moved.",
+    "Click the up arrow on a row to move that page one position higher, or the down arrow to move it lower. The first and last rows have their outward arrow greyed out because there is nowhere further to go.",
+    "Press the cross at the right of a row to remove that page from the output entirely. This is the fastest way to drop blank separators, cover sheets or duplicate scans.",
+    "If the arrangement goes wrong, click Reset order to return every page to its original position at once, then build the sequence again more slowly.",
+    "Click Save new PDF. The tool writes a new document with your sequence and downloads it under the original name with a reordered suffix.",
+    "Read the status line again. It reports how many pages the new document contains and, if you deleted any, how many were removed."
+  ],
+  "faq": [
+    {
+      "q": "Will reordering my pages damage the layout, fonts or images?",
+      "a": "No. Pages are copied rather than redrawn, which means each one arrives in the new document with its content stream intact along with every resource that stream points to: the embedded font programs, the image XObjects, the colour space definitions and the graphics state. Because nothing is rasterised, reflowed or re-encoded, glyph positions, kerning, vector curves, resolution and colour all stay exactly as they were, and a page that rendered correctly before renders identically afterwards. Mixed page sizes such as a portrait cover followed by landscape spreads also survive, since each page keeps its own MediaBox. What you should still check afterwards is anything outside the page itself, such as bookmarks that used to point at specific pages, because those are discussed below."
+    },
+    {
+      "q": "Why did my PDF show pages in an order that did not match the file?",
+      "a": "Because a PDF stores a page tree, not a printed sequence. The catalog points at a Pages root node, each node holds a Kids array of children and a Count, and the order a reader displays is the depth-first walk of that tree. Object numbers inside the file are allocated as objects are created, so a page edited last can be the first object in the byte stream, and large documents split the tree into balanced subtrees so a reader can jump to one page without parsing everything. A cross-reference table sits alongside this as a lookup from object number to byte offset; it locates objects but does not sequence them. Linearised PDFs go further and deliberately write objects in a rough reading order for web viewing, which is why the physical order in the file tells you almost nothing about the page order."
+    },
+    {
+      "q": "What does not survive when pages are copied into a new document?",
+      "a": "Anything that belongs to the document rather than to a page. The outline, meaning the bookmark tree with its authored titles and destinations, is attached to the catalog and is not carried over, so a bookmark that pointed at page four will point at whatever now sits in position four. Form field values live in an AcroForm structure at document level and may not survive, leaving a form whose boxes are still clickable but empty. Embedded JavaScript and interactive actions, file attachments, the document information dictionary with its author and title, XMP metadata, page labels and the incremental update history are dropped as well. Digital signatures are invalidated by any structural change, so a reordered copy is no longer a signed document. Page content, images, fonts and annotations referenced by the page itself are what travel reliably."
+    },
+    {
+      "q": "Can I use this to delete blank pages from a scan?",
+      "a": "Yes, and it is one of the most common reasons people arrive here. Load the document, then press the cross at the right of each row you want gone: cover sheets, blank backs, separator pages left behind by a duplex feeder, or a duplicated first page. The status line under the file name tracks how many of the original pages remain, and the summary line shows the running total, so you can confirm you removed three rather than four. After saving, the status line confirms the result in the form of a page count for the new document followed by the number removed. The pages you drop are only excluded from the new file; your original document on disk is never modified, so if you delete the wrong row you can simply load the original again."
+    },
+    {
+      "q": "Is there a limit on how many pages I can reorder?",
+      "a": "The practical limit is memory rather than a fixed page cap, because the whole document and the assembled output are held in browser memory at once. Documents of a few hundred pages, including typical scans and reports, work comfortably on a normal laptop, and the per-page work involved is a dictionary operation rather than a re-render, which keeps it fast even for large files. Very large scanned archives, particularly ones with hundreds of megabytes of imagery, are more likely to hit a memory limit or take a noticeable pause while the new file is written. If that happens, split the document into smaller parts, reorder each one, and combine them afterwards, or free memory by closing other tabs before starting."
+    },
+    {
+      "q": "Is my PDF uploaded anywhere when I reorder the pages?",
+      "a": "Not with this tool. The file is read with the browser's own file API, parsed into a document model in the tab, and written out again in the same tab as a download, so the bytes never travel to a remote machine and no third party ever holds the document. This is the distinction that matters for the files people reorder most often: signed leases and contracts, medical and legal records, bank statements, tax returns, evidence submitted to a public docket, internal reports and anything under a non-disclosure agreement. An upload-based service would expose every one of those to whoever operates it, whatever its privacy page claims about deleting files afterwards. Check that any tool you use processes client-side before you hand it a document you are not permitted to share."
+    }
+  ],
+  "keywords": [
+    "reorder pdf pages",
+    "move pages in pdf",
+    "delete pages from pdf",
+    "pdf page order change",
+    "pdf page reorder online",
+    "rearrange pdf pages",
+    "pdf page sorter",
+    "fix pdf page order",
+    "sort pdf pages",
+    "remove blank pages pdf",
+    "reverse pdf pages",
+    "change pdf page sequence",
+    "pdf pages out of order",
+    "fix duplex scan pdf",
+    "put pdf pages in order",
+    "pdf edit pages free",
+    "pdf page order online",
+    "reorder pdf without adobe",
+    "pdf page order fixer"
+  ],
+  "examples": [
+    {
+      "input": "Duplex scan of a 24-page report, odd and even pages in separate blocks",
+      "calculation": "Move each odd-numbered row up one slot until the two halves meet",
+      "result": "24 pages in reading order, saved as report-reordered.pdf, layout untouched"
+    },
+    {
+      "input": "Signed form pack with 3 blank separator pages and a duplicated cover",
+      "calculation": "Press the cross on rows 1, 5 and 12, then save",
+      "result": "Status reads Saved 9 pages in the new order, 4 removed — original file unchanged"
+    },
+    {
+      "input": "Three chapters exported separately and merged as chapter 3, chapter 1, chapter 2",
+      "calculation": "Move original page 13 above page 1, then move original page 25 to the end",
+      "result": "Chapters in numerical order, with each chapter still starting on its original page"
+    },
+    {
+      "input": "Password-protected tax return on the client portal",
+      "calculation": "Attempt to load the file, which fails at the parse step",
+      "result": "Error reports that encrypted files cannot be reordered — remove the password first, then reload"
+    }
+  ]
+}

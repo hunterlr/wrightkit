@@ -1,0 +1,77 @@
+{
+  "title": "Calculadora de Peso Ideal",
+  "seoTitle": "Calculadora de Peso Ideal",
+  "seoDescription": "Calcula tu peso corporal ideal basado en altura, edad y género usando múltiples fórmulas. Herramienta de salud gratuita.",
+  "seoKeywords": "Calcula tu peso corporal ideal basado en altura, edad y género usando múltiples fórmulas. Herramienta de salud gratuita.",
+  "intro": "¿Cuánto deberías pesar realmente? Es una de las preguntas de salud más comunes, y la respuesta es más matizada que cualquier número único en una tabla. Nuestra calculadora de peso ideal utiliza múltiples fórmulas validadas — Devine, Robinson, Miller y basada en IMC — para brindarte un rango de peso saludable adaptado a tu altura, género y complexión corporal. En lugar de un número mágico, obtienes un rango que tiene en cuenta el hecho de que los cuerpos sanos tienen diferentes formas y composiciones. Ya sea que estés estableciendo un objetivo de pérdida de peso, planificando ganancia muscular o simplemente sientas curiosidad por saber dónde se sitúa tu peso actual en relación con las normas poblacionales, esta herramienta te ofrece un punto de referencia respaldado por la ciencia para trabajar a partir de él.",
+  "whatIs": "El peso corporal ideal (PCI) es un rango de peso teórico asociado con el menor riesgo de enfermedades crónicas y la mayor esperanza de vida para una altura determinada. Originalmente fue desarrollado en las décadas de 1950 y 1960 por compañías de seguros que analizaban datos de mortalidad, y desde entonces se ha refinado a través de múltiples fórmulas. Ninguna fórmula es perfecta — cada una hace suposiciones diferentes sobre la composición corporal y el tamaño del marco.\n\nLa fórmula de Devine (1974) es la más utilizada en entornos clínicos: para hombres, PCI = 50 kg + 2.3 kg por pulgada por encima de 5 pies; para mujeres, PCI = 45.5 kg + 2.3 kg por pulgada por encima de 5 pies. La fórmula de Robinson (1983) utiliza constantes ligeramente diferentes: hombres 52 kg + 1.9 kg por pulgada por encima de 5 pies, mujeres 49 kg + 1.7 kg por pulgada. La fórmula de Miller (1983) es: hombres 56.2 kg + 1.41 kg por pulgada, mujeres 53.1 kg + 1.36 kg por pulgada. Cada fórmula produce un resultado ligeramente diferente, por lo que mostramos un rango.\n\nEstas fórmulas se desarrollaron principalmente a partir de poblaciones blancas europeas y estadounidenses y no tienen en cuenta las diferencias en densidad ósea, masa muscular o etnia. Tampoco consideran el tamaño del marco corporal — una persona de marco grande puede estar perfectamente sana con un peso que se clasifica como sobrepeso en estas escalas. Para una visión más completa, combine el peso ideal con el IMC, la circunferencia de la cintura y el porcentaje de grasa corporal. El objetivo no es alcanzar un número exacto, sino encontrar un rango de peso en el que se sienta con energía, sus análisis de sangre sean saludables y pueda mantener su estilo de vida a largo plazo.",
+  "howToUse": [
+    "Ingrese su altura en centímetros o pies y pulgadas. La altura es la variable principal en todas las fórmulas de peso ideal, por lo que la precisión aquí es lo más importante.",
+    "Selecciona tu género. Las fórmulas utilizan diferentes pesos base y multiplicadores para hombres y mujeres debido a las diferencias en la composición corporal promedio.",
+    "Opcionalmente seleccione su tamaño de estructura corporal (pequeño, mediano, grande). El tamaño de la estructura se puede estimar midiendo la circunferencia de su muñeca — para hombres, menos de 16.5 cm es pequeño, de 16.5 a 19 cm es mediano, más de 19 cm es grande. Para mujeres, menos de 15 cm es pequeño, de 15 a 16 cm es mediano, más de 16 cm es grande.",
+    "Haga clic en Calcular para ver su rango de peso ideal. Los resultados muestran la salida de las cuatro fórmulas (Devine, Robinson, Miller, basada en IMC) junto con el rango de peso saludable general.",
+    "Compare su peso actual con el rango calculado. Si se encuentra dentro del rango, su peso generalmente se considera saludable para su estatura. Si está por encima o por debajo, considere si su composición corporal y marcadores de salud respaldan su peso actual.",
+    "Use el rango como una herramienta para establecer metas, no como un objetivo rígido. Un peso saludable es aquel que puede mantener sin restricciones extremas, donde su energía es buena y sus marcadores de salud metabólica están dentro del rango.",
+    "Reevalúe periódicamente. Los rangos de peso ideal cambian ligeramente con la edad, y su ideal personal puede cambiar a medida que su composición corporal evoluciona con el entrenamiento o cambios en el estilo de vida."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué fórmula de peso ideal es más precisa?",
+      "a": "La fórmula de Devine sigue siendo la más utilizada en la práctica clínica y la investigación, pero ninguna fórmula es universalmente la mejor. La fórmula de Devine tiende a producir estimaciones ligeramente más altas que Robinson o Miller. Para fines clínicos (dosificación de medicamentos, configuración de ventiladores), Devine es el estándar. Para objetivos personales de acondicionamiento físico, recomendamos observar el rango de las cuatro fórmulas en lugar de fijarse en un solo número. La verdad es que el peso ideal es un rango, no un punto, y su ideal personal depende de su masa muscular, densidad ósea y cómo se siente con un peso determinado."
+    },
+    {
+      "q": "¿Cambia el peso ideal con la edad?",
+      "a": "Sí, ligeramente. La mayoría de las fórmulas de peso ideal no incluyen la edad como variable, pero las investigaciones sugieren que un IMC algo más alto (24 a 27) en adultos mayores de 65 años se asocia con una menor mortalidad que el rango normal estándar. Esto a veces se denomina la paradoja de la obesidad en adultos mayores. La pérdida de masa muscular (sarcopenia) con la edad significa que mantener el peso mediante la preservación muscular se vuelve más importante que perseguir un número más bajo. Para adultos mayores de 60 años, concéntrese en la fuerza funcional, la ingesta de proteínas y mantener la independencia en lugar de alcanzar un objetivo de peso específico."
+    },
+    {
+      "q": "¿Puedo estar saludable con un peso por encima del rango ideal?",
+      "a": "Absolutamente. Las fórmulas de peso ideal son herramientas estadísticas a nivel poblacional, no veredictos de salud individuales. Muchas personas por encima del rango ideal calculado son metabólicamente saludables: su presión arterial, azúcar en sangre, lípidos y marcadores de inflamación son normales. Si tiene una masa muscular significativa, una estructura ósea más grande o simplemente se siente muy bien con un peso más alto, eso es válido. Las fórmulas tampoco tienen en cuenta dónde lleva el peso: alguien con forma de manzana (grasa abdominal) enfrenta mayores riesgos para la salud que alguien con forma de pera (grasa en caderas y muslos) con el mismo peso."
+    },
+    {
+      "q": "¿Cómo determino el tamaño de mi estructura ósea?",
+      "a": "El método de la circunferencia de la muñeca es el más práctico: mida su muñeca en el punto más estrecho con una cinta métrica flexible. Para hombres menores de 5 pies 7 pulgadas, una muñeca de menos de 15.5 cm indica complexión pequeña, de 15.5 a 17.5 cm mediana, más de 17.5 cm grande. Para hombres mayores de 5 pies 7 pulgadas, menos de 16.5 cm es pequeña, de 16.5 a 19 cm mediana, más de 19 cm grande. Para mujeres, menos de 14 cm es complexión pequeña, de 14 a 15.5 cm mediana, más de 15.5 cm grande. El tamaño de la complexión ajusta el rango de peso ideal en aproximadamente un 10 por ciento en cualquier dirección."
+    },
+    {
+      "q": "¿Por qué diferentes fórmulas dan diferentes resultados?",
+      "a": "Cada fórmula fue desarrollada a partir de diferentes muestras de población utilizando distintos métodos estadísticos. La fórmula Devine se derivó de datos del Metropolitan Life Insurance, la Robinson de un estudio actuarial diferente y la Miller de otro conjunto de datos. Utilizan diferentes pesos base y diferentes multiplicadores para la altura. Esto es realmente útil: al mostrar resultados de múltiples fórmulas, se obtiene un rango realista en lugar de una falsa sensación de precisión. Un peso que es ideal según una fórmula pero alto según otra simplemente significa que estás al borde del rango saludable."
+    }
+  ],
+  "disclaimer": "Esta calculadora de peso ideal proporciona estimaciones basadas en fórmulas a nivel poblacional y está destinada únicamente para fines informativos generales. No constituye asesoramiento médico, consejo nutricional ni una evaluación de salud personalizada. Las fórmulas de peso corporal ideal tienen limitaciones conocidas y fueron desarrolladas principalmente a partir de datos de poblaciones blancas europeas y americanas. No tienen en cuenta las variaciones individuales en la masa muscular, densidad ósea, origen étnico o composición corporal. Siempre consulte a un profesional de la salud calificado antes de usar estos números para establecer objetivos de pérdida o aumento de peso, especialmente si tiene antecedentes de trastornos alimentarios, enfermedades metabólicas u otras condiciones de salud.",
+  "keywords": [
+    "calculadora de peso ideal en línea",
+    "calculadora de peso saludable",
+    "fórmula del peso corporal ideal",
+    "calculadora de peso para altura",
+    "peso según fórmula de Devine",
+    "peso objetivo del IMC",
+    "calculadora de peso objetivo",
+    "rango de peso saludable",
+    "peso corporal recomendado",
+    "peso según fórmula de Hamwi",
+    "peso según fórmula de Robinson",
+    "peso según fórmula de Miller",
+    "calculadora de objetivo de pérdida de peso",
+    "peso ideal por edad",
+    "objetivo de peso corporal",
+    "herramienta de control de peso",
+    "calculadora de masa saludable",
+    "tu peso ideal"
+  ],
+  "examples": [
+    {
+      "input": "Peso: 68 kg, Altura: 170 cm",
+      "calculation": "IMC=68/(1.7)²=23.5",
+      "result": "IMC=23.5 → Normal"
+    },
+    {
+      "input": "Hombre: 68kg, 170cm, 30 años",
+      "calculation": "TMB=1598 kcal/día",
+      "result": "TMB=1598 kcal/día (metabolismo en reposo)"
+    },
+    {
+      "input": "Peso: 55 kg, Altura: 160 cm",
+      "calculation": "IMC=55/(1.6)²=21.5",
+      "result": "IMC=21.5 → Normal"
+    }
+  ]
+}

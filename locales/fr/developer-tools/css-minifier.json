@@ -1,0 +1,72 @@
+{
+  "title": "Minificateur CSS",
+  "seoTitle": "Minificateur CSS",
+  "seoDescription": "Minificateur CSS en ligne gratuit pour compresser et optimiser les feuilles de style. Réduisez la taille des fichiers en supprimant les espaces",
+  "seoKeywords": "CSS minifier, compresseur CSS, réduire CSS, optimiser CSS, compression de feuille de style, réduction de fichier CSS",
+  "intro": "Optimisez les performances de votre site Web avec notre outil gratuit de minification CSS en ligne. Supprimez les espaces inutiles, les commentaires et le code redondant de vos feuilles de style pour réduire la taille du fichier et améliorer les temps de chargement des pages. Cet outil essentiel pour les développeurs Web compresse les fichiers CSS sans interrompre les fonctionnalités, ce qui rend votre site Web plus rapide et plus efficace. Que vous prépariez du code pour le déploiement en production, optimisiez les feuilles de style héritées ou réduisiez les coûts de bande passante, notre minificateur CSS fournit des résultats fiables à chaque fois. L'outil gère toute la syntaxe CSS, y compris les requêtes multimédias, les animations d'images clés, les propriétés personnalisées (variables CSS) et les règles imbriquées. Tout le traitement se fait localement dans votre navigateur.",
+  "whatIs": "Un minificateur CSS est un outil qui compresse le code des feuilles de style en cascade en supprimant tous les caractères inutiles, y compris les espaces, les sauts de ligne, les tabulations et les commentaires sans modifier la fonctionnalité. La sortie minifiée est nettement plus petite en taille de fichier, ce qui se traduit directement par des temps de chargement des pages plus rapides, une consommation de bande passante réduite et une amélioration des performances globales du site Web. Notre minificateur CSS va au-delà de la simple suppression des espaces blancs en appliquant des techniques d'optimisation avancées telles que la fusion des sélecteurs en double, le raccourcissement des codes de couleur hexadécimaux, la suppression des points-virgules et des unités inutiles à partir de valeurs nulles et la réduction des propriétés de marge et de remplissage abrégé. Il gère en toute sécurité les fonctionnalités CSS3 complexes, notamment les requêtes multimédias, les animations d'images clés, les propriétés personnalisées CSS, les expressions calc et les dispositions CSS Grid et Flexbox.",
+  "howToUse": [
+    "Ouvrez l'outil CSS Minifier dans votre navigateur - aucune installation ni inscription n'est nécessaire.",
+    "Collez votre code CSS dans la zone de l'éditeur d'entrée ou téléchargez un fichier CSS à l'aide du bouton de téléchargement de fichier.",
+    "Configurez les options de minification si elles sont disponibles, par exemple si vous souhaitez conserver les commentaires importants.",
+    "Cliquez sur le bouton Réduire pour traiter votre code CSS — l'outil compressera et optimisera instantanément votre feuille de style.",
+    "Examinez les statistiques de sortie indiquant la taille d'origine, la taille réduite et le pourcentage de compression.",
+    "Copiez le CSS minifié dans votre presse-papiers ou téléchargez-le sous forme de fichier CSS à utiliser dans votre projet."
+  ],
+  "faq": [
+    {
+      "q": "L'outil CSS Minifier est-il gratuit?",
+      "a": "Oui, notre CSS Minifier est entièrement gratuit, sans limite d'utilisation, sans compte requis et sans niveau premium. Vous pouvez réduire un nombre illimité de fichiers CSS de n'importe quelle taille sans aucune restriction ni coût caché."
+    },
+    {
+      "q": "La minification cassera-t-elle mon code CSS?",
+      "a": "Non, notre minificateur CSS effectue une compression sans perte qui préserve toutes les fonctionnalités de style. Le CSS minifié s'affichera de manière identique à l'original dans tous les navigateurs. Nous vous recommandons de conserver une version non réduite pour le développement et de ne déployer la version réduite qu'en production."
+    },
+    {
+      "q": "Quel est le taux de compression typique?",
+      "a": "La minification CSS typique permet une réduction de la taille du fichier de 20 à 40% en fonction de la structure du code d'origine. Les fichiers avec de nombreux commentaires et espaces blancs verront des taux de compression plus élevés. Des optimisations avancées telles que le raccourcissement des couleurs peuvent pousser les économies encore plus loin."
+    },
+    {
+      "q": "Puis-je réduire le CSS à partir de préprocesseurs comme Sass ou Less?",
+      "a": "Oui, vous pouvez réduire la sortie CSS compilée à partir de n'importe quel préprocesseur, y compris Sass, Less, Stylus et PostCSS. Le minificateur fonctionne sur la syntaxe CSS standard, donc tant que votre préprocesseur a compilé en CSS valide, notre outil le gérera correctement."
+    },
+    {
+      "q": "Mon code CSS est-il sécurisé et privé?",
+      "a": "Absolument. Tout le traitement de minification se fait localement dans votre navigateur à l'aide de JavaScript. Votre code CSS n'est jamais téléchargé sur un serveur, ce qui garantit une confidentialité et une sécurité totales. Ceci est particulièrement important pour les feuilles de style propriétaires ou le code contenant des informations sensibles."
+    },
+    {
+      "q": "Quelle est la différence entre la minification et la compression?",
+      "a": "La minification supprime les caractères inutiles du code sans modifier la façon dont il est codé. La compression comme Gzip applique des algorithmes pour réduire davantage la taille du fichier pendant le transfert. Pour de meilleurs résultats, utilisez les deux: réduisez d'abord votre CSS, puis activez la compression Gzip ou Brotli sur votre serveur Web."
+    }
+  ],
+  "keywords": [
+    "Minificateur CSS",
+    "Compresseur CSS",
+    "réduire le CSS",
+    "Optimisation CSS",
+    "compression des feuilles de style",
+    "Taille du fichier CSS",
+    "vitesse de page",
+    "Performances CSS",
+    "optimisation web",
+    "performances du frontend",
+    "outil de compression",
+    "réduction des effectifs",
+    "outil de construction",
+    "CSS de production",
+    "CSS réduire"
+  ],
+  "disclaimer": "Testez toujours le CSS minifié avant de le déployer en production pour vous assurer qu'aucun style n'est affecté.",
+  "examples": [
+    {
+      "input": "CSS : body { margin: 0; padding: 0; font-size: 16px; }",
+      "calculation": "Remove whitespace → Remove comments → Remove last semicolons → Shorten",
+      "result": "corps{marge: 0; remplissage: 0; taille de la police: 16px} (réduction de la taille d'environ 40%)"
+    },
+    {
+      "input": "CSS: .conteneur { affichage: flex; flex-direction: rangée; écart: 1rem;}",
+      "calculation": "Strip newlines → Collapse spaces → Optimize values",
+      "result": ".conteneur{affichage: flex; flex-direction: rangée; écart: 1rem}"
+    }
+  ]
+}

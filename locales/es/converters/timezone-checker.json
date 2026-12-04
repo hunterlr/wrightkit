@@ -1,0 +1,75 @@
+{
+  "title": "Comprobador de Zona Horaria",
+  "seoTitle": "Comprobador de Zona Horaria",
+  "seoDescription": "Escribe una hora y su zona para ver ese mismo instante en unas 70 zonas IANA a la vez, con marcas +1d o -1d cuando cambia la fecha.",
+  "seoKeywords": [
+    "verificador de zona horaria",
+    "verificador de zona horaria en línea",
+    "verificador de zona horaria gratuito",
+    "calculadora de verificador de zona horaria",
+    "herramienta de verificador de zona horaria",
+    "verificador de zona horaria gratuito",
+    "verificador de zona horaria en línea",
+    "calculadora de zonas horarias"
+  ],
+  "intro": "Estás programando una reunión con miembros del equipo en Nueva York, Londres y Tokio. ¿Qué horario funciona para todos sin que alguien se una a las 3 a. m.? O estás planeando una llamada con un cliente en Sídney y necesitas saber si las 2 p. m. de tu zona horaria es razonable para ellos. La matemática de las zonas horarias es sorprendentemente fácil de equivocarse, especialmente cuando entra en juego el horario de verano y las reglas cambian según el país y la época del año. El Comprobador de Zonas Horarias te muestra la hora actual en ciudades y zonas horarias de todo el mundo, compara múltiples zonas horarias lado a lado y te ayuda a encontrar horarios laborales superpuestos. Ya sea que estés gestionando un equipo remoto, planificando un viaje internacional, coordinando con clientes en el extranjero o simplemente tratando de averiguar si es demasiado tarde para llamar a tu amigo en otro país, esta herramienta elimina el dolor de cabeza de la confusión de zonas horarias.",
+  "whatIs": "Un verificador de zonas horarias es una herramienta que muestra la hora actual en múltiples zonas horarias y te ayuda a compararlas para encontrar horarios de reunión adecuados, comprender las diferencias horarias y planificar a través de fronteras geográficas. El mundo está dividido en 24 zonas horarias principales, cada una de aproximadamente 15 grados de longitud de ancho, con desfases que van desde UTC-12 hasta UTC+14. Sin embargo, la imagen real es más compleja: unos 40 países observan el horario de verano (DST), adelantando los relojes en primavera y atrasándolos en otoño. Algunas zonas horarias tienen desfases de media hora o cuarto de hora (India es UTC+5:30, Nepal es UTC+5:45). Algunas regiones usan el mismo desfase pero tienen reglas DST diferentes. El verificador de zonas horarias tiene en cuenta todas estas variaciones, incluido el estado actual del DST, para que siempre veas horas precisas. Es esencial para equipos remotos distribuidos en varios países, llamadas comerciales internacionales, programación de vuelos, planificación de eventos globales, juegos en línea con amigos en el extranjero y cualquier persona que se comunique regularmente a través de zonas horarias.",
+  "howToUse": [
+    "Agrega las ciudades o zonas horarias que deseas comparar. Puedes buscar por nombre de ciudad (como 'Tokio' o 'Nueva York') o por identificador de zona horaria (como 'Asia/Tokyo' o 'America/New_York').",
+    "Ver la hora actual en cada zona horaria seleccionada, mostrada una al lado de la otra. Cada columna muestra la hora local, la fecha, el desplazamiento UTC y si el horario de verano está actualmente activo.",
+    "Usa el control deslizante de tiempo para comprobar qué hora será en cada ubicación en un punto específico del futuro — útil para programar reuniones entre diferentes zonas horarias.",
+    "Busque el período de superposición resaltado que muestra cuando todas las ubicaciones están dentro del horario comercial típico (de 9 a.m. a 5 p.m.). Esto facilita encontrar horarios de reunión que funcionen para todos.",
+    "Copie la comparación de zonas horarias o guarde sus ciudades seleccionadas para consulta rápida. La herramienta se actualiza en tiempo real para que siempre vea información actual."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué algunas zonas horarias tienen desplazamientos de 30 minutos o 45 minutos en lugar de horas enteras?",
+      "a": "Mientras que la mayoría de las zonas horarias tienen un desfase de UTC de horas completas, varias regiones usan desfases de media hora o cuarto de hora por razones históricas, políticas o geográficas. India usa UTC+5:30 (elegido en 1947 para abarcar las dos zonas horarias geográficas del país). Nepal usa UTC+5:45 (establecido en 1986 para estar 15 minutos adelante de India, reflejando su posición geográfica). Irán usa UTC+3:30. Algunas regiones de Australia usan UTC+9:30 o UTC+10:30. Estos desfases inusuales pueden hacer que los cálculos de zonas horarias sean más complicados, razón por la cual un verificador de zonas horarias es útil — maneja estos desfases extraños automáticamente para que no tengas que memorizarlos."
+    },
+    {
+      "q": "¿Qué es el horario de verano y por qué algunos países no lo observan?",
+      "a": "El horario de verano (DST, por sus siglas en inglés) adelanta los relojes una hora durante los meses más cálidos para extender la luz del día por la tarde. Se observa en unos 40 países, principalmente en América del Norte y Europa. Los países cercanos al ecuador no observan el horario de verano porque las horas de luz varían poco durante el año. La mayor parte de Asia y África no usan el horario de verano. Algunos países lo han abandonado recientemente: Turquía (2016), Rusia (2014) y la mayor parte de Oriente Medio. La UE ha debatido poner fin al horario de verano pero aún no ha implementado el cambio. Estados Unidos observa el horario de verano excepto en Arizona (principalmente) y Hawái. Las transiciones del horario de verano crean una ventana de una hora en la que cambian las diferencias horarias, lo que es una fuente común de errores de programación."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre GMT y UTC?",
+      "a": "GMT (hora media de Greenwich) es una zona horaria basada en el Observatorio Real de Greenwich, Londres. UTC (Tiempo Universal Coordinado) es un estándar de tiempo basado en relojes atómicos y es la base del cronometraje civil en todo el mundo. Para la mayoría de los fines prácticos, GMT y UTC son lo mismo: ambos muestran la misma hora en el meridiano principal. Sin embargo, UTC es más preciso porque se basa en el tiempo atómico con segundos intercalares añadidos para compensar la desaceleración de la rotación terrestre. GMT es técnicamente una zona horaria, mientras que UTC es un estándar de tiempo. En el uso cotidiano, 'GMT' y 'UTC' se usan indistintamente, y el verificador de zonas horarias los trata como equivalentes."
+    },
+    {
+      "q": "¿Cómo encuentro un buen horario de reunión para personas en múltiples zonas horarias?",
+      "a": "El verificador de zonas horarias resalta las horas laborales superpuestas (generalmente de 9 a.m. a 5 p.m. hora local) en las ciudades seleccionadas. Busque el período verde o resaltado donde todas las ubicaciones se encuentren dentro de su horario laboral. Si no hay una superposición perfecta, priorice a la mayoría de los participantes y elija una hora que sea al menos tolerable para todos. Un enfoque común es rotar los horarios de reunión para que las mismas personas no siempre tengan que hacer llamadas temprano en la mañana o tarde en la noche. Para reuniones recurrentes, considere alternar entre dos franjas horarias para distribuir las molestias de manera justa entre las zonas horarias."
+    },
+    {
+      "q": "¿Qué es la Línea Internacional de Cambio de Fecha y por qué es importante?",
+      "a": "La Línea Internacional de Cambio de Fecha (IDL, por sus siglas en inglés) corre aproximadamente a lo largo del meridiano 180° en el Océano Pacífico. Cruzarla hacia el este resta un día; cruzarla hacia el oeste agrega un día. Esto significa que dos lugares separados por solo kilómetros pueden tener una diferencia de un día completo en la fecha. La IDL zigzaguea alrededor de ciertos territorios y grupos de islas (como Kiribati, Samoa y Fiyi) para mantenerlos en el mismo lado que sus principales socios comerciales. Esto crea algunas situaciones interesantes: Samoa y Samoa Americana están separadas por solo unos 75 km, pero tienen una diferencia horaria de 24 horas. El verificador de zonas horarias tiene en cuenta la IDL al mostrar fechas en el Pacífico."
+    }
+  ],
+  "keywords": [
+    "verificador de zonas horarias",
+    "verificador de zonas horarias en línea",
+    "verificador de zona horaria gratuito",
+    "calculadora de verificación de zona horaria",
+    "herramienta de verificación de zona horaria",
+    "verificador de zona horaria gratuito",
+    "verificador de zona horaria en línea",
+    "calculadora de zona horaria",
+    "convertidor de zona horaria mundial en línea",
+    "calculadora de diferencia horaria",
+    "hora del reloj en todo el mundo",
+    "comparador de hora internacional",
+    "planificador de zonas horarias para reuniones",
+    "herramienta web gratuita",
+    "herramienta de utilidad en línea"
+  ],
+  "examples": [
+    {
+      "input": "Ciudad 1: Nueva York (UTC-4), Ciudad 2: Tokio (UTC + 9)",
+      "calculation": "16: 00 Nueva York → diferencia: 13 horas",
+      "result": "16: 00 NY = 05: 00 Tokio (día siguiente)"
+    },
+    {
+      "input": "Ciudad 1: Londres (UTC + 1), Ciudad 2: Sydney (UTC + 10)",
+      "calculation": "09: 00 Londres → diferencia: 9 horas",
+      "result": "09: 00 Londres = 18: 00 Sydney"
+    }
+  ]
+}

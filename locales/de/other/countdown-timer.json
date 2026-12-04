@@ -1,0 +1,79 @@
+{
+  "title": "Timer und Countdown",
+  "seoTitle": "Timer online und Countdown — kostenlos",
+  "seoDescription": "Timer von 1 bis 999 Minuten oder Countdown bis zu einem Datum: beide zeigen die Restzeit sekundengenau, mit Pause. Kostenlos, ohne Upload.",
+  "seoKeywords": "timer online, countdown, 5 minuten timer, 25 minuten timer, countdown uhr, timer kostenlos, countdown bis datum, eieruhr online",
+  "quickAnswer": "Zwei Modi: Minuten und Sekunden für einen normalen Timer (1, 3, 5, 10, 25 und 60 per Klick), oder Datum und Uhrzeit für den Countdown bis zu einem Termin. Beide zeigen die aktuelle Uhrzeit, lassen sich pausieren und bleiben bei null still.",
+  "intro": "Diese Seite deckt beide Bedeutungen von „Timer online“ ab: den Countdown bis zu einem Zeitpunkt — Mitternacht, ein Launch, eine Frist — und den Timer für eine Dauer, etwa 25 Minuten Arbeit oder 10 Minuten Nudeln. Modus wählen, Wert einstellen, Start drücken. Die Restzeit wird mehrmals pro Sekunde neu berechnet, die Anzeige bleibt also richtig, auch wenn der Browser einen Hintergrund-Tab bremst. Kein Konto, keine Installation, nichts wird zwischen Besuchen gespeichert.",
+  "whatIs": "Der Countdown bis zu einem Datum beantwortet „wie lange noch bis X“: Er zieht die aktuelle Zeit vom Ziel ab und teilt das Ergebnis in Tage, Stunden, Minuten und Sekunden. Der Timer beantwortet „wie lange ab jetzt“: Er zieht die verstrichene Zeit von einer Dauer ab, die du setzt. Beides liegt auf einer Seite, weil beide dieselbe Uhr nutzen — oben steht immer die aktuelle Uhrzeit sekundengenau, du kannst also während des Countdowns die Uhr prüfen. Keiner der Modi tönt bei null; die Anzeige bleibt stehen und meldet das Ende. Das ist Absicht: Ein Alarm aus einem Hintergrund-Tab erschreckt mehr, als er hilft, und Browser blockieren Audio ohne Klick. Für Arbeits- und Pausenzyklen mit Piepton nimm den Pomodoro-Timer.",
+  "howToUse": [
+    "Modus wählen: Timer für eine Dauer, Bis zu einem Datum für einen Zeitpunkt.",
+    "Im Timer-Modus eine Voreinstellung klicken — 1, 3, 5, 10, 25 oder 60 Minuten — oder eigene Minuten und Sekunden eintragen. Maximum sind 999 Minuten.",
+    "Im Datums-Modus Tag und Uhrzeit wählen. Sekunden lassen sich nicht setzen, der Countdown startet zur vollen gewählten Minute.",
+    "Start drücken. Pause friert die Restzeit ein, Start setzt genau dort fort, Zurücksetzen leert das Feld.",
+    "Tab-Wechsel ist unproblematisch: Jeder Tick rechnet ab dem Zielzeitpunkt neu, der Wert stimmt bei der Rückkehr."
+  ],
+  "faq": [
+    {
+      "q": "Worin unterscheiden sich Timer und Countdown bis zu einem Datum?",
+      "a": "Der Timer zählt eine Dauer, die du wählst: 25 Minuten sind 25 Minuten ab dem Klick auf Start. Der Datums-Modus zählt bis zu einem festen Punkt im Kalender, der Wert hängt also davon ab, wann du die Seite öffnest. Beide zeigen dieselben Tage, Stunden, Minuten und Sekunden und nutzen dieselbe Uhr."
+    },
+    {
+      "q": "Piept es bei null?",
+      "a": "Nein. Die Anzeige bleibt bei null stehen und meldet das Ende; es wird kein Ton abgespielt und nichts muss weggeklickt werden. Browser blockieren Audio ohne Klick — deshalb piept der Pomodoro-Timer dieser Seite am Ende jedes Intervalls: Der Ton startet aus einem Button."
+    },
+    {
+      "q": "Kann ich pausieren und später weiterlaufen lassen?",
+      "a": "Ja, innerhalb desselben Besuchs: Pause stoppt den Lauf, Start setzt bei der Restzeit fort, nicht am Anfang. Es wird nichts gespeichert, ein Neuladen oder Schließen des Tabs verliert den Stand."
+    },
+    {
+      "q": "Läuft es in einem Hintergrund-Tab weiter?",
+      "a": "Der Wert wird immer ab dem Zielzeitpunkt neu berechnet, nicht sekundenweise heruntergezählt, ist also bei der Rückkehr korrekt. Browser drosseln Timer in Hintergrund-Tabs oder nach dem Ruhezustand — die Anzeige holt auf, statt auseinanderzulaufen."
+    },
+    {
+      "q": "Kann ich den Countdown per Link teilen?",
+      "a": "Nein. Das Zieldatum wird nirgends gespeichert, es gibt also keine URL zum Verschicken. Schick Datum und Uhrzeit, die andere Person trägt sie auf derselben Seite ein."
+    },
+    {
+      "q": "Wie weit reichen die Modi?",
+      "a": "Der Timer geht bis 999 Minuten, also gut 16 Stunden. Der Datums-Modus hat keine Obergrenze: morgen 9 Uhr und der 31. Dezember 2035 funktionieren gleich."
+    }
+  ],
+  "disclaimer": "Der Timer dient allgemeinen Zeitmessungen. Verlass dich bei sekundengenauen, kritischen Aufgaben nicht darauf.",
+  "keywords": [
+    "timer online",
+    "countdown",
+    "5 minuten timer",
+    "25 minuten timer",
+    "countdown uhr",
+    "timer kostenlos",
+    "countdown bis datum",
+    "eieruhr online"
+  ],
+  "examples": [
+    {
+      "input": "Timer-Modus: Voreinstellung 25 klicken, Start drücken",
+      "calculation": "Die Anzeige startet bei 25:00 und zieht die echte verstrichene Zeit mehrmals pro Sekunde ab",
+      "result": "25:00 → 24:59 → … → 00:00, dann die Meldung, dass die Zeit um ist"
+    },
+    {
+      "input": "Bis zu einem Datum: 31. Dezember 2026, 23:59",
+      "calculation": "Restzeit = Ziel − jetzt, aufgeteilt in Tage, Stunden, Minuten und Sekunden",
+      "result": "z. B. 44 Tage 6 Stunden 12 Minuten 09 Sekunden, jede Sekunde aktualisiert"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/de/other/stopwatch/",
+      "label": "Stoppuhr online"
+    },
+    {
+      "href": "/de/other/pomodoro-timer/",
+      "label": "Pomodoro-Timer"
+    },
+    {
+      "href": "/de/calculators/date-calculator/",
+      "label": "Datumsrechner"
+    }
+  ]
+}

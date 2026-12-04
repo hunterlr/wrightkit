@@ -1,0 +1,57 @@
+{
+  "title": "Calculadora de Retención de Impuestos",
+  "seoTitle": "Calculadora de Retención de Impuestos",
+  "seoDescription": "Estime sus obligaciones de retención de impuestos al instante. Calculadora gratuita de impuestos sobre la renta para empleados y contratistas.",
+  "intro": "El impuesto de retención es el monto que se deduce en la fuente de pagos como salarios, dividendos, intereses, regalías y honorarios por servicios antes de que el destinatario reciba el dinero. Una calculadora de retención de impuestos le ayuda a determinar cuánto impuesto se deducirá de sus ingresos o pagos según las tasas de retención aplicables en su jurisdicción. Ya sea que sea un empleador que calcula la retención de nómina para empleados, una empresa que realiza pagos a contratistas y profesionales, o un inversionista que intenta comprender el dividendo neto o los ingresos por intereses después de la retención de impuestos, esta herramienta le proporciona cálculos rápidos y precisos. Es especialmente importante para transacciones transfronterizas donde los tratados de doble imposición entre países pueden reducir significativamente la tasa de retención sobre dividendos, intereses y regalías. Al conocer sus obligaciones de retención de impuestos de antemano, puede garantizar el cumplimiento, evitar sanciones y presupuestar con precisión sus ingresos netos después de impuestos.",
+  "whatIs": "Una calculadora de retención de impuestos es una herramienta financiera que calcula el monto del impuesto a deducir en la fuente de varios tipos de pagos antes de que se realicen al destinatario. La retención de impuestos se aplica a varias categorías de pago, incluidos los ingresos laborales donde los empleadores retienen impuestos del salario en función de las declaraciones del empleado, los pagos de dividendos donde las empresas retienen impuestos antes de distribuir las ganancias a los accionistas, los pagos de intereses donde los bancos o prestatarios retienen impuestos sobre los intereses devengados, y las regalías u honorarios por servicios donde el pagador retiene impuestos sobre los montos pagados a proveedores de servicios residentes o no residentes. Las tasas varían significativamente según el tipo de pago, la residencia fiscal del destinatario y los tratados fiscales aplicables. Por ejemplo, la retención federal de EE. UU. sobre salarios suplementarios puede ser del 22% o más, y los dividendos de fuente estadounidense pagados a no residentes generalmente están sujetos a una tasa de retención del 30% a menos que se reduzca mediante un tratado fiscal. La calculadora toma datos como el monto bruto del pago, el tipo de ingreso, el estado de residencia del destinatario y las tasas de tratado aplicables, luego calcula el monto de retención y el pago neto recibido. Para ingresos laborales, también puede tener en cuenta tablas de retención progresiva basadas en los tramos de ingresos declarados y las exenciones.",
+  "howToUse": [
+    "Seleccione el tipo de pago o ingreso para el cual desea calcular la retención de impuestos, como salario, dividendos, intereses, regalías u honorarios por servicios",
+    "Ingrese el monto bruto del pago antes de aplicar cualquier retención de impuestos",
+    "Especifique el estado de residencia fiscal del destinatario, ya que las tasas de retención difieren para residentes y no residentes en la mayoría de las jurisdicciones",
+    "Verifique si se aplica un tratado de doble imposición entre el país de origen y el país del destinatario, lo que puede permitir tasas de retención reducidas",
+    "Haga clic en calcular para ver el monto del impuesto de retención, el monto neto recibido después de la retención y la tasa de retención efectiva aplicada",
+    "Para ingresos laborales, ingrese detalles adicionales como exenciones o deducciones declaradas para obtener un cálculo más preciso de la retención progresiva."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre el impuesto de retención y el impuesto sobre la renta regular?",
+      "a": "El impuesto de retención se recauda en la fuente de pago por parte del pagador antes de que el ingreso llegue al receptor, mientras que el impuesto sobre la renta regular generalmente es autoliquidado y pagado por el contribuyente al presentar su declaración anual. El impuesto de retención es esencialmente un mecanismo de recaudación anticipada que los gobiernos utilizan para garantizar el cumplimiento tributario y un flujo constante de ingresos. En muchos casos, el monto retenido se acredita contra la obligación tributaria anual final del receptor. Si se retiene demasiado, el receptor puede recibir un reembolso, y si se retiene muy poco, puede deber impuestos adicionales al momento de la declaración."
+    },
+    {
+      "q": "¿Pueden los tratados de doble imposición reducir el impuesto de retención sobre pagos internacionales?",
+      "a": "Sí, la mayoría de los países tienen tratados fiscales bilaterales que reducen las tasas de retención sobre pagos transfronterizos. Por ejemplo, el tratado fiscal entre Estados Unidos y Singapur reduce la tasa de retención sobre dividendos del 30% estándar al 15% para receptores calificados, y el tratado entre India y Singapur puede reducirla aún más al 10% o menos bajo ciertas condiciones. Para reclamar los beneficios del tratado, el receptor generalmente debe proporcionar un certificado de residencia fiscal y puede necesitar completar formularios de declaración específicos. La calculadora le permite aplicar las tasas del tratado cuando correspondan."
+    },
+    {
+      "q": "¿Quién es responsable de deducir y remitir el impuesto de retención?",
+      "a": "El pagador o la entidad que realiza el pago es legalmente responsable de calcular, deducir y remitir el impuesto de retención al gobierno. Para ingresos laborales, este es el empleador. Para dividendos, es la empresa que distribuye el dividendo. Para pagos de servicios a contratistas, es la empresa que contrata al proveedor de servicios. No retener o remitir el monto correcto puede resultar en multas y cargos por intereses para el pagador, por lo que el cálculo preciso es esencial para el cumplimiento."
+    },
+    {
+      "q": "¿El impuesto de retención es aplicable a todos los tipos de ingresos?",
+      "a": "No todos los ingresos están sujetos a retención. Las categorías comunes que sí tienen retención incluyen ingresos laborales, dividendos, intereses de depósitos bancarios, regalías, pagos de alquiler a no residentes y honorarios profesionales. Sin embargo, muchos tipos de ingresos, como las ganancias de capital por la venta de acciones, ciertos intereses de bonos gubernamentales y los ingresos comerciales, generalmente no están sujetos a retención y se autoliquidan. Las categorías específicas sujetas a retención varían según la jurisdicción, por lo que es importante verificar las regulaciones fiscales locales."
+    },
+    {
+      "q": "¿Cómo reclamo el exceso de impuesto de retención si se dedujo demasiado?",
+      "a": "Si se retuvo más impuesto del que realmente debes, normalmente puedes solicitar un reembolso presentando tu declaración de impuestos anual y mostrando el ingreso total, el impuesto total retenido y tu obligación tributaria real. La autoridad fiscal evaluará tu declaración y reembolsará el excedente. En algunos casos, también puedes solicitar una tasa de retención reducida de forma prospectiva presentando documentación al pagador. Para situaciones transfronterizas que involucran tratados fiscales, reclamar el exceso de retención puede implicar presentar reclamaciones ante la autoridad fiscal del país de origen, lo cual puede ser complejo y llevar mucho tiempo."
+    }
+  ],
+  "disclaimer": "Esta calculadora proporciona montos estimados de retención de impuestos con fines informativos generales. Las obligaciones reales de retención dependen de las leyes fiscales específicas, las disposiciones de los tratados y las circunstancias individuales. Las tasas impositivas y los términos de los tratados están sujetos a cambios. Consulte con un profesional de impuestos calificado para obtener asesoramiento sobre las obligaciones de retención de impuestos y los beneficios de los tratados.",
+  "keywords": [
+    "calculadora de retención de impuestos",
+    "calculadora de impuesto sobre la renta",
+    "calculadora de impuesto sobre el salario",
+    "impuesto sobre la nómina",
+    "calculadora de deducciones fiscales",
+    "calculadora de salario neto",
+    "calculadora de salario neto",
+    "estimación de impuestos mensuales",
+    "tasas impositivas progresivas",
+    "calculadora de tramos impositivos",
+    "impuesto del empleado",
+    "calculadora de PAYE",
+    "salario después de impuestos",
+    "calculadora de sueldo neto",
+    "retención de impuestos",
+    "deducción del seguro social",
+    "deducción rápida de impuestos"
+  ]
+}

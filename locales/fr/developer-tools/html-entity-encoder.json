@@ -1,0 +1,60 @@
+{
+  "title": "Encodeur/Décodeur d'entité HTML",
+  "intro": "Encodez n'importe quel texte en entités HTML pour un affichage Web sécurisé avec notre encodeur d'entités HTML en ligne gratuit. Convertissez les caractères spéciaux et les symboles en leurs équivalents d'entité HTML pour éviter les problèmes de rendu et les failles de sécurité. Cet outil ciblé gère tous les caractères HTML réservés, les symboles Unicode, les emoji et l'encodage de texte multilingue. Utilisez-le pour nettoyer les entrées utilisateur avant de les afficher dans des pages Web, encoder des extraits de code pour un aperçu sécurisé, préparer du contenu multilingue pour l'incorporation HTML ou assurer la compatibilité entre navigateurs pour les caractères spéciaux. L'encodeur prend en charge les entités nommées, les formats de sortie numériques décimaux et hexadécimaux.",
+  "whatIs": "L'encodeur d'entité HTML est un outil d'encodage de texte spécialisé qui convertit les caractères en représentations d'entité HTML pour une utilisation sûre dans les documents HTML. Contrairement à un convertisseur d'entités général, cet outil se concentre sur la direction d'encodage-transformant tout texte d'entrée en sa forme encodée en entité. Il prend en charge l'encodage vers trois formats de sortie en utilisant l'ensemble complet d'entités nommées HTML5 de plus de 2 000 références (telles que &amp; pour &, &lt; pour <, &copie; pour le symbole de copyright, &euro; pour le signe euro), en utilisant le format décimal numérique (tel que &#169; pour le droit d'auteur, &#8364; pour le signe euro) et en utilisant le format hexadécimal numérique (tel que &#xA9; pour le droit d'auteur, &#x20AC; pour le signe euro). Les utilisateurs peuvent choisir d'encoder uniquement les caractères HTML minimum requis (empêchant l'injection de balisage) ou tous les caractères non ASCII. L'outil traite entièrement le texte dans le navigateur sans interaction du serveur.",
+  "howToUse": [
+    "Ouvrez l'encodeur d'entité HTML dans votre navigateur-aucune installation ni inscription n'est nécessaire.",
+    "Saisissez ou collez le texte que vous souhaitez encoder dans la zone de saisie.",
+    "Sélectionnez votre format de sortie préféré: entités nommées, numérique décimal ou numérique hexadécimal.",
+    "Choisissez l'étendue de l'encodage: caractères minimum requis uniquement, tous les caractères non ASCII ou tous les caractères spéciaux.",
+    "La sortie codée apparaît instantanément dans la zone de sortie au fur et à mesure que vous tapez.",
+    "Copiez le texte encodé dans votre presse-papiers pour l'utiliser dans vos documents HTML."
+  ],
+  "faq": [
+    {
+      "q": "L'encodeur d'entité HTML est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit à utiliser avec des opérations d'encodage illimitées, aucun compte requis et aucune fonctionnalité premium. Vous pouvez encoder n'importe quelle quantité de texte et utiliser la sortie dans des projets personnels, commerciaux et d'entreprise sans aucune restriction ni coût."
+    },
+    {
+      "q": "Quelle est la différence entre ceci et le convertisseur d'entités HTML?",
+      "a": "Cet outil se concentre spécifiquement sur l'encodage du texte en entités( une direction), offrant plus d'options et de portées d'encodage. Le convertisseur d'entités HTML gère à la fois l'encodage et le décodage, mais avec moins d'options de configuration d'encodage. Utilisez l'encodeur lorsque vous avez besoin d'un contrôle précis sur les caractères à encoder et dans quel format."
+    },
+    {
+      "q": "Quand dois-je encoder des entités HTML?",
+      "a": "Encodez des entités lors de l'insertion de contenu non approuvé dans des pages HTML pour empêcher les attaques XSS (Cross-Site Scripting), lors de l'affichage de contenu généré par l'utilisateur pouvant contenir des balises HTML, lors de l'incorporation d'exemples de code dans la documentation, lors de l'affichage correct des caractères spéciaux dans différents encodages, et lorsque vous travaillez avec des systèmes CMS qui nécessitent un contenu codé par entité."
+    },
+    {
+      "q": "Quels caractères dois-je encoder?",
+      "a": "Au minimum, encodez toujours ces cinq caractères HTML réservés: & (esperluette), < (inférieur à), > (supérieur à), \"(guillemets doubles) et ' (guillemet simple / apostrophe). Cela évite les problèmes d'injection de balisage et de rendu. Pour une sécurité maximale, encodez également des caractères non ASCII, bien que cela ne soit pas nécessaire si votre document déclare l'encodage UTF-8."
+    },
+    {
+      "q": "Named vs numeric entities — which is better?",
+      "a": "Les entités nommées sont plus lisibles par l'homme et plus faciles à comprendre (par exemple, &copy; vs &#169;). Les entités numériques sont plus compatibles avec les anciens analyseurs et fonctionnent même lorsqu'une entité nommée n'existe pas pour un caractère. Pour la plupart des développements Web modernes, les entités nommées sont préférées pour la lisibilité, mais les entités numériques assurent une compatibilité maximale."
+    },
+    {
+      "q": "Puis-je encoder des symboles emoji et Unicode?",
+      "a": "Oui, l'outil peut encoder n'importe quel caractère Unicode, y compris les emoji (😀, 👍, ❤), les symboles mathématiques (∑, ∫, ∞), les symboles monétaires (€, £, ¥) et les caractères de n'importe quel système d'écriture (chinois, arabe, cyrillique, etc.). Chacun sera encodé en utilisant le format de sortie sélectionné."
+    }
+  ],
+  "keywords": [
+    "entité html",
+    "encoder",
+    "décodeur",
+    "convertisseur html"
+  ],
+  "seoTitle": "Encodeur/Décodeur d'entité HTML",
+  "seoDescription": "Encodez et décodez instantanément les entités HTML. Convertissez des caractères spéciaux en entités HTML et vice versa.",
+  "seoKeywords": "encodeur d'identité html, décodeur d'identité html, entités html, codage de caractères, caractères spéciaux html",
+  "examples": [
+    {
+      "input": "Encode: © 2026 €100 日本語",
+      "calculation": "Map ©→&copy; €→&euro; 日→&#26085; → Numeric entities for CJK",
+      "result": "& copie; 2026 & euro;100 &#26085;&#26412;&#35486;"
+    },
+    {
+      "input": "Décoder: & copie; = &#169;",
+      "calculation": "Recognize named entities → Convert to UTF-8 characters",
+      "result": "© = ©"
+    }
+  ]
+}

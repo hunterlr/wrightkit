@@ -1,0 +1,66 @@
+{
+  "title": "Generador de Texto a Mano",
+  "seoTitle": "Generador de Texto a Mano",
+  "seoDescription": "Convierte tu texto digital en un estilo de escritura a mano realista. Elige entre múltiples fuentes de escritura a mano y descárgalo como imagen.",
+  "seoKeywords": "texto a escritura manual, generador de escritura manual, fuente de escritura manual, escritura manual digital, convertidor de escritura manual, herramienta de texto manuscrito",
+  "intro": "Transforma tu texto escrito en una escritura a mano de aspecto realista con este conversor. Renderiza tu texto usando fuentes de estilo manuscrito que imitan la caligrafía natural, con ligeras variaciones en el espaciado de letras y la línea base que lo hacen parecer auténticamente escrito a mano. Ya sea que quieras crear notas de aspecto personal, agregar un toque artesanal a documentos digitales, generar hojas de práctica de escritura a mano, o simplemente divertirte viendo tu texto en un estilo manuscrito, esta herramienta ofrece resultados convincentes. La salida se puede descargar como imagen o PDF, lo que facilita imprimir, compartir o incluir en otros documentos. Es la solución perfecta cuando quieres la calidez de la escritura a mano sin tener que tomar un bolígrafo.",
+  "whatIs": "La conversión de texto a escritura a mano utiliza fuentes especializadas que replican la apariencia de la escritura humana. A diferencia de las fuentes estándar donde cada letra es idéntica, las fuentes de escritura a mano incluyen múltiples variaciones de cada carácter y utilizan sustitución contextual para que las letras adyacentes se conecten de forma natural, como en la escritura cursiva real. La herramienta renderiza tu texto usando estas fuentes y aplica sutiles variaciones aleatorias en el espaciado entre letras, la alineación de la línea base y el tamaño para evitar el aspecto demasiado perfecto que delata el texto generado por computadora. Algunas versiones también añaden fondos similares al papel, una ligera rotación en letras individuales y un colorido similar al de la tinta para mejorar el efecto realista. El resultado suele ser una imagen (PNG) o un archivo PDF, ya que el efecto de escritura a mano depende de la representación visual más que del texto seleccionable. Esto significa que el resultado parece escritura a mano pero no puede editarse como texto; es esencialmente una imagen de tu texto escrito a mano.",
+  "howToUse": [
+    "Escribe o pega el texto que deseas convertir en el campo de entrada.",
+    "Elige un estilo de escritura a mano de las opciones de fuente disponibles -- cada uno tiene una personalidad diferente.",
+    "Personalice la apariencia: color del papel, color de la tinta, tamaño de la fuente y espaciado entre líneas.",
+    "Vista previa del resultado de la escritura a mano para ver cómo se ve antes de descargar.",
+    "Descarga el resultado como imagen PNG o archivo PDF para imprimir o compartir."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo editar el texto después de convertirlo a escritura a mano?",
+      "a": "No. La salida es una imagen o PDF, no texto editable. Si necesitas hacer cambios, edita el texto original y vuelve a generar la versión manuscrita. Piénsalo como escritura real: una vez que está en papel, no puedes retroceder."
+    },
+    {
+      "q": "¿La escritura a mano es lo suficientemente realista como para parecer auténtica?",
+      "a": "El resultado se ve convincentemente como escritura a mano, especialmente al imprimirlo. Las fuentes incluyen variaciones naturales en las formas de las letras y el espaciado que imitan la caligrafía real. Sin embargo, una inspección muy cercana podría revelar patrones: la escritura real tiene más variación de la que cualquier fuente puede replicar. Pero para la mayoría de los fines prácticos, el resultado es impresionantemente realista."
+    },
+    {
+      "q": "¿Puedo usar mi propio estilo de escritura a mano?",
+      "a": "Algunas versiones avanzadas de esta herramienta te permiten cargar muestras de tu propia escritura para crear una fuente personalizada. La versión básica utiliza fuentes de escritura a mano preconstruidas. Si quieres tu escritura real, busca herramientas que admitan la creación de fuentes personalizadas a partir de muestras de escritura."
+    },
+    {
+      "q": "¿Cuál es el mejor caso de uso para la conversión de texto a escritura a mano?",
+      "a": "Los usos populares incluyen crear notas y cartas de aspecto personal, generar hojas de práctica de escritura a mano para estudiantes, añadir un toque artesanal a invitaciones o tarjetas de felicitación, y crear contenido para redes sociales que se destaque del texto mecanografiado. Los profesores también lo usan para generar hojas de trabajo y materiales de práctica."
+    },
+    {
+      "q": "¿Funciona con otros idiomas además del inglés?",
+      "a": "Las fuentes de escritura a mano admiten principalmente caracteres del alfabeto latino. Para otros sistemas de escritura, la salida puede recurrir a fuentes estándar para caracteres no admitidos. Si necesita conversión de escritura a mano para escrituras no latinas, busque herramientas que admitan específicamente su idioma de destino."
+    }
+  ],
+  "keywords": [
+    "texto a escritura a mano",
+    "generador de escritura a mano",
+    "convertidor de fuentes de escritura a mano",
+    "escritura a mano digital",
+    "imagen de texto escrito a mano",
+    "texto con estilo de escritura a mano",
+    "convertidor de bolígrafo a papel",
+    "creador de escritura a mano",
+    "efecto de texto escrito a mano",
+    "escritura realista",
+    "generador de imágenes de escritura a mano",
+    "generador de texto en cursiva",
+    "simulación de escritura a mano",
+    "escritura personalizada",
+    "herramienta de escritura a mano en línea"
+  ],
+  "examples": [
+    {
+      "input": "Texto: Hello World, Fuente: cursive, Color: blue",
+      "calculation": "Mapear texto a plantilla de fuente de escritura a mano, luego aplicar color y luego renderizar como imagen",
+      "result": "Imagen de Hello World con estilo manuscrito y color azul"
+    },
+    {
+      "input": "Texto: Thank you, Papel: lined, Tamaño: large",
+      "calculation": "Aplicar fondo pautado, luego renderizar texto cursivo, luego exportar",
+      "result": "Gracias en papel pautado con fuente cursiva grande"
+    }
+  ]
+}

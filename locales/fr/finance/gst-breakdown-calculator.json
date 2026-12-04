@@ -1,0 +1,82 @@
+{
+  "title": "Calculateur de Ventilation de la TPS",
+  "seoTitle": "Calculateur de Ventilation de la TPS",
+  "seoDescription": "Détaillez la GST : indiquez si le montant inclut déjà la taxe, fixez le taux et obtenez la base, la taxe et le total. Valable pour tous les taux de GST.",
+  "seoKeywords": [
+    "gst breakdown calculator",
+    "gst breakdown calculator online",
+    "gst breakdown calculator free",
+    "gst breakdown calculator",
+    "gst breakdown calculator tool",
+    "free gst breakdown calculator",
+    "online gst breakdown calculator",
+    "breakdown calculator"
+  ],
+  "intro": "Si vous avez déjà examiné une facture ou un reçu et que vous vous demandiez pourquoi le total semble inclure plusieurs composantes fiscales, vous constatez probablement une ventilation de la Taxe sur les produits et services. Les calculateurs de ventilation de la TPS prennent le montant total que vous avez payé et le séparent en prix de base et en portions fiscales, ce qui est essentiel pour les entreprises qui doivent produire des déclarations exactes et demander des crédits de taxe sur les intrants. Que vous soyez un propriétaire de petite entreprise essayant de rapprocher vos comptes mensuels, un pigiste envoyant des factures à des clients ou simplement un consommateur qui souhaite comprendre exactement où est allé votre argent, cet outil élimine les conjectures. Au lieu de calculer manuellement les composantes fiscales et de risquer des erreurs qui pourraient entraîner des problèmes de conformité, vous entrez simplement le montant total et le taux de TPS applicable, et le calculateur vous indique instantanément le prix de base et le montant de la taxe. Il prend en charge divers taux de TPS utilisés dans différents pays, y compris des taux courants tels que 5%, 12%, 18% et 28% en Inde, ou d'autres taux standard utilisés à l'échelle mondiale.",
+  "whatIs": "Un calculateur de ventilation de la TPS est un outil financier spécialisé conçu pour inverser le calcul des composantes d'un prix incluant la taxe. Lorsque vous connaissez le prix final qui inclut la TPS et le taux de taxe applicable, ce calculateur détermine quelle partie de ce prix est la valeur réelle des biens ou des services et quel est le montant de la taxe elle-même. Le principe mathématique qui le sous-tend est simple mais important pour des rapports financiers précis. Si le montant total incluant la TPS est représenté par le prix de base multiplié par (1 plus le taux de taxe), alors pour extraire le prix de base du total, vous divisez le total par (1 plus le taux de taxe). Par exemple, si vous avez payé 236 $ sous un régime de TPS de 18%, le prix de base serait de 236 divisé par 1,18, ce qui équivaut à 200 $, et le montant de la TPS est de 36. Ce calcul inverse est particulièrement utile pour les entreprises qui reçoivent des factures incluant les taxes des fournisseurs et qui doivent enregistrer le coût réel des marchandises séparément de la taxe payée. Il est tout aussi utile pour les professionnels qui facturent la TPS à leurs clients et qui n'ont besoin de verser que la partie fiscale au gouvernement tout en conservant le montant de base comme revenu. La calculatrice gère plusieurs scénarios de dalles fiscales et peut diviser les taux composites en leurs composants individuels tels que CGST et SGST dans le système fiscal indien.",
+  "howToUse": [
+    "Entrez le montant total de la facture qui inclut la TPS (par exemple, 1 180 $ pour les marchandises facturées à 18% de TPS)",
+    "Sélectionnez le taux de TPS applicable dans le menu déroulant ou entrez un taux personnalisé si votre juridiction utilise des taux non standard",
+    "Cliquez sur le bouton Calculer pour voir instantanément le prix de base (montant avant taxes) et la portion de taxe sur la TPS affichés séparément",
+    "Si votre pays divise la TPS en plusieurs composants tels que CGST et SGST, l'outil affichera chaque composant individuellement",
+    "Utilisez les résultats pour vos registres comptables, votre déclaration de TPS ou pour vérifier que les fournisseurs facturent le bon montant de taxe",
+    "Réinitialisez et essayez différents taux pour comparer l'impact des différentes tranches de TPS sur le prix de base et les composantes fiscales"
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre les montants incluant la TPS et les montants excluant la TPS?",
+      "a": "Un montant incluant la TPS est le prix total qui contient déjà la taxe, ce que vous voyez généralement sur un reçu de vente au détail ou une facture de consommateur. Un montant excluant la TPS est le prix des biens ou des services avant l'ajout de la taxe. Les entreprises doivent comprendre les deux parce que lorsqu'elles demandent des crédits de taxe sur les intrants, elles travaillent avec le prix hors TPS, mais lorsqu'elles paient des fournisseurs, elles traitent souvent des factures incluant la TPS. La conversion entre les deux est simple: pour passer d'exclusif à inclusif, multipliez par (1 plus le taux d'imposition), et pour passer d'inclusif à exclusif, divisez par (1 plus le taux d'imposition)."
+    },
+    {
+      "q": "Puis-je utiliser cette calculatrice pour plusieurs taux de TPS à la fois?",
+      "a": "Ce calculateur particulier gère un taux de TPS à la fois, ce qui est le cas d'utilisation le plus courant pour une seule transaction ou ligne de facture. Si votre entreprise traite plusieurs tranches de taxe sur différents produits dans une seule facture, vous devez exécuter le calcul séparément pour chaque poste en utilisant son taux spécifique. Certains logiciels de comptabilité avancés effectuent des ventilations par lots, mais cet outil est conçu pour des calculs individuels rapides et précis."
+    },
+    {
+      "q": "Quelle est la précision de cette calculatrice par rapport aux calculs manuels?",
+      "a": "La calculatrice utilise l'arithmétique à virgule flottante standard et arrondit à deux décimales pour la devise, ce qui est identique à ce que vous feriez manuellement. La précision est effectivement parfaite à des fins pratiques. Le seul scénario où des différences mineures peuvent apparaître est lorsqu'il s'agit de très gros volumes de transactions et d'arrondir chaque élément de campagne individuellement par rapport à l'arrondissement du total, mais pour les ventilations par transaction unique, les résultats sont toujours corrects."
+    },
+    {
+      "q": "Ai-je besoin de connaître le taux d'imposition avant d'utiliser la calculatrice?",
+      "a": "Oui, vous devez connaître le taux de TPS applicable pour les biens ou services spécifiques en question. Différentes catégories de produits ont souvent des taux différents, donc facturer le mauvais taux vous donnera des pannes incorrectes. Consultez la grille tarifaire officielle de la TPS de votre pays ou consultez votre comptable pour confirmer le taux correct pour votre transaction. En Inde, par exemple, les taux sont de 5%, 12%, 18% et 28% selon la catégorie de produits."
+    },
+    {
+      "q": "Cette calculatrice est-elle utile pour produire des déclarations de TPS?",
+      "a": "Absolument. Lorsque vous produisez des déclarations de TPS, vous devez déclarer séparément la valeur imposable totale et le montant de la taxe. Ce calculateur vous aide à extraire ces chiffres des totaux toutes taxes comprises, ce qui rend la préparation de votre déclaration plus rapide et plus précise. Il est particulièrement utile lors du rapprochement des registres d'achats lorsque vous avez des factures toutes taxes comprises provenant de plusieurs fournisseurs."
+    }
+  ],
+  "keywords": [
+    "calculateur de ventilation de la TPS",
+    "calculateur de ventilation de la TPS en ligne",
+    "calculateur de ventilation de la TPS gratuit",
+    "calculateur de ventilation de la TPS calculatrice",
+    "outil de calcul de la ventilation de la TPS",
+    "calculateur de ventilation de la TPS gratuit",
+    "calculateur de ventilation de la TPS en ligne",
+    "calculateur de panne",
+    "séparateur de montant de TPS",
+    "ventilation des prix incluant la TPS",
+    "calculateur de composante tps",
+    "calculateur de Rupture d'impôt",
+    "outil TPS détaillé",
+    "outil web gratuit",
+    "outil utilitaire en ligne"
+  ],
+  "disclaimer": "Ce calculateur fournit des estimations basées sur les principes de calcul standard de la TPS et est destiné uniquement à des fins d'information. Les lois fiscales varient d'une juridiction à l'autre et sont susceptibles d'être modifiées. Consultez toujours un fiscaliste ou un comptable qualifié pour obtenir des conseils spécifiques sur la conformité et la déclaration de la TPS. Les résultats ne doivent pas être utilisés comme seule base pour les décisions fiscales.",
+  "examples": [
+    {
+      "input": "18% de 1 50 000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% de 1,50,000=27000,00"
+    },
+    {
+      "input": "15% de 5 000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% de 5 000=750,00"
+    },
+    {
+      "input": "33,33% de 25 000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33,33% de 25 000=8332,50"
+    }
+  ]
+}

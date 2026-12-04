@@ -1,0 +1,66 @@
+{
+  "title": "Readability Score Checker",
+  "seoTitle": "Readability Score Checker",
+  "seoDescription": "Check your text readability score using Flesch-Kincaid, Gunning Fog, and other formulas. Improve your writing clarity instantly.",
+  "seoKeywords": "readability score, flesch kincaid, gunning fog, readability checker, writing clarity, reading level tool, text readability",
+  "intro": "How easy is your writing to actually read and understand? Most people write at a level that is either too complex for their audience or too simple for their purpose. This readability score checker analyzes your text and tells you exactly what reading level it requires. It calculates multiple established formulas -- Flesch Reading Ease, Flesch-Kincaid Grade Level, SMOG Index, and Automated Readability Index -- so you get a comprehensive view of your text accessibility. Whether you are writing for a general audience, academic readers, children, or non-native speakers, knowing your readability scores helps you adjust your writing to match. It is one of those invisible factors that separates writing people actually finish from writing they abandon halfway through.",
+  "whatIs": "Readability scoring uses mathematical formulas to estimate how difficult a text is to understand. Each formula approaches the problem differently. Flesch Reading Ease uses a 0-100 scale based on average sentence length and syllables per word -- higher scores mean easier reading. Flesch-Kincaid Grade Level converts this into a U.S. school grade, telling you what education level a reader needs. SMOG Index focuses on polysyllabic words (three or more syllables) and is considered especially accurate for health and technical writing. Automated Readability Index uses characters per word rather than syllables, making it more reliable for computer analysis. These formulas were developed through research on what makes text hard or easy to read, validated against comprehension tests. They do not measure writing quality -- a low-scoring text can still be excellent academic prose -- they measure accessibility. Using readability scores alongside each other gives you the clearest picture: if all formulas agree your text is at 8th-grade level, you can be confident in that assessment.",
+  "howToUse": [
+    "Paste the text you want to analyze into the readability checker input box.",
+    "Click the Analyze button to calculate readability scores across all supported formulas.",
+    "Review your scores on each scale: Flesch Reading Ease, Flesch-Kincaid Grade Level, SMOG, and ARI.",
+    "Compare your scores against your target audience -- general content typically aims for 8th-9th grade level.",
+    "Identify and simplify complex sentences or difficult words, then re-check to see your scores improve."
+  ],
+  "faq": [
+    {
+      "q": "Which readability formula should I pay the most attention to?",
+      "a": "It depends on your context. For general web content, Flesch Reading Ease is the most widely referenced and has a simple 0-100 scale. For academic and educational material, Flesch-Kincaid Grade Level maps to school grades which is intuitive for teachers. For health materials, SMOG is recommended by plain-language advocates. The best practice is to look at all available scores rather than fixating on one, as they each tell you something slightly different about your text."
+    },
+    {
+      "q": "What is a good Flesch Reading Ease score?",
+      "a": "Scores between 60-70 are considered easily understood by average adults and are ideal for general content. Scores of 70-80 are fairly easy and suitable for broad audiences. Scores below 50 indicate fairly difficult reading appropriate for college-level material. Scores below 30 are very difficult and suited only for academic or specialist audiences. Aim for 60-70 for most web content, marketing, and communications."
+    },
+    {
+      "q": "Does a low readability score mean my writing is bad?",
+      "a": "Not at all. Readability scores measure accessibility, not quality. A dense philosophy paper should score low -- its audience expects complex language. A children's book should score high -- young readers need simple words. The goal is matching your score to your audience and purpose. A low score is only a problem if your intended audience cannot easily understand your message."
+    },
+    {
+      "q": "Can I improve my readability score without dumbing down my content?",
+      "a": "Absolutely. Most readability improvements come from breaking long sentences into shorter ones, removing unnecessary jargon, and using active voice instead of passive. These changes make your writing clearer and more direct without reducing intellectual content. Readability is about removing barriers to understanding, not about reducing the sophistication of your ideas."
+    },
+    {
+      "q": "Do these formulas work for non-English text?",
+      "a": "The standard formulas are calibrated for English and rely on English syllable patterns. Some have been adapted for other languages, but results may not be accurate for text in other languages. The basic counting features -- sentence length, word count -- are language-agnostic, but the interpretive scores (grade levels, reading ease) should be used with caution on non-English text."
+    }
+  ],
+  "keywords": [
+    "readability score",
+    "flesch kincaid",
+    "gunning fog index",
+    "reading level checker",
+    "writing clarity tool",
+    "text readability",
+    "content readability",
+    "reading ease score",
+    "grade level checker",
+    "writing analysis",
+    "readability formula",
+    "text complexity",
+    "audience readability",
+    "content optimization",
+    "writing improvement"
+  ],
+  "examples": [
+    {
+      "input": "Text: 500 words, avg sentence 22 words, avg syllable 1.8",
+      "calculation": "Flesch Reading Ease formula applied",
+      "result": "Score: 38/100 - College level, fairly difficult to read"
+    },
+    {
+      "input": "Text: 500 words, avg sentence 10 words, avg syllable 1.2",
+      "calculation": "Short sentences plus simple words equals high readability",
+      "result": "Score: 82/100 - 6th grade level, very easy to read"
+    }
+  ]
+}

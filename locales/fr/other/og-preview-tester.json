@@ -1,0 +1,53 @@
+{
+  "title": "Testeur d'Aperçu Graphique Ouvert",
+  "seoTitle": "Testeur d'aperçu Open Graph : récupérez et vérifiez les vraies balises",
+  "seoDescription": "Récupérez une page et prévisualisez la carte Open Graph que voient réellement les crawlers : og:title, og:description, og:image et twitter:card, avec détection des balises manquantes et de la taille de l'image.",
+  "seoKeywords": "testeur og, vérifier open graph, aperçu twitter card, aperçu de lien facebook, taille og image, vérifier les balises meta",
+  "intro": "Collez l'URL d'une page : le testeur la récupère via l'API Microlink, lit les balises Open Graph et Twitter Card qu'un crawler reçoit réellement, et affiche la carte de partage façon Facebook et X. Les balises manquantes, un viewport absent, une image sous 600×315 ou un titre qui sera coupé sont signalés avant publication. Tous les champs restent modifiables, vous pouvez donc aussi prévisualiser un brouillon.",
+  "whatIs": "Open Graph est l'ensemble des balises meta — og:title, og:description, og:image, og:url, og:type, og:site_name — que Facebook, LinkedIn, WhatsApp et X lisent pour construire la carte d'un lien ; X lit en plus ses propres twitter:card, twitter:title et twitter:image. Cet outil envoie l'URL à Microlink, qui charge la page côté serveur et renvoie la valeur de ces balises précises, plus le titre du document, la meta description, l'URL canonique et la balise viewport. Il vérifie ensuite l'ensemble requis (og:title, og:description, og:image, og:site_name, twitter:card), signale les manquantes, mesure l'og:image dans votre navigateur et affiche la carte au style Facebook ou X. Comme les balises viennent de la page en ligne, vous vérifiez ce que reçoivent les crawlers, pas ce que vous pensiez publier. Deux limites : Microlink charge la page comme une requête de navigateur normale, donc un site qui bloque les crawlers peut ne rien renvoyer ; et les plateformes mettent la carte en cache dès le premier partage, utilisez donc leurs débogueurs (Facebook Sharing Debugger, LinkedIn Post Inspector) pour forcer un rafraîchissement. Valeurs recommandées : og:title sous 60 caractères, og:description 60 à 110, og:image 1200×630 px (1.91:1) avec une URL absolue en HTTPS, et og:url pointant vers l'adresse canonique.",
+  "howToUse": [
+    "Collez l'URL complète de la page et appuyez sur Récupérer la page. La requête part vers Microlink, qui charge la page pour vous.",
+    "Lisez la ligne de résumé : quelles balises requises manquent, s'il existe un viewport mobile, et la taille en pixels de l'og:image.",
+    "Modifiez n'importe quel champ — titre, nom du site, description, URL de l'image — pour voir comment un autre texte s'afficherait. La carte se met à jour pendant la saisie.",
+    "Basculez entre Facebook et Twitter/X pour comparer les deux mises en page et voir où le texte est tronqué.",
+    "Corrigez les balises dans le modèle de votre page, puis récupérez à nouveau l'URL pour confirmer. Les plateformes mettent les anciennes cartes en cache : rafraîchissez avec leur débogueur."
+  ],
+  "faq": [
+    {
+      "q": "Récupère-t-il ma page, ou est-ce moi qui saisis les balises ?",
+      "a": "Il la récupère. L'URL part vers l'API Microlink, qui renvoie les vraies valeurs des balises. Vous pouvez ensuite modifier chaque champ pour tester une autre formulation."
+    },
+    {
+      "q": "Certaines balises reviennent vides alors qu'elles sont dans le HTML. Pourquoi ?",
+      "a": "La page est chargée comme le ferait un navigateur. Les balises injectées par JavaScript après le chargement sont généralement visibles, mais un site qui bloque les robots, exige une connexion ou se trouve derrière un défi peut ne rien renvoyer. Comparez avec Afficher le code source."
+    },
+    {
+      "q": "L'image est correcte ici mais pas sur Facebook. Pourquoi ?",
+      "a": "Facebook met la carte en cache depuis le premier partage de l'URL. Passez l'URL dans le Sharing Debugger de Facebook et appuyez sur Scrape Again ; vérifiez aussi que l'URL de l'og:image est absolue, en HTTPS et accessible publiquement."
+    },
+    {
+      "q": "Quelle taille d'image utiliser ?",
+      "a": "1200×630 px en 1.91:1 est la valeur sûre par défaut pour les grandes cartes. En dessous de 600×315, l'image peut être ignorée ou affichée en petite vignette."
+    }
+  ],
+  "disclaimer": "La récupération est effectuée par Microlink, une API tierce : l'URL que vous saisissez est donc envoyée à ce service. Ne testez pas d'adresses privées ou internes. Les résultats reflètent les balises servies au moment de la récupération, pas ce qu'affichera le cache d'une plateforme.",
+  "keywords": [
+    "aperçu og",
+    "open graph",
+    "twitter card",
+    "aperçu social",
+    "balises meta"
+  ],
+  "examples": [
+    {
+      "input": "URL : https://example.com/article",
+      "calculation": "Récupération Microlink → lire og:* et twitter:* → vérifier l'ensemble requis → mesurer og:image",
+      "result": "Les cinq balises requises présentes, viewport présent, og:image 1200×630 : la carte s'affiche en entier"
+    },
+    {
+      "input": "URL : https://example.com/old-page",
+      "calculation": "Même récupération et mêmes contrôles",
+      "result": "og:image manquante, og:description de 210 caractères : la carte s'affiche sans image et le texte sera tronqué"
+    }
+  ]
+}

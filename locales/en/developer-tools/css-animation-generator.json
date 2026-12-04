@@ -1,0 +1,57 @@
+{
+  "title": "CSS Animation Generator",
+  "intro": "CSS Animation Generator is a free online tool that helps you create smooth, eye-catching CSS animations without writing keyframes manually. Choose from pre-built animation effects like fade, slide, bounce, rotate, flip, zoom, and more. Customize duration, delay, timing function, iteration count, direction, and fill mode using intuitive controls. Preview your animation in real-time on a live element, then copy the generated CSS code including @keyframes and all vendor prefixes. Perfect for developers and designers who want to add motion to their websites without deep CSS animation knowledge.",
+  "whatIs": "CSS animations allow you to create smooth transitions and complex motion effects on web elements purely through CSS—no JavaScript required (for basic animations). The CSS animation system is built on two core concepts: transitions (simple state-to-state changes) and keyframes (multi-step animation sequences).\n\nThe CSS animation property shorthand includes:\n- animation-name: The name of the @keyframes rule\n- animation-duration: How long one cycle takes (e.g., 1s, 500ms)\n- animation-delay: Wait time before the animation starts\n- animation-timing-function: The speed curve (ease, linear, ease-in, ease-out, ease-in-out, cubic-bezier)\n- animation-iteration-count: How many times to repeat (number or infinite)\n- animation-direction: normal, reverse, alternate, alternate-reverse\n- animation-fill-mode: What styles apply before/after (none, forwards, backwards, both)\n- animation-play-state: running or paused\n\nThe @keyframes rule defines the animation stages:\n```css\n@keyframes fadeIn {\n  from { opacity: 0; }\n  to { opacity: 1; }\n}\n```\n\nPre-built animation categories include:\n- Fade animations: fadeIn, fadeInUp, fadeInDown, fadeInLeft, fadeInRight, fadeOut\n- Slide animations: slideInUp, slideInDown, slideInLeft, slideInRight\n- Bounce animations: bounceIn, bounceInUp, bounceInDown, bounceOut\n- Rotate animations: rotateIn, rotateInUpLeft, rotateInUpRight, rotateOut\n- Zoom animations: zoomIn, zoomInUp, zoomInDown, zoomOut\n- Special animations: hinge, rollIn, rollOut, flash, pulse, shake, swing, tada\n\nTiming functions explained:\n- ease: Slow start, fast middle, slow end (default)\n- linear: Constant speed throughout\n- ease-in: Slow start, accelerating\n- ease-out: Fast start, decelerating\n- ease-in-out: Slow start and end, fast middle\n- cubic-bezier(x1,y1,x2,y2): Custom timing curve\n\nThe generator outputs clean, cross-browser CSS with all necessary vendor prefixes (-webkit-, -moz-, -o-) and a fallback for older browsers.",
+  "howToUse": [
+    "Select an animation effect from the gallery. Browse categories like Fade, Slide, Bounce, Rotate, Zoom, and Special effects. Click any animation thumbnail to preview it on the demo element.",
+    "Adjust the animation duration using the slider or input field. Typical values range from 200ms (quick feedback) to 2-3 seconds (dramatic effects). Shorter durations feel snappier for UI interactions.",
+    "Set a delay if you want the animation to start after a pause. Useful for sequencing multiple animations (e.g., fade in header after 500ms, then slide in content after 800ms).",
+    "Choose a timing function from the dropdown. Try 'ease-out' for entrance animations (fast arrival, soft stop) and 'ease-in' for exit animations. Use 'linear'} for continuous rotations. Create custom cubic-bezier curves using the curve editor.",
+    "Configure iteration count (how many times the animation plays) and direction (normal, reverse, alternating for back-and-forth effects). Set 'infinite' for continuous animations like loading spinners.",
+    "Preview the animation in real-time by clicking the 'Play' button. The demo element runs your configured animation. Click 'Pause' to freeze at the current state or 'Replay' to restart.",
+    "Copy the generated CSS code from the output panel. The code includes the @keyframes definition, the animation shorthand, and individual longhand properties. Paste into your stylesheet or use inline styles."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between CSS animations and CSS transitions?",
+      "a": "CSS transitions animate between two states (e.g., hover state change) and require a trigger like :hover or class changes. CSS animations use @keyframes to define multiple intermediate states and can run automatically on page load, loop infinitely, or play in reverse. Use transitions for simple hover/click effects and animations for complex, multi-step, or auto-playing motion. Both can be combined: use transitions for hover states and animations for entrance effects."
+    },
+    {
+      "q": "How do I trigger an animation on page load?",
+      "a": "Simply add the animation property to the element's CSS. It will play automatically when the element is rendered: .my-element { animation: fadeIn 1s ease-out; }. If you want the animation to be paused initially and triggered later via JavaScript, set animation-play-state: paused by default and switch to running when needed (e.g., on scroll into view, on user interaction, or on a timer)."
+    },
+    {
+      "q": "Can I combine multiple animations on one element?",
+      "a": "Yes. Apply multiple animations using a comma-separated list: animation: fadeIn 1s, slideInUp 1s; Each animation can have its own duration, delay, and timing function. This allows complex combined effects like fading in while simultaneously sliding up. Be mindful of performance—too many simultaneous animations can cause jank on mobile devices."
+    },
+    {
+      "q": "Why isn't my animation smooth? It looks janky.",
+      "a": "For smooth 60fps animations, only animate properties that can be GPU-accelerated: transform (translate, scale, rotate, skew) and opacity. Avoid animating width, height, top, left, margin, or padding—these trigger layout recalculation (reflow) which is expensive. If you see jank, add will-change: transform; to the animated element to hint the browser to optimize it. Also reduce the number of animated elements on screen simultaneously."
+    },
+    {
+      "q": "Are CSS animations accessible?",
+      "a": "Some users are sensitive to motion and prefer reduced animation. Respect this by checking the prefers-reduced-motion media query: @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }. Users with vestibular disorders can experience discomfort from parallax effects, zooming, or spinning animations. Always provide a way to disable or minimize animations, and avoid auto-playing long animations without user control."
+    }
+  ],
+  "keywords": [
+    "css animation generator",
+    "css keyframes",
+    "css animation",
+    "animation generator"
+  ],
+  "seoTitle": "CSS Animation Generator",
+  "seoDescription": "Create CSS animations instantly with our free generator. Choose from 50+ effects, customize timing, and copy clean CSS code with keyframes. No coding required.",
+  "seoKeywords": "css animation generator, css keyframes, css animation, animation generator, css animation online, keyframes generator, css transition generator, animate css",
+  "examples": [
+    {
+      "input": "Type: Fade In, Duration: 1s, Easing: ease-in-out",
+      "calculation": "Keyframes 0%:opacity=0, 100%:opacity=1 → CSS output",
+      "result": "@keyframes fadeIn { 0%{opacity:0} 100%{opacity=1} }"
+    },
+    {
+      "input": "Type: Slide From Left, Duration: 500ms",
+      "calculation": "translateX(-100%) to translateX(0)",
+      "result": "@keyframes slideLeft { 0%{transform:translateX(-100%)} 100%{transform:translateX(0)} }"
+    }
+  ]
+}

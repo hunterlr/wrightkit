@@ -1,0 +1,83 @@
+{
+  "title": "Removedor de metadatos PDF - Borra autor, título y propiedades",
+  "seoTitle": "Removedor de metadatos PDF - Quita autor y título",
+  "seoDescription": "Removedor de metadatos PDF gratis. Borra autor, título, asunto, palabras clave, creador y productor de un PDF online antes de compartirlo con alguien.",
+  "seoKeywords": "quitar metadatos de pdf, eliminar metadatos pdf online, borrar autor de un pdf, remover propiedades del pdf, limpiador de privacidad pdf, quitar creador y productor pdf, pdf sin metadatos gratis, sanear pdf antes de compartir, eliminar datos personales de pdf, quitar palabras clave y asunto pdf, eliminar fecha de creación pdf, anonimizar pdf online, quitar datos ocultos de pdf, metadatos xmp de pdf, limpiador de metadatos pdf, quitar exif de un pdf, quitar nombre del autor pdf, propiedades del documento pdf, limpiar pdf antes de enviarlo",
+  "intro": "Un PDF que nunca has abierto en un editor de texto lleva dentro una cantidad sorprendente de información sobre ti. Cada documento registra un autor, un título, un asunto, palabras clave, la aplicación que lo creó, la fecha de producción y, a menudo, un historial de revisiones completo, la empresa de la que procede y las versiones de software implicadas. Esa información es visible para cualquiera que reciba el archivo, sobrevive a todos tus intentos de borrar el contenido de las páginas y es precisamente lo que filtra tu identidad cuando compartes un documento públicamente. Los metadatos son también la razón por la que un documento que creías saneado todavía puede identificar tu equipo. Este removedor de metadatos PDF limpia esas propiedades en un solo paso: lee la estructura del documento, la reescribe sin los campos identificativos y te devuelve un archivo idéntico en apariencia pero mudo sobre su origen. Es la herramienta que conviene usar antes de enviar un contrato por correo a una contraparte, publicar un informe, subir pruebas a un expediente público, adjuntar una entrega final a un ticket de cliente o publicar un documento interno en un foro. Toda la operación ocurre dentro de tu navegador, así que los borradores confidenciales nunca se transmiten a un tercero.",
+  "whatIs": "Los metadatos de un PDF son el diccionario de información del documento, formalmente el objeto Info definido en la especificación de PDF, más un conjunto de estructuras relacionadas que viajan con el archivo. El diccionario Info estándar contiene Title, Author, Subject, Keywords, Creator, Producer, CreationDate y ModDate, y la mayoría de las herramientas de escritorio y web los rellenan automáticamente sin preguntar. Más allá de esos campos, un PDF también puede llevar un paquete de metadatos XMP, un esquema del documento con títulos de marcadores escritos por alguien, JavaScript incrustado, archivos adjuntos, grupos de contenido opcional usados para redacciones, un historial de actualizaciones incrementales que conserva revisiones anteriores del contenido de las páginas, y miniaturas o valores de campos de formulario que conservan texto histórico. La consecuencia práctica es que borrar lo que aparece en la página no elimina nada de eso, porque nada de ello es contenido de página. Editar un PDF en un editor normal y guardarlo casi siempre vuelve a estampar los metadatos con tu propio nombre de usuario y la marca de tiempo actual, y por eso el enfoque correcto es eliminar los campos en lugar de intentar limpiarlos a mano. Aquí la eliminación funciona cargando el documento, borrando las propiedades identificativas del diccionario de información del documento, descartando el paquete XMP que las refleja y escribiendo una copia nueva que contiene una única revisión limpia. El contenido visual, el número de páginas y la estructura del archivo se preservan, así que el resultado se abre e imprime exactamente igual que el original. La herramienta también informa de lo que encontró y eliminó, y eso es valioso: ver que un documento nombraba un proyecto interno y listaba a tres compañeros te dice que era el archivo equivocado desde el principio.",
+  "howToUse": [
+    "Abre el Removedor de metadatos PDF en tu navegador. Procesa los documentos en local, así que no se sube nada y ningún archivo sale de tu dispositivo.",
+    "Elige el PDF que quieres limpiar, haciendo clic para buscarlo o arrastrándolo hasta la zona de destino.",
+    "Revisa la lista de metadatos detectados, que muestra el autor, el título, el asunto, las palabras clave, el creador, el productor y las fechas encontrados en el documento antes de eliminar nada.",
+    "Selecciona qué categorías quieres eliminar. Quitar todos los campos identificativos es la opción razonable cuando vas a compartir el archivo públicamente.",
+    "Haz clic en Eliminar metadatos para procesar el documento. La herramienta reescribe el archivo sin los campos identificativos y conserva el contenido de las páginas.",
+    "Descarga el PDF limpio, comprueba que el tamaño sea razonable y ábrelo una vez para verificar que las páginas y las imágenes se siguen mostrando bien.",
+    "Adopta la costumbre de pasar por esta herramienta todo PDF que salga de tu equipo antes de enviarlo, ya que la mayoría de los editores vuelven a añadir tus metadatos en cuanto el archivo se vuelve a guardar."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué información guarda un archivo PDF sobre mí?",
+      "a": "El diccionario de información del documento estándar suele registrar el Title, el Author, el Subject, las Keywords, la aplicación Creator, la aplicación Producer y las fechas de creación y modificación. Según cómo se produjo el archivo, también puede llevar un nombre completo o un nombre de usuario en el campo de autor, el nombre de tu empresa, el proyecto interno o cliente al que pertenece el documento, un historial de revisiones anteriores, títulos de marcadores y del esquema, el contenido de los campos de formulario, JavaScript incrustado, archivos adjuntos y un paquete XMP que duplica esos mismos datos en un formato legible por máquina. Como nada de esto es contenido de página, seleccionar todo el texto y borrarlo no elimina nada de ello. Cualquiera de esos campos puede identificarte, o identificar a tu empleador o a tu cliente, ante quien reciba el documento."
+    },
+    {
+      "q": "¿Por qué los metadatos vuelven a aparecer después de editar el PDF?",
+      "a": "Porque la mayoría de los editores no conservan los metadatos que quitaste: los sustituyen. Word, Google Docs, LibreOffice y aplicaciones similares vuelven a estampar el autor con el nombre de usuario actual y el productor con su propia cadena de aplicación cada vez que guardan, y hacerlo escribe además una nueva marca de tiempo de modificación. Incluso una edición que no cambia nada significativo refresca esos campos, así que un documento que limpiaste con cuidado vuelve a ser identificable después de un solo viaje de ida y vuelta por un editor. Por eso el orden correcto de operaciones es hacer toda tu edición primero y eliminar los metadatos al final, justo antes de compartir. Si necesitas editar después de limpiar, elimina otra vez en lugar de suponer que el estado limpio anterior sobrevivió."
+    },
+    {
+      "q": "¿Eliminar los metadatos cambia cómo se ve o se imprime el PDF?",
+      "a": "No. El diccionario de información del documento y el paquete XMP se almacenan por separado del flujo de contenido de las páginas, así que eliminarlos deja cada glifo, imagen, dibujo vectorial, tabla y distribución exactamente donde estaba. El número de páginas, el tamaño de página y la rotación se preservan, y el archivo se abre e imprime de forma idéntica en cualquier lector conforme. Lo único que pierdes es la información descriptiva sobre el archivo en sí, como su título en el panel de propiedades del lector o la autoría que se muestra. Si un documento depende de una acción de JavaScript incrustado o de un archivo adjunto para funcionar, quitar eso es un cambio deliberado de contenido y no de metadatos, así que trata esas categorías por separado y ten en cuenta que el comportamiento interactivo afectado dejará de ejecutarse."
+    },
+    {
+      "q": "¿Se sube mi PDF a un servidor cuando elimino los metadatos?",
+      "a": "Con esta herramienta, no. El documento se lee usando las APIs de archivo del propio navegador y se reescribe mediante JavaScript del lado del cliente, así que los bytes pasan de tu disco a la página y de ahí a una descarga sin atravesar ningún servidor remoto. Esa distinción es importante para material confidencial: contratos, historiales médicos, descubrimientos legales, información financiera no publicada y cualquier cosa cubierta por un NDA quedarían expuestos a un tercero por un servicio basado en subida, sin importar si ese servicio afirma que borra el archivo después. Comprueba que la herramienta que uses procese todo del lado del cliente y trata la ausencia de subida como un requisito, no como algo opcional, cuando manejes documentos sensibles."
+    },
+    {
+      "q": "¿Debería eliminar los metadatos de todos los PDF que comparto?",
+      "a": "Para todo lo que sale de tu organización, sí, y hay muy pocas desventajas. La única razón para conservar los metadatos es que los campos descriptivos sirvan para algo de lo que dependen tus lectores, como un título con sentido y una autoría en un informe publicado donde la firma debe ser pública, o una biblioteca interna de documentos que indexa los archivos por su propiedad de título. Para contratos, facturas, historiales médicos y legales, pruebas presentadas a un expediente público, currículums, envíos académicos con revisión ciega, informes de errores y borradores internos, eliminar los campos es la opción correcta por defecto. Dedica veinte segundos antes de adjuntar el archivo, porque el coste de descubrir una filtración después de haberlo compartido es mucho mayor que el coste de limpiarlo antes."
+    },
+    {
+      "q": "¿Eliminar los metadatos vuelve anónimo o intratable un PDF?",
+      "a": "No, y conviene ser preciso sobre esto. Eliminar los metadatos borra los campos identificativos que expone la mayoría de los intercambios casuales, pero un PDF todavía puede contener material identificativo que no tiene nada que ver con el diccionario Info, como texto o imágenes de tu cara dentro del contenido de las páginas, la imagen de una firma, metadatos que sobrevivieron en una sección de actualización incremental, información identificativa en fuentes incrustadas o en perfiles de color, y rastros del archivo original en su estructura interna. Para el uso cotidiano, limpiar los metadatos elimina el riesgo realista. Para material realmente sensible, combina este paso con una revisión visual de cada página y comprueba si el documento contiene anotaciones manuscritas o páginas escaneadas que revelen más que los campos."
+    }
+  ],
+  "keywords": [
+    "quitar metadatos de pdf",
+    "eliminar metadatos pdf",
+    "borrar autor de un pdf",
+    "quitar titulo de un pdf",
+    "eliminar propiedades del pdf",
+    "remover creador y productor",
+    "limpiador de privacidad pdf",
+    "sanear pdf antes de compartir",
+    "quitar palabras clave de un pdf",
+    "quitar asunto de un pdf",
+    "eliminar fecha de creación pdf",
+    "anonimizar pdf",
+    "limpiar propiedades del pdf",
+    "removedor de info pdf",
+    "datos ocultos de pdf",
+    "metadatos xmp de pdf",
+    "quitar datos personales pdf",
+    "pdf limpio antes de enviar",
+    "eliminar metadatos online gratis",
+    "borrar historial de pdf",
+    "quitar exif de un pdf"
+  ],
+  "examples": [
+    {
+      "input": "Contract_Draft_v4.pdf — Author: J. Smith, Creator: Microsoft Word 2019",
+      "calculation": "Borra los campos del diccionario Info y descarta el paquete XMP",
+      "result": "PDF limpio — sin autor, creador, productor ni marcas de tiempo, con el contenido intacto"
+    },
+    {
+      "input": "invoice-8842.pdf — Title: Project Falcon Budget Q3, Producer: wkhtmltopdf",
+      "calculation": "Elimina Title, Producer y CreationDate; sin historial de revisiones",
+      "result": "PDF limpio — el nombre del proyecto interno ya no es visible para el destinatario"
+    },
+    {
+      "input": "evidence-upload.pdf — Keywords: pending-litigation, Author: j.smith@firm.com",
+      "calculation": "Elimina Author y Keywords antes de la presentación pública",
+      "result": "PDF limpio — seguro para un expediente público, sin palabras clave internas expuestas"
+    }
+  ]
+}

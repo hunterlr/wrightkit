@@ -1,0 +1,82 @@
+{
+  "title": "Social Security Calculator",
+  "seoTitle": "Social Security Calculator — Benefit by Claiming Age",
+  "quickAnswer": "Estimate your monthly Social Security retirement benefit from your average earnings, birth year, and claiming age, and see how claiming earlier or later changes the payout.",
+  "seeAlso": [{"href":"/data/retirement-corpus-4-percent-rule/","label":"Retirement corpus and the 4% rule"}],
+  "seoDescription": "Estimate your monthly Social Security retirement benefit from your earnings history, birth year, and claiming age, and see how claiming early or late changes it.",
+  "seoKeywords": "social security calculator, social security benefits, retirement benefits estimate, full retirement age, early retirement penalty, delayed retirement credits, SSA benefits, social security earnings, PIA calculation, AIME, social security claiming strategy, spousal benefits, survivor benefits",
+  "intro": "Wondering how much you'll receive from Social Security when you retire — and when you should start claiming to maximize your benefits? Our Social Security Calculator gives you a clear estimate of your monthly retirement benefit based on your earnings history and the age at which you plan to start receiving benefits. Simply enter your average monthly earnings and your desired claiming age, and the tool calculates your estimated Primary Insurance Amount (PIA), applies any early retirement reduction or delayed retirement credits, and shows you your projected monthly and annual benefits. Whether you're 10 years from retirement planning your income strategy, or trying to decide whether to claim at 62, full retirement age, or 70, this calculator helps you understand the financial impact of your claiming decision.",
+  "whatIs": "Social Security is the US federal program that provides retirement, disability, and survivor benefits to eligible workers and their families. Funded through payroll taxes (FICA — 6.2% from employees matched by 6.2% from employers, totaling 12.4%), it serves as the foundation of retirement income for most Americans. Your Social Security retirement benefit is calculated based on your highest 35 years of earnings, indexed for wage inflation. The Social Security Administration first calculates your Average Indexed Monthly Earnings (AIME) from these 35 years, then applies a progressive formula to determine your Primary Insurance Amount (PIA) — the benefit you'd receive at your Full Retirement Age (FRA). For those born in 1960 or later, FRA is 67. You can claim as early as age 62, but your benefit is permanently reduced by up to 30% compared to waiting until FRA. Conversely, delaying benefits past FRA earns Delayed Retirement Credits of 8% per year up to age 70, increasing your benefit by up to 24% above your PIA. The bend points in the PIA formula for 2024 are: 90% of the first $1,174 of AIME, plus 32% of AIME between $1,174 and $7,078, plus 15% of AIME above $7,078. Spousal benefits allow a spouse to receive up to 50% of the worker's PIA. Survivor benefits provide income to widows, widowers, and dependents. The program also includes annual Cost-of-Living Adjustments (COLA) to protect against inflation. Understanding these rules helps you make informed decisions about when to claim and how to maximize lifetime benefits.",
+  "howToUse": [
+    "Enter your average monthly earnings over your highest 35 working years (the calculator will index these for inflation if you enter current-dollar amounts)",
+    "Enter your birth year to determine your Full Retirement Age (FRA) — 67 for those born 1960 or later, slightly earlier for older birth years",
+    "Select the age at which you plan to start claiming Social Security: 62 (earliest), your FRA, 70 (maximum benefit), or any age in between",
+    "The calculator computes your Primary Insurance Amount (PIA) using the SSA's bend point formula, then applies the appropriate reduction or credit based on your chosen claiming age",
+    "View your estimated monthly benefit, annual benefit, and the percentage difference compared to claiming at your Full Retirement Age",
+    "Compare multiple claiming ages side by side to see the lifetime benefit impact — the tool shows cumulative benefits at various ages to help you identify the optimal claiming strategy for your situation"
+  ],
+  "faq": [
+    {
+      "q": "When should I start taking Social Security benefits?",
+      "a": "The optimal claiming age depends on your health, life expectancy, other retirement income, and financial needs. Claiming at 62 gives you the longest payout period but reduces your monthly benefit by up to 30%. Waiting until Full Retirement Age (67 for most current workers) gives you 100% of your PIA. Delaying to 70 increases your benefit by 24% above PIA and provides the highest monthly amount. If you live beyond approximately age 78-80, delaying past FRA generally pays more in total lifetime benefits. However, if you have health issues or need income immediately, claiming early may be the right choice. Married couples should coordinate their claiming strategies, as the higher earner typically delays to maximize survivor benefits."
+    },
+    {
+      "q": "How is my Social Security benefit calculated?",
+      "a": "Your benefit is based on your highest 35 years of earnings, adjusted for wage inflation. The SSA calculates your Average Indexed Monthly Earnings (AIME) from these years, then applies the PIA formula with bend points. For 2024: PIA = 90% of first $1,174 of AIME + 32% of AIME between $1,174-$7,078 + 15% of AIME above $7,078. This gives you the benefit at Full Retirement Age. If you claim early, it's reduced by 5/9 of 1% per month for the first 36 months before FRA, and 5/12 of 1% for additional months. If you delay past FRA, you earn 2/3 of 1% per month (8% per year) in delayed retirement credits up to age 70."
+    },
+    {
+      "q": "Can I work and still receive Social Security benefits?",
+      "a": "Yes, but if you're below Full Retirement Age, your benefits may be temporarily reduced based on your earnings. In 2024, if you're under FRA for the entire year, $1 in benefits is withheld for every $2 you earn above $22,320. In the year you reach FRA, $1 is withheld for every $3 earned above $59,520 (only for months before reaching FRA). Once you reach FRA, there's no earnings limit — you can earn any amount without benefit reduction. Importantly, any benefits withheld due to the earnings test are not lost — they're added back to your benefit when you reach FRA, resulting in a higher monthly payment. This makes the earnings test a deferral rather than a permanent reduction."
+    },
+    {
+      "q": "What are spousal and survivor benefits?",
+      "a": "Spousal benefits allow a spouse (including divorced spouses married 10+ years) to receive up to 50% of the worker's PIA if it exceeds their own benefit. The worker must have filed for benefits for the spouse to claim spousal benefits. Survivor benefits provide income to widows/widowers — up to 100% of the deceased worker's benefit (if the survivor is at or past their own FRA). Survivor benefits can be claimed as early as age 60 (or 50 if disabled). A key strategy for married couples: the higher earner delays claiming to age 70 to maximize the survivor benefit, ensuring the surviving spouse receives the highest possible monthly income. This is one of the most important considerations in retirement planning for couples."
+    },
+    {
+      "q": "Will Social Security still be there when I retire?",
+      "a": "Social Security faces long-term funding challenges. The Old-Age and Survivors Insurance (OASI) Trust Fund is projected to be depleted around 2033-2035, after which incoming payroll taxes would cover approximately 77-80% of scheduled benefits. This doesn't mean Social Security will disappear — it means benefits could be reduced by 20-23% without Congressional action. Historically, Congress has made adjustments to ensure the program's solvency, and further changes (raising the payroll tax rate, increasing the taxable maximum, adjusting the retirement age, or modifying the benefit formula) are likely. Planning your retirement with the assumption that Social Security will provide at least 75-80% of currently scheduled benefits is a prudent approach, while building additional retirement savings to supplement any potential shortfall."
+    },
+    {
+      "q": "How does Cost-of-Living Adjustment (COLA) affect my benefits?",
+      "a": "COLA is an annual increase to Social Security benefits designed to keep pace with inflation. It's based on the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W), measured from the third quarter of the previous year to the third quarter of the current year. For example, the COLA for 2024 was 3.2%, and for 2025 it's 2.5%. These increases compound over time — a retiree who started receiving $2,000/month in 2015 has seen their benefit grow to approximately $2,500/month through cumulative COLAs. While COLA helps maintain purchasing power, some argue the CPI-W doesn't accurately reflect seniors' spending patterns (particularly healthcare costs), leading to proposals to use the CPI-Elderly index instead, which might produce slightly higher adjustments."
+    }
+  ],
+  "disclaimer": "This Social Security calculator provides estimates based on current SSA formulas and provisions. Actual benefits may differ based on your complete earnings history, future legislative changes, and individual circumstances. This tool is not affiliated with or endorsed by the Social Security Administration. For official benefit estimates, visit ssa.gov or create a my Social Security account. Please consult with a qualified financial planner for personalized retirement planning advice.",
+  "keywords": [
+    "social security calculator",
+    "social security benefits",
+    "retirement benefits estimate",
+    "full retirement age",
+    "early retirement penalty",
+    "delayed retirement credits",
+    "PIA calculation",
+    "AIME",
+    "social security claiming",
+    "spousal benefits",
+    "survivor benefits",
+    "COLA",
+    "FICA tax",
+    "social security earnings",
+    "bend points",
+    "retirement income planning",
+    "SSA benefits",
+    "social security trust fund"
+  ],
+  "examples": [
+    {
+      "input": "AIME: $5,000 | FRA: 67 | Claim at 62",
+      "calculation": "PIA=90%×1174+32%×(5000-1174)=1056.6+1224.32=2280.92. Reduction=30%",
+      "result": "Monthly benefit≈$1,597 (30% reduction)"
+    },
+    {
+      "input": "AIME: $8,000 | FRA: 67 | Claim at 70",
+      "calculation": "PIA=90%×1174+32%×(7078-1174)+15%×(8000-7078)=1056.6+1889.28+138.3=3084.18. Credit=24%",
+      "result": "Monthly benefit≈$3,824 (24% increase)"
+    },
+    {
+      "input": "AIME: $3,500 | FRA: 67 | Claim at 67",
+      "calculation": "PIA=90%×1174+32%×(3500-1174)=1056.6+744.32=1800.92",
+      "result": "Monthly benefit=$1,801 (full PIA at FRA)"
+    }
+  ]
+}

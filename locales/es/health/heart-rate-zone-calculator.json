@@ -1,0 +1,77 @@
+{
+  "title": "Calculadora de Zonas de Frecuencia Cardíaca",
+  "seoTitle": "Calculadora de Zonas de Frecuencia Cardíaca",
+  "seoDescription": "Calcula tus zonas de frecuencia cardíaca objetivo para quema de grasa, cardio y entrenamiento de máxima intensidad.",
+  "seoKeywords": "Calcula tus zonas de frecuencia cardíaca objetivo para quema de grasa, cardio y entrenamiento de máxima intensidad. Basado en tu edad y frecuencia cardíaca en reposo.",
+  "intro": "Si alguna vez te has preguntado si tu entrenamiento cardiovascular realmente está haciendo algo útil — o si solo estás dando vueltas — el entrenamiento por zonas de frecuencia cardíaca es la respuesta. Nuestra calculadora de zonas de frecuencia cardíaca te dice exactamente qué tan fuerte debe trabajar tu corazón para quemar grasa, desarrollar resistencia o alcanzar el máximo rendimiento. Sin conjeturas, sin pruebas de laboratorio costosas. Solo ingresa tu edad y frecuencia cardíaca en reposo, y te daremos cinco zonas de entrenamiento personalizadas basadas en la fórmula de Karvonen (método de reserva de frecuencia cardíaca). Ya seas un corredor principiante tratando de quemar grasa, un ciclista construyendo una base aeróbica, o un atleta competitivo afinando su máximo rendimiento, entrenar en la zona correcta hace que cada minuto cuente. Deja de adivinar y empieza a entrenar de manera más inteligente.",
+  "whatIs": "Las zonas de frecuencia cardíaca son rangos de latidos por minuto (lpm) que corresponden a diferentes intensidades de ejercicio y adaptaciones fisiológicas. Entrenar en zonas específicas activa diferentes sistemas energéticos y produce diferentes resultados de condición física. Hay cinco zonas estándar utilizadas por entrenadores y fisiólogos del ejercicio en todo el mundo.\n\nLa Zona 1 (50 a 60 por ciento de la FC máxima) es de intensidad muy ligera — caminar, ciclismo fácil o yoga suave. Esta zona construye la base aeróbica, promueve la recuperación y es donde se quema la mayor parte de la grasa como porcentaje del total de calorías. La Zona 2 (60 a 70 por ciento) es el punto óptimo para la quema de grasa — puedes mantener una conversación cómodamente. Esta zona mejora la densidad mitocondrial y enseña a tu cuerpo a usar la grasa como combustible. La Zona 3 (70 a 80 por ciento) es de intensidad moderada — respiración más fuerte, aún puedes hablar en frases cortas. Esta zona mejora la capacidad aeróbica y la eficiencia cardiovascular. La Zona 4 (80 a 90 por ciento) es de intensidad fuerte — respiración pesada, solo puedes decir unas pocas palabras. Esta zona eleva tu umbral de lactato y mejora la resistencia a la velocidad. La Zona 5 (90 a 100 por ciento) es de esfuerzo máximo — sprint total. Esta zona desarrolla la potencia máxima y la coordinación neuromuscular, pero solo se puede mantener durante segundos o minutos.\n\nNuestra calculadora utiliza la fórmula de Karvonen: FC objetivo = ((FC máxima - FC en reposo) x porcentaje de intensidad) + FC en reposo. La FC máxima se estima como 220 menos tu edad (o 206 menos 0.88 x edad para adultos mayores). El método de Karvonen es más preciso que el simple porcentaje del máximo porque tiene en cuenta tu nivel de condición física individual a través de la frecuencia cardíaca en reposo. Una persona en forma con una FC en reposo de 50 lpm tendrá límites de zona diferentes que una persona sedentaria con una FC en reposo de 80 lpm, incluso a la misma edad.",
+  "howToUse": [
+    "Ingresa tu edad en años. Esto se usa para estimar tu frecuencia cardíaca máxima usando la fórmula 220 menos edad, que es la estimación a nivel poblacional más ampliamente validada.",
+    "Ingresa tu frecuencia cardíaca en reposo si la conoces. Mídela a primera hora de la mañana antes de levantarte de la cama, después de estar acostado quieto durante al menos 5 minutos. Cuenta tu pulso durante 60 segundos o usa un monitor de actividad física. Si no la conoces, deja el valor predeterminado de 70 lpm.",
+    "Opcionalmente, ingresa tu frecuencia cardíaca máxima si la has medido mediante una prueba de esfuerzo supervisada o un esfuerzo de entrenamiento intenso. Esto anula la estimación basada en la edad para mayor precisión.",
+    "Haz clic en Calcular para ver tus cinco zonas de frecuencia cardíaca personalizadas. Cada zona muestra el rango de lpm, el nivel de intensidad y el beneficio principal del entrenamiento.",
+    "Ajusta tu entrenamiento a tu objetivo. Para pérdida de grasa y base aeróbica, pasa la mayor parte del tiempo en las Zonas 1 y 2. Para resistencia y rendimiento en carrera, incorpora intervalos en Zonas 3 y 4. Para potencia máxima, usa la Zona 5 con moderación.",
+    "Usa un monitor de frecuencia cardíaca (banda pectoral o sensor óptico de muñeca) durante el ejercicio para mantenerte en tu zona objetivo. La mayoría de los relojes deportivos y máquinas de gimnasio muestran la frecuencia cardíaca en tiempo real.",
+    "Reevalúa cada 4 a 6 semanas. A medida que mejora tu condición física, tu frecuencia cardíaca en reposo suele disminuir, lo que desplaza tus zonas. Vuelve a calcular para mantener precisas tus zonas de entrenamiento."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué zona de frecuencia cardíaca quema más grasa?",
+      "a": "La Zona 2 (60 a 70 por ciento de la FC máxima) se considera ampliamente el punto óptimo para quemar grasa. A esta intensidad, tu cuerpo depende en gran medida de la oxidación de grasas como combustible; aproximadamente del 60 al 80 por ciento de las calorías quemadas provienen de la grasa. Sin embargo, las zonas más altas queman más calorías totales, y el efecto de poscombustión (EPOC) del entrenamiento de alta intensidad puede aumentar el gasto energético diario total. Para pérdida de grasa pura, una combinación de entrenamiento base en Zona 2 e intervalos ocasionales en Zona 4 tiende a producir los mejores resultados. La clave es la constancia: 45 minutos en Zona 2 cinco días a la semana supera a una sesión brutal en Zona 5 una vez por semana."
+    },
+    {
+      "q": "¿Es precisa la fórmula de 220 menos la edad?",
+      "a": "Es una estimación aproximada con una desviación estándar de aproximadamente 10 a 12 lpm. Esto significa que para una persona de 40 años con una FC máxima prevista de 180, el valor real podría estar razonablemente entre 168 y 192. La fórmula se desarrolló en la década de 1970 a partir de una muestra pequeña y tiene limitaciones conocidas. Para mayor precisión, considere una prueba de FC máxima supervisada (prueba de esfuerzo en cinta) o una prueba de campo como un esfuerzo máximo en bicicleta de 3 minutos. El método Karvonen que utilizamos compensa parcialmente esto al incorporar su frecuencia cardíaca en reposo, haciendo que los límites de las zonas sean más personalizados."
+    },
+    {
+      "q": "¿Puedo entrenar en Zona 5 todos los días?",
+      "a": "No: el entrenamiento en Zona 5 es extremadamente exigente para el sistema nervioso central, los músculos y las articulaciones. La mayoría de los entrenadores recomiendan no más de 1 a 2 sesiones en Zona 5 por semana, con al menos 48 horas de recuperación entre ellas. El sobreentrenamiento en Zona 5 provoca un aumento de la frecuencia cardíaca en reposo, mal sueño, disminución del rendimiento y mayor riesgo de lesiones. Incluso los atletas de élite pasan del 70 al 80 por ciento de su volumen de entrenamiento en Zonas 1 y 2. La regla 80/20 (80 por ciento fácil, 20 por ciento intenso) es uno de los principios más respaldados en la ciencia del deporte de resistencia."
+    },
+    {
+      "q": "¿Por qué mi frecuencia cardíaca es más alta de lo esperado a un ritmo suave?",
+      "a": "Varios factores pueden elevar la frecuencia cardíaca durante el ejercicio fácil: deshidratación (incluso una pérdida de agua corporal del 2 por ciento aumenta la FC de 5 a 8 lpm), calor y humedad (el sistema cardiovascular trabaja más para enfriar el cuerpo), cafeína y estimulantes, estrés y mal sueño, enfermedad o enfermedad inminente, ciertos medicamentos (descongestionantes, inhaladores para el asma) y fatiga acumulada de entrenamientos anteriores. Si su FC en reposo está elevada más de 5 a 7 lpm por encima de su línea de base, considere tomar un día de descanso o solo realizar actividad muy ligera."
+    },
+    {
+      "q": "¿Las zonas de frecuencia cardíaca difieren entre correr y andar en bicicleta?",
+      "a": "Sí: la frecuencia cardíaca máxima tiende a ser de 5 a 10 lpm más alta al correr que al andar en bicicleta para la misma persona, porque correr involucra más masa muscular y requiere un mayor rendimiento cardiovascular. La frecuencia cardíaca del umbral de lactato también suele ser más alta al correr. Si entrenas en ambos deportes, considera calcular zonas separadas para cada uno. Las zonas de natación son aún más bajas (normalmente de 10 a 15 lpm por debajo de correr) debido a la posición horizontal, el enfriamiento del agua y los efectos reducidos de la gravedad en el retorno de la sangre."
+    }
+  ],
+  "disclaimer": "Esta calculadora de zonas de frecuencia cardíaca proporciona estimaciones basadas en fórmulas a nivel poblacional y está destinada únicamente a fines generales de acondicionamiento físico y educativos. No constituye consejo médico ni orientación de rehabilitación cardíaca. Las respuestas de la frecuencia cardíaca varían significativamente entre individuos debido a la genética, los medicamentos, la salud cardiovascular y el nivel de condición física. Si tiene una afección cardíaca, está tomando medicamentos que alteran la frecuencia cardíaca (betabloqueantes, bloqueadores de los canales de calcio), o experimenta dolor en el pecho, mareos o latidos irregulares durante el ejercicio, consulte a un cardiólogo antes de comenzar cualquier programa de entrenamiento. Nunca use esta calculadora como sustituto de las pruebas de ejercicio clínicas.",
+  "keywords": [
+    "calculadora de zonas de frecuencia cardíaca en línea",
+    "calculadora de frecuencia cardíaca objetivo",
+    "calculadora de frecuencia cardíaca máxima",
+    "calculadora de intensidad de ejercicio",
+    "calculadora de zona de cardio",
+    "calculadora de zona de quema de grasa",
+    "zonas de entrenamiento de frecuencia cardíaca",
+    "calculadora de reserva de frecuencia cardíaca",
+    "calculadora de la fórmula de Karvonen",
+    "frecuencia cardíaca de entrenamiento",
+    "zonas de frecuencia cardíaca para correr",
+    "zonas de frecuencia cardíaca para ciclismo",
+    "frecuencia cardíaca ajustada por edad",
+    "calculadora de frecuencia cardíaca en reposo",
+    "frecuencia cardíaca para quemar grasa",
+    "calculadora de zona aeróbica",
+    "calculadora de zona anaeróbica",
+    "objetivo de frecuencia cardíaca fitness"
+  ],
+  "examples": [
+    {
+      "input": "Peso: 68 kg, Altura: 170 cm",
+      "calculation": "IMC=68/(1.7)²=23.5",
+      "result": "IMC=23.5 → Normal"
+    },
+    {
+      "input": "Hombre: 68kg, 170cm, 30 años",
+      "calculation": "TMB=1598 kcal/día",
+      "result": "TMB=1598 kcal/día (metabolismo en reposo)"
+    },
+    {
+      "input": "Peso: 55 kg, Altura: 160 cm",
+      "calculation": "IMC=55/(1.6)²=21.5",
+      "result": "IMC=21.5 → Normal"
+    }
+  ]
+}

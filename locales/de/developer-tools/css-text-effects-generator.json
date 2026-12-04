@@ -1,0 +1,64 @@
+{
+  "title": "CSS-Texteffektgenerator",
+  "seoTitle": "CSS-Texteffektgenerator",
+  "seoDescription": "Kostenloser Online-Generator für CSS-Texteffekte.  css, text, Effekt, Generator.",
+  "seoKeywords": "css texteffekt Generator",
+  "intro": "Verbessern Sie Ihre Typografie mit unserem kostenlosen Online-CSS-Text-Effekte-Generator. Erstellen Sie eine Vielzahl von auffälligen Textstyling-Effekten, darunter Schatten, Konturen, Glühen, Neon, 3D, Prägung, Gravur, Unschärfe und vieles mehr. Dieses vielseitige Tool ist perfekt für Webdesigner, Entwickler und Content-Ersteller, die ihre Überschriften und Textelemente hervorheben möchten. Wählen Sie einfach den gewünschten Effekt aus, passen Sie die Parameter an und erhalten Sie sofortigen CSS-Code, den Sie kopieren und in Ihr Projekt einfügen können. Das Tool bietet eine Echtzeitvorschau, sodass Sie mit verschiedenen Kombinationen experimentieren und die Ergebnisse sofort sehen können. Alle Effekte werden mit reinem CSS ohne JavaScript oder externe Abhängigkeiten erzielt.",
+  "whatIs": "Der CSS Text-Effekte Generator ist ein umfassendes Tool, das CSS-Code zum Anwenden verschiedener dekorativer Effekte auf HTML-Textelemente erzeugt. Es unterstützt eine umfangreiche Bibliothek von Effekten, darunter Textschatten (einzelne und mehrfach geschichtete Schatten), Textkonturen mit -webkit-text-stroke, Neon- und Glüheffekte mit geschichteten Unschärfeschatten, 3D-Text mit mehreren versetzten Schatten, Präge- und Gravureffekte mit kontrastierenden hellen und dunklen Schatten, unscharfer Text mit text-shadow und transparenter Farbe, Farbverlaufstext mit background-clip sowie animierte Effekte mit CSS Keyframes. Jeder Effekt verfügt über einstellbare Parameter wie Farbe, Versatzabstand, Unschärfeintensität und Deckkraft. Der generierte CSS-Code ist cross-browser-kompatibel und verwendet progressive Verbesserung, um sicherzustellen, dass der Text auch dann lesbar bleibt, wenn Effekte nicht vollständig unterstützt werden.",
+  "howToUse": [
+    "Öffnen Sie den CSS Text-Effekte Generator in Ihrem Browser — keine Installation oder Registrierung erforderlich.",
+    "Durchsuchen und wählen Sie aus den verfügbaren Text-Effekt-Kategorien wie Schatten, Glühen, Neon, 3D und mehr.",
+    "Passen Sie die Effektparameter mit den bereitgestellten Steuerelementen an — passen Sie Farben, Abstände, Unschärfewerte und Deckkraft an.",
+    "Verwenden Sie die Echtzeitvorschau, um zu sehen, wie Ihr Text-Effekt aussieht, während Sie die Einstellungen anpassen.",
+    "Feinjustieren Sie den Effekt, bis Sie mit dem visuellen Ergebnis zufrieden sind.",
+    "Kopieren Sie den generierten CSS-Code in Ihre Zwischenablage und wenden Sie ihn auf Ihre Textelemente in Ihrem Stylesheet an."
+  ],
+  "faq": [
+    {
+      "q": "Ist der CSS Texteffekt Generator kostenlos?",
+      "a": "Ja, dieses Tool ist völlig kostenlos nutzbar, ohne Konto, ohne Nutzungsbeschränkungen und ohne Premium-Stufe. Alle Texteffekte sind sofort verfügbar, und Sie können unbegrenzte Variationen für jedes Projekt generieren – privat, kommerziell oder unternehmerisch."
+    },
+    {
+      "q": "Welche Texteffekte kann ich erzeugen?",
+      "a": "Sie können zahlreiche Effekte erstellen, darunter standardmäßige Textschatten, mehrschichtige Schatten für Tiefe, Neon-Leuchteffekte, 3D-Extrusionstext, Präge- und Gravur-Effekte, Kontur-/Strich-Text, Unschärfeeffekte, Farbverlaufsfüllungen, Vibrations-/Zitter-Animationen, flackernde Neon-Animationen sowie Retro-/Vintage-Textstile. Jeder Effekt ist vollständig anpassbar."
+    },
+    {
+      "q": "Funktionieren diese Effekte in allen Browsern?",
+      "a": "Die meisten Effekte funktionieren in allen modernen Browsern (Chrome, Firefox, Safari, Edge). Einige Effekte wie -webkit-text-stroke und background-clip: text erfordern möglicherweise Herstellerpräfixe für vollständige Kompatibilität. Das generierte CSS enthält entsprechende Präfixe und verhält sich in älteren Browsern abwärtskompatibel."
+    },
+    {
+      "q": "Kann ich mehrere Texteffekte kombinieren?",
+      "a": "Ja, viele Effekte können durch manuelles Bearbeiten des generierten CSS kombiniert werden. Sie können beispielsweise einen subtilen Schatten zusammen mit einem Leuchteffekt hinzufügen oder Gradiententext mit einer dünnen Kontur kombinieren. Das Tool stellt jeden Effekt einzeln zur Verfügung und bietet Ihnen die Bausteine, um eigene Kombinationen zu erstellen."
+    },
+    {
+      "q": "Wie stelle ich sicher, dass Texteffekte barrierefrei sind?",
+      "a": "Halten Sie stets ausreichenden Farbkontrast zwischen Ihrem Text und Hintergrund ein. Effekte wie starke Unschärfe oder sehr subtile Schatten können die Lesbarkeit beeinträchtigen. Testen Sie Ihren Text mit Screenreadern, um sicherzustellen, dass er barrierefrei bleibt. Die WCAG-Richtlinien empfehlen ein Mindestkontrastverhältnis von 4.5:1 für normalen Text und 3:1 für großen Text."
+    },
+    {
+      "q": "Werden Daten an einen Server gesendet?",
+      "a": "Nein, die gesamte Verarbeitung erfolgt ausschließlich in Ihrem Browser. Es werden keine Texteingaben, Farbauswahlen oder Effektkonfigurationen an einen Server übertragen. Das Tool funktioniert nach dem ersten Laden der Seite offline und gewährleistet so vollständige Privatsphäre."
+    }
+  ],
+  "keywords": [
+    "CSS",
+    "Text",
+    "Effekt",
+    "Generator",
+    "CSS-Texteffekte-Generator",
+    "kostenlos online",
+    "Browser-Tool",
+    "keine Anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "Glow: text-shadow mit 0 0 10px #00f, 0 0 20px #00f, 0 0 30px #00f",
+      "calculation": "3 Schatten überlagern → Zunehmende Unschärfe 10/20/30px → Gleiche Farbe → Leuchteffekt",
+      "result": "text-shadow:0 0 10px #00f, 0 0 20px #00f, 0 0 30px #00f"
+    },
+    {
+      "input": "Retro: 4 Schatten mit Versätzen 1-4px in abdunkelnden Farben",
+      "calculation": "Jeden Schatten um 1px weiter versetzen → Farbe schrittweise abdunkeln → 3D-Prägung",
+      "result": "text-shadow:1px 1px 0 #555, 2px 2px 0 #444, 3px 3px 0 #333, 4px 4px 0 #222"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "BAC Rechner – Blutalkoholgehalt (Promille) schätzen",
+  "seoTitle": "BAC Rechner – Blutalkoholgehalt & Nüchternzeit schätzen",
+  "seoDescription": "Kostenloser BAC Rechner: schätzen Sie Ihren Blutalkoholgehalt aus Getränken, Gewicht und Zeit und sehen Sie, wie lange der Abbau dauert.",
+  "seoKeywords": "promillrechner, bac rechner, blutalkoholgehalt berechnen, promille nach alkohol, wie lange nüchtern werden, alkoholabbau rate, standardgetränke rechner, gesetzliche promillegrenze, alkohol einheiten rechner, promille nach wein, nüchternzeit rechner, widmark formel, promill nach gewicht, alkohol aufnahme dauer, wasseranteil faktor, promille fahrtauglichkeit, wie viele gläser promille, promille nach abendessen, blutalkohol schätzen, promillrechner fahrt",
+  "intro": "Ein BAC Rechner beantwortet die beiden Fragen, die Menschen am Ende eines langen Abends tatsächlich beantwortet haben wollen: ungefähr wie viel Alkohol ist gerade in meinem Körper, und wie lange dauert es, bis das null wird. Beide Antworten sind Schätzungen, und zu verstehen, warum, ist der eigentliche Zweck. Alkohol wird nahezu vollständig von der Leber mit einer weitgehend konstanten Rate von etwa 7 bis 10 Gramm pro Stunde bei den meisten Erwachsenen abgebaut, und das bedeutet, dass die Zeit die einzige verlässliche Größe ist. Nichts, was Sie tun, beschleunigt das nennenswert, denn Kaffee, eine kalte Dusche, Essen, Bewegung und ein zügiger Spaziergang bewirken so gut wie nichts für den enzymatischen Prozess in der Leber, der Ethanol abbaut. Dieses Tool benötigt nur die nötigen Angaben, wendet die Standard-Schätzung nach Widmark mit Korrektur für die Körpermasse an und zeigt Ihnen den erwarteten Verlauf für die folgenden Stunden. Dieser Verlauf ist oft die nützlichste Ausgabe, weil er das Tempo des Abbaus sichtbar macht und Menschen davon abhält zu raten. Zusätzlich weist das Tool die Zahl der konsumierten Standardgetränke aus, was eine verlässlichere Einheit ist als ein Glas, denn ein großes Weinglas kann für sich genommen drei Standardgetränke enthalten. Nutzen Sie das Ergebnis als Planungsschätzung, nicht als Messung. Nur ein kalibriertes Atemalkoholmessgerät oder eine Laboruntersuchung des Blutes kann Ihnen Ihren tatsächlichen BAC-Wert nennen, und für alles, was Fahren, Arbeiten oder Sicherheit betrifft, sollten Sie sich immer darauf verlassen und deutlich auf der sicheren Seite bleiben.",
+  "whatIs": "Der Blutalkoholgehalt ist die Alkoholkonzentration im Blut, ausgedrückt entweder als Volumenanteil in Prozent oder als Milligramm je 100 Milliliter, und er ist das wichtigste Maß zur Beurteilung einer Alkoholbeeinträchtigung. Der BAC-Wert selbst verursacht die Beeinträchtigung nicht direkt. Beeinträchtigt werden Urteilsvermögen, Reaktionszeit und Koordination durch den Alkohol, der das Gehirn erreicht, und da diese Konzentration der Blutkonzentration um eine kurze Verzögerung nachläuft, misst eine Person, die gerade mit dem Trinken aufgehört hat, immer niedriger, als sie sich fühlt. Der BAC steigt während des Trinkens rasch an und erreicht typischerweise ein Maximum irgendwo zwischen 30 und 90 Minuten nach dem letzten Getränk und fällt anschließend langsam ab, während die Leber Ethanol zu Acetaldehyd und dann zu Acetat umwandelt. Die Standardschätzung verwendet die Widmark-Gleichung, die die aufgenommene Alkoholmenge in Gramm mit einem Verteilungsfaktor für das Körperwasser multipliziert und durch das Körpergewicht teilt und anschließend eine Korrektur für die Zeit seit dem letzten Getränk anbringt. Der Körperwasserfaktor ist die entscheidende Größe und unterscheidet sich von Mensch zu Mensch: Er liegt für Männer typischerweise bei etwa 0,68 und für Frauen bei 0,55, was widerspiegelt, dass Frauen im Allgemeinen einen höheren Fettanteil und damit weniger Gesamtkörperwasser pro Kilogramm haben. Deshalb führt dieselbe Zahl an Getränken bei den meisten Frauen zu einem höheren BAC. Zwei weitere Einschränkungen sind wichtig. Erstens ist keine Formel unterhalb von etwa 0,02 zuverlässig, wo die natürliche Schwankung zwischen Individuen den berechneten Wert dominiert. Zweitens ist die Leberrate nicht fest und kann aus verschiedenen Gründen langsamer sein, was bedeutet, dass die sicher zu wartende Wartezeit immer länger ist, als die Schätzung nahelegt.",
+  "howToUse": [
+    "Öffnen Sie den BAC Rechner in Ihrem Browser. Er läuft lokal und überträgt keine Ihrer Eingaben.",
+    "Geben Sie Ihr Körpergewicht in der verfügbaren Einheit ein, Kilogramm oder Pfund, und wählen Sie Ihr Geschlecht, damit der passende Körperwasserfaktor angewendet wird.",
+    "Erfassen Sie jedes konsumierte Getränk über die Standardgetränke-Auswahl, die Bier, Wein, Spirituosen und fertige Cocktails abdeckt, und passen Sie die Menge an, wenn eine übliche Portion kleiner als ein volles Glas ist.",
+    "Stellen Sie die Zeit seit dem letzten Getränk ein. Wenn Sie noch trinken, setzen Sie null und bedenken Sie, dass die Vorausberechnung davon ausgeht, dass Sie jetzt aufhören.",
+    "Lesen Sie den geschätzten BAC-Wert zusammen mit dem erwarteten Verlauf für die kommenden Stunden, der das Maximum und die geschätzte Zeit bis zur Rückkehr auf null anzeigt.",
+    "Vergleichen Sie die Schätzung mit dem gesetzlichen Grenzwert in Ihrer Rechtsordnung und bedenken Sie, dass die Grenzen nach Land, Bundesstaat und sogar nach Fahrzeug- oder Führerscheinkategorie variieren.",
+    "Behandeln Sie das Ergebnis ausschließlich als Planungshilfe und niemals als Ersatz für ein kalibriertes Gerät, und fahren Sie nicht, wenn Sie unsicher sind."
+  ],
+  "faq": [
+    {
+      "q": "Wie lange braucht der Körper, um vollständig nüchtern zu werden?",
+      "a": "Nachdem Sie aufgehört haben zu trinken, baut die Leber den Alkohol bei einem typischen Erwachsenen mit einer weitgehend konstanten Rate von ungefähr 7 bis 10 Gramm pro Stunde ab, was etwa einem Standardgetränk pro Stunde entspricht. Diese Rate hängt nicht davon ab, wie viel Sie getrunken haben, wie fit Sie sind oder wie dringend Sie es loswerden möchten, denn die Enzyme, die Ethanol metabolisieren, arbeiten mit fester Kapazität. Genau das erklärt auch, warum die sogenannten Mittel nicht wirken: Kaffee, kalte Duschen, Bewegung, Essen und Unruhe verändern Ihr subjektives Befinden, nicht die hepatische Abbaurate. Praktisch bedeutet das, dass eine Person mit einem BAC von 0,08 etwa vier bis fünf Stunden benötigt, bis der Wert wieder auf null liegt, und ein stärkeres Getränk mit höherem Alkoholgehalt verlängert das weiter. Da individuelle Raten schwanken, sollten Sie die Schätzung immer als Untergrenze behandeln und länger warten, als die Zahl nahelegt."
+    },
+    {
+      "q": "Warum ist mein BAC höher als erwartet, gemessen an der Zahl der Getränke?",
+      "a": "Es gibt mehrere häufige Gründe, und selten liegt eine Fehlzählung vor. Die Körpergröße dominiert, denn der BAC wird pro Einheit Körpermasse angegeben, sodass eine Person mit 55 Kilogramm nach identischem Konsum den doppelten BAC-Wert einer Person mit 110 Kilogramm erreichen kann. Das Geschlecht ist der zweite Faktor, da die Standardkorrektur einen Körperwasserfaktor von etwa 0,55 für Frauen und 0,68 für Männer verwendet, was widerspiegelt, dass die meisten Frauen einen höheren Fettanteil und damit weniger Wasser haben, um den Alkohol zu verteilen. Auch Essen zählt: Trinken auf leeren Magen beschleunigt die Aufnahme und erzeugt ein höheres Maximum. Die Getränkestärke wird häufig unterschätzt, denn ein großes Weinglas oder ein doppelter Schnaps können leicht zwei oder drei Standardgetränke sein. Schließlich wird die verstrichene Zeit oft zu kurz angesetzt, weil das Maximum erst deutlich nach dem letzten Getränk auftritt und nicht währenddessen."
+    },
+    {
+      "q": "Kann ich den Alkoholabbau beschleunigen, um fahren zu können?",
+      "a": "Nein, und es ist wichtig, klar zu sagen, dass nichts, was Sie tun, die Rate nennenswert verändert. Die Leber metabolisiert Ethanol über einen spezifischen enzymatischen Weg mit fester Kapazität, und Koffein, kaltes Wasser, eine Dusche, Bewegung, Essen, Antazida, Vitamine und Panik lassen diese Rate im Wesentlichen unverändert. Was einige dieser Maßnahmen sehr wohl verändern, ist Ihr subjektives Gefühl von Wachheit, und das ist durchaus gefährlich, denn sich wach zu fühlen bedeutet nicht, dass Ihr BAC gesunken ist. Wer eine kalte Dusche oder starken Kaffee genommen hat, fühlt sich oft gut, während die Blutalkoholkonzentration weiterhin deutlich über dem Grenzwert liegt. Die einzigen zwei verlässlichen Eingaben sind die Zeit und die konsumierte Menge, und nur die verstrichene Zeit senkt Ihren BAC. Wenn Sie fahren müssen, lautet die richtige Entscheidung nicht, nicht schnell nüchtern zu werden, sondern vorher nicht zu trinken."
+    },
+    {
+      "q": "Was zählt als ein Standardgetränk?",
+      "a": "Ein Standardgetränk ist über die enthaltene Menge reinen Alkohols definiert und nicht über die Größe des Glases, und genau das macht Getränkezählungen über Orte und Länder hinweg so unzuverlässig. In den Vereinigten Staaten ist ein Standardgetränk 14 Gramm Alkohol, was etwa 12 Unzen Bier mit 5 Prozent, 5 Unzen Wein mit 12 Prozent oder 1,5 Unzen Spirituosen mit 40 Prozent entspricht. Das australische Standardgetränk beträgt 10 Gramm, in Großbritannien ist die Einheit 10 Milliliter reinen Alkohol. Der Abstand zwischen den Maßeinheiten ist groß genug, um zu zählen: Ein Glas mit 250 Millilitern Wein zu 14 Prozent enthält rund 28 Gramm Alkohol und damit zwei Standardgetränke, während ein großes 400-Milliliter-Glas Lagerbier mit 5 Prozent nahezu drei enthält. Prüfen Sie immer den Alkoholgehalt und das Volumen, statt Gläser zu zählen."
+    },
+    {
+      "q": "Warum steigt mein BAC nach dem Trinken weiter an?",
+      "a": "Weil die Aufnahmerate eine Zeit lang nach dem letzten Getränk schneller sein kann als die Eliminationsrate. Wenn Sie über längere Zeit getrunken haben, kann Alkohol noch schneller aus Magen und Dünndarm in den Körper gelangen, als die Leber ihn aus dem Blut entfernen kann, sodass Ihre Konzentration nach dem letzten Getränk noch eine Weile weiter steigt. Das Maximum tritt typischerweise irgendwo zwischen 30 und 90 Minuten nach dem Ende des Trinkens auf, also genau dann, wenn viele Menschen fälschlich annehmen, sie seien durch. Das ist die wichtigste Einzelheit für alle, die nach dem Trinken über Fahren nachdenken, denn die verbreitete Intuition, man sei in Ordnung, sobald man sich nüchtern fühle, ist doppelt falsch: Sich nüchtern zu fühlen tritt vor dem Maximum ein, und unter dem Grenzwert zu liegen erfordert anschließend noch mehrere Stunden Warten. Wenn Sie fahren wollen, planen Sie von Anfang an einen nüchternen Fahrer oder ein Taxi ein."
+    },
+    {
+      "q": "Wie genau ist diese Schätzung im Vergleich zu einem Polizeiatemalkoholmessgerät?",
+      "a": "Als Schätzung ist sie brauchbar, als Messung nicht. Formeln dieser Art tragen einen Fehler von mehreren Zehntel Prozent, und an den Rändern wird der Unsicherheitsbereich größer: Unterhalb von etwa 0,02 übersteigt die natürliche Schwankung zwischen Individuen den berechneten Wert, und oberhalb von etwa 0,20 hat eine grobe Schätzung kaum noch praktischen Nutzen. Atemalkoholmessgeräte selbst haben eine Fehlertoleranz von rund 0,03 und können kurz nach dem Trinken durch Alkoholreste im Mund beeinflusst werden, weshalb häufig eine Mundspülung oder eine Wartezeit von etwa fünfzehn Minuten verlangt wird. Eine Blutuntersuchung im Labor misst die Konzentration in einer entnommenen Probe und bleibt die Referenzmethode. Behandeln Sie die hier ermittelte Zahl als Planungsschätzung, um grob zu beantworten, wie lange Sie brauchen, niemals als Beweis darüber, ob Sie sicher fahren, arbeiten oder Geräte bedienen können."
+    }
+  ],
+  "keywords": [
+    "bac rechner",
+    "promillrechner",
+    "blutalkoholgehalt",
+    "blutalkoholgehalt berechnen",
+    "wie lange nüchtern werden",
+    "alkoholabbau rate",
+    "standardgetränke",
+    "promill nach gewicht",
+    "blutalkohol schätzen",
+    "nüchtern fahren schätzung",
+    "gesetzliche promillegrenze",
+    "alkohol einheiten rechner",
+    "promill nach wein",
+    "zeit bis alkohol abgebaut",
+    "getränke in promill umrechnen",
+    "widmark gleichung",
+    "sicher fahren schätzung",
+    "alkohol aufnahme rate",
+    "körperwasser faktor",
+    "wie viele gläser rechner"
+  ],
+  "examples": [
+    {
+      "input": "75 kg männlich, 2 Standardgetränke, 1 Stunde seit dem letzten Getränk",
+      "calculation": "Widmark mit Körperwasserfaktor 0,68, 14 g pro Standardgetränk",
+      "result": "Geschätzter BAC ≈ 0,05 %, Rückgang etwa 0,015 % pro Stunde"
+    },
+    {
+      "input": "60 kg weiblich, 3 Gläser Wein mit 14 % (je 250 ml), 1,5 Stunden",
+      "calculation": "Jedes Glas ≈ 28 g Alkohol; Körperwasserfaktor 0,55",
+      "result": "Geschätzter BAC ≈ 0,16 % — über den meisten gesetzlichen Fahrgrenzen"
+    },
+    {
+      "input": "80 kg männlich, geschätzter BAC 0,08 % zum Berechnungszeitpunkt",
+      "calculation": "Abbaurate ≈ 7–10 g pro Stunde, etwa 0,015 % BAC pro Stunde",
+      "result": "Geschätzte Zeit bis zur Rückkehr auf 0,00 % ≈ 5–6 Stunden, möglicherweise länger"
+    }
+  ],
+  "disclaimer": "Dieser BAC Rechner liefert ausschließlich eine grobe mathematische Schätzung zu Informations- und Planungszwecken. Er ist kein Medizinprodukt, er ist nicht kalibriert und er kann Ihren tatsächlichen Blutalkoholgehalt nicht messen. Der individuelle Stoffwechsel schwankt erheblich und hängt von Nahrungsaufnahme, Medikamenten, Leberfunktion, Körperverteilung und Trinkgewohnheiten ab, sodass der wirkliche Wert deutlich von der Schätzung abweichen kann. Nutzen Sie dieses Tool niemals, um zu entscheiden, ob Sie sicher fahren, Maschinen bedienen, arbeiten, fliegen oder irgendeine Tätigkeit, die ein klares Urteilsvermögen erfordert, ausüben können, und verlassen Sie sich niemals darauf als Schutz gegen Alkohol am Steuer. Nur ein kalibriertes Atemalkoholmessgerät oder eine Laboruntersuchung kann Ihren wirklichen Blutalkoholgehalt feststellen, und das Gesetz in jeder Rechtsordnung geht jeder hier erzeugten Schätzung vor."
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Calculateur de Notes",
+  "seoTitle": "Calculateur de Notes – GPA et Note d'Examen Final",
+  "quickAnswer": "Saisissez vos notes de devoirs et d'examens avec leurs coefficients pour voir votre moyenne actuelle et calculer la note nécessaire à l'examen final pour atteindre un objectif. Fonctionne dans votre navigateur, sans inscription.",
+  "seoDescription": "Calculateur de notes gratuit pour élèves et enseignants. Calculez les notes pondérées, la GPA et la note minimale d'examen final.",
+  "seoKeywords": "Calculez vos notes, votre moyenne cumulative et le score final de l'examen requis. Calculateur de notes en ligne gratuit pour les étudiants et les enseignants.",
+  "intro": "Vous vous demandez ce dont vous avez besoin à l'examen final pour obtenir un A? Vous essayez de déterminer votre note actuelle à mi-parcours du semestre? Notre calculateur de notes élimine le stress lié au suivi de vos résultats scolaires. Entrez vos devoirs, quiz, tests et leurs poids ou points respectifs, et la calculatrice affiche instantanément votre note globale actuelle. Vous pouvez également définir une note cible et savoir exactement de quel score vous avez besoin sur les évaluations restantes pour atteindre cet objectif. Que vous soyez un lycéen qui vise l'université, un étudiant qui protège votre GPA ou un parent qui aide votre enfant à rester au top de ses études, cet outil vous donne de la clarté et du contrôle sur vos résultats scolaires.",
+  "whatIs": "Un calculateur de notes est un outil académique qui calcule la note actuelle d'un étudiant dans un cours en fonction des scores obtenus sur des devoirs individuels, des quiz, des tests et d'autres évaluations. Il existe deux types principaux: un simple calculateur basé sur des points qui divise le total des points gagnés par le total des points possibles, et un calculateur de notes pondérées qui tient compte de différentes catégories (comme les devoirs, les examens intermédiaires, les finales) portant différents pourcentages de la note finale. L'approche pondérée est plus courante dans l'enseignement supérieur, où un examen final peut valoir 40% de la note alors que les devoirs ne représentent que 10%. Un bon calculateur de notes vous permet également de projeter les notes futures en saisissant des scores hypothétiques sur les travaux à venir, vous aidant à planifier efficacement votre stratégie d'étude. Certains calculateurs de notes avancés s'intègrent aux échelles de notation institutionnelles et mappent automatiquement les scores en pourcentage aux notes alphabétiques ou aux points GPA. Ils peuvent également inverser-calculer — étant donné une note finale cible, l'outil vous indique le score minimum dont vous avez besoin pour les cours restants. Cette capacité de planification de scénarios rend le calculateur de notes inestimable pendant la semaine des finales et tout au long du semestre.",
+  "howToUse": [
+    "Commencez par saisir l'échelle de notation utilisée par votre classe (pourcentage, note alphabétique ou échelle GPA)",
+    "Ajoutez chaque évaluation par son nom, en entrant le score que vous avez reçu et le total de points possible",
+    "Si votre cours utilise des catégories pondérées, attribuez chaque évaluation à sa catégorie (devoirs, quiz, examen, etc.)",
+    "Entrez le poids de chaque catégorie comme spécifié dans votre programme de cours",
+    "Affichez votre note actuelle sous forme de pourcentage et de lettre",
+    "Utilisez le \" De quoi ai-je besoin?'fonctionnalité pour entrer une note cible et voir de quel score vous avez besoin pour le travail restant"
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre une notation basée sur des points et une notation pondérée?",
+      "a": "Dans un système basé sur des points, chaque point de chaque mission a un poids égal — vous divisez simplement le total des points gagnés par le total des points possibles. Dans un système pondéré, différentes catégories contribuent différents pourcentages à votre note finale. Par exemple, les devoirs peuvent être de 20%, les quiz de 30% et l'examen final de 50%. Deux élèves pourraient avoir le même total de points mais des notes pondérées différentes si l'un d'eux réussissait mieux sur des éléments fortement pondérés. La plupart des cours universitaires utilisent une notation pondérée, c'est pourquoi il est crucial de comprendre la répartition de votre programme."
+    },
+    {
+      "q": "Puis-je calculer ce dont j'ai besoin à l'examen final?",
+      "a": "Oui, c'est l'une des utilisations les plus populaires du calculateur de notes. Entrez toutes vos notes actuelles et leurs poids, puis définissez votre note finale cible. La calculatrice fonctionnera à rebours pour vous indiquer le score minimum dont vous avez besoin à l'examen final (ou à toute évaluation restante) pour atteindre cet objectif. Cela vous aide à prioriser le temps d'étude — si vous avez déjà un A, vous n'aurez peut-être besoin que d'un C en finale pour le maintenir, mais si vous êtes à la limite, vous saurez exactement à quel point vous devez pousser."
+    },
+    {
+      "q": "Comment puis-je gérer le crédit supplémentaire dans la calculatrice?",
+      "a": "Des crédits supplémentaires peuvent être saisis sous forme d'affectation lorsque les points gagnés dépassent les points possibles, ou sous forme de bonus autonome. Si votre professeur ajoute des points de crédit supplémentaires à votre total, entrez-le simplement comme devoir avec les points bonus. Si des crédits supplémentaires sont intégrés à un devoir existant (comme des questions bonus sur un test), entrez le score réel que vous avez reçu, y compris le bonus. La calculatrice gérera correctement les calculs de toute façon."
+    },
+    {
+      "q": "Cela fonctionne-t-il aussi pour le calcul de la moyenne cumulative?",
+      "a": "Bien que ce calculateur se concentre sur les notes individuelles des cours, la note alphabétique qu'il génère peut être convertie en GPA à l'aide de l'échelle standard 4.0 (A=4.0, B=3.0, etc.). Pour une moyenne cumulative sur plusieurs cours, vous devez prendre en compte les heures de crédit pour chaque cours. Certaines versions du calculateur de notes incluent un mode GPA dans lequel vous pouvez saisir tous vos cours, leurs heures de crédit et leurs notes alphabétiques pour calculer votre moyenne semestrielle ou cumulative."
+    },
+    {
+      "q": "Mon école utilise une échelle de notation différente. Puis - je encore l'utiliser?",
+      "a": "Absolument. Le calculateur de notes prend en charge les échelles de notation personnalisées. Alors que la valeur par défaut utilise l'échelle américaine standard (90% = A, 80% = B, etc.), vous pouvez ajuster le pourcentage minimum pour chaque note de lettre en fonction de la politique de votre établissement. Certaines écoles utilisent une échelle de 7 points (93%+ pour un A), tandis que d'autres utilisent une échelle de 10 points. Les utilisateurs internationaux peuvent définir leurs propres seuils pour correspondre à des systèmes tels que la classification de Première classe/Deuxième classe supérieure du Royaume-Uni ou des systèmes basés sur des pourcentages utilisés dans de nombreux pays."
+    }
+  ],
+  "disclaimer": "Ce calculateur de notes fournit des estimations. Les notes réelles peuvent varier en fonction des politiques de notation de votre établissement.",
+  "keywords": [
+    "calculateur de notes",
+    "Calculateur GPA",
+    "calculateur de note finale",
+    "calculateur de notes pondérées",
+    "calculateur de notes en ligne",
+    "calculateur de notes des étudiants",
+    "calculateur de notes semestrielles",
+    "calculateur de notes de cours",
+    "calculatrice de niveau collégial",
+    "calculatrice GPA au lycée",
+    "calculateur de notes de test",
+    "calculateur de notes d'examen",
+    "calculateur de notes de classe",
+    "calculateur de note en pourcentage",
+    "calculateur de moyenne scolaire",
+    "calculateur de score",
+    "calculatrice académique",
+    "calculateur d'examen final"
+  ],
+  "examples": [
+    {
+      "input": "125 × 4 + 68 ÷ 2",
+      "calculation": "PDEMDA: 125×4=500, 68÷2=34, 500+34=534",
+      "result": "534"
+    },
+    {
+      "input": "√144 + 3²",
+      "calculation": "√144=12, 3²=9, 12+9=21",
+      "result": "21"
+    },
+    {
+      "input": "15% sur 240 + 8% sur 350",
+      "calculation": "0.15×240=36, 0.08×350=28, 36+28=64",
+      "result": "64"
+    }
+  ]
+}

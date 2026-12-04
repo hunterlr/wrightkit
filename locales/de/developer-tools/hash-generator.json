@@ -1,0 +1,76 @@
+{
+  "title": "Hashgenerator",
+  "seoTitle": "Hashgenerator",
+  "seoDescription": "Kostenloser Online-Hash-Generator - Entwicklertools-Tool. Generieren Sie SHA-1-, SHA-256- und SHA-384-Hashes aus beliebigen Texten.",
+  "seoKeywords": "Hash-Generator, SHA-1, SHA-256, SHA-384, kryptografischer Hash, subtile Verschlüsselung API",
+  "intro": "Erzeugen Sie sofort kryptografische Hashes mit unserem kostenlosen Online-Hash-Generator. Berechnen Sie MD5, SHA-1, SHA-256, SHA-384, SHA-512 und andere Hash-Werte aus Text- oder Dateieingaben. Dieses unverzichtbare Werkzeug für Entwickler, Sicherheitsexperten und die Überprüfung der Datenintegrität unterstützt mehrere Hash-Algorithmen mit sofortigen Ergebnissen. Verwenden Sie es, um die Dateiintegrität zu überprüfen, Prüfsummen zu generieren, Passwörter für Tests zu hashen, eindeutige Identifikatoren zu erstellen oder mehr über kryptografisches Hashing zu erfahren. Das Tool verarbeitet alles lokal in Ihrem Browser – Ihre sensiblen Daten verlassen niemals Ihr Gerät, was vollständige Sicherheit und Privatsphäre für vertrauliche Eingaben gewährleistet.",
+  "whatIs": "Der Hash-Generator ist ein kryptografisches Werkzeug, das Hash-Digests aus eingegebenem Text oder Dateien unter Verwendung verschiedener Hash-Algorithmen berechnet. Unterstützte Algorithmen umfassen MD5 (128-Bit, veraltet), SHA-1 (160-Bit, veraltet), die SHA-2-Familie: SHA-224, SHA-256, SHA-384, SHA-512 (aktueller Standard), die SHA-3-Familie: SHA3-224, SHA3-256, SHA3-384, SHA3-512 (neuester Standard) und RIPEMD-160. Das Werkzeug akzeptiert Texteingaben direkt im Editor oder Datei-Uploads per Drag-and-Drop oder Dateiauswahl. Bei Dateien verwendet es die FileReader-API, um den Inhalt zu lesen und zu hashen, ohne ihn auf einen Server hochzuladen. Die Ausgabe wird im Hexadezimalformat mit Optionen für Großbuchstaben, Kleinbuchstaben und Byte-Array-Darstellungen angezeigt. Das Werkzeug unterstützt auch die HMAC-Generierung (Hash-based Message Authentication Code), wenn ein geheimer Schlüssel bereitgestellt wird. Das Werkzeug wird kontinuierlich aktualisiert, um die neuesten Standards und Spezifikationen zu unterstützen und so die Kompatibilität mit modernen Webentwicklungs-Workflows und bewährten Verfahren in der gesamten Branche sicherzustellen.",
+  "howToUse": [
+    "Öffnen Sie den Hash-Generator in Ihrem Browser — keine Installation oder Registrierung erforderlich.",
+    "Wählen Sie den gewünschten Hash-Algorithmus aus dem Dropdown-Menü (SHA-256 wird für die meisten Anwendungsfälle empfohlen).",
+    "Geben Sie Ihren Text in das Eingabefeld ein oder laden Sie eine Datei über die Dateiauswahl oder per Drag-and-Drop hoch.",
+    "Wenn Sie den HMAC-Modus verwenden, geben Sie Ihren geheimen Schlüssel in das Schlüsselfeld ein.",
+    "Der Hash wird sofort während der Eingabe berechnet — kein Klick auf einen Button für die Texteingabe nötig.",
+    "Kopieren Sie den generierten Hash-Wert mit der Kopier-Schaltfläche in Ihre Zwischenablage."
+  ],
+  "faq": [
+    {
+      "q": "Ist der Hash-Generator kostenlos nutzbar?",
+      "a": "Ja, dieses Tool ist völlig kostenlos, ohne Nutzungsbeschränkungen, ohne Kontoerfordernis und ohne Premium-Funktionen. Sie können unbegrenzt viele Hashes mit jedem unterstützten Algorithmus generieren. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser, sodass es sich für das Hashing vertraulicher Daten ohne Datenschutzbedenken eignet."
+    },
+    {
+      "q": "Welchen Hash-Algorithmus sollte ich verwenden?",
+      "a": "Für sicherheitskritische Anwendungen wie das Hashing von Passwörtern verwenden Sie SHA-256 oder SHA-512. Für die Dateiintegritätsprüfung ist SHA-256 der aktuelle Industriestandard. MD5 und SHA-1 werden aus Kompatibilitätsgründen mit älteren Systemen bereitgestellt, sollten aber nicht für Sicherheitszwecke verwendet werden, da sie bekannte Kollisionsschwachstellen aufweisen. SHA-3 ist der neueste Standard und bietet die höchste Sicherheitsmarge."
+    },
+    {
+      "q": "Werden meine Daten privat gehalten?",
+      "a": "Absolut. Das gesamte Hashing erfolgt lokal in Ihrem Browser mit JavaScript. Es werden keine Text- oder Dateidaten an einen Server übertragen. Dadurch ist das Tool sicher für das Hashing vertraulicher Informationen wie Passwörter, persönlicher Daten oder proprietärer Inhalte. Das Tool funktioniert nach dem ersten Laden der Seite auch offline."
+    },
+    {
+      "q": "Kann ich große Dateien hashen?",
+      "a": "Ja, das Tool kann Dateien beliebiger Größe hashen, die nur durch den verfügbaren Arbeitsspeicher Ihres Browsers begrenzt ist. Bei sehr großen Dateien (über 100 MB) kann die Verarbeitung einige Sekunden dauern. Die Datei wird mit der FileReader-API gelesen und in Blöcken verarbeitet, um ein Einfrieren der Browseroberfläche zu vermeiden."
+    },
+    {
+      "q": "Was ist HMAC und wann sollte ich es verwenden?",
+      "a": "HMAC (Hash-basierter Nachrichten-Authentifizierungscode) kombiniert eine Hash-Funktion mit einem geheimen Schlüssel, um sowohl Datenintegrität als auch Authentifizierung zu gewährleisten. Verwenden Sie HMAC, wenn Sie überprüfen müssen, dass eine Nachricht nicht verändert wurde UND dass sie von jemandem stammt, der den geheimen Schlüssel kennt. Typische Anwendungsfälle sind die Signierung von API-Anfragen, die Generierung von JWT-Tokens und Nachrichtenauthentifizierungsprotokolle."
+    },
+    {
+      "q": "Kann ich mit diesem Tool eine Datei-Prüfsumme überprüfen?",
+      "a": "Ja, laden Sie einfach die Datei hoch, wählen Sie denselben Algorithmus, der zur Generierung der ursprünglichen Prüfsumme verwendet wurde, und vergleichen Sie den Ausgabe-Hash mit der angegebenen Prüfsumme. Wenn sie übereinstimmen, wurde die Datei nicht verändert. Dies wird häufig verwendet, um heruntergeladene Softwarepakete, ISO-Images und andere verteilte Dateien zu überprüfen."
+    }
+  ],
+  "keywords": [
+    "Hash-Generator online",
+    "SHA-1-Generator",
+    "SHA-256-Generator",
+    "SHA-384-Generator",
+    "kryptografischer Hash",
+    "SubtleCrypto API",
+    "Hash-Rechner",
+    "Prüfsummengenerator",
+    "Passwort-Hash",
+    "Datenintegrität",
+    "kostenloses Online-Tool",
+    "Rechner",
+    "SHA-Hash online",
+    "Datei-Fingerabdruck",
+    "sicheres Hash-Tool"
+  ],
+  "examples": [
+    {
+      "input": "Text: hello, Algorithmus: SHA-256",
+      "calculation": "UTF-8 kodieren → SHA-256-Kompressionsfunktion → 256-Bit-Digest → Hex",
+      "result": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    },
+    {
+      "input": "Text: hello, Algorithmus: MD5",
+      "calculation": "Auf 512-Bit-Blöcke auffüllen → MD5-Runden → 128-Bit-Digest",
+      "result": "5d41402abc4b2a76b9719d911017c592"
+    },
+    {
+      "input": "Datei: [binary data 1KB], Algorithmus: SHA-1",
+      "calculation": "Dateichunks streamen → SHA-1-Kompression → 160-Bit-Digest",
+      "result": "aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Generador de Datos de Prueba",
+  "seoTitle": "Generador de Datos de Prueba",
+  "seoDescription": "Genere datos de prueba realistas que incluyan nombres, correos electrónicos, direcciones, números de teléfono",
+  "seoKeywords": "generador de datos de prueba, generador de datos falsos, datos simulados, datos de muestra, creador de datos de prueba, datos ficticios, datos de pruebas de desarrollo",
+  "intro": "Genere datos de prueba realistas y personalizables para desarrollo y control de calidad con nuestro generador gratuito de datos de prueba en línea. Ya sea que esté creando archivos de semillas de base de datos, poblando entornos de demostración, creando respuestas simuladas de API o preparando conjuntos de datos para pruebas de carga, esta herramienta le ahorra horas de entrada manual de datos. Genere nombres, direcciones, correos electrónicos, números de teléfono, fechas, números de tarjeta de crédito, nombres de empresas, texto lorem ipsum y docenas de otros tipos de datos — todos con formato adecuado y valores realistas. Establezca el número de registros, elija su formato de salida (JSON, CSV, SQL o matriz de JavaScript) y personalice las opciones de campo para que coincidan con su esquema. Los datos generados son perfectos para pruebas unitarias, pruebas de integración, creación de prototipos de UI y desarrollo de bases de datos. Todos los datos se generan localmente en su navegador — nunca se transmiten datos a ningún servidor.",
+  "whatIs": "Un Generador de Datos de Prueba es una herramienta de desarrollo que crea datos ficticios y realistas para su uso en pruebas de software, desarrollo de aplicaciones, entornos de demostración y siembra de bases de datos. Al construir y probar aplicaciones, los desarrolladores necesitan datos representativos que imiten patrones del mundo real sin utilizar información real sensible de bases de datos de producción. Un buen generador de datos de prueba produce datos que siguen formatos y patrones realistas: nombres que parecen legítimos, direcciones que siguen las reglas de formato postal, direcciones de correo electrónico con estructuras de dominio válidas, fechas dentro de rangos plausibles y valores numéricos con restricciones adecuadas. Nuestro generador de datos de prueba en línea gratuito admite más de 40 tipos de datos organizados en categorías que incluyen información personal (nombres, géneros, edades, fechas de nacimiento), datos de contacto (correos electrónicos, números de teléfono, direcciones), datos financieros (números de tarjetas de crédito, monedas, números de cuenta), datos de Internet (URLs, direcciones IP, agentes de usuario, UUIDs), contenido de texto (lorem ipsum, oraciones, párrafos) y datos técnicos (booleanos, números, colores). Puede configurar la cantidad de registros, seleccionar el formato de salida (JSON, CSV, sentencias SQL INSERT o matrices de JavaScript) y personalizar campos de datos individuales. Todo se ejecuta localmente en su navegador para una privacidad completa.",
+  "howToUse": [
+    "Explore o busque los tipos de datos disponibles y seleccione los campos que desea incluir en su conjunto de datos de prueba. Cada campo produce valores realistas y correctamente formateados.",
+    "Configura ajustes opcionales para cada campo, como rangos de fechas, mínimos y máximos de números, formatos de nombres o restricciones de longitud de texto.",
+    "Establezca la cantidad de registros que desea generar usando el control de cantidad. Puede generar desde uno hasta miles de registros.",
+    "Elige tu formato de salida preferido entre JSON, CSV, sentencias SQL INSERT, arrays de JavaScript, o texto plano.",
+    "Haga clic en el botón generar para crear sus datos de prueba, luego cópielos al portapapeles o descárguelos como archivo para usar en su proyecto."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tipos de datos de prueba puedo generar?",
+      "a": "Nuestro generador de datos de prueba admite más de 40 tipos de datos diferentes en múltiples categorías. Los datos personales incluyen nombres, apellidos, nombres completos, géneros, edades, fechas de nacimiento y títulos laborales. Los datos de contacto incluyen direcciones de correo electrónico, números de teléfono, direcciones postales, ciudades, estados, códigos postales y países. Los datos financieros incluyen números de tarjetas de crédito, códigos CVV, monedas, precios y números de cuenta. Los datos de Internet incluyen URL, nombres de dominio, direcciones IP, direcciones MAC, cadenas de agente de usuario y UUID. Los datos de texto incluyen lorem ipsum, oraciones aleatorias, párrafos y palabras. Los datos técnicos incluyen booleanos, enteros, flotantes, colores hexadecimales y datos binarios."
+    },
+    {
+      "q": "¿Los datos generados son realistas?",
+      "a": "Sí, el generador utiliza listas de palabras cuidadosamente seleccionadas, reglas de formato realistas y lógica contextual para producir datos que se asemejan mucho a los valores del mundo real. Los nombres se extraen de bases de datos comunes de nombres y apellidos, las direcciones siguen patrones de formato postal reales y las direcciones de correo electrónico utilizan nombres de dominio plausibles. Sin embargo, los datos son completamente ficticios: los nombres generados no corresponderán a personas reales, los números de tarjetas de crédito generados pasan el algoritmo de Luhn pero no se pueden usar para transacciones reales, y las direcciones generadas pueden no corresponder a ubicaciones reales. Esto hace que los datos sean seguros para pruebas sin preocupaciones de privacidad."
+    },
+    {
+      "q": "¿Cuántos registros puedo generar a la vez?",
+      "a": "Puede generar hasta varios miles de registros en una sola operación. El límite exacto depende de la memoria de su navegador y la complejidad de los campos de datos seleccionados. Para la mayoría de los casos de uso, generar 100, 500 o 1000 registros funciona sin problemas. Si necesita conjuntos de datos más grandes, considere generar en lotes y combinar los archivos de salida. Las generaciones muy grandes (más de 10 000 registros) pueden causar ralentizaciones del navegador o falta de respuesta temporal durante el procesamiento."
+    },
+    {
+      "q": "¿Puedo personalizar el formato de campos específicos?",
+      "a": "Sí, la mayoría de los campos de datos admiten opciones de personalización para cumplir con sus requisitos específicos. Por ejemplo, puede configurar campos de fecha para generar valores dentro de un rango específico, campos numéricos para producir valores entre un mínimo y un máximo, campos de nombre para generar solo nombres de pila o incluir segundos nombres, y campos de texto para controlar el recuento de palabras o la longitud del párrafo. Estas opciones de personalización garantizan que los datos generados coincidan exactamente con su esquema o necesidades de prueba. Las opciones de configuración se muestran en el panel de detalles del campo cuando selecciona un tipo de datos específico."
+    },
+    {
+      "q": "¿Los datos de prueba se mantienen privados?",
+      "a": "Sí, absolutamente. Toda la generación de datos se realiza localmente dentro de su navegador utilizando JavaScript. No se transmite ningún dato a ningún servidor, no se almacena en ninguna base de datos ni se comparte de ninguna manera. Puede verificar esto monitoreando la actividad de red de su navegador mientras usa la herramienta — no se envían solicitudes a servidores externos. Esto hace que la herramienta sea completamente segura para generar datos que coincidan con su esquema de producción o que incluyan nombres de campos sensibles, ya que nada sale nunca de su dispositivo."
+    }
+  ],
+  "keywords": [
+    "generador de datos de prueba",
+    "generador de datos falsos",
+    "datos simulados",
+    "datos de muestra",
+    "datos ficticios",
+    "creador de datos de prueba",
+    "generador de datos aleatorios",
+    "pruebas de desarrollo",
+    "datos de prueba de control de calidad",
+    "siembra de base de datos",
+    "datos de prototipo",
+    "generador de nombres falsos",
+    "generador de correos electrónicos falsos",
+    "datos de prueba en línea",
+    "datos mock de API",
+    "herramienta generadora de datos",
+    "herramientas de prueba",
+    "herramientas para desarrolladores"
+  ],
+  "examples": [
+    {
+      "input": "Esquema: {name: firstName, email: email, age: int(18-65)} × 5 filas",
+      "calculation": "Generar por tipo → firstName: aleatorio, email: formato, age: rango",
+      "result": "5 registros falsos realistas con combinaciones válidas de nombre/correo/edad"
+    },
+    {
+      "input": "Tipo: uuid × 10",
+      "calculation": "Generar UUIDs RFC4122 v4 → Hexadecimal aleatorio",
+      "result": "3f9d2a1b-..., 7c4e8f2a-..., (10 UUIDs únicos)"
+    }
+  ]
+}

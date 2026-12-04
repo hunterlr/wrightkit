@@ -1,0 +1,66 @@
+{
+  "title": "Palindrome Checker",
+  "seoTitle": "Palindrome Checker - Free Online Tool",
+  "seoDescription": "Check if a word, phrase, or number is a palindrome. Ignores spaces, punctuation, and case for accurate results.",
+  "seoKeywords": "palindrome checker, palindrome detector, check palindrome, palindrome validator, palindrome test, word palindrome",
+  "intro": "A palindrome reads the same forwards and backwards -- like racecar, madam, or A man a plan a canal Panama. This tool checks whether any word, phrase, or sentence is a palindrome in an instant. It ignores spaces, punctuation, and letter casing so you get an accurate check regardless of how the text is formatted. Whether you are a word puzzle enthusiast, a teacher creating language exercises, or just curious if that clever phrase you thought of actually works as a palindrome, this checker gives you a definitive answer with a single click. Enter any text and immediately see if it is a palindrome, along with the cleaned version that was analyzed so you can verify the result yourself.",
+  "whatIs": "A palindrome is a word, phrase, number, or sequence of characters that reads identically from left to right and right to left. The word comes from Greek roots: palin (again) and dromos (direction). Palindromes exist in virtually every language and have fascinated people for thousands of years. The earliest known palindromes date back to ancient Greece, and the form has been used in poetry, music, DNA sequences, and recreational mathematics. This checker normalizes input by removing all non-alphanumeric characters and converting to lowercase, then compares the cleaned string to its reverse. This means Racecar, racecar, and R-A-C-E-C-A-R all return as palindromes. The tool handles single words, full sentences with punctuation and spaces, and even numeric palindromes like 12321. It also detects near-palindromes -- text that becomes a palindrome with just one character change -- which can be useful for puzzle creation.",
+  "howToUse": [
+    "Type or paste the word, phrase, or sentence you want to check into the input field.",
+    "Click the Check button to analyze your text for palindrome properties.",
+    "View the result: the tool tells you whether your text is a palindrome and shows the normalized version.",
+    "Try variations by adding or removing characters to see how it affects palindrome status.",
+    "Use the reverse display to visually compare your text forwards and backwards."
+  ],
+  "faq": [
+    {
+      "q": "Do spaces and punctuation affect the palindrome check?",
+      "a": "No, the tool strips out all spaces, punctuation, and special characters before checking. This means A man, a plan, a canal: Panama counts as a palindrome, which is how palindromic phrases are traditionally evaluated. If you want a strict character-by-character check including spaces and punctuation, you would need a different mode, but for standard palindrome checking, ignoring non-alphanumeric characters is the convention."
+    },
+    {
+      "q": "Can numbers be palindromes?",
+      "a": "Absolutely. Numeric palindromes like 12321 or 1331 are valid and work the same way as word palindromes. Some people collect palindromic dates (like 02/02/2020) or palindromic times. The tool handles both text and numeric input seamlessly, so you can check any combination of letters and numbers."
+    },
+    {
+      "q": "What is the longest known palindrome in English?",
+      "a": "There is no single longest palindrome because you can construct arbitrarily long ones. The longest known single-word palindrome in English is considered to be saippuakivikauppias (a Finnish soap seller), though it is borrowed. For constructed phrases, authors have created palindromes thousands of characters long. The tool can handle very long inputs, so feel free to test ambitious creations."
+    },
+    {
+      "q": "Are palindromes used in anything besides word puzzles?",
+      "a": "Yes, palindromic structures appear in molecular biology (palindromic DNA sequences are recognition sites for restriction enzymes), music (crab canons that sound the same forwards and backwards), and architecture. Compact discs read data in a palindromic-like pattern. So while this tool is great for language fun, the concept of palindromes extends well beyond word games."
+    },
+    {
+      "q": "Can I use this to help create palindromes?",
+      "a": "The tool is a checker, not a generator, but it is still useful for creation. Start with a word or phrase, check it, then adjust characters based on the result. If the tool shows it is not a palindrome, you can see where the mismatch occurs and tweak accordingly. Many palindrome creators work by iteration -- write, check, revise, repeat -- and this tool makes that loop fast."
+    }
+  ],
+  "keywords": [
+    "palindrome checker",
+    "palindrome detector",
+    "check palindrome online",
+    "palindrome validator",
+    "palindrome test tool",
+    "word palindrome",
+    "phrase palindrome",
+    "number palindrome",
+    "palindrome finder",
+    "reverse text check",
+    "palindrome tool",
+    "symmetrical word",
+    "palindrome game",
+    "language palindrome",
+    "palindrome example"
+  ],
+  "examples": [
+    {
+      "input": "Text: racecar",
+      "calculation": "Compare position 0 vs 6, 1 vs 5, 2 vs 4, 3 is center, all match",
+      "result": "Palindrome confirmed, racecar reads same forwards and backwards"
+    },
+    {
+      "input": "Text: hello world",
+      "calculation": "Compare h vs d, mismatch at first comparison",
+      "result": "Not a palindrome (h does not equal d)"
+    }
+  ]
+}

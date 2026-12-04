@@ -1,0 +1,79 @@
+{
+  "title": "Calculadora de tasa de interés efectiva",
+  "seoTitle": "Calculadora de tasa de interés efectiva",
+  "seoDescription": "Calcule la tasa de interés efectiva (APY) a partir de cualquier tasa nominal y frecuencia de capitalización.",
+  "seoKeywords": "calculadora de tasa de interés efectiva, calculadora APY, calculadora APR, tasa anual efectiva, tasa de interés nominal, períodos compuestos, tasa de interés real, fórmula de tasa efectiva, calculadora EAR, rendimiento porcentual anual, tasa de interés real, costo real del préstamo, rendimiento efectivo de la inversión, tasa compuesta continua",
+  "intro": "¿Confundido por la diferencia entre la tasa de interés anunciada y lo que realmente paga o gana? La tasa nominal por sí sola no cuenta la historia completa; la frecuencia de capitalización puede cambiar significativamente el costo real de un préstamo o el verdadero retorno de una inversión. Nuestra Calculadora de Tasas de Interés Efectivas elimina la confusión al convertir cualquier tasa de interés anual nominal en su tasa anual efectiva (TIR o APY). Simplemente ingrese la tasa nominal y seleccione la frecuencia con la que se capitalizan los intereses: anual, semestral, trimestral, mensual, semanal o incluso de forma continua. La herramienta le muestra instantáneamente la tasa anual efectiva, que refleja el verdadero costo o rendimiento anual cuando se tiene en cuenta la capitalización. Ya sea que esté comparando las tasas APR de las tarjetas de crédito con diferentes períodos compuestos, evaluando ofertas de préstamos que anuncian tasas nominales bajas o calculando el rendimiento real de un bono o CD, esta herramienta le brinda el número exacto que necesita para realizar comparaciones financieras confiables.",
+  "whatIs": "La tasa de interés efectiva (también llamada tasa anual efectiva, EAR o rendimiento porcentual anual, APY) es la tasa de interés real que paga o gana cuando se toma en cuenta la capitalización. Si bien la tasa de interés anual nominal (o declarada) ignora el efecto de capitalización dentro del año — la tasa efectiva lo incorpora, lo que le brinda una imagen mucho más precisa de los costos y rendimientos reales. La fórmula para la tasa anual efectiva es: EAR = (1 + r/n)^n-1, donde r es la tasa de interés anual nominal (como decimal) y n son los períodos compuestos por año. Para la composición continua, la fórmula se convierte en EAR = e ^ r-1. He aquí por qué esto es importante en la práctica: un préstamo anunciado con un interés nominal del 12% compuesto mensualmente en realidad le cuesta un 12,68% anual. Una tarjeta de crédito al 18% APR compuesto diariamente tiene una tasa efectiva del 19.72%. Y una cuenta de ahorros que ofrece un 5.00% compuesto diariamente en realidad rinde un 5.13% APY. Estas diferencias pueden parecer pequeñas en términos porcentuales, pero en un préstamo de $30,000 durante 5 años, ese 0.68% adicional se traduce en más de $1,000 en intereses adicionales. La tasa efectiva es particularmente importante cuando se comparan productos financieros con diferentes frecuencias de capitalización. Dos préstamos pueden anunciar un interés del 8%, pero uno compuesto trimestralmente tiene una tasa efectiva del 8.24%, mientras que otro compuesto mensualmente es del 8.30%. Esa diferencia aparentemente menor puede significar cientos o miles de dólares durante la vigencia de un préstamo. Para las inversiones, una tasa efectiva más alta significa más dinero en su bolsillo. Para los préstamos, una tasa efectiva más baja significa menos dinero de su bolsillo. Nuestra calculadora hace que estas comparaciones sean instantáneas y sin esfuerzo.",
+  "howToUse": [
+    "Ingrese la tasa de interés anual nominal según lo establecido por su prestamista o en su producto de inversión (por ejemplo, tasa anunciada del 8.5% APR o 5.00% APY)",
+    "Seleccione la frecuencia de capitalización en el menú desplegable: capitalización anual, semestral, trimestral, mensual, semanal, diaria o continua",
+    "La calculadora calcula y muestra instantáneamente la tasa anual efectiva usando la fórmula EAR = (1 + r/n)^n - 1",
+    "Compare varios productos cambiando la frecuencia de capitalización: vea cómo la capitalización mensual versus diaria cambia la tasa efectiva en la misma cifra nominal",
+    "Utilice la tasa efectiva para hacer comparaciones de manzanas con manzanas entre préstamos o inversiones que anuncian diferentes tasas nominales con diferentes programas de capitalización",
+    "Para escenarios avanzados, cambie al modo de capitalización continua para ver la tasa efectiva máxima teórica para cualquier tasa nominal dada (usando EAR = e ^ r-1)"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre la tasa nominal y la tasa efectiva?",
+      "a": "La tasa nominal (también llamada tasa establecida o tasa anunciada) es la tasa de interés anual antes de contabilizar la capitalización dentro del año. La tasa efectiva (EAR o APY) es la tasa anual verdadera después de que se tenga en cuenta la capitalización. Por ejemplo, una tasa nominal del 10% compuesta semestralmente da una tasa efectiva del 10.25%, porque usted gana intereses sobre los intereses después de 6 meses. Cuanto más frecuente sea la capitalización, mayor será la tasa efectiva en relación con la tasa nominal. Con la capitalización anual, las tasas nominales y efectivas son idénticas. Con capitalización mensual o diaria, la tasa efectiva siempre es más alta que la tasa nominal."
+    },
+    {
+      "q": "¿Por qué es importante la tasa de interés efectiva al comparar préstamos?",
+      "a": "Los prestamistas a menudo anuncian la tasa nominal porque parece más baja y más atractiva para los prestatarios. Sin embargo, la tasa efectiva revela el verdadero costo de los préstamos. Dos préstamos anunciados a la misma tasa nominal del 7% pueden tener tasas efectivas muy diferentes si uno se compone trimestralmente (7,19% efectivo) y el otro se compone diariamente (7,25% efectivo). Sobre una hipoteca de 3 200,000 durante 30 años, esa diferencia del 0.06% equivale a varios miles de dólares en intereses adicionales. Siempre convierta a tasas efectivas antes de comparar ofertas de préstamos para asegurarse de que está haciendo una comparación de manzanas con manzanas y eligiendo la opción genuinamente más barata."
+    },
+    {
+      "q": "¿En qué se diferencia APY de APR?",
+      "a": "La TAE (Tasa Porcentual Anual) generalmente se refiere a la tasa nominal cotizada para préstamos, y puede incluir o no ciertas tarifas según la jurisdicción. APY (Rendimiento Porcentual Anual) es la tasa efectiva de ahorro e inversión, que representa la capitalización. Una tarjeta de crédito puede mostrar una APR del 18% compuesta diariamente, lo que equivale a aproximadamente un APY del 19.72%. Una cuenta de ahorros puede anunciar un APY del 5.00%, que ya refleja la tasa efectiva. Al comparar dos productos financieros — ya sean préstamos o inversiones, siempre convierta ambos a tasas efectivas (EAR / APY) para una comparación justa."
+    },
+    {
+      "q": "¿Qué es la capitalización continua y cuándo se usa?",
+      "a": "La capitalización continua representa la frecuencia máxima teórica de capitalización: el interés se calcula y se agrega al capital en cada instante posible —  La fórmula es EAR = e ^ r-1, donde e es el número de Euler (aproximadamente 2,71828). En la práctica, los consumidores rara vez utilizan la capitalización continua, pero aparece en matemáticas financieras avanzadas, modelos de precios de opciones y ciertos cálculos teóricos. Para una tasa nominal del 10%, la capitalización continua da una tasa efectiva del 10,517%, solo marginalmente más alta que la capitalización diaria del 10,516%. Nuestra calculadora incluye esta opción con fines educativos y analíticos."
+    },
+    {
+      "q": "¿Puede la tasa efectiva ser inferior a la tasa nominal?",
+      "a": "No, la tasa efectiva nunca puede ser inferior a la tasa nominal; siempre es igual o mayor que la tasa nominal. La única vez que son iguales es con capitalización anual (n=1). Para cualquier frecuencia de capitalización superior a una vez al año, la tasa efectiva excede la tasa nominal porque está ganando o pagando intereses sobre intereses. La relación se rige por la fórmula EAR = (1 + r/n)^n-1, y matemáticamente, (1 + r/n)^n es siempre ≥ (1 + r)para n ≥ 1. Esta es una propiedad fundamental de la capitalización y una razón clave por la que comprender las tasas efectivas es tan importante para la toma de decisiones financieras."
+    },
+    {
+      "q": "¿Cómo calculo la tasa efectiva de mi préstamo o inversión específica?",
+      "a": "Para calcular la tasa efectiva para su situación, identifique dos datos de su contrato de préstamo o documentación de inversión: la tasa de interés anual nominal y la frecuencia de capitalización. Si tiene un préstamo personal de $20,000 a una tasa nominal del 9.5% compuesta mensualmente, la tasa efectiva es (1 + 0.095/12)^12 - 1 = 9.92%. Si tiene un CD al 4.5% compuesto diariamente, la tasa efectiva (APY) es (1 + 0.045/365)^365 - 1 = 4.60%. Nuestra calculadora automatiza este proceso: simplemente ingrese sus números y seleccione la frecuencia de capitalización para obtener su tasa efectiva al instante."
+    }
+  ],
+  "disclaimer": "Esta calculadora de tasas de interés efectivas proporciona cálculos teóricos basados en fórmulas matemáticas estándar. Los costos reales del préstamo pueden incluir tarifas adicionales, costos de cierre, seguro y otros cargos que afecten el costo total del préstamo. Los rendimientos de las inversiones pueden verse afectados por los impuestos, las condiciones del mercado y las tarifas de la cuenta. Esta herramienta no constituye asesoramiento financiero. Consulte con un asesor financiero calificado o con su institución crediticia para obtener cálculos precisos.",
+  "keywords": [
+    "calculadora de tasa de interés efectiva",
+    "Calculadora APY",
+    "Calculadora APR",
+    "tasa anual efectiva",
+    "tipo de interés nominal",
+    "períodos de capitalización",
+    "Fórmula para el OÍDO",
+    "rendimiento porcentual anual",
+    "tasa de interés real",
+    "tasa efectiva del préstamo",
+    "retorno efectivo de la inversión",
+    "capitalización continua",
+    "tasa efectiva vs nominal",
+    "impacto de la frecuencia de capitalización",
+    "verdadero costo del préstamo",
+    "tasa de interés real",
+    "rendimiento anual efectivo"
+  ],
+  "examples": [
+    {
+      "input": "Nominal 12% | Monthly compounding",
+      "calculation": "EAR=(1+0.12/12)^12-1=0.126825",
+      "result": "Effective rate=12.68%"
+    },
+    {
+      "input": "Nominal 8% | Quarterly compounding",
+      "calculation": "EAR=(1+0.08/4)^4-1=0.082432",
+      "result": "Effective rate=8.24%"
+    },
+    {
+      "input": "Nominal 6% | Daily compounding",
+      "calculation": "EAR=(1+0.06/365)^365-1=0.061831",
+      "result": "Effective rate=6.18%"
+    }
+  ]
+}

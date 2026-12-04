@@ -1,0 +1,63 @@
+{
+  "title": "Unir o dividir PDF",
+  "seoTitle": "Unir varios PDF — Combinar o dividir en línea",
+  "seoDescription": "Une varios PDF en un solo documento o divide un PDF en páginas sueltas. Gratis, sin registro y sin subir archivos: todo ocurre en tu navegador.",
+  "seoKeywords": "unir pdf, combinar pdf, unir archivos pdf, dividir pdf, separar pdf en páginas, unir pdf online, dividir pdf online",
+  "quickAnswer": "Añade tus PDF y elige el modo: Fusionar está seleccionado por defecto y pega las páginas en el orden en que añadiste los archivos; Dividir convierte cada página en un PDF suelto y los empaqueta en un ZIP. Nada se sube a un servidor.",
+  "intro": "Une varios PDF en un solo documento o separa un archivo página por página. Añades los archivos, eliges Fusionar o Dividir y la descarga empieza en cuanto termina el proceso. Las páginas se copian tal cual, con su tamaño y su orientación originales. Todo el procesamiento ocurre en tu navegador: ningún archivo se envía a un servidor.",
+  "whatIs": "Esta herramienta hace dos cosas y solo dos. En el modo Fusionar toma al menos dos PDF y copia sus páginas, en orden, dentro de un documento nuevo; el orden de fusión es el orden en que añadiste los archivos. En el modo Dividir convierte cada página de un PDF en un archivo independiente y los reúne en un único ZIP que descargas de una vez. No extrae un rango de páginas concreto (por ejemplo, de la 3 a la 7): para eso, divide el documento primero y quédate solo con los archivos que necesites. El navegador lee y reescribe los archivos en local, así que no hay subida, ni cuenta, ni límite de tamaño en un servidor.",
+  "howToUse": [
+    "Arrastra tus PDF a la zona de carga o haz clic en ella para elegirlos en tu dispositivo.",
+    "Elige el modo: Fusionar (opción por defecto) une varios PDF; Dividir convierte cada página en un archivo aparte. Puedes cambiarlo antes de procesar.",
+    "Revisa el orden de la lista: en modo Fusionar ese es exactamente el orden de las páginas. La ✕ quita un archivo.",
+    "Pulsa Procesar: la fusión genera un único merged.pdf; la división genera un ZIP con un PDF por página.",
+    "Descarga el resultado que aparece bajo el botón y repite con otros archivos si lo necesitas."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo fusionar PDF con tamaños de página distintos?",
+      "a": "Sí. Cada página se copia con su tamaño y su orientación originales, así que un A4 vertical y una página apaisada pueden convivir en el mismo archivo sin recortes ni reescalado."
+    },
+    {
+      "q": "¿Cómo divido un PDF por rango de páginas?",
+      "a": "Con esta herramienta no: el modo Dividir no acepta rangos como «1-5, 8, 11-15», genera un PDF por página. Divide el documento y quédate en el ZIP solo con las páginas que necesites."
+    },
+    {
+      "q": "¿Puedo cambiar el orden de los archivos antes de fusionar?",
+      "a": "No hay arrastre. El orden es el de la lista: si un archivo está mal colocado, quítalo con la ✕ y vuelve a añadirlo para que quede al final. Para un control más fino, fusiona por grupos y luego fusiona los resultados."
+    },
+    {
+      "q": "¿Hay un límite de archivos o de tamaño?",
+      "a": "La herramienta no fija ninguno; el único tope es la memoria del navegador, porque todo se procesa en local. Con muchos PDF grandes, cierra otras pestañas antes de procesar."
+    },
+    {
+      "q": "¿Cuánto pesa el PDF fusionado?",
+      "a": "Aproximadamente la suma de los archivos de entrada. Las páginas se copian tal cual, sin recomprimir el contenido, así que el texto sigue siendo seleccionable y la calidad no baja."
+    },
+    {
+      "q": "¿Se suben mis archivos a un servidor?",
+      "a": "No. Leer, fusionar y dividir ocurre dentro de tu navegador: los archivos no salen de tu dispositivo y no hay cuenta ni subida."
+    }
+  ],
+  "examples": [
+    {
+      "input": "a.pdf (12 páginas) + b.pdf (8 páginas) + c.pdf (5 páginas), modo Fusionar",
+      "calculation": "Las páginas de los tres archivos se copian en orden, tal como se añadieron",
+      "result": "merged.pdf, 25 páginas, tamaños originales conservados"
+    },
+    {
+      "input": "informe.pdf (4 páginas), modo Dividir",
+      "calculation": "Cada página se convierte en un PDF independiente y el conjunto se empaqueta en un archivo",
+      "result": "informe_split.zip con cuatro archivos de una página"
+    }
+  ],
+  "keywords": [
+    "unir pdf",
+    "combinar pdf",
+    "unir archivos pdf",
+    "dividir pdf",
+    "separar pdf en páginas",
+    "unir pdf online",
+    "dividir pdf online"
+  ]
+}

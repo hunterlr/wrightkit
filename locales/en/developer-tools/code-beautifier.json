@@ -1,0 +1,56 @@
+{
+  "title": "Code Beautifier",
+  "intro": "Code Beautifier is a free online tool that formats and beautifies your source code for improved readability and consistent style. Paste in messy, minified, or poorly formatted code and get back perfectly indented, cleanly structured output in seconds. Supports a wide range of programming languages including JavaScript, TypeScript, HTML, CSS, JSON, XML, SQL, Python, PHP, and more. The beautifier applies consistent indentation, proper line breaks, spacing around operators, and other formatting conventions to transform unreadable code into well-organized, professional-looking source. Perfect for cleaning up minified production code, standardizing team code style, or preparing code snippets for documentation and tutorials.",
+  "whatIs": "Code beautification (also called code formatting or pretty printing) is the process of transforming source code from any format into a consistently styled, human-readable representation. A code beautifier analyzes the syntactic structure of your code and applies formatting rules to produce clean, standardized output.\n\nHow code beautification works:\n1. Lexical analysis: The beautifier tokenizes your source code into tokens (keywords, operators, identifiers, literals, etc.)\n2. Parsing: It builds an Abstract Syntax Tree (AST) representing the code's structure\n3. Formatting: The AST is traversed and output is generated with consistent indentation, spacing, and line breaks\n4. Output: The formatted code is returned with all original functionality preserved\n\nSupported languages and their formatting features:\n- JavaScript/TypeScript: ES6+ syntax, arrow functions, template literals, async/await formatting\n- HTML: Proper tag nesting, attribute formatting, inline vs. block element handling\n- CSS/SCSS: Property indentation, selector formatting, @rule handling\n- JSON: Key sorting options, indentation level, trailing comma handling\n- XML: Tag formatting, attribute wrapping, namespace handling\n- SQL: Keyword capitalization, JOIN formatting, subquery indentation\n- Python: PEP 8 compliance, indentation (spaces vs tabs), line length management\n- PHP: PSR-12 compliance, brace placement, array formatting\n\nWhy use a code beautifier:\n- Readability: Well-formatted code is easier to understand and debug\n- Code reviews: Consistent formatting makes diffs cleaner and reviews faster\n- Onboarding: New team members can read and understand code faster\n- Documentation: Clean code snippets look professional in docs and tutorials\n- Minified code recovery: Beautify minified JavaScript/CSS to debug production issues\n\nThe tool preserves all code functionality—only whitespace and formatting change, never the logic or behavior.",
+  "howToUse": [
+    "Select your programming language from the dropdown menu. Choose from JavaScript, TypeScript, HTML, CSS, JSON, XML, SQL, Python, PHP, and more. The beautifier uses language-specific formatting rules for optimal results.",
+    "Paste your code into the input editor. You can paste minified single-line code, poorly formatted code from emails or forums, or any code that needs cleaning up. The editor supports syntax highlighting for easier identification.",
+    "Adjust formatting options if desired: set indentation size (2 or 4 spaces), choose between tabs and spaces, configure maximum line length, and toggle options like trailing commas or semicolon insertion.",
+    "Click the 'Beautify' or 'Format' button to process your code. The formatted output appears instantly in the right panel. For large files (over 10,000 lines), processing may take a few seconds.",
+    "Review the formatted code in the output panel. The beautified code preserves all original functionality with improved indentation, consistent spacing, and proper line breaks applied throughout.",
+    "Copy the formatted code to your clipboard with the 'Copy' button, or download it as a file with the appropriate extension. Use the 'Compare' toggle to see a side-by-side diff of the original and formatted code."
+  ],
+  "faq": [
+    {
+      "q": "Does the beautifier change my code's functionality?",
+      "a": "No. The beautifier only modifies whitespace characters (spaces, tabs, line breaks) and formatting. It never changes variable names, logic, function calls, or any executable code. The formatted code behaves identically to the original. The beautifier parses your code into an AST (Abstract Syntax Tree) and regenerates it with consistent formatting, so the output is semantically identical to the input."
+    },
+    {
+      "q": "Can I beautify minified JavaScript or CSS?",
+      "a": "Yes! This is one of the most common use cases. Paste minified code (single-line, no whitespace) and the beautifier will expand it into readable, properly indented code. This is extremely useful for debugging production JavaScript that has been minified by tools like Terser, UglifyJS, or webpack. For CSS minified by cssnano or clean-css, the beautifier restores readable formatting."
+    },
+    {
+      "q": "What formatting style does the tool use?",
+      "a": "The tool follows the most popular community style guides for each language: JavaScript follows StandardJS/Prettier conventions, Python follows PEP 8, PHP follows PSR-12, CSS follows common property-sorted formatting. You can customize indentation size, brace placement, and other preferences. The default settings match what most developers expect from modern code formatters."
+    },
+    {
+      "q": "Is there a limit on code size?",
+      "a": "The tool handles code of any practical length client-side. For files up to about 50,000 characters, formatting is near-instant. For larger files (up to ~500KB), processing may take a few seconds depending on your browser's performance. Very large files (over 1MB) may cause browser slowdown—consider splitting them into smaller chunks. All processing happens locally in your browser, so there's no server upload limit."
+    },
+    {
+      "q": "Can I use this as a replacement for Prettier or ESLint formatting?",
+      "a": "For quick, one-off formatting tasks, this tool works great. However, for team projects, dedicated tools like Prettier, ESLint, or Black (Python) offer more configuration options, editor integration, and CI/CD automation. This beautifier is best for quick formatting needs, cleaning up code from external sources, or situations where you can't install local tools. It uses similar formatting rules to Prettier for most languages."
+    }
+  ],
+  "keywords": [
+    "code beautifier",
+    "code formatter",
+    "pretty print",
+    "format code"
+  ],
+  "seoTitle": "Code Beautifier",
+  "seoDescription": "Beautify and format your code online for free. Supports JavaScript, HTML, CSS, JSON, SQL, Python, and more. Clean up minified code instantly.",
+  "seoKeywords": "code beautifier, code formatter, pretty print, format code online, javascript formatter, css beautifier, json formatter, sql formatter",
+  "examples": [
+    {
+      "input": "function test(){var x=1;var y=2;return x+y;}",
+      "calculation": "Parse JS → Apply formatting → Indent + line breaks",
+      "result": "function test() {\n  var x = 1;\n  var y = 2;\n  return x + y;\n}"
+    },
+    {
+      "input": "{\"name\":\"John\",\"age\":30}",
+      "calculation": "Parse JSON → 2-space indent",
+      "result": "{\n  \"name\": \"John\",\n  \"age\": 30\n}"
+    }
+  ]
+}

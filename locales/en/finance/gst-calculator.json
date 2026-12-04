@@ -1,0 +1,90 @@
+{
+  "title": "GST/VAT Calculator",
+  "seoTitle": "GST/VAT Calculator",
+  "quickAnswer": "Add GST to a base amount or remove GST from a total at 5%, 12%, 18%, or 28%. Enter the amount and rate to see the base, tax, and total instantly.",
+  "seeAlso": [
+    {
+      "href": "/finance/gst-breakdown-calculator/",
+      "label": "GST breakdown calculator"
+    },
+    {
+      "href": "/finance/vat-calculator/",
+      "label": "VAT calculator"
+    },
+    {
+      "href": "/finance/percentage-calculator/",
+      "label": "Percentage calculator"
+    }
+  ],
+  "seoDescription": "Calculate GST or VAT instantly — add tax to a base price or reverse-calculate from a total. Supports any tax rate from 1% to 30%.",
+  "seoKeywords": "GST calculator, VAT calculator, sales tax calculator, GST calculator online, calculate GST amount, add GST to price, remove GST from total, GST inclusive calculator, GST exclusive calculator, tax calculator, GST rate calculator, reverse GST calculation, GST formula, business tax calculator, invoice GST calculator, GST breakup calculator",
+  "intro": "GST has transformed Indirect taxation in India from a complicated patchwork of state and central taxes into a unified system, but calculating the right GST amount can still trip up even experienced business owners. Our GST Calculator helps you instantly compute the Goods and Services Tax on any transaction, whether you need to add GST to a base price to find the gross amount or reverse-calculate the GST component from an already-inclusive price. Whether you are a small business owner preparing invoices, a chartered accountant reconciling monthly returns, or a consumer trying to understand why you are paying 18 percent on that product, this tool makes GST calculations effortless.",
+  "whatIs": "The Goods and Services Tax or GST is a comprehensive indirect tax levied on the supply of goods and services in India, replacing multiple taxes like VAT, service tax, excise duty, and entertainment tax when it was introduced in July 2017. GST follows a dual structure where both the central government and state government simultaneously tax the same supply. The central component is called CGST and the state component is SGST for intra-state supplies, while inter-state supplies are taxed under IGST which is collected by the center and then distributed to the consuming state. GST is structured in four primary slabs: 5 percent for essential items like food grains and medicines, 12 percent for processed foods and computers, 18 percent for most goods and services including restaurants and financial services, and 28 percent for luxury items like cars and tobacco. Some items like gold attract 3 percent GST while rough precious stones attract 0.25 percent. The calculation is straightforward: GST Amount = (Base Price x GST Rate) / 100, and Gross Amount = Base Price + GST Amount. For reverse calculation from a GST-inclusive price, Base Price = Gross Amount / (1 + GST Rate/100).",
+  "formula": [
+    "Add GST: GST = amount × rate ÷ 100; total = amount + GST",
+    "Remove GST: GST = total × rate ÷ (100 + rate); base = total − GST"
+  ],
+  "howToUse": [
+    "Enter the base price or net amount of the product or service before GST is applied to the transaction",
+    "Select the applicable GST rate from the standard slabs of 5 percent, 12 percent, 18 percent, or 28 percent based on the product or service category",
+    "Choose whether you want to add GST to the base price to get the gross amount or extract the GST component from an already-inclusive price",
+    "The calculator instantly shows the GST amount, the CGST and SGST split for intra-state transactions, or the IGST amount for inter-state supplies",
+    "View the final gross amount including GST that you need to charge customers or the net amount excluding GST for accounting purposes",
+    "Use the results for preparing accurate invoices, filing GSTR returns, or reconciling input tax credits against your output tax liability"
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between CGST, SGST, and IGST?",
+      "a": "CGST or Central Goods and Services Tax is levied by the central government on intra-state supplies, meaning transactions within the same state. SGST or State Goods and Services Tax is levied by the respective state government on the same intra-state supply. For example, if you sell goods from Mumbai to Pune, both CGST and SGST are charged, each typically at half the total GST rate. So an 18 percent GST would be split into 9 percent CGST and 9 percent SGST. IGST or Integrated Goods and Services Tax applies to inter-state supplies and imports, collected by the central government and then shared with the consuming state. The total GST rate remains the same whether it is CGST plus SGST or IGST, but the collection and distribution mechanism differs."
+    },
+    {
+      "q": "How does the Input Tax Credit work under GST?",
+      "a": "Input Tax Credit or ITC allows businesses to reduce their output tax liability by claiming credit for GST already paid on purchases used for business purposes. If you paid Rs 18,000 GST on raw materials and collected Rs 27,000 GST from your customers, you only need to pay Rs 9,000 to the government, not the full Rs 27,000. To claim ITC, you must have valid tax invoices, the supplier must have filed their GSTR-1, and the goods or services must be used for business purposes. ITC cannot be claimed on personal purchases, exempt supplies, or items specifically blocked under Section 17(5) like motor vehicles for personal use and club memberships. Proper ITC management can significantly reduce your net GST outflow and improve cash flow."
+    },
+    {
+      "q": "Who needs to register for GST and what are the thresholds?",
+      "a": "GST registration is mandatory for businesses with annual turnover exceeding Rs 40 lakh for goods and Rs 20 lakh for services, though special category states have lower thresholds of Rs 20 lakh for goods and Rs 10 lakh for services. Registration is also compulsory regardless of turnover for inter-state suppliers, e-commerce operators, persons liable to pay tax under reverse charge, and input service distributors. Voluntary registration is available for businesses below the threshold, which can be beneficial if your customers are registered businesses who want to claim ITC on their purchases from you. The registration process is online through the GST portal and typically takes 7 to 15 working days after document submission."
+    },
+    {
+      "q": "What are the GST return filing requirements and deadlines?",
+      "a": "Regular taxpayers must file GSTR-1 for outward supplies by the 11th of the following month, GSTR-3B for monthly summary by the 20th, and GSTR-9 annually by December 31 of the next financial year. Quarterly filers under the QRMP scheme file GSTR-1 quarterly and GSTR-3B monthly. Late filing attracts a late fee of Rs 50 per day for GSTR-3B, capped at Rs 5,000 per return, plus interest at 18 percent per annum on the tax due. Nil returns must also be filed even if there is no business activity in a period, and failure to file for consecutive periods can lead to cancellation of your GST registration. E-invoicing is mandatory for businesses with turnover above Rs 5 crore from August 2023."
+    },
+    {
+      "q": "How do I calculate GST on MRP products?",
+      "a": "MRP or Maximum Retail Price is always inclusive of all taxes including GST. To extract the GST component from an MRP, use the formula: GST Amount = MRP x (GST Rate / (100 + GST Rate)). For a product with MRP of Rs 1,180 and 18 percent GST, the GST amount is 1,180 x (18/118) = Rs 180, making the base price Rs 1,000. This reverse calculation is important for retailers and distributors who need to separate the GST component for accounting and ITC purposes. Some products like petroleum, alcohol, and electricity are outside the GST regime and continue to be taxed under the old state tax systems."
+    }
+  ],
+  "disclaimer": "This GST calculator provides estimates based on the standard GST calculation methodology and current tax slabs. GST rates, rules, and compliance requirements are subject to change through GST Council notifications and government circulars. The calculator does not account for cess, compensation cess, or special rates applicable to specific categories. Please consult a GST practitioner or chartered accountant for accurate GST compliance and filing advice.",
+  "keywords": [
+    "GST calculator",
+    "VAT calculator",
+    "sales tax calculator",
+    "GST calculator online",
+    "calculate GST amount",
+    "add GST to price",
+    "remove GST from total",
+    "GST inclusive exclusive",
+    "GST rate calculator",
+    "reverse GST calculation",
+    "GST formula",
+    "GST calculation example",
+    "India GST calculator",
+    "VAT calculator UK",
+    "tax calculator online",
+    "GST breakup",
+    "invoice tax calculator",
+    "business GST tool"
+  ],
+  "examples": [
+    {
+      "input": "Add GST: amount 1,000; rate 18%",
+      "calculation": "GST = 1,000×18÷100 = 180; total = 1,180",
+      "result": "Base 1,000; GST 180; total 1,180"
+    },
+    {
+      "input": "Remove GST: total 1,180; rate 18%",
+      "calculation": "GST = 1,180×18÷118 = 180; base = 1,000",
+      "result": "Base 1,000; GST 180"
+    }
+  ]
+}

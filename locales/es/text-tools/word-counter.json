@@ -1,0 +1,70 @@
+{
+  "title": "Contador de Palabras",
+  "seoTitle": "Contador de Palabras-Herramienta de Texto en Línea Gratuita",
+  "quickAnswer": "Pega un texto para contar palabras, caracteres con y sin espacios, frases y párrafos, con tiempo de lectura y longitud media de frase.",
+  "seoDescription": "Contador de palabras en línea gratuito-herramienta de herramientas de texto. Funciona en su navegador, no es necesario registrarse, sus datos permanecen",
+  "seoKeywords": "Contador de palabras en línea gratuito-herramienta de herramientas de texto. Funciona en su navegador, no es necesario registrarse, sus datos permanecen privados.",
+  "intro": "¿Necesita un recuento preciso de palabras para su ensayo, artículo o documento? Este contador de palabras le brinda recuentos instantáneos y precisos de palabras, caracteres, oraciones y párrafos. Ya sea que sea un estudiante que alcanza un límite de palabras, un escritor que rastrea la producción diaria, un traductor que estima el tamaño del proyecto o un administrador de contenido que verifica los requisitos breves, esta herramienta le dice exactamente cuánto ha escrito. Va más allá del simple recuento de palabras para brindarle caracteres con y sin espacios, recuento de oraciones, recuento de párrafos y promedio de palabras por oración. Sin cargar archivos, sin software que instalar: simplemente pegue su texto y obtenga estadísticas completas al instante.",
+  "whatIs": "El conteo de palabras parece simple, pero tiene matices que afectan la precisión. Las diferentes herramientas cuentan de manera diferente: algunas tratan las palabras con guiones como una palabra, otras las cuentan como dos. Contracciones como no Contrac ¿es una palabra o dos? ¿Qué pasa con los números, símbolos o palabras en otras escrituras? Esta herramienta utiliza reglas de conteo consistentes y transparentes. Las palabras son secuencias de caracteres separadas por espacios en blanco. Las palabras con guiones cuentan como una (conocida es una palabra). Las contracciones cuentan como una (no escribas como don ot es una palabra). Los números cuentan como palabras (42 es una palabra). Los caracteres se cuentan con y sin espacios para mayor flexibilidad. Las oraciones se cuentan dividiéndolas en signos de puntuación terminales. La herramienta actualiza los recuentos en tiempo real a medida que escribe, lo que facilita el seguimiento de su progreso hacia un objetivo. Más allá de contar, muchos usuarios emplean contadores de palabras para verificar el cumplimiento de las pautas de envío, monitorear las métricas de legibilidad y estimar la duración de las presentaciones y discursos.",
+  "howToUse": [
+    "Pegue su texto en el área de entrada del contador de palabras; los recuentos se actualizan automáticamente a medida que escribe.",
+    "Vea el recuento de palabras, el recuento de caracteres (con y sin espacios), el recuento de oraciones y el recuento de párrafos.",
+    "Verifique el promedio de palabras por oración y el tiempo de lectura estimado para obtener contexto adicional.",
+    "Utilice la función progreso objetivo para realizar un seguimiento del progreso hacia un objetivo específico de recuento de palabras.",
+    "Borre y pegue texto nuevo para contar un documento diferente."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo maneja este contador de palabras las palabras con guiones?",
+      "a": "Las palabras con guiones se cuentan como una sola palabra. Conocido, autoestima y suegra cuentan como una sola palabra. Esta es la convención más aceptada y coincide con la forma en que la mayoría de las guías de estilo tratan los compuestos con guiones."
+    },
+    {
+      "q": "¿Es este recuento lo mismo que Microsoft Word o Google Docs?",
+      "a": "No necesariamente. Las diferentes herramientas usan diferentes reglas de conteo, especialmente para palabras con guiones, números con puntuación y caracteres especiales. Las diferencias suelen ser pequeñas (un pequeño porcentaje), pero pueden ser importantes para los límites estrictos de palabras. Verifique siempre qué método de conteo utiliza su institución o publicación."
+    },
+    {
+      "q": "¿La herramienta cuenta palabras en idiomas distintos del inglés?",
+      "a": "El conteo básico de palabras funciona para cualquier idioma que use espacios en blanco para separar palabras. Para idiomas sin espacios entre palabras (como chino o japonés), el recuento de caracteres es más significativo que el recuento de palabras, ya que la herramienta no puede segmentar palabras con precisión en esas escrituras."
+    },
+    {
+      "q": "¿Puedo contar palabras en un archivo PDF o de imagen?",
+      "a": "No directamente. Primero debe extraer el texto copiando del PDF o usando OCR para las imágenes, luego pegue el texto en el contador. Algunas herramientas de contador de palabras ofrecen carga de archivos con extracción de texto incorporada, pero esta herramienta solo funciona con texto pegado."
+    },
+    {
+      "q": "¿Por qué diferentes contadores de palabras dan resultados diferentes para el mismo texto?",
+      "a": "Las reglas de conteo varían. Algunas herramientas cuentan las palabras con guiones como varias palabras, tratan la puntuación de manera diferente o manejan los saltos de línea de manera inconsistente. Para obtener resultados consistentes, use la misma herramienta en todo el proyecto. Si necesita cumplir con un límite de palabras específico, pregunte qué herramienta o método usa su institución y haga coincidir ese enfoque."
+    }
+  ],
+  "keywords": [
+    "contador de palabras en línea gratis",
+    "contar palabras en el texto",
+    "herramienta contador de caracteres",
+    "comprobador de recuento de palabras",
+    "contador de párrafos",
+    "contador de oraciones",
+    "herramienta de análisis de texto",
+    "contador de frecuencia de palabras",
+    "calculadora de tiempo de lectura",
+    "comprobador de límite de palabras",
+    "contador de palabras de ensayo",
+    "recuento de palabras del artículo",
+    "comprobador de densidad de palabras clave",
+    "herramienta de longitud de contenido",
+    "contador de palabras único",
+    "calculadora de palabras por minuto",
+    "copiar recuento de palabras",
+    "herramienta de escritura en línea"
+  ],
+  "examples": [
+    {
+      "input": "Text: The quick brown fox jumps over the lazy dog",
+      "calculation": "Split by spaces then count then exclude empty strings",
+      "result": "9 words, 35 characters (without spaces), 44 (with spaces)"
+    },
+    {
+      "input": "Paragraph: 3 sentences, 50 words",
+      "calculation": "Count words then sentences then paragraphs then reading time",
+      "result": "50 words, 3 sentences, 1 paragraph, reading time 15 sec"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Calculadora de Seguro Social",
+  "seoTitle": "Calculadora de Seguro Social",
+  "quickAnswer": "Estima tu prestación mensual del Seguro Social a partir de tus ingresos medios, tu año de nacimiento y la edad de solicitud, y comprueba cómo cambia el importe si solicitas antes o después.",
+  "seoDescription": "Calcule sus beneficios de jubilación del Seguro Social en función de su historial de ganancias y edad para reclamar.",
+  "seoKeywords": "calculadora del seguro social, beneficios del seguro social, estimación de beneficios por jubilación, plena edad de jubilación, penalización por jubilación anticipada, créditos por jubilación retrasada, beneficios de la SSA, ganancias del seguro social, cálculo de la PIA, AIME, estrategia de reclamación del seguro social, beneficios conyugales, beneficios para sobrevivientes",
+  "intro": "¿Se pregunta cuánto recibirá del Seguro Social cuando se jubile y cuándo debería comenzar a reclamar para maximizar sus beneficios? Nuestra Calculadora del Seguro Social le brinda una estimación clara de su beneficio mensual de jubilación en función de su historial de ganancias y la edad a la que planea comenzar a recibir beneficios. Simplemente ingrese sus ganancias mensuales promedio y la edad deseada para reclamar, y la herramienta calcula el monto estimado de su Seguro Primario( PIA), aplica cualquier reducción por jubilación anticipada o créditos por jubilación retrasada y le muestra sus beneficios mensuales y anuales proyectados. Ya sea que le falten 10 años para jubilarse y planificar su estrategia de ingresos, o esté tratando de decidir si reclama a los 62 años, la plena edad de jubilación o los 70, esta calculadora lo ayuda a comprender el impacto financiero de su decisión de reclamar.",
+  "whatIs": "El Seguro Social es el programa federal de los EE.UU. que brinda beneficios de jubilación, discapacidad y sobrevivientes a los trabajadores elegibles y sus familias. Financiado a través de impuestos sobre la nómina (FICA-6.2% de los empleados igualado por 6.2% de los empleadores, totalizando 12.4%), sirve como la base de los ingresos de jubilación para la mayoría de los estadounidenses. Su beneficio de jubilación del Seguro Social se calcula en función de sus ganancias más altas de 35 años, indexadas por la inflación salarial. La Administración del Seguro Social primero calcula sus Ingresos Mensuales Indexados Promedio (AIME, por sus siglas en inglés) a partir de estos 35 años, luego aplica una fórmula progresiva para determinar el Monto de su Seguro Primario (PIA, por sus siglas en inglés), el beneficio que recibiría a su Plena Edad de Jubilación (FRA, por sus siglas en inglés). Para los nacidos en 1960 o después, FRA es 67. Puede reclamar tan pronto como a los 62 años, pero su beneficio se reduce permanentemente hasta en un 30% en comparación con esperar hasta la FRA. Por el contrario, retrasar los beneficios más allá de la FRA genera Créditos de Jubilación Retrasada del 8% por año hasta los 70 años, lo que aumenta su beneficio hasta en un 24% por encima de su PIA. Los puntos de inflexión en la fórmula de la PIA para 2024 son: 90% de los primeros $1,174 de AIME, más 32% de AIME entre $1,174 y $7,078, más 15% de AIME por encima de $7,078. Los beneficios conyugales permiten que un cónyuge reciba hasta el 50% de la PIA del trabajador. Los beneficios para sobrevivientes proporcionan ingresos a viudas, viudos y dependientes. El programa también incluye Ajustes anuales por Costo de Vida (COLA, por sus siglas en inglés) para protegerse contra la inflación. Comprender estas reglas lo ayuda a tomar decisiones informadas sobre cuándo reclamar y cómo maximizar los beneficios de por vida.",
+  "howToUse": [
+    "Ingrese sus ganancias mensuales promedio durante sus 35 años hábiles más altos (la calculadora los indexará por inflación si ingresa montos en dólares actuales)",
+    "Ingrese su año de nacimiento para determinar su Plena Edad de Jubilación (FRA, por sus siglas en inglés): 67 años para los nacidos en 1960 o más tarde, un poco antes para los años de nacimiento mayores.",
+    "Seleccione la edad a la que planea comenzar a reclamar el Seguro Social: 62 (lo más temprano posible), su FRA, 70 (beneficio máximo) o cualquier edad intermedia. ",
+    "La calculadora calcula el Monto de su Seguro Primario (PIA) utilizando la fórmula de puntos de inflexión de la SSA, luego aplica la reducción o el crédito correspondiente según la edad de reclamo elegida",
+    "Vea su beneficio mensual estimado, beneficio anual y la diferencia porcentual en comparación con reclamar a su plena Edad de Jubilación",
+    "Compare varias edades de reclamación una al lado de la otra para ver el impacto de los beneficios de por vida: la herramienta muestra los beneficios acumulativos en varias edades para ayudarlo a identificar la estrategia de reclamación óptima para su situación."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuándo debo comenzar a tomar los beneficios del Seguro Social?",
+      "a": "La edad óptima para reclamar depende de su salud, expectativa de vida, otros ingresos de jubilación y necesidades financieras. Reclamar a los 62 años le brinda el período de pago más largo, pero reduce su beneficio mensual hasta en un 30%. Esperar hasta la plena edad de Jubilación (67 años para la mayoría de los trabajadores actuales) le da el 100% de su PIA. Retrasar hasta los 70 años aumenta su beneficio en un 24% por encima de la PIA y proporciona la cantidad mensual más alta. Si vive más allá de los 78-80 años aproximadamente, retrasar la FRA pasada generalmente paga más en beneficios totales de por vida. Sin embargo, si tiene problemas de salud o necesita ingresos de inmediato, reclamar temprano puede ser la opción correcta. Las parejas casadas deben coordinar sus estrategias de reclamo, ya que el que gana más generalmente se demora para maximizar los beneficios para sobrevivientes."
+    },
+    {
+      "q": "¿Cómo se calculan mis beneficios del Seguro Social?",
+      "a": "Su beneficio se basa en sus ganancias más altas de 35 años, ajustadas por la inflación salarial. La SSA calcula sus Ganancias Mensuales Indexadas Promedio (AIME) de estos años, luego aplica la fórmula PIA con puntos de inflexión. Para 2024: PIA = 90% de los primeros $1,174 de AIME + 32% de AIME entre $1,174-$7,078 + 15% de AIME por encima de $7,078. Esto le otorga el beneficio a la Plena Edad de Jubilación. Si reclama anticipadamente, se reduce en un 5/9 del 1% por mes durante los primeros 36 meses antes de la FRA, y en un 5/12 del 1% durante los meses adicionales. Si se demora más allá de la FRA, gana 2/3 del 1% por mes (8% por año) en créditos de jubilación retrasada hasta los 70 años."
+    },
+    {
+      "q": "¿Puedo trabajar y seguir recibiendo beneficios del Seguro Social?",
+      "a": "Sí, pero si tiene menos de la Plena Edad de Jubilación, es posible que sus beneficios se reduzcan temporalmente en función de sus ganancias. En 2024, si tiene menos de FRA durante todo el año, se retiene benefits 1 en beneficios por cada $2 que gane por encima de above 22,320. En el año en que alcanza la FRA, se retiene $1 por cada earned 3 ganados por encima de $59,520 (solo durante los meses anteriores a alcanzar la FRA). Una vez que alcance la FRA, no hay límite de ganancias; puede ganar cualquier cantidad sin reducción de beneficios. Es importante destacar que cualquier beneficio retenido debido a la prueba de ganancias no se pierde; se vuelven a agregar a su beneficio cuando alcanza la FRA, lo que resulta en un pago mensual más alto. Esto hace que la prueba de ganancias sea un aplazamiento en lugar de una reducción permanente."
+    },
+    {
+      "q": "¿Qué son los beneficios para cónyuges y sobrevivientes?",
+      "a": "Los beneficios conyugales permiten que un cónyuge (incluidos los cónyuges divorciados casados por más de 10 años) reciba hasta el 50% de la PIA del trabajador si excede su propio beneficio. El trabajador debe haber solicitado beneficios para que el cónyuge reclame beneficios conyugales. Los beneficios para sobrevivientes brindan ingresos a las viudas/viudos, hasta el 100% del beneficio del trabajador fallecido (si el sobreviviente tiene o ha superado su propia FRA). Los beneficios para sobrevivientes se pueden reclamar a partir de los 60 años(o 50 si está discapacitado). Una estrategia clave para las parejas casadas: las personas con mayores ingresos retrasan el reclamo hasta los 70 años para maximizar el beneficio para sobrevivientes, asegurando que el cónyuge sobreviviente reciba el ingreso mensual más alto posible. Esta es una de las consideraciones más importantes en la planificación de la jubilación para las parejas."
+    },
+    {
+      "q": "¿Seguirá existiendo el Seguro Social cuando me jubile?",
+      "a": "El Seguro Social enfrenta desafíos de financiamiento a largo plazo. Se proyecta que el Fondo Fiduciario del Seguro de Vejez y Sobrevivientes (OASI) se agote alrededor de 2033-2035, después de lo cual los impuestos sobre la nómina entrantes cubrirían aproximadamente el 77-80% de los beneficios programados. Esto no significa que el Seguro Social desaparecerá — significa que los beneficios podrían reducirse en un 20-23% sin la acción del Congreso. Históricamente, el Congreso ha hecho ajustes para garantizar la solvencia del programa, y es probable que se realicen más cambios (aumentar la tasa impositiva sobre la nómina, aumentar el máximo imponible, ajustar la edad de jubilación o modificar la fórmula de beneficios). Planificar su jubilación asumiendo que el Seguro Social proporcionará al menos el 75-80% de los beneficios programados actualmente es un enfoque prudente, al tiempo que genera ahorros adicionales para la jubilación para complementar cualquier posible déficit."
+    },
+    {
+      "q": "¿Cómo afecta el Ajuste por Costo de Vida (COLA, por sus siglas en inglés) a mis beneficios?",
+      "a": "COLA es un aumento anual a los beneficios del Seguro Social diseñado para mantener el ritmo de la inflación. Se basa en el Índice de Precios al Consumidor para Asalariados Urbanos y Trabajadores Administrativos (IPC-W), medido desde el tercer trimestre del año anterior hasta el tercer trimestre del año en curso. Por ejemplo, el COLA para 2024 fue del 3,2%, y para 2025 es del 2,5%. Estos aumentos se acumulan con el tiempo: un jubilado que comenzó a recibir $2,000/mes en 2015 ha visto crecer su beneficio a aproximadamente $2,500/mes a través de COLAS acumulativas. Si bien el COLA ayuda a mantener el poder adquisitivo, algunos argumentan que el IPC-W no refleja con precisión los patrones de gasto de las personas mayores (particularmente los costos de atención médica), lo que lleva a propuestas para utilizar el índice IPC-Personas mayores, lo que podría producir ajustes ligeramente más altos."
+    }
+  ],
+  "disclaimer": "Esta calculadora del Seguro Social proporciona estimaciones basadas en fórmulas y disposiciones actuales de la SSA. Los beneficios reales pueden diferir según su historial completo de ganancias, cambios legislativos futuros y circunstancias individuales. Esta herramienta no está afiliada ni respaldada por la Administración del Seguro Social. Para obtener estimaciones oficiales de beneficios, visite ssa.gov o cree una cuenta de my Social Security. Consulte con un planificador financiero calificado para obtener asesoramiento personalizado sobre planificación de la jubilación.",
+  "keywords": [
+    "calculadora de seguro social",
+    "beneficios del seguro social",
+    "estimación de beneficios de jubilación",
+    "plena edad de jubilación",
+    "penalización por jubilación anticipada",
+    "créditos de jubilación retrasada",
+    "Cálculo de PIA",
+    "AIME",
+    "reclamo de seguro social",
+    "beneficios conyugales",
+    "beneficios para sobrevivientes",
+    "COLA",
+    "Impuesto FICA",
+    "ingresos del seguro social",
+    "puntos de flexión",
+    "planificación de ingresos de jubilación",
+    "Beneficios de la SSA",
+    "fondo fiduciario de la seguridad social"
+  ],
+  "examples": [
+    {
+      "input": "AIME: $5,000 | FRA: 67 | Claim at 62",
+      "calculation": "PIA=90%×1174+32%×(5000-1174)=1056.6+1224.32=2280.92. Reduction=30%",
+      "result": "Monthly benefit≈$1,597 (30% reduction)"
+    },
+    {
+      "input": "AIME: $8,000 | FRA: 67 | Claim at 70",
+      "calculation": "PIA=90%×1174+32%×(7078-1174)+15%×(8000-7078)=1056.6+1889.28+138.3=3084.18. Credit=24%",
+      "result": "Monthly benefit≈$3,824 (24% increase)"
+    },
+    {
+      "input": "AIME: $3,500 | FRA: 67 | Claim at 67",
+      "calculation": "PIA=90%×1174+32%×(3500-1174)=1056.6+744.32=1800.92",
+      "result": "Monthly benefit=$1,801 (full PIA at FRA)"
+    }
+  ]
+}

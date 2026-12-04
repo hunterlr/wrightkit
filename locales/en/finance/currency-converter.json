@@ -1,0 +1,78 @@
+{
+  "title": "Currency Converter",
+  "seoTitle": "Currency Converter",
+  "quickAnswer": "Convert between world currencies using daily exchange rates from a public rate API. Enter an amount and choose two currencies; rates are cross-converted through USD.",
+  "seeAlso": [
+    {
+      "href": "/finance/cryptocurrency-calculator/",
+      "label": "Cryptocurrency calculator"
+    },
+    {
+      "href": "/finance/inflation-calculator/",
+      "label": "Inflation calculator"
+    }
+  ],
+  "seoDescription": "Convert between currencies with real-time exchange rates. Supports USD, EUR, GBP, JPY, CNY, AUD, CAD, CHF, INR, MXN.",
+  "seoKeywords": "currency converter, exchange rate, currency exchange, USD to EUR, forex calculator, money converter",
+  "intro": "Converting between currencies is something most of us need to do at some point, whether you're planning an international trip, sending money abroad, buying products from overseas suppliers, or simply tracking the value of your investments in different markets. A currency converter takes an amount in one currency and tells you its equivalent value in another currency using the current exchange rate. Exchange rates fluctuate constantly based on economic factors like interest rates, inflation, trade balances, and geopolitical events. Understanding how to convert currencies accurately helps you avoid overpaying on international transactions and make smarter financial decisions when dealing with multiple currencies.",
+  "whatIs": "A currency converter is a tool that calculates the equivalent value of one currency in another using the current exchange rate. Exchange rates represent the price of one currency in terms of another. For example, if the USD to EUR exchange rate is 0.92, that means 1 US dollar equals 0.92 euros. There are two main types of exchange rates: the mid-market rate, which is the midpoint between buy and sell prices and is the fairest rate available, and the retail rate, which includes a markup added by banks and money transfer services. The mid-market rate is what you see on financial news and currency tracking websites. When you use a bank or service like Western Union to send money abroad, they typically add a margin of 2% to 5% on top of the mid-market rate, which means you get less foreign currency than the headline rate suggests. A good currency converter shows you both the mid-market rate and the actual rate you'll receive after fees, helping you compare providers and find the best deal.",
+  "formula": [
+    "USD value = amount ÷ rate[from] (rates are per 1 USD)",
+    "Converted = USD value × rate[to]"
+  ],
+  "howToUse": [
+    "Select the currency you want to convert from by choosing it from the source currency dropdown list.",
+    "Choose the target currency you want to receive in from the destination currency dropdown.",
+    "Enter the amount you wish to convert in the source currency input field.",
+    "Check the current exchange rate displayed to understand the conversion rate being applied.",
+    "Review the converted amount in the target currency and compare it with other providers if you're making a large transfer.",
+    "Note the date and time of the rate, as exchange rates can change significantly within a single day."
+  ],
+  "faq": [
+    {
+      "q": "What is the mid-market exchange rate?",
+      "a": "The mid-market rate is the halfway point between the buy and sell prices of two currencies on the foreign exchange market. It's the most accurate and fairest exchange rate available, representing the real value of one currency against another without any markup. Banks and transfer services add their margin on top of this rate, which is why the rate you get is usually worse than what you see on Google or financial news sites."
+    },
+    {
+      "q": "Why do exchange rates change so frequently?",
+      "a": "Exchange rates are determined by the foreign exchange market, which operates 24 hours a day, five days a week. Rates fluctuate based on supply and demand for currencies, which in turn are influenced by interest rate decisions, economic data releases, political events, trade flows, and market sentiment. Major events like elections, central bank meetings, or unexpected economic reports can cause significant rate movements within minutes."
+    },
+    {
+      "q": "How much do banks charge for currency conversion?",
+      "a": "Banks typically charge a margin of 2% to 5% above the mid-market rate for currency conversions and international transfers. On a $10,000 transfer, a 3% margin means you lose $300 compared to the mid-market rate. Online transfer services like Wise or Revolut often offer much lower margins, sometimes as low as 0.5%, potentially saving you hundreds of dollars on large transfers."
+    },
+    {
+      "q": "Should I convert currency in advance or wait?",
+      "a": "If you have a future payment to make in a foreign currency, you can use a forward contract to lock in today's rate for a future date, eliminating the risk of adverse rate movements. Alternatively, you can wait and convert at the spot rate on the day you need the currency, but this carries the risk that the rate may move against you. For large amounts, splitting your conversion over time can help average out the rate risk."
+    },
+    {
+      "q": "Are currency converters accurate?",
+      "a": "Currency converters show the rate at the time you check, but the actual rate you receive when making a transaction may differ slightly due to the provider's margin and the time lag between checking and executing the transaction. For large transfers, even a small difference in the rate can amount to significant savings or costs, so always confirm the exact rate with your provider before proceeding."
+    }
+  ],
+  "disclaimer": "This currency converter provides approximate exchange rates for informational purposes only. Exchange rates fluctuate constantly and the rates shown may not reflect the exact rate you will receive from banks, money transfer services, or other financial institutions. Always verify the actual rate and any applicable fees with your service provider before making any currency exchange or international money transfer.",
+  "keywords": [
+    "currency converter",
+    "exchange rate",
+    "currency exchange",
+    "USD to EUR",
+    "forex calculator",
+    "money converter",
+    "international currency",
+    "exchange rate calculator",
+    "currency conversion",
+    "world currencies",
+    "travel money",
+    "online currency converter",
+    "live exchange rates",
+    "currency rate today",
+    "multi currency calculator"
+  ],
+  "examples": [
+    {
+      "input": "Amount: 100 USD; target: EUR; example rate: 0.92",
+      "calculation": "100 ÷ 1 × 0.92 = 92",
+      "result": "92 EUR at the example rate (live rates update daily)"
+    }
+  ]
+}

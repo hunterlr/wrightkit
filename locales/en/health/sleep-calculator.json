@@ -1,0 +1,78 @@
+{
+  "title": "Sleep Calculator",
+  "seoTitle": "Sleep Calculator",
+  "quickAnswer": "Find a bedtime that fits five complete 90-minute sleep cycles before your wake time, adding 14 minutes to fall asleep. Enter the time you need to wake up to see the suggested bedtime.",
+  "seeAlso": [
+    {
+      "href": "/other/pomodoro-timer/",
+      "label": "Pomodoro timer"
+    },
+    {
+      "href": "/health/calorie-calculator/",
+      "label": "Calorie calculator"
+    }
+  ],
+  "seoDescription": "Calculate your optimal bedtime based on 90-minute sleep cycles. Wake up refreshed by timing your sleep to complete cycles.",
+  "seoKeywords": "sleep calculator, best bedtime, sleep cycles, 90 minute sleep, wake up refreshed",
+  "intro": "Our sleep calculator helps you figure out the best times to go to bed or wake up so you can wake up feeling refreshed instead of groggy. Sleep is not just about total hours -- the timing of your sleep cycles matters enormously. Each sleep cycle lasts roughly 90 minutes and includes light sleep, deep sleep, and REM stages. Waking up in the middle of a deep sleep cycle leaves you feeling disoriented and tired, even if you slept for a full 8 hours. By aligning your wake-up time to the end of a complete sleep cycle, you give yourself the best chance of waking up naturally during a lighter sleep stage. Our calculator takes your desired wake time and works backward in 90-minute increments to suggest optimal bedtime options. You can also enter your planned bedtime and it will calculate the best times to set your alarm. Whether you are trying to fix your sleep schedule, plan for an early morning meeting, or figure out how to adjust to a new time zone, this tool gives you science-backed sleep timing recommendations. Simply enter your time, choose your direction, and get instant results that help you make the most of every hour you spend sleeping.",
+  "whatIs": "A sleep calculator is a practical tool based on the science of sleep architecture -- the natural pattern your brain and body follow during a typical night of rest. Human sleep is organized into cycles that last approximately 90 minutes each, though individual cycles can range from 80 to 120 minutes depending on the person and their age. Each cycle contains distinct stages: N1 (light sleep transition, lasting 5-10 minutes), N2 (intermediate sleep where body temperature drops and heart rate slows, lasting about 20 minutes), N3 (deep slow-wave sleep crucial for physical recovery and immune function, lasting 20-40 minutes), and REM sleep (where most dreaming occurs and the brain consolidates memories, lasting 10-60 minutes and getting longer in later cycles). A typical adult needs 4 to 6 complete sleep cycles per night, which translates to roughly 6 to 9 hours of total sleep. The key insight behind a sleep calculator is that waking up at the end of a cycle -- during light N1 or N2 sleep -- feels dramatically better than being jolted awake during deep N3 or active REM sleep. This grogginess from interrupted deep sleep is called sleep inertia and can impair cognitive performance for 15 minutes to over an hour after waking. The calculator uses the 90-minute cycle as its base unit and adds an average 15-minute sleep onset latency (the time it takes you to fall asleep after getting into bed) to its calculations. So if you want to wake up at 7:00 AM, the calculator suggests bedtimes at 10:00 PM (6 cycles, 9 hours plus 15 minutes to fall asleep), 11:30 PM (5 cycles, 7.5 hours), 1:00 AM (4 cycles, 6 hours), or 2:30 AM (3 cycles, 4.5 hours). Most adults feel best with 5 cycles (7.5 hours) or 6 cycles (9 hours), but individual needs vary based on age, activity level, and genetics.",
+  "formula": [
+    "Sleep time = 5 × 90 min = 450 min",
+    "Bedtime = wake time − 450 min − 14 min (fall-asleep buffer)"
+  ],
+  "howToUse": [
+    "Decide whether you want to calculate a bedtime based on when you need to wake up, or calculate optimal wake-up times based on when you plan to go to bed. The calculator works in both directions.",
+    "Enter your target time in the input field. If you are calculating bedtime, enter your desired wake-up time. If calculating wake-up times, enter when you expect to fall asleep.",
+    "The calculator instantly displays four to five recommended times based on complete 90-minute sleep cycles, showing you the total sleep duration each option provides.",
+    "Choose the option that fits your schedule and sleep needs. For most adults, 5 cycles (7.5 hours) or 6 cycles (9 hours) provides the best balance of rest and practicality.",
+    "Add 15 minutes before your calculated bedtime to account for the average time it takes to fall asleep. Use this buffer to start your wind-down routine, dim lights, and put away screens.",
+    "Set your alarm for your chosen wake-up time and try to maintain consistent sleep and wake times every day, including weekends, to strengthen your circadian rhythm over time."
+  ],
+  "faq": [
+    {
+      "q": "Why do I wake up tired even after 8 hours of sleep?",
+      "a": "The most likely reason is that your 8-hour sleep period does not align with complete sleep cycles. Since each cycle lasts roughly 90 minutes, 8 hours equals 5.33 cycles -- meaning you are likely being jolted awake in the middle of a deep sleep cycle. Try adjusting your sleep duration to 7.5 hours (5 complete cycles) or 9 hours (6 complete cycles) and see if you feel more refreshed. Other factors include inconsistent sleep schedules, caffeine consumption within 6 hours of bedtime, alcohol before bed which disrupts REM sleep, and exposure to blue light from screens that suppresses melatonin production."
+    },
+    {
+      "q": "How many sleep cycles do I need per night?",
+      "a": "Most adults need between 4 and 6 complete sleep cycles per night, which corresponds to 6 to 9 hours of total sleep time. Five cycles (7.5 hours) is the sweet spot for many people, while some individuals feel best with 6 cycles (9 hours) and others function well on 4 cycles (6 hours). Your individual need is influenced by age, physical activity level, stress, and genetic factors. Interestingly, a small percentage of the population carries a gene variant that allows them to feel fully rested on less than 6 hours of sleep, but this is rare. If you consistently need more than 9 hours to feel rested, consider consulting a healthcare provider to rule out sleep disorders."
+    },
+    {
+      "q": "Can I train myself to need less sleep?",
+      "a": "While you can adapt to functioning on less sleep, research consistently shows that you cannot truly reduce your biological sleep need without cognitive and health consequences. Chronic sleep restriction of less than 7 hours per night is associated with impaired attention, weakened immune function, increased appetite and weight gain, higher risk of cardiovascular disease, and elevated stress hormones. Some people who claim to thrive on 4 to 5 hours of sleep may have adapted to the impairment and no longer notice their deficits, but objective testing reveals significant cognitive decline. The only proven way to optimize sleep efficiency is to maintain a consistent schedule, create a dark and cool sleeping environment, and time your sleep to complete cycles."
+    },
+    {
+      "q": "Does the 90-minute cycle rule apply to naps?",
+      "a": "Yes, the same sleep cycle principle applies to napping, which is why nap duration matters so much. A 20-minute power nap keeps you in light N1 and N2 sleep, providing a quick boost in alertness without grogginess upon waking. A 60-minute nap includes some deep N3 sleep, which can improve memory and learning but may cause brief sleep inertia. A 90-minute nap completes a full cycle and allows you to wake from lighter sleep, leaving you feeling refreshed. Avoid naps between 30 and 50 minutes, as these tend to interrupt deep sleep and leave you feeling worse than before. Also avoid napping too late in the day, as naps after 3 PM can interfere with your nighttime sleep drive."
+    },
+    {
+      "q": "How do I adjust my sleep schedule to a new time zone?",
+      "a": "To minimize jet lag, start adjusting your sleep schedule two to three days before travel by shifting your bedtime 30 to 60 minutes toward your destination time zone each day. Upon arrival, expose yourself to natural sunlight in the morning to help reset your circadian clock -- light is the strongest signal your brain uses to set its internal rhythm. Use the sleep calculator to plan your first few nights in the new time zone, aiming for 5 to 6 complete cycles. Avoid long naps on arrival day, as they can anchor your body to the old schedule. Melatonin supplements taken 30 minutes before your target bedtime in the new zone can also help, but consult a healthcare provider for appropriate dosing."
+    }
+  ],
+  "disclaimer": "This sleep calculator provides general sleep timing recommendations based on average sleep cycle research and is not a substitute for professional medical advice, diagnosis, or treatment. Individual sleep needs vary significantly based on age, health conditions, medications, and lifestyle factors. If you experience chronic insomnia, excessive daytime sleepiness, loud snoring with gasping, or other symptoms of a sleep disorder, please consult a qualified healthcare provider or sleep medicine specialist. This tool does not diagnose or treat any sleep disorder and should not be used to replace professional evaluation of sleep-related health concerns.",
+  "keywords": [
+    "sleep calculator",
+    "best bedtime",
+    "sleep cycles",
+    "90 minute sleep",
+    "wake up refreshed",
+    "sleep timer",
+    "optimal sleep time",
+    "bedtime calculator",
+    "sleep quality",
+    "REM sleep",
+    "deep sleep",
+    "free online tool",
+    "sleep schedule planner",
+    "wake up time calculator",
+    "circadian rhythm tool"
+  ],
+  "examples": [
+    {
+      "input": "Wake time: 07:00",
+      "calculation": "07:00 − 450 min − 14 min = 23:16 the previous day",
+      "result": "Suggested bedtime 23:16; 5 cycles, 7.5 hours of sleep"
+    }
+  ]
+}

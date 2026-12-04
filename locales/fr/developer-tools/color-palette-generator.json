@@ -1,0 +1,57 @@
+{
+  "title": "Générateur de Palette de Couleurs",
+  "intro": "Color Palette Generator est un outil en ligne gratuit qui crée instantanément des palettes de couleurs harmonieuses pour vos projets de conception. Générez des palettes en saisissant une couleur de base, en utilisant des règles d'harmonie prédéfinies (complémentaires, analogues, triadiques, tétradiques, monochromatiques), en extrayant des couleurs d'une image ou en explorant des palettes aléatoires organisées. Chaque palette comprend plusieurs variations de teintes, codes hexadécimaux, valeurs RVB / HSL et échantillons d'aperçu. Parfait pour les concepteurs d'interface utilisateur, les développeurs Web, les concepteurs de marque et tous ceux qui ont besoin de schémas de couleurs cohérents et esthétiques pour leurs projets.",
+  "whatIs": "Le générateur de palette de couleurs produit des ensembles de couleurs qui fonctionnent bien ensemble en suivant les principes établis de la théorie des couleurs. Les couleurs sont plus que de simples choix esthétiques—elles affectent les émotions des utilisateurs, la lisibilité, la perception de la marque et l'accessibilité.\n\nExplication des règles d'harmonie:\n- Monochromatique: Variations d'une seule teinte avec une luminosité/saturation différente. Crée un look cohérent et élégant.\n- Analogue: Couleurs adjacentes sur la roue chromatique (à moins de 30 degrés). Naturel et harmonieux.\n- Complémentaire: Couleurs opposées sur la roue (écartées de 180 degrés). Contraste élevé et impact visuel.\n- Split-Complémentaire: Couleur de base plus deux couleurs adjacentes à son complément. Moins de tension que complètement complémentaire.\n- Triadique: Trois couleurs également espacées sur la roue (120 degrés). Vibrant et équilibré.\n- Tétradique( Double fente): Quatre couleurs, deux paires complémentaires. Riche et complexe.\n- Carré: Quatre couleurs équidistantes (espacées de 90 degrés).\n\nExtraction des couleurs de l'image:\nTéléchargez une image et l'outil analyse les données de pixels pour identifier les couleurs dominantes à l'aide de la quantification des couleurs (algorithme de coupe médiane). Cela vous permet de créer des palettes inspirées de photographies, d'illustrations ou d'images de marque.\n\nLa sortie de la palette comprend:\n- 5 nuances de couleurs coordonnées (du clair au foncé)\n- Valeurs HEXADÉCIMALES, RVB, HSL et CSS pour chaque couleur\n- Aperçu de l'accessibilité montrant les rapports de contraste entre les couleurs de la palette\n- Visualisation de l'apparence des couleurs appliquées aux composants de l'interface utilisateur (boutons, cartes, texte)\n\nFormats d'exportation:\n- Variables CSS(color couleur-primaire:#...;) ou des variables SCSS(color color-primary: #...;)\n- Format de configuration CSS Tailwind\n- JSON compatible avec Adobe ASE, esquisse et Figma\n- Image (PNG) avec des échantillons de palette\n- Copiez des codes hexadécimaux individuels ou une palette entière sous forme de liste",
+  "howToUse": [
+    "Choisissez une méthode de génération: entrez une couleur de base (hexadécimal, RVB ou utilisez le sélecteur), sélectionnez une règle d'harmonie, téléchargez une image pour l'extraction ou cliquez sur \"Aléatoire\" pour une palette aléatoire organisée.",
+    "Si vous utilisez une méthode de couleur de base: entrez votre couleur dans le champ de saisie. L'outil génère une palette complète basée sur la règle d'harmonie sélectionnée. Essayez différentes règles d'harmonie pour voir laquelle correspond le mieux à l'ambiance de votre projet.",
+    "Si vous extrayez à partir d'une image: téléchargez une image JPG, PNG ou WebP. L'outil analyse les couleurs dominantes et crée une palette. Ajustez la sensibilité d'extraction pour obtenir plus ou moins de couleurs distinctes.",
+    "Passez en revue la palette générée avec les nuances étiquetées (par exemple, 50, 100, 200...900 comme l'utilisation des systèmes de conception). Chaque nuance affiche son code hexadécimal, ses valeurs RVB et HSL.",
+    "Testez l'accessibilité en vérifiant la matrice de contraste indiquant quelles couleurs de palette fonctionnent bien ensemble pour les combinaisons texte/arrière-plan. Ajustez les couleurs individuelles à l'aide du sélecteur de couleurs en ligne si nécessaire.",
+    "Verrouillez les couleurs que vous aimez et régénérez le reste de la palette pour trouver des nuances complémentaires qui complètent vos choix verrouillés. Affinez les couleurs individuelles à l'aide des curseurs HSL.",
+    "Exportez la palette dans le format de votre choix (variables CSS, SCSS, configuration de vent arrière ou image). Copiez des valeurs de couleur individuelles ou la liste complète des palettes en un seul clic."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la meilleure harmonie de couleurs pour un site Web professionnel?",
+      "a": "Pour les sites Web professionnels, les harmonies monochromes ou analogues fonctionnent mieux. Commencez par la couleur principale de votre marque, puis générez des teintes plus claires pour les arrière-plans et des nuances plus foncées pour le texte. Utilisez des couleurs complémentaires avec parcimonie pour les boutons d'appel à l'action ou les accents. Évitez les schémas triadiques / tétradiques pour les industries conservatrices (finance, santé, juridique) car elles se sentent ludiques. Les startups technologiques et les agences créatives peuvent pousser vers des harmonies plus dynamiques."
+    },
+    {
+      "q": "Puis - je extraire une palette de couleurs de mon logo?",
+      "a": "Oui. Téléchargez l'image de votre logo (PNG avec un fond transparent fonctionne mieux) et l'outil identifie les couleurs dominantes. Utilisez le curseur de sensibilité pour contrôler le nombre de couleurs distinctes extraites. Pour un logo simple avec 2-3 couleurs, une sensibilité plus faible fonctionne mieux. Pour les illustrations complexes avec des dégradés, augmentez la sensibilité pour capturer plus de variété de couleurs."
+    },
+    {
+      "q": "Comment créer une palette en mode sombre à partir de mes couleurs en mode clair?",
+      "a": "Commencez avec votre palette de modes d'éclairage existante comme base. Pour le mode sombre, inversez le mappage: votre arrière-plan clair devient l'arrière-plan sombre (mais légèrement plus clair), et votre texte clair devient du texte sombre. Une approche courante consiste à prendre la couleur principale de votre marque et à générer une version avec une luminosité 20 à 30% plus élevée pour les arrière-plans en mode sombre. La génération d'ombre de l'outil permet de créer des mappages lumière/obscurité systématiques."
+    },
+    {
+      "q": "Les palettes générées sont-elles compatibles avec les daltoniens?",
+      "a": "L'outil comprend un aperçu de simulation en daltonisme qui montre comment votre palette apparaît sous protanopie, deutéranopie et tritanopie. Les combinaisons de couleurs qui reposent uniquement sur la différence de teinte peuvent devenir indiscernables sous CVD. Utilisez la matrice de contraste pour garantir des différences de luminosité suffisantes entre les paires de couleurs critiques. Le bleu / orange est une combinaison sûre pour les daltoniens."
+    },
+    {
+      "q": "Puis-je sauvegarder et revoir mes palettes plus tard?",
+      "a": "Vous pouvez exporter des palettes sous forme de fichiers JSON et les télécharger à nouveau ultérieurement. L'outil génère également une URL unique pour chaque palette que vous créez, que vous pouvez ajouter aux favoris et partager avec les membres de l'équipe. Pour les équipes, l'exportation au format variable CSS permet une utilisation cohérente de la palette sur l'ensemble de votre base de code."
+    }
+  ],
+  "keywords": [
+    "générateur de palette de couleurs",
+    "schéma de couleurs",
+    "harmonie des couleurs",
+    "générateur de palettes"
+  ],
+  "seoTitle": "Générateur de Palette de Couleurs",
+  "seoDescription": "Générez instantanément de belles palettes de couleurs. Choisissez parmi les règles d'harmonie des couleurs, extrayez des images ou obtenez des palettes",
+  "seoKeywords": "générateur de palette de couleurs, palette de couleurs, harmonie des couleurs, générateur de palette, palette de couleurs, générateur de palette de couleurs, couleurs de conception, palette d'interface utilisateur",
+  "examples": [
+    {
+      "input": "Base: #3B82F6 (Bleu), Schéma: Complémentaire",
+      "calculation": "Teinte HSL + 180° → palette de 5 couleurs",
+      "result": "#3B82F6, #82A7F6, #F6A53B, #6E3BF6, #BFC9D9"
+    },
+    {
+      "input": "Base: #10B981 (Vert), Schéma: Analogue",
+      "calculation": "Teinte HSL ± 30° → couleurs analogues",
+      "result": "#10B981, #10B9A8, #10B95E, #34D399, #047857"
+    }
+  ]
+}

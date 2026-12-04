@@ -1,0 +1,69 @@
+{
+  "title": "Aufzählung zu Absatz",
+  "seoTitle": "Aufzählung zu Absatz — Liste in einen Absatz umwandeln",
+  "seoDescription": "Ein Punkt pro Zeile einfügen und einen Absatz zurückbekommen. Aufzählungszeichen und Nummern werden entfernt, die Punkte mit Leerzeichen, Komma, Semikolon oder Punkt verbunden, das Ergebnis per Klick kopiert.",
+  "seoKeywords": "Aufzählung zu Absatz, Stichpunkte zu Text, Liste in Absatz, Aufzählung umwandeln, Absatzgenerator, Liste in Fließtext",
+  "intro": "Fügen Sie eine Liste ein – ein Punkt pro Zeile – und erhalten Sie sie als einen zusammenhängenden Textblock. Das Werkzeug entfernt Aufzählungszeichen und Nummerierung und verbindet die Punkte mit dem gewählten Trennzeichen: Leerzeichen für einen durchlaufenden Text, Komma oder Semikolon, damit die Punkte unterscheidbar bleiben, Punkt, damit jeder Punkt ein eigener Satz wird. Umformuliert wird nichts: Die Wörter bleiben Ihre – wichtig, wenn die Liste eine Zusammenfassung ist, für die Sie geradestehen müssen. Praktisch für Meeting-Notizen, Folienpunkte, Feature-Listen und Gliederungen.",
+  "whatIs": "Ein Konverter von Aufzählung zu Absatz macht genau eine Sache: Er verwandelt eine senkrechte Liste in waagerechten Fließtext. Jede Zeile verliert ihr Aufzählungszeichen – Bindestrich, Sternchen, Punkt oder eine Nummer wie 1. und 2) – und der Rest wird mit dem gewählten Trennzeichen verbunden. Der Modus Leerzeichen liest sich wie ein durchlaufender Satz, Komma und Semikolon halten die Punkte unterscheidbar, der Modus Satz setzt einen Punkt dazwischen und schreibt jeden Punkt groß. Was er nicht tut: Übergänge erfinden. Er fügt kein „außerdem“ oder „zudem“ ein, sortiert die Punkte nicht um und ändert Ihre Formulierungen nicht; das Ergebnis ist also so stimmig wie die eingefügte Liste. Genau darin liegt der Nutzen: Der Absatz behält Ihre Aussage, die Verbindungswörter ergänzen Sie dort, wo sie wirklich gebraucht werden. Typische Anwendungen: Folienpunkte oder Gliederungen in einen ersten Entwurf verwandeln, eine Checkliste in einen E-Mail-Absatz bringen oder kopierte Formatierung aus einem Dokument oder einer Tabelle entfernen.",
+  "howToUse": [
+    "Liste in das Feld einfügen, ein Punkt pro Zeile – Text aus Dokument, Tabelle oder Präsentation funktioniert direkt",
+    "Aufzählungszeichen, Bindestriche und Nummern wie 1. oder 2) werden automatisch entfernt, leere Zeilen ignoriert",
+    "Trennzeichen wählen: Leerzeichen, Komma, Semikolon oder Satz (Punkt zwischen den Elementen)",
+    "Der Absatz erscheint unter dem Feld und aktualisiert sich beim Tippen – eine Schaltfläche „Umwandeln“ gibt es nicht",
+    "Auf Kopieren klicken, um das Ergebnis in die Zwischenablage zu legen"
+  ],
+  "faq": [
+    {
+      "q": "Werden Füllwörter wie „außerdem“ eingefügt?",
+      "a": "Nein. Das Werkzeug entfernt nur Listenzeichen und verbindet die Punkte; es erzeugt, formuliert und sortiert keinen Text. Wenn Sie Übergänge brauchen, ergänzen Sie sie nach dem Kopieren – so bleibt der Ton in Ihrer Hand und nicht in der des Werkzeugs."
+    },
+    {
+      "q": "Funktionieren nummerierte Listen?",
+      "a": "Ja. Markierungen wie 1., 2) und a) werden entfernt, ebenso Bindestriche, Sternchen und Aufzählungspunkte. Übrig bleibt der Text des jeweiligen Punktes, sodass sich eine nummerierte Anleitung in einem Durchgang in Fließtext bringen lässt."
+    },
+    {
+      "q": "Welches Trennzeichen passt?",
+      "a": "Leerzeichen, wenn die Punkte kurze Fragmente sind, die als ein Satz gelesen werden sollen; Komma oder Semikolon, wenn sie unterscheidbar bleiben sollen; Satz, wenn jeder Punkt schon ein vollständiger Satz ist und Sie einen normalen Absatz mit Punkten möchten."
+    },
+    {
+      "q": "Wird mein Text irgendwohin hochgeladen?",
+      "a": "Nein. Die Umwandlung läuft im Browser, es wird nichts an einen Server gesendet. Deshalb gibt es auch keinen Verlauf und keine gespeicherten Ergebnisse: Kopieren Sie, was Sie brauchen, bevor Sie den Tab schließen."
+    },
+    {
+      "q": "Warum muss das Ergebnis noch bearbeitet werden?",
+      "a": "Weil Sätze aneinanderhängen kein Schreiben ist: Reihenfolge, Wiederholungen und fehlender Kontext lassen sich nicht mit Satzzeichen beheben. Behandeln Sie es als Entwurf: einmal auf den Sinn lesen, dann Übergänge und die Details ergänzen, die Ihre Leser brauchen."
+    }
+  ],
+  "keywords": [
+    "Aufzählung zu Absatz",
+    "Stichpunkte zu Text",
+    "Liste in Absatz",
+    "Aufzählung umwandeln",
+    "Stichpunkte in Fließtext",
+    "Liste in Text umwandeln",
+    "Aufzählungszeichen entfernen",
+    "Notizen zu Absatz",
+    "Textformatierung Werkzeug",
+    "Gliederung zu Text",
+    "Absatzgenerator",
+    "Textkonverter"
+  ],
+  "quickAnswer": "Ein Punkt pro Zeile einfügen, Trennzeichen wählen – Leerzeichen, Komma, Semikolon oder Punkt – und die Liste wird ein Absatz. Aufzählungszeichen und Nummern werden entfernt, der Text nicht umformuliert, das Ergebnis lässt sich mit einem Klick kopieren.",
+  "formula": [
+    "Element = Zeile.trim(); führende [• * - –] und [1. 2) a)] entfernen; leere Zeilen verwerfen",
+    "Leerzeichen / Komma / Semikolon → mit Trennzeichen verbinden, erster Buchstabe groß",
+    "Satz → jedes Element groß, verbunden mit „. “ und Schlusspunkt"
+  ],
+  "examples": [
+    {
+      "input": "• Schnellerer Checkout\n• Geringere Versandkosten\n• Bessere Sendungsverfolgung",
+      "calculation": "„•“ aus 3 Zeilen entfernen → mit „, “ verbinden",
+      "result": "Schnellerer Checkout, geringere Versandkosten, bessere Sendungsverfolgung"
+    },
+    {
+      "input": "1. Agenda schreiben\n2. An das Team senden\n3. Fragen sammeln",
+      "calculation": "1. 2. 3. entfernen → mit „. “ verbinden → Großbuchstaben",
+      "result": "Agenda schreiben. An das Team senden. Fragen sammeln."
+    }
+  ]
+}

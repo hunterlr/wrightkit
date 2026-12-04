@@ -1,0 +1,55 @@
+{
+  "title": "Celsius in Fahrenheit umrechnen",
+  "seoTitle": "Celsius in Fahrenheit umrechnen — Kostenlos",
+  "seoDescription": "Grad Celsius in Fahrenheit umrechnen und zurück. Die Formel lautet °F = °C × 9/5 + 32: 100 °C sind 212 °F, 37 °C sind 98,6 °F.",
+  "seoKeywords": "celsius in fahrenheit, celsius umrechnen, c in f, temperatur umrechnen",
+  "intro": "Backofen, Wetterbericht und Fieberthermometer verwenden beide Skalen. Geben Sie eine Temperatur in Grad Celsius ein, und der Fahrenheit-Wert erscheint beim Tippen. Mit ⇄ Tauschen drehen Sie die Richtung um und rechnen einen Fahrenheit-Wert in Celsius um.",
+  "whatIs": "Celsius und Fahrenheit sind Intervallskalen, deshalb genügt Multiplizieren nicht: Erst mit 9/5 malnehmen, dann 32 addieren. Wasser gefriert bei 0 °C bzw. 32 °F und siedet auf Meereshöhe bei 100 °C bzw. 212 °F. Die Skalen treffen sich bei −40, wo −40 °C gleich −40 °F ist. Ein Celsius-Grad entspricht 1,8 Fahrenheit-Graden — deshalb sind 37 °C gleich 98,6 °F, ein Zehntel Grad Fieber aber nur 0,18 °F. Ergebnisse erscheinen mit einer Nachkommastelle, unter 1 mit drei signifikanten Stellen.",
+  "howToUse": [
+    "Temperatur in Grad Celsius eingeben. Das Feld startet bei 1.",
+    "Der Fahrenheit-Wert aktualisiert sich bei jeder Eingabe, ohne Absenden.",
+    "⇄ Tauschen dreht die Richtung: Fahrenheit wird zu Celsius.",
+    "Kopieren legt das Ergebnis samt Einheit in die Zwischenablage.",
+    "Zurücksetzen stellt Celsius → Fahrenheit und den Wert 1 wieder her."
+  ],
+  "faq": [
+    {
+      "q": "Wie lautet die Formel?",
+      "a": "°F = °C × 9/5 + 32. Rückwärts gilt °C = (°F − 32) × 5/9. Die Addition von 32 ist nötig, weil beide Skalen einen anderen Nullpunkt haben."
+    },
+    {
+      "q": "Sind 1 °C gleich 33,8 °F?",
+      "a": "Als Punkt auf der Skala ja: 1 °C entspricht 33,8 °F. Ein Unterschied von 1 °C sind jedoch 1,8 °F. Punkt und Differenz zu verwechseln ist der häufigste Fehler bei Wetter- und Ofenangaben."
+    },
+    {
+      "q": "Wo treffen sich beide Skalen?",
+      "a": "Bei −40: −40 °C sind −40 °F. Geben Sie −40 ein und drücken Sie ⇄ Tauschen — die Zahl bleibt gleich."
+    },
+    {
+      "q": "Warum sind 37 °C genau 98,6 °F?",
+      "a": "37 × 9/5 ergibt 66,6, plus 32 sind es 98,6. Der bekannte Wert stammt aus dieser Rechnung und nicht aus einer Messung: Die normale Körpertemperatur schwankt je nach Person und Tageszeit um einige Zehntel."
+    },
+    {
+      "q": "Kann ich hier in Kelvin umrechnen?",
+      "a": "Auf dieser Seite nicht, sie behandelt nur das Paar Celsius ↔ Fahrenheit. Der allgemeine Temperaturumrechner deckt Celsius, Fahrenheit und Kelvin gemeinsam ab, inklusive des Versatzes von 273,15."
+    }
+  ],
+  "keywords": [
+    "celsius in fahrenheit",
+    "c in f",
+    "celsius umrechnen",
+    "temperatur formel"
+  ],
+  "examples": [
+    {
+      "input": "100 °C",
+      "calculation": "100 × 9/5 + 32",
+      "result": "212 °F"
+    },
+    {
+      "input": "37 °C",
+      "calculation": "37 × 9/5 + 32",
+      "result": "98.6 °F"
+    }
+  ]
+}

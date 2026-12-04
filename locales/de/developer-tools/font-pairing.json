@@ -1,0 +1,63 @@
+{
+  "title": "Schriftpaarung",
+  "seoTitle": "Schriftpaarung",
+  "seoDescription": "Das Font-Paarungstool ist eine kuratierte Sammlung von Schriftkombinationen, die eine effektive typografische Harmonie für Webdesign- und Druckprojekte demonstrieren.",
+  "seoKeywords": "Schriftpaarung Typografie",
+  "intro": "Entdecken Sie perfekte Schriftkombinationen für Ihre Designprojekte mit unserem kostenlosen Online-Font-Pairing-Tool. Durchstöbern Sie kuratierte Sammlungen von Typografie-Paarungen, die wunderbar zusammenwirken, einschließlich Google Fonts-Kombinationen für Überschriften, Fließtext, Akzente und mehr. Egal, ob Sie eine Website entwerfen, Branding-Materialien erstellen oder an einer Präsentation arbeiten – die Wahl der richtigen Schriftpaarungen ist entscheidend für visuelle Hierarchie und Lesbarkeit. Dieses Tool zeigt bewährte Kombinationen, die von professionellen Designern verwendet werden, mit Live-Vorschauen, die genau zeigen, wie jedes Paar zusammen aussieht. Filtern Sie nach Stilkategorien wie Serif und Sans-Serif, modern und klassisch oder verspielt und professionell, um die perfekte Übereinstimmung für Ihr Projekt zu finden.",
+  "whatIs": "Das Font-Paarungstool ist eine kuratierte Sammlung von Schriftkombinationen, die eine effektive typografische Harmonie für Webdesign- und Druckprojekte demonstrieren. Jede Paarung zeigt eine Überschriftenschrift, eine Textschrift und optional eine Akzentschrift zusammen mit Beispieltext in einer realistischen Layoutvorschau. Das Tool kategorisiert Paarungen nach Designstil: Serif mit Sans-Serif (traditioneller Kontrast), Sans-Serif mit Sans-Serif (moderner Minimalismus), Serif mit Serif (elegante Konsistenz), Display mit Clean (fette Überschriften mit lesbarem Text) und Script mit Sans-Serif (dekorative Überschriften mit neutralem Text). Alle vorgestellten Schriftarten stammen von Google Fonts, sodass sie kostenlos für kommerzielle Nutzung und einfach zu implementieren sind. Jede Paarung enthält Implementierungsanweisungen mit dem genauen Google Fonts Embed-Code und CSS font-family-Deklarationen.",
+  "howToUse": [
+    "Öffnen Sie das Font Pairing Tool in Ihrem Browser — keine Installation oder Registrierung erforderlich.",
+    "Durchsuchen Sie die Galerie der kuratierten Schriftkombinationen, die mit Live-Textvorschauen angezeigt werden.",
+    "Filtern Sie Paarungen nach Stilkategorie, um den Stil Ihres Projekts zu treffen.",
+    "Klicken Sie auf eine beliebige Kombination, um detaillierte Informationen einschließlich Schriftnamen, Schriftstärken und empfohlener Verwendung anzuzeigen.",
+    "Kopieren Sie den Google Fonts Einbettungscode und die CSS font-family-Deklarationen, die für jede Kombination bereitgestellt werden.",
+    "Fügen Sie den Code in den HTML-Head ein und wenden Sie die font-family-CSS auf die entsprechenden Elemente an."
+  ],
+  "faq": [
+    {
+      "q": "Ist das Font Pairing-Tool kostenlos nutzbar?",
+      "a": "Ja, dieses Tool und alle gezeigten Schriftarten sind völlig kostenlos. Alle Schriftarten stammen von Google Fonts, die quelloffen und sowohl für private als auch kommerzielle Nutzung kostenlos sind. Es gibt keine versteckten Kosten, Premium-Stufen oder Kontenanforderungen, um auf eine der in diesem Tool gezeigten Kombinationen oder Schriftarten zuzugreifen."
+    },
+    {
+      "q": "Kann ich diese Schriften in kommerziellen Projekten verwenden?",
+      "a": "Ja, alle in diesem Tool gezeigten Schriftarten stammen von Google Fonts und sind unter der SIL Open Font License lizenziert, die die kostenlose Nutzung in privaten, kommerziellen und Unternehmensprojekten erlaubt. Sie können diese Schriftarten in Logos, Websites, Marketingmaterialien, gedruckten Produkten und jedem anderen Projekt ohne Lizenzgebühren verwenden."
+    },
+    {
+      "q": "Wie implementiere ich eine ausgewählte Schriftkombination?",
+      "a": "Jede Kombination enthält einen Google Fonts-Link-Tag, den Sie in Ihren HTML-Head-Bereich einfügen, sowie die CSS font-family-Deklarationen zum Anwenden der Schriftarten auf Überschriften, Fließtext und andere Elemente. Kopieren Sie einfach die bereitgestellten Code-Snippets — es sind keine zusätzlichen Schriftdateien oder Downloads erforderlich, da die Schriftarten automatisch von Googles CDN geladen werden."
+    },
+    {
+      "q": "Wie wurden diese Kombinationen ausgewählt?",
+      "a": "Die Kombinationen werden von erfahrenen Typografie-Designern kuratiert, basierend auf etablierten Gestaltungsprinzipien: Kontrast und Komplementarität zwischen Schriftarten, ähnliche x-Höhen für visuelle Harmonie, ausgewogene Strichstärkenverteilung für eine klare Hierarchie und nachgewiesene Verwendung in professionellen Designprojekten. Jede Kombination wurde auf Lesbarkeit in verschiedenen Größen getestet."
+    },
+    {
+      "q": "Kann ich bestimmte Schriftkombinationen anfordern?",
+      "a": "Während dieses Tool derzeit eine kuratierte Sammlung zeigt, aktualisieren wir es regelmäßig mit neuen Kombinationen basierend auf aktuellen Designtrends und Benutzeranfragen. Wir freuen uns über Vorschläge für Schriftarten oder Stile, die Sie gerne vorgestellt sehen würden. Die Galerie umfasst die beliebtesten und vielseitigsten Google Fonts-Kombinationen."
+    },
+    {
+      "q": "Laden Schriften schnell von Google Fonts?",
+      "a": "Ja, Google Fonts werden über das globale CDN von Google mit optimierter Bereitstellung ausgeliefert. Die Schriftartdateien sind komprimiert, werden von Browsern zwischengespeichert und asynchron geladen, um Render-Blocking zu verhindern. Die Verwendung der Optionen preconnect und display=swap im Einbettungscode gewährleistet schnelles Laden und eine reibungslose Textdarstellung."
+    }
+  ],
+  "keywords": [
+    "Schriftart",
+    "Kombination",
+    "Typografie",
+    "Schriftkombination",
+    "kostenlos online",
+    "Browser-Tool",
+    "keine Anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "Überschrift: Playfair Display (Serif) + Textkörper: Source Sans 3 (sans-serif)",
+      "calculation": "Kontrastverhältnis abgleichen → x-Höhe-Kompatibilität prüfen → Gewichtsbereich überprüfen",
+      "result": "Hochkontrast-Paarung: elegante Serifen-Überschrift + klare serifenlose Textkörper"
+    },
+    {
+      "input": "Überschrift: Montserrat Bold + Textkörper: Merriweather Regular",
+      "calculation": "Geometrische Sans + Humanistische Serife → Ähnliche x-Höhe → Optimierte Lesbarkeit",
+      "result": "Professionelle Paarung, geeignet für Blogs und Magazine"
+    }
+  ]
+}

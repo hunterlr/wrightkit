@@ -1,0 +1,55 @@
+{
+  "title": "Calculadora de Diferencia de Edad",
+  "seoTitle": "Calculadora de Diferencia de Edad",
+  "quickAnswer": "Introduce dos fechas de nacimiento para ver la diferencia exacta en años, meses, semanas y días, además de una etiqueta de relación. Gratis y privado: no se sube nada.",
+  "seoDescription": "Calcula la brecha de edad entre dos personas en años, meses, semanas, días. Herramienta gratuita en línea con etiquetas de contexto de relación.",
+  "seoKeywords": "calculadora de diferencia de edad, brecha de edad, años entre, brecha entre hermanos, diferencia de edad en relaciones",
+  "intro": "¿Alguna vez te has preguntado exactamente cuántos años, meses y días separan dos cumpleaños? Nuestra Calculadora de Diferencia de Edad lo hace sin esfuerzo. Ingresa dos fechas de nacimiento y al instante verás la diferencia de tiempo precisa en años, meses, semanas, días, horas e incluso minutos. Ya sea que estés verificando la brecha de edad entre tú y tu pareja, calculando cuánto mayor es tu hermano, comparando brechas generacionales entre miembros de la familia, o satisfaciendo la pura curiosidad, esta herramienta te da el desglose completo. Las etiquetas de contexto también lo hacen divertido. Todos los cálculos se ejecutan en tu navegador para total privacidad.",
+  "whatIs": "Una Calculadora de Diferencia de Edad calcula el tiempo exacto transcurrido entre dos fechas de nacimiento, desglosado en años, meses, semanas, días, horas y minutos. A diferencia de simplemente restar años, una calculadora precisa tiene en cuenta las diferentes longitudes de los meses, los años bisiestos y los recuentos exactos de días. El resultado se puede expresar como días totales y brecha restante en meses y días más allá de los años completos. Esta herramienta es útil en la investigación genealógica familiar, verificación de elegibilidad por edad, curiosidad sobre relaciones y contextos académicos o de recursos humanos que requieren diferencias de edad validadas.",
+  "howToUse": [
+    "Ingresa la fecha de nacimiento de la primera persona usando el selector de fecha o escríbela en formato DD/MM/YYYY.",
+    "Introduzca la fecha de nacimiento de la segunda persona. El orden no importa.",
+    "Opcionalmente, ingresa fechas de comparación personalizadas si deseas la brecha en un punto específico pasado o futuro.",
+    "Haz clic en Calcular. El panel de resultados muestra la brecha desglosada en años, meses, semanas, días, horas y minutos.",
+    "Ver la etiqueta contextual que categoriza la brecha desde cercano en edad hasta salto generacional y más allá.",
+    "Usa el botón de compartir o copiar para enviar el resultado a otra persona."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo calcular la diferencia de edad entre más de dos personas?",
+      "a": "Esta calculadora maneja dos fechas de nacimiento por cálculo. Para comparar tres o más personas, realiza cálculos por pares. Para proyectos de genealogía, una hoja de cálculo simple con fechas de nacimiento y fórmulas por pares puede visualizar la estructura de edad completa de una vez. Realiza tantos cálculos por pares como necesites. Cada uno toma menos de diez segundos y funciona sin conexión una vez que la página se ha cargado."
+    },
+    {
+      "q": "¿Cómo se manejan los años bisiestos en el cálculo?",
+      "a": "La Calculadora de Diferencia de Edad tiene en cuenta completamente los años bisiestos al calcular la brecha precisa. Si el intervalo entre dos fechas de nacimiento incluye el 29 de febrero, el día extra se incluye en el conteo total. La herramienta utiliza el algoritmo del calendario gregoriano, que aplica correctamente la regla de los cuatro años, la excepción de los 100 años y la excepción de los 400 años para determinar los años bisiestos. Los resultados son precisos al día."
+    },
+    {
+      "q": "¿Por qué la calculadora muestra meses y días además de años?",
+      "a": "Expresar la diferencia de edad solo en años pierde precisión y puede ser engañoso. Considera dos personas nacidas el 15 de marzo de 1990 y el 20 de septiembre de 1992. Una resta simple da 2 años, pero la brecha real es de 2 años, 6 meses y 5 días. En investigaciones familiares, verificación de edad legal y estudios médicos, este nivel de precisión es importante. El desglose completo en meses y días también revela patrones interesantes. El conteo de semanas es útil para la planificación del cuidado de bebés."
+    },
+    {
+      "q": "¿Qué significa la etiqueta contextual?",
+      "a": "Las etiquetas contextuales son categorizaciones ligeras basadas en investigaciones demográficas, no juicios de valor. Menos de 2 años de diferencia es 'como dos guisantes en una vaina'. De 2 a 5 años es el rango clásico entre hermanos, reflejando el espaciado más común en familias de dos hijos. De 5 a 15 años es 'mentor conoce a aprendiz', donde el mayor a menudo asume un rol de guía. De 15 a 25 años es 'gran brecha familiar', donde los hijos abarcan hasta los últimos años de crianza de los padres. De 25 a 35 años es 'brecha generacional', comparable al espaciado entre padres e hijos. Más de 35 años es 'generación extra', visto en relaciones de abuelos. Estas etiquetas son para iniciar conversaciones."
+    }
+  ],
+  "disclaimer": "Esta calculadora proporciona solo resultados matemáticos y no está destinada a documentación legal ni verificación oficial de edad.",
+  "keywords": [
+    "diferencia de edad",
+    "calculadora de diferencia de edad",
+    "cuántos años",
+    "años entre",
+    "diferencia entre hermanos"
+  ],
+  "examples": [
+    {
+      "input": "Persona A 15 de marzo de 1990 y Persona B 20 de septiembre de 1992",
+      "calculation": "2 años 6 meses 5 días",
+      "result": "Diferencia 2 años 6 meses 5 días"
+    },
+    {
+      "input": "Persona A 1 de enero de 1975 y Persona B 1 de enero de 2020",
+      "calculation": "45 años",
+      "result": "Brecha de 45 años"
+    }
+  ]
+}

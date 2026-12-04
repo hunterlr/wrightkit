@@ -1,0 +1,76 @@
+{
+  "title": "File Size Converter",
+  "seoTitle": "File Size Converter",
+  "seoDescription": "Convert a size into bytes, KB, MB, GB, TB and PB in one click. Uses 1024 bytes per kilobyte, so 1024 MB shows as 1 GB.",
+  "seoKeywords": [
+    "file size converter",
+    "file size converter online",
+    "file size converter free",
+    "file size converter calculator",
+    "file size converter tool",
+    "free file size converter",
+    "online file size converter",
+    "file calculator",
+    "size calculator"
+  ],
+  "intro": "You just downloaded a 2.5 GB movie file and your phone says it only has 2048 MB free. Will it fit? Your colleague sends you a file that is 500 KB, but your email provider limits attachments to 5 MB. Plenty of room, right? File size conversions are one of those things that seem simple until you realize that a kilobyte might be 1000 bytes or 1024 bytes depending on who you ask. The File Size Converter clears up the confusion by converting between bytes, kilobytes, megabytes, gigabytes, terabytes, and petabytes — showing you both the decimal (SI) and binary (IEC) values. Whether you're managing disk space, comparing storage devices, calculating download times, or just trying to understand why your 1 TB hard drive shows up as 931 GB in your operating system, this tool gives you instant, accurate answers.",
+  "whatIs": "A file size converter translates digital storage measurements between different units. The fundamental unit is the byte (8 bits), and larger units scale up from there. However, there's a long-standing confusion in computing about whether these units are based on powers of 10 (decimal/SI) or powers of 2 (binary/IEC). In the decimal system, 1 kilobyte (KB) = 1000 bytes, 1 megabyte (MB) = 1000 KB, 1 gigabyte (GB) = 1000 MB, and so on. In the binary system, 1 kibibyte (KiB) = 1024 bytes, 1 mebibyte (MiB) = 1024 KiB, 1 gibibyte (GiB) = 1024 MiB. Hard drive manufacturers use decimal units (a 1 TB drive = 1 trillion bytes), while operating systems traditionally used binary calculations (showing that same drive as about 931 GiB). This tool shows both systems so you can compare accurately. It's essential for system administrators planning storage, developers optimizing file uploads, video editors working with large media files, and anyone trying to understand their device's actual available space.",
+  "howToUse": [
+    "Enter the file size value you want to convert in the input field. You can type any number — the tool handles both small and very large values.",
+    "Select the unit of your input value from the dropdown: bytes, KB, MB, GB, TB, PB, or the binary equivalents KiB, MiB, GiB, TiB, PiB.",
+    "View the converted results in all other units instantly. Both decimal (SI) and binary (IEC) conversions are displayed side by side.",
+    "Use the comparison view to understand the difference between decimal and binary interpretations — this is especially useful when comparing storage device specifications.",
+    "Copy any converted value with the copy button to use in documentation, calculations, or when communicating file sizes to others."
+  ],
+  "faq": [
+    {
+      "q": "Why does my 1 TB hard drive show less than 1 TB of space in Windows?",
+      "a": "This happens because hard drive manufacturers label their drives using decimal units (1 TB = 1,000,000,000,000 bytes), while Windows calculates using binary units (1 TB = 1,000,000,000,000 bytes, but 1 TiB = 1,099,511,627,776 bytes). When Windows divides the drive's bytes by the binary value, you get about 931 GiB. It's not that you lost space — it's a difference in measurement systems. Both numbers are correct, they just use different bases. This has been a source of confusion for decades and even led to lawsuits against drive manufacturers."
+    },
+    {
+      "q": "What is the difference between KB and KiB?",
+      "a": "KB (kilobyte) traditionally means 1000 bytes in the decimal (SI) system, while KiB (kibibyte) means 1024 bytes in the binary (IEC) system. The IEC introduced the binary prefixes (kibi, mebi, gibi, tebi, pebi) in 1998 to eliminate ambiguity, but adoption has been mixed. Most operating systems still display file sizes using KB/MB/GB but calculate them using binary values, which adds to the confusion. In practice, when someone says 'kilobyte,' they usually mean 1024 bytes in computing contexts, but strictly speaking, KB should mean 1000 bytes."
+    },
+    {
+      "q": "How do I calculate download time based on file size?",
+      "a": "Divide the file size by your internet speed. For example, a 1 GB file (1,000 MB) on a 50 Mbps connection: first convert the speed to MB per second (50 megabits / 8 = 6.25 megabytes per second), then divide the file size by this speed (1,000 MB / 6.25 MB/s = 160 seconds, or about 2 minutes 40 seconds). Real-world download times are often slower due to network overhead, server limitations, and fluctuations in connection speed. This converter helps you get the exact file size values you need for these calculations."
+    },
+    {
+      "q": "How many megabytes are in a gigabyte?",
+      "a": "In the decimal (SI) system, 1 gigabyte (GB) = 1000 megabytes (MB). In the binary (IEC) system, 1 gibibyte (GiB) = 1024 mebibytes (MiB). This 24 MB difference per GB adds up at larger scales: a '500 GB' hard drive in decimal is about 466 GiB in binary. For most casual purposes, using 1000 is fine, but for precise technical work — especially in programming, storage administration, or data transfer calculations — knowing which system you're using prevents errors."
+    },
+    {
+      "q": "What's the largest file size unit commonly used?",
+      "a": "The largest commonly used unit is the petabyte (PB), which equals 1000 terabytes (decimal) or 1024 tebibytes (binary). Beyond that, the exabyte (EB) = 1000 PB, zettabyte (ZB) = 1000 EB, and yottabyte (YB) = 1000 ZB exist but are rarely encountered outside of data center and cloud computing contexts. For perspective, all the data stored by a major cloud provider might be measured in exabytes, while global internet traffic per year is measured in zettabytes. Most individual users will never encounter file sizes larger than terabytes, though enterprise storage systems routinely handle petabyte-scale data."
+    }
+  ],
+  "keywords": [
+    "file size converter",
+    "file size converter online",
+    "file size converter free",
+    "file size converter calculator",
+    "file size converter tool",
+    "free file size converter",
+    "online file size converter",
+    "file calculator",
+    "size calculator",
+    "bytes to kb gb tb",
+    "file size calculator online",
+    "data unit converter",
+    "megabytes to gigabytes",
+    "digital storage converter",
+    "free web tool"
+  ],
+  "examples": [
+    {
+      "input": "Size: 5 GB, Convert to: MB",
+      "calculation": "5 × 1024 = 5120",
+      "result": "5 GB = 5120 MB"
+    },
+    {
+      "input": "Size: 1536 MB, Convert to: GB",
+      "calculation": "1536 ÷ 1024 = 1.5",
+      "result": "1536 MB = 1.5 GB"
+    }
+  ]
+}

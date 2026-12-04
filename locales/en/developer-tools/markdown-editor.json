@@ -1,0 +1,57 @@
+{
+  "title": "Markdown Editor",
+  "intro": "Welcome to our free online Markdown Editor — the ultimate tool for writing, editing, and previewing Markdown in real time. Whether you're drafting blog posts, writing documentation, composing README files, or formatting content for your website, this editor provides a seamless live-preview experience with syntax highlighting, toolbar shortcuts, and instant HTML rendering. No software installation required — just open your browser, start typing, and see your formatted output instantly. Perfect for developers, technical writers, content creators, and anyone who needs to work with Markdown efficiently.",
+  "whatIs": "Markdown is a lightweight markup language created by John Gruber in 2004 that allows you to format plain text using simple syntax. It has become the standard format for writing documentation on GitHub, README files, forum posts, blog articles, and countless other platforms. Our Markdown Editor is a browser-based application that lets you write Markdown syntax and instantly see the rendered output side by side. It supports all standard Markdown features including headers, bold and italic text, ordered and unordered lists, code blocks with syntax highlighting, blockquotes, horizontal rules, links, images, and tables. Additionally, it supports extended features like task lists, strikethrough text, and emoji shortcodes. The editor features a live preview pane that updates in real time as you type, a formatting toolbar for common operations, line numbers, word count, and the ability to export your work as Markdown or HTML. Whether you're a beginner learning Markdown syntax or an experienced developer writing technical documentation, this editor streamlines your workflow and eliminates the need for desktop software.",
+  "howToUse": [
+    "Open the Markdown Editor in your browser — no registration or login required to start writing.",
+    "Type or paste your Markdown content in the left editor panel using standard Markdown syntax like # for headings, **bold**, *italic*, - for lists, and `code`.",
+    "Watch the live preview panel on the right side instantly render your Markdown into formatted HTML output as you type.",
+    "Use the toolbar buttons at the top to quickly insert common formatting syntax without memorizing shortcuts.",
+    "Export your finished content using the download or copy buttons — save as .md file, copy HTML, or copy the rendered output.",
+    "Use the word counter and reading time indicator to estimate how long your content will take to read."
+  ],
+  "faq": [
+    {
+      "q": "What is Markdown and why should I use it?",
+      "a": "Markdown is a lightweight markup language that uses plain text formatting syntax to convert text into HTML. It's widely used because it's easy to read and write even in its raw form, making it perfect for documentation, blog posts, notes, and README files. Unlike complex word processors, Markdown files are plain text, meaning they're portable, version-control friendly, and work with any text editor. This makes Markdown ideal for developers, writers, and anyone who wants to focus on content rather than formatting."
+    },
+    {
+      "q": "What Markdown features does this editor support?",
+      "a": "This editor supports all CommonMark standard features including headings (H1-H6), bold and italic text, ordered and unordered lists, blockquotes, inline code, fenced code blocks with syntax highlighting, horizontal rules, links, and images. It also supports extended features like task lists, strikethrough, tables, and emoji shortcodes. The preview pane renders all these elements instantly as you type."
+    },
+    {
+      "q": "Can I export my Markdown to other formats?",
+      "a": "Yes, you can export your Markdown content in multiple formats. You can download the raw Markdown (.md) file, copy the rendered HTML output for pasting into web pages or email, or copy the formatted text directly. This makes it easy to transfer your work to other platforms like GitHub, content management systems, or email clients."
+    },
+    {
+      "q": "Is this editor free to use?",
+      "a": "Yes, this Markdown Editor is completely free with no limitations. There's no registration required, no word count limits, no premium features hidden behind a paywall, and no watermarks added to your content. You can use it as much as you want, for personal or commercial projects."
+    },
+    {
+      "q": "Can I use this editor offline or on mobile devices?",
+      "a": "The editor is a web-based tool that requires an initial load in your browser. However, once loaded, the core editing and preview functionality works without an internet connection since all processing happens locally in your browser. The responsive design works well on tablets and laptops, though for the best experience on mobile phones, we recommend using a device with a larger screen or connecting an external keyboard."
+    }
+  ],
+  "keywords": [
+    "markdown editor",
+    "online markdown",
+    "markdown preview",
+    "free markdown tool",
+    "markdown to preview"
+  ],
+  "seoTitle": "Markdown Editor",
+  "seoDescription": "Write Markdown with a live side-by-side preview, then copy the result. Supports headings, lists, links, and fenced code blocks.",
+  "seoKeywords": "markdown editor preview",
+  "examples": [
+    {
+      "input": "MD: # Heading\\n**bold** and *italic* text",
+      "calculation": "Parse markdown → Convert to HTML → Live render preview",
+      "result": "Preview shows H1 heading, bold and italic text"
+    },
+    {
+      "input": "Table: |Col1|Col2|\\n|A|B|",
+      "calculation": "Parse pipe syntax → Build HTML table → Apply borders",
+      "result": "Rendered 2x2 table with header row"
+    }
+  ]
+}

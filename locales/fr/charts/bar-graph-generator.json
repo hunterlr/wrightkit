@@ -1,0 +1,57 @@
+{
+  "title": "Générateur de graphiques à barres",
+  "seoTitle": "Générateur de graphiques à barres — Barres verticales",
+  "seoDescription": "Transformez des catégories et des valeurs en graphique à barres : chaque barre est mise à l'échelle de la plus grande valeur et porte son nombre. Gratuit, sans compte.",
+  "seoKeywords": "générateur de graphiques à barres, créer un graphique à barres, diagramme en colonnes, comparer des catégories, graphique à barres gratuit",
+  "quickAnswer": "Saisissez un libellé et une valeur par ligne : une barre verticale apparaît pour chacune, avec le nombre au-dessus et le libellé sous l'axe. La hauteur est la valeur divisée par la plus grande de la liste. Les couleurs suivent une palette fixe selon l'ordre des lignes, et le graphique se redessine à chaque frappe.",
+  "intro": "Comparer des catégories, c'est ce qu'un graphique à barres fait le mieux : une barre par élément, une hauteur proportionnelle au nombre, si bien que la barre la plus haute est la plus grande valeur sans lire aucun axe. Saisissez un libellé et une valeur par ligne et le graphique est déjà là — pas d'assistant, pas de tableur, pas de fichier à envoyer. Les barres sont dessinées en SVG dans la page : nettes à tout zoom et propres à l'impression. Rien de ce que vous tapez ne quitte le navigateur.",
+  "whatIs": "Ce générateur contient une seule série de valeurs étiquetées. Chaque ligne devient une barre verticale : sa hauteur est la valeur divisée par la plus grande de la liste, donc la barre la plus haute touche toujours le haut de la zone et le reste est dessiné proportionnellement. Le nombre est imprimé au-dessus de chaque barre et le libellé sous l'axe, ce qui permet de lire des valeurs exactes sans échelle verticale : l'axe n'est qu'une ligne, sans graduations. Les couleurs viennent d'une palette fixe de dix teintes attribuées selon l'ordre des lignes : la première est toujours bleue et la onzième reprend la palette au début. Il n'y a ni choix d'orientation, ni mode groupé ou empilé, ni tri, ni quadrillage : les lignes restent dans l'ordre saisi et modifier un nombre redessine tout le graphique immédiatement. Les valeurs doivent être positives : une valeur négative ne produit aucune barre visible, car la hauteur est calculée comme une fraction du maximum et reste coupée à la ligne de base.",
+  "howToUse": [
+    "Saisissez le nom de la catégorie dans le champ libellé et son nombre dans le champ valeur, puis cliquez sur Ajouter. Le tableau démarre avec A, B, C et D déjà remplis.",
+    "Répétez pour chaque catégorie : le graphique se redessine à chaque changement, vous le voyez donc prendre forme ligne après ligne.",
+    "Modifiez un libellé ou une valeur directement dans la liste en dessous — la barre suit ce que vous tapez — et utilisez la ✕ pour supprimer une ligne inutile.",
+    "Lisez le résultat : la hauteur est relative à la plus grande valeur et le chiffre exact est imprimé au-dessus de chaque barre.",
+    "Effacer vide tout le tableau. Pour conserver l'image, faites une capture d'écran ou passez par la boîte d'impression du navigateur : il n'y a pas de bouton de téléchargement."
+  ],
+  "faq": [
+    {
+      "q": "Comment la hauteur des barres est-elle calculée ?",
+      "a": "Hauteur = valeur ÷ la plus grande valeur de la liste, rapportée à la zone de dessin. C'est pourquoi la barre la plus haute touche le haut et les autres sont proportionnelles. L'axe vertical n'ayant pas de graduations, le chiffre exact se lit dans le nombre imprimé au-dessus de chaque barre, pas en mesurant la barre."
+    },
+    {
+      "q": "Puis-je passer à des barres horizontales ou empiler deux séries ?",
+      "a": "Non. Ce générateur dessine une seule série en barres verticales, dans l'ordre saisi. L'empilement demande une seconde valeur par ligne et une seconde couleur, et cette page n'a qu'une colonne numérique. Pour une comparaison partie-tout, utilisez le créateur de graphiques circulaires ; pour une tendance remplie, le créateur de graphiques d'aire."
+    },
+    {
+      "q": "Puis-je choisir les couleurs ?",
+      "a": "Pas dans cette version. Les couleurs suivent une palette fixe de dix teintes selon l'ordre des lignes, ce qui garde une cohérence entre des graphiques de même forme. Si vous voulez une catégorie dans une couleur précise, déplacez-la à cette position dans la liste."
+    },
+    {
+      "q": "Peut-on télécharger l'image ?",
+      "a": "Il n'y a pas de bouton d'export. Le graphique est un SVG dans la page : une capture d'écran ou l'impression PDF du navigateur (Ctrl/Cmd + P) vous donne une copie utilisable."
+    },
+    {
+      "q": "Que se passe-t-il avec zéro ou des valeurs négatives ?",
+      "a": "Zéro ne dessine aucune barre : son nombre reste sur la ligne de base. Un nombre négatif n'en dessine pas non plus, car la hauteur est une fraction du maximum et la forme est coupée à la base. Si vos données contiennent des négatifs, utilisez des valeurs absolues ou décalez la série pour que la plus petite devienne zéro."
+    }
+  ],
+  "examples": [
+    {
+      "input": "A 30, B 50, C 20, D 40 (les lignes par défaut)",
+      "calculation": "La plus grande valeur est 50, chaque hauteur vaut donc valeur ÷ 50 de la zone de dessin",
+      "result": "Quatre barres en bleu, rouge, vert et ambre ; B est la plus haute à pleine hauteur, C mesure 40 % de cette hauteur et chaque barre porte son nombre au-dessus"
+    },
+    {
+      "input": "Lundi 120, Mardi 95, Mercredi 143, Jeudi 88",
+      "calculation": "La plus grande valeur, 143, fixe l'échelle ; les trois autres sont dessinées à 84 %, 66 % et 62 % de cette hauteur",
+      "result": "Mercredi touche le haut, jeudi est la barre la plus basse et les libellés des jours restent sous l'axe"
+    }
+  ],
+  "keywords": [
+    "générateur de graphiques à barres",
+    "créer un graphique à barres",
+    "diagramme en colonnes en ligne",
+    "comparer des catégories",
+    "graphique à barres gratuit"
+  ]
+}

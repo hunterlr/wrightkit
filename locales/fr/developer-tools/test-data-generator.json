@@ -1,0 +1,69 @@
+{
+  "title": "Générateur de Données de Test",
+  "seoTitle": "Générateur de Données de Test",
+  "seoDescription": "Générez des données de test réalistes, notamment des noms, des e-mails, des adresses, des numéros de téléphone, etc.",
+  "seoKeywords": "générateur de données de test, générateur de fausses données, données fictives, données d'échantillonage, fabricant de données de test, données factices, données de test de développement",
+  "intro": "Générez des données de test réalistes et personnalisables pour le développement et l'assurance qualité avec notre générateur de données de test en ligne gratuit. Que vous créiez des fichiers de départ de base de données, remplissiez des environnements de démonstration, créiez des réponses d'API fictives ou prépariez des jeux de données pour les tests de charge, cet outil vous permet d'économiser des heures de saisie manuelle des données. Générez des noms, des adresses, des courriels, des numéros de téléphone, des dates, des numéros de carte de crédit, des noms d'entreprise, du texte lorem ipsum et des dizaines d'autres types de données, le tout avec un formatage approprié et des valeurs réalistes. Définissez le nombre d'enregistrements, choisissez votre format de sortie (JSON, CSV, SQL ou tableau JavaScript) et personnalisez les options de champ en fonction de votre schéma. Les données générées sont parfaites pour les tests unitaires, les tests d'intégration, le prototypage d'interface utilisateur et le développement de bases de données. Toutes les données sont générées localement dans votre navigateur — aucune donnée n'est jamais transmise à un serveur.",
+  "whatIs": "Un générateur de données de test est un outil de développement qui crée des données réalistes et fictives à utiliser dans les tests de logiciels, le développement d'applications, les environnements de démonstration et l'amorçage de bases de données. Lors de la création et du test d'applications, les développeurs ont besoin de données représentatives qui imitent les modèles du monde réel sans utiliser les informations sensibles réelles des bases de données de production. Un bon générateur de données de test produit des données qui suivent des formats et des modèles réalistes: des noms qui semblent légitimes, des adresses qui suivent les règles de formatage postal, des adresses électroniques avec des structures de domaine valides, des dates dans des plages plausibles et des valeurs numériques avec des contraintes appropriées. Notre générateur de données de test en ligne gratuit prend en charge plus de 40 types de données organisés en catégories, notamment les informations personnelles (noms, sexes, âges, dates de naissance), les coordonnées (e-mails, numéros de téléphone, adresses), les données financières (numéros de carte de crédit, devises, numéros de compte), les données Internet (URL, adresses IP, agents utilisateurs, UUID), le contenu textuel (lorem ipsum, phrases, paragraphes) et les données techniques (booléens, nombres, couleurs). Vous pouvez configurer la quantité d'enregistrements, sélectionner le format de sortie (JSON, CSV, instructions SQL INSERT ou tableaux JavaScript) et personnaliser des champs de données individuels. tout fonctionne localement dans votre navigateur pour une confidentialité totale.",
+  "howToUse": [
+    "Parcourez ou recherchez les types de données disponibles et sélectionnez les champs que vous souhaitez inclure dans votre jeu de données de test. Chaque champ produit des valeurs réalistes et correctement formatées.",
+    "Configurez des paramètres facultatifs pour chaque champ, tels que des plages de dates, des nombres minimum et maximum, des formats de nom ou des contraintes de longueur de texte.",
+    "Définissez le nombre d'enregistrements que vous souhaitez générer à l'aide du contrôle de quantité. Vous pouvez générer de un à des milliers d'enregistrements.",
+    "Choisissez votre format de sortie préféré parmi JSON, CSV, instructions d'insertion SQL, tableaux JavaScript ou texte brut.",
+    "Cliquez sur le bouton Générer pour créer vos données de test, puis copiez - les dans votre presse-papiers ou téléchargez-les sous forme de fichier à utiliser dans votre projet."
+  ],
+  "faq": [
+    {
+      "q": "Quels types de données de test puis-je générer?",
+      "a": "Notre générateur de données de test prend en charge plus de 40 types de données différents dans plusieurs catégories. Les données personnelles comprennent les prénoms, les noms de famille, les noms complets, les sexes, les âges, les dates de naissance et les intitulés de poste. Les données de contact incluent les adresses e-mail, les numéros de téléphone, les adresses postales, les villes, les États, les codes postaux et les pays. Les données financières comprennent les numéros de carte de crédit, les codes CVV, les devises, les prix et les numéros de compte. Les données Internet incluent les URL, les noms de domaine, les adresses IP, les adresses MAC, les chaînes d'agent utilisateur et les UUID. Les données textuelles incluent lorem ipsum, des phrases aléatoires, des paragraphes et des mots. Les données techniques incluent les booléens, les entiers, les flottants, les couleurs hexadécimales et les données binaires."
+    },
+    {
+      "q": "Les données générées sont-elles réalistes?",
+      "a": "Oui, le générateur utilise des listes de mots soigneusement organisées, des règles de formatage réalistes et une logique contextuelle pour produire des données qui ressemblent étroitement aux valeurs du monde réel. Les noms sont tirés de bases de données communes de prénom et de nom, les adresses suivent de vrais modèles de formatage postal et les adresses électroniques utilisent des noms de domaine plausibles. Cependant, les données sont entièrement fictives — les noms générés ne correspondront pas à de vraies personnes, les numéros de carte de crédit générés passent l'algorithme de Luhn mais ne peuvent pas être utilisés pour des transactions réelles et les adresses générées peuvent ne pas correspondre à des emplacements réels. Cela rend les données sûres pour les tests sans problèmes de confidentialité."
+    },
+    {
+      "q": "Combien d'enregistrements puis-je générer à la fois?",
+      "a": "Vous pouvez générer jusqu'à plusieurs milliers d'enregistrements en une seule opération. La limite exacte dépend de la mémoire de votre navigateur et de la complexité des champs de données que vous avez sélectionnés. Pour la plupart des cas d'utilisation, la génération de 100, 500 ou 1 000 enregistrements fonctionne correctement. Si vous avez besoin d'ensembles de données plus volumineux, envisagez de générer par lots et de combiner les fichiers de sortie. De très grandes générations (plus de 10000 enregistrements) peuvent entraîner des ralentissements du navigateur ou une absence de réponse temporaire pendant le traitement."
+    },
+    {
+      "q": "Puis-je personnaliser le format de champs spécifiques?",
+      "a": "Oui, la plupart des champs de données prennent en charge les options de personnalisation pour répondre à vos besoins spécifiques. Par exemple, vous pouvez définir des champs de date pour générer des valeurs dans une plage spécifique, des champs numériques pour produire des valeurs entre un minimum et un maximum, des champs de nom pour afficher uniquement les prénoms ou inclure les prénoms, et des champs de texte pour contrôler le nombre de mots ou la longueur du paragraphe. Ces options de personnalisation garantissent que les données générées correspondent exactement à vos besoins en matière de schéma ou de test. Les options de configuration sont affichées dans le panneau Détail du champ lorsque vous sélectionnez un type de données spécifique."
+    },
+    {
+      "q": "Les données de test sont-elles confidentielles?",
+      "a": "Oui, absolument. Toutes les données sont générées localement dans votre navigateur à l'aide de JavaScript. Aucune donnée n'est transmise à un serveur, stockée dans une base de données ou partagée de quelque manière que ce soit. Vous pouvez le vérifier en surveillant l'activité réseau de votre navigateur lors de l'utilisation de l'outil — aucune demande n'est envoyée à des serveurs externes. Cela rend l'outil totalement sûr pour générer des données qui correspondent à votre schéma de production ou incluent des noms de champs sensibles, car rien ne quitte jamais votre appareil."
+    }
+  ],
+  "keywords": [
+    "générateur de données de test",
+    "générateur de fausses données",
+    "données fictives",
+    "exemples de données",
+    "données factices",
+    "fabricant de données de test",
+    "générateur de données aléatoires",
+    "tests de développement",
+    "données de test d'assurance qualité",
+    "amorçage de base de données",
+    "données du prototype",
+    "générateur de faux noms",
+    "générateur de faux e-mails",
+    "données de test en ligne",
+    "données d'api fictives",
+    "outil générateur de données",
+    "outils de test",
+    "outils de développement"
+  ],
+  "examples": [
+    {
+      "input": "Schema: {name: firstName, email: email, age: int(18-65)} × 5 rows",
+      "calculation": "Generate per type → firstName: random, email: format, age: range",
+      "result": "5 faux enregistrements réalistes avec des combos nom/email/âge valides"
+    },
+    {
+      "input": "Type: uuid × 10",
+      "calculation": "Generate RFC4122 v4 UUIDs → Random hex",
+      "result": "3f9d2a1b-..., 7c4e8f2a-..., (10 identifiants uniques)"
+    }
+  ]
+}

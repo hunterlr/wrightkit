@@ -1,0 +1,57 @@
+{
+  "title": "Histogramm-Generator",
+  "seoTitle": "Histogramm-Generator — Werte in Klassen und ihre Form",
+  "seoDescription": "Eine Zahlenliste einfügen und ein Histogramm erhalten: Werte werden automatisch in Klassen gruppiert, jede Säule zählt, wie viele hineinfallen. Kostenlos, ohne Upload.",
+  "seoKeywords": "Histogramm Generator, Histogramm erstellen, Häufigkeitsverteilung, Werte in Klassen gruppieren, Histogramm kostenlos",
+  "quickAnswer": "Gib deine Zahlen ein, eine pro Zeile: Sie werden automatisch in Klassen gruppiert, jede Säule zählt die Werte in ihrem Bereich, der Bereich steht unter der Achse und die Anzahl darüber. Bis zu acht Klassen, gewählt nach der Anzahl der Werte. Nichts wird hochgeladen.",
+  "intro": "Ein Histogramm beantwortet eine andere Frage als ein Balkendiagramm: nicht „welche Kategorie ist die größte“, sondern „wie sind meine Zahlen verteilt“. Gib eine Liste von Messwerten, Noten oder Preisen ein, und das Werkzeug gruppiert sie in Intervalle; dann zeichnet es eine Säule pro Intervall, deren Höhe die Anzahl der Werte darin ist. Das Ergebnis ist die Form der Daten — ein Gipfel, zwei Gipfel, ein langer Schwanz — auf einen Blick. Alles wird beim Tippen in der Seite berechnet.",
+  "whatIs": "Der Generator nimmt eine Liste numerischer Werte und teilt sie in Klassen. Die Klassenzahl ist min(8, aufgerundet(√n)): 4 Werte ergeben 2 Klassen, 16 ergeben 4, 64 ergeben 8; die Klassenbreite ist die Spanne zwischen kleinstem und größtem Wert geteilt durch diese Zahl. Die Höhe jeder Säule ist die Anzahl der Werte in ihrer Klasse, skaliert auf die vollste Klasse; die Anzahl steht darüber, das Intervall (zum Beispiel 12.5-18.0) unter der Achse. Die Farbe ist ein einziges festes Violett, denn die Säulen sind eine Reihe und keine Kategorien. Zwei Folgen sind wichtig zu kennen. Die Beschriftungsspalte wird im Histogramm nicht verwendet: Nur der Wert zählt, du kannst also A, B, C stehen lassen oder dort die Herkunft jeder Zahl notieren. Und die Regeln sind fest: kein Sturges, Scott oder Freedman-Diaconis, keine eigene Klassenbreite, kein Dichte- oder Summenmodus, keine Normalverteilungskurve darüber. Der Datensatz ist genau deine Liste, 20 Zahlen ergeben deshalb ein grobes Bild — das liegt an den Daten, nicht an der Darstellung.",
+  "howToUse": [
+    "Trage eine Beschriftung (optional) und einen Zahlenwert pro Zeile ein und drücke Hinzufügen. Jede Zeile ist eine Beobachtung, keine Kategorie.",
+    "Füge weitere Werte hinzu: Die Klassen werden jedes Mal aus der ganzen Liste neu berechnet, die Form wird also mit der Liste feiner.",
+    "Achte auf die Achsenbeschriftung: Sie zeigt jedes Intervall auf eine Nachkommastelle gerundet, vom kleinsten bis zum größten Wert.",
+    "Die Anzahl über jeder Säule sagt, wie viele Werte in dieses Intervall fallen; die höchste Säule ist der häufigste Bereich.",
+    "Mit ✕ entfernst du einen Ausreißer und siehst, wie sich die Form ändert. Leeren leert die Liste, das Diagramm verschwindet."
+  ],
+  "faq": [
+    {
+      "q": "Wie viele Klassen werden verwendet?",
+      "a": "min(8, aufgerundet(√n)), wobei n die Anzahl der Werte ist: 4 Werte ergeben 2 Klassen, 9 ergeben 3, 16 ergeben 4, 49 ergeben 7 und 64 oder mehr ergeben 8. Die Breite jeder Klasse ist die Differenz zwischen größtem und kleinstem Wert geteilt durch diese Zahl. Wenige Werte ergeben also ein grobes Bild, und das ist ehrlich: Ein Histogramm aus zehn Zahlen kann keine feine Verteilung zeigen."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Histogramm und Balkendiagramm?",
+      "a": "Ein Balkendiagramm vergleicht getrennte Kategorien, die Balken stehen meist mit Abstand. Ein Histogramm gruppiert eine stetige Variable in Intervalle, die Säulen berühren sich, weil die Intervalle fortlaufend und geordnet sind. Hier ist die Eingabe eine Werteliste statt einer Zahl pro Kategorie, und die Säulen zeigen Anzahlen, nicht die Werte selbst."
+    },
+    {
+      "q": "Warum wird pro Zeile eine Beschriftung verlangt, wenn sie nicht gezeichnet wird?",
+      "a": "Weil die Eingabetabelle mit den anderen Diagrammwerkzeugen der Seite geteilt wird. Im Histogramm zählt nur die Wertespalte; die Beschriftung bleibt erhalten, damit du dir die Herkunft jeder Messung notieren kannst. Lange Beschriftungen werden nicht gezeichnet, die Achse bleibt dadurch lesbar."
+    },
+    {
+      "q": "Kann ich die Klassenbreite selbst setzen oder eine Normalverteilung einblenden?",
+      "a": "Nein. Anzahl und Breite der Klassen ergeben sich aus deinen Daten nach der obigen Regel, und diese Version hat keine Option für Dichte, Summenkurve oder Überlagerung. Brauchst du eine bestimmte Breite, runde deine Werte vorher auf diese Breite und zähle von Hand, oder nutze den Balkendiagramm-Generator, bei dem du jede Kategorie selbst festlegst."
+    },
+    {
+      "q": "Kann ich das Histogramm exportieren?",
+      "a": "Es gibt keinen Download-Button. Das Diagramm ist eingebettetes SVG, ein Screenshot oder der Druckdialog des Browsers (Strg/Cmd + P) liefert also eine Kopie für Dokument oder Folie."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Sechzehn Testergebnisse: 55, 58, 61, 62, 64, 65, 67, 68, 70, 71, 72, 74, 76, 79, 83, 91",
+      "calculation": "16 Werte ergeben aufgerundet(√16) = 4 Klassen über die Spanne 55-91, also je 9 breit",
+      "result": "Vier violette Säulen mit den Beschriftungen 55.0-64.0, 64.0-73.0, 73.0-82.0 und 82.0-91.0, darüber die Anzahlen 4, 7, 3 und 2"
+    },
+    {
+      "input": "Vier Werte: 10, 12, 14, 20",
+      "calculation": "aufgerundet(√4) = 2 Klassen über die Spanne 10-20: von 10 bis 15 und von 15 bis 20",
+      "result": "Zwei Säulen mit 10.0-15.0 und 15.0-20.0; die erste enthält 10, 12 und 14, die zweite nur die 20"
+    }
+  ],
+  "keywords": [
+    "Histogramm Generator",
+    "Histogramm erstellen",
+    "Häufigkeitsverteilung",
+    "Werte in Klassen gruppieren",
+    "Histogramm kostenlos"
+  ]
+}

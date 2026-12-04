@@ -1,0 +1,59 @@
+{
+  "title": "Compresor de PDF",
+  "seoTitle": "Compresor de PDF",
+  "seoDescription": "Herramienta gratuita de compresión de PDF en línea. Reduce el tamaño del archivo PDF manteniendo la calidad. Comprime PDFs al instante en tu navegador.",
+  "seoKeywords": "Compresor PDF, comprimir PDF, reducir tamaño PDF, optimizador PDF, compresión PDF en línea",
+  "intro": "Comprime tus archivos PDF al instante con nuestro compresor de PDF en línea gratuito. Reduce el tamaño del archivo manteniendo la calidad del documento — perfecto para adjuntar en correos electrónicos, cargas web y optimización de almacenamiento. La herramienta procesa todo localmente en tu navegador para total privacidad.",
+  "whatIs": "El Compresor de PDF es una herramienta en línea que reduce el tamaño de los archivos PDF optimizando imágenes, eliminando datos redundantes y aplicando algoritmos de compresión eficientes. Admite múltiples niveles de compresión, desde compresión ligera (pérdida mínima de calidad) hasta compresión máxima (tamaño de archivo más pequeño). La herramienta maneja documentos con mucho texto, PDFs con muchas imágenes y archivos de contenido mixto. Toda la compresión se realiza del lado del cliente usando JavaScript, asegurando que tus documentos nunca abandonen tu dispositivo.",
+  "howToUse": [
+    "Abra el Compresor de PDF en su navegador — no se necesita instalación ni registro.",
+    "Sube tu archivo PDF arrastrándolo y soltándolo en el área de carga o haz clic para examinar.",
+    "Seleccione el nivel de compresión deseado: Ligero, Medio o Máximo.",
+    "Haga clic en el botón 'Comprimir PDF' para iniciar el proceso de compresión.",
+    "Espere a que el indicador de progreso se complete — la compresión normalmente toma unos segundos.",
+    "Descargue su archivo PDF comprimido y compare la reducción de tamaño."
+  ],
+  "faq": [
+    {
+      "q": "¿El Compresor de PDF es gratuito?",
+      "a": "Sí, esta herramienta es completamente gratuita sin límites de uso. Puede comprimir archivos PDF ilimitados de cualquier tamaño. Todo el procesamiento ocurre localmente en su navegador."
+    },
+    {
+      "q": "¿La compresión reducirá la calidad de mi PDF?",
+      "a": "La compresión ligera conserva una calidad casi original. La compresión media ofrece un buen equilibrio entre tamaño y calidad. La compresión máxima reduce la calidad de forma más notable pero produce los archivos más pequeños."
+    },
+    {
+      "q": "¿Se mantiene privado mi documento?",
+      "a": "Absolutamente. Toda la compresión se realiza localmente en su navegador mediante JavaScript. No se transmiten datos de archivos a ningún servidor, lo que hace que sea seguro para documentos confidenciales."
+    },
+    {
+      "q": "¿Cuál es el tamaño máximo de archivo que puedo comprimir?",
+      "a": "La herramienta puede procesar archivos de cualquier tamaño limitado por la memoria disponible de su navegador. Para archivos de más de 50 MB, el procesamiento puede tardar más."
+    },
+    {
+      "q": "¿Qué niveles de compresión están disponibles?",
+      "a": "Hay tres niveles disponibles: Ligero (10-20% de reducción de tamaño, pérdida de calidad mínima), Medio (30-50% de reducción de tamaño, calidad aceptable) y Máximo (50-70% de reducción de tamaño, pérdida de calidad notable en imágenes)."
+    }
+  ],
+  "keywords": [
+    "Comprimir PDF",
+    "comprimir PDF en línea",
+    "reducir tamaño de PDF",
+    "Optimizador de PDF",
+    "reducir PDF",
+    "Compresor de archivos PDF",
+    "compresión de PDF gratuita"
+  ],
+  "examples": [
+    {
+      "input": "Archivo: report.pdf (15 MB)",
+      "calculation": "Comprimir a calidad 70% ",
+      "result": "report-compressed.pdf (4.2 MB, -72%)"
+    },
+    {
+      "input": "Archivo: scan.pdf (8 MB)",
+      "calculation": "Comprimir a calidad 50% ",
+      "result": "scan-compressed.pdf (2.1 MB, -74%)"
+    }
+  ]
+}

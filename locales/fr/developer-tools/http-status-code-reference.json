@@ -1,0 +1,57 @@
+{
+  "title": "Référence du Code d'état HTTP",
+  "intro": "Bienvenue dans notre référence complète du code d'état HTTP — votre guide complet pour comprendre chaque code de réponse HTTP défini par l'Internet Engineering Task Force (IETF). Que vous déboguiez une application Web, que vous configuriez un proxy inverse, que vous analysiez les journaux du serveur ou que vous appreniez simplement comment fonctionne le Web, cette référence fournit des explications claires,des exemples pratiques et des conseils de dépannage pour tous les codes d'état HTTP standard, des réponses informatives 1xx aux erreurs de serveur 5xx. Chaque entrée comprend la définition officielle de la RFC, les causes communes, les scénarios typiques et des conseils exploitables pour la résolution.",
+  "whatIs": "Les codes d'état HTTP sont des nombres à trois chiffres renvoyés par les serveurs Web pour indiquer le résultat de la requête d'un client. Définis dans la RFC 7231 et d'autres spécifications de l'IETF, ces codes indiquent si une requête a réussi, a été redirigée ou a rencontré une erreur. Ils sont classés en cinq classes: 1xx (Informatif) indique que la demande a été reçue et que le traitement se poursuit; 2xx (Succès) signifie que la demande a été reçue, comprise et acceptée avec succès; 3xx (Redirection) signale qu'une action supplémentaire est nécessaire pour terminer la demande; 4xx (Erreur client) indique que la demande contient une mauvaise syntaxe ou ne peut pas être satisfaite par le serveur; et 5xx (Erreur du serveur) signifie que le serveur n'a pas réussi à répondre à une demande valide. La compréhension de ces codes est essentielle pour les développeurs Web, les administrateurs système, les ingénieurs DevOps et les testeurs d'assurance qualité qui doivent diagnostiquer les problèmes de réseau, configurer les API, surveiller la disponibilité et assurer une bonne communication entre les clients et les serveurs. Cette référence couvre tous les codes standard, y compris les 200 OK, 301 Déplacés de manière permanente, 304 Non modifiés, 400 Mauvaise demande, 401 Non autorisée, 403 Interdite, 404 Introuvable, 500 Erreur de serveur interne, 502 Mauvaise passerelle et 503 Service indisponible.",
+  "howToUse": [
+    "Parcourez les codes d'état par catégorie à l'aide des onglets de navigation pour les classes de réponse 1xx, 2xx, 3xx, 4xx et 5xx.",
+    "Recherchez un code d'état spécifique à l'aide de la zone de recherche — saisissez le numéro de code (par exemple, 404) ou le nom (par exemple, \"Introuvable\").",
+    "Lisez l'explication détaillée de chaque code d'état, y compris la définition officielle de la RFC et les causes communes.",
+    "Consultez la section Conseils de dépannage pour connaître les étapes concrètes permettant de résoudre l'erreur ou la condition spécifique.",
+    "Utilisez la fonction de copie pour copier les détails de tout code d'état pour la documentation, les tickets d'assistance ou la communication d'équipe.",
+    "Marquez les codes fréquemment référencés pour un accès rapide pendant les sessions de développement et de débogage."
+  ],
+  "faq": [
+    {
+      "q": "Quelles sont les cinq classes de codes d'état HTTP?",
+      "a": "Les codes d'état HTTP sont divisés en cinq classes: 1xx (Informationnel) signifie que la demande a été reçue et que le processus se poursuit; 2xx (Succès) indique que l'action a été reçue, comprise et acceptée avec succès — la plus courante étant 200 OK; 3xx (Redirection) signifie que d'autres mesures doivent être prises par l'agent utilisateur pour répondre à la demande, comme 301 et 302; 4xx (Erreur client) indique que la demande contient une mauvaise syntaxe ou ne peut pas être satisfaite, 404 Not Found étant la plus connue; et 5xx (Erreur du serveur) signifie que le serveur n'a pas réussi à répondre répondez à une demande apparemment valide, telle qu'une erreur de serveur interne 500."
+    },
+    {
+      "q": "Quelle est la différence entre 401 Non autorisé et 403 Interdit?",
+      "a": "401 Non autorisé signifie que la demande manque d'informations d'authentification valides — le client doit s'authentifier pour obtenir la réponse demandée. Le serveur demande au client de fournir une authentification (par exemple, via une page de connexion ou un jeton API). 403 Interdit signifie que le serveur a compris la requête mais refuse de l'autoriser — l'identité du client est connue mais il n'a pas la permission d'accéder à la ressource. Contrairement à 401, la réauthentification n'aidera pas avec 403 car le problème est l'autorisation, pas l'authentification."
+    },
+    {
+      "q": "Combien de codes d'état HTTP existent au total?",
+      "a": "Il existe de nombreux codes d'état HTTP définis dans divers documents RFC. L'IANA (Internet Assigned Numbers Authority) maintient le registre officiel avec plus de 60 codes normalisés allant de 100 Continuer à 511 Authentification réseau requise. Cependant, seulement environ 30 à 40 sont couramment rencontrés dans le développement Web quotidien. Cette référence couvre tous les codes standard, y compris les codes spécialisés comme 418 I'm a Teapot (un Poisson d'avril RFC), 429 Too Many Requests (limitation de débit) et 503 Service Unavailable (mode maintenance)."
+    },
+    {
+      "q": "Que signifie 304 Non modifié et en quoi est-ce utile?",
+      "a": "304 Not Modified est un code de redirection qui indique au client que la ressource demandée n'a pas changé depuis la dernière requête. Au lieu d'envoyer à nouveau le corps complet de la réponse, le serveur envoie ce code pour demander au client d'utiliser sa version mise en cache. Cela réduit considérablement l'utilisation de la bande passante et améliore les temps de chargement des pages, en particulier pour les ressources statiques volumineuses telles que les images, les fichiers CSS et les ensembles JavaScript. C'est un élément fondamental de la mise en cache des requêtes conditionnelles HTTP et est essentiel pour l'optimisation des performances du site Web."
+    },
+    {
+      "q": "Comment dois-je gérer les erreurs 5xx dans ma candidature?",
+      "a": "les erreurs 5xx indiquent des échecs côté serveur — la demande du client était valide mais le serveur n'a pas pu y répondre. Les stratégies de gestion courantes incluent: la mise en œuvre d'une logique de nouvelle tentative avec une interruption exponentielle pour les problèmes temporaires, l'affichage de messages d'erreur conviviaux au lieu de codes d'erreur bruts, la journalisation des informations d'erreur détaillées côté serveur pour le débogage, la configuration de la surveillance et des alertes pour détecter rapidement les pics 5xx, et Pour vos propres API, assurez-vous de renvoyer les codes 5xx appropriés avec des détails d'erreur clairs dans le corps de la réponse."
+    }
+  ],
+  "keywords": [
+    "code d'état http",
+    "référence du code d'état",
+    "codes d'erreur http",
+    "codes de réponse http",
+    "état du serveur web"
+  ],
+  "seoTitle": "Référence du Code d'état HTTP",
+  "seoDescription": "Référence complète des codes d'état HTTP avec des explications détaillées. Couvre les codes 1xx à 5xx.",
+  "seoKeywords": "codes d'état http, codes de réponse http, référence du code d'état, codes d'erreur http, guide du code http",
+  "examples": [
+    {
+      "input": "Statut: 404 Non trouvé",
+      "calculation": "Classify 4xx (client error) → Map specific code → Explain when triggered",
+      "result": "Le serveur ne peut pas trouver la ressource demandée (page/fichier manquant)"
+    },
+    {
+      "input": "Statut: 301 Déplacé définitivement",
+      "calculation": "Classify 3xx (redirect) → Update bookmarks → SEO implication",
+      "result": "Ressource déplacée de façon permanente, mettre à jour tous les liens vers une nouvelle URL"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Convertidor de Hexadecimal a RGB",
+  "seoTitle": "Convertidor de Hexadecimal a RGB",
+  "seoDescription": "Conversor de color HEX a RGB gratuito en línea. Convierta entre códigos de color hexadecimales y valores RGB al instante.",
+  "seoKeywords": "Conversor de HEX a RGB, conversor de color, código hex a RGB, RGB a HEX, conversor de código de color, herramienta de color web",
+  "intro": "Convierta colores entre formatos HEX, RGB, RGBA, HSL y HSV al instante con nuestro conversor Hex-RGB en línea gratuito. Esta herramienta esencial para diseñadores web y desarrolladores frontend facilita la traducción de valores de color entre diferentes modelos cromáticos utilizados en CSS, software de diseño y herramientas de edición de imágenes. Simplemente ingrese un color en cualquier formato compatible y obtenga conversiones instantáneas a todos los demás formatos. La herramienta incluye un selector de color visual para una selección intuitiva y muestra los valores convertidos con funcionalidad de copia con un solo clic. Perfecto para convertir códigos HEX proporcionados por diseñadores a valores RGB para JavaScript, o para traducir valores HSL de vuelta a HEX para su uso en hojas de estilo.",
+  "whatIs": "El convertidor Hex-RGB es una herramienta de conversión de formatos de color que traduce valores de color entre varios modelos de color utilizados en el desarrollo web y el diseño digital. Los formatos compatibles incluyen HEX (de 3 dígitos, 6 dígitos y 8 dígitos con canal alfa), RGB (notación funcional y con comas), RGBA (con transparencia alfa), HSL (tono, saturación, luminosidad), HSLA (con alfa), HSV (tono, saturación, valor) y CMYK. La herramienta proporciona conversión bidireccional: ingrese un valor en cualquier formato y vea los valores equivalentes en todos los demás. Incluye un selector de color visual para selección interactiva, admite la expansión de la abreviatura HEX de 3 caracteres, valida los formatos de entrada con mensajes de error útiles y proporciona indicadores de color seguros para la web. Todas las conversiones utilizan fórmulas matemáticamente precisas que garantizan la precisión del color en todos los formatos.",
+  "howToUse": [
+    "Abre el convertidor Hex-RGB en tu navegador — no se necesita instalación ni registro.",
+    "Ingrese un valor de color en cualquier formato compatible (HEX, RGB, HSL, etc.) en el campo de entrada.",
+    "Alternativamente, usa el selector de color visual para seleccionar un color interactivamente.",
+    "La herramienta convierte instantáneamente el color a todos los demás formatos y los muestra.",
+    "Vea la muestra de vista previa de color para confirmar que el color convertido se vea correcto.",
+    "Haga clic en el botón de copiar junto a cualquier valor convertido para copiarlo al portapapeles."
+  ],
+  "faq": [
+    {
+      "q": "¿Es gratuito el convertidor Hex-RGB?",
+      "a": "Sí, esta herramienta es completamente gratuita de usar, con conversiones ilimitadas, sin necesidad de cuenta y sin funciones premium. Convierta todos los colores que necesite entre cualquier formato compatible sin restricciones ni costos."
+    },
+    {
+      "q": "¿Qué formatos de color son compatibles?",
+      "a": "La herramienta admite HEX (#RGB, #RRGGBB, #RRGGBBAA), RGB (rgb(r,g,b)), RGBA (rgba(r,g,b,a)), HSL (hsl(h,s,l)), HSLA (hsla(h,s,l,a)), HSV/HSB (hsv(h,s,v)) y CMYK (c,m,y,k). Todos los formatos se pueden convertir bidireccionalmente — ingrese cualquier formato y obtenga todos los demás."
+    },
+    {
+      "q": "¿Son precisas las conversiones de color?",
+      "a": "Sí, todas las conversiones utilizan fórmulas matemáticamente precisas que consideran el redondeo adecuado y las características del espacio de color. La conversión de HEX a RGB es exacta, mientras que las conversiones de HSL y HSV usan fórmulas estándar de teoría del color. Los resultados pueden tener pequeñas diferencias de redondeo debido a la precisión de punto flotante, pero estas son imperceptibles para el ojo humano."
+    },
+    {
+      "q": "¿Puedo convertir varios colores a la vez?",
+      "a": "La herramienta convierte un color a la vez para mayor claridad. Sin embargo, las conversiones son instantáneas (suceden mientras escribe), por lo que puede ingresar rápidamente un color, copiar los resultados y luego ingresar el siguiente. No hay límite en la cantidad de conversiones que puede realizar en una sesión."
+    },
+    {
+      "q": "¿Admite transparencia alfa?",
+      "a": "Sí, la herramienta admite completamente los canales de transparencia alfa. La notación HEX de 8 dígitos (#RRGGBBAA), los formatos RGBA y HSLA incluyen valores alfa. Al convertir desde formatos sin alfa (HEX de 3 o 6 dígitos, RGB, HSL), el valor alfa predeterminado es 1.0 (completamente opaco). Puede ajustar el valor alfa para obtener la transparencia deseada."
+    },
+    {
+      "q": "¿Puedo usar los valores convertidos directamente en CSS?",
+      "a": "Sí, todos los valores de salida están formateados para uso directo en CSS. La salida RGB está en notación funcional rgb() o rgba(), la salida HSL está en notación hsl() o hsla(), y la salida HEX usa la notación estándar #. Simplemente copie y pegue en su hoja de estilo."
+    }
+  ],
+  "keywords": [
+    "HEX a RGB",
+    "RGB a HEX",
+    "convertidor de color",
+    "código de color hexadecimal",
+    "color RGB",
+    "código de color",
+    "convertidor hexadecimal",
+    "colores web",
+    "colores de frontend",
+    "colores de diseño",
+    "selector de color",
+    "formato de color",
+    "valores de color",
+    "valores hexadecimales",
+    "valores RGB"
+  ],
+  "disclaimer": "La conversión de color es matemática y exacta. Verifique la apariencia en pantallas de destino para una coincidencia de color crítica.",
+  "examples": [
+    {
+      "input": "HEX: #FF5733",
+      "calculation": "FF=255, 57=87, 33=51 → Dividir en canales R, G, B",
+      "result": "RGB(255, 87, 51)"
+    },
+    {
+      "input": "RGB(0, 128, 255)",
+      "calculation": "0=00, 128=80, 255=FF → Concatenar valores hex",
+      "result": "HEX: #0080FF"
+    }
+  ]
+}

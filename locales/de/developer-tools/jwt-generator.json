@@ -1,0 +1,59 @@
+{
+  "title": "JWT Generatoren",
+  "intro": "Generieren Sie sofort JSON-Web-Token mit unserem kostenlosen Online-JWT-Generator. Erstellen Sie signierte JWT-Token mit benutzerdefinierten Headern und Nutzlasten zum Testen von Authentifizierungsabläufen, Prototyping der API-Sicherheit oder zum Erlernen der JWT-Struktur. Unabhängig davon, ob Sie ein Backend-Entwickler sind, der eine JWT-basierte Authentifizierung implementiert, ein Frontend-Entwickler, der die Token-Handhabung testet, ein QA-Ingenieur, der authentifizierte Anforderungen simuliert, oder ein Student, der etwas über tokenbasierte Sicherheit lernt, dieses Tool unterstützt HS256-, HS384-, HS512-, RS256- und ES256-Algorithmen mit voller Kontrolle über alle Token-Ansprüche und geheime Signaturen.",
+  "whatIs": "JWT Generator ist ein Entwicklungs- und Testtool, das ordnungsgemäß signierte JSON-Web-Token (RFC 7519) für den Einsatz in Entwicklungs-, Test- und Bildungskontexten erstellt. Das Generieren gültiger JWTs erfordert das Verständnis von drei Komponenten: dem Header (Angabe des Signaturalgorithmus und des Tokentyps), der Nutzlast (enthält Ansprüche wie Ablaufzeit, Betreff, Aussteller und benutzerdefinierte Daten) und der Signatur (berechnet durch Hashen des Headers und der Nutzlast mit einem Signaturschlüssel). Mit unserem Generator können Sie alle drei Teile über intuitive Formulare anpassen: Wählen Sie aus gängigen Algorithmen (HS256, HS384, HS512 mit HMAC mit gemeinsamen Geheimnissen; RS256 mit RSA mit öffentlichen / privaten Schlüsselpaaren; ES256 mit ECDSA mit Schlüsseln mit elliptischen Kurven), Legen Sie Standardansprüche fest (Ablaufzeit, nicht vor der Zeit, ausgestellt am, Betreff, Aussteller, Zielgruppe, JWT-ID), Fügen Sie benutzerdefinierte Ansprüche für Ihre Anwendungsanforderungen hinzu, geben Sie das signierende Geheimnis oder den signierenden Schlüssel an und generieren Sie eine vollständige, gültig signierte JWT-Kopierdatei für den Einsatz in API-Tests. Dieses Tool ist von unschätzbarem Wert, um Authentifizierungs-Middleware zu testen, authentifizierte API-Anforderungen in Postman oder Curl zu simulieren und zu lernen, wie die JWT-Signaturüberprüfung funktioniert.",
+  "howToUse": [
+    "Wählen Sie Ihren Signaturalgorithmus aus der Dropdown-Liste aus: HS256 / HMAC-SHA256 (am einfachsten, verwendet Shared Secret), RS256 / RSA-SHA256 (verwendet RSA-Schlüsselpaar) oder ES256 / ECDSA-SHA256 (verwendet elliptische Kurvenschlüssel)",
+    "Geben Sie Ihre Ansprüche in den Abschnitt Nutzdaten ein: Legen Sie Standardansprüche (Ablaufzeit als Unix-Zeitstempel oder relativ wie 1 Stunde für eine Stunde), Betreff, Aussteller, Zielgruppe und beliebige benutzerdefinierte Schlüssel-Wert-Paare fest",
+    "Fügen Sie für HMAC-Algorithmen Ihren Shared Secret-String ein oder geben Sie ihn ein. für RSA/ECDSA-Algorithmen fügen Sie Ihren privaten Schlüssel zum Signieren im PEM-Format ein",
+    "Klicken Sie auf die Schaltfläche JWT generieren, um das Token zu erstellen, das im Ausgabefeld als vollständige dreiteilige JWT-Zeichenfolge (Header) angezeigt wird.Traglast.Signatur)",
+    "Kopieren Sie das generierte JWT und verwenden Sie es in Ihrem Autorisierungsheader (Inhaber-Token) zum Testen authentifizierter API-Endpunkte in Ihrer Anwendung"
+  ],
+  "faq": [
+    {
+      "q": "Wann sollte ich HMAC vs RSA für die JWT-Signatur verwenden?",
+      "a": "Verwenden Sie HMAC (HS256, HS384, HS512), wenn dieselbe Anwendung Token erstellt und überprüft — typisch für monolithische Anwendungen, bei denen Ihr Authentifizierungsserver und Ihre API-Server vom selben Team gesteuert werden. HMAC verwendet ein gemeinsames Geheimnis, was bedeutet, dass sowohl Signierung als auch Verifizierung denselben Schlüssel verwenden. Dies ist einfacher zu implementieren, aber das Geheimnis muss sicher zwischen allen Komponenten geteilt werden, die Token verifizieren. Verwenden Sie RSA (RS256) oder ECDSA (ES256), wenn Sie eine asymmetrische Signatur wünschen: Der Authentifizierungsserver signiert Token mit seinem privaten Schlüssel, und jeder Dienst mit dem öffentlichen Schlüssel kann Token verifizieren. Dies ist der empfohlene Ansatz für Microservices-Architekturen, bei denen mehrere Services Token verifizieren müssen, aber keine neuen Token signieren können sollten. Verwenden Sie RSA/ECDSA bei der Integration mit externen Identitätsanbietern (Auth0, Okta), die öffentliche Schlüssel zur Tokenüberprüfung veröffentlichen. Unser Tool unterstützt beide Ansätze."
+    },
+    {
+      "q": "Wie wähle ich eine angemessene Ablaufzeit für mein JWT?",
+      "a": "Der Ablauf von JWT (Exp-Anspruch) ist eine sicherheitskritische Entscheidung, die Sicherheit und Benutzererfahrung in Einklang bringt. Kurzlebige Token (15-60 Minuten) bessere Sicherheit aufgrund eines kürzeren Angriffsfensters bei Kompromittierung, aber Unannehmlichkeiten für Benutzer mit häufiger Neuauthentifizierung. Langlebige Token (24 Stunden oder mehr) bessere Benutzererfahrung, aber das Risiko durch kompromittierte Token bleibt länger aktiv. Best Practices: Zugriffstoken sollten kurzlebig sein (15 Minuten bis 1 Stunde); Verwenden Sie Aktualisierungstoken (langlebig, sicher gespeichert, z. B. 7-30 Tage), um neue Zugriffstoken ohne Benutzerinteraktion zu erhalten; Legen Sie den Ablauf für vertrauliche Vorgänge (Kontolöschung, Zahlungsabwicklung) auf unter 15 Minuten fest; Überprüfen Sie immer den exp-Anspruch in Ihrer Token-Validierungs-Middleware; und verwenden Sie die Rotation von Aktualisierungstoken, um den Tokendiebstahl zu mindern. Unser Generator unterstützt relative Zeitausdrücke (1 Stunde für eine Stunde, 7 Tage für sieben Tage) zur einfachen Generierung von Ablaufzeiten."
+    },
+    {
+      "q": "Welche allgemeinen Ansprüche sollte ich in mein JWT aufnehmen?",
+      "a": "Wesentliche Ansprüche umfassen: exp (Ablaufzeit) — erforderlich für die Sicherheit, verhindert Token mit unbegrenzter Lebensdauer; iat (ausgestellt um) - nützlich zur Bestimmung des Token—Alters und zur Implementierung von Ablaufrichtlinien; sub (Betreff) — identifiziert den Token—Besitzer, normalerweise die Benutzer-ID aus Ihrer Datenbank; iss (Aussteller) — identifiziert, welcher Server das Token ausgestellt hat, nützlich in Multi—Server-Setups; aud (Zielgruppe) - identifiziert, welche Dienste dieses Token akzeptieren sollen, verhindert die Wiederverwendung von Token über Dienste hinweg; und jti (JWT-ID) - eindeutige Kennung für das Token, aktiviert Token-Widerrufslisten und verhindert Wiederholungsangriffe. Allgemeine benutzerdefinierte Ansprüche umfassen: Rollen / Berechtigungen für Autorisierungsentscheidungen, Mandanten-ID für mandantenfähige Anwendungen und Sitzungs-ID, die das Token mit einer serverseitigen Sitzung für die erzwungene Abmeldung verknüpft. Vermeiden Sie es, vertrauliche Daten (Passwörter, PII) in JWTs zu speichern, obwohl sie signiert sind, da signierte Daten von jedem, der das Token besitzt, leicht dekodiert werden können."
+    },
+    {
+      "q": "Wie kann ich die JWT-Validierung meiner Anwendung mithilfe generierter Token testen?",
+      "a": "Verwenden Sie unseren Generator, um Testtoken für verschiedene Szenarien zu erstellen: gültiges Token mit korrekten Ansprüchen und Signatur — Ihre Bewerbung sollte dies akzeptieren; abgelaufenes Token (setze exp auf einen vergangenen Zeitstempel) — Ihre Bewerbung sollte mit 401 Unauthorized abgelehnt werden; falscher Algorithmus (mit HS256 generieren, aber Ihre App erwartet RS256) — Ihre Bewerbung sollte ablehnen; manipulierte Nutzdaten (Dekodieren eines gültigen Tokens, Ändern eines Anspruchs, Neucodieren ohne erneute Signierung) - Ihre Bewerbung sollte aufgrund von Signaturfehlanpassungen abgelehnt werden; fehlende erforderliche Ansprüche (exp oder sub weglassen) - Ihre Bewerbung sollte ablehnen, wenn diese sind erforderlich; falsche Zielgruppe (setzen Sie aud auf einen anderen Dienst) — Ihre Bewerbung sollte abgelehnt werden; und Token mit falschem Geheimnis signiert — Ihre Bewerbung sollte abgelehnt werden. Diese systematischen Tests stellen sicher, dass Ihre JWT-Validierungs-Middleware alle Randfälle und Sicherheitsszenarien korrekt behandelt."
+    },
+    {
+      "q": "Ist es sicher, JWTs mit einem Online-Tool für den Produktionseinsatz zu generieren?",
+      "a": "Unser Tool ist nur für Entwicklungs- und Testzwecke konzipiert. Verwenden Sie für die Produktions-JWT-Generierung immer etablierte Bibliotheken in Ihrem Backend-Code (jsonwebtoken für Knoten.js, PyJWT für Python, Java-jwt für Unterwegs jwt für unterwegs usw.) läuft auf Ihren sicheren Servern. Das Sicherheitsproblem bei Online-Tools besteht darin, dass im Browser eingegebene Geheimnisse möglicherweise abgefangen oder protokolliert werden können. Unser Tool verarbeitet alles clientseitig in JavaScript, ohne Daten an einen Server zu senden, aber für Produktionsgeheimnisse sollten Sie diese niemals in ein webbasiertes Tool eingeben. Verwenden Sie unseren Generator für: Erstellen von Testtoken für Entwicklungsumgebungen, Erlernen der JWT-Struktur und -Ansprüche, Prototyping von Authentifizierungsabläufen und Generieren von Beispieltoken für die Dokumentation. Generieren Sie für die Produktion Token in Ihrem Backend-Code, in denen Geheimnisse in Umgebungsvariablen oder Geheimverwaltungssystemen gespeichert sind."
+    }
+  ],
+  "keywords": [
+    "jwt Generatoren",
+    "jwt generieren",
+    "jwt-Token erstellen",
+    "jwt-Token-Hersteller",
+    "jwt-Zeichen",
+    "jwt Baukasten",
+    "json-Webtoken-Generator",
+    "jwt-Test-Token"
+  ],
+  "seoTitle": "JWT Generatoren",
+  "seoDescription": "Generieren, dekodieren und verifizieren Sie JSON-Web-Token (JWT) online. Unterstützt HS256, RS256 und mehr.",
+  "seoKeywords": "jwt-Generator, JWT-Dekodierer, JSON-Webtoken, JWT-Verifizierung, JWT-Codierung, JWT-Werkzeug online",
+  "examples": [
+    {
+      "input": "Payload: {sub:1,role:admin}, Secret: mykey, Alg: HS256",
+      "calculation": "Base64(Header) → Base64(Payload) → HMAC-SHA256 signature",
+      "result": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOjEsInJvbGUiOiJhZG1pbiJ9.xxx"
+    },
+    {
+      "input": "With exp: now + 3600s",
+      "calculation": "Add iat (issued at) + exp (1hr later) → Sign",
+      "result": "Token with 1-hour expiration, valid until [timestamp]"
+    }
+  ]
+}

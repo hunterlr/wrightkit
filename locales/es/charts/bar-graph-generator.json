@@ -1,0 +1,57 @@
+{
+  "title": "Generador de gráficos de barras",
+  "seoTitle": "Generador de gráficos de barras — Barras verticales con tus datos",
+  "seoDescription": "Convierte categorías y valores en un gráfico de barras: cada barra se escala al valor mayor y lleva su número encima. Gratis y dibujado en tu navegador.",
+  "seoKeywords": "generador de gráficos de barras, crear gráfico de barras online, gráfico de columnas, comparar categorías, gráfico de barras gratis",
+  "quickAnswer": "Escribe una etiqueta y un valor por fila y aparece una barra vertical para cada una, con el número encima y la etiqueta debajo del eje. La altura es el valor dividido entre el mayor de la lista. Los colores siguen una paleta fija por orden de fila y el gráfico se redibuja con cada tecla.",
+  "intro": "Comparar categorías es lo que mejor hace un gráfico de barras: una barra por elemento y una altura proporcional al número, así que la barra más alta es el valor mayor sin leer ningún eje. Escribe una etiqueta y un valor por fila y el gráfico ya está ahí: sin asistentes, sin hoja de cálculo y sin subir nada. Las barras se dibujan como SVG dentro de la página, así que se ven nítidas con cualquier zoom y se imprimen bien. Nada de lo que escribes sale del navegador.",
+  "whatIs": "Este generador maneja una sola serie de valores con etiqueta. Cada fila es una barra vertical: su altura es el valor dividido entre el mayor de la lista, de modo que la barra más alta siempre llega arriba y el resto se dibuja en proporción. El número se imprime sobre cada barra y la etiqueta va bajo el eje, así que puedes leer cifras exactas sin una escala vertical: el eje es solo una línea, sin marcas. Los colores salen de una paleta fija de diez tonos asignada por orden de fila: la primera fila siempre es azul y la undécima vuelve a empezar. No hay selector de orientación, ni modo agrupado o apilado, ni ordenación, ni líneas de cuadrícula: las filas mantienen el orden en que las escribes y cambiar un número redibuja el gráfico al instante. Los valores deben ser positivos: un valor negativo no produce barra visible, porque la altura se calcula como fracción del máximo y queda recortada en la línea base.",
+  "howToUse": [
+    "Escribe el nombre de la categoría en el campo de etiqueta y su número en el de valor, y pulsa Añadir. La tabla empieza con A, B, C y D ya rellenas.",
+    "Repite para cada categoría: el gráfico se redibuja con cada cambio, así que lo ves tomar forma fila a fila.",
+    "Edita una etiqueta o un valor directamente en la lista de abajo —la barra sigue lo que escribes— y usa la ✕ para borrar una fila que no necesites.",
+    "Lee el resultado: la altura es relativa al valor mayor y la cifra exacta está impresa encima de cada barra.",
+    "Borrar vacía la tabla entera. Para conservar la imagen, usa una captura de pantalla o el diálogo de impresión del navegador: no hay botón de descarga."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula la altura de cada barra?",
+      "a": "Altura = valor ÷ el mayor de la lista, escalado al área de dibujo. Por eso la barra más alta llega arriba y las demás son proporcionales. Como el eje vertical no tiene marcas, la cifra exacta se lee en el número impreso encima de cada barra, no midiendo la barra."
+    },
+    {
+      "q": "¿Puedo pasar a barras horizontales o apilar dos series?",
+      "a": "No. Este generador dibuja una sola serie con barras verticales, en el orden en que las escribes. Apilar requiere un segundo valor por fila y un segundo color, y esta página tiene una única columna numérica. Para una comparación parte-todo usa el creador de gráficos circulares; para una tendencia rellena, el creador de gráficos de área."
+    },
+    {
+      "q": "¿Puedo elegir los colores?",
+      "a": "En esta versión no. Los colores siguen una paleta fija de diez tonos según el orden de las filas, lo que mantiene la coherencia entre gráficos de la misma forma. Si quieres una categoría en un color concreto, muévela a esa posición de la lista."
+    },
+    {
+      "q": "¿Se puede descargar la imagen?",
+      "a": "No hay botón de exportación. El gráfico es SVG en línea, así que una captura de pantalla o la impresión a PDF del navegador (Ctrl/Cmd + P) te da una copia utilizable."
+    },
+    {
+      "q": "¿Qué pasa con valores cero o negativos?",
+      "a": "El cero no dibuja barra: su número queda sobre la línea base. Un número negativo tampoco dibuja barra, porque la altura es una fracción del máximo y la figura se recorta en la base. Si tus datos incluyen negativos, usa valores absolutos o desplaza la serie para que el menor pase a ser cero."
+    }
+  ],
+  "examples": [
+    {
+      "input": "A 30, B 50, C 20, D 40 (las filas por defecto)",
+      "calculation": "El mayor es 50, así que cada altura es valor ÷ 50 del área de dibujo",
+      "result": "Cuatro barras en azul, rojo, verde y ámbar; B es la más alta a toda altura, C mide el 40 % de esa altura y cada barra lleva su número encima"
+    },
+    {
+      "input": "Lunes 120, Martes 95, Miércoles 143, Jueves 88",
+      "calculation": "El mayor, 143, fija la escala; los otros tres se dibujan al 84 %, 66 % y 62 % de esa altura",
+      "result": "El miércoles llega arriba, el jueves es la barra más baja y las etiquetas de los días quedan bajo el eje"
+    }
+  ],
+  "keywords": [
+    "generador de gráficos de barras",
+    "crear gráfico de barras",
+    "gráfico de columnas online",
+    "comparar categorías",
+    "gráfico de barras gratis"
+  ]
+}

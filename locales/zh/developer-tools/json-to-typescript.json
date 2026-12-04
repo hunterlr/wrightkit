@@ -1,0 +1,63 @@
+{
+  "title": "JSON转TypeScript转换器",
+  "intro": "使用我们的免费在线转换器自动将JSON数据转换为TypeScript接口和类型。粘贴任何JSON对象以生成准确的TypeScript类型定义，包含所有属性的正确类型。无论您是正在将API集成到TypeScript项目、从API响应创建类型安全的数据模型、构建消费JSON数据的前端应用、设置数据库实体类型定义，还是确保配置对象的类型安全，此转换器都会生成干净、格式良好的TypeScript代码，包括接口、类型别名、联合类型的枚举以及可选字段和嵌套结构的正确处理。",
+  "whatIs": "JSON转TypeScript转换器是一种开发工具，可从JSON数据样本自动生成TypeScript类型定义。TypeScript是Microsoft开发的一个JavaScript超集，添加了静态类型定义，实现编译时类型检查、IDE自动完成和重构支持。转换器分析您的JSON结构以确定每个属性的适当TypeScript类型：字符串变为string类型，数字变为number类型，布尔值变为boolean类型，null变为null或undefined类型，数组变为类型化数组（ArrayType[]），对象变为嵌套接口或类型别名。工具还处理可选字段、联合类型、枚举候选和只读修饰符。生成的TypeScript遵循最佳实践，为顶层类型使用导出接口、PascalCase命名约定和字段描述的JSDoc注释。",
+  "howToUse": [
+    "将JSON样本数据粘贴到输入区域或上传包含代表您要在TypeScript中输入的结构的示例数据的.json文件",
+    "配置输出选项：选择接口或类型别名样式、设置接口名称前缀/后缀、切换只读修饰符，并选择如何处理可选字段",
+    "点击生成TypeScript按钮分析您的JSON结构并在输出面板中生成等效的TypeScript类型定义",
+    "查看生成的TypeScript代码为每个属性显示具有适当TypeScript类型的正确类型化接口，包括子对象的嵌套接口",
+    "将生成的TypeScript代码复制到剪贴板或下载为.ts文件以直接在您的TypeScript项目中使用"
+  ],
+  "faq": [
+    {
+      "q": "从不同的JSON值类型生成什么TypeScript类型？",
+      "a": "转换器将JSON类型映射到TypeScript类型如下：JSON字符串变为string；JSON数字变为number（关于TypeScript中缺少整数特定类型的警告）；JSON布尔值变为boolean；JSON null变为null或undefined（取决于您的配置）；JSON数组变为Array<T>或T[]，其中T是推断的项类型（混合数组使用联合类型）；JSON对象变为具有从上下文派生的PascalCase名称的嵌套接口。转换器还检测：枚举候选（始终具有相同值集的字符串字段变为字符串文字联合类型）、可选字段（仅出现在某些数组元素中的属性）。"
+    },
+    {
+      "q": "我应该为生成的TypeScript类型使用接口还是类型别名？",
+      "a": "接口和类型别名都有各自的优势。接口适用于对象形类型，因为：它可以扩展（extends关键字用于继承），支持声明合并（在扩充现有类型时有用），在大多数编译器中产生更清晰的错误消息，并且是API数据形状的传统选择。当您需要以下情况时，类型别名（type）是首选：联合类型（A | B）、交叉类型（A & B）、映射类型、条件类型或命名字面和元组。对于API数据建模，接口通常是更好的选择。"
+    },
+    {
+      "q": "转换器如何处理TypeScript中的可选字段和可空值？",
+      "a": "转换器基于JSON样本数据使用可选（可能不存在）与可空（存在但可能为null）之间的区分。如果属性出现在样本数组中的某些对象中但不是全部，则用?修饰符标记为可选。如果属性有时持有null，类型变为与null的联合。对于在tsconfig.json中使用严格空检查的项目（强烈推荐），这些区别至关重要：可选属性必须用if检查，而可空非可选属性即使属性确定存在于对象中也必须检查。"
+    },
+    {
+      "q": "我可以从多个JSON样本生成类型以覆盖更多变化吗？",
+      "a": "可以，您可以在数组中粘贴多个JSON对象以帮助转换器检测变化。当提供多个样本时：出现在所有对象中的属性被标记为必需的，仅出现在某些对象中的属性被标记为可选的，跨样本具有不同类型的属性被标记为联合类型。这对于不同端点或响应条件返回不同字段子集的API特别有用。"
+    },
+    {
+      "q": "我如何在项目中使用生成的TypeScript类型进行API调用？",
+      "a": "生成的类型可以与HTTP客户端库一起使用以进行类型安全的API调用。使用fetch时定义响应类型，使用axios时使用泛型，使用React Query或SWR时传递类型到钩子。将类型复制到项目后，您将获得：编译时错误检查、IDE自动完成、类型安全的重构以及匹配实际API结构的信心。请记住在API更改时更新类型。"
+    }
+  ],
+  "keywords": [
+    "json转typescript",
+    "json转ts",
+    "从json生成typescript接口",
+    "从json生成类型",
+    "json typescript类型",
+    "typescript类型生成器",
+    "json schema转typescript"
+  ],
+  "seoTitle": "JSON转TypeScript转换器",
+  "seoDescription": "免费在线JSON转TypeScript工具。粘贴JSON数据，一键生成TypeScript接口定义。",
+  "seoKeywords": [
+    "JSON转TypeScript",
+    "TypeScript接口",
+    "JSON转换",
+    "代码生成"
+  ],
+  "examples": [
+    {
+      "input": "JSON: {\"name\":\"John\",\"age\":30,\"active\":true}",
+      "calculation": "推断TS类型 → 生成接口 → 添加可选标记",
+      "result": "interface Root { name: string; age: number; active: boolean; }"
+    },
+    {
+      "input": "嵌套: {user:{address:{city:string}}}",
+      "calculation": "创建嵌套接口 → 命名父+子",
+      "result": "interface User { address: Address; } interface Address { city: string; }"
+    }
+  ]
+}

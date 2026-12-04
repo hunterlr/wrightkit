@@ -1,0 +1,77 @@
+{
+  "title": "Histogram Generator",
+  "seoTitle": "Histogram Generator — Bin Your Values and See the Shape",
+  "seoDescription": "Paste a list of numbers and get a histogram: values are grouped into bins automatically and each bar shows how many fall in that range. Free, no upload.",
+  "seoKeywords": "histogram generator, histogram maker, frequency distribution, bin values online, data distribution chart, free histogram",
+  "quickAnswer": "Enter your numbers, one per row, and they are grouped into bins automatically: each bar counts how many values fall inside its range, with the range written under the axis and the count above the bar. Up to eight bins, chosen from the number of values. Nothing is uploaded.",
+  "intro": "A histogram answers a different question from a bar chart: not 'which category is biggest' but 'how are my numbers spread out'. Enter a list of measurements, scores or prices and the tool groups them into intervals, then draws one bar per interval whose height is how many values landed there. The result is the shape of the data — a single peak, two peaks, a long tail — in one glance. Everything is computed in the page as you type.",
+  "whatIs": "The generator takes a list of numeric values and bins them. The number of bins is min(8, ceil(√n)) — 4 values give 2 bins, 16 give 4, 64 give 8 — and the bin width is the range between the smallest and largest value divided by that count. Each bar's height is the count of values in its bin, scaled to the largest bin, and the number of values is printed above the bar while the interval itself (for example 12.5-18.0) is written under the axis. Colours are a single fixed purple, because the bars are one series, not categories. Two consequences are worth knowing. The label column of each row is not used in a histogram — only the value matters, so you can leave the labels as A, B, C or put the source of each number there for your own reference. And the bin rules are fixed: there is no Sturges, Scott or Freedman-Diaconis choice, no custom bin width, no density or cumulative mode, and no normal-curve overlay. The whole dataset is the list you typed, so a distribution of 20 numbers will look coarse — that is the data, not a rendering problem.",
+  "howToUse": [
+    "Type a label (optional) and one numeric value per row, then press Add. Each row is one observation, not one category.",
+    "Keep adding values: the bins are recalculated from the whole list each time, so the shape sharpens as the list grows.",
+    "Watch the axis labels: they show each interval, rounded to one decimal, from the smallest value to the largest.",
+    "Read the count above each bar to see how many values fall in that interval; the tallest bar is the most common range.",
+    "Use ✕ to drop an outlier and see how the shape changes. Clear empties the list and the chart disappears."
+  ],
+  "faq": [
+    {
+      "q": "How many bins does it use?",
+      "a": "min(8, ceil(√n)), where n is the number of values: 4 values produce 2 bins, 9 produce 3, 16 produce 4, 49 produce 7 and 64 or more produce 8. The width of each bin is the difference between your largest and smallest value divided by that count. Few values therefore give a coarse picture, which is honest — a histogram of ten numbers cannot show a subtle distribution."
+    },
+    {
+      "q": "What is the difference between a histogram and a bar chart?",
+      "a": "A bar chart compares distinct categories and the bars are usually separated. A histogram groups a continuous variable into intervals and the bars touch, because the intervals are continuous and ordered. Here the input is a list of values rather than one number per category, and the bars show counts rather than the values themselves."
+    },
+    {
+      "q": "Why does each row ask for a label if the labels are not drawn?",
+      "a": "Because the input table is shared with the other chart tools on the site. In a histogram only the value column is used; the label is kept so you can note where a measurement came from while you build the list. Long labels are ignored in the drawing, so the axis stays readable."
+    },
+    {
+      "q": "Can I set my own bin width or overlay a normal curve?",
+      "a": "No. The bin count and width are derived from your data with the rule above, and there is no density, cumulative or overlay option in this version. If you need a specific bin width, round your values to that width first and count them by hand, or use the bar graph generator where you control every category."
+    },
+    {
+      "q": "Can I export the histogram?",
+      "a": "There is no download button. The chart is inline SVG, so a screenshot or the browser's print dialog (Ctrl/Cmd + P) gives you a usable copy for a document or slide."
+    }
+  ],
+  "keywords": [
+    "histogram generator",
+    "histogram maker",
+    "frequency distribution chart",
+    "bin data online",
+    "distribution of values",
+    "free histogram tool"
+  ],
+  "examples": [
+    {
+      "input": "Sixteen test scores: 55, 58, 61, 62, 64, 65, 67, 68, 70, 71, 72, 74, 76, 79, 83, 91",
+      "calculation": "16 values give ceil(√16) = 4 bins over the range 55-91, so each bin is 9 wide",
+      "result": "Four purple bars labelled 55.0-64.0, 64.0-73.0, 73.0-82.0 and 82.0-91.0, with counts above them — 4, 7, 3 and 2"
+    },
+    {
+      "input": "Four values: 10, 12, 14, 20",
+      "calculation": "ceil(√4) = 2 bins over the range 10-20, so the bins are 10-15 and 15-20",
+      "result": "Two bars labelled 10.0-15.0 and 15.0-20.0; the first holds 10, 12 and 14, the second holds 20"
+    }
+  ],
+  "formula": [
+    "Bins = min(8, ceil(√n)), where n is the number of values entered",
+    "Bin width = (largest value − smallest value) ÷ bin count",
+    "Bar height = values in that bin ÷ the largest bin count"
+  ],
+  "seeAlso": [
+    {
+      "href": "/charts/bar-graph-generator/",
+      "label": "Bar Graph Generator"
+    },
+    {
+      "href": "/charts/line-chart-creator/",
+      "label": "Line Chart Creator"
+    },
+    {
+      "href": "/calculators/average-calculator/",
+      "label": "Average Calculator"
+    }
+  ]
+}

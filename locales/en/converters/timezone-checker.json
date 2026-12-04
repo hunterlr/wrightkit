@@ -1,0 +1,75 @@
+{
+  "title": "Timezone Checker",
+  "seoTitle": "Timezone Checker",
+  "seoDescription": "Enter a time and its zone to see that same moment in about 70 IANA zones at once, with +1d or -1d markers when the date rolls over.",
+  "seoKeywords": [
+    "timezone checker",
+    "timezone checker online",
+    "timezone checker free",
+    "timezone checker calculator",
+    "timezone checker tool",
+    "free timezone checker",
+    "online timezone checker",
+    "timezone calculator"
+  ],
+  "intro": "You're scheduling a meeting with team members in New York, London, and Tokyo. What time works for everyone without someone joining at 3 AM? Or you're planning a call with a client in Sydney and need to know if 2 PM your time is reasonable for them. Timezone math is surprisingly easy to get wrong — especially when daylight saving time enters the picture and the rules change depending on the country and the time of year. The Timezone Checker shows you the current time in cities and timezones around the world, compares multiple timezones side by side, and helps you find overlapping business hours. Whether you're managing a remote team, planning international travel, coordinating with overseas clients, or just trying to figure out if it's too late to call your friend in another country, this tool takes the headache out of timezone confusion.",
+  "whatIs": "A timezone checker is a tool that displays the current time across multiple timezones and helps you compare them to find suitable meeting times, understand time differences, and plan across geographical boundaries. The world is divided into 24 primary timezones, each roughly 15 degrees of longitude wide, with offsets ranging from UTC-12 to UTC+14. However, the real picture is more complex: about 40 countries observe daylight saving time (DST), shifting clocks forward in spring and back in fall. Some timezones have half-hour or quarter-hour offsets (India is UTC+5:30, Nepal is UTC+5:45). A few regions use the same offset but have different DST rules. The timezone checker accounts for all these variations, including current DST status, so you always see accurate times. It's essential for remote teams spread across countries, international business calls, flight scheduling, global event planning, online gaming with friends abroad, and anyone who regularly communicates across timezones.",
+  "howToUse": [
+    "Add the cities or timezones you want to compare. You can search by city name (like 'Tokyo' or 'New York') or by timezone identifier (like 'Asia/Tokyo' or 'America/New_York').",
+    "View the current time in each selected timezone displayed side by side. Each column shows the local time, date, UTC offset, and whether daylight saving time is currently active.",
+    "Use the time slider to check what time it will be in each location at a specific point in the future — useful for scheduling meetings across timezones.",
+    "Look for the highlighted overlap period showing when all locations are within typical business hours (9 AM to 5 PM). This makes it easy to find meeting times that work for everyone.",
+    "Copy the timezone comparison or save your selected cities for quick reference. The tool updates in real time so you always see current information."
+  ],
+  "faq": [
+    {
+      "q": "Why do some timezones have 30-minute or 45-minute offsets instead of whole hours?",
+      "a": "While most timezones are offset from UTC by whole hours, several regions use half-hour or quarter-hour offsets for historical, political, or geographical reasons. India uses UTC+5:30 (chosen in 1947 to span the country's two geographical timezones). Nepal uses UTC+5:45 (set in 1986 to be 15 minutes ahead of India, reflecting its geographical position). Iran uses UTC+3:30. Some Australian regions use UTC+9:30 or UTC+10:30. These unusual offsets can make timezone math trickier, which is exactly why a timezone checker is useful — it handles these odd offsets automatically so you don't have to memorize them."
+    },
+    {
+      "q": "What is daylight saving time and why do some countries not observe it?",
+      "a": "Daylight saving time (DST) shifts clocks forward by one hour during warmer months to extend evening daylight. It's observed in about 40 countries, primarily in North America and Europe. Countries near the equator don't observe DST because daylight hours vary little throughout the year. Most of Asia and Africa don't use DST. Some countries have abandoned it recently: Turkey (2016), Russia (2014), and most of the Middle East. The EU has debated ending DST but hasn't implemented the change yet. The US observes DST except for Arizona (mostly) and Hawaii. DST transitions create a one-hour window where timezone offsets change, which is a common source of scheduling errors."
+    },
+    {
+      "q": "What's the difference between GMT and UTC?",
+      "a": "GMT (Greenwich Mean Time) is a time zone based on the Royal Observatory in Greenwich, London. UTC (Coordinated Universal Time) is a time standard based on atomic clocks and is the basis for civil timekeeping worldwide. For most practical purposes, GMT and UTC are the same — both show the same time at the prime meridian. However, UTC is more precise because it's based on atomic time with leap seconds added to account for Earth's slowing rotation. GMT is technically a timezone, while UTC is a time standard. In everyday use, 'GMT' and 'UTC' are used interchangeably, and the timezone checker treats them as equivalent."
+    },
+    {
+      "q": "How do I find a good meeting time for people in multiple timezones?",
+      "a": "The timezone checker highlights overlapping business hours (typically 9 AM to 5 PM local time) across your selected cities. Look for the green or highlighted period where all locations fall within their business hours. If there's no perfect overlap, prioritize the most participants and choose a time that's at least tolerable for everyone. A common approach is to rotate meeting times so the same people aren't always taking early morning or late night calls. For recurring meetings, consider alternating between two time slots to share the inconvenience fairly across timezones."
+    },
+    {
+      "q": "What is the International Date Line and why does it matter?",
+      "a": "The International Date Line (IDL) runs roughly along the 180° meridian in the Pacific Ocean. Crossing it eastward subtracts a day; crossing westward adds a day. This means two locations just kilometers apart can be a full day apart in date. The IDL zigzags around certain territories and island groups (like Kiribati, Samoa, and Fiji) to keep them on the same side as their main trading partners. This creates some interesting situations: Samoa and American Samoa are only about 75 km apart but are 24 hours different in time. The timezone checker accounts for the IDL when displaying dates across the Pacific."
+    }
+  ],
+  "keywords": [
+    "timezone checker",
+    "timezone checker online",
+    "timezone checker free",
+    "timezone checker calculator",
+    "timezone checker tool",
+    "free timezone checker",
+    "online timezone checker",
+    "timezone calculator",
+    "world timezone converter online",
+    "time zone difference calculator",
+    "clock time around the world",
+    "international time compare",
+    "meeting time zone planner",
+    "free web tool",
+    "online utility tool"
+  ],
+  "examples": [
+    {
+      "input": "City 1: New York (UTC-4), City 2: Tokyo (UTC+9)",
+      "calculation": "16:00 New York → difference: 13 hours",
+      "result": "16:00 NY = 05:00 Tokyo (next day)"
+    },
+    {
+      "input": "City 1: London (UTC+1), City 2: Sydney (UTC+10)",
+      "calculation": "09:00 London → difference: 9 hours",
+      "result": "09:00 London = 18:00 Sydney"
+    }
+  ]
+}

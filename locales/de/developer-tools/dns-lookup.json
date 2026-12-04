@@ -1,0 +1,69 @@
+{
+  "title": "DNS-Suche",
+  "seoTitle": "DNS-Suche",
+  "seoDescription": "Das DNS-Lookup-Tool fragt Domain Name System-Datensätze für jede angegebene Domain ab und zeigt die Ergebnisse in einem organisierten, für Menschen lesbaren Format an.",
+  "seoKeywords": "dns-Lookup-Domänendatensatz",
+  "intro": "Führen Sie sofortige DNS-Lookups mit unserem kostenlosen Online-DNS-Lookup-Tool durch. Fragen Sie einen beliebigen Domänennamen ab, um seine DNS-Einträge abzurufen, einschließlich A-, AAAA-, CNAME-, MX-, NS-, TXT-, SOA- und SRV-Einträge. Dieses wichtige Netzwerkdiagnosetool hilft Entwicklern bei der Fehlerbehebung bei DNS-Konfigurationen, beim Überprüfen von Domäneneinstellungen, beim Überprüfen von E-Mail-Servereinträgen und beim Debuggen von Konnektivitätsproblemen. Unabhängig davon, ob Sie eine neue Domäne einrichten, Server migrieren, E-Mails konfigurieren oder ein DNS-Problem untersuchen, dieses Tool bietet umfassende Datensatzinformationen in einem sauberen, lesbaren Format. Keine Installation erforderlich – geben Sie einfach einen Domainnamen ein und klicken Sie auf Nachschlagen. Abfragen laufen über DNS over HTTPS zu öffentlichen Resolvern – zuerst AliDNS, dann Cloudflare und Google Public DNS, falls dieser nicht antwortet –, die eingegebenen Domainnamen gehen also an den Resolver, der antwortet.",
+  "whatIs": "Das DNS-Lookup-Tool fragt Domain Name System-Datensätze für jede angegebene Domain ab und zeigt die Ergebnisse in einem organisierten, für Menschen lesbaren Format an. Es unterstützt die Abfrage von über 15 DNS-Datensatztypen: A (IPv4-Adresse), AAAA (IPv6-Adresse), CNAME (kanonischer Name), MX (Mailaustausch), NS (Nameserver), TXT (Texteinträge einschließlich SPF, DKIM, DMARC), SOA (Beginn der Autorität), SRV (Service Locator), PTR (Reverse DNS), CAA (Autorisierung der Zertifizierungsstelle) und mehr. Das Tool sendet echte DNS-over-HTTPS-Anfragen an öffentliche rekursive Resolver: zuerst AliDNS, bei ausbleibender Antwort Cloudflare (1.1.1.1) und Google Public DNS. Die Ergebnisse spiegeln wider, was der antwortende Resolver aktuell zurückgibt – häufig aus seinem Cache – und der angezeigte TTL-Wert ist die verbleibende Cache-Laufzeit dieses Resolvers; sein Name steht unter der Tabelle. Sehr neue DNS-Änderungen sind möglicherweise noch nicht propagiert. Der antwortende Resolver erhält den abgefragten Domainnamen, jede Abfrage ist also eine Anfrage an einen Drittanbieter. Jeder Datensatzabschnitt zeigt TTL-Werte, gegebenenfalls Priorität und die vollständigen Datensatzdaten an. Dies ist von unschätzbarem Wert für die Diagnose von E-Mail-Zustellungsproblemen, die Überprüfung von SSL-Zertifikatskonfigurationen, die Überprüfung von CDN-Setups und das Verständnis der vollständigen DNS-Infrastruktur Ihrer Domain.",
+  "howToUse": [
+    "Öffnen Sie das DNS—Lookup-Tool in Ihrem Browser - keine Installation oder Registrierung erforderlich.",
+    "Geben Sie den Domainnamen ein, den Sie nachschlagen möchten (z. B., example.com ) in das Eingabefeld ein.",
+    "Wählen Sie optional einen bestimmten abzufragenden Datensatztyp aus oder wählen Sie All, um alle 16 unterstützten Typen auf einmal abzufragen.",
+    "Klicken Sie auf die Schaltfläche Nachschlagen – das Tool fragt öffentliche Resolver über DNS over HTTPS ab und zeigt die Ergebnisse an, darunter den Namen des Resolvers, der geantwortet hat.",
+    "Überprüfen Sie die organisierten Ergebnisse, die jeden Datensatztyp mit seinen Werten, TTL und Priorität anzeigen.",
+    "Verwenden Sie die Schaltfläche zum Kopieren der Ergebnisse, um die Ergebnistabelle (Typ, Wert, TTL) für die Fehlerbehebung oder Dokumentation zu kopieren."
+  ],
+  "faq": [
+    {
+      "q": "Ist das DNS-Suchwerkzeug kostenlos?",
+      "a": "Ja, dieses Tool ist völlig kostenlos und erfordert kein Konto. Sie können DNS-Lookups für persönliche, kommerzielle und Bildungszwecke ohne Gebühren durchführen. Die Abfragen laufen über kostenlose öffentliche Resolver, die bei hoher Auslastung eigene Ratenbeschränkungen anwenden können."
+    },
+    {
+      "q": "Wie genau sind die DNS-Ergebnisse?",
+      "a": "Das Tool fragt öffentliche rekursive Resolver über DNS over HTTPS ab – zuerst AliDNS, bei Fehlschlag Cloudflare (1.1.1.1) und Google Public DNS. Die Ergebnisse spiegeln wider, was der antwortende Resolver zurückgibt, möglicherweise aus seinem Cache; der angezeigte TTL-Wert ist die verbleibende Cache-Laufzeit dieses Resolvers. Beachten Sie, dass Änderungen an der DNS-Weitergabe bis zu 48 Stunden dauern können, bis sie global sichtbar sind. Daher werden die letzten Änderungen möglicherweise noch nicht angezeigt."
+    },
+    {
+      "q": "Welche DNS-Datensatztypen kann ich abfragen?",
+      "a": "Sie können A-, AAAA-, CNAME-, MX-, NS-, TXT-, SOA-, SRV-, PTR-, CAA-, DNSKEY-, DS-, NAPTR-, TLSA-, SSHFP- und LOC-Datensätze abfragen. Wählen Sie Alle aus, um alle verfügbaren Datensatztypen abzurufen, oder wählen Sie bestimmte Typen aus, um sich auf bestimmte Aspekte der DNS-Konfiguration der Domäne zu konzentrieren."
+    },
+    {
+      "q": "Kann ich DNS für jede Domain suchen?",
+      "a": "Ja, Sie können jeden öffentlichen Domainnamen nachschlagen. Private Domänen hinter Firewalls oder internen Netzwerkdomänen sind möglicherweise nicht zugänglich. Das Tool fragt aus der Perspektive des öffentlichen Internets ab, ähnlich wie ein externer Besucher das DNS Ihrer Domain auflösen würde."
+    },
+    {
+      "q": "Warum muss ich DNS-Einträge überprüfen?",
+      "a": "DNS-Suchvorgänge sind für die Behebung von Problemen mit der Website-Konnektivität, die Überprüfung von E-Mail-Serverkonfigurationen (MX-Einträge), die Überprüfung von SSL / TLS-Einstellungen, die Validierung von Domänenbesitz (TXT-Einträge), die Diagnose von CDN-Problemen und die Sicherstellung der ordnungsgemäßen DNS-Konfiguration nach Migrationen oder Änderungen unerlässlich."
+    },
+    {
+      "q": "Wird meine Suchaktivität protokolliert oder verfolgt?",
+      "a": "Minimale Protokollierung wird für die Dienstzuverlässigkeit und Missbrauchsprävention verwendet, aber die tatsächlichen Domänenabfragen und -ergebnisse werden nicht langfristig gespeichert oder weitergegeben. Ihre Suchaktivität wird unter Berücksichtigung des Datenschutzes behandelt - wir erstellen keine Profile aus Ihren Abfragen."
+    }
+  ],
+  "keywords": [
+    "DNS",
+    "Lookup",
+    "Domain",
+    "Datensatz",
+    "dns-Suche",
+    "kostenlos online",
+    "browser-Werkzeug",
+    "keine Anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "Domain: google.com, Type: A",
+      "calculation": "Query DNS resolver → Request A record → Return IPv4 address(es)",
+      "result": "142.250.80.46 (TTL: 300s)"
+    },
+    {
+      "input": "Domain: google.com, Type: MX",
+      "calculation": "Query MX records → Sort by priority → List mail servers",
+      "result": "smtp.google.com (priority: 10)"
+    },
+    {
+      "input": "Domain: github.com, Type: CNAME",
+      "calculation": "Follow CNAME chain → Resolve alias → Final target",
+      "result": "github.com → No CNAME (direct A record)"
+    }
+  ]
+}

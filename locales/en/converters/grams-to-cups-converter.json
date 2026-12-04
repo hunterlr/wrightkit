@@ -1,0 +1,55 @@
+{
+  "title": "Grams to Cups Converter",
+  "seoTitle": "Grams to Cups Converter — Water Density",
+  "seoDescription": "Convert grams to cups and back for water, where 1 cup is 236.59 g. 200 g is 0.845 cups. Flour, sugar and rice need their own density, see below.",
+  "seoKeywords": "grams to cups, convert grams to cups, g to cups, cooking measurement conversion",
+  "intro": "Grams and cups only convert cleanly when you know what is in the cup, because a cup of flour weighs far less than a cup of honey. This page uses water, the reference: 1 cup is 236.59 g. Enter a gram value and the cup equivalent appears as you type; press ⇄ Swap to go from cups to grams.",
+  "whatIs": "The conversion here is a single fixed factor, 1 g = 0.00422675 cups, which is correct for water at room temperature and for anything with the same density — stock, milk and juice are within a few per cent. It is not correct for dry ingredients: a US cup of all-purpose flour is about 125 g, of granulated sugar about 200 g, of butter 227 g and of rice about 185 g. For those, weigh the ingredient instead of converting, or divide the gram figure by that ingredient's own cup weight. Values below 1 cup are shown with three significant digits, so 200 g reads 0.845 cups.",
+  "howToUse": [
+    "Enter the number of grams. The field starts at 1.",
+    "The cup value updates as you type, using the water density above.",
+    "Press ⇄ Swap to convert cups into grams.",
+    "Copy copies the result and its unit to the clipboard.",
+    "Reset restores grams → cups with a value of 1."
+  ],
+  "faq": [
+    {
+      "q": "How many grams is 1 cup of water?",
+      "a": "236.59 g. Press ⇄ Swap and enter 1 to see it. A US customary cup is 236.588 mL, and 1 mL of water weighs 1 g."
+    },
+    {
+      "q": "Why is 200 g of flour not 0.845 cups?",
+      "a": "Because flour is not water. One US cup of all-purpose flour weighs about 125 g, so 200 g is roughly 1.6 cups — nearly twice the water figure. The page states its density so the result is predictable rather than silently wrong."
+    },
+    {
+      "q": "What are the cup weights of common ingredients?",
+      "a": "All-purpose flour about 125 g, granulated sugar about 200 g, brown sugar about 220 g, butter 227 g, uncooked white rice about 185 g, rolled oats about 90 g. Divide the grams by the relevant figure."
+    },
+    {
+      "q": "Is this a US cup or a metric cup?",
+      "a": "A US customary cup, 236.588 mL. The metric cup used in Australia, New Zealand and Canada is 250 mL, which holds about 250 g of water — a 5.7 per cent difference."
+    },
+    {
+      "q": "Can I convert ounces or tablespoons here?",
+      "a": "Not on this page. The universal unit converter has a Volume category with millilitres, teaspoons, tablespoons, fluid ounces, cups and pints in the same tool."
+    }
+  ],
+  "keywords": [
+    "grams to cups",
+    "convert grams to cups",
+    "cups to grams",
+    "baking measurement conversion"
+  ],
+  "examples": [
+    {
+      "input": "200 g of water",
+      "calculation": "200 × 0.00422675",
+      "result": "0.845 cups"
+    },
+    {
+      "input": "500 g of water",
+      "calculation": "500 × 0.00422675",
+      "result": "2.11 cups"
+    }
+  ]
+}

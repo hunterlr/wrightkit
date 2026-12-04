@@ -1,0 +1,57 @@
+{
+  "title": "Color Blindness Simulator",
+  "intro": "Color Blindness Simulator is a free online tool that shows how your chosen colors and designs appear to people with different types of color vision deficiency (CVD). Upload an image or pick colors to see how they look under protanopia, deuteranopia, tritanopia, and achromatopsia simulations. This tool is essential for designers, developers, and content creators who want to ensure their websites, apps, infographics, and data visualizations are accessible to the roughly 8% of men and 0.5% of women who have some form of color blindness. Test your color palettes, UI designs, charts, and illustrations to create more inclusive visual content.",
+  "whatIs": "Color vision deficiency (CVD), commonly known as color blindness, affects approximately 1 in 12 men (8%) and 1 in 200 women (0.5%) worldwide. It is a genetic condition that affects the way the eye perceives certain colors, making some colors difficult or impossible to distinguish.\n\nTypes of color blindness simulated:\n- Protanopia (Red-blind): The red cones in the retina are missing. Reds appear dark, and red/green distinctions are lost. Affects ~1% of males.\n- Deuteranopia (Green-blind): The green cones are missing. This is the most common form of color blindness. Greens appear brownish, and green/red distinctions are lost. Affects ~5% of males.\n- Tritanopia (Blue-yellow blind): The blue cones are missing. Blue/green and yellow/red distinctions are lost. Very rare (~0.01% of population).\n- Achromatopsia (Total color blindness): No color perception at all. The world appears in shades of gray. Extremely rare.\n- Protanomaly, Deuteranomaly, Tritanomaly: Reduced sensitivity (not complete absence) to red, green, or blue respectively. These are milder forms.\n\nWhy simulate color blindness in design:\n- Accessibility compliance: WCAG guidelines require information not be conveyed by color alone\n- Data visualization: Charts and graphs must be readable by all users\n- UI design: Error states, status indicators, and interactive elements need non-color cues\n- Marketing materials: Infographics and presentations should reach the widest audience\n- Inclusive design: Creating products usable by everyone regardless of visual ability\n\nThe simulation uses the Brettel, Viénot, and Mollon (1997) algorithm for accurate color transformation, which models the actual physiological response of cone cells in the human retina.",
+  "howToUse": [
+    "Choose your simulation method: upload an image file (PNG, JPG, SVG) to see how it appears under different types of color blindness, or use the color picker to test individual colors and color combinations.",
+    "For image upload: click the upload area or drag and drop your image. The tool will display the original image alongside four simulated versions (protanopia, deuteranopia, tritanopia, achromatopsia) for easy comparison.",
+    "For color testing: enter hex color codes or use the color picker to select colors. The tool shows how each color appears under different CVD types, helping you identify problematic color pairs.",
+    "Review the simulated images side-by-side with the original. Look for areas where important information becomes indistinguishable—for example, red error text on a green background may look identical under deuteranopia.",
+    "Use the contrast ratio checker built into the tool to verify that your color combinations meet WCAG AA (4.5:1) or AAA (7:1) contrast requirements even under color blindness simulation.",
+    "Adjust your colors based on the simulation results. Add patterns, labels, icons, or text in addition to color to convey information. Re-test until all critical distinctions remain visible under every simulation type.",
+    "Download the simulated images to include in accessibility documentation or share with your team. Use the 'Export Report' feature to generate a PDF summary of your color accessibility analysis."
+  ],
+  "faq": [
+    {
+      "q": "How accurate is the color blindness simulation?",
+      "a": "The simulation uses the Brettel-Viénot-Mollon algorithm, which is the most widely accepted mathematical model for simulating color vision deficiency. It models the actual physiological response of cone cells in the retina. While no screen-based simulation can perfectly replicate the subjective experience of color blindness (since monitors emit RGB light), the algorithm provides a highly accurate approximation that is used by professional accessibility tools and browser developer tools."
+    },
+    {
+      "q": "What's the difference between protanopia and protanomaly?",
+      "a": "Protanopia means the red cone cells are completely absent—the person cannot perceive red light at all. Protanomaly means the red cone cells are present but defective, resulting in reduced sensitivity to red. Protanopia is more severe. The same distinction applies to deuteranopia/deuteranomaly (green) and tritanopia/tritanomaly (blue). The tool simulates both the complete absence and reduced sensitivity variants."
+    },
+    {
+      "q": "How do I make my designs accessible for color-blind users?",
+      "a": "Key strategies: 1) Don't rely solely on color to convey information—add text labels, patterns, or icons. 2) Use high contrast between foreground and background. 3) Choose color palettes that remain distinguishable under CVD simulation (blue/orange is better than red/green). 4) Test charts with patterns in addition to colors. 5) Use underlines for links, not just color changes. 6) Add error icons next to red error text. The tool helps you verify these strategies work."
+    },
+    {
+      "q": "Can I simulate color blindness for an entire website?",
+      "a": "The image upload feature lets you test screenshots of your website. For full-page simulation, take screenshots of key pages (homepage, forms, dashboards) and upload them. Some browser extensions (like Chrome's DevTools vision deficiency emulation) can simulate entire live pages. This tool is best for testing specific color choices, UI components, and data visualizations rather than full-page simulation."
+    },
+    {
+      "q": "What colors are safest for color-blind accessible design?",
+      "a": "Blue and orange remain distinguishable for all types of color blindness, making them one of the safest color pairs. Blue/yellow also works well for most CVD types. Avoid relying solely on red/green distinctions (problematic for the most common CVD types). When you must use red/green (e.g., for error/success states), always supplement with icons, text labels, or patterns. The tool's simulation lets you verify any color combination works before implementing it."
+    }
+  ],
+  "keywords": [
+    "color blindness simulator",
+    "color vision deficiency",
+    "accessibility tool",
+    "color blind test"
+  ],
+  "seoTitle": "Color Blindness Simulator",
+  "seoDescription": "Simulate how colors appear to people with color blindness. Test for protanopia, deuteranopia, tritanopia, and achromatopsia. Ensure your designs are accessible.",
+  "seoKeywords": "color blindness simulator, color vision deficiency, accessibility tool, protanopia, deuteranopia, tritanopia, color blind test, wcag accessibility",
+  "examples": [
+    {
+      "input": "Original: #FF0000 (Red), Type: Protanopia",
+      "calculation": "RGB→LMS color space → Apply protanopia filter → RGB",
+      "result": "Simulated: Dark brown/yellowish hue"
+    },
+    {
+      "input": "Original: #00FF00 (Green), Type: Deuteranopia",
+      "calculation": "Shift green spectrum → Red-green confusion simulation",
+      "result": "Simulated: Yellowish-brown tone"
+    }
+  ]
+}

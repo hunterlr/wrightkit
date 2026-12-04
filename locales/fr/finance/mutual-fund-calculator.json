@@ -1,0 +1,77 @@
+{
+  "title": "Calculateur de Fonds Communs de Placement",
+  "seoTitle": "Calculateur de Fonds Communs de Placement – Rendements SIP et Lump Sum",
+  "quickAnswer": "Saisissez un versement mensuel ou une somme unique, un rendement annuel attendu et une durée pour voir la valeur future, le total investi et les gains estimés. Gratuit, sans inscription, tout se calcule dans votre navigateur.",
+  "seoDescription": "Calculateur de fonds communs de placement gratuit pour SIP et investissement en capital. Voyez les rendements attendus et le montant à échéance instantanément.",
+  "seoKeywords": "Calculez les rendements des fonds communs de placement-somme forfaitaire ou SIP. Voir investissement total, rendements estimés et montant à l'échéance.",
+  "intro": "Investir dans des fonds communs de placement est devenu l'un des moyens les plus populaires de créer de la richesse au fil du temps, mais pour comprendre exactement à quel point votre investissement pourrait croître, il ne suffit pas de deviner en fonction des rendements passés. Un calculateur de fonds communs de placement vous aide à projeter la valeur future de vos placements en tenant compte du montant que vous prévoyez investir, du taux de rendement attendu et de l'horizon temporel de votre placement. Que vous envisagiez un plan d'investissement systématique dans lequel vous investissez un montant fixe chaque mois ou que vous envisagiez de verser un montant forfaitaire aujourd'hui, cet outil vous aide à visualiser l'effet de capitalisation qui rend les fonds communs de placement si puissants. Vous pouvez comparer différents scénarios en ajustant le taux de rendement attendu ou la période d'investissement, ce qui vous aide à définir des objectifs financiers réalistes. Il est utile pour quiconque, d'un jeune professionnel commençant sa première SIP à un investisseur chevronné planifiant sa retraite, vous donnant une idée claire de la direction que pourrait prendre votre argent en fonction de votre stratégie d'épargne actuelle.",
+  "whatIs": "Un calculateur de fonds communs de placement est un outil de projection financière qui estime la valeur future de vos placements dans des fonds communs de placement en fonction de trois facteurs clés: le montant que vous investissez, le taux de rendement annuel prévu et la durée de votre placement. Pour les placements forfaitaires, le calculateur utilise la formule des intérêts composés où la valeur future est égale au capital multiplié par (1 plus le taux annuel) augmenté à la puissance du nombre d'années. Pour les plans d'investissement SIP ou systématiques, il utilise la valeur future d'une formule de série qui tient compte des investissements périodiques augmentant à un taux composé au fil du temps, où la valeur future est égale à l'investissement mensuel multiplié par (((1 plus le taux mensuel) augmenté à la puissance du nombre de mois) moins 1) divisé par le taux mensuel, puis multiplié par (1 plus le taux mensuel). Par exemple, si vous investissez 500 $ par mois pendant 20 ans avec un rendement annuel attendu de 12%, le taux mensuel est de 1% et la valeur future s'élève à environ 494 000 $ sur un investissement total de 120 000 $. Cette différence spectaculaire illustre le pouvoir de la capitalisation dans les placements en fonds communs de placement. Le calculateur vous montre également le montant total investi par rapport à la richesse acquise, vous aidant à apprécier la façon dont les rendements se composent sur de longues périodes.",
+  "howToUse": [
+    "Choisissez entre les modes d'investissement forfaitaire et SIP en fonction de la façon dont vous envisagez d'investir dans des fonds communs de placement",
+    "Entrez le montant de l'investissement soit sous forme de somme forfaitaire unique, soit sous forme de montant mensuel SIP en fonction de votre sélection",
+    "Saisissez le taux de rendement annuel attendu en fonction de la performance historique de la catégorie de fonds que vous avez choisie, comme les actions, les dettes ou les hybrides",
+    "Définissez la durée de placement en années, en gardant à l'esprit que les fonds communs de placement en actions obtiennent généralement de meilleurs résultats sur des horizons temporels plus longs",
+    "Cliquez sur Calculer pour voir la valeur future estimée, le montant total investi et la richesse acquise grâce à la capitalisation",
+    "Ajustez le taux de rendement ou la durée pour comparer des scénarios optimistes, réalistes et prudents pour une meilleure planification financière"
+  ],
+  "faq": [
+    {
+      "q": "Quel taux de rendement dois-je supposer pour mes calculs de fonds communs de placement?",
+      "a": "Cela dépend du type de fonds commun de placement dans lequel vous investissez. Historiquement, les fonds communs de placement en actions ont généré un rendement annuel d'environ 10% à 15% sur de longues périodes en Inde et sur des marchés similaires, tandis que les fonds de dette génèrent généralement un rendement compris entre 5% et 8%. Les fonds hybrides se situent quelque part entre les deux. Une approche prudente consiste à utiliser 12% pour les actions, 7% pour la dette et 9% à 10% pour les fonds équilibrés ou hybrides. Cependant, les rendements passés ne garantissent pas les performances futures, il est donc sage de calculer des scénarios à plusieurs taux."
+    },
+    {
+      "q": "La valeur future est-elle garantie?",
+      "a": "Non, la valeur future indiquée par la calculatrice est une estimation basée sur le taux de rendement que vous supposez. Les rendements des fonds communs de placement sont liés au marché et peuvent varier considérablement d'une année à l'autre. Les rendements réels peuvent être supérieurs ou inférieurs à votre hypothèse, c'est pourquoi il est recommandé d'utiliser des estimations prudentes et de revoir périodiquement vos projections à mesure que les conditions du marché changent."
+    },
+    {
+      "q": "Puis-je utiliser cette calculatrice pour les ELSS ou les fonds communs d'épargne fiscale ?",
+      "a": "Oui, vous pouvez utiliser ce calculateur pour les plans d'épargne liés aux actions, mais n'oubliez pas que les fonds ELSS ont une période d'immobilisation obligatoire de trois ans. La durée de votre investissement doit être d'au moins trois ans, et pour une création de richesse significative, un horizon de cinq à dix ans est plus approprié car les investissements en actions ont tendance à récompenser les investisseurs patients."
+    },
+    {
+      "q": "Comment un SIP se compare-t-il à un investissement forfaitaire?",
+      "a": "Un SIP calcule la moyenne de votre coût d'achat au fil du temps grâce à la moyenne des coûts en roupies, ce qui réduit le risque d'investir un montant important à un sommet du marché. Un investissement forfaitaire peut produire des rendements légèrement plus élevés dans un marché en hausse constante, car une plus grande partie de votre argent se compense plus longtemps, mais il comporte également plus de risques de synchronisation. La calculatrice vous permet de comparer les deux approches côte à côte."
+    },
+    {
+      "q": "Dois-je avoir compte de l'inflation dans mes calculs?",
+      "a": "Bien que cette calculatrice ne tienne pas directement compte de l'inflation, vous pouvez en tenir compte en ajustant votre taux de rendement attendu à la baisse. Par exemple, si vous prévoyez un rendement nominal de 12% et que l'inflation est de 6%, votre rendement réel est d'environ 6%. L'utilisation du rendement réel dans la calculatrice vous donne une projection plus prudente et sans doute plus réaliste de votre pouvoir d'achat à la fin de la période d'investissement."
+    }
+  ],
+  "disclaimer": "Ce calculateur fournit des projections estimées basées sur des taux de rendement supposés et ne garantit pas les résultats futurs. Les placements en fonds communs de placement sont assujettis à des risques de marché. Les performances passées ne sont pas indicatives des rendements futurs. Veuillez lire attentivement tous les documents relatifs au régime avant d'investir et envisagez de consulter un conseiller financier.",
+  "keywords": [
+    "calculateur de fonds communs de placement en ligne",
+    "calculateur de fonds communs de placement sip",
+    "calculateur de fonds commun de placement lumpsum",
+    "calculateur de rendement des fonds communs de placement",
+    "Calculateur d'investissement MF",
+    "meilleurs rendements des fonds communs de placement",
+    "calculateur de fonds d'actions",
+    "calculateur de fonds de dette",
+    "calculateur de croissance des fonds communs de placement",
+    "Suivi des performances MF",
+    "calculateur d'objectif de fonds communs de placement",
+    "calculateur de fonds hybride",
+    "calculateur de fonds indiciel",
+    "calculateur de fonds à grande capitalisation",
+    "calculateur de fonds à petite capitalisation",
+    "calculateur de sortie de fonds communs de placement",
+    "outil de comparaison de fonds",
+    "calculateur de profit de fonds communs de placement"
+  ],
+  "examples": [
+    {
+      "input": "Monthly: ₹5,000 | Return: 12% | Years: 10",
+      "calculation": "FV=P×((1+r)^n-1)÷r×(1+r)=11,61,695",
+      "result": "Invested: ₹6,00,000. Maturity: ₹11,61,695. Gain: ₹5,61,695 (1.94x)"
+    },
+    {
+      "input": "Monthly: ₹10,000 | Return: 15% | Years: 15",
+      "calculation": "FV=P×((1+r)^n-1)÷r×(1+r)=67,68,631",
+      "result": "Invested: ₹18,00,000. Maturity: ₹67,68,631. Gain: ₹49,68,631 (3.76x)"
+    },
+    {
+      "input": "Monthly: ₹2,000 | Return: 10% | Years: 20",
+      "calculation": "FV=P×((1+r)^n-1)÷r×(1+r)=15,31,394",
+      "result": "Invested: ₹4,80,000. Maturity: ₹15,31,394. Gain: ₹10,51,394 (3.19x)"
+    }
+  ]
+}

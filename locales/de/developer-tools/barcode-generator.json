@@ -1,0 +1,61 @@
+{
+  "title": "Barcode-Generator",
+  "intro": "Barcode Generator ist ein kostenloses Online-Tool, das sofort scannbare Code-39- und EAN-13-Barcodes in Ihrem Browser erstellt. Code 39 eignet sich für Inventaretiketten, Asset-Tags und interne Tracking-Codes, während EAN-13 der Standard-Barcode für weltweit verkaufte Einzelhandelsprodukte ist. Das Tool verwendet echte Encoder: Code 39 mit der standardmäßigen Schmal/Breit-Mustertabelle und *-Start-/Stoppzeichen sowie EAN-13 mit automatischer Berechnung und Prüfung der Prüfziffer. Sie können das Ergebnis als SVG, PNG oder JPEG herunterladen. Alles wird clientseitig verarbeitet – keine Bilder oder Daten verlassen Ihren Computer, was es sicher macht für die Erstellung von Produkt-Barcodes, Inventaretiketten und Asset-Tags.",
+  "whatIs": "Ein Barcode ist eine maschinenlesbare Darstellung von Daten mithilfe paralleler Linienmuster. Der Barcode-Generator wandelt Ihre Eingabe in ein scannbares Barcode-Bild um, das auf Produkten, Verpackungen, Dokumenten oder Etiketten gedruckt werden kann.\n\nZwei Symbologien werden unterstützt:\n- Code 39: Codiert Ziffern, Großbuchstaben (Kleinbuchstaben werden automatisch umgewandelt), Leerzeichen und die Symbole - . $ / + %, bis zu 30 Zeichen. Jedes Zeichen verwendet das standardmäßige 9-Elemente-Schmal/Breit-Muster mit einem Breitenverhältnis von 3:1, umschlossen von *-Start-/Stoppzeichen. Häufig verwendet für Inventaretiketten, Asset-Tags und industrielle Anwendungen.\n- EAN-13: Der weltweit verwendete Standard-Barcode mit 13 Ziffern für den Einzelhandel. Geben Sie 12 Ziffern ein, und die Prüfziffer wird automatisch berechnet; geben Sie 13 Ziffern ein, wird die Prüfziffer validiert. Die Codierung verwendet die standardmäßigen L/G/R-Codetabellen, die Paritätstabelle der ersten Ziffer und die Guard-Muster 101 / 01010 / 101 (insgesamt 95 Module).\n\nAndere Symbologien wie Code 128, QR-Code und UPC-A werden von diesem Tool nicht angeboten.\n\nSo funktioniert die Ausgabe:\n- Der Barcode wird als echtes SVG mit schwarzen Balken auf weißem Hintergrund gerendert, darunter der menschenlesbare Wert und der Name der Symbologie.\n- Downloads: SVG (Vektor), PNG und JPEG (beide in 2-facher Auflösung mit dem menschenlesbaren Text gerendert).\n- Das exportierte Bild enthält keine Ruhezone. Lassen Sie beim Platzieren im Layout oder beim Drucken Weißraum um den Barcode: mindestens 10 Schmalmodul-Breiten auf jeder Seite für Code 39 sowie 11 Module links und 7 rechts für EAN-13.\n\nBarcodes werden in vielen Branchen eingesetzt: POS-Systeme im Einzelhandel, Bestandsverfolgung in Lagern, Patientenidentifikation in Krankenhäusern, Gepäckabfertigung bei Fluggesellschaften und Veranstaltungstickets. Die Fähigkeit, genaue und normenkonforme Barcodes zu generieren, ist essenziell für Entwickler, die Bestandsverwaltungssysteme, E-Commerce-Plattformen oder jede Anwendung erstellen, die Barcodedaten erzeugen oder überprüfen muss.\n\nDie Encoder folgen den Standard-Spezifikationen für Code 39 und EAN-13 und wurden anhand bekannter Referenzwerte verifiziert, sodass die Ausgabe mit kommerziellen Barcodescannern und Smartphone-Scan-Apps funktioniert.",
+  "howToUse": [
+    "Geben Sie den zu codierenden Wert in das Feld Enter Value ein. Für Code 39 können Sie Ziffern, Großbuchstaben (Kleinbuchstaben werden automatisch umgewandelt), Leerzeichen und die Symbole - . $ / + % verwenden, bis zu 30 Zeichen. Für EAN-13 akzeptiert das Feld nur Ziffern, bis zu 13.",
+    "Wählen Sie die Symbologie im Dropdown-Menü Type: Code 39 für alphanumerische Inventar- und Asset-Etiketten oder EAN-13 für Einzelhandels-Produktnummern.",
+    "Prüfen Sie die Echtzeit-Vorschau. Das Tool validiert Ihre Eingabe während der Eingabe: EAN-13 akzeptiert 12 Ziffern (die Prüfziffer wird automatisch berechnet) oder 13 Ziffern mit gültiger Prüfziffer; alles andere zeigt eine Fehlermeldung statt eines Barcodes. Der gerenderte Barcode erscheint auf weißem Hintergrund mit dem menschenlesbaren Wert und dem Namen der Symbologie darunter; bei EAN-13 zeigt das Label die vollständige 13-stellige Nummer einschließlich Prüfziffer.",
+    "Laden Sie den Barcode in Ihrem bevorzugten Format herunter. Wählen Sie PNG für den allgemeinen Gebrauch und zum Drucken, SVG für skalierbare Vektorausgabe, die bei jeder Auflösung klar bleibt, oder JPEG für kleinere Dateigrößen.",
+    "Drucken Sie den heruntergeladenen Barcode auf Etikettenaufkleber, Produktverpackungen oder Dokumente. Testen Sie das Scannen des gedruckten Barcodes mit einer Smartphone-App oder einem Barcode-Scanner, um die Genauigkeit vor der Massenproduktion zu überprüfen."
+  ],
+  "faq": [
+    {
+      "q": "Welche Barcode-Formate werden unterstützt?",
+      "a": "Zwei Symbologien: Code 39 und EAN-13. Code 39 codiert Ziffern, Großbuchstaben, Leerzeichen und - . $ / + % (bis zu 30 Zeichen) und wird häufig für Inventaretiketten, Asset-Tags und industrielle Anwendungen verwendet. EAN-13 ist der Standard-Barcode mit 13 Ziffern für den Einzelhandel, mit automatisch berechneter oder geprüfter Prüfziffer. Andere Formate wie Code 128, QR-Code, UPC-A, EAN-8 und ITF-14 werden von diesem Tool nicht angeboten."
+    },
+    {
+      "q": "Wie viele Daten kann ich maximal codieren?",
+      "a": "Code 39 akzeptiert bis zu 30 Zeichen aus dem unterstützten Zeichensatz (Ziffern, Großbuchstaben, Leerzeichen und - . $ / + %); längere Werte ergeben einfach einen breiteren Barcode. EAN-13 ist auf 13 Ziffern festgelegt: Geben Sie 12 ein, wird die Prüfziffer automatisch ergänzt; geben Sie alle 13 ein, wird die Prüfziffer validiert. Wenn Sie URLs oder längeren Text codieren müssen, wäre eine 2D-Symbologie wie der QR-Code nötig, die dieses Tool nicht erzeugt."
+    },
+    {
+      "q": "Funktioniert mein Barcode mit Standard-Scannern?",
+      "a": "Ja. Die Encoder verwenden die standardmäßige Code-39-Mustertabelle (Breitenverhältnis 3:1, *-Start-/Stoppzeichen) sowie die standardmäßigen EAN-13-L/G/R-Tabellen, die Paritätstabelle und die Guard-Muster, verifiziert anhand bekannter Referenzwerte. Einen Punkt müssen Sie selbst beachten: Das exportierte Bild hat keine Ruhezone, lassen Sie also beim Drucken Weißraum um den Barcode – mindestens 10 Schmalmodul-Breiten auf jeder Seite für Code 39 und 11 Module links / 7 rechts für EAN-13. Wir empfehlen, vor der Produktion großer Mengen einen Probedruck mit einem Scanner oder einer Smartphone-App zu testen."
+    },
+    {
+      "q": "Kann ich die Barcode-Farben ändern?",
+      "a": "Nein – dieses Tool rendert immer schwarze Balken auf weißem Hintergrund, die optimale Kombination für zuverlässiges Scannen. Es gibt keine Farb-, Größen- oder Schrifteinstellungen. Wenn Sie die exportierte Datei selbst bearbeiten, behalten Sie dunkle Balken auf hellem Hintergrund bei: Einige Scanner haben Schwierigkeiten mit invertierten Barcodes (hell auf dunkel), und viele Laserscanner erkennen rote Balken nicht, da sie mit rotem Licht beleuchten."
+    },
+    {
+      "q": "Ist dieses Tool für die kommerzielle Produktkennzeichnung geeignet?",
+      "a": "Dieses Tool generiert Barcode-Bilder, die für Design- und Testzwecke geeignet sind. Für offizielle Einzelhandelsprodukte, die in Geschäften verkauft werden, müssen Sie eine eindeutige Unternehmenspräfix von GS1 (der globalen Barcode-Standardorganisation) erhalten und Codes gemäß deren Spezifikationen generieren. Die Verwendung von Zufallszahlen für kommerzielle Produkte führt zu Kassenfehlern. Für interne Bestandssysteme, Asset-Tags oder nicht-verkaufsbezogene Anwendungsfälle funktioniert dieser Generator perfekt."
+    }
+  ],
+  "keywords": [
+    "Barcode-Generator",
+    "QR-Code",
+    "UPC",
+    "EAN-13",
+    "Code 128"
+  ],
+  "seoTitle": "Barcode-Generator",
+  "seoDescription": "Generieren Sie kostenlos Code-39- und EAN-13-Barcodes online. Echte Codierung mit automatischer EAN-13-Prüfziffer. Download als SVG, PNG oder JPEG. Keine Anmeldung.",
+  "seoKeywords": "Barcode-Generator, QR-Code-Generator, UPC-Barcode, EAN-13-Generator, Code 128-Barcode, Barcode-Ersteller kostenlos, Online-Barcode",
+  "examples": [
+    {
+      "input": "Wert: 5901234123457 (EAN-13)",
+      "calculation": "13 Ziffern codieren → Start/Mitte/Stopp-Zeichen hinzufügen → Balken generieren",
+      "result": "EAN-13 Barcode-Bild + menschenlesbare 5901234123457"
+    },
+    {
+      "input": "Wert: 123456789012 (UPC-A)",
+      "calculation": "12-stellige Kodierung → Prüfsummenberechnung → Balkenmuster",
+      "result": "UPC-A-Barcode mit Prüfziffer 8"
+    },
+    {
+      "input": "Wert: Hello123 (Code128)",
+      "calculation": "ASCII-zu-Code128-Kodierung → Startcode B → Prüfsumme",
+      "result": "Code128-Barcode für alphanumerischen Text"
+    }
+  ]
+}

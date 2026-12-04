@@ -1,0 +1,52 @@
+{
+  "title": "浏览器兼容性检测",
+  "seoTitle": "浏览器兼容性检测——你的浏览器支持哪些功能",
+  "seoDescription": "在你自己的浏览器里跑 50 多项功能检测：JavaScript API、CSS 布局、图形、媒体与设备 API，外加屏幕、内存和隐私设置。",
+  "seoKeywords": "浏览器兼容性检测, 特性检测, can i use, 浏览器支持检测, css 支持检测, javascript api 支持",
+  "intro": "这个页面会在你此刻使用的浏览器里跑一组功能检测——JavaScript API、CSS 布局特性、图形与媒体支持、设备 API——并列出哪些可用。它还会报告能读到的设备信息：屏幕与视口尺寸、像素比、逻辑核心数、内存、语言、连接类型和隐私设置。不上传任何数据，不抓取任何页面，检测不到一秒。",
+  "whatIs": "特性检测直接问浏览器，而不是靠 user-agent 字符串猜。JavaScript 部分检查某个全局对象或方法是否存在（Promise.any、structuredClone、Object.groupBy、Intl.Segmenter）。CSS 部分用 CSS.supports()，也就是样式表里 @supports 用的同一套机制，覆盖 Grid、subgrid、容器查询、:has()、color-mix()、dvh 单位等。图形部分创建 canvas，申请 WebGL 2 或 WebGPU 上下文，或尝试编码 WebP、AVIF；API 部分检查 Service Worker、IndexedDB、WebRTC、WebAuthn、Web Bluetooth 等。设备面板读取屏幕与视口尺寸、devicePixelRatio、hardwareConcurrency、deviceMemory、语言、有效连接类型、Cookie 与 Do Not Track 状态，以及 prefers-color-scheme 和 prefers-reduced-motion 媒体查询。结果显示不支持可能有几种原因：浏览器没实现、按策略或无痕模式禁用了、或设备缺少相应硬件。请把它当作这个具体浏览器当前能力的地图——不是浏览器排名，也不能证明某个功能对你的访客一定可用。",
+  "howToUse": [
+    "点击“开始兼容性检测”。所有检测都在当前标签页本地运行，不向任何地方发送数据。",
+    "看百分比和四个分组：JavaScript、CSS 布局、图形与媒体、浏览器 API。",
+    "展开设备面板，查看这个浏览器愿意暴露的屏幕、内存、语言、连接和隐私取值。",
+    "点击“复制报告”把完整结果以纯文本复制走，例如贴进 bug 报告；改了浏览器设置后点“重新检测”。"
+  ],
+  "faq": [
+    {
+      "q": "它能告诉我我的网站在别的浏览器里是否正常吗？",
+      "a": "不能。它检测的是你正在使用的这个浏览器。要查别的浏览器，请在每个浏览器里打开同一个页面，或用 BrowserStack 之类的服务；要查单项功能支持表，用 caniuse.com 或 MDN。"
+    },
+    {
+      "q": "我天天在用的功能，为什么显示不支持？",
+      "a": "检测针对确切的 API 名称。浏览器可能只在前缀下支持同样的行为、只在安全上下文中暴露、或需要权限或开关；无痕窗口和企业策略也会禁用 API。"
+    },
+    {
+      "q": "我的数据会被发送出去吗？",
+      "a": "不会。每项检测都在当前标签页里用 JavaScript 完成。报告在本地生成，只有你点“复制报告”并自己粘贴到别处时才会离开你的设备。"
+    },
+    {
+      "q": "哪个浏览器分数最高？",
+      "a": "分数只反映这些特定检测通过多少项，而清单偏重现代 API。一个刻意不提供蓝牙或 USB 的浏览器在隐私上可能更合适，所以请看具体条目，而不是只看百分比。"
+    }
+  ],
+  "disclaimer": "报告描述的是此刻、这台设备上的这个浏览器。扩展、企业策略、无痕窗口、权限和硬件都会改变结果，百分比也不是浏览器排名。",
+  "keywords": [
+    "浏览器兼容性",
+    "特性检测",
+    "css 支持",
+    "javascript 支持",
+    "浏览器功能"
+  ],
+  "examples": [
+    {
+      "input": "浏览器：桌面版最新 Chrome",
+      "calculation": "跑全部功能检测并读取设备 API",
+      "result": "大多数检测通过；Web Bluetooth 和 File System Access 取决于权限与开关"
+    },
+    {
+      "input": "浏览器：iPhone 上的 Safari",
+      "calculation": "在移动设备上跑同样的检测",
+      "result": "没有 Web Bluetooth、Web USB、File System Access——iOS 上本就如此；CSS 与媒体检测通过"
+    }
+  ]
+}

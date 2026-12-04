@@ -1,0 +1,54 @@
+{
+  "title": "HMAC Generator",
+  "seoTitle": "HMAC Generator",
+  "seoDescription": "Free online HMAC generator developer tool. Generate HMAC-SHA256, HMAC-SHA1, HMAC-MD5 authentication codes. Secure message authentication.",
+  "seoKeywords": "HMAC generator, HMAC-SHA256, message authentication, MAC code, keyed hash, API authentication, data integrity",
+  "intro": "Generate HMAC (Hash-based Message Authentication Code) values instantly from text input and a secret key. HMAC provides both data integrity and authenticity verification, making it essential for API authentication, message signing, and secure communication protocols. Our free browser-based tool supports HMAC with MD5, SHA-1, SHA-256, and SHA-512 hash functions, computing everything locally for complete privacy.",
+  "whatIs": "HMAC (Hash-based Message Authentication Code) is a cryptographic mechanism that combines a secret key with a hash function to produce a message authentication code, providing both integrity and authenticity verification. Unlike a simple hash, HMAC requires the verifier to possess the same secret key to validate the message, preventing tampering by parties without the key. Defined in RFC 2104, HMAC is constructed by hashing the key (padded to block size) XORed with inner and outer padding constants, then concatenating with the message. This construction ensures that even if the underlying hash function has weaknesses (like MD5 or SHA-1), HMAC remains secure. HMAC-SHA256 is widely used in API authentication (AWS Signature, JWT), message signing, CSRF token generation, and secure cookie validation. Our tool supports HMAC with all major hash algorithms, allowing you to choose the appropriate security level for your use case.",
+  "howToUse": [
+    "Open the HMAC Generator in your browser—no installation or registration needed.",
+    "Select your desired hash algorithm from the dropdown (HMAC-SHA256 recommended for most applications).",
+    "Enter your secret key in the key field—this key is used for both generation and verification.",
+    "Type or paste your message into the input area that you want to authenticate.",
+    "The HMAC is computed instantly, displayed as a hexadecimal string in the output area.",
+    "Copy the HMAC value to use in API requests, message headers, or verification processes."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between HMAC and a regular hash?",
+      "a": "A regular hash (like SHA-256) only provides data integrity—anyone can compute the hash of a message. HMAC adds a secret key to the hashing process, providing both integrity and authenticity. With HMAC, only parties who possess the secret key can generate or verify the authentication code. This means an attacker cannot modify the message and generate a valid HMAC without knowing the key, even if they know the hash algorithm being used. This makes HMAC suitable for API authentication, message signing, and any scenario where you need to verify that a message came from a trusted source and hasn been tampered with."
+    },
+    {
+      "q": "Which hash algorithm should I use with HMAC?",
+      "a": "HMAC-SHA256 is the recommended choice for most applications, providing 256-bit security and broad compatibility. It is used by AWS Signature Version 4, JSON Web Tokens (JWT), and most modern API authentication systems. HMAC-SHA512 offers a higher security margin for long-term protection or classified data. HMAC-SHA1 is still considered secure for HMAC purposes (HMAC security does not rely on the hash collision resistance) but is being phased out in favor of SHA-256. HMAC-MD5 should be avoided for new applications, as while HMAC-MD5 is theoretically secure, using a deprecated hash function reduces trust and may fail compliance requirements."
+    },
+    {
+      "q": "How should I manage HMAC secret keys?",
+      "a": "HMAC secret keys should be generated using a cryptographically secure random number generator with at least 256 bits of entropy (32 bytes). Store keys securely using environment variables, hardware security modules (HSMs), or dedicated secret management services like AWS Secrets Manager, HashiCorp Vault, or Azure Key Vault. Never hardcode keys in source code or commit them to version control. Rotate keys periodically and have a key rotation strategy that allows for graceful transitions. The key should be shared securely between parties using encrypted channels, and access to the key should be logged and audited."
+    },
+    {
+      "q": "Is HMAC encrypted? Can it be reversed?",
+      "a": "HMAC is not encryption—it is a message authentication code. It cannot be reversed to recover the original message or the secret key from the HMAC output. The purpose of HMAC is to verify that a message hasn been tampered with and that it came from a party possessing the secret key. To verify an HMAC, you recompute it using the received message and your copy of the secret key, then compare the result with the received HMAC. If they match, the message is authentic. This is fundamentally different from encryption, which is designed to be reversible (with the key) to recover the original data."
+    }
+  ],
+  "keywords": [
+    "HMAC",
+    "HMAC-SHA256",
+    "message authentication",
+    "MAC code",
+    "keyed hash",
+    "API authentication"
+  ],
+  "examples": [
+    {
+      "input": "Message: \"hello\", Key: \"secret\"",
+      "calculation": "HMAC-SHA256(\"hello\", \"secret\")",
+      "result": "88aab3ede8d3adf94d26ab90d3bafd4a2083070c3bcce9c014ee04a443847c0b"
+    },
+    {
+      "input": "Message: \"world\", Key: \"key123\"",
+      "calculation": "HMAC-SHA1(\"world\", \"key123\")",
+      "result": "0aca9adecdb9e148c37510688729d52c95fe3455"
+    }
+  ]
+}

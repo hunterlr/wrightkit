@@ -1,0 +1,64 @@
+{
+  "title": "CSV-Betrachter",
+  "seoTitle": "CSV-Betrachter",
+  "seoDescription": "Der CSV-Viewer ist ein Online-Tool, das kommagetrennte Werte (CSV-Dateien) parst und in einem übersichtlichen, interaktiven Tabellenformat darstellt.",
+  "seoKeywords": "CSV-Viewer-Tabellenparser",
+  "intro": "Zeigen, analysieren und erkunden Sie CSV-Daten online mit unserem kostenlosen CSV-Viewer-Tool. Fügen Sie einfach Ihre CSV-Datei ein oder laden Sie sie hoch, um sie sofort als formatierte, interaktive Datentabelle anzuzeigen. Dieses Tool verarbeitet große CSV-Dateien effizient, unterstützt benutzerdefinierte Trennzeichen, erkennt Spaltentypen automatisch und bietet Sortier-, Filter- und Suchfunktionen. Perfekt für Entwickler, die API-Antworten analysieren, Datenwissenschaftler, die Datensätze untersuchen, Geschäftsanalysten, die Berichte prüfen, und alle, die schnell CSV-Daten inspizieren müssen, ohne Tabellenkalkulationssoftware zu installieren. Das Tool unterstützt auch den Export von Daten in mehreren Formaten, einschließlich gefilterter Teilmengen.",
+  "whatIs": "Der CSV-Viewer ist ein Online-Tool, das kommagetrennte Werte (CSV-Dateien) parst und in einem übersichtlichen, interaktiven Tabellenformat darstellt. Es geht über die einfache Textanzeige hinaus, indem es automatisch die Datentypen der Spalten (Zahlen, Daten, Text) erkennt, das Sortieren von Spalten mit einem Klick ermöglicht, eine Textsuche und Filterung bereitstellt und das Paging für große Dateien unterstützt. Das Tool verarbeitet gängige CSV-Varianten, darunter verschiedene Trennzeichen (Komma, Semikolon, Tabulator, Pipe), verschiedene Anführungsstil-Optionen und unterschiedliche Zeilenendungsformate. Es unterstützt die Erkennung und Konvertierung von Zeichenkodierungen für internationale Daten. Der Viewer zeigt die Daten in einer responsiven HTML-Tabelle an, mit Optionen zum Ein-/Ausblenden von Spalten, Anpassen der Spaltenbreiten und Exportieren der gefilterten Ergebnisse. Für große Dateien wird virtuelles Scrollen implementiert, um auch bei Tausenden von Zeilen eine flüssige Leistung zu gewährleisten.",
+  "howToUse": [
+    "Öffnen Sie das CSV-Viewer-Tool in Ihrem Webbrowser — keine Installation oder Konto erforderlich.",
+    "Laden Sie Ihre CSV-Datei über die Dateiauswahl hoch oder fügen Sie CSV-Daten direkt in den Textbereich ein.",
+    "Konfigurieren Sie bei Bedarf die Parser-Optionen — wählen Sie Trennzeichen, Kodierung und ob die erste Zeile Kopfzeilen enthält.",
+    "Das Tool wird Ihre Daten automatisch parsen und in einem interaktiven Tabellenformat anzeigen.",
+    "Verwenden Sie die Spaltenüberschriften, um Daten zu sortieren, und das Suchfeld, um Zeilen nach bestimmtem Text zu filtern.",
+    "Exportieren oder kopieren Sie die angezeigten Daten in Ihrem gewünschten Format."
+  ],
+  "faq": [
+    {
+      "q": "Ist der CSV-Viewer kostenlos nutzbar?",
+      "a": "Ja, der CSV-Viewer ist völlig kostenlos nutzbar, ohne Dateigrößenbeschränkungen, ohne erforderliches Konto und ohne Premium-Funktionen. Sie können unbegrenzt viele CSV-Dateien anzeigen, und die gesamte Verarbeitung erfolgt lokal in Ihrem Browser, sodass Ihre Daten Ihr Gerät niemals verlassen."
+    },
+    {
+      "q": "Was ist die maximale Dateigröße?",
+      "a": "Da die Verarbeitung in Ihrem Browser erfolgt, hängt die Grenze vom verfügbaren Arbeitsspeicher Ihres Geräts ab. Die meisten modernen Computer können CSV-Dateien von bis zu mehreren hundert Megabyte verarbeiten. Bei extrem großen Dateien (über 1 GB) sollten Sie diese in kleinere Teile aufteilen oder eine spezielle Desktop-Anwendung verwenden."
+    },
+    {
+      "q": "Meine Daten privat bleiben?",
+      "a": "Absolut. Die gesamte CSV-Analyse und -Visualisierung erfolgt lokal in Ihrem Browser mit JavaScript. Es werden keine Daten an einen Server hochgeladen, was dieses Tool sicher für vertrauliche Daten, Finanzunterlagen, persönliche Informationen und alle sensiblen Daten macht, die Ihr Gerät nicht verlassen dürfen."
+    },
+    {
+      "q": "Welche CSV-Formate werden unterstützt?",
+      "a": "Das Tool unterstützt standardmäßige kommagetrennte Werte sowie TSV (tabulatorgetrennt), semikolongetrennte und pipe-getrennte Formate. Es verarbeitet in Anführungszeichen gesetzte Felder, maskierte Anführungszeichen, mehrzeilige Felder und verschiedene Zeichenkodierungen, einschließlich UTF-8, UTF-16 und verschiedene regionale Kodierungen."
+    },
+    {
+      "q": "Kann ich die angegebenen Daten exportieren?",
+      "a": "Ja, Sie können die aktuell angezeigten Daten inklusive aller angewandten Filter und Sortierungen exportieren. Zu den Exportformaten gehören CSV, TSV und JSON. Sie können ausgewählte Daten auch direkt in die Zwischenablage kopieren, um sie in andere Anwendungen einzufügen."
+    },
+    {
+      "q": "Unterstützt es nicht-englische Zeichen?",
+      "a": "Ja, das Tool unterstützt internationale Zeichensätze einschließlich Chinesisch, Japanisch, Koreanisch, Arabisch, Kyrillisch und andere Unicode-Zeichen. Es erkennt gängige Kodierungen automatisch und ermöglicht die manuelle Auswahl der Kodierung, falls die automatische Erkennung fehlschlägt."
+    }
+  ],
+  "keywords": [
+    "CSV",
+    "Viewer",
+    "Tabelle",
+    "Parser",
+    "CSV-Viewer",
+    "kostenlos online",
+    "Browser-Tool",
+    "keine Anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "CSV: Name,Alter,Stadt\nAlice,30,NYC\nBob,25,LA",
+      "calculation": "Zeilen durch Zeilenumbruch parsen → Durch Komma trennen → Als HTML-Tabelle rendern → Kopfzeilen automatisch erkennen",
+      "result": "Tabelle mit 3 Spalten (Name, Alter, Stadt) und 2 Datenzeilen"
+    },
+    {
+      "input": "TSV mit Tabulator-Trennzeichen: Spalte1\\tSpalte2\\tSpalte3",
+      "calculation": "Tabulator-Trennzeichen erkennen → Spalten parsen → Mit korrektem Abstand formatieren",
+      "result": "Korrekt geparste 3-Spalten-Tabelle aus TSV-Eingabe"
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+/* WrightKit - Global Styles */
+:root {
+  color-scheme: light;
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-light: #dbeafe;
+  --color-secondary: #7c3aed;
+  --color-secondary-hover: #6d28d9;
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f8fafc;
+  --color-bg-tertiary: #f1f5f9;
+  --color-text: #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted: #94a3b8;
+  --color-border: #e2e8f0;
+  --color-card-bg: #ffffff;
+  --color-card-shadow: rgba(0,0,0,0.06);
+  --color-ad-bg: #f1f5f9;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #3b82f6;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 12px var(--color-card-shadow);
+  --shadow-lg: 0 8px 24px var(--color-card-shadow);
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 4rem;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-primary: #3b82f6;
+  --color-primary-hover: #60a5fa;
+  --color-primary-light: #1e3a5f;
+  --color-secondary: #a78bfa;
+  --color-secondary-hover: #c4b5fd;
+  --color-bg: #0f172a;
+  --color-bg-secondary: #1e293b;
+  --color-bg-tertiary: #334155;
+  --color-text: #f1f5f9;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted: #64748b;
+  --color-border: #334155;
+  --color-card-bg: #1e293b;
+  --color-card-shadow: rgba(0,0,0,0.3);
+  --color-ad-bg: #1e293b;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body {
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--color-primary); text-decoration: none; }
+a:hover { color: var(--color-primary-hover); text-decoration: underline; }
+h1,h2,h3,h4,h5,h6 { line-height: 1.3; color: var(--color-text); }
+h1 { font-size: 2rem; font-weight: 700; margin-bottom: var(--spacing-md); }
+h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: var(--spacing-sm); }
+h3 { font-size: 1.25rem; font-weight: 600; margin-bottom: var(--spacing-sm); }
+p { margin-bottom: var(--spacing-md); color: var(--color-text-secondary); }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 var(--spacing-md); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+@media (max-width: 768px) {
+  html { font-size: 15px; }
+  h1 { font-size: 1.625rem; }
+  h2 { font-size: 1.25rem; }
+}
+
+/* ===== Calculator Enhancement ===== */
+[data-calc-enhanced] input[type="number"],
+[data-calc-enhanced] input[type="text"],
+[data-calc-enhanced] input[type="search"] {
+  padding: 12px 16px !important;
+  font-size: 1.125rem !important;
+}
+[data-calc-enhanced] select {
+  padding: 12px 16px !important;
+  font-size: 1.125rem !important;
+}
+[data-calc-enhanced] button {
+  padding: 14px 24px !important;
+  font-size: 1.125rem !important;
+  font-weight: 600 !important;
+}
+[data-calc-enhanced] label {
+  font-size: 0.95rem !important;
+  margin-bottom: 6px !important;
+}
+[data-calc-enhanced] h3:first-child {
+  font-size: 1.35rem !important;
+  margin-bottom: 1.25rem !important;
+}
+[data-calc-enhanced] div[style*="font-size: 1.5rem"] {
+  font-size: 2.25rem !important;
+}
+[data-calc-enhanced] div[style*="font-size: 0.75rem"] {
+  font-size: 0.9rem !important;
+}
+[data-calc-enhanced] div[style*="display: grid"] {
+  gap: 1rem !important;
+}
+[data-calc-enhanced] div[style*="grid-template-columns"] {
+  gap: 1rem !important;
+}
+@media (max-width: 640px) {
+  [data-calc-enhanced] input[type="number"],
+  [data-calc-enhanced] input[type="text"] {
+    padding: 14px 12px !important;
+  }
+  [data-calc-enhanced] button {
+    padding: 14px 16px !important;
+  }
+  [data-calc-enhanced] div[style*="font-size: 1.5rem"] {
+    font-size: 1.75rem !important;
+  }
+}
+
+/* ===== Calculator Spacious Enhancement ===== */
+[data-calc-enhanced] {
+  padding: 2rem !important;
+}
+
+[data-calc-enhanced] div[style*="background: var(--color-primary-light)"] {
+  padding: 1.5rem !important;
+  margin-top: 1.5rem !important;
+  border-radius: 12px !important;
+}
+
+[data-calc-enhanced] div[style*="grid-template-columns: repeat(3, 1fr)"] {
+  gap: 1.5rem !important;
+}
+
+[data-calc-enhanced] input, 
+[data-calc-enhanced] select,
+[data-calc-enhanced] button {
+  border-radius: 8px !important;
+}
+
+/* ===== Homepage Featured Tool Cards ===== */
+.home-featured-card {
+  padding: var(--spacing-lg) var(--spacing-xl) !important;
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.home-featured-card h3 {
+  font-size: 1.05rem !important;
+  margin-bottom: 6px !important;
+}
+
+.home-featured-card span {
+  font-size: 0.8rem !important;
+}
+
+/* ===== Homepage Category Cards ===== */
+.home-card {
+  padding: 1.75rem !important;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+
+.home-card h3 {
+  font-size: 1.2rem !important;
+}
+
+@media (max-width: 640px) {
+  [data-calc-enhanced] {
+    padding: 1.25rem !important;
+  }
+  
+  [data-calc-enhanced] div[style*="background: var(--color-primary-light)"] {
+    padding: 1rem !important;
+  }
+
+  .home-featured-card {
+    padding: var(--spacing-md) !important;
+    min-height: 70px;
+  }
+}
+
+/* ===== Enhanced Tool Cards - Category Pages ===== */
+.cat-tool-card {
+  padding: var(--spacing-xl) var(--spacing-xl) !important;
+  min-height: 130px;
+}
+.cat-tool-card h3 {
+  font-size: 1.15rem !important;
+  margin-bottom: 10px !important;
+}
+.cat-tool-card p {
+  font-size: 0.9rem !important;
+  line-height: 1.5 !important;
+}
+
+/* ===== Enhanced Featured Tool Cards - Homepage ===== */
+.home-featured-card {
+  padding: var(--spacing-xl) var(--spacing-xl) !important;
+  min-height: 110px;
+}
+.home-featured-card h3 {
+  font-size: 1.15rem !important;
+  margin-bottom: 8px !important;
+}
+
+/* ===== Enhanced Homepage Category Cards ===== */
+.home-card {
+  padding: var(--spacing-xl) !important;
+  min-height: 160px;
+}
+.home-card h3 {
+  font-size: 1.25rem !important;
+}
+.home-card p {
+  font-size: 0.95rem !important;
+}
+
+/* ===== Calculator Section Spacing ===== */
+[data-calc-enhanced] {
+  padding: 2.5rem !important;
+}
+[data-calc-enhanced] h3:first-child {
+  font-size: 1.5rem !important;
+  margin-bottom: 1.5rem !important;
+}
+[data-calc-enhanced] label {
+  font-size: 1rem !important;
+  margin-bottom: 8px !important;
+  font-weight: 500 !important;
+}
+[data-calc-enhanced] input[type="number"],
+[data-calc-enhanced] input[type="text"],
+[data-calc-enhanced] select {
+  padding: 14px 18px !important;
+  font-size: 1.2rem !important;
+  border-radius: 10px !important;
+}
+[data-calc-enhanced] button {
+  padding: 16px 28px !important;
+  font-size: 1.2rem !important;
+  border-radius: 10px !important;
+}
+[data-calc-enhanced] div[style*="background: var(--color-primary-light)"] {
+  padding: 2rem !important;
+  margin-top: 1.5rem !important;
+  border-radius: 16px !important;
+}
+[data-calc-enhanced] div[style*="font-size: 1.5rem"] {
+  font-size: 2.5rem !important;
+}
+[data-calc-enhanced] div[style*="grid-template-columns: repeat(3, 1fr)"] {
+  gap: 2rem !important;
+}
+
+/* Game boards and direction pads keep their own geometry. The generic
+   calculator rules above force a 1rem gap on every grid and 16px/28px padding
+   on every button, both with !important: on a 9x9 minesweeper board that made
+   the gaps wider than the cells, and on a 48px arrow button it left no room
+   for the arrow. These selectors are more specific than the generic ones. */
+[data-calc-enhanced] div[data-game-grid] { gap: 8px !important; }
+[data-calc-enhanced] div[data-game-grid="minesweeper"] { gap: 1px !important; }
+[data-calc-enhanced] div[data-game-grid="pad"] { gap: 6px !important; }
+[data-calc-enhanced] [data-game-pad] button[aria-label] {
+  padding: 0 !important;
+  font-size: 1.1rem !important;
+  line-height: 1 !important;
+}
+
+@media (max-width: 640px) {
+  .cat-tool-card {
+    padding: var(--spacing-lg) var(--spacing-md) !important;
+    min-height: 100px;
+  }
+  .home-featured-card {
+    padding: var(--spacing-md) var(--spacing-lg) !important;
+    min-height: 80px;
+  }
+  [data-calc-enhanced] {
+    padding: 1.25rem !important;
+  }
+  [data-calc-enhanced] div[style*="grid-template-columns: repeat(3, 1fr)"] {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+}
+
+/* ===== Mobile layout safety net (≤ 640px) =====
+   Calculator components set their layout with inline styles, which cannot hold
+   media queries. On a 375px phone those inline rows were wider than the card and
+   pushed the whole page sideways: date fields keep a ~156px intrinsic width, and
+   a German label like "Vermittlungssatz (%)" is wider than half a card. So the
+   inline 2/3-column grids stack and flex rows are allowed to wrap. Desktop
+   (> 640px) is untouched. */
+@media (max-width: 640px) {
+  /* Long hashes and tokens inside prose have no break opportunity. */
+  body { overflow-wrap: break-word; }
+  pre, pre code { overflow-wrap: normal; }
+  [data-calc-enhanced] input,
+  [data-calc-enhanced] select,
+  [data-calc-enhanced] textarea { min-width: 0; }
+  [data-calc-enhanced] div[style*="grid-template-columns:1fr 1fr 1fr"],
+  [data-calc-enhanced] div[style*="grid-template-columns:1fr 1fr"],
+  [data-calc-enhanced] div[style*="grid-template-columns:1fr auto"] {
+    grid-template-columns: 1fr !important;
+  }
+  [data-calc-enhanced] div[style*="display:flex"],
+  [data-calc-enhanced] div[style*="display: flex"] {
+    flex-wrap: wrap !important;
+  }
+  /* Recipe scaler: name / amount / unit / delete. Give the name input the
+     whole first line and keep the three controls on the second one. */
+  [data-recipe-row] { grid-template-columns: 1fr 1fr auto !important; }
+  [data-recipe-row] > input:first-child { grid-column: 1 / -1; }
+}
+
+/* Embed view: opened with a #embed fragment (see components/EmbedMode.tsx).
+   Hides site chrome so the tool can live inside a third-party iframe. */
+html[data-embed="1"] header,
+html[data-embed="1"] footer,
+html[data-embed="1"] .cookie-consent,
+html[data-embed="1"] [data-noembed] {
+  display: none !important;
+}
+
+html[data-embed="1"] .container {
+  padding-top: var(--spacing-md) !important;
+  padding-bottom: var(--spacing-md) !important;
+}

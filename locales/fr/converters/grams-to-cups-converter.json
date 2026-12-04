@@ -1,0 +1,55 @@
+{
+  "title": "Convertisseur Grammes en Tasses",
+  "seoTitle": "Convertisseur Grammes en Tasses — Eau et Liquides",
+  "seoDescription": "Convertissez des grammes en tasses et inversement en prenant l'eau comme référence : 1 tasse = 236,59 g, donc 200 g font 0,845 tasse. Farine et sucre ont leur propre densité.",
+  "seoKeywords": "grammes en tasses, convertir grammes en tasses, g en tasses, mesures de cuisine",
+  "intro": "Grammes et tasses ne se convertissent sans autre information que si l'on sait ce que contient la tasse : une tasse de farine pèse bien moins qu'une tasse de miel. Cette page prend l'eau comme référence, 1 tasse = 236,59 g. Saisissez une valeur en grammes et l'équivalent en tasses s'affiche au fil de la frappe ; ⇄ Inverser passe des tasses aux grammes.",
+  "whatIs": "La conversion repose sur un facteur fixe, 1 g = 0,00422675 tasse, exact pour l'eau à température ambiante et pour tout liquide de densité voisine : bouillon, lait et jus restent dans une marge étroite. Il ne vaut pas pour les ingrédients secs : une tasse américaine de farine de blé pèse environ 125 g, de sucre en poudre 200 g, de beurre 227 g et de riz cru 185 g. Dans ces cas, pesez l'ingrédient ou divisez les grammes par le poids de sa tasse. Les valeurs inférieures à 1 tasse s'affichent avec trois chiffres significatifs : 200 g donnent 0,845 tasse.",
+  "howToUse": [
+    "Saisissez les grammes. Le champ démarre à 1.",
+    "La valeur en tasses se met à jour à chaque frappe, avec la densité de l'eau.",
+    "Cliquez sur ⇄ Inverser pour convertir des tasses en grammes.",
+    "Copier place le résultat et son unité dans le presse-papiers.",
+    "Réinitialiser revient à grammes → tasses avec la valeur 1."
+  ],
+  "faq": [
+    {
+      "q": "Combien de grammes pèse une tasse d'eau ?",
+      "a": "236,59 g. Cliquez sur ⇄ Inverser et saisissez 1 pour le vérifier. Une tasse américaine fait 236,588 mL et 1 mL d'eau pèse 1 g, d'où cette équivalence."
+    },
+    {
+      "q": "Pourquoi 200 g de farine ne font-ils pas 0,845 tasse ?",
+      "a": "Parce que la farine n'est pas de l'eau. Une tasse de farine de blé pèse environ 125 g, donc 200 g font à peu près 1,6 tasse, presque le double du chiffre pour l'eau. La page précise la densité employée pour que le résultat soit prévisible et non faux sans le dire."
+    },
+    {
+      "q": "Combien pèse une tasse des ingrédients courants ?",
+      "a": "Farine de blé environ 125 g, sucre en poudre 200 g, cassonade 220 g, beurre 227 g, riz blanc cru 185 g, flocons d'avoine 90 g. Divisez les grammes par la valeur correspondante."
+    },
+    {
+      "q": "S'agit-il d'une tasse américaine ou métrique ?",
+      "a": "Américaine, 236,588 mL. La tasse métrique utilisée en Australie, en Nouvelle-Zélande et au Canada fait 250 mL, soit environ 250 g d'eau : 5,7 % de plus."
+    },
+    {
+      "q": "Peut-on convertir des onces ou des cuillères ici ?",
+      "a": "Pas sur cette page. Le convertisseur d'unités général propose une catégorie volume avec millilitres, cuillères à café, cuillères à soupe, onces liquides, tasses et pintes dans le même outil."
+    }
+  ],
+  "keywords": [
+    "grammes en tasses",
+    "convertir grammes en tasses",
+    "tasses en grammes",
+    "conversion mesures pâtisserie"
+  ],
+  "examples": [
+    {
+      "input": "200 g d'eau",
+      "calculation": "200 × 0,00422675",
+      "result": "0.845 cups"
+    },
+    {
+      "input": "500 g d'eau",
+      "calculation": "500 × 0,00422675",
+      "result": "2.11 cups"
+    }
+  ]
+}

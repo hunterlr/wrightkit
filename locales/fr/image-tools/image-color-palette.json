@@ -1,0 +1,49 @@
+{
+  "title": "Palette de Couleurs d'Image",
+  "seoTitle": "Palette de Couleurs d'Image",
+  "seoDescription": "Outil de palette de couleurs d'image en ligne gratuit-extrayez les couleurs dominantes de n'importe quelle image.",
+  "seoKeywords": "palette de couleurs d'image, sélecteur de couleurs à partir de l'image, extraire les couleurs, couleurs dominantes, API Canvas",
+  "intro": "Extrayez les couleurs dominantes des images avec notre outil gratuit de palette de couleurs d'image en ligne. Cliquez sur n'importe quelle partie d'une image pour obtenir des valeurs de couleur instantanées aux formats HEXADÉCIMAL, RVB et HSL. Générez une palette complète de couleurs dominantes.",
+  "whatIs": "La Palette de couleurs d'image analyse les images pour extraire les couleurs dominantes et les couleurs de pixels individuelles. En utilisant le clic pour choisir, vous obtenez des valeurs de couleur précises à partir de n'importe quel point. Génère automatiquement une palette des couleurs les plus fréquentes.",
+  "howToUse": [
+    "Ouvrez l'outil Palette de couleurs de l'image dans votre navigateur.",
+    "Téléchargez votre image.",
+    "Cliquez n'importe où sur l'image pour choisir une couleur.",
+    "Affichez les couleurs sélectionnées en HEXADÉCIMAL, RVB et HSL.",
+    "Générez une palette automatique de couleurs dominantes."
+  ],
+  "faq": [
+    {
+      "q": "Comment fonctionne l'extraction des couleurs?",
+      "a": "Utilise l'API Canvas pour lire les données de pixels et convertir RGBA en HEX / RGB / HSL."
+    },
+    {
+      "q": "Combien de couleurs dans la palette?",
+      "a": "Par défaut 8 couleurs dominantes, réglables de 4 à 16."
+    },
+    {
+      "q": "Puis-je copier des valeurs de couleur?",
+      "a": "Oui, cliquez sur n'importe quel échantillon pour copier HEX dans le presse-papiers."
+    }
+  ],
+  "keywords": [
+    "palette de couleurs d'image",
+    "sélecteur de couleurs à partir de l'image",
+    "extraire les couleurs de la photo",
+    "couleurs dominantes",
+    "générateur de palette de couleurs",
+    "outil d'image en ligne"
+  ],
+  "examples": [
+    {
+      "input": "L'Image: sunset.png (1920×1080)",
+      "calculation": "Extraire les couleurs dominantes (k-means regroupement)",
+      "result": "#FF6B35, #2E4057, #F7C331, #8FB8DE, #4C5C68"
+    },
+    {
+      "input": "L'Image: logo.png (512×512)",
+      "calculation": "Extraire les couleurs dominantes (k-means regroupement)",
+      "result": "#3366CC, #99CCFF, #0D47A1, #B3D4FF"
+    }
+  ]
+}

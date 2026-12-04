@@ -1,0 +1,61 @@
+{
+  "title": "Detector de Contenido AI",
+  "seoTitle": "Detector de Contenido AI — Análisis Heurístico de Estilo",
+  "seoDescription": "Heurística de estilo determinista que se ejecuta en tu navegador: puntúa conectores, variación de longitud de frases, diversidad léxica y marcas informales. No es un detector de IA verificado.",
+  "seoKeywords": "detección de contenido de IA generado por GPT",
+  "intro": "Una autoevaluación aproximada del estilo de tu propia escritura. Se ejecuta por completo en tu navegador, sin modelo, sin API y sin aleatoriedad, así que el mismo texto siempre obtiene la misma puntuación. Combina cuatro señales superficiales —densidad de conectores, variación de la longitud de las frases, diversidad léxica (ratio type-token) y marcas informales— en una puntuación heurística. No es una prueba de que un texto lo haya generado una IA y nunca debe usarse para acusar a nadie.",
+  "whatIs": "Los detectores de contenido de IA intentan adivinar si un texto lo escribió una persona o lo generó un modelo. Los detectores serios suelen basarse en un modelo de lenguaje entrenado y en medidas estadísticas como la perplejidad; aun así producen falsos positivos y falsos negativos, y ninguno es lo bastante fiable para demostrar la autoría. Esta herramienta es distinta: es una heurística determinista de estilo superficial, sin modelo, sin datos de entrenamiento y sin conexión de red. Solo cuenta cuatro señales observables: conectores (furthermore, moreover, in conclusion, delve, leverage y similares), lo uniformes que son las frases, la diversidad léxica (palabras únicas divididas por el total) y las marcas informales (contracciones, muletillas, signos de exclamación e interrogación). Las listas de conectores y contracciones están en inglés, así que en otros idiomas pesan sobre todo las señales de longitud de frase y vocabulario. La escritura humana formal —académica o profesional— usa exactamente esos conectores y frases uniformes, por lo que puede puntuar alto, mientras que un texto de IA informal o editado puede puntuar bajo. Los falsos positivos y negativos son frecuentes y no se puede extraer ninguna conclusión fiable sobre quién escribió un texto a partir de esta puntuación.",
+  "howToUse": [
+    "Pega al menos 10 palabras de tu propio texto en el cuadro: un ensayo, un artículo, un correo o cualquier borrador que quieras autoevaluar.",
+    "Pulsa el botón de detectar. Todo se calcula localmente en tu navegador; no se sube nada.",
+    "Lee la puntuación heurística (2–98) y su etiqueta: 70 o más «Probablemente generado por IA», entre 40 y 69 «Incierto», por debajo de 40 «Probablemente escrito por un humano». Es una señal de estilo, no una probabilidad.",
+    "Abre el Desglose de señales para ver cada una de las cuatro señales, su detalle medido y los puntos +/- que sumó a la base de 40.",
+    "Revisa la lista de Frases marcadas (hasta 8). Las frases se marcan solo por contener un conector o por tener una longitud cercana a la media; no están ordenadas por probabilidad de haber sido generadas por IA."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo usar esto para demostrar que un texto lo generó una IA?",
+      "a": "No. Es una heurística determinista de estilo superficial, no un detector verificado. No tiene modelo ni datos de entrenamiento, y tanto los falsos positivos como los falsos negativos son frecuentes. Una puntuación alta no es prueba de autoría de IA y nunca debe usarse para acusar a un estudiante, a un autor ni a nadie. Tómalo solo como una autoevaluación aproximada de tu propia escritura."
+    },
+    {
+      "q": "¿Por qué el mismo texto ahora siempre da la misma puntuación?",
+      "a": "Porque no hay aleatoriedad, ni conexión de red, ni modelo. La puntuación se calcula con cuatro reglas fijas —densidad de conectores, variación de la longitud de las frases (coeficiente de variación), diversidad léxica (ratio type-token) y marcas informales— partiendo de una base de 40. La misma entrada siempre produce la misma salida."
+    },
+    {
+      "q": "¿Por qué la escritura humana formal puede puntuar alto?",
+      "a": "Las señales premian justo los hábitos de la prosa formal: conectores como «furthermore», «moreover» e «in conclusion», además de frases de longitud uniforme y vocabulario repetido. La escritura humana académica y profesional suele reunir todo esto, así que puede caer en el rango «Probablemente generado por IA» aunque la haya escrito una persona. Es un falso positivo conocido, no una prueba de nada."
+    },
+    {
+      "q": "¿Qué significan las etiquetas y la puntuación?",
+      "a": "La puntuación va de 2 a 98. 70 o más se etiqueta «Probablemente generado por IA», de 40 a 69 «Incierto» y por debajo de 40 «Probablemente escrito por un humano». Son franjas de estilo heurísticas, no probabilidades ni una precisión calibrada. El Desglose de señales muestra cuál de las cuatro señales subió o bajó la puntuación."
+    },
+    {
+      "q": "¿Se guarda o se envía mi texto a algún sitio?",
+      "a": "No. El análisis se ejecuta por completo en tu navegador, sin API, sin subida y sin base de datos. Nadie recopila, guarda ni revisa tu texto."
+    }
+  ],
+  "disclaimer": "Estimación heurística basada solo en señales superficiales de estilo. No es una detección de IA verificada y no debe usarse para acusar a nadie de usar IA.",
+  "keywords": [
+    "IA",
+    "contenido",
+    "detectar",
+    "gpt",
+    "generado",
+    "detector de contenido de IA",
+    "gratuito en línea",
+    "herramienta de navegador",
+    "sin registro"
+  ],
+  "examples": [
+    {
+      "input": "Text: 'El rápido zorro marrón salta sobre el perro perezoso repetidamente y muestra su agilidad con notable consistencia durante toda la duración de la demostración.'",
+      "calculation": "Analizar perplejidad + ráfaga + regularidad de patrón → Comparar distribuciones humanas vs IA",
+      "result": "Probabilidad de IA: 87% (baja perplejidad, longitud de oración uniforme)"
+    },
+    {
+      "input": "Text: 'Entonces llamé a mi amigo como, tío, ¡esa película estaba loca! Sinceramente, el final no tenía ningún sentido...'",
+      "calculation": "Detectar irregularidades + contracciones + jerga + variación emocional",
+      "result": "Probabilidad humana: 92% (alta ráfaga, patrones coloquiales)"
+    }
+  ]
+}

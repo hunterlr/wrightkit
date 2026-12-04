@@ -1,0 +1,82 @@
+{
+  "title": "Quadratische Gleichung lösen – Nullstellen von ax²+bx+c=0",
+  "seoTitle": "Quadratische Gleichung lösen – Nullstellen von ax²+bx+c=0",
+  "seoDescription": "Quadratische Gleichung online lösen: reale, komplexe oder doppelte Nullstellen von ax²+bx+c=0, inklusive Diskriminante und Rechenweg.",
+  "seoKeywords": "quadratische gleichung lösen, quadratische gleichung rechner, ax2+bx+c=0, quadratische formel, diskriminante berechnen, nullstellen quadratische gleichung, quadratische gleichung online lösen, scheitelpunkt parabelfunktion, symmetrieachse, quadratische gleichung mit rechenweg, quadratische gleichung faktorisieren, lückenquadrat vervollständigen, zwei nullstellen rechner, doppelte nullstelle, komplexe nullstellen, algebra rechner online, wann quadratische gleichung, lösungsmenge quadratisch, quadratischer ausdruck textaufgabe",
+  "intro": "Jede quadratische Gleichung reduziert sich auf eine einzige Frage: Für welche Werte von x ist ax² + bx + c gleich null? Die quadratische Formel beantwortet sie, aber die Formel auf ihrer Seite hilft Ihnen selten weiter, weil sie die beiden Schritte verschleiert, die tatsächlich zählen – zu verstehen, was die Diskriminante Ihnen sagt, und zu erkennen, wann die Gleichung eine doppelte Nullstelle, zwei reale Nullstellen oder gar keine reale Nullstelle hat. Dieser kostenlose Rechner für quadratische Gleichungen tut beides. Geben Sie Ihre Koeffizienten a, b und c ein und Sie erhalten sofort alle Nullstellen, die Diskriminante, die Symmetrieachse, den Scheitelpunkt und die faktorisierte Form – mit schrittweiser Herleitung statt nur einer Zahl. Er beherrscht die Fälle, auf die in Schule und Prüfung Wert gelegt wird, einschließlich negativer und gebrochener Koeffizienten, eines Koeffizienten a gleich null, der zu einer linearen Gleichung entartet, sowie komplexer Nullstellen bei negativer Diskriminante. Ebenso nützlich ist er für praktische Arbeit: Ingenieure nutzen die Diskriminante, um zu entscheiden, ob zwei quadratische Auslegungskurven überhaupt einen Schnittpunkt haben, Ökonomen nutzen den Scheitelpunkt, um den gewinnmaximierenden Preis eines Umsatz-minus-Kosten-Modells zu bestimmen, und Fotografen bestimmen damit den Brennpunkt einer Parabelfunktion. Es wird nichts hochgeladen, jede Rechnung läuft in Ihrem Browser, und das Ergebnis erscheint während des Tippens statt erst nach einem Klick.",
+  "whatIs": "Eine quadratische Gleichung ist jede Polynomgleichung zweiten Grades, die in der Normalform ax² + bx + c = 0 geschrieben wird, wobei a, b und c reelle Koeffizienten sind und a nicht null ist. Ihr Graph ist eine Parabelfunktion, und die Lösungen, Nullstellen genannt, sind genau die Punkte, an denen diese Parabelfunktion die horizontale Achse schneidet oder berührt. Die quadratische Formel lautet x = (−b ± √(b² − 4ac)) / (2a). Alles Interessante steckt in der Diskriminante D = b² − 4ac, denn ihr Vorzeichen bestimmt den gesamten Charakter der Lösung. Ist D größer als null, schneidet die Parabelfunktion die Achse zweimal und es gibt zwei verschiedene reale Nullstellen x₁ und x₂. Ist D gleich null, berührt die Parabelfunktion die Achse in genau einem Wendepunkt, was eine doppelte reale Nullstelle im Scheitelpunkt ergibt. Ist D kleiner als null, erreicht die Parabelfunktion die Achse nie, es gibt also keine reale Nullstelle, und die beiden komplex konjugierten Nullstellen erhält man, indem man die Quadratwurzel einer negativen Zahl als imaginären Wert auswertet. Aus denselben Koeffizienten folgen drei weitere Größen. Der Scheitelpunkt liegt bei x = −b/(2a), der zugehörige y-Wert ergibt sich durch Einsetzen, und dort erreicht die Parabelfunktion ihr Maximum oder Minimum, je nach Vorzeichen von a. Die Symmetrieachse ist die vertikale Gerade x = −b/(2a). Die Summe der Nullstellen ist −b/a, das Produkt ist c/a, und diese beiden Tatsachen erlauben es, eine Lösung schnell zu prüfen oder eine zu konstruieren, wenn nur die Nullstellen bekannt sind. Ist a gleich null, ist die Gleichung nicht mehr quadratisch, sondern reduziert sich auf die lineare Gleichung bx + c = 0 mit der Lösung −c/b; sind alle Koeffizienten null, ist die Gleichung eine Identität, die von jedem Wert von x erfüllt wird. Diese entarteten Fälle ausdrücklich zu behandeln ist wichtig, denn die Division durch 2a bei a gleich null liefert ein undefiniertes Ergebnis statt der richtigen linearen Antwort.",
+  "howToUse": [
+    "Öffnen Sie den Rechner für quadratische Gleichungen. Alles läuft in Ihrem Browser, sodass keine Gleichung und keine Daten an einen Server hochgeladen werden.",
+    "Tragen Sie den Koeffizienten a in das Feld für x² ein, dann b in das Feld für x und c in das Konstantenfeld. Leerraum um ein Minuszeichen ist erlaubt, Dezimalzahlen und negative Werte werden akzeptiert.",
+    "Lesen Sie zuerst die angezeigte Diskriminante. Ein positiver Wert bedeutet zwei verschiedene reale Nullstellen, null bedeutet eine doppelte reale Nullstelle, ein negativer Wert bedeutet keine reale Nullstelle und ein komplex konjugiertes Paar.",
+    "Prüfen Sie die im Ergebnisfeld aufgeführten Nullstellen und verfolgen Sie dann über die schrittweise Herleitung das Einsetzen in die quadratische Formel, statt die Zahl zu übernehmen, ohne sie zu verstehen.",
+    "Nutzen Sie Scheitelpunkt, Symmetrieachse und faktorisierte Form, um die Parabelfunktion zu skizzieren oder Ihre eigene Rechnung zu kontrollieren, denn alle Größen stammen aus denselben drei Koeffizienten.",
+    "Kontrollieren Sie mit Summen- und Produktprobe, die meldet, ob sich die Nullstellen zu −b/a addieren und zu c/a multiplizieren. Schlägt eine der beiden fehl, enthält eine Eingabe einen Tippfehler.",
+    "Übernehmen Sie die Lösung oder die vollständige Herleitung in Ihre Notizen oder Ihren Bericht und denken Sie daran, die Definitionsmenge anzugeben, falls die Gleichung aus einer Quadratwurzel oder einem Bruchterm hervorgegangen ist."
+  ],
+  "faq": [
+    {
+      "q": "Was sagt mir die Diskriminante über eine quadratische Gleichung?",
+      "a": "Die Diskriminante D = b² − 4ac verrät Ihnen die Art der Nullstellen, bevor Sie sie berechnen, und deshalb sollte sie das Erste sein, was Sie bestimmen. Ist D größer als null, gibt es zwei verschiedene reale Nullstellen und die Parabelfunktion schneidet die horizontale Achse zweimal. Ist D gleich null, gibt es genau eine reale Nullstelle, die doppelt gilt, und die Parabelfunktion berührt die Achse in ihrem Wendepunkt, dem Scheitelpunkt. Ist D kleiner als null, gibt es überhaupt keine reale Nullstelle, weil die Parabelfunktion sich nach unten öffnet, und die beiden Lösungen bilden ein komplex konjugiertes Paar der Form a + bi und a − bi. Der Betrag von D misst außerdem, wie weit die Nullstellen auseinanderliegen: Je größer D ist, desto weiter stehen die beiden Nullstellen voneinander ab. Die Diskriminante vorab zu bestimmen ist meist schneller, als in die Formel einzusetzen und unterwegs an einer negativen Quadratwurzel zu scheitern."
+    },
+    {
+      "q": "Warum kann meine quadratische Gleichung keine reale Nullstelle haben, obwohl ich im Graphen einen Schnitt sehe?",
+      "a": "Das liegt fast immer daran, dass a negativ ist, dass Ihre Zeichnung einen falschen Maßstab hat oder dass Sie einen Koeffizienten vertauscht haben. Eine Parabelfunktion schneidet die horizontale Achse nur, wenn sie sich nach oben öffnet, das heißt a muss positiv sein, und sie berührt die Achse nur, wenn a positiv und D gleich null ist. Ist a negativ, öffnet sich die Parabelfunktion nach unten und bleibt bei D kleiner als null vollständig unterhalb der Achse, was mathematisch konsistent ist, selbst wenn Ihre Skizze zu schneiden scheint, weil die Achsen nicht maßstäblich gezeichnet sind. Prüfen Sie zuerst, ob Sie nicht b und c vertauscht haben, denn dieser Fehler erzeugt einen plausibel aussehenden Graphen mit den falschen Nullstellen. Bestätigen Sie außerdem, dass vor einem negativen Koeffizienten kein Minuszeichen fehlt – ein sehr häufiger Versprecher beim Abtippen aus einem Lehrbuch."
+    },
+    {
+      "q": "Wie löse ich eine quadratische Gleichung, wenn a gleich null ist?",
+      "a": "Ist a gleich null, ist die Gleichung ax² + bx + c = 0 nicht mehr quadratisch, weil der quadratische Term verschwindet. Sie reduziert sich auf die lineare Gleichung bx + c = 0 mit der einzigen Lösung x = −c/b, sofern auch b nicht null ist. Genau dies ist der Fall, in dem das blinde Anwenden der quadratischen Formel scheitert, weil sie durch 2a teilt und damit durch null, was ein undefiniertes oder unendliches Ergebnis statt der richtigen Antwort liefert. Sind a und b beide null, wird aus der Gleichung die Identität c = 0: Ist auch c null, ist jede reelle Zahl eine Lösung, ist c ungleich null, gibt es überhaupt keine Lösung. Die meisten Rechner einschließlich diesem erkennen diese entarteten Fälle automatisch und melden, welche der drei Situationen zutrifft, statt eine Division durch null zurückzugeben."
+    },
+    {
+      "q": "Kann ich die quadratische Formel für jede quadratische Gleichung anwenden?",
+      "a": "Sie können sie für jede Gleichung anwenden, die tatsächlich quadratisch ist, das heißt wenn der Koeffizient a nicht null ist. Was Sie nicht tun können, ist sie direkt auf eine Gleichung anzuwenden, die noch nicht in der Normalform ax² + bx + c = 0 vorliegt. Eine Gleichung wie x² + 6 = 5x muss zuerst so umgestellt werden, dass alle Terme auf einer Seite stehen, was x² − 5x + 6 = 0 ergibt. Eine Gleichung mit Brüchen sollte zuerst von den Nennern befreit werden, aus x²/3 − x = 2 wird etwa x² − 3x = 6. Eine Gleichung mit einer Quadratwurzel, einem Bruch, der x enthält, oder einem Exponenten ungleich zwei ist überhaupt nicht quadratisch, und die Formel gilt nicht, dort braucht es Substitution oder eine andere Methode. Die Formel funktioniert numerisch auch für alle reellen Koeffizienten, Sie können also Dezimalzahlen oder große Zahlen direkt eingeben."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen quadratischer Formel, Lückenquadrat und Faktorisieren?",
+      "a": "Alle drei Verfahren liefern dieselben Nullstellen, unterschiedlich ist, wie viel Erkenntnis sie geben. Die quadratische Formel ist ein mechanisches Verfahren, das für jede quadratische Gleichung funktioniert, auch für solche, die sich nicht mit ganzen Zahlen faktorisieren lassen; damit ist sie der sicherste allgemeine Weg und der, auf den man in einer Prüfung zurückfallen sollte. Das Lückenquadrat schreibt die Gleichung als (x − h)² = k um, was den Scheitelpunkt direkt sichtbar macht und erklärt, warum die Diskriminante darüber entscheidet, ob reale Nullstellen existieren, erfordert aber mehr Algebra und bringt leicht Brüche mit sich. Beim Faktorisieren wird die Gleichung als (x − x₁)(x − x₂) = 0 geschrieben, was bei ganzen Zahlen am schnellsten zur Lösung führt und die Struktur hinter der ganzen Methode vermittelt, bei irrationalen oder komplexen Nullstellen aber vollständig scheitert. Das Lückenquadrat ist die konzeptionelle Brücke zwischen den beiden anderen Verfahren, weshalb es sich lohnt, es mindestens einmal von Hand durchzurechnen."
+    },
+    {
+      "q": "Warum kommen meine Nullstellen als komplexe Zahlen heraus?",
+      "a": "Sie erhalten komplexe Nullstellen genau dann, wenn die Diskriminante negativ ist, also wenn b² − 4ac kleiner als null ist. Das ist weder ein Fehler im Werkzeug noch ein falsch eingegebenes Vorzeichen, sondern die mathematisch korrekte Antwort für eine Gleichung, deren Parabelfunktion die horizontale Achse nie schneidet. Die Nullstellen haben die Form a + bi und a − bi, wobei b ungleich null und i die imaginäre Einheit ist. Im Schulkontext bedeutet das in der Regel, dass die Gleichung keine reelle Lösung besitzt, und genau das ist das Ergebnis, das Sie angeben sollten. Komplexe Nullstellen treten legitim in Feldern wie der Elektrotechnik auf, wo sie schwingendes Verhalten und Schaltimpedanzen beschreiben, sowie in der Quantenmechanik, in der es keine reellwertigen Lösungen gibt. Falls Sie reelle Zahlen erwartet haben, prüfen Sie b² und 4ac getrennt, denn ein kleiner Rechenfehler kippt häufig das Vorzeichen der Diskriminante."
+    }
+  ],
+  "keywords": [
+    "quadratische gleichung lösen",
+    "quadratische formel",
+    "ax2+bx+c=0",
+    "diskriminante",
+    "nullstellen berechnen",
+    "quadratische gleichung rechner",
+    "quadratische gleichung online",
+    "quadratische gleichung mit rechenweg",
+    "lückenquadrat",
+    "faktorisieren quadratisch",
+    "scheitelpunkt",
+    "symmetrieachse",
+    "summe der nullstellen",
+    "produkt der nullstellen",
+    "zwei reale nullstellen",
+    "doppelte nullstelle",
+    "komplexe nullstellen",
+    "algebra rechner",
+    "parabelfunktion schnittpunkte",
+    "kostenloser algebra rechner"
+  ],
+  "examples": [
+    {
+      "input": "a = 1, b = −5, c = 6",
+      "calculation": "D = 25 − 24 = 1, dann x = (5 ± 1) / 2",
+      "result": "x₁ = 3, x₂ = 2 — faktorisierte Form (x − 3)(x − 2) = 0"
+    },
+    {
+      "input": "a = 2, b = −4, c = 2",
+      "calculation": "D = 16 − 16 = 0, dann x = 4 / 4",
+      "result": "x = 2 — eine doppelte reale Nullstelle, die Parabelfunktion berührt die Achse in (2, 0)"
+    },
+    {
+      "input": "a = 1, b = 2, c = 5",
+      "calculation": "D = 4 − 20 = −16, also √(−16) = 4i, x = (−2 ± 4i) / 2",
+      "result": "x = −1 + 2i, x = −1 − 2i — keine realen Nullstellen"
+    }
+  ]
+}

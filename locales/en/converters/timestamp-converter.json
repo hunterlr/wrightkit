@@ -1,0 +1,81 @@
+{
+  "title": "Timestamp Converter",
+  "seoTitle": "Timestamp Converter",
+  "quickAnswer": "Convert Unix timestamps to readable dates and dates back to seconds since 1970-01-01 UTC. The readable date is shown in your browser's local time zone. Free and instant.",
+  "seeAlso": [
+    {
+      "href": "/converters/date-converter/",
+      "label": "Date converter"
+    },
+    {
+      "href": "/converters/timezone-checker/",
+      "label": "Time zone checker"
+    }
+  ],
+  "seoDescription": "Convert Unix timestamps to readable dates and vice versa. Free online timestamp converter for developers.",
+  "seoKeywords": "Convert Unix timestamps to readable dates and vice versa. Free online timestamp converter for developers.",
+  "intro": "You're debugging a log file and see 1718064000. Your database stores dates as 1609459200. An API returns 'epoch time' and you need to know what actual date that represents. Unix timestamps are everywhere in computing — they're how computers store and compare dates efficiently — but they're completely unreadable to humans. The Timestamp Converter translates Unix timestamps (seconds since January 1, 1970) into human-readable dates and back again. Whether you're a developer debugging time-related code, a data analyst working with log files, a system administrator checking server events, or just someone who stumbled across a timestamp and wants to know what it means, this tool makes the conversion instant and painless.",
+  "whatIs": "A timestamp converter translates between Unix timestamps (also called Unix time, POSIX time, or epoch time) and human-readable date/time formats. A Unix timestamp is a single integer representing the number of seconds that have elapsed since the Unix epoch: January 1, 1970, at 00:00:00 UTC. For example, the timestamp 0 represents the exact moment of the epoch, 1000000000 was September 9, 2001, and 1700000000 was November 14, 2023. Timestamps can be negative (for dates before 1970) and can include milliseconds (13 digits) or microseconds (16 digits) for higher precision. Unix timestamps are the standard way computers store dates because a single integer is easy to compare, sort, and do math with. The converter handles both directions: timestamp to readable date (1718064000 → June 11, 2024, 12:00:00 AM UTC) and readable date to timestamp. It also handles timezone conversion, so you can see the timestamp's date in your local timezone or any timezone you choose.",
+  "formula": [
+    "Seconds = floor(milliseconds ÷ 1000)",
+    "Milliseconds = seconds × 1000",
+    "Epoch: 1970-01-01T00:00:00Z"
+  ],
+  "howToUse": [
+    "To convert a timestamp to a date: enter the Unix timestamp (in seconds or milliseconds) in the input field. The tool auto-detects whether it's seconds (10 digits) or milliseconds (13 digits).",
+    "The human-readable date appears instantly in UTC and your local timezone. The output includes the full date, day of the week, and time.",
+    "To convert a date to a timestamp: use the date picker or type a date and time manually. The corresponding Unix timestamp appears instantly.",
+    "Adjust the timezone if needed. You can view the date in any timezone or convert between timezones while seeing the corresponding timestamp.",
+    "Copy the result — either the human-readable date for reports and documentation, or the timestamp for use in code, databases, or API calls."
+  ],
+  "faq": [
+    {
+      "q": "Why is January 1, 1970 used as the Unix epoch?",
+      "a": "The Unix operating system was developed in the late 1960s and early 1970s at Bell Labs. The developers needed a convenient starting point for their time system and chose January 1, 1970, UTC as the epoch (time zero). This date was far enough in the past to cover most use cases but recent enough to keep numbers manageable. The choice was somewhat arbitrary — it was simply a convenient reference point close to when Unix was being developed. This date became the standard for Unix-like systems and eventually for most of computing. The epoch is sometimes called 'Unix time zero' or simply 'the epoch.'"
+    },
+    {
+      "q": "What is the Year 2038 problem?",
+      "a": "The Year 2038 problem affects systems that store Unix timestamps as 32-bit signed integers. The maximum value of a 32-bit signed integer is 2,147,483,647, which corresponds to January 19, 2038, at 03:14:07 UTC. One second later, the value overflows and wraps around to a negative number, which systems would interpret as December 13, 1901. This is similar to the Y2K problem but affects Unix-based systems. Most modern systems have migrated to 64-bit timestamps (which won't overflow for billions of years), but embedded systems, legacy databases, and older file systems may still be at risk. The converter uses 64-bit integers internally, so it handles dates well beyond 2038 without issues."
+    },
+    {
+      "q": "What's the difference between a timestamp in seconds and milliseconds?",
+      "a": "A Unix timestamp in seconds is a 10-digit number (as of 2024), while a timestamp in milliseconds is a 13-digit number — exactly 1000 times larger. For example, June 11, 2024, at 00:00:00 UTC is 1718064000 in seconds and 1718064000000 in milliseconds. JavaScript's Date.now() returns milliseconds, while many backend systems (like PHP's time() or Python's time.time()) return seconds. The converter auto-detects the format based on the number of digits, so you don't need to worry about which format you have. If you need to convert between them manually, multiply by 1000 to go from seconds to milliseconds, or divide by 1000 for the reverse."
+    },
+    {
+      "q": "Can timestamps represent dates before 1970?",
+      "a": "Yes, negative Unix timestamps represent dates before January 1, 1970. For example, -86400 is December 31, 1969, at 00:00:00 UTC (one day before the epoch). However, not all systems handle negative timestamps correctly. Some older programming languages and databases don't support negative values, which can cause errors when working with historical dates. The converter handles negative timestamps correctly and displays the corresponding pre-1970 date. For dates far in the past (before the 1900s), be aware that timezone rules were different and the conversion may not reflect the exact local time as it was observed historically."
+    },
+    {
+      "q": "How do I get the current Unix timestamp?",
+      "a": "In most programming languages, getting the current timestamp is straightforward. In JavaScript: Date.now() returns milliseconds, Math.floor(Date.now()/1000) returns seconds. In Python: import time; time.time() returns seconds as a float. In PHP: time() returns seconds. In Bash: date +%s returns seconds. In MySQL: SELECT UNIX_TIMESTAMP() returns seconds. In most languages, the timestamp is automatically calculated from the system clock. The converter also displays the current timestamp on the page, which you can copy for testing or reference purposes."
+    }
+  ],
+  "disclaimer": "This timestamp converter uses your browser timezone settings. Always verify timestamps in your specific programming environment.",
+  "keywords": [
+    "timestamp converter",
+    "Unix timestamp",
+    "epoch converter",
+    "date to timestamp",
+    "timestamp to date",
+    "Unix time converter",
+    "epoch time converter",
+    "timestamp online",
+    "date converter",
+    "Unix date converter",
+    "timestamp tool",
+    "epoch date",
+    "seconds since 1970",
+    "timestamp translator",
+    "timestamp format converter",
+    "ISO 8601 converter",
+    "milliseconds converter",
+    "epoch calculator"
+  ],
+  "examples": [
+    {
+      "input": "Unix timestamp: 1780358400",
+      "calculation": "1780358400 × 1000 ms → 2026-06-02T00:00:00Z; rendered in local time",
+      "result": "2026-06-02 08:00 (UTC+8) / 00:00 UTC"
+    }
+  ]
+}

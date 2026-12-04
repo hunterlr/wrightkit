@@ -1,0 +1,65 @@
+{
+  "title": "JSON Schema生成器",
+  "intro": "从任何JSON数据实例自动生成JSON Schema定义。此工具分析您的JSON文档的结构、数据类型和属性，以生成描述和验证数据格式的有效JSON Schema（Draft 2020-12）。无论您是构建需要Schema验证的API、为数据契约创建文档、生成TypeScript接口、设置表单验证，还是跨服务标准化数据格式，此生成器都会生成准确的Schema，包含适当的类型标注、必需字段检测、模式约束和嵌套对象定义。只需粘贴您的JSON即可立即获得生产就绪的Schema。",
+  "whatIs": "JSON Schema生成器是一个强大的开发工具，可从样本JSON数据实例自动创建JSON Schema定义。JSON Schema是一种用于注释和验证JSON文档的声明性语言，由IETF标准化（目前为Draft 2020-12）。生成器分析输入JSON以确定所有属性名称及其类型（字符串、数字、整数、布尔值、null、数组、对象），识别哪些属性是必需的（出现在所有样本对象中）与可选的（出现在部分对象中），检测字符串值中的模式（电子邮件、日期、URI、UUID格式），确定数字范围和约束，推断数组项目类型和最小/最大数量，并递归地为嵌套对象和数组生成子Schema。输出遵循JSON Schema标准，包含适当的类型定义、基于属性名的标题和描述建议、默认值、对一致值集的枚举约束以及从输入数据中提取的示例值。生成的Schema作为验证符合相同结构的未来JSON的蓝图，实现自动化测试、API请求/响应验证、文档生成和客户端表单验证。",
+  "howToUse": [
+    "将代表性JSON样本粘贴到输入区域，或上传包含反映您要描述的结构的示例数据的.json文件",
+    "配置生成选项：选择JSON Schema草案版本（推荐2020-12）、切换是否将所有字段标记为必需或从数据中检测，并启用格式推断",
+    "点击生成Schema按钮分析您的JSON结构并在输出面板中生成相应的JSON Schema定义",
+    "查看生成的Schema，显示每个属性的类型定义、必需字段数组、嵌套对象Schema和任何检测到的格式模式",
+    "复制生成的Schema用于API验证库、TypeScript类型生成工具或文档，或将其下载为独立的.json schema文件"
+  ],
+  "faq": [
+    {
+      "q": "什么是JSON Schema？它的主要用例是什么？",
+      "a": "JSON Schema是一种词汇表，允许您注释和验证JSON文档。它以机器可读的格式定义JSON数据的结构、数据类型、约束和文档。主要用例包括：API请求和响应验证（在处理前拒绝格式错误的输入）、文档生成（Swagger/OpenAPI等工具使用JSON Schema描述API数据模型）、表单生成（自动从Schema构建HTML表单并设置验证规则）、契约测试（验证服务生成的数据结构）、数据序列化验证（确保持久化数据维持预期的Schema）和配置文件验证（在启动时验证配置文件以尽早捕获错误）。JSON Schema与语言无关，几乎每种编程语言都有验证库支持。"
+    },
+    {
+      "q": "生成器如何从JSON样本推断类型和必需字段？",
+      "a": "生成器对您的JSON样本执行结构分析。对于类型推断：检查每个属性值的JavaScript运行时类型（字符串、数字、整数与浮点数、布尔值、null、数组、对象），查找字符串中的一致模式（日期时间格式、电子邮件模式、URI格式），检测具有同类项类型的数组，并递归检查嵌套对象结构。对于必需字段检测：如果您提供多个样本对象，生成器比较每个属性在所有样本中的存在情况——出现在所有样本中的属性被标记为必需的，仅出现在部分样本中的被标记为可选的。如果您只提供单个样本，默认行为将所有字段标记为必需。"
+    },
+    {
+      "q": "支持哪些JSON Schema草案？应该使用哪个？",
+      "a": "我们的生成器支持Draft 4、Draft 6、Draft 7、Draft 2019-09和Draft 2020-12。Draft 2020-12是最新稳定版本，推荐用于新项目，因为它包含改进的验证、注释和超媒体词汇表。主要区别：Draft 2019-09引入了注释依赖验证和改进的格式断言行为；Draft 2020-12进一步细化了词汇表，添加了动态锚定。Draft 7仍然是验证库最广泛支持的版本；如果需要最大的库兼容性，请选择Draft 7。Draft 2020-12是新项目的最佳选择。"
+    },
+    {
+      "q": "生成器可以为复杂的嵌套JSON结构生成Schema吗？",
+      "a": "是的，生成器处理任意嵌套的JSON结构，包括深度嵌套的对象、对象数组、数组数组和混合类型数组。对于嵌套对象，它递归创建遵循相同类型推断规则的独立Schema定义。对于数组，它分析所有项目以确定公共项类型。对于多态结构，生成器使用'oneOf'或'anyOf'来表达联合类型。对于具有循环引用或高度可变Schema的极其复杂的结构，生成器生成覆盖共同结构的base Schema，并将additionalProperties设置为true以允许可变部分的灵活性。"
+    },
+    {
+      "q": "从JSON样本自动生成Schema有什么限制？",
+      "a": "自动生成Schema由于其从数据实例推断而非从设计意图推断而具有固有局限性。关键限制包括：生成的Schema仅与您的样本数据一样完整——样本中不存在的可选字段将被遗漏、边缘情况约束（如最小密码长度或自定义格式）不能仅从值推断、业务逻辑验证规则（如条件字段依赖）需要手动添加、枚举值仅在样本中出现时才能检测到，以及字段的语义含义（如'email'与'username'可能都是字符串）不会自动确定。生成的Schema应被视为起点，您应根据实际数据要求和业务规则手动优化。"
+    }
+  ],
+  "keywords": [
+    "json schema生成器",
+    "生成json schema",
+    "从json生成schema",
+    "json schema推断",
+    "schema验证",
+    "json验证schema",
+    "json草案2020",
+    "api schema"
+  ],
+  "seoTitle": "JSON Schema生成器",
+  "seoDescription": "粘贴一段示例 JSON，生成描述其结构和类型的 Draft 2020-12 JSON Schema，可选择必填字段。",
+  "seoKeywords": [
+    "JSON Schema生成器",
+    "json",
+    "schema",
+    "generate",
+    "validate"
+  ],
+  "examples": [
+    {
+      "input": "JSON: {\"id\":1,\"name\":\"Alice\",\"active\":true}",
+      "calculation": "推断类型: id→integer name→string active→boolean → 生成模式",
+      "result": "{type:object,properties:{id:{type:integer},name:{type:string},active:{type:boolean}}}"
+    },
+    {
+      "input": "数组: [{\"x\":1},{\"x\":2}]",
+      "calculation": "检测数组类型 → 推断items模式 → 生成arrayOf",
+      "result": "{type:array,items:{type:object,properties:{x:{type:integer}}}}"
+    }
+  ]
+}

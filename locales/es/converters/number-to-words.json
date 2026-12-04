@@ -1,0 +1,102 @@
+{
+  "title": "Número a palabras",
+  "seoTitle": "Números a palabras — y palabras a números",
+  "quickAnswer": "Escribe un número o un importe y verás su lectura en palabras en inglés y una línea de cheque como One Thousand Two Hundred Forty-Seven and 50/100. Si pegas palabras en inglés, como three million and forty, el mismo campo devuelve 3,000,040. Cada fila se copia con un clic.",
+  "seoDescription": "Convierte 1.247,50 a palabras y a línea de cheque, o pega three million and forty y obtén 3,000,040. Conversión en ambos sentidos y copia en un clic.",
+  "seoKeywords": "Convierte números a palabras en inglés y palabras a cifras. Conversor gratuito en línea de números a palabras para cheques, facturas y documentos.",
+  "intro": "Rellenar un cheque por 1.247,50 exige escribir «One Thousand Two Hundred Forty-Seven and 50/100» en la línea del importe. Este conversor genera las dos versiones a partir de una sola entrada: el número leído en palabras en inglés y la línea de cheque con los céntimos como fracción de 100. Acepta dígitos, importes pegados con separadores de miles o símbolo de moneda, y valores negativos; el resultado aparece mientras escribes, sin botón de convertir. Se entienden tanto 1,247.50 como 1.247,50. Los decimales se redondean a dos posiciones antes de escribirse, así que 1.247,555 se convierte en 1.247,56. Los compuestos conservan el guion (Forty-Seven, Ninety-Nine) y cada palabra empieza en mayúscula, que es como se escriben los importes en cheques y plantillas de factura. La salida es siempre en inglés y no añade «dollars» ni «cents»: el mismo texto sirve para euros o libras, y la moneda la pones tú. El mismo campo funciona al revés: pega palabras numéricas en inglés y devuelve las cifras —«three million and forty» da 3,000,040 y «one hundred twenty-three point five» da 123.5—. Entiende «and», guiones, «minus» o «negative», «point» y las comas de 1,000; una palabra que no sea un número muestra un aviso en lugar de adivinar.",
+  "whatIs": "Un conversor de números a palabras es una herramienta que traduce dígitos numéricos a sus equivalentes escritos en palabras en inglés (u otros idiomas). A primera vista, esto parece simple — solo escribir los números — pero el sistema de denominación de números en inglés tiene su propia complejidad. Los números del 0 al 19 tienen nombres únicos (zero, one, two... nineteen). Las decenas del 20 al 90 tienen sus propios nombres (twenty, thirty, forty... ninety). Los números compuestos del 21 al 99 se escriben con guion (twenty-one, thirty-five). Las centenas se expresan como 'X hundred' más el resto (one hundred twenty-three). Los miles, millones, billones y trillones siguen el mismo patrón de 'X thousand/million/billion' más el resto. El conversor también maneja decimales expresándolos como 'point X' para números generales o 'and X/100' para monedas, y números negativos añadiendo 'negative' o 'minus' antes de la cantidad escrita. Esta herramienta es particularmente útil para redactar cheques donde se requieren cantidades tanto numéricas como escritas, programar asistentes de voz que necesiten leer números de forma natural, crear materiales educativos para enseñar los nombres de los números, generar documentos legales que escriban cantidades, y cualquier aplicación donde los números deban mostrarse como palabras para mayor claridad o formalidad. El modo inverso aplica la misma gramática al revés: la palabra de escala multiplica el grupo anterior, así «three million and forty» es 3,000,000 + 40 = 3,000,040, mientras que «forty million three» es 40,000,003. Ignora «and», separa los compuestos con guion y rechaza cualquier palabra que no forme parte de un número.",
+  "howToUse": [
+    "Escribe o pega el importe en el campo. Se admiten comas o puntos de miles y el símbolo de moneda: 1,247.50, 1.247,50, $1,247.50 y -42,5 funcionan igual.",
+    "La primera fila trae el número en palabras: One Thousand Two Hundred Forty-Seven Point Five.",
+    "La segunda fila trae la línea de cheque: One Thousand Two Hundred Forty-Seven and 50/100. Los importes enteros acaban en and 00/100.",
+    "Pulsa Copiar bajo cualquiera de las filas para copiar ese texto exacto; las dos filas se copian por separado.",
+    "Para ir al revés, borra el campo y pega palabras numéricas en inglés, por ejemplo three million and forty. La única fila se titula Importe en cifras y muestra 3,000,040.",
+    "El límite es 999.999.999.999. Por encima, el campo muestra un aviso en lugar de un resultado, porque los nombres de escala terminan en Billion."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se escriben 50 céntimos en un cheque?",
+      "a": "Escribe 0.50: la línea de cheque queda «Zero and 50/100». Si el importe es de cincuenta unidades, escribe 50 y verás «Fifty and 00/100». Las palabras nunca incluyen «dollars» ni «cents» porque la moneda ya está impresa en el cheque; los céntimos solo aparecen como fracción detrás de «and»."
+    },
+    {
+      "q": "¿Cómo se escriben los decimales?",
+      "a": "Primero se redondea a dos decimales. En la fila de palabras cada dígito decimal se lee por separado tras «Point»: 1,247.50 da «One Thousand Two Hundred Forty-Seven Point Five» y 0,05 da «Zero Point Zero Five». En la fila de cheque esos mismos céntimos van sobre 100: «... and 50/100»."
+    },
+    {
+      "q": "¿Por qué la línea de cheque termina en 00/100?",
+      "a": "El importe de un cheque se escribe con palabras más una fracción de 100, aunque no haya céntimos, porque «and 00/100» demuestra que ese campo no quedó vacío. La herramienta siempre genera esa fila."
+    },
+    {
+      "q": "¿Cuál es el número más grande que convierte?",
+      "a": "999.999.999.999, justo por debajo de un billón, porque los nombres de escala llegan a Billion. Si el número es mayor, muestra un aviso en lugar de escribirlo mal. Trillion y Quadrillion quedan fuera."
+    },
+    {
+      "q": "¿Puede convertir palabras a números?",
+      "a": "Sí. Al pegar palabras numéricas en inglés el campo pasa al modo inverso: «three million and forty» devuelve 3,000,040 y «one hundred twenty-three point five» devuelve 123.5. Ignora «and» y los guiones, acepta «minus» o «negative» y lee «point» como separador decimal. Una palabra que no forme parte de un número, como el nombre de una moneda, muestra un aviso en lugar de un valor inventado."
+    },
+    {
+      "q": "¿Escribe «and» entre centenas y decenas?",
+      "a": "No. Los grupos se leen sin «and» dentro: 123 es «One Hundred Twenty-Three». El único «and» está en la línea de cheque, separando el importe entero de la fracción."
+    }
+  ],
+  "disclaimer": "Este convertidor de números a palabras proporciona conversión estándar al inglés. Verifique con las pautas oficiales para documentos legales.",
+  "keywords": [
+    "número a palabras",
+    "convertidor de números a palabras",
+    "número a texto",
+    "convertir número a palabras",
+    "escribir números en palabras",
+    "número a inglés",
+    "deletrear número",
+    "deletreo de números",
+    "convertidor de monto de cheque",
+    "cantidad en letras",
+    "convertidor de moneda a palabras",
+    "numero en letras en línea",
+    "palabras a números",
+    "three million and forty en cifras",
+    "convertidor de números a palabras",
+    "números a letras",
+    "traductor de números",
+    "deletreador de números",
+    "lectura de números",
+    "deletrear número en línea"
+  ],
+  "examples": [
+    {
+      "input": "1.247,50",
+      "calculation": "1.247,50 → palabras y línea de cheque",
+      "result": "One Thousand Two Hundred Forty-Seven and 50/100"
+    },
+    {
+      "input": "-42,5",
+      "calculation": "El signo se pronuncia; 0,5 pasa a 50/100",
+      "result": "Negative Forty-Two and 50/100"
+    },
+    {
+      "input": "50",
+      "calculation": "Los importes enteros llevan 00/100",
+      "result": "Fifty and 00/100"
+    },
+    {
+      "input": "three million and forty",
+      "calculation": "Modo inverso: 3,000,000 + 40",
+      "result": "3,000,040"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/es/converters/roman-numeral-converter/",
+      "label": "Convertidor de números romanos"
+    },
+    {
+      "href": "/es/converters/scientific-notation-converter/",
+      "label": "Convertidor de notación científica"
+    },
+    {
+      "href": "/es/text-tools/word-counter/",
+      "label": "Contador de Palabras"
+    }
+  ]
+}

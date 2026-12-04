@@ -1,0 +1,67 @@
+{
+  "title": "Anagram Generator",
+  "seoTitle": "Anagram Generator - Free Online Tool",
+  "seoDescription": "Generate anagrams from any word or phrase. Find all possible letter rearrangements for puzzles, games, and creative writing.",
+  "seoKeywords": "anagram generator, anagram solver, anagram maker, word anagram, letter rearrangement, anagram finder, word puzzle tool",
+  "intro": "Love word puzzles and brain teasers? Our Anagram Generator rearranges the letters of any word or phrase to create new combinations that are surprisingly fun and sometimes hilarious. Enter a word like 'listen' and discover it can become 'silent', 'enlist', or 'tinsel'. Use it to crack crossword clues, create clever usernames, invent character names for your novel, or just entertain yourself during a coffee break. The tool works with any input — your name, a favorite quote, random letters — and generates all valid dictionary matches instantly. It's like having a Scrabble cheat sheet, except it's completely free and generates results in milliseconds.",
+  "whatIs": "An Anagram Generator is a tool that rearranges the letters of a given word or phrase to produce all possible valid word combinations. An anagram uses exactly the same letters as the original, just in a different order. For example, 'cinema' can be rearranged into 'iceman', 'astronomer' into 'moon starer', and 'dormitory' into 'dirty room'. The generator works by comparing all possible letter permutations against a dictionary of known words and returning only valid matches. Beyond just being fun, anagrams have real applications — they help with word games like Scrabble and Boggle, assist with crossword puzzles, serve as creative inspiration for naming projects, and are sometimes used in cryptography as simple letter-substitution puzzles. For longer phrases, the number of possible permutations grows factorially, so anagram generators typically limit results to a subset of the most common dictionary words or use heuristics to cluster related matches. Some generators let you filter results by word length, specify that a particular letter must appear at the start, or require the anagram to contain a given substring — giving you fine-grained control over the output.",
+  "howToUse": [
+    "Type a word or phrase into the input field — you can use your name, a single word, or a short phrase",
+    "Click 'Generate' and the tool will search for all valid anagrams in its dictionary",
+    "Browse the results list showing all dictionary words that can be formed from your letters",
+    "Use the filter options to narrow results by word length, starting letter, or containing specific letters",
+    "Click on any anagram to copy it instantly to your clipboard",
+    "Try different combinations by adding or removing letters from your original input"
+  ],
+  "faq": [
+    {
+      "q": "What counts as a valid anagram?",
+      "a": "A valid anagram uses all the exact letters of the original word exactly once — no more, no less. For example, 'bed' is an anagram of 'bad' is not valid because the letters don't match. Our generator checks each candidate against a built-in dictionary of common English words, so only legitimate dictionary words appear in the results. Proper nouns, abbreviations, and slang may not appear unless they're in the reference dictionary."
+    },
+    {
+      "q": "How many anagrams can a word have?",
+      "a": "It depends on the letters and how common they are. Common-letter words like 'listen' might have a dozen valid anagrams (silent, enlist, tinsel, inlets, etc.), while unusual-letter combinations like 'juxtapose' might have very few or none. Longer phrases tend to have more possibilities because there are more letter combinations to work with. The phrase 'astronomer' famously produces 'moon starer' as one of its best-known anagrams."
+    },
+    {
+      "q": "Can I use this for Scrabble or word games?",
+      "a": "Absolutely. The Anagram Generator is a popular tool among Scrabble players, Boggle enthusiasts, and crossword solvers. Enter the letters on your Scrabble rack and the generator shows you all possible words you can form, helping you find high-scoring plays. For Boggle, enter the letters from the grid to find words you might have missed. Just be sure to check if using a generator is allowed in competitive play — casual games are fine, but tournaments typically prohibit electronic aids."
+    },
+    {
+      "q": "Does it work with phrases and sentences?",
+      "a": "Yes, you can enter phrases and the generator will find anagrams using all the letters. Multi-word anagrams can be particularly entertaining — 'eleven plus two' is an anagram of 'twelve plus one', and 'a decimal point' rearranges to 'I'm a dot in place'. The tool ignores spaces and punctuation, treating all letters as a single pool to rearrange. Longer phrases produce more results but may take slightly longer to process."
+    },
+    {
+      "q": "Can I use anagrams I find for commercial purposes?",
+      "a": "Yes, anagrams generated by the tool are free to use for any purpose — personal, educational, or commercial. Since anagrams are simply rearrangements of existing words, they don't carry copyright restrictions. You can use them for business names, product names, creative projects, social media handles, or any other purpose. However, be aware that if you're using someone else's trademarked name as input, the resulting anagrams could potentially raise legal concerns in commercial contexts."
+    }
+  ],
+  "keywords": [
+    "anagram generator",
+    "anagram solver",
+    "word anagram finder",
+    "letter rearrangement",
+    "anagram maker",
+    "word puzzle solver",
+    "anagram creator",
+    "word scramble tool",
+    "anagram dictionary",
+    "word play tool",
+    "scramble solver",
+    "word rearrangement",
+    "anagram game",
+    "letter permutation",
+    "word combination finder"
+  ],
+  "examples": [
+    {
+      "input": "Word: 'listen'",
+      "calculation": "6 letters → Generate permutations starting with L,I,S,T,E,N → Filter valid words",
+      "result": "silent, enlist, inlets, tinsel (4 valid anagrams)"
+    },
+    {
+      "input": "Word: 'triangle'",
+      "calculation": "8 letters → Check against dictionary → Return all matches",
+      "result": "integral, alerting, relating, triangle (4 found)"
+    }
+  ]
+}

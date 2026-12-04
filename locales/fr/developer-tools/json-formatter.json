@@ -1,0 +1,62 @@
+{
+  "title": "Formateur JSON",
+  "intro": "Formatez, embellissez et validez instantanément les données JSON avec notre outil en ligne gratuit. Collez du JSON brut pour obtenir une version correctement mise en retrait, mise en évidence de la syntaxe et lisible par l'homme avec une détection et un reporting complets des erreurs. Que vous déboguiez des réponses d'API, nettoyiez des fichiers de configuration, analysiez des données de journal, prépariez JSON pour la documentation ou appreniez la structure JSON, ce formateur fournit des résultats instantanés avec des niveaux d'indentation personnalisables. Le validateur intégré détecte les erreurs de syntaxe avec des indicateurs de ligne et de colonne précis pour un dépannage rapide.",
+  "whatIs": "JSON Formatter est un outil complet de développement et d'analyse de données qui transforme les chaînes JSON brutes (JavaScript Object Notation) en documents bien formatés et lisibles par l'homme avec une indentation, une coloration syntaxique et une validation structurelle appropriées. JSON est devenu la norme de facto pour l'échange de données dans les services Web, les fichiers de configuration, les bases de données NoSQL et la communication API, mais JSON brut est souvent transmis dans un format compact sur une seule ligne extrêmement difficile à lire et à déboguer pour les humains. Notre outil résout ce problème en analysant l'entrée JSON et en la reformatant avec une indentation cohérente( espaces ou tabulations configurables), une coloration syntaxique codée par couleur mettant en évidence les clés distinctives, les valeurs de chaîne, les nombres, les booléens, les valeurs nulles et les crochets structurels, des sections d'arborescence réductibles pour naviguer dans des structures profondément imbriquées, une détection complète des erreurs avec des rapports exacts sur la position des lignes, des colonnes et des caractères, et des suggestions de réparation automatiques pour les problèmes courants tels que les virgules de fin et les guillemets manquants. Le formateur prend en charge la spécification JSON (RFC 8259), JSON5 (avec commentaires, virgules de fin et syntaxe détendue) et le format des lignes JSON (JSONL). Pour les documents volumineux, l'outil traite efficacement dans le navigateur sans aller-retour sur le serveur, garantissant la confidentialité des données.",
+  "howToUse": [
+    "Collez votre chaîne JSON brute dans la zone de saisie, téléchargez un .fichier json à partir de votre système local ou chargez JSON à partir d'une URL à l'aide de l'option récupérer",
+    "Sélectionnez votre style d'indentation préféré: 2 espaces, 4 espaces, caractères de tabulation ou compact (pas d'indentation) pour votre sortie formatée",
+    "Cliquez sur le bouton Formater ou Embellir pour traiter votre JSON et générer un résultat correctement mis en retrait et en surbrillance syntaxique dans le panneau de sortie",
+    "Si votre JSON contient des erreurs, consultez le panneau de diagnostic indiquant le numéro de ligne exact, la position de la colonne et la description de chaque problème de syntaxe détecté",
+    "Utilisez l'arborescence réductible pour naviguer dans des structures profondément imbriquées, puis copiez le JSON formaté ou téléchargez-le en tant que .fichier json"
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que JSON et pourquoi a-t-il besoin d'un formatage?",
+      "a": "JSON (JavaScript Object Notation) est un format d'échange de données textuel léger, facile à lire et à écrire pour les humains et facile à analyser et à générer pour les machines. Bien que JSON soit conçu pour être lisible, il est souvent transmis ou stocké sous une forme compacte sans espace blanc supplémentaire pour économiser de la bande passante et de l'espace de stockage. Cette forme compacte est extrêmement difficile à lire, déboguer et modifier manuellement pour les développeurs. La mise en forme ajoute une indentation cohérente, des sauts de ligne et une structure visuelle qui rend la hiérarchie des données immédiatement apparente. Ceci est essentiel pour déboguer les réponses de l'API (où les erreurs peuvent être cachées profondément dans des structures imbriquées), examiner les fichiers de configuration (où une seule faute de frappe peut provoquer des défaillances d'application), analyser les données des journaux (où les journaux au format JSON doivent être consultables et compréhensibles), et créer des exemples de documentation (où la clarté est primordiale)."
+    },
+    {
+      "q": "Quels types d'erreurs de syntaxe JSON cet outil peut-il détecter?",
+      "a": "Cet outil détecte les erreurs de syntaxe JSON complètes, notamment: les virgules manquantes ou supplémentaires entre les éléments du tableau ou les propriétés de l'objet, les virgules de fin (la dernière virgule avant un crochet ou une accolade fermante), les noms de propriétés non entre guillemets ou entre guillemets incorrectement (JSON nécessite des guillemets doubles), les crochets et accolades ouvrants ou fermants manquants (incompatibilité structurelle), littéraux de chaîne non fermés (guillemets de fin manquants), séquences d'échappement invalides dans les chaînes (comme \\q qui n'est pas un échappement valide), clés en double dans le même objet (techniquement valides mais souvent involontaires), formats numériques invalides (comme \\ q qui n'est pas un échappement valide) 1.2.3 ou des points décimaux de fin), des jetons ou des caractères non reconnus en dehors de la syntaxe JSON valide et des caractères de nomenclature (Marque d'ordre des octets) qui interfèrent avec l'analyse. Pour chaque erreur, l'outil indique le numéro de ligne exact, la position de la colonne et une description claire de ce qui ne va pas avec des suggestions pour y remédier."
+    },
+    {
+      "q": "Puis-je former du JSON qui contient des commentaires ou des vierges finales ?",
+      "a": "Le JSON standard (RFC 8259) n'autorise pas les commentaires ou les virgules de fin, donc la validation JSON pure les marquera comme des erreurs. Cependant, de nombreux formats JSON pratiques comme JSON5 et les fichiers de configuration (TypeScript tsconfig.json, configurations ESLint, paramètres de code VS) utilisez des commentaires et des virgules de fin. Notre outil détecte la présence de ces fonctionnalités non standard et propose un mode \"Analyser en tant que JSON5\" qui gère correctement les commentaires sur une seule ligne ( / / ), les commentaires sur plusieurs lignes ( / * * / ), les virgules de fin dans les tableaux et les objets, les clés sans guillemets, les chaînes entre guillemets simples et les chaînes multilignes. Cela vous permet de formater et de valider correctement ces fichiers. Après le formatage en JSON5, vous pouvez éventuellement convertir en JSON standard strict en supprimant les commentaires et les virgules de fin pour les environnements qui nécessitent une conformité stricte."
+    },
+    {
+      "q": "Comment l'outil gère-t-il les très gros fichiers JSON?",
+      "a": "Pour les fichiers JSON jusqu'à environ 5 Mo, l'outil traite entièrement dans votre navigateur sans téléchargement sur le serveur, garantissant que vos données ne quittent jamais votre machine. Pour les fichiers plus volumineux, l'analyseur basé sur le navigateur peut ralentir en fonction de la mémoire de votre appareil et de la puissance de traitement. Le formateur utilise l'analyse JSON en continu pour gérer efficacement les entrées volumineuses, et l'arborescence ne rend que les nœuds visibles pour que le DOM reste léger. Si vous rencontrez des problèmes de performances avec des fichiers très volumineux, essayez d'activer le \"Mode compact\" qui désactive la coloration syntaxique, ou traitez le fichier en sections plus petites. Pour les documents JSON extrêmement volumineux (50 Mo et plus), envisagez d'utiliser des outils de ligne de commande tels que jq pour le filtrage initial avant de formater des sous-ensembles dans notre outil."
+    },
+    {
+      "q": "Quelle est la différence entre les formats de lignes JSON, JSON5 et JSON?",
+      "a": "JSON (RFC 8259) est la norme stricte: seules les chaînes entre guillemets doubles, les noms de propriétés doivent être entre guillemets, pas de commentaires, pas de virgules de fin. JSON5 est une extension qui assouplit ces règles pour être plus conviviale: autorise les guillemets simples et doubles, les clés sans guillemets (si les identifiants sont valides), les commentaires( une ligne et plusieurs lignes), les virgules de fin et les décimales de début ou de fin dans les nombres. JSON5 est couramment utilisé pour les fichiers de configuration. Lignes JSON (JSONL) est un format dans lequel chaque ligne est une valeur JSON valide distincte (généralement un objet), utilisée pour les fichiers journaux, les données en continu et les grands ensembles de données où chaque enregistrement doit être analysable indépendamment. Notre outil détecte automatiquement le format et fournit des règles d'analyse et de formatage appropriées pour chacun. Les fichiers JSONL sont formatés avec un objet JSON joliment imprimé par ligne, conservant la structure délimitée par des lignes tout en ajoutant une indentation dans chaque objet."
+    }
+  ],
+  "keywords": [
+    "formateur json",
+    "json embellir",
+    "json embellir",
+    "validateur json",
+    "analyseur json",
+    "formater le json",
+    "surbrillance de la syntaxe json",
+    "visionneuse json",
+    "jolie impression json",
+    "éditeur json"
+  ],
+  "seoTitle": "Formateur JSON",
+  "quickAnswer": "Collez du JSON pour le formater et l'indenter, valider la syntaxe avec l'emplacement des erreurs, et le minifier ou copier le résultat. Tout se passe dans votre navigateur.",
+  "seoDescription": "Formatez, validez et embellissez vos données JSON. Formateur et validateur JSON en ligne gratuit avec coloration syntaxique et détection d'erreurs.",
+  "seoKeywords": "Formatez, validez et embellissez vos données JSON. Formateur et validateur JSON en ligne gratuit avec coloration syntaxique et détection d'erreurs.",
+  "examples": [
+    {
+      "input": "JSON: {\"nom\": \"Jean\",\"âge\": 30 ans,\"ville\": \"New York\"}",
+      "calculation": "Parse JSON → Apply 2-space indent → Syntax highlight",
+      "result": "{\\n \"nom\": \"Jean\", \\ n \"âge\": 30 ans, \\ n \"ville\": \"New York\" \\ n}"
+    },
+    {
+      "input": "Tableau minifié: [1,2,3,4,5]",
+      "calculation": "Expand to multi-line → Indent elements",
+      "result": "[\\n 1,\\n 2,\\n 3,\\n 4,\\n 5 \\ n] [\\n 1, \\ n 2, \\ n 3, \\ n 4, \\ n 5]"
+    }
+  ]
+}

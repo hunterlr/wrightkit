@@ -1,0 +1,82 @@
+{
+  "title": "Calculadora de ecuaciones de segundo grado - ax²+bx+c=0",
+  "seoTitle": "Calculadora de ecuaciones de segundo grado ax²+bx+c=0",
+  "seoDescription": "Calculadora gratuita de ecuaciones de segundo grado. Halla raíces reales, complejas o múltiples de ax²+bx+c=0 con discriminante y desarrollo paso a paso.",
+  "seoKeywords": "calculadora de ecuaciones de segundo grado, resolver ecuación de segundo grado, calculadora ax2+bx+c=0, hallar las raíces de una ecuación cuadrática, fórmula general cuadrática, resolver para x ecuación cuadrática, calculadora del discriminante, raíces de ecuación cuadrática, completar el cuadrado calculadora, raíces reales y complejas, vértice de la parábola, suma y producto de las raíces, cómo resolver ecuaciones de segundo grado, ecuación cuadrática paso a paso, dos raíces calculadora, calculadora de álgebra online, factorizar ecuación cuadrática, raíz doble cuadrática",
+  "intro": "Toda ecuación de segundo grado se reduce a una sola pregunta: ¿para qué valores de x se cumple que ax² + bx + c vale cero? La fórmula general responde a eso, pero rara vez te ayuda tal como aparece en el libro de texto, porque esconde los dos pasos que de verdad importan: entender qué te dice el discriminante y reconocer cuándo la ecuación tiene una raíz múltiple, dos raíces reales o ninguna raíz real. Esta calculadora gratuita hace ambas cosas. Introduce tus coeficientes a, b y c y obtienes al instante todas las raíces, el discriminante, el eje de simetría, el vértice y la forma factorizada, con el desarrollo paso a paso en lugar de un simple número. Contempla los casos que importan en exámenes y en la práctica, incluidos coeficientes negativos y fraccionarios, un coeficiente a igual a cero que degenera en una ecuación lineal, y raíces complejas cuando el discriminante es negativo. También resulta útil en trabajo aplicado: los ingenieros usan el discriminante para decidir si dos curvas de diseño cuadráticas se cortan alguna vez, los economistas usan el vértice para localizar el precio que maximiza el beneficio en un modelo de ingresos menos costes, y los fotógrafos lo usan para encontrar el foco de una parábola. No se sube nada, cada cálculo ocurre en tu navegador y la respuesta aparece mientras escribes en lugar de esperar a que pulses un botón.",
+  "whatIs": "Una ecuación de segundo grado es cualquier ecuación polinómica de grado dos, que en forma normal se escribe ax² + bx + c = 0, donde a, b y c son coeficientes reales y a no es cero. Su gráfica es una parábola, y las soluciones, llamadas raíces, son exactamente los puntos donde esa parábola corta o toca el eje horizontal. La fórmula general dice que las raíces son x = (−b ± √(b² − 4ac)) / (2a). Todo lo interesante está escondido dentro del discriminante D = b² − 4ac, y su signo decide por completo la naturaleza de la solución. Si D es mayor que cero, la parábola corta el eje dos veces y hay dos raíces reales distintas, x₁ y x₂. Si D es igual a cero, la parábola toca el eje en un único punto de giro, lo que da una raíz real múltiple en el vértice. Si D es menor que cero, la parábola nunca alcanza el eje, así que no hay raíces reales y las dos raíces complejas conjugadas se obtienen evaluando la raíz cuadrada de un número negativo como un valor imaginario. Tres magnitudes más se derivan de los mismos coeficientes. El vértice está en x = −b/(2a), con un valor de y que se obtiene sustituyendo de vuelta, y es donde la parábola alcanza su máximo o su mínimo según el signo de a. El eje de simetría es la recta vertical x = −b/(2a). La suma de las raíces es −b/a y el producto es c/a, y estos dos datos te permiten verificar una solución con rapidez o construirla cuando solo conoces las raíces. Cuando a es cero la ecuación ya no es de segundo grado, sino que se reduce a la ecuación lineal bx + c = 0 con raíz −c/b, y cuando todos los coeficientes son cero la ecuación es una identidad que satisface cualquier valor de x. Tratar esos casos degenerados de forma explícita importa, porque dividir entre 2a cuando a es cero produce un resultado indefinido en lugar de la respuesta lineal correcta.",
+  "howToUse": [
+    "Abre la Calculadora de ecuaciones de segundo grado. Todo se ejecuta en tu navegador, así que ninguna ecuación ni dato se sube a ningún servidor.",
+    "Introduce el coeficiente a en el campo de x², luego b en el campo de x y c en el campo constante. Los espacios alrededor del signo menos no son problema, y la herramienta acepta decimales y números negativos.",
+    "Lee primero el discriminante que se muestra. Un valor positivo significa dos raíces reales distintas, cero significa una raíz real múltiple y un valor negativo significa que no hay raíces reales sino un par complejo conjugado.",
+    "Comprueba las raíces que aparecen en el panel de resultados y sigue después el desarrollo paso a paso para ver la sustitución en la fórmula general, en lugar de copiar el número sin entenderlo.",
+    "Usa el vértice, el eje de simetría y la forma factorizada para dibujar la parábola o para confirmar tu propio álgebra, ya que todo ello sale de los mismos tres coeficientes.",
+    "Verifica con las comprobaciones de suma y producto, que indican si las raíces suman −b/a y multiplican a c/a. Si alguna falla, hay una errata en algún valor introducido.",
+    "Copia la solución o el desarrollo completo en tus apuntes o informe, y recuerda indicar la restricción del dominio si la ecuación procede de una raíz cuadrada o de una expresión racional."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué me dice el discriminante sobre una ecuación de segundo grado?",
+      "a": "El discriminante D = b² − 4ac te indica la naturaleza de las raíces antes de calcularlas, y por eso es lo primero que deberías calcular. Si D es mayor que cero la ecuación tiene dos raíces reales distintas y la parábola corta el eje horizontal dos veces. Si D es igual a cero hay exactamente una raíz real, repetida dos veces, y la parábola toca el eje en su punto de giro, que es el vértice. Si D es menor que cero no hay raíces reales en absoluto, porque la parábola se abre en dirección contraria al eje, y las dos soluciones forman un par complejo conjugado de la forma a + bi y a − bi. La magnitud de D también mide cuán separadas están las raíces: cuanto mayor es D, más separadas se colocan las dos soluciones. Calcular primero el discriminante suele ser más rápido que sustituir en la fórmula y encontrarse con una raíz cuadrada negativa a mitad del proceso."
+    },
+    {
+      "q": "¿Por qué mi ecuación de segundo grado no tiene raíces reales si veo que la parábola corta el eje?",
+      "a": "Esto casi siempre significa que a es negativo, que tu gráfica tiene una escala incorrecta o que has intercambiado un coeficiente. Una parábola solo corta el eje horizontal si se abre hacia arriba, es decir, si a es positivo, y solo lo toca si a es positivo y D es igual a cero. Si a es negativo la parábola se abre hacia abajo y se mantiene completamente por debajo del eje cuando D es menor que cero, lo cual es matemáticamente coherente aunque tu dibujo parezca cortar porque los ejes no están a escala. Comprueba primero que no hayas intercambiado b y c, porque ese error produce una gráfica de aspecto plausible con las raíces equivocadas. Confirma también que no omitiste el signo menos delante de un coeficiente negativo, un despiste muy común al copiar de un libro."
+    },
+    {
+      "q": "¿Cómo resuelvo una ecuación de segundo grado cuando a vale cero?",
+      "a": "Cuando a es igual a cero la ecuación ax² + bx + c = 0 ya no es de segundo grado porque desaparece el término al cuadrado. Se reduce a la ecuación lineal bx + c = 0, que tiene la única solución x = −c/b, siempre que b tampoco sea cero. Este es exactamente el caso en el que aplicar a ciegas la fórmula general falla, porque divide entre 2a y por tanto entre cero, produciendo un resultado indefinido o infinito en lugar de la respuesta correcta. Si a y b son ambos cero, la ecuación se convierte en la identidad c = 0: si c también es cero, cualquier número real es solución, y si c no es cero no hay soluciones. La mayoría de las calculadoras, incluida esta, detectan estos casos degenerados automáticamente e indican cuál de las tres situaciones se aplica en lugar de devolver una división por cero."
+    },
+    {
+      "q": "¿Puedo usar la fórmula general con cualquier ecuación de segundo grado?",
+      "a": "Puedes usarla con cualquier ecuación que sea realmente de segundo grado, es decir, con coeficiente a distinto de cero. Lo que no puedes hacer es aplicarla directamente a una ecuación que todavía no está en forma normal ax² + bx + c = 0. Una ecuación como x² + 6 = 5x debe reordenarse primero para que todos los términos queden en un mismo lado, dando x² − 5x + 6 = 0. Una ecuación con fracciones debe limpiarse de denominadores antes, por ejemplo x²/3 − x = 2 se convierte en x² − 3x = 6. Una ecuación con una raíz cuadrada, con una fracción que contiene x o con un exponente distinto de dos no es de segundo grado en absoluto y la fórmula no se aplica, así que hace falta una sustitución u otro método. La fórmula también funciona numéricamente con cualquier coeficiente real, así que puedes introducir decimales o números grandes directamente."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre la fórmula general, completar el cuadrado y factorizar?",
+      "a": "Los tres métodos producen las mismas raíces, y la diferencia es cuánto te enseñan. La fórmula general es un procedimiento mecánico que funciona con toda ecuación de segundo grado, incluidas las que no se pueden factorizar con números enteros, lo que la convierte en el enfoque general más seguro y en el recurso al que recurrir en un examen. Completar el cuadrado reescribe la ecuación como (x − h)² = k, lo que revela el vértice directamente y te muestra por qué el discriminante controla la existencia de raíces reales, aunque implica más álgebra e introduce fracciones con facilidad. Factorizar escribe la ecuación como (x − x₁)(x − x₂) = 0, que da las raíces más rápido cuando los números son enteros y enseña la estructura detrás de todo el método, pero falla por completo cuando las raíces son irracionales o complejas. Completar el cuadrado es el puente conceptual entre los otros dos, y por eso merece la pena trabajarlo a mano al menos una vez."
+    },
+    {
+      "q": "¿Por qué mis raíces salen como números complejos?",
+      "a": "Obtienes raíces complejas precisamente cuando el discriminante es negativo, es decir, cuando b² − 4ac es menor que cero. Eso no es un error de la herramienta ni un signo que hayas introducido mal: es la respuesta matemáticamente correcta para una ecuación cuya parábola nunca corta el eje horizontal. Las raíces tienen la forma a + bi y a − bi, donde b no es cero e i es la unidad imaginaria. En la mayoría de los contextos escolares eso significa que la ecuación no tiene solución real, y ese es el resultado que debes reportar. Las raíces complejas aparecen de forma legítima en campos como la ingeniería eléctrica, donde describen comportamientos oscilatorios e impedancia de circuitos, y en la mecánica cuántica, donde no existen soluciones con valores reales. Si esperabas números reales, vuelve a comprobar por separado b² y 4ac, porque un pequeño fallo aritmético a menudo cambia el signo del discriminante."
+    }
+  ],
+  "keywords": [
+    "calculadora de ecuaciones de segundo grado",
+    "resolver ecuacion de segundo grado",
+    "ax2+bx+c=0",
+    "hallar las raices cuadratica",
+    "formula general cuadratica",
+    "calculadora del discriminante",
+    "resolver para x",
+    "raices reales y complejas",
+    "completar el cuadrado",
+    "vertice de la parabola",
+    "eje de simetria",
+    "suma y producto de las raices",
+    "factorizar ecuacion cuadratica",
+    "calculadora de algebra online",
+    "ecuacion cuadratica paso a paso",
+    "interseccion de parabolas",
+    "dos raices reales",
+    "raiz doble",
+    "calculadora de algebra gratis",
+    "desarrollo ecuacion cuadratica"
+  ],
+  "examples": [
+    {
+      "input": "a = 1, b = −5, c = 6",
+      "calculation": "D = 25 − 24 = 1, luego x = (5 ± 1) / 2",
+      "result": "x₁ = 3, x₂ = 2 — forma factorizada (x − 3)(x − 2) = 0"
+    },
+    {
+      "input": "a = 2, b = −4, c = 2",
+      "calculation": "D = 16 − 16 = 0, luego x = 4 / 4",
+      "result": "x = 2 — una raíz real múltiple, la parábola toca el eje en (2, 0)"
+    },
+    {
+      "input": "a = 1, b = 2, c = 5",
+      "calculation": "D = 4 − 20 = −16, así que √(−16) = 4i, x = (−2 ± 4i) / 2",
+      "result": "x = −1 + 2i, x = −1 − 2i — sin raíces reales"
+    }
+  ]
+}

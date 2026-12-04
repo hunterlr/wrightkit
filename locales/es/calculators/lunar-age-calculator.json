@@ -1,0 +1,54 @@
+{
+  "title": "Calculadora de Edad Lunar",
+  "seoTitle": "Calculadora de Edad Lunar",
+  "seoDescription": "Encuentra tu edad lunar según el calendario lunar chino tradicional. Introduce tu fecha de nacimiento y descubre tu edad tanto en años gregorianos como lunares.",
+  "seoKeywords": "calculadora de edad lunar, calendario lunar chino, edad lunar, edad china, edad tradicional, cumpleaños lunar, calculadora de año lunar, edad del zodiaco chino, convertidor de calendario lunar, cálculo de edad de Asia Oriental",
+  "intro": "El Calculador de Edad Lunar determina tu edad según el sistema tradicional del calendario lunar chino. A diferencia del método gregoriano occidental que cuenta la edad desde la fecha de nacimiento, el cómputo tradicional de edad del este asiático considera que una persona tiene un año al nacer y añade un año en cada Año Nuevo Lunar. Esta calculadora te ayuda a encontrar rápidamente tu edad lunar para celebraciones culturales, reuniones familiares o curiosidad personal. Simplemente ingresa tu fecha de nacimiento gregoriana, y la herramienta calcula tanto tu edad lunar tradicional como tu edad internacional una al lado de la otra.",
+  "whatIs": "La edad lunar, también conocida como el sistema de cálculo de edad de Asia Oriental, es un método tradicional para calcular la edad utilizado en China, Corea y otros países de Asia Oriental. En este sistema, una persona se considera que tiene un año al nacer, reflejando el tiempo pasado en el útero, y todos envejecen juntos en el Año Nuevo Lunar (también llamado Año Nuevo Chino o Festival de Primavera), en lugar de en cumpleaños individuales. Esto significa que tu edad lunar puede ser uno o dos años mayor que tu edad internacional. Por ejemplo, si naciste el 15 de enero de 2000 y el Año Nuevo Lunar cae el 24 de enero de 2000, tu edad lunar aumentaría en esa fecha del Año Nuevo Lunar en 2000. El calendario lunar se basa en los ciclos de la luna, con cada mes comenzando el día de la luna nueva. Un año lunar consta de 12 o 13 meses lunares (aproximadamente 354 o 384 días), razón por la cual el Año Nuevo Lunar cae en una fecha gregoriana diferente cada año, generalmente entre el 21 de enero y el 20 de febrero. Comprender tu edad lunar es importante para muchos contextos culturales y tradicionales, incluida la determinación de la compatibilidad en la astrología china, la celebración de cumpleaños importantes como el 60.º año (un ciclo zodiacal completo) y la participación en costumbres tradicionales que hacen referencia a la edad lunar.",
+  "howToUse": [
+    "Seleccione o introduzca su fecha de nacimiento gregoriana (solar) utilizando el selector de fecha proporcionado",
+    "La herramienta detecta automáticamente si ya has tenido tu cumpleaños en el año calendario gregoriano actual.",
+    "La calculadora determina la fecha del Año Nuevo Lunar para tu año de nacimiento y cada año posterior.",
+    "Su edad lunar se muestra junto a su edad internacional para una fácil comparación",
+    "Utiliza los resultados para planificar celebraciones tradicionales o rellenar formularios que requieran la edad lunar"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre la edad lunar y la edad internacional?",
+      "a": "La edad internacional, también llamada edad occidental, cuenta el número exacto de años desde tu cumpleaños: tienes cero al nacer y ganas un año en cada cumpleaños. La edad lunar comienza en uno al nacer y aumenta en uno en cada Año Nuevo Lunar, lo que la hace típicamente de uno a dos años mayor que tu edad internacional. Esta diferencia existe porque la edad lunar refleja la perspectiva cultural tradicional de Asia Oriental de que el tiempo en el útero cuenta como el primer año de vida, y que todos envejecen colectivamente con el ciclo del calendario lunar en lugar de individualmente."
+    },
+    {
+      "q": "¿Por qué el calendario lunar tiene meses bisiestos?",
+      "a": "El calendario lunar se basa en los ciclos lunares: cada mes tiene aproximadamente 29.5 días, lo que hace que un año lunar de 12 meses sea de aproximadamente 354 días, unos 11 días más corto que el año solar de 365.25 días. Para evitar que el calendario lunar se desvíe demasiado de las estaciones, se agrega un mes bisiesto (intercalar) aproximadamente cada tres años. Esto asegura que el Año Nuevo Lunar siempre caiga entre finales de enero y mediados de febrero, manteniendo el calendario lunar alineado con el año solar y las estaciones agrícolas."
+    },
+    {
+      "q": "¿Puedo usar esta calculadora para la edad lunar coreana u otras de Asia Oriental?",
+      "a": "Sí, esta calculadora sigue el sistema tradicional de cálculo de edad de Asia Oriental compartido por China, Corea, Japón, Vietnam y otros países influenciados por la cultura china. Aunque las costumbres específicas pueden variar ligeramente según el país, el principio fundamental de comenzar en uno y envejecer en el Año Nuevo Lunar es consistente. Tenga en cuenta que Corea del Sur cambió oficialmente a la edad internacional con fines legales en 2023, pero la edad lunar tradicional todavía se usa en muchos contextos familiares y culturales."
+    },
+    {
+      "q": "¿Qué tan preciso es el cálculo de la edad lunar para bebés nacidos cerca del Año Nuevo Lunar?",
+      "a": "Los bebés nacidos en las semanas previas al Año Nuevo Lunar pueden cumplir dos años en edad lunar a los pocos días de nacer según el sistema tradicional. Por ejemplo, un bebé nacido un día antes del Año Nuevo Lunar sería considerado de un año al nacer, y luego cumpliría dos años al día siguiente cuando llegue el Año Nuevo Lunar. Esta es una característica única del sistema de cálculo de edad de Asia Oriental y puede provocar diferencias significativas entre la edad lunar y la internacional para niños muy pequeños nacidos en enero o febrero."
+    }
+  ],
+  "keywords": [
+    "calculadora de edad lunar",
+    "edad lunar china",
+    "cómputo de edad de Asia Oriental",
+    "calendario lunar",
+    "edad del Año Nuevo chino",
+    "edad tradicional",
+    "edad lunar coreana"
+  ],
+  "examples": [
+    {
+      "input": "Fecha de nacimiento solar: 15/05/1990",
+      "calculation": "Convertir al calendario lunar, calcular años",
+      "result": "Edad lunar: 35 (agrega ~1 año a la edad solar)"
+    },
+    {
+      "input": "Fecha de nacimiento: 2000-01-01",
+      "calculation": "Convertir al calendario lunar, calcular años",
+      "result": "Edad lunar: 27 (el año lunar comienza más tarde)"
+    }
+  ]
+}

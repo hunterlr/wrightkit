@@ -1,0 +1,57 @@
+{
+  "title": "Markdown-Editor",
+  "intro": "Willkommen zu unserem kostenlosen Online-Markdown-Editor — dem ultimativen Werkzeug zum Schreiben, Bearbeiten und Vorschauen von Markdown in Echtzeit. Ob Sie Blogbeiträge entwerfen, Dokumentationen schreiben, README-Dateien verfassen oder Inhalte für Ihre Website formatieren — dieser Editor bietet ein nahtloses Live-Vorschau-Erlebnis mit Syntaxhervorhebung, Toolbar-Verknüpfungen und sofortigem HTML-Rendering. Keine Softwareinstallation erforderlich — öffnen Sie einfach Ihren Browser, beginnen Sie zu tippen und sehen Sie Ihre formatierte Ausgabe sofort. Perfekt für Entwickler, technische Autoren, Content-Ersteller und alle, die effizient mit Markdown arbeiten müssen.",
+  "whatIs": "Markdown ist eine leichte Auszeichnungssprache, die 2004 von John Gruber entwickelt wurde und es Ihnen ermöglicht, einfachen Text mit einer einfachen Syntax zu formatieren. Sie hat sich zum Standardformat für das Schreiben von Dokumentationen auf GitHub, README-Dateien, Forenbeiträgen, Blogartikeln und unzähligen anderen Plattformen entwickelt. Unser Markdown-Editor ist eine browserbasierte Anwendung, mit der Sie Markdown-Syntax schreiben und sofort die gerenderte Ausgabe nebeneinander sehen können. Er unterstützt alle standardmäßigen Markdown-Funktionen, darunter Überschriften, fetten und kursiven Text, geordnete und ungeordnete Listen, Codeblöcke mit Syntaxhervorhebung, Blockzitate, horizontale Linien, Links, Bilder und Tabellen. Zusätzlich unterstützt es erweiterte Funktionen wie Aufgabenlisten, durchgestrichenen Text und Emoji-Kurzcodes. Der Editor verfügt über ein Live-Vorschaufenster, das sich während der Eingabe in Echtzeit aktualisiert, eine Formatierungssymbolleiste für allgemeine Operationen, Zeilennummern, Wortanzahl und die Möglichkeit, Ihre Arbeit als Markdown oder HTML zu exportieren. Egal, ob Sie ein Anfänger sind, der die Markdown-Syntax lernt, oder ein erfahrener Entwickler, der technische Dokumentationen schreibt, dieser Editor optimiert Ihren Arbeitsablauf und macht Desktop-Software überflüssig.",
+  "howToUse": [
+    "Öffnen Sie den Markdown-Editor in Ihrem Browser — keine Registrierung oder Anmeldung erforderlich, um mit dem Schreiben zu beginnen.",
+    "Geben Sie Ihren Markdown-Inhalt im linken Editor-Bereich ein oder fügen Sie ihn ein, indem Sie die standardmäßige Markdown-Syntax verwenden, wie # für Überschriften, **fett**, *kursiv*, - für Listen und `code`.",
+    "Beobachten Sie, wie das Live-Vorschaufenster auf der rechten Seite Ihre Markdown-Formatierung sofort in formatiertes HTML umwandelt, während Sie tippen.",
+    "Verwenden Sie die Symbolleisten-Buttons oben, um schnell gängige Formatierungssyntax einzufügen, ohne sich Tastaturkürzel merken zu müssen.",
+    "Exportieren Sie Ihre fertigen Inhalte mit den Download- oder Kopier-Buttons — speichern Sie als .md-Datei, kopieren Sie HTML oder kopieren Sie die gerenderte Ausgabe.",
+    "Verwenden Sie den Wortzähler und die Lesezeitanzeige, um abzuschätzen, wie lange das Lesen Ihres Inhalts dauern wird."
+  ],
+  "faq": [
+    {
+      "q": "Was ist Markdown und warum sollte ich es verwenden?",
+      "a": "Markdown ist eine leichtgewichtige Auszeichnungssprache, die eine Syntax zur Formatierung von Klartext verwendet, um Text in HTML zu konvertieren. Es wird häufig verwendet, weil es auch in seiner Rohform leicht zu lesen und zu schreiben ist, was es ideal für Dokumentation, Blogbeiträge, Notizen und README-Dateien macht. Im Gegensatz zu komplexen Textverarbeitungsprogrammen sind Markdown-Dateien reine Textdateien, was bedeutet, dass sie portabel, versionskontrollfreundlich und mit jedem Texteditor kompatibel sind. Das macht Markdown ideal für Entwickler, Autoren und alle, die sich auf den Inhalt und nicht auf die Formatierung konzentrieren möchten."
+    },
+    {
+      "q": "Welche Markdown-Funktionen unterstützt dieser Editor?",
+      "a": "Dieser Editor unterstützt alle Standardfunktionen von CommonMark, einschließlich Überschriften (H1-H6), fett und kursiv formatierter Text, geordnete und ungeordnete Listen, Blockzitate, Inline-Code, eingerahmte Codeblöcke mit Syntaxhervorhebung, horizontale Linien, Links und Bilder. Er unterstützt auch erweiterte Funktionen wie Aufgabenlisten, Durchstreichungen, Tabellen und Emoji-Kurzcodes. Der Vorschaubereich rendert all diese Elemente sofort während der Eingabe."
+    },
+    {
+      "q": "Kann ich meinen Markdown in andere Formate exportieren?",
+      "a": "Ja, Sie können Ihren Markdown-Inhalt in mehreren Formaten exportieren. Sie können die rohe Markdown-Datei (.md) herunterladen, das gerenderte HTML-Ausgabe zum Einfügen in Webseiten oder E-Mails kopieren oder den formatierten Text direkt kopieren. Das erleichtert die Übertragung Ihrer Arbeit auf andere Plattformen wie GitHub, Content-Management-Systeme oder E-Mail-Clients."
+    },
+    {
+      "q": "Ist dieser Editor kostenlos nutzbar?",
+      "a": "Ja, dieser Markdown-Editor ist völlig kostenlos und ohne Einschränkungen. Es ist keine Registrierung erforderlich, es gibt keine Wortanzahlbegrenzungen, keine Premium-Funktionen hinter einer Bezahlschranke und keine Wasserzeichen, die Ihrem Inhalt hinzugefügt werden. Sie können ihn so oft Sie möchten für persönliche oder kommerzielle Projekte nutzen."
+    },
+    {
+      "q": "Kann ich diesen Editor offline oder auf mobilen Geräten verwenden?",
+      "a": "Der Editor ist ein webbasiertes Tool, das anfangs in Ihrem Browser geladen werden muss. Sobald es geladen ist, funktioniert die Kernbearbeitungs- und Vorschaufunktionalität jedoch ohne Internetverbindung, da die gesamte Verarbeitung lokal in Ihrem Browser erfolgt. Das responsive Design funktioniert gut auf Tablets und Laptops, aber für die beste Erfahrung auf Mobiltelefonen empfehlen wir die Verwendung eines Geräts mit einem größeren Bildschirm oder den Anschluss einer externen Tastatur."
+    }
+  ],
+  "keywords": [
+    "Markdown-Editor",
+    "Online Markdown",
+    "Markdown-Vorschau",
+    "kostenloses Markdown-Tool",
+    "Markdown zur Vorschau"
+  ],
+  "seoTitle": "Markdown-Editor",
+  "seoDescription": "Markdown ist eine leichte Auszeichnungssprache, die 2004 von John Gruber entwickelt wurde und es Ihnen ermöglicht, einfachen Text mit einer einfachen Syntax zu formatieren.",
+  "seoKeywords": "Markdown-Editor-Vorschau",
+  "examples": [
+    {
+      "input": "MD: # Überschrift\\n**fett** und *kursiv* Text",
+      "calculation": "Markdown parsen → In HTML konvertieren → Live-Vorschau rendern",
+      "result": "Vorschau zeigt H1-Überschrift, fetten und kursiven Text."
+    },
+    {
+      "input": "Tabelle: |Spalte1|Spalte2|\\n|A|B|",
+      "calculation": "Rohr-Syntax parsen → HTML-Tabelle erstellen → Rahmen anwenden",
+      "result": "Gerenderte 2x2-Tabelle mit Kopfzeile"
+    }
+  ]
+}

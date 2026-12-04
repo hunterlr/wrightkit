@@ -1,0 +1,63 @@
+{
+  "title": "Generador de Glassmorfismo CSS",
+  "seoTitle": "Generador de Glassmorfismo CSS",
+  "seoDescription": "Generador de css glassmorphism gratuito en línea.  css, glassmorphism, efecto.",
+  "seoKeywords": "efecto css glassmorphism",
+  "intro": "Crea impresionantes efectos de vidrio esmerilado (glassmorphism) para tus diseños web con nuestro generador gratuito de CSS Glassmorphism en línea. Esta herramienta intuitiva te ayuda a crear hermosos efectos de fondo translúcidos con desenfoque, transparencia y bordes sutiles, la tendencia de diseño glassmorphism popularizada por los sistemas operativos modernos e interfaces web. Simplemente ajusta el radio de desenfoque, la opacidad del fondo, el color del borde y la configuración de sombra para lograr el efecto de vidrio perfecto. Úsalo para construir tarjetas elegantes, barras de navegación, superposiciones modales y elementos de panel que se destaquen. Ya seas diseñador de UI, desarrollador frontend o gerente de producto, este generador te permite prototipar diseños glassmorphism en segundos sin escribir CSS complejo manualmente.",
+  "whatIs": "El Generador de CSS Glassmorphism es una herramienta de diseño especializada que crea código CSS implementando el patrón de diseño glassmorphism. Glassmorphism es un estilo visual caracterizado por efectos de vidrio esmerilado: fondos semitransparentes con un efecto de desenfoque aplicado al contenido detrás de ellos, creando profundidad y jerarquía visual. La técnica principal utiliza backdrop-filter: blur() combinado con un color de fondo semitransparente y un borde blanco sutil para simular la apariencia de vidrio esmerilado. Esta tendencia de diseño fue popularizada por macOS Big Sur y Windows 11, y desde entonces se ha convertido en un elemento básico del diseño web moderno. Nuestro generador proporciona un control detallado sobre cada aspecto del efecto: intensidad de desenfoque (desde 2px sutil hasta 30px dramático), color de fondo y opacidad, grosor y color del borde, radio de borde y sombra de caja. El CSS generado incluye -webkit-backdrop-filter para compatibilidad con Safari junto con la propiedad estándar backdrop-filter. La herramienta proporciona una vista previa en tiempo real con un fondo de muestra para que puedas ver exactamente cómo se verá tu efecto de vidrio al superponerlo sobre diferentes tipos de contenido.",
+  "howToUse": [
+    "Abre el Generador de CSS Glassmorphism: funciona completamente en tu navegador sin necesidad de instalación.",
+    "Ajusta el control deslizante de desenfoque para controlar la intensidad del esmerilado: valores más altos crean más desenfoque y un aspecto esmerilado.",
+    "Configura el color de fondo y la opacidad usando el selector de color: el blanco semitransparente o los colores claros funcionan mejor para el efecto de vidrio.",
+    "Personaliza el borde eligiendo un borde blanco sutil o de color claro para mejorar la apariencia del borde de vidrio.",
+    "Configure el radio de borde para adaptarse a sus necesidades de diseño — las esquinas redondeadas son típicas en las tarjetas de glassmorphism.",
+    "Agregue una sombra sutil para dar profundidad y copie el CSS generado para usarlo en su proyecto."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el glassmorphism en el diseño de UI?",
+      "a": "Glassmorphism es un estilo de diseño visual que imita los efectos de vidrio esmerilado en interfaces de usuario. Presenta capas de fondo semitransparentes con efectos de desenfoque (backdrop-filter: blur()) aplicados al contenido detrás de ellas, creando una sensación de profundidad y jerarquía en capas. El estilo típicamente utiliza fondos claros y semitransparentes, bordes blancos sutiles y sombras suaves. Fue popularizado por macOS Big Sur de Apple y se ha convertido en una tendencia de diseño ampliamente adoptada en interfaces web y móviles."
+    },
+    {
+      "q": "¿El Generador de CSS Glassmorphism es gratuito?",
+      "a": "Sí, esta herramienta es completamente gratuita, no requiere creación de cuenta, no tiene límites de uso ni funciones premium. Puede generar efectos de glassmorphism ilimitados y usar el CSS generado en cualquier proyecto — personal, comercial o empresarial — sin restricciones de licencia ni requisitos de atribución."
+    },
+    {
+      "q": "¿Qué navegadores soportan el desenfoque con backdrop-filter?",
+      "a": "backdrop-filter es compatible con Chrome 76+, Edge 76+, Firefox 103+, Safari 9+ (con prefijo -webkit-), y Opera 64+. Para versiones anteriores de Firefox, es posible que deba habilitar la bandera en about:config. El CSS generado incluye -webkit-backdrop-filter para máxima compatibilidad. Como alternativa, considere establecer un color de fondo ligeramente más opaco para navegadores sin soporte de backdrop-filter."
+    },
+    {
+      "q": "¿Puedo usarlo en proyectos comerciales?",
+      "a": "Absolutamente. Todo el código CSS generado por esta herramienta se puede usar en cualquier proyecto sin restricciones. No hay problemas de derechos de autor, no se requiere atribución ni hay limitaciones en el uso comercial. Puede usar el resultado con confianza en trabajos para clientes, productos SaaS, plantillas y cualquier otro contexto profesional."
+    },
+    {
+      "q": "¿Cómo optimizar el rendimiento del glassmorphism?",
+      "a": "Los valores grandes de radio de desenfoque y múltiples elementos apilados con backdrop-filter pueden causar problemas de rendimiento en dispositivos de gama baja. Las mejores prácticas incluyen mantener los valores de desenfoque por debajo de 20px, limitar el número de elementos con backdrop-filter en pantalla simultáneamente, usar will-change: transform para promover elementos a su propia capa de GPU y probar en dispositivos objetivo. Para dispositivos móviles, considere reducir el radio de desenfoque o proporcionar un fallback mediante media query con mayor opacidad y sin desenfoque."
+    },
+    {
+      "q": "¿Se mantienen privados mis datos de diseño?",
+      "a": "Sí, se garantiza la privacidad total. Todo el procesamiento ocurre localmente en su navegador usando JavaScript. Ningún valor de color, configuración de desenfoque o dato de diseño se transmite jamás a ningún servidor. La herramienta funciona completamente sin conexión una vez cargada, asegurando que sus elecciones de diseño permanezcan en su dispositivo en todo momento."
+    }
+  ],
+  "keywords": [
+    "css",
+    "morfismo del vidrio",
+    "efecto",
+    "generador de css glassmorphism",
+    "gratuito en línea",
+    "herramienta de navegador",
+    "sin registro"
+  ],
+  "examples": [
+    {
+      "input": "Fondo: rgba(255,255,255,0.15), Desenfoque: 12px, Borde: 1px solid rgba(255,255,255,0.25)",
+      "calculation": "Fondo blanco semitransparente → Desenfoque de fondo 12px → Borde sutil → Efecto vidrio",
+      "result": "background:rgba(255,255,255,0.15); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,0.25)"
+    },
+    {
+      "input": "Modo oscuro: fondo rgba(0,0,0,0.3), desenfoque: 16px, sombra: 0 8px 32px rgba(0,0,0,0.3)",
+      "calculation": "Oscuro semitransparente → Desenfoque fuerte → Sombra profunda → Vidrio oscuro",
+      "result": "background:rgba(0,0,0,0.3); backdrop-filter:blur(16px); box-shadow:0 8px 32px rgba(0,0,0,0.3)"
+    }
+  ]
+}

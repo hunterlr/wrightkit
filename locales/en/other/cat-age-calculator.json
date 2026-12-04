@@ -1,0 +1,58 @@
+{
+  "title": "Cat Age Calculator",
+  "seoTitle": "Cat Age Calculator",
+  "seoDescription": "Free cat age calculator with life-stage breakdown. Convert your cat's age to human years accurately using the latest feline aging research.",
+  "seoKeywords": "cat age calculator, cat years to human years, feline age converter, kitten age chart, indoor cat age, cat life stages, senior cat age, cat aging",
+  "intro": "Your 12-year-old indoor cat is not 84 in human years — they are closer to 64, and feline aging follows a completely different curve than dogs. Cats mature very fast in the first two years (reaching human-equivalent age 24 by year 2), then age at a steady 4 human years per cat year after that. Indoor cats live significantly longer than outdoor cats — often 15-20 years compared to 5-10 for outdoor cats. Our cat age calculator gives you an accurate human-age equivalent and tells you exactly which life stage your feline companion is in, from mischievous kitten to wise elder.",
+  "whatIs": "Cat aging is characterized by an extremely rapid first two years followed by a steady, predictable pace. A 1-year-old cat equals roughly a 15-year-old human teenager, and a 2-year-old cat reaches the equivalent of a 24-year-old adult. Each additional cat year adds about 4 human years. This is more linear than dog aging because cats do not vary dramatically in size by breed the way dogs do — a Maine Coon and a Siamese age at roughly similar rates. The life stage model defines: kitten (0-6 months), junior (7 months - 2 years), prime (3-6 years), mature (7-10 years), senior (11-14 years), and geriatric (15+ years). Understanding these stages helps you provide age-appropriate nutrition, veterinary care, and environmental enrichment.",
+  "howToUse": [
+    "Enter your cat's current age in years and months, or select their birth date if known.",
+    "Indicate whether your cat is indoor, outdoor, or both — this affects their life expectancy.",
+    "Click Calculate to see your cat's human-age equivalent.",
+    "Review the life stage classification to understand your cat's current developmental phase.",
+    "Use the result to guide veterinary visit frequency, diet formulation, and play/exercise levels."
+  ],
+  "faq": [
+    {
+      "q": "How is cat aging different from dog aging?",
+      "a": "Cats age faster than dogs in the first year but slower after age 2. A 2-year-old cat (24 human years) is developmentally further along than a 2-year-old medium dog (24 human years as well, but small dogs are only 24 while large dogs are also 24). However, by age 10, an indoor cat equals about 56 human years while a 10-year-old small dog equals 56 and a large dog equals 75. Cats are more uniform in their aging across breeds compared to dogs."
+    },
+    {
+      "q": "Do indoor and outdoor cats age differently?",
+      "a": "While the biological aging rate is similar, indoor cats live much longer on average — 15-20 years versus 5-10 years for outdoor cats. Outdoor cats face dramatically higher risks from traffic, predators, infectious diseases (FIV, FeLV), poisoning, and harsh weather. The calculator adjusts its life expectancy display and geriatric threshold based on lifestyle. An indoor cat at age 12 is a healthy senior, while an outdoor cat at 12 is exceptionally old and needs geriatric-level veterinary care."
+    },
+    {
+      "q": "At what age is a cat considered senior?",
+      "a": "Cats enter senior status at around 11 years (roughly 60 human years). Geriatric status begins at 14-15 years (about 73+ human years). Senior cats should have veterinary checkups every 6 months instead of annually. Watch for signs of age-related conditions: hyperthyroidism, chronic kidney disease, arthritis, and dental disease all become increasingly common after age 10. The calculator flags when your cat crosses into these critical stages so you can adjust care proactively."
+    },
+    {
+      "q": "My cat is 20 years old — is that unusual?",
+      "a": "A 20-year-old cat is wonderful and rare — equivalent to about 96 human years. The oldest confirmed cat lived to 38 years. Cats reaching 20+ are exceptional and typically benefit from senior-specific care: more frequent vet visits, softer food formats, heated resting areas, and litter boxes with lower sides for easy access. Our calculator treats 15+ as geriatric and adjusts its recommendations accordingly."
+    }
+  ],
+  "disclaimer": "This calculator provides age equivalents based on general veterinary guidelines. Individual cats age at different rates based on breed, genetics, lifestyle, and health history. Always consult your veterinarian for care recommendations.",
+  "keywords": [
+    "cat age calculator",
+    "cat years",
+    "feline aging",
+    "kitten development",
+    "senior cat"
+  ],
+  "examples": [
+    {
+      "input": "Indoor cat, age 3",
+      "calculation": "24 (first two years) + 1 × 4 = 28 human years",
+      "result": "A 3-year-old cat is equivalent to a young adult human of 28 — in their prime."
+    },
+    {
+      "input": "Indoor cat, age 12",
+      "calculation": "24 (first two years) + 10 × 4 = 64 human years",
+      "result": "A 12-year-old indoor cat is a healthy senior equivalent to a 64-year-old human."
+    },
+    {
+      "input": "Outdoor cat, age 8",
+      "calculation": "24 (first two years) + 6 × 4 = 48 human years",
+      "result": "An 8-year-old outdoor cat is middle-aged at 48 human years, but with a shorter overall life expectancy due to outdoor risks."
+    }
+  ]
+}

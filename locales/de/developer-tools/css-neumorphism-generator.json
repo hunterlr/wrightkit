@@ -1,0 +1,64 @@
+{
+  "title": "CSS-Neumorphismus-Generator",
+  "seoTitle": "CSS-Neumorphismus-Generator",
+  "seoDescription": "Kostenloser Online-CSS-Neumorphismus-Generator.  css, Neumorphismus, weich, Benutzeroberfläche.",
+  "seoKeywords": "CSS Neumorphismus Weiche Benutzeroberfläche",
+  "intro": "Gestalten Sie wunderschöne Soft-UI-Elemente mit unserem kostenlosen Online-CSS-Neumorphismus-Generator. Erstellen Sie elegante, extrudiert wirkende Schnittstellenkomponenten, die mithilfe sorgfältig positionierter heller und dunkler Schatten aus dem Hintergrund hervorzutreten oder in ihn einzusinken scheinen. Neumorphismus, auch als Soft UI bekannt, ist ein Designtrend, der Minimalismus mit taktilen, dreidimensionalen Elementen kombiniert. Mit diesem Generator können Sie Schaltflächen, Karten, Eingabefelder, Kippschalter und andere UI-Komponenten mit authentischem neumorphem Stil erstellen. Passen Sie den Schattenabstand, den Unschärferadius, die Farben der hellen und dunklen Schatten sowie den Hintergrund an, um den perfekten Soft-Effekt zu erzielen, der zu Ihrem Designsystem passt.",
+  "whatIs": "Der CSS-Neumorphismus-Generator erstellt Cascading Style Sheets-Code, der den Neumorphismus-Designstil (weiches UI) implementiert. Neumorphismus zeichnet sich durch Elemente aus, die aus der Hintergrundoberfläche herausragen oder in sie hineingedrückt erscheinen, erreicht durch den strategischen Einsatz von zwei Box-Schatten: einem hellen Schatten auf einer Kante und einem dunklen Schatten auf der gegenüberliegenden Kante. Der Schlüssel zu echtem Neumorphismus ist die Verwendung einer Hintergrundfarbe, die der Elementfarbe entspricht, wodurch die Illusion entsteht, dass Element und Hintergrund aus demselben Material bestehen. Unser Generator bietet vollständige Kontrolle über die Schatteneigenschaften, einschließlich Abstand, Unschärferadius, Ausdehnung und Deckkraft für sowohl helle als auch dunkle Schatten. Er steuert auch die Hintergrundfarbe des Elements, den Randradius und die Gesamtabmessungen. Der generierte CSS erzeugt subtile, elegante Effekte, die am besten mit weichen, gedeckten Farbpaletten funktionieren.",
+  "howToUse": [
+    "Öffnen Sie den CSS Neumorphism Generator in Ihrem Browser — keine Einrichtung oder Konto erforderlich.",
+    "Stellen Sie die grundlegende Hintergrundfarbe ein — Neumorphismus funktioniert am besten mit sanften, gedämpften Tönen wie hellem Grau oder Pastellfarben.",
+    "Passen Sie die Position und Farbe des Lichtschattens an — typischerweise ein hellerer Farbton des Hintergrunds, der oben links platziert ist.",
+    "Konfiguriere den dunklen Schatten — verwende einen dunkleren Farbton des Hintergrunds, positioniert unten rechts, um Tiefe zu erzeugen.",
+    "Feinabstimmung des Schattenabstands, des Weichzeichnungsradius und der Ausbreitung, um zu steuern, wie stark der 3D-Extrusionseffekt erscheint.",
+    "Legen Sie den Rahmenradius für Ihre Elementform fest und kopieren Sie den generierten CSS-Code in Ihr Projekt."
+  ],
+  "faq": [
+    {
+      "q": "Was ist Neumorphismus im UI-Design?",
+      "a": "Neumorphismus (Soft UI) ist ein Designstil, bei dem Benutzeroberflächenelemente so aussehen, als würden sie aus dem Hintergrund herausragen oder in ihn hineingedrückt werden, als wären sie aus demselben Material gefertigt. Er verwendet gepaarte helle und dunkle Schatten auf einer passenden Hintergrundfarbe, um einen weichen, dreidimensionalen Effekt zu erzeugen. Der Stil betont Minimalismus und verleiht flachen Oberflächen taktile Tiefe. Er gewann 2019–2020 an Popularität und wird häufig für Karten, Schaltflächen und Formularsteuerelemente verwendet."
+    },
+    {
+      "q": "Ist der Neumorphismus Generator kostenlos nutzbar?",
+      "a": "Ja, dieses Tool ist völlig kostenlos, ohne Kontoanmeldung, ohne Nutzungsbeschränkungen und ohne Premium-Funktionen. Der gesamte generierte CSS-Code kann in persönlichen und kommerziellen Projekten ohne Einschränkungen oder Namensnennung verwendet werden."
+    },
+    {
+      "q": "Welche Farben eignen sich am besten für Neumorphismus?",
+      "a": "Neumorphismus funktioniert am besten mit weichen, gedämpften Farben – helle Grautöne, Pastelltöne und gebrochenes Weiß sind ideal. Die Hintergrundfarbe sollte entsättigt und relativ hell sein. Vermeiden Sie rein weiße oder rein schwarze Hintergründe, da sie nicht genügend Tonwertumfang bieten, damit Schatten sichtbar sind. Die Schattenfarben sollten hellere und dunklere Variationen derselben Grundfarbe sein."
+    },
+    {
+      "q": "Welche Barrierefreiheitsbedürfnisse gibt es bei Neumorphismus?",
+      "a": "Neumorphismus kann aufgrund des geringen Kontrasts zwischen Elementen und Hintergründen Herausforderungen für die Barrierefreiheit darstellen. Die weichen Schatteneffekte bieten möglicherweise keine ausreichende visuelle Unterscheidung für Benutzer mit Sehbehinderungen. Um die Barrierefreiheit zu verbessern, stellen Sie sicher, dass interaktive Elemente klare Fokuszustände haben, verwenden Sie zusätzliche visuelle Hinweise jenseits von Schatten und testen Sie mit Kontrastprüfwerkzeugen."
+    },
+    {
+      "q": "Kann ich Neumorphismus mit anderen Designstilen kombinieren?",
+      "a": "Ja, Neumorphismus kann mit Flat Design, Glassmorphism oder Material Design Elementen für gemischte Oberflächen kombiniert werden. Verwenden Sie es jedoch sparsam — die Anwendung von Neumorphismus auf jedes Element kann einen eintönigen Look erzeugen. Reservieren Sie es für wichtige interaktive Elemente wie primäre Schaltflächen, hervorgehobene Karten oder Kippschalter, wo der 3D-Effekt eine funktionale Bedeutung hat."
+    },
+    {
+      "q": "Benötigt dieses Tool eine Internetverbindung?",
+      "a": "Nein, sobald die Seite geladen ist, erfolgt die gesamte Verarbeitung lokal in Ihrem Browser mit JavaScript. Es werden keine Daten an einen Server gesendet, und das Tool funktioniert offline. Ihre Farbauswahl und Designkonfigurationen bleiben auf Ihrem Gerät privat."
+    }
+  ],
+  "keywords": [
+    "CSS",
+    "Neumorphismus",
+    "weich",
+    "UI",
+    "CSS Neumorphismus Generator",
+    "kostenlos online",
+    "Browser-Tool",
+    "keine Anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "Hintergrund: #e0e5ec, Heller Schatten: #ffffff bei -5px -5px, Dunkler Schatten: #a3b1c6 bei 5px 5px, Unschärfe: 10px",
+      "calculation": "Einzelne Hintergrundfarbe → Heller Schatten oben-links → Dunkler Schatten unten-rechts → Weiche Unschärfe",
+      "result": "background:#e0e5ec; box-shadow:-5px -5px 10px #ffffff, 5px 5px 10px #a3b1c6"
+    },
+    {
+      "input": "Gedrückt/Inset-Version gleiche Farben",
+      "calculation": "Schattenrichtung umkehren → Inset-Schatten → Vertieftes Aussehen",
+      "result": "box-shadow:inset -5px -5px 10px #ffffff, inset 5px 5px 10px #a3b1c6"
+    }
+  ]
+}

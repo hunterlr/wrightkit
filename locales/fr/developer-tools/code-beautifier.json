@@ -1,0 +1,56 @@
+{
+  "title": "Code Embellisseur",
+  "intro": "Code Beautifier est un outil en ligne gratuit qui formate et embellit votre code source pour une meilleure lisibilité et un style cohérent. Collez du code désordonné, minifié ou mal formaté et récupérez une sortie parfaitement en retrait et proprement structurée en quelques secondes. Prend en charge un large éventail de langages de programmation, notamment JavaScript, TypeScript, HTML, CSS, JSON, XML, SQL, Python, PHP, etc. L'embellisseur applique une indentation cohérente, des sauts de ligne appropriés, un espacement autour des opérateurs et d'autres conventions de formatage pour transformer le code illisible en une source bien organisée et d'aspect professionnel. Parfait pour nettoyer le code de production minifié, normaliser le style de code de l'équipe ou préparer des extraits de code pour la documentation et les didacticiels.",
+  "whatIs": "L'embellissement de code (également appelé formatage de code ou jolie impression) est le processus de transformation du code source de n'importe quel format en une représentation cohérente et lisible par l'homme. Un embellisseur de code analyse la structure syntaxique de votre code et applique des règles de formatage pour produire une sortie propre et standardisée.\n\nComment fonctionne l'embellissement du code:\n1. Analyse lexicale: L'embellisseur segmente votre code source en jetons (mots-clés, opérateurs, identifiants, littéraux, etc.)\n2. Analyse syntaxique: Il construit un Arbre de syntaxe abstraite (AST) représentant la structure du code\n3. Formatage: L'AST est parcouru et la sortie est générée avec une indentation, un espacement et des sauts de ligne cohérents\n4. Sortie: Le code formaté est renvoyé avec toutes les fonctionnalités d'origine préservées\n\nLangues prises en charge et leurs fonctionnalités de formatage:\n- JavaScript / TypeScript: syntaxe ES6+, fonctions fléchées, littéraux de modèle, formatage asynchrone / en attente\n- HTML: Imbrication correcte des balises, formatage des attributs, gestion des éléments en ligne ou en bloc\n- CSS / SCSS: Indentation des propriétés, formatage des sélecteurs, gestion des @règles\n- JSON: Options de tri des clés, niveau d'indentation, gestion des virgules de fin\n- XML: Formatage des balises, habillage des attributs, gestion des espaces de noms\n- SQL: Capitalisation des mots clés, mise en forme des JOINTURES, indentation des sous-requêtes\n- Python: conformité PEP 8, indentation (espaces vs tabulations), gestion de la longueur de ligne\n- PHP: conformité PSR-12, placement des accolades, formatage des tableaux\n\nPourquoi utiliser un embellisseur de code:\n- Lisibilité: Un code bien formaté est plus facile à comprendre et à déboguer\n- Revues de code: Un formatage cohérent rend les différences plus propres et les revues plus rapides\n- Intégration: Les nouveaux membres de l'équipe peuvent lire et comprendre le code plus rapidement\n- Documentation: Des extraits de code propres ont un aspect professionnel dans les documents et les didacticiels\n- Récupération de code minifié: Embellissez JavaScript/CSS minifié pour déboguer les problèmes de production\n\nL'outil préserve toutes les fonctionnalités du code, uniquement les espaces et les modifications de formatage, jamais la logique ou le comportement.",
+  "howToUse": [
+    "Sélectionnez votre langage de programmation dans le menu déroulant. Choisissez parmi JavaScript, TypeScript, HTML, CSS, JSON, XML, SQL, Python, PHP et plus encore. L'embellisseur utilise des règles de formatage spécifiques à la langue pour des résultats optimaux.",
+    "Collez votre code dans l'éditeur de saisie. Vous pouvez coller du code d'une seule ligne minifié, du code mal formaté à partir d'e-mails ou de forums, ou tout code nécessitant un nettoyage. L'éditeur prend en charge la coloration syntaxique pour une identification plus facile.",
+    "Ajustez les options de mise en forme si vous le souhaitez: définissez la taille de l'indentation (2 ou 4 espaces), choisissez entre les tabulations et les espaces, configurez la longueur maximale de la ligne et activez des options telles que les virgules de fin ou l'insertion de points-virgules.",
+    "Cliquez sur le bouton \"Embellir\" ou \"Formater\" pour traiter votre code. La sortie formatée apparaît instantanément dans le panneau de droite. Pour les fichiers volumineux (plus de 10 000 lignes), le traitement peut prendre quelques secondes.",
+    "Passez en revue le code formaté dans le panneau de sortie. Le code embelli préserve toutes les fonctionnalités d'origine avec une indentation améliorée, un espacement cohérent et des sauts de ligne appropriés appliqués partout.",
+    "Copiez le code formaté dans votre presse-papiers avec le bouton \"Copier\", ou téléchargez-le sous forme de fichier avec l'extension appropriée. Utilisez la bascule \"Comparer\" pour voir une comparaison côte à côte du code original et du code formaté."
+  ],
+  "faq": [
+    {
+      "q": "L'embellisseur modifie-t-il la fonctionnalité de mon code?",
+      "a": "Non. L'embellisseur modifie uniquement les caractères d'espacement (espaces, tabulations, sauts de ligne) et la mise en forme. Il ne change jamais les noms de variables, la logique, les appels de fonction ou tout code exécutable. Le code formaté se comporte de manière identique à l'original. L'embellisseur analyse votre code dans un AST (Arbre de syntaxe abstraite) et le régénère avec un formatage cohérent, de sorte que la sortie est sémantiquement identique à l'entrée."
+    },
+    {
+      "q": "Puis-je embellir du JavaScript ou du CSS minifié?",
+      "a": "Oui! C'est l'un des cas d'utilisation les plus courants. Collez du code minifié (une seule ligne, sans espace blanc) et l'embellisseur le développera en code lisible et correctement indenté. Ceci est extrêmement utile pour déboguer du JavaScript de production qui a été minifié par des outils tels que Terser, UglifyJS ou webpack. Pour les CSS minifiés par cssnano ou clean-css, l'embellisseur restaure une mise en forme lisible."
+    },
+    {
+      "q": "Quel style de formatage l'outil utilise-t-il?",
+      "a": "L'outil suit les guides de style communautaires les plus populaires pour chaque langage: JavaScript suit les conventions StandardJS/Prettier, Python suit PEP 8, PHP suit PSR-12, CSS suit le formatage trié par propriétés commun. Vous pouvez personnaliser la taille de l'indentation, le placement des accolades et d'autres préférences. Les paramètres par défaut correspondent à ce que la plupart des développeurs attendent des formateurs de code modernes."
+    },
+    {
+      "q": "Y a-t-il une limite sur la taille du code?",
+      "a": "L'outil gère le code de n'importe quelle longueur pratique côté client. Pour les fichiers jusqu'à environ 50 000 caractères, le formatage est quasi instantané. Pour les fichiers plus volumineux (jusqu'à ~500 Ko), le traitement peut prendre quelques secondes en fonction des performances de votre navigateur. Les fichiers très volumineux (plus de 1 Mo) peuvent ralentir le navigateur—envisagez de les diviser en morceaux plus petits. Tout le traitement se fait localement dans votre navigateur, il n'y a donc pas de limite de téléchargement sur le serveur."
+    },
+    {
+      "q": "Puis-je utiliser ceci comme remplacement pour le formatage Prettier ou ESLint ?",
+      "a": "Pour des tâches de formatage rapides et ponctuelles, cet outil fonctionne très bien. Cependant, pour les projets d'équipe, des outils dédiés comme Prettier, ESLint ou Black (Python) offrent plus d'options de configuration, d'intégration d'éditeurs et d'automatisation CI/CD. Cet embellisseur est idéal pour les besoins de formatage rapide, le nettoyage du code à partir de sources externes ou les situations dans lesquelles vous ne pouvez pas installer d'outils locaux. Il utilise des règles de formatage similaires à plus jolies pour la plupart des langues."
+    }
+  ],
+  "keywords": [
+    "code embellisseur",
+    "formateur de code",
+    "jolie impression",
+    "code de format"
+  ],
+  "seoTitle": "Code Embellisseur",
+  "seoDescription": "Embellissez et formatez votre code en ligne gratuitement. Prend en charge JavaScript, HTML, CSS, JSON, SQL, Python et plus encore.",
+  "seoKeywords": "embellisseur de code, formateur de code, jolie impression, former le code en ligne, formateur javascript, embellisseur css, formateur json, formateur sql",
+  "examples": [
+    {
+      "input": "fonction test () {variable x = 1; variable y = 2; renvoie x + y;}",
+      "calculation": "Parse JS → Apply formatting → Indent + line breaks",
+      "result": "fonction test () {\n  valeur x = 1;\n  variable y = 2;\n  retour x + y;\n}"
+    },
+    {
+      "input": "{\"nom\": \"Jean\", \"âge\": 30}",
+      "calculation": "Parse JSON → 2-space indent",
+      "result": "{\n  \"nom\": \"Jean\",\n  \"âge\": 30\n}"
+    }
+  ]
+}

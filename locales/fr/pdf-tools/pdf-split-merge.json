@@ -1,0 +1,77 @@
+{
+  "title": "Joindre plusieurs PDF",
+  "seoTitle": "Joindre plusieurs PDF — Fusionner ou diviser en ligne",
+  "seoDescription": "Joignez plusieurs PDF en un seul document, ou divisez un PDF en pages séparées. Fusion et division gratuites, sans inscription, sans envoi de fichier.",
+  "seoKeywords": "joindre plusieurs PDF, fusionner des PDF, comment joindre des PDF, combiner des fichiers PDF, diviser un PDF, séparateur de PDF, outil PDF en ligne",
+  "intro": "Joignez plusieurs PDF en un seul fichier, ou faites l'inverse et séparez un document page par page. Vous ajoutez vos fichiers, vous choisissez Fusionner ou Diviser, et le résultat se télécharge immédiatement. Les pages sont recopiées telles quelles, avec leurs dimensions et leur orientation d'origine. Tout le traitement se fait dans votre navigateur : aucun fichier n'est envoyé à un serveur.",
+  "whatIs": "Cet outil fait deux choses, et seulement deux. En mode Fusionner, il prend au moins deux PDF et recopie leurs pages à la suite dans un nouveau document : l'ordre de fusion est l'ordre dans lequel vous avez ajouté les fichiers. En mode Diviser, il transforme chaque page du PDF en un fichier PDF autonome, rassemblés dans une archive ZIP que vous téléchargez d'un coup. Il n'extrait pas une plage de pages précise (par exemple les pages 3 à 7) : pour cela, divisez d'abord le document puis ne gardez que les fichiers utiles. Les fichiers sont lus et réécrits localement par votre navigateur, ce qui explique qu'il n'y ait ni envoi, ni compte, ni limite de taille imposée par un serveur.",
+  "howToUse": [
+    "Glissez vos fichiers PDF dans la zone de dépôt, ou cliquez dessus pour les sélectionner sur votre appareil.",
+    "Choisissez le mode : « Fusionner » (par défaut) assemble plusieurs PDF en un fichier, « Diviser » transforme chaque page en PDF séparé. Vous pouvez changer avant de lancer le traitement.",
+    "Vérifiez l'ordre des fichiers dans la liste — en mode Fusionner, c'est exactement l'ordre de fusion. Le bouton ✕ retire un fichier.",
+    "Cliquez sur Traiter : la fusion produit un seul merged.pdf, la division produit une archive ZIP.",
+    "Téléchargez le résultat affiché sous le bouton, puis recommencez avec d'autres fichiers si besoin."
+  ],
+  "faq": [
+    {
+      "q": "Comment joindre plusieurs PDF en un seul fichier ?",
+      "a": "Ajoutez au moins deux PDF, choisissez « Fusionner » puis lancez le traitement : les pages sont recopiées à la suite dans un nouveau fichier nommé merged.pdf que vous téléchargez. L'ordre des fichiers dans la liste détermine l'ordre des pages, et la fusion se fait entièrement dans votre navigateur."
+    },
+    {
+      "q": "Peut-on changer l'ordre des fichiers avant la fusion ?",
+      "a": "Pas de glisser-déposer : l'ordre est celui de l'ajout. Si un fichier n'est pas à sa place, retirez-le avec le ✕ puis ajoutez-le à nouveau à la fin. Pour un contrôle plus fin, fusionnez d'abord par groupes, puis fusionnez les résultats."
+    },
+    {
+      "q": "Comment diviser un PDF par plage de pages ?",
+      "a": "Cet outil ne prend pas de plage comme « 1-5, 8, 11-15 » : le mode Diviser produit un fichier par page. Divisez le document, puis ne conservez que les pages voulues dans l'archive ZIP."
+    },
+    {
+      "q": "Puis-je fusionner des PDF de tailles de page différentes ?",
+      "a": "Oui. Les pages sont recopiées avec leurs dimensions et leur orientation d'origine, donc un A4 et un format paysage cohabitent dans le même fichier sans être redimensionnés."
+    },
+    {
+      "q": "Y a-t-il une limite au nombre de fichiers ?",
+      "a": "Aucune limite fixée par l'outil : la seule contrainte est la mémoire de votre navigateur. Pour de nombreux fichiers volumineux, fermez les autres onglets avant de lancer le traitement."
+    },
+    {
+      "q": "Mes fichiers sont-ils envoyés sur un serveur ?",
+      "a": "Non. La lecture, la fusion et la division se font localement dans votre navigateur. Vos fichiers ne quittent pas votre appareil, il n'y a ni compte ni téléversement."
+    }
+  ],
+  "keywords": [
+    "joindre plusieurs PDF",
+    "joindre des PDF",
+    "fusionner des PDF",
+    "combiner des fichiers PDF",
+    "diviser un PDF",
+    "séparateur PDF",
+    "fusion de PDF en ligne"
+  ],
+  "examples": [
+    {
+      "input": "a.pdf (12 pages) + b.pdf (8 pages) + c.pdf (5 pages), mode Fusionner",
+      "calculation": "Les pages des trois fichiers sont recopiées à la suite, dans l'ordre d'ajout",
+      "result": "merged.pdf, 25 pages, dimensions d'origine conservées"
+    },
+    {
+      "input": "rapport.pdf (4 pages), mode Diviser",
+      "calculation": "Chaque page devient un PDF autonome, l'ensemble est compressé dans une archive",
+      "result": "rapport_split.zip contenant 4 fichiers d'une page"
+    }
+  ],
+  "quickAnswer": "Ajoutez au moins deux PDF puis lancez Traiter : « Fusionner » est sélectionné par défaut et assemble les pages dans l'ordre d'ajout en un seul merged.pdf. En mode Diviser, chaque page devient un PDF séparé, tous réunis dans une archive ZIP. Tout se passe dans votre navigateur, aucun fichier n'est téléversé.",
+  "seeAlso": [
+    {
+      "href": "/fr/pdf-tools/pdf-page-reorder/",
+      "label": "Réordonner les pages d'un PDF"
+    },
+    {
+      "href": "/fr/pdf-tools/pdf-compressor/",
+      "label": "Compresseur de PDF"
+    },
+    {
+      "href": "/fr/pdf-tools/pdf-to-image/",
+      "label": "PDF en image"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Cifrado y Descifrado de Texto",
+  "seoTitle": "Cifrado y Descifrado de Texto",
+  "seoDescription": "Herramienta gratuita de cifrado y descifrado de texto en línea. Cifre texto confidencial con protección por contraseña mediante cifrado AES-256.",
+  "seoKeywords": "cifrado de texto, descifrado de texto, cifrado AES, texto protegido con contraseña, mensaje secreto, cifrado de texto en línea, cifrado de texto",
+  "intro": "¿Necesita codificar un mensaje para que solo el destinatario previsto pueda leerlo? Esta herramienta de cifrado de texto le permite codificar y decodificar texto utilizando varios métodos de cifrado. Desde los cifrados César clásicos hasta el cifrado AES moderno, puede transformar texto legible en galimatías que solo tienen sentido con la clave correcta. Ya sea que esté enseñando conceptos básicos de criptografía, creando juegos de rompecabezas, protegiendo notas confidenciales o simplemente divirtiéndose enviando mensajes secretos, esta herramienta hace que el cifrado sea accesible sin ninguna programación. Ingrese su texto, elija un cifrado, proporcione una clave y obtenga resultados cifrados instantáneos. El descifrado funciona de la misma manera a la inversa: ingrese el texto cifrado con la misma clave para recuperar el original.",
+  "whatIs": "El cifrado de texto transforma el texto sin formato legible en texto cifrado ilegible mediante algoritmos matemáticos y una clave. La herramienta admite múltiples métodos de cifrado en diferentes niveles de seguridad. El cifrado César desplaza cada letra en un número fijo de posiciones en el alfabeto, simple de entender pero trivialmente rompible. Vigenere cipher usa una palabra clave para aplicar diferentes cantidades de turnos, lo que hace que sea más difícil de descifrar que Caesar. La codificación Base64 no es un cifrado verdadero, pero convierte el texto en un formato que no es legible por humanos sin decodificar. AES (Estándar de cifrado avanzado) es un algoritmo de cifrado simétrico moderno que se usa en todo el mundo para proteger los datos; proporciona seguridad real cuando se usa con una clave segura. La herramienta maneja tanto el cifrado (texto sin formato a texto cifrado) como el descifrado (texto cifrado de regreso a texto sin formato). Para necesidades de seguridad serias, utilice siempre AES con una clave fuerte generada aleatoriamente. Los cifrados más simples son excelentes para aprender y resolver acertijos, pero no ofrecen una protección real contra atacantes decididos.",
+  "howToUse": [
+    "Ingrese el texto que desea cifrar o descifrar en el campo de entrada.",
+    "Seleccione su método de cifrado: cifrado César, Vigenere, Base64 o AES.",
+    "Ingrese su clave de cifrado o valor de cambio según el método elegido.",
+    "Haga clic en Cifrar para codificar el texto o Descifrar para recuperar el original.",
+    "Copie el resultado y compártalo; el destinatario necesita el mismo método y clave para descifrarlo."
+  ],
+  "faq": [
+    {
+      "q": "¿Es seguro el cifrado proporcionado por esta herramienta?",
+      "a": "Depende del método que elijas. El cifrado AES con una clave segura es realmente seguro y lo utilizan gobiernos y bancos. Los cifrados Caesar y Vigenere no son seguros, pueden ser descifrados en segundos por cualquier persona con conocimientos básicos de criptografía. Use AES para cualquier cosa sensible y trate los cifrados clásicos como herramientas educativas o para rompecabezas divertidos."
+    },
+    {
+      "q": "¿Qué sucede si pierdo mi clave de cifrado?",
+      "a": "Para el cifrado AES, perder la clave significa que los datos son efectivamente irrecuperables. No hay puerta trasera ni llave maestra. Esto es por diseño: un cifrado fuerte significa que solo el titular de la clave puede descifrarlo. Para cifrados simples como Caesar, puede probar todas las claves posibles (solo 25 posibilidades para Caesar) para forzar brutalmente el descifrado. Guarde siempre sus llaves de forma segura."
+    },
+    {
+      "q": "¿Puedo cifrar texto en idiomas distintos del inglés?",
+      "a": "Los cifrados César y Vigenere funcionan mejor con el alfabeto latino. Para otros scripts, Base64 y AES manejan cualquier texto Unicode correctamente. Si está encriptando texto que no está en inglés, use AES para obtener mejores resultados, ya que opera en bytes en lugar de en conjuntos de caracteres específicos."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre codificación y cifrado?",
+      "a": "La codificación (como Base64) transforma los datos en un formato diferente sin una clave secreta; cualquiera puede decodificarlos. El cifrado requiere una clave para revertir la transformación, proporcionando seguridad real. La codificación tiene que ver con la representación; el cifrado tiene que ver con la confidencialidad. No confíe en Base64 para proteger información confidencial."
+    },
+    {
+      "q": "¿Puedo usar esto para almacenar contraseñas?",
+      "a": "No. El almacenamiento de contraseñas requiere algoritmos hash unidireccionales (como bcrypt o Argon2), no cifrado reversible. Si puede descifrar una contraseña, también lo puede hacer un atacante que obtenga acceso a su sistema. Utilice el hash de contraseña adecuado para cualquier aplicación que almacene credenciales de usuario."
+    }
+  ],
+  "keywords": [
+    "cifrado de texto",
+    "descifrado de texto",
+    "AES 256",
+    "cifrado de contraseña",
+    "texto secreto",
+    "cifrado",
+    "herramienta de privacidad",
+    "texto seguro",
+    "cifrar mensaje",
+    "descifrar mensaje",
+    "herramienta criptográfica",
+    "cifrado privado",
+    "criptografía web",
+    "cifrado del navegador",
+    "seguridad de texto"
+  ],
+  "disclaimer": "Use contraseñas seguras y únicas para datos importantes. No podemos recuperar contraseñas perdidas o texto cifrado.",
+  "examples": [
+    {
+      "input": "Text: hello, Cipher: Caesar shift 3",
+      "calculation": "Shift each letter by 3: h->k, e->h, l->o, o->r",
+      "result": "khoor"
+    },
+    {
+      "input": "Text: secret message, Cipher: Base64",
+      "calculation": "Convert to bytes then Base64 encode",
+      "result": "c2VjcmV0IG1lc3NhZ2U="
+    }
+  ]
+}

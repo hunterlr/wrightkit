@@ -1,0 +1,69 @@
+{
+  "title": "Tailwind CSS Playground",
+  "seoTitle": "Tailwind CSS Playground",
+  "seoDescription": "Experiment with Tailwind CSS classes in real time. Build and preview UI components with instant visual feedback in the browser.",
+  "seoKeywords": "tailwind playground, tailwind css editor, tailwind online, test tailwind classes, tailwind builder, tailwind css preview",
+  "intro": "Experiment with Tailwind CSS utility classes in real-time with our free online Tailwind Playground. Whether you are a beginner learning Tailwind for the first time, an experienced developer prototyping a new component, or a designer exploring responsive design options, this interactive editor lets you write HTML with Tailwind classes and see the results instantly. No build process, no configuration files, no installation required — just start coding and watch your designs come to life. The playground includes all Tailwind CSS utility classes, supports custom configuration, responsive breakpoint preview, and dark mode toggling. Export your finished HTML and Tailwind code to use in your projects, or share your creations with others via a unique URL.",
+  "whatIs": "A Tailwind Playground is an interactive development environment where you can write and preview HTML markup styled with Tailwind CSS utility classes in real-time. Tailwind CSS is a utility-first CSS framework that provides thousands of single-purpose utility classes for layout, spacing, typography, colors, borders, shadows, and more. Instead of writing custom CSS, you compose designs by applying utility classes directly to HTML elements. This approach speeds up development, enforces design consistency, and eliminates CSS bloat. Our free online Tailwind Playground provides a split-pane interface with a code editor on one side and a live preview on the other. As you type HTML and Tailwind classes, the preview updates instantly without any compilation step. Key features include support for all Tailwind CSS utility classes (flexbox, grid, spacing, colors, typography, animations, and more), responsive breakpoint indicators (sm, md, lg, xl, 2xl), a dark mode toggle to test both themes, a class reference guide built into the sidebar, and export options for clean HTML output. The tool is perfect for learning Tailwind, prototyping components, testing responsive layouts, and sharing code examples.",
+  "howToUse": [
+    "Start typing HTML markup in the code editor panel. The playground supports standard HTML elements and attributes.",
+    "Add Tailwind CSS utility classes to your HTML elements to style them. Common classes include flex, grid, p-4, m-2, text-center, rounded-lg, and bg-blue-500.",
+    "Watch the live preview update instantly as you modify the HTML and Tailwind classes. No compilation or refresh needed.",
+    "Use the responsive preview controls to test your design at different breakpoints (mobile, tablet, desktop, and extra-large screens).",
+    "Toggle dark mode to verify your design works well in both light and dark themes, then export or share your finished code."
+  ],
+  "faq": [
+    {
+      "q": "What is Tailwind CSS?",
+      "a": "Tailwind CSS is a utility-first CSS framework created by Adam Wathan and first released in 2017. Unlike traditional CSS frameworks like Bootstrap that provide pre-built components, Tailwind provides thousands of low-level utility classes that you compose to build custom designs directly in your HTML. This utility-first approach gives you complete control over your design without writing custom CSS, while maintaining consistency through a configured design system. Tailwind has become one of the most popular CSS frameworks in the web development community."
+    },
+    {
+      "q": "Do I need to install anything to use the playground?",
+      "a": "No, absolutely not. Our Tailwind Playground is completely browser-based and requires no installation, build tools, or configuration. The Tailwind CSS engine runs directly in your browser using JavaScript, so all styling is applied instantly without any compilation step. Simply open the tool in your browser and start coding. This zero-setup approach makes it perfect for quick experiments, learning exercises, and prototyping ideas without committing to a full project setup."
+    },
+    {
+      "q": "Can I use custom Tailwind configurations?",
+      "a": "Yes, the playground allows you to customize the Tailwind configuration to extend the default theme. You can add custom colors, spacing values, fonts, breakpoints, and other design tokens to match your project's design system. Custom configurations let you test how your specific brand colors, spacing scales, or typography settings look in practice before implementing them in your actual project. The custom configuration is stored in your browser, so it persists across sessions without affecting other users."
+    },
+    {
+      "q": "How do responsive breakpoints work in Tailwind?",
+      "a": "Tailwind uses a mobile-first responsive design system with five default breakpoints: sm (640px), md (768px), lg (1024px), xl (1280px), and 2xl (1536px). To apply styles at specific breakpoints, you prefix the utility class with the breakpoint name followed by a colon. For example, md:text-center applies text centering at the medium breakpoint and above, while lg:p-8 applies larger padding at the large breakpoint and above. Classes without a prefix apply to all breakpoints starting from mobile."
+    },
+    {
+      "q": "Can I export my code from the playground?",
+      "a": "Yes, you can export your code in several ways. You can copy the full HTML with Tailwind classes to paste into your project, download the code as an HTML file, or generate a unique shareable URL that preserves your current code for sharing with colleagues or on social media. The exported code includes all the HTML markup and Tailwind class names needed to recreate your design. Note that to use the exported code in a production project, you need to set up Tailwind CSS in your build process to generate the corresponding styles."
+    }
+  ],
+  "keywords": [
+    "tailwind playground",
+    "tailwind css editor",
+    "tailwind online",
+    "test tailwind",
+    "tailwind builder",
+    "tailwind preview",
+    "tailwind css online",
+    "tailwind sandbox",
+    "tailwind prototyping",
+    "css framework playground",
+    "tailwind utility classes",
+    "tailwind development",
+    "tailwind code editor",
+    "tailwind component builder",
+    "online tailwind",
+    "tailwind testing",
+    "web development playground",
+    "frontend tools"
+  ],
+  "examples": [
+    {
+      "input": "Classes: bg-blue-500 text-white p-4 rounded-lg shadow-xl",
+      "calculation": "Parse Tailwind utilities → Map to CSS → Live render",
+      "result": "Blue bg, white text, 16px padding, 8px radius, large shadow"
+    },
+    {
+      "input": "Responsive: md:flex md:items-center md:justify-between",
+      "calculation": "Apply @media(min-width:768px) → Flex layout at medium+",
+      "result": "Stacked on mobile, horizontal flex on tablet+"
+    }
+  ]
+}

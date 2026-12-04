@@ -1,0 +1,77 @@
+{
+  "title": "Calculadora de Fondos Mutuos",
+  "seoTitle": "Calculadora de Fondos Mutuos – Retornos SIP e Inversión Única",
+  "quickAnswer": "Introduce una aportación mensual o un pago único, la rentabilidad anual esperada y el plazo para ver el valor futuro, el total invertido y las ganancias estimadas. Gratis, sin registro y todo se calcula en tu navegador.",
+  "seoDescription": "Calculadora de fondos mutuos gratis para SIP e inversión única. Ve retornos esperados, ganancia de capital e importe de vencimiento al instante.",
+  "seoKeywords": "Calcule los rendimientos de los fondos mutuos: suma global o SIP. Consulta inversión total, rendimientos estimados y monto del triunfo.",
+  "intro": "Invertir en fondos mutuos se ha convertido en una de las formas más populares de generar riqueza con el tiempo, pero comprender exactamente cuánto podría crecer su inversión requiere algo más que adivinar en función de los rendimientos pasados. Una calculadora de fondos mutuos lo ayuda a proyectar el valor futuro de sus inversiones teniendo en cuenta el monto que planea invertir, la tasa de rendimiento esperada y el horizonte temporal de su inversión. Ya sea que esté considerando un plan de inversión sistemático en el que invierta una cantidad fija cada mes, o planee depositar una suma global hoy, esta herramienta lo ayuda a visualizar el efecto compuesto que hace que los fondos mutuos sean tan poderosos. Puede comparar diferentes escenarios ajustando la tasa de rendimiento esperada o el período de inversión, lo que le ayudará a establecer metas financieras realistas. Es útil para cualquier persona, desde un joven profesional que comienza su primer SORBO hasta un inversionista experimentado que planea su jubilación, lo que le brinda una idea clara de hacia dónde podría dirigirse su dinero en función de su estrategia de ahorro actual.",
+  "whatIs": "Una calculadora de fondos mutuos es una herramienta de proyección financiera que estima el valor futuro de sus inversiones en fondos mutuos en función de tres factores clave: el monto que invierte, la tasa de rendimiento anual esperada y la duración de su inversión. Para inversiones de suma global, la calculadora usa la fórmula del interés compuesto donde el valor futuro es igual al capital multiplicado por (1 más la tasa anual) elevado a la potencia del número de años. Para los planes de inversión sistemática o SIP, utiliza el valor futuro de una fórmula en serie que representa las inversiones periódicas que crecen a una tasa compuesta a lo largo del tiempo, donde el valor futuro es igual a la inversión mensual multiplicada por (((1 más la tasa mensual) elevada a la potencia del número de meses) menos 1) dividido por la tasa mensual, luego multiplicado por (1 más la tasa mensual). Por ejemplo, si invierte $500 por mes durante 20 años con un rendimiento anual esperado del 12%, la tasa mensual es del 1% y el valor futuro asciende a aproximadamente $494,000 con una inversión total de $120,000. Esta dramática diferencia ilustra el poder de capitalización en las inversiones de fondos mutuos. La calculadora también le muestra la cantidad total invertida frente a la riqueza obtenida, lo que le ayuda a apreciar cómo se acumulan los rendimientos durante largos períodos.",
+  "howToUse": [
+    "Elija entre los modos de inversión de suma global y SIP según cómo planee invertir en fondos mutuos",
+    "Ingrese el monto de la inversión como una cifra única de suma global o como un monto SIP mensual según su selección",
+    "Ingrese la tasa de rendimiento anual esperada en función del rendimiento histórico de la categoría de fondos elegida, como capital, deuda o híbrido",
+    "Establezca la duración de la inversión en años, teniendo en cuenta que los fondos mutuos de capital generalmente tienen un mejor desempeño en horizontes temporales más largos.",
+    "Haga clic en calcular para ver el valor futuro estimado, el monto total invertido y la riqueza obtenida a través de la capitalización",
+    "Ajuste la tasa de rendimiento o la duración para comparar escenarios optimistas, realistas y conservadores para una mejor planificación financiera"
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tasa de rendimiento debo asumir para los cálculos de mis fondos mutuos?",
+      "a": "Esto depende del tipo de fondo mutuo en el que esté invirtiendo. Históricamente, los fondos mutuos de capital han devuelto alrededor del 10% al 15% anual durante largos períodos en India y mercados similares, mientras que los fondos de deuda suelen devolver entre el 5% y el 8%. Los fondos híbridos se encuentran en algún punto intermedio. Un enfoque conservador es utilizar el 12% para capital, el 7% para deuda y del 9% al 10% para fondos equilibrados o híbridos. Sin embargo, los rendimientos pasados no garantizan el rendimiento futuro, por lo que es aconsejable calcular escenarios a múltiples tasas."
+    },
+    {
+      "q": "¿Está garantizado el valor futuro?",
+      "a": "No, el valor futuro que muestra la calculadora es una estimación basada en la tasa de rendimiento que usted asume. Los rendimientos de los fondos mutuos están vinculados al mercado y pueden variar significativamente de un año a otro. Los rendimientos reales pueden ser mayores o menores que su suposición, por lo que se recomienda utilizar estimaciones conservadoras y revisar sus proyecciones periódicamente a medida que cambien las condiciones del mercado."
+    },
+    {
+      "q": "¿Puedo usar esta calculadora para fondos mutuos de ahorro de impuestos o ELSS?",
+      "a": "Sí, puede usar esta calculadora para Planes de Ahorro Vinculados a la Equidad, pero recuerde que los fondos ELSS tienen un período fijo obligatorio de tres años. La duración de su inversión debe ser de al menos tres años, y para una creación significativa de riqueza, es más apropiado un horizonte de cinco a diez años, ya que las inversiones de capital tienden a recompensar a los inversores pacientes."
+    },
+    {
+      "q": "¿Cómo se compara un SIP con una inversión global?",
+      "a": "Un SIP promedia su costo de compra a lo largo del tiempo a través del promedio de costos en rupias, lo que reduce el riesgo de invertir una gran cantidad en un pico del mercado. Una inversión a tanto alzado puede producir rendimientos ligeramente más altos en un mercado en constante aumento porque una mayor parte de su dinero se capitaliza durante más tiempo, pero también conlleva un mayor riesgo de sincronización. La calculadora le permite comparar ambos enfoques uno al lado del otro."
+    },
+    {
+      "q": "¿Debo tener en cuenta la inflación en mis cálculos?",
+      "a": "Si bien esta calculadora no factoriza directamente la inflación, puede contabilizarla ajustando a la baja su tasa de rendimiento esperada. Por ejemplo, si espera un rendimiento nominal del 12% y la inflación se mantiene en el 6%, su rendimiento real es de aproximadamente el 6%. El uso del rendimiento real en la calculadora le brinda una proyección más conservadora y posiblemente más realista de su poder adquisitivo al final del período de inversión."
+    }
+  ],
+  "disclaimer": "Esta calculadora proporciona proyecciones estimadas basadas en tasas de rendimiento asumidas y no garantiza resultados futuros. Las inversiones en fondos mutuos están sujetas a riesgos de mercado. El rendimiento pasado no es indicativo de rendimientos futuros. Lea detenidamente todos los documentos relacionados con el plan antes de invertir y considere consultar a un asesor financiero.",
+  "keywords": [
+    "calculadora de fondos mutuos en línea",
+    "calculadora de fondos mutuos sip",
+    "calculadora de fondos mutuos a tanto alzado",
+    "calculadora de retorno de fondos mutuos",
+    "Calculadora de inversión de MF",
+    "los mejores rendimientos de fondos mutuos",
+    "calculadora de fondos de renta variable",
+    "calculadora de fondos de deuda",
+    "calculadora de crecimiento de fondos mutuos",
+    "Rastreador de rendimiento de MF",
+    "calculadora de objetivos de fondos mutuos",
+    "calculadora de fondos híbridos",
+    "calculadora de fondos indexados",
+    "calculadora de fondos de gran capitalización",
+    "calculadora de fondos de pequeña capitalización",
+    "calculadora de salida de fondos mutuos",
+    "herramienta de comparación de fondos",
+    "calculadora de ganancias de fondos mutuos"
+  ],
+  "examples": [
+    {
+      "input": "Monthly: ₹5,000 | Return: 12% | Years: 10",
+      "calculation": "FV=P×((1+r)^n-1)÷r×(1+r)=11,61,695",
+      "result": "Invested: ₹6,00,000. Maturity: ₹11,61,695. Gain: ₹5,61,695 (1.94x)"
+    },
+    {
+      "input": "Monthly: ₹10,000 | Return: 15% | Years: 15",
+      "calculation": "FV=P×((1+r)^n-1)÷r×(1+r)=67,68,631",
+      "result": "Invested: ₹18,00,000. Maturity: ₹67,68,631. Gain: ₹49,68,631 (3.76x)"
+    },
+    {
+      "input": "Monthly: ₹2,000 | Return: 10% | Years: 20",
+      "calculation": "FV=P×((1+r)^n-1)÷r×(1+r)=15,31,394",
+      "result": "Invested: ₹4,80,000. Maturity: ₹15,31,394. Gain: ₹10,51,394 (3.19x)"
+    }
+  ]
+}

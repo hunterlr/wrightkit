@@ -1,0 +1,69 @@
+{
+  "title": "DNS Lookup",
+  "seoTitle": "DNS Lookup",
+  "seoDescription": "Look up A, AAAA, CNAME, MX, NS, TXT, SOA, and SRV records for any domain, or query every type at once, to debug DNS, email, and hosting setup.",
+  "seoKeywords": "dns lookup domain record",
+  "intro": "Perform instant DNS lookups with our free online DNS Lookup tool. Query any domain name to retrieve its DNS records including A, AAAA, CNAME, MX, NS, TXT, SOA, and SRV records. This essential network diagnostic tool helps developers troubleshoot DNS configurations, verify domain settings, check email server records, and debug connectivity issues. Whether you are setting up a new domain, migrating servers, configuring email, or investigating a DNS-related problem, this tool provides comprehensive record information in a clean, readable format. No installation required — just enter a domain name and click lookup. Queries go over DNS over HTTPS to public resolvers — AliDNS first, then Cloudflare and Google Public DNS if it does not answer — so the domain names you enter are sent to whichever resolver replies.",
+  "whatIs": "The DNS Lookup tool queries Domain Name System records for any specified domain, displaying the results in an organized, human-readable format. It supports querying over 15 DNS record types: A (IPv4 address), AAAA (IPv6 address), CNAME (canonical name), MX (mail exchange), NS (name server), TXT (text records including SPF, DKIM, DMARC), SOA (start of authority), SRV (service locator), PTR (reverse DNS), CAA (certification authority authorization), and more. The tool sends real DNS-over-HTTPS queries to public recursive resolvers, trying AliDNS first and falling back to Cloudflare (1.1.1.1) and Google Public DNS when the previous one does not answer. Results reflect what the resolver that answered currently returns — often from its cache — and the TTL shown is that resolver's remaining cache lifetime; the name of the resolver appears under the table. Very recent DNS changes may not have propagated yet. Whichever resolver answers receives the domain name you query, so each lookup is a request to a third party. Each record section shows TTL values, priority where applicable, and the full record data. This is invaluable for diagnosing email delivery problems, verifying SSL certificate configurations, checking CDN setups, and understanding your domain's complete DNS infrastructure.",
+  "howToUse": [
+    "Open the DNS Lookup tool in your browser — no installation or registration needed.",
+    "Enter the domain name you want to look up (e.g., example.com) in the input field.",
+    "Optionally select a specific record type to query, or select All to query all 16 supported types at once.",
+    "Click the Lookup button — the tool queries public DNS-over-HTTPS resolvers and displays the results, with the name of the resolver that answered under the table.",
+    "Review the organized results showing each record type with its values, TTL, and priority.",
+    "Use the Copy result button to copy the results table (type, value, TTL) for troubleshooting or documentation."
+  ],
+  "faq": [
+    {
+      "q": "Is the DNS Lookup tool free?",
+      "a": "Yes, this tool is completely free to use and no account is required. You can perform DNS lookups for personal, commercial, and educational purposes without any charges. Lookups rely on free public resolvers, which may apply their own rate limits under heavy use."
+    },
+    {
+      "q": "How accurate are the DNS results?",
+      "a": "The tool queries public recursive resolvers over DNS-over-HTTPS — AliDNS first, then Cloudflare (1.1.1.1) and Google Public DNS if the previous one fails — so results reflect what the answering resolver returns, possibly from its cache; the TTL shown is that resolver's remaining cache lifetime. Note that DNS propagation changes can take up to 48 hours to be visible globally, so recent changes may not yet appear."
+    },
+    {
+      "q": "What DNS record types can I query?",
+      "a": "You can query A, AAAA, CNAME, MX, NS, TXT, SOA, SRV, PTR, CAA, DNSKEY, DS, NAPTR, TLSA, SSHFP, and LOC records. Select All to retrieve every available record type, or choose specific types to focus on particular aspects of the domain's DNS configuration."
+    },
+    {
+      "q": "Can I lookup DNS for any domain?",
+      "a": "Yes, you can look up any public domain name. Private domains behind firewalls or internal network domains may not be accessible. The tool queries from a public internet perspective, similar to how any external visitor would resolve your domain's DNS."
+    },
+    {
+      "q": "Why do I need to check DNS records?",
+      "a": "DNS lookups are essential for troubleshooting website connectivity issues, verifying email server configurations (MX records), checking SSL/TLS settings, validating domain ownership (TXT records), diagnosing CDN problems, and ensuring proper DNS configuration after migrations or changes."
+    },
+    {
+      "q": "Is my lookup activity logged or tracked?",
+      "a": "Minimal logging is used for service reliability and abuse prevention, but the actual domain queries and results are not stored long-term or shared. Your lookup activity is treated with privacy in mind — we do not build profiles from your queries."
+    }
+  ],
+  "keywords": [
+    "dns",
+    "lookup",
+    "domain",
+    "record",
+    "dns lookup",
+    "free online",
+    "browser tool",
+    "no signup"
+  ],
+  "examples": [
+    {
+      "input": "Domain: google.com, Type: A",
+      "calculation": "Query DNS resolver → Request A record → Return IPv4 address(es)",
+      "result": "142.250.80.46 (TTL: 300s)"
+    },
+    {
+      "input": "Domain: google.com, Type: MX",
+      "calculation": "Query MX records → Sort by priority → List mail servers",
+      "result": "smtp.google.com (priority: 10)"
+    },
+    {
+      "input": "Domain: github.com, Type: CNAME",
+      "calculation": "Follow CNAME chain → Resolve alias → Final target",
+      "result": "github.com → No CNAME (direct A record)"
+    }
+  ]
+}

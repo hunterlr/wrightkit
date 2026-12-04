@@ -1,0 +1,59 @@
+{
+  "title": "Extracteur de Texte PDF",
+  "seoTitle": "Extracteur de Texte PDF",
+  "seoDescription": "Extracteur de texte PDF en ligne gratuit. Extrayez instantanément le contenu textuel des fichiers PDF. Copiez ou téléchargez le texte extrait sans logiciel.",
+  "seoKeywords": "Extracteur de texte PDF, extrait du texte d'un PDF, PDF en texte, extraction de texte PDF, obtenir du texte à partir d'un PDF, extracteur de PDF en ligne",
+  "intro": "Extrayez instantanément du texte à partir de fichiers PDF avec notre extracteur de texte PDF en ligne gratuit. Extrayez tout le contenu textuel de vos documents PDF pour l'édition, l'analyse ou la réutilisation, le tout traité localement dans votre navigateur pour une confidentialité totale.",
+  "whatIs": "L'extracteur de texte PDF est un outil en ligne qui lit et extrait tout le contenu textuel des documents PDF. Il traite les PDF textuels (pas les images numérisées) et génère un texte clair et lisible. L'outil prend en charge l'extraction à partir de toutes les pages ou de plages de pages spécifiques, avec des options pour préserver la mise en forme d'origine ou générer du texte brut. Il gère plusieurs langues, caractères spéciaux et divers encodages de polices. Toute extraction se fait localement dans votre navigateur, garantissant que le contenu de votre document reste privé et sécurisé.",
+  "howToUse": [
+    "Ouvrez l'extracteur de texte PDF dans votre navigateur.",
+    "Téléchargez votre fichier PDF par glisser-déposer ou en cliquant sur la zone de téléchargement.",
+    "Sélectionnez les options d'extraction: toutes les pages ou plage de pages personnalisée.",
+    "Choisissez le format de sortie: texte brut ou formatage préservé.",
+    "Cliquez sur \"Extraire le texte\" pour commencer le traitement.",
+    "Copiez le texte extrait dans votre presse-papiers ou téléchargez-le en tant que .fichier TXT."
+  ],
+  "faq": [
+    {
+      "q": "Puis-je extraire du texte à partir de PDF numérisés?",
+      "a": "Non, cet outil extrait uniquement du texte à partir de PDF textuels. Les PDF numérisés contiennent des images de texte et nécessitent la technologie OCR (Reconnaissance optique de caractères) pour extraire le contenu du texte."
+    },
+    {
+      "q": "Préserve-t-il le formatage et la mise en page?",
+      "a": "L'outil propose deux modes: texte brut (supprime toute mise en forme) et mise en forme préservée (conserve la structure des paragraphes et la mise en page de base). Les mises en page complexes comme le texte à plusieurs colonnes peuvent ne pas s'extraire parfaitement."
+    },
+    {
+      "q": "Quelles langues sont prises en charge?",
+      "a": "L'outil prend en charge l'extraction de texte dans toutes les langues, y compris l'anglais, le Chinois, le Japonais, le Coréen, l'Arabe et d'autres langues compatibles Unicode."
+    },
+    {
+      "q": "Y a-t - il une limite de taille de fichier?",
+      "a": "L'outil peut traiter des fichiers PDF de toute taille limitée par la mémoire disponible de votre navigateur. Les documents très volumineux (plus de 100 pages) peuvent prendre plus de temps à traiter."
+    },
+    {
+      "q": "Puis-je extraire du texte de pages spécifiques uniquement?",
+      "a": "Oui, vous pouvez spécifier des plages de pages (par exemple, '1-5, 10, 15-20') pour extraire le texte de ces pages uniquement. Ceci est utile pour les documents volumineux où vous avez besoin de sections spécifiques."
+    }
+  ],
+  "keywords": [
+    "extraire du texte d'un PDF",
+    "PDF en texte",
+    "Extraction de texte PDF",
+    "obtenir du texte PDF",
+    "Extracteur de texte PDF",
+    "extracteur de texte PDF en ligne",
+    "copier du texte à partir d'un PDF"
+  ],
+  "examples": [
+    {
+      "input": "Fichier: contract.pdf (12 pages)",
+      "calculation": "Extraire tous les calques de texte",
+      "result": "contract.txt (texte intégral, 3 420 mots)"
+    },
+    {
+      "input": "Fichier: form.pdf (1 page)",
+      "calculation": "Extraire les valeurs des champs de formulaire",
+      "result": "form.txt (tous les noms de champs + valeurs)"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Convertisseur de puces en paragraphe",
+  "seoTitle": "Convertisseur de puces en paragraphe — transformez une liste en texte",
+  "seoDescription": "Collez un élément par ligne et récupérez un seul paragraphe. Les puces et les numéros sont retirés, les éléments sont joints par espace, virgule, point-virgule ou point, et le résultat se copie en un clic.",
+  "seoKeywords": "puces en paragraphe, convertisseur de puces, liste en paragraphe, puces en texte, générateur de paragraphe, convertir une liste en texte",
+  "intro": "Collez une liste — un élément par ligne — et récupérez-la sous forme d'un bloc de texte continu. L'outil retire les puces et la numérotation, puis joint les éléments avec le séparateur choisi : espace pour un flux continu, virgule ou point-virgule pour garder les éléments distincts, point pour transformer chaque élément en phrase. Rien n'est réécrit : les mots restent les vôtres, ce qui compte quand la liste est un résumé que vous devrez assumer. Utile pour des notes de réunion, des puces de diaporama, une liste de fonctionnalités ou les points d'un plan.",
+  "whatIs": "Un convertisseur de puces en paragraphe fait une seule chose : il transforme une liste verticale en prose horizontale. Chaque ligne perd son marqueur de début — tiret, astérisque, puce, ou un numéro comme 1. et 2) — et le texte restant est joint avec le séparateur choisi. Le mode espace se lit comme une phrase continue, les modes virgule et point-virgule gardent les éléments distincts, et le mode phrase place un point entre eux avec une majuscule à chaque élément. Ce qu'il ne fait pas : inventer des transitions. Il n'insère ni « de plus » ni « par ailleurs », ne réordonne pas les points et ne modifie pas vos mots ; le résultat est donc aussi cohérent que la liste collée. C'est justement l'intérêt : le paragraphe garde votre sens et vous ajoutez les connecteurs là où ils servent vraiment. Usages courants : passer des puces de diaporama à un premier brouillon, aplatir une checklist en un paragraphe d'e-mail ou nettoyer un texte copié depuis un document ou un tableur.",
+  "howToUse": [
+    "Collez votre liste dans la zone, un élément par ligne ; le texte copié depuis un document, un tableur ou un diaporama convient tel quel",
+    "Les puces, tirets et numéros comme 1. ou 2) sont retirés automatiquement ; les lignes vides sont ignorées",
+    "Choisissez un séparateur : Espace, Virgule, Point-virgule ou Phrase (point entre les éléments)",
+    "Le paragraphe s'affiche sous la zone et se met à jour à la saisie : il n'y a pas de bouton Convertir",
+    "Cliquez sur Copier pour mettre le résultat dans le presse-papiers"
+  ],
+  "faq": [
+    {
+      "q": "Ajoute-t-il des connecteurs comme « de plus » ou « par ailleurs » ?",
+      "a": "Non. Il retire seulement les marqueurs de liste et joint les éléments ; il ne génère, ne réécrit et ne réordonne aucun texte. Si vous voulez des connecteurs, ajoutez-les après la copie : le ton reste ainsi entre vos mains et non entre celles de l'outil."
+    },
+    {
+      "q": "Fonctionne-t-il avec des listes numérotées ?",
+      "a": "Oui. Les marqueurs 1., 2) et a) sont retirés, comme les tirets, astérisques et puces. Il reste le texte de chaque élément : une procédure numérotée peut donc être aplatie en prose en une seule passe."
+    },
+    {
+      "q": "Quel séparateur choisir ?",
+      "a": "Espace si les éléments sont de courts fragments qui doivent se lire comme une phrase ; virgule ou point-virgule pour qu'ils restent distincts ; Phrase si chaque élément est déjà une phrase complète et que vous voulez un paragraphe normal avec des points."
+    },
+    {
+      "q": "Mon texte est-il envoyé à un serveur ?",
+      "a": "Non. La conversion se fait dans votre navigateur et rien n'est transmis. C'est aussi pourquoi il n'y a ni historique ni résultat enregistré : copiez ce dont vous avez besoin avant de fermer l'onglet."
+    },
+    {
+      "q": "Pourquoi le résultat demande-t-il encore des retouches ?",
+      "a": "Parce que joindre des phrases n'est pas écrire : l'ordre, les répétitions et le contexte manquant ne se règlent pas avec la ponctuation. Traitez le résultat comme un brouillon : relisez-le pour le sens, puis ajoutez les transitions et le détail dont votre lecteur a besoin."
+    }
+  ],
+  "keywords": [
+    "puces en paragraphe",
+    "convertir des puces",
+    "liste en paragraphe",
+    "puces en prose",
+    "paragraphe à partir de puces",
+    "convertir une liste en texte",
+    "supprimer les puces",
+    "notes en paragraphe",
+    "outil de mise en forme",
+    "plan en texte",
+    "générateur de paragraphe",
+    "convertisseur de texte"
+  ],
+  "quickAnswer": "Collez un élément par ligne, choisissez un séparateur — espace, virgule, point-virgule ou point — et la liste devient un seul paragraphe. Les puces et numéros sont retirés, le texte n'est pas réécrit, le résultat se copie en un clic.",
+  "formula": [
+    "élément = ligne.trim() ; retirer [• * - –] et [1. 2) a)] en début ; ignorer les lignes vides",
+    "espace / virgule / point-virgule → joindre avec le séparateur, majuscule initiale",
+    "phrase → majuscule sur chaque élément, joint par « . » et point final"
+  ],
+  "examples": [
+    {
+      "input": "• Paiement plus rapide\n• Livraison moins chère\n• Suivi amélioré",
+      "calculation": "Retirer « • » des 3 lignes → joindre avec « , »",
+      "result": "Paiement plus rapide, livraison moins chère, suivi amélioré"
+    },
+    {
+      "input": "1. Rédiger l'ordre du jour\n2. L'envoyer à l'équipe\n3. Recueillir les questions",
+      "calculation": "Retirer 1. 2. 3. → joindre avec « . » → majuscule initiale",
+      "result": "Rédiger l'ordre du jour. L'envoyer à l'équipe. Recueillir les questions."
+    }
+  ]
+}

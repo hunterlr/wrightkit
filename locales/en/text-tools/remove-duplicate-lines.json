@@ -1,0 +1,77 @@
+{
+  "title": "Remove Duplicate Lines",
+  "seoTitle": "Remove Duplicate Lines",
+  "seoDescription": "Paste one item per line to drop duplicates, optionally matching case and trimming spaces, sorted in original, alphabetical or length order.",
+  "seoKeywords": [
+    "remove duplicate lines",
+    "remove duplicate lines online",
+    "remove duplicate lines free",
+    "remove duplicate lines calculator",
+    "remove duplicate lines tool",
+    "free remove duplicate lines",
+    "online remove duplicate lines",
+    "remove calculator",
+    "duplicate calculator",
+    "lines calculator"
+  ],
+  "intro": "Got a list full of duplicate entries? Whether it is email addresses, product names, URLs, or any text with repeated lines, this tool cleans it up instantly. Paste your text and it removes every duplicate line, leaving only unique entries. You can choose to keep the original order or sort the results alphabetically. It handles case sensitivity too -- decide whether Apple and apple should be treated as the same line. No more manually scanning through hundreds of lines looking for repeats. This tool processes thousands of lines in a second, making it perfect for cleaning up mailing lists, deduplicating keyword research, removing repeated entries from logs, or any situation where you need a clean unique list fast.",
+  "whatIs": "Duplicate line removal is a text processing task that identifies and eliminates repeated lines from a block of text. The tool reads each line, compares it against all previously seen lines, and outputs only those that appear for the first time. There are several options that affect how this works. Case sensitivity determines whether uppercase and lowercase versions of the same word are treated as duplicates. Whitespace trimming decides if leading or trailing spaces are ignored during comparison. The order preservation option controls whether the output maintains the original sequence or sorts results alphabetically. Behind the scenes, the tool uses a hash set data structure for efficient lookups, meaning it can process very large texts quickly -- even tens of thousands of lines complete in under a second. This is significantly faster than manual deduplication and eliminates the human error of missing duplicates during visual scanning.",
+  "howToUse": [
+    "Paste your text containing duplicate lines into the input area.",
+    "Choose your options: case-sensitive or case-insensitive matching, and whether to preserve original order.",
+    "Click Remove Duplicates to process your text instantly.",
+    "Review the output showing only unique lines, with a count of how many duplicates were removed.",
+    "Copy the cleaned text or download it as a file for use in your project."
+  ],
+  "faq": [
+    {
+      "q": "Does this tool remove all duplicates or just consecutive ones?",
+      "a": "By default, it removes all duplicate lines throughout the entire text, not just consecutive ones. If apple appears on line 1 and line 50, the second occurrence is removed. There is also an option to remove only consecutive duplicates if that is what you need -- useful for cleaning up text where repeated adjacent lines are the problem."
+    },
+    {
+      "q": "Can I use this to deduplicate a list of email addresses?",
+      "a": "Absolutely. This is one of the most common use cases. Paste your email list, use case-insensitive matching (since Email@domain.com and email@domain.com are the same address), and you get a clean unique list. It is perfect for cleaning up mailing lists before email campaigns."
+    },
+    {
+      "q": "What happens to blank lines in my text?",
+      "a": "Blank lines are treated as lines like any other. If you have multiple blank lines, they will be deduplicated to a single blank line. If you want to remove all blank lines entirely, look for a separate blank line removal option or run the text through a line cleanup tool first."
+    },
+    {
+      "q": "Is there a limit to how many lines I can process?",
+      "a": "The tool handles most practical lists without issue. Very large texts (hundreds of thousands of lines) may take a moment longer but still process quickly since the algorithm is efficient. For extremely large datasets (millions of lines), a command-line tool or database query might be more appropriate."
+    },
+    {
+      "q": "Will the tool change the content of my lines, only remove duplicates?",
+      "a": "The tool only removes entire duplicate lines -- it does not modify the content of any line that remains. Your unique lines are preserved exactly as they were, including any formatting, spacing, or special characters within the line."
+    }
+  ],
+  "keywords": [
+    "remove duplicate lines",
+    "remove duplicate lines online",
+    "remove duplicate lines free",
+    "remove duplicate lines calculator",
+    "remove duplicate lines tool",
+    "free remove duplicate lines",
+    "online remove duplicate lines",
+    "remove calculator",
+    "duplicate calculator",
+    "lines calculator",
+    "remove duplicate text lines",
+    "unique lines extractor",
+    "delete repeated lines tool",
+    "distinct text lines free",
+    "remove redundancy tool online"
+  ],
+  "examples": [
+    {
+      "input": "Lines: apple, banana, apple, cherry, banana",
+      "calculation": "Hash each line then keep first occurrence then remove subsequent duplicates",
+      "result": "apple, banana, cherry (3 unique lines from 5)"
+    },
+    {
+      "input": "Case-insensitive: Hello, hello, HELLO",
+      "calculation": "Normalize to lowercase then compare then keep first",
+      "result": "Hello (case-insensitive dedup, 1 unique line)"
+    }
+  ]
+}

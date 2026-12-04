@@ -1,0 +1,100 @@
+{
+  "title": "GST / MwSt-Rechner",
+  "seoTitle": "GST / MwSt-Rechner",
+  "seoDescription": "Berechnen Sie GST oder MwSt. sofort — Steuer zu einem Grundpreis hinzufügen oder vom Gesamtbetrag rückwärts berechnen.",
+  "seoKeywords": "GST-Rechner, Mehrwertsteuer-Rechner, Umsatzsteuer-Rechner, GST-Rechner online, GST-Betrag berechnen, GST zum Preis hinzufügen, GST vom Gesamtbetrag entfernen, GST-inklusive Rechner, GST-exklusive Rechner, Steuerrechner, GST-Satz-Rechner, umgekehrte GST-Berechnung, GST-Formel, Geschäftssteuer-Rechner, Rechnungs-GST-Rechner, GST-Aufschlüsselungsrechner",
+  "intro": "Die GST hat die indirekte Besteuerung in Indien von einem komplizierten Flickenteppich aus staatlichen und zentralen Steuern zu einem einheitlichen System transformiert, aber die Berechnung des korrekten GST-Betrags kann selbst erfahrene Geschäftsinhaber noch ausbremsen. Unser GST-Rechner hilft Ihnen, die Goods and Services Tax für jede Transaktion sofort zu berechnen – ob Sie die GST zu einem Grundpreis hinzufügen müssen, um den Bruttobetrag zu ermitteln, oder den GST-Anteil aus einem bereits inklusiven Preis rückrechnen möchten. Egal, ob Sie ein Kleinunternehmer sind, der Rechnungen erstellt, ein Wirtschaftsprüfer, der monatliche Steuererklärungen abstimmt, oder ein Verbraucher, der verstehen möchte, warum Sie 18 Prozent für dieses Produkt zahlen – dieses Tool macht GST-Berechnungen mühelos.",
+  "whatIs": "Die Goods and Services Tax (GST) ist eine umfassende indirekte Steuer, die auf die Lieferung von Waren und Dienstleistungen in Indien erhoben wird und bei ihrer Einführung im Juli 2017 mehrere Steuern wie Mehrwertsteuer, Service Tax, Verbrauchsteuer und Vergnügungssteuer ersetzte. Die GST folgt einer dualen Struktur, bei der sowohl die Zentralregierung als auch die Landesregierungen gleichzeitig dieselbe Lieferung besteuern. Die zentrale Komponente heißt CGST und die landesstaatliche Komponente SGST für Lieferungen innerhalb eines Bundesstaats, während Lieferungen zwischen Bundesstaaten mit IGST besteuert werden, die vom Zentrum erhoben und dann an den verbrauchenden Staat verteilt wird. Die GST ist in vier Hauptsteuersätze unterteilt: 5 Prozent für lebensnotwendige Artikel wie Getreide und Medikamente, 12 Prozent für verarbeitete Lebensmittel und Computer, 18 Prozent für die meisten Waren und Dienstleistungen einschließlich Restaurants und Finanzdienstleistungen und 28 Prozent für Luxusgüter wie Autos und Tabak. Einige Artikel wie Gold unterliegen 3 Prozent GST, während raue Edelsteine 0,25 Prozent unterliegen. Die Berechnung ist einfach: GST-Betrag = (Grundpreis x GST-Satz) / 100, und Bruttobetrag = Grundpreis + GST-Betrag. Für die Rückrechnung aus einem GST-inklusive Preis gilt: Grundpreis = Bruttobetrag / (1 + GST-Satz/100).",
+  "howToUse": [
+    "Geben Sie den Grundpreis oder Nettobetrag des Produkts oder der Dienstleistung ein, bevor GST auf die Transaktion angewendet wird.",
+    "Wählen Sie den anwendbaren GST-Steuersatz aus den Standardsätzen von 5 Prozent, 12 Prozent, 18 Prozent oder 28 Prozent basierend auf der Produkt- oder Dienstleistungskategorie.",
+    "Wählen Sie, ob Sie GST zum Grundpreis hinzufügen möchten, um den Bruttobetrag zu erhalten, oder die GST-Komponente aus einem bereits inklusiven Preis extrahieren möchten.",
+    "Der Taschenrechner zeigt sofort den GST-Betrag, die Aufteilung in CGST und SGST für innerstaatliche Transaktionen oder den IGST-Betrag für zwischenstaatliche Lieferungen an.",
+    "Sehen Sie den endgültigen Bruttobetrag inklusive GST, den Sie Ihren Kunden in Rechnung stellen müssen, oder den Nettobetrag ohne GST für Buchhaltungszwecke.",
+    "Verwenden Sie die Ergebnisse zur Erstellung genauer Rechnungen, zur Einreichung von GSTR-Rückmeldungen oder zur Abstimmung von Vorsteuerguthaben mit Ihrer Ausgangssteuerschuld."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen CGST, SGST und IGST?",
+      "a": "CGST (Central Goods and Services Tax) wird von der Zentralregierung auf innerstaatliche Lieferungen erhoben, also auf Transaktionen innerhalb desselben Bundesstaates. SGST (State Goods and Services Tax) wird von der jeweiligen Landesregierung auf dieselbe innerstaatliche Lieferung erhoben. Wenn Sie beispielsweise Waren von Mumbai nach Pune verkaufen, werden sowohl CGST als auch SGST berechnet, jeweils in der Regel zur Hälfte des gesamten GST-Satzes. Eine GST von 18 Prozent würde also in 9 Prozent CGST und 9 Prozent SGST aufgeteilt. IGST (Integrated Goods and Services Tax) gilt für zwischenstaatliche Lieferungen und Importe, wird von der Zentralregierung erhoben und dann an den verbrauchenden Staat weitergegeben. Der gesamte GST-Satz bleibt gleich, ob es sich um CGST plus SGST oder IGST handelt, aber der Erhebungs- und Verteilungsmechanismus unterscheidet sich."
+    },
+    {
+      "q": "Wie funktioniert der Vorsteuerabzug (Input Tax Credit) unter GST?",
+      "a": "Der Vorsteuerabzug (ITC) ermöglicht es Unternehmen, ihre Ausgangssteuerschuld zu reduzieren, indem sie eine Gutschrift für bereits gezahlte GST auf geschäftlich genutzte Einkäufe geltend machen. Wenn Sie 18.000 Rs GST auf Rohmaterial gezahlt und 27.000 Rs GST von Ihren Kunden eingenommen haben, müssen Sie nur 9.000 Rs an den Staat zahlen, nicht die vollen 27.000 Rs. Um ITC geltend zu machen, benötigen Sie gültige Steuerrechnungen, der Lieferant muss seine GSTR-1 eingereicht haben, und die Waren oder Dienstleistungen müssen für geschäftliche Zwecke verwendet werden. ITC kann nicht für private Einkäufe, steuerfreie Lieferungen oder Artikel geltend gemacht werden, die gemäß Abschnitt 17(5) ausdrücklich ausgeschlossen sind, wie z. B. Kraftfahrzeuge für den privaten Gebrauch und Clubmitgliedschaften. Ein ordnungsgemäßes ITC-Management kann Ihren Netto-GST-Abfluss erheblich reduzieren und den Cashflow verbessern."
+    },
+    {
+      "q": "Wer muss sich für GST registrieren lassen und welche Umsatzschwellen gelten?",
+      "a": "Die GST-Registrierung ist für Unternehmen mit einem Jahresumsatz von mehr als 40 Lakh Rs für Waren und 20 Lakh Rs für Dienstleistungen verpflichtend, wobei für Bundesstaaten mit Sonderstatus niedrigere Schwellen von 20 Lakh Rs für Waren und 10 Lakh Rs für Dienstleistungen gelten. Die Registrierung ist unabhängig vom Umsatz auch für zwischenstaatliche Lieferanten, E-Commerce-Betreiber, Personen, die steuerpflichtig im Rahmen des Reverse-Charge-Verfahrens sind, und Vorleistungsdienstleister verpflichtend. Eine freiwillige Registrierung ist für Unternehmen unterhalb der Schwelle möglich, was vorteilhaft sein kann, wenn Ihre Kunden registrierte Unternehmen sind, die ITC auf ihre Einkäufe bei Ihnen geltend machen möchten. Der Registrierungsprozess erfolgt online über das GST-Portal und dauert in der Regel 7 bis 15 Werktage nach Einreichung der Unterlagen."
+    },
+    {
+      "q": "Welche Anforderungen und Fristen gelten für die Einreichung von GST-Rückmeldungen?",
+      "a": "Reguläre Steuerpflichtige müssen GSTR-1 für Ausgangslieferungen bis zum 11. des Folgemonats, GSTR-3B für die monatliche Zusammenfassung bis zum 20. des Monats und GSTR-9 jährlich bis zum 31. Dezember des nächsten Geschäftsjahres einreichen. Quartalseinreicher im Rahmen des QRMP-Systems reichen GSTR-1 vierteljährlich und GSTR-3B monatlich ein. Bei verspäteter Einreichung wird eine Verspätungsgebühr von 50 Rs pro Tag für GSTR-3B erhoben, begrenzt auf 5.000 Rs pro Rückmeldung, zuzüglich Zinsen in Höhe von 18 Prozent pro Jahr auf den fälligen Steuerbetrag. Nullmeldungen müssen auch dann eingereicht werden, wenn in einem Zeitraum keine Geschäftstätigkeit stattgefunden hat. Die Nichteinreichung über mehrere aufeinanderfolgende Zeiträume kann zur Löschung Ihrer GST-Registrierung führen. Die E-Rechnung ist seit August 2023 für Unternehmen mit einem Umsatz von mehr als 5 Crore Rs verpflichtend."
+    },
+    {
+      "q": "Wie berechne ich die GST auf MRP-Produkte?",
+      "a": "Der MRP (Maximum Retail Price) ist immer inklusive aller Steuern, einschließlich der GST. Um den GST-Anteil aus einem MRP zu extrahieren, verwenden Sie die Formel: GST-Betrag = MRP x (GST-Satz / (100 + GST-Satz)). Für ein Produkt mit einem MRP von Rs 1.180 und 18 % GST beträgt der GST-Betrag 1.180 x (18/118) = Rs 180, was einen Grundpreis von Rs 1.000 ergibt. Diese Rückwärtsberechnung ist wichtig für Einzelhändler und Großhändler, die den GST-Anteil für Buchhaltungs- und ITC-Zwecke trennen müssen. Einige Produkte wie Erdöl, Alkohol und Strom fallen nicht unter das GST-Regime und werden weiterhin nach den alten staatlichen Steuersystemen besteuert."
+    },
+    {
+      "q": "Wie berechne ich 19 % MwSt?",
+      "a": "Den Nettobetrag mit 0,19 multiplizieren ergibt die Steuer; der Bruttobetrag ist das 1,19-Fache des Nettopreises. Umgekehrt teilen Sie einen Bruttopreis durch 1,19, um zum Nettopreis zu kommen – dafür gibt es im Rechner die Ansicht „VAT entfernen“."
+    }
+  ],
+  "disclaimer": "Dieser GST-Rechner bietet Schätzungen basierend auf der standardmäßigen GST-Berechnungsmethode und den aktuellen Steuersätzen. GST-Sätze, -Regeln und Compliance-Anforderungen können durch Mitteilungen des GST-Rates und Regierungsrundschreiben geändert werden. Der Rechner berücksichtigt keine Zuschläge, Ausgleichszuschläge oder Sondersätze, die für bestimmte Kategorien gelten. Bitte konsultieren Sie einen GST-Praktiker oder Wirtschaftsprüfer für genaue GST-Compliance- und Einreichungsberatung.",
+  "keywords": [
+    "GST-Rechner",
+    "Mehrwertsteuer-Rechner",
+    "Umsatzsteuer-Rechner",
+    "GST-Rechner online",
+    "GST-Betrag berechnen",
+    "GST zum Preis hinzufügen",
+    "GST vom Gesamtbetrag abziehen",
+    "GST inklusive exklusive",
+    "GST-Satz-Rechner",
+    "umgekehrte GST-Berechnung",
+    "GST-Formel",
+    "GST-Berechnungsbeispiel",
+    "Indien GST-Rechner",
+    "VAT-Rechner UK",
+    "Steuerrechner online",
+    "GST-Aufschlüsselung",
+    "Rechnungs-Steuerrechner",
+    "GST-Tool für Unternehmen"
+  ],
+  "examples": [
+    {
+      "input": "Netto 1.000 €, Satz 19 %",
+      "calculation": "1.000 × 0,19 = 190",
+      "result": "MwSt 190 €, Brutto 1.190 €"
+    },
+    {
+      "input": "Brutto 1.190 €, Satz 19 %",
+      "calculation": "1.190 × 19 ÷ 119 = 190",
+      "result": "MwSt 190 €, Netto 1.000 €"
+    },
+    {
+      "input": "Netto 200 €, Satz 7 %",
+      "calculation": "200 × 0,07 = 14",
+      "result": "MwSt 14 €, Brutto 216 €"
+    }
+  ],
+  "quickAnswer": "Betrag eingeben, Satz wählen, rechnen: Bei „VAT hinzufügen“ ist die Steuer = Netto × Satz ÷ 100, bei „VAT entfernen“ Steuer = Brutto × Satz ÷ (100 + Satz). In Deutschland gilt der Regelsteuersatz 19 %, der ermäßigte Satz 7 %.",
+  "formula": [
+    "MwSt = Nettobetrag × Steuersatz ÷ 100",
+    "Bruttobetrag = Nettobetrag × (1 + Steuersatz ÷ 100)",
+    "Aus dem Bruttopreis: MwSt = Bruttobetrag × Steuersatz ÷ (100 + Steuersatz)"
+  ],
+  "seeAlso": [
+    {
+      "href": "/de/finance/gst-breakdown-calculator/",
+      "label": "GST-Aufschlüsselung"
+    },
+    {
+      "href": "/de/finance/vat-calculator/",
+      "label": "USt-Rechner"
+    },
+    {
+      "href": "/de/finance/percentage-calculator/",
+      "label": "Prozentrechner"
+    }
+  ]
+  }

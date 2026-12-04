@@ -1,0 +1,54 @@
+{
+  "title": "Générateur de hachage SHA-1",
+  "seoTitle": "Générateur de hachage SHA-1",
+  "seoDescription": "Outil de développement de générateur de hachage SHA-1 en ligne gratuit. Générez des hachages SHA-1 à partir de n'importe quel texte.",
+  "seoKeywords": "Générateur SHA-1, hachage SHA-1, hachage 160 bits, algorithme de hachage sécurisé, somme de contrôle, hachage Git",
+  "intro": "Générez instantanément des valeurs de hachage SHA-1 à partir de n'importe quelle entrée de texte. SHA-1 (Algorithme de hachage sécurisé 1) produit une valeur de hachage de 160 bits qui a été largement utilisée dans les protocoles de sécurité et les systèmes de contrôle de version. Bien que SHA-1 soit désormais obsolète à des fins cryptographiques en raison d'attaques par collision démontrées, il reste essentiel pour l'identification des commits Git, la compatibilité avec les systèmes hérités et les tâches d'empreinte non liées à la sécurité. Notre outil gratuit basé sur un navigateur calcule les hachages SHA-1 localement sans transmettre vos données à aucun serveur.",
+  "whatIs": "SHA-1 (Secure Hash Algorithm 1) est une fonction de hachage cryptographique conçue par la National Security Agency (NSA) des États-Unis et publiée par le NIST en 1995. Il produit une valeur de hachage de 160 bits( 20 octets), généralement rendue sous la forme d'une chaîne hexadécimale de 40 caractères. SHA-1 était la fonction de hachage standard utilisée dans les certificats SSL/TLS, les signatures numériques et de nombreux protocoles de sécurité tout au long des années 2000. En février 2017, l'équipe brisée de Google a annoncé la première attaque de collision SHA-1 pratique, produisant deux fichiers PDF différents avec le même hachage SHA-1. Bien qu'il soit obsolète pour des raisons de sécurité, SHA-1 reste un composant central du contrôle de version Git, où il identifie les commits, les arborescences, les balises et les blobs. L'algorithme fonctionne sur des blocs de messages de 512 bits en utilisant 80 tours d'opérations au niveau du bit, de rotations et d'ajouts modulaires.",
+  "howToUse": [
+    "Ouvrez le générateur de hachage SHA-1 dans votre navigateur-entièrement gratuit et sans inscription requise.",
+    "Saisissez votre texte dans la zone de saisie ou téléchargez un fichier à l'aide du sélecteur de fichiers ou de la zone glisser-déposer.",
+    "Le hachage SHA-1 est calculé instantanément au fur et à mesure que vous tapez, affiché sous la forme d'une chaîne hexadécimale de 40 caractères.",
+    "Basculez entre les formats de sortie en majuscules et en minuscules pour répondre aux exigences de votre projet.",
+    "Copiez la valeur de hachage dans votre presse-papiers en un seul clic à l'aide du bouton Copier.",
+    "Vérifiez les hachages d'objets Git, les sommes de contrôle système héritées ou les signatures PGP héritées à l'aide du condensé SHA-1 généré."
+  ],
+  "faq": [
+    {
+      "q": "SHA-1 est-il toujours considéré comme sécurisé?",
+      "a": "Non, SHA-1 n'est plus considéré comme sécurisé cryptographiquement. En 2017, Google a présenté la première attaque de collision pratique (Brisée) qui a produit deux fichiers différents avec le même hachage SHA-1. En conséquence, les principaux navigateurs ont cessé d'accepter les certificats SSL SHA-1 en 2017, et toutes les grandes entreprises technologiques ont déprécié SHA-1 dans leurs protocoles de sécurité. Cependant, SHA-1 reste résistant aux collisions en pratique lorsque l'attaquant ne peut pas contrôler les deux entrées, c'est pourquoi Git s'appuie toujours sur lui pour l'identification des objets et la vérification de l'intégrité."
+    },
+    {
+      "q": "Pourquoi Git utilise-t-il toujours SHA-1?",
+      "a": "Git utilise SHA-1 non pas principalement pour la sécurité contre les attaques malveillantes,mais pour l'intégrité des données et comme identifiant unique pour les objets (commits, arbres, blobs, balises). Dans le contexte Git, les collisions accidentelles sont extrêmement improbables, et le modèle de menace pratique est la corruption des données plutôt que les attaques par collision délibérées. Le créateur de Git, Linus Torvalds, a noté que l'objectif principal de SHA-1 dans Git est de détecter la corruption accidentelle des données, et non de se défendre contre des attaquants sophistiqués. Git est en train de passer à SHA-256 pour la pérennité, mais les référentiels SHA-1 existants restent entièrement fonctionnels."
+    },
+    {
+      "q": "Quelle est la différence entre SHA - 1 et MD5?",
+      "a": "SHA-1 produit un hachage de 160 bits (40 caractères hexadécimaux) par rapport au hachage MD5 de 128 bits( 32 caractères hexadécimaux), offrant un espace de sortie plus grand. SHA-1 a été conçu par la NSA comme un successeur plus sécurisé de MD5 et utilise un algorithme plus complexe avec 80 tours contre MD5 64 tours. Alors que les deux sont maintenant considérés comme non sécurisés à des fins cryptographiques, SHA-1 est plus résistant aux attaques par collision que MD5—la première collision SHA-1 pratique a nécessité beaucoup plus de ressources de calcul que les démonstrations de collision MD5. Pour toute nouvelle application nécessitant une sécurité cryptographique, aucun des deux ne doit être utilisé; SHA-256 ou SHA-3 sont recommandés à la place."
+    },
+    {
+      "q": "Combien de temps dure un hachage SHA-1?",
+      "a": "Un hachage SHA-1 a toujours une longueur de 160 bits (20 octets), représentée par 40 caractères hexadécimaux. Par exemple, le hachage SHA-1 d'une chaîne vide est da39a3ee5e6b4b0d3255bfef95601890afd80709. La sortie de longueur fixe est une caractéristique déterminante des fonctions de hachage—quelle que soit la taille de l'entrée, le hachage de sortie reste de la même longueur. Cette propriété rend les fonctions de hachage idéales pour créer des empreintes numériques de données."
+    }
+  ],
+  "keywords": [
+    "SHA-1",
+    "algorithme de hachage sécurisé",
+    "hachage 160 bits",
+    "Hachage Git",
+    "somme de contrôle",
+    "hachage hérité"
+  ],
+  "examples": [
+    {
+      "input": "Texte: \"hello\"",
+      "calculation": "SHA-1(\"hello\")",
+      "result": "aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d"
+    },
+    {
+      "input": "Texte: \"WrightKit\"",
+      "calculation": "SHA-1(\"WrightKit\")",
+      "result": "8624ab19deb645056e6dda852448bbf732ffa26d"
+    }
+  ]
+}

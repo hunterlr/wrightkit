@@ -1,0 +1,67 @@
+{
+  "title": "Recipe Scaler & Converter",
+  "seoTitle": "Recipe Scaler & Converter",
+  "seoDescription": "Scale recipes up or down and convert cooking measurements instantly. Adjust ingredient quantities for any number of servings with automatic unit...",
+  "seoKeywords": "recipe scaler, recipe converter, cooking measurement, ingredient scaler, recipe adjuster, metric imperial converter, recipe multiplier, serving size adjuster",
+  "intro": "You found an amazing cookie recipe that makes 24 cookies, but you need 60 for the school bake sale. Or maybe you have a perfect risotto recipe for two and you're cooking dinner for six. Scaling recipes up or down sounds simple — just multiply or divide, right? But things get tricky with odd numbers. What's two-thirds of 375°F? How do you measure 0.375 teaspoons of salt? And some recipes don't scale linearly at all — cooking times, pan sizes, and leavening agents often need non-obvious adjustments. The Recipe Scaler takes the math and guesswork out of resizing recipes. Enter the original recipe amounts, set your desired serving size or scaling factor, and get instantly adjusted ingredient quantities with smart rounding to practical measurements.",
+  "whatIs": "A recipe scaler is a specialized calculation tool that adjusts ingredient quantities when you want to make more or fewer servings than a recipe originally yields. Unlike simple multiplication, a good recipe scaler understands that cooking measurements aren't always perfectly linear. When you scale from 4 servings to 10, you multiply each ingredient by 2.5. But the scaler also handles practical rounding: instead of telling you to use 0.375 teaspoons of something, it might suggest 3/8 teaspoon or round to a more practical measurement. The tool supports various unit systems (US customary cups/spoons, metric grams/ml) and can convert between them during scaling. It works for both scaling up (making more of something for a party or event) and scaling down (reducing a large recipe for personal use). Recipe scaling is essential for home cooks who want to adapt family-sized recipes, caterers who need to multiply recipes for large events, bakers who must maintain precise ratios, meal preppers who want to batch-cook efficiently, and anyone who has ever ruined a dish by eyeballing the math on ingredient adjustments.",
+  "howToUse": [
+    "Find a recipe you want to scale and identify the original yield (number of servings, pieces, or total quantity) and your desired yield.",
+    "Enter each ingredient amount and its unit into the recipe scaler. For example: 2 cups flour, 1 teaspoon salt, 3 eggs.",
+    "Set your scaling factor. You can specify either the desired number of servings (e.g., scale from 4 to 10 servings) or a direct multiplier (e.g., 2.5x).",
+    "The tool displays the scaled amounts for each ingredient. Values are rounded to practical cooking measurements where possible.",
+    "Review the scaled recipe and cook with confidence. Remember that cooking times and temperatures may need separate adjustment (generally, larger batches need slightly longer cooking at the same temperature, or the same time at a slightly lower temperature)."
+  ],
+  "faq": [
+    {
+      "q": "Can I scale baking recipes the same way as regular cooking recipes?",
+      "a": "Baking recipes are more sensitive to scaling than regular cooking because they rely on precise chemical ratios between ingredients. When scaling baking recipes, pay extra attention to leavening agents (baking powder, baking soda) — these don't always scale linearly. For example, if you double a recipe, you might need slightly less than double the leavening agent. Similarly, salt and spices may not need to be scaled at the full ratio. For the most accurate results, use a kitchen scale to weigh ingredients when scaling baking recipes, especially for flour and sugar."
+    },
+    {
+      "q": "How do I adjust cooking time when scaling a recipe?",
+      "a": "Cooking time depends on volume-to-surface area ratio, which changes when you scale. For most dishes, when you double a recipe, you don't double the cooking time — instead, you might need 25-50% more time. The exact adjustment depends on what you're cooking. Casseroles and baked goods generally need about 25% more time when doubled. When changing pan sizes (like using a larger baking dish), the thinner layer cooks faster, so you might actually need less time. The best approach is to use the scaled recipe's time as a starting point and check for doneness using visual cues, temperature probes, or toothpick tests."
+    },
+    {
+      "q": "What about ingredients measured in eggs? How do I scale 1.5 eggs?",
+      "a": "Eggs are one of the trickiest ingredients to scale because you can't easily use fractions of an egg in shell form. For scaling that results in fractional eggs (like 1.5 eggs), you have a few options: beat an egg and use roughly half, or adjust to the nearest whole egg and slightly adjust the liquid in the recipe to compensate. For small-scale baking, you can separate the egg and weigh what you need (a large egg is about 50g total, with about 30g white and 20g yolk). When precision matters, weighing eggs gives you the most accurate results. The recipe scaler may suggest the nearest practical egg amount along with a note about adjusting liquids."
+    },
+    {
+      "q": "Should I convert to metric when scaling recipes?",
+      "a": "Using metric (grams and milliliters) for scaling is more accurate than using cups and tablespoons because weight measurements aren't affected by how tightly you pack an ingredient, humidity, or scooping method. A cup of flour can vary by 30% or more depending on technique. If you're scaling significantly (3x or more), converting to weight measurements using a kitchen scale will give you much more consistent results. The recipe scaler can show you both volume and weight measurements, so you can choose your preferred method or use weight for precision and volume for convenience."
+    },
+    {
+      "q": "Can I use the recipe scaler for non-food recipes?",
+      "a": "Absolutely. The same scaling principles apply to any recipe-like mixture where you need to adjust quantities proportionally. This includes mixing paint colors, blending cocktails, preparing cleaning solutions, mixing garden soil or fertilizer, diluting concentrates, and even scaling up craft recipes like soap making, candle making, or slime. Any time you have a set of proportions that need to be maintained while changing the total quantity, the recipe scaler does the math for you."
+    }
+  ],
+  "keywords": [
+    "recipe scaler",
+    "recipe converter",
+    "ingredient scaler",
+    "recipe calculator",
+    "scale recipe",
+    "cooking measurement converter",
+    "recipe multiplier",
+    "serving size converter",
+    "metric to imperial cooking",
+    "recipe adjustment",
+    "kitchen calculator",
+    "recipe measurement tool",
+    "food recipe scaler",
+    "double recipe calculator",
+    "halve recipe tool"
+  ],
+  "disclaimer": "Scaling calculations are mathematical estimates and do not account for all cooking variables including pan size, heat distribution, and evaporation rates. Seasoning adjustments are suggestions - always taste and adjust to your preference.",
+  "examples": [
+    {
+      "input": "Original: 4 servings, Target: 2 servings, Recipe: 200g flour, 2 eggs, 100mL milk",
+      "calculation": "Ratio: 2/4=0.5. Flour: 200×0.5=100g, Eggs: 2×0.5=1, Milk: 100×0.5=50mL",
+      "result": "100g flour, 1 egg, 50mL milk"
+    },
+    {
+      "input": "Original: 6 servings, Target: 12 servings, Recipe: 300g pasta, 400g tomatoes",
+      "calculation": "Ratio: 12/6=2. Pasta: 300×2=600g, Tomatoes: 400×2=800g",
+      "result": "600g pasta, 800g tomatoes"
+    }
+  ]
+}

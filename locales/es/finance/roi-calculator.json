@@ -1,0 +1,76 @@
+{
+  "title": "Calculadora de ROI",
+  "seoTitle": "Calculadora de ROI",
+  "seoDescription": "Calcule el retorno de inversión (ROI) para acciones, bienes raíces o cualquier inversión. Vea el % de ROI, ganancia neta, período de recuperación y retorno",
+  "seoKeywords": "calculadora de ROI, retorno de inversión, rendimiento de inversión, calculadora de ganancias, análisis de inversiones",
+  "intro": "Cada inversión que realiza, ya sea en acciones, bienes raíces, un depósito a plazo fijo o incluso un negocio secundario, se reduce a una pregunta fundamental: ¿valió la pena? Nuestra Calculadora de ROI le brinda una respuesta clara, basada en porcentajes, sobre exactamente cuánto valor generó su inversión en relación con lo que invirtió. El retorno de inversión es el lenguaje universal de la rentabilidad, utilizado por todos, desde inversionistas individuales hasta directores ejecutivos de Fortune 500, para evaluar si su dinero está trabajando lo suficientemente duro. Esta calculadora le ayuda a comparar manzanas con manzanas entre tipos de inversión completamente diferentes, para que pueda tomar decisiones de asignación más inteligentes.",
+  "whatIs": "El retorno de inversión o ROI mide la rentabilidad de una inversión comparando la ganancia neta generada con el costo inicial de la inversión. La fórmula básica es ROI = (Ganancia neta / Costo de inversión) x 100, expresada como porcentaje. Por ejemplo, si invierte $5,000 en acciones y las vende después por $6,500, su ganancia neta es de $1,500 y su ROI es (1,500/5,000) x 100 = 30 por ciento. El ROI también se puede calcular para inversiones no financieras. Si gasta $2,000 en una certificación profesional que genera un aumento salarial de $10,000, su ROI del primer año es del 400 por ciento. La simplicidad del ROI es tanto su fortaleza como su limitación. Le brinda una instantánea rápida de la rentabilidad, pero no considera el período de tiempo, el nivel de riesgo ni el costo de oportunidad. Un ROI del 30% en 2 años es excelente, pero el mismo 30% en 10 años es mediocre. Es por esto que los inversionistas sofisticados a menudo combinan el ROI con otras métricas como CAGR, IRR o período de recuperación para obtener una imagen completa de la calidad de la inversión.",
+  "howToUse": [
+    "Ingrese el costo inicial total de su inversión, incluyendo cualquier tarifa, comisión o gasto adicional incurrido para adquirir el activo",
+    "Ingrese el valor final o los rendimientos totales que recibió de la inversión, incluyendo cualquier dividendo, interés, ingreso por alquiler o producto de venta",
+    "La calculadora calculará automáticamente su ganancia o pérdida neta restando el costo inicial del valor final",
+    "Vea el ROI como un porcentaje, que le indica cuánto retorno obtuvo por cada dólar invertido en la oportunidad",
+    "Compare el ROI entre diferentes inversiones para identificar qué oportunidades generaron los mejores rendimientos en relación con el capital empleado",
+    "Considere el horizonte temporal junto con el porcentaje de ROI para obtener una imagen más completa de la eficiencia de la inversión y el rendimiento anualizado"
+  ],
+  "faq": [
+    {
+      "q": "¿Qué se considera un buen ROI?",
+      "a": "Un buen ROI depende completamente del tipo de inversión, el nivel de riesgo y el horizonte temporal. Para inversiones en el mercado de valores, se considera sólido un ROI anual del 12 al 15 por ciento. Los inversores inmobiliarios típicamente buscan un ROI anual del 8 al 12 por ciento, incluyendo la apreciación y los ingresos por alquiler. Los depósitos a plazo fijo y los bonos que rinden entre el 6 y el 8 por ciento se consideran seguros pero modestos. Las inversiones empresariales suelen apuntar a un ROI del 20 al 30 por ciento para justificar el mayor riesgo y esfuerzo involucrados. El punto de referencia clave es comparar tu ROI con lo que podrías haber ganado en una alternativa libre de riesgo, como bonos del gobierno o letras del tesoro. Si tu inversión riesgosa no entrega significativamente más que la tasa libre de riesgo, puede que no valga la pena la incertidumbre adicional."
+    },
+    {
+      "q": "¿En qué se diferencia el ROI del ROE y del ROA?",
+      "a": "El ROI o Retorno sobre la Inversión mide el rendimiento de una inversión específica que realizaste. El ROE o Retorno sobre el Patrimonio mide la eficiencia con la que una empresa utiliza el capital de los accionistas para generar ganancias, calculado como Ingreso Neto dividido por Patrimonio de los Accionistas. El ROA o Retorno sobre los Activos mide la eficiencia con la que una empresa utiliza sus activos totales para generar ganancias, calculado como Ingreso Neto dividido por Activos Totales. Cuando evalúas si invertir en una acción de una empresa, observas el ROE y el ROA de la empresa para evaluar la eficiencia de la gestión. Cuando evalúas qué tan bien se desempeñó tu inversión personal en esa acción, usas tu propio ROI. Miden diferentes cosas en diferentes niveles de análisis."
+    },
+    {
+      "q": "¿Puede el ROI ser negativo y qué significa eso?",
+      "a": "Sí, un ROI negativo significa que perdiste dinero en tu inversión. Si invertiste $10,000 en un negocio y recuperaste solo $7,000, tu ROI es negativo del 30 por ciento. El ROI negativo es común en inversiones empresariales en etapa inicial, operaciones especulativas y clases de activos en declive. Es importante distinguir entre un ROI negativo temporal y una pérdida permanente. Las inversiones en acciones pueden mostrar un ROI negativo durante las caídas del mercado, pero recuperarse con el tiempo. Un negocio que cierra permanentemente representa un ROI negativo real. Entender si tu ROI negativo es temporal o permanente te ayuda a decidir si mantener, reducir pérdidas o duplicar la inversión."
+    },
+    {
+      "q": "¿Cómo calculo el ROI para inversiones inmobiliarias?",
+      "a": "El ROI inmobiliario debe incluir todas las fuentes de rendimiento: ingresos por alquiler, apreciación de la propiedad y beneficios fiscales, menos todos los costos, incluyendo precio de compra, costos de cierre, gastos de renovación, honorarios de administración de la propiedad, seguros e impuestos sobre la propiedad. Si compraste una propiedad por $200,000, gastaste $20,000 en renovaciones, ganaste $18,000 en renta anual y la vendiste por $250,000 después de 3 años, tu ganancia total es de $84,000 sobre una inversión de $220,000, lo que da un ROI de aproximadamente el 38 por ciento. Para obtener una imagen más precisa, calcula el ROI anualizado o usa el rendimiento sobre efectivo invertido (cash-on-cash return), que se enfoca solo en el efectivo real que invertiste en lugar del valor total de la propiedad incluyendo la hipoteca."
+    },
+    {
+      "q": "¿Cuáles son las limitaciones de usar el ROI para decisiones de inversión?",
+      "a": "El ROI tiene varias limitaciones críticas. Primero, ignora el valor del dinero en el tiempo, por lo que un ROI del 50% en 1 año se trata igual que un 50% en 10 años. Segundo, no considera el riesgo, por lo que una operación especulativa de criptomonedas y un bono gubernamental con el mismo ROI no son equivalentes. Tercero, el ROI puede ser manipulado según cómo se definan los costos y rendimientos, haciendo que las comparaciones entre diferentes inversores no sean fiables. Cuarto, no considera el costo de oportunidad, el rendimiento que podrías haber obtenido al invertir en otro lugar. Para un análisis integral de inversiones, combine el ROI con métricas ajustadas al tiempo como CAGR o TIR y siempre considere el riesgo que asumió para lograr ese rendimiento."
+    }
+  ],
+  "disclaimer": "Esta calculadora de ROI proporciona cálculos básicos de retorno de inversión solo con fines educativos y de comparación. El ROI es una métrica simplificada que no tiene en cuenta el valor del dinero en el tiempo, el riesgo, los impuestos, la inflación ni el costo de oportunidad. El rendimiento real de la inversión puede variar significativamente con respecto a las cifras calculadas. Esta herramienta no debe utilizarse como la única base para tomar decisiones de inversión. Consulte a un asesor financiero calificado para un análisis integral de inversiones y asesoramiento personalizado.",
+  "keywords": [
+    "calculadora de retorno de inversión",
+    "cálculo de roi gratis en línea",
+    "calculadora de rendimiento de inversión",
+    "calculadora de roi empresarial",
+    "calculadora de roi de marketing",
+    "calculadora de roi de propiedades",
+    "calculadora de roi de acciones",
+    "calculadora de porcentaje de ROI",
+    "calculadora de ROI anualizado",
+    "fórmula de ROI",
+    "relación beneficio-inversión",
+    "calculadora de beneficio neto",
+    "calculadora de ganancia de inversión",
+    "herramienta de análisis de ROI",
+    "calculadora de retorno total",
+    "calculadora de costo-beneficio",
+    "calculadora de rendimiento de inversión",
+    "herramienta de proyección de ROI"
+  ],
+  "examples": [
+    {
+      "input": "Costo: ₹1,00,000, Valor: ₹1,50,000",
+      "calculation": "ROI=(1,50,000-1,00,000)/1,00,000×100=50.0%",
+      "result": "ROI=50.0%, Neto: ₹50,000"
+    },
+    {
+      "input": "Costo: ₹50,000, Valor: ₹80,000",
+      "calculation": "ROI=(80,000-50,000)/50,000×100=60.0%",
+      "result": "ROI=60.0%, Neto: ₹30,000"
+    },
+    {
+      "input": "Costo: ₹2,00,000, Valor: ₹3,00,000",
+      "calculation": "ROI=(3,00,000-2,00,000)/2,00,000×100=50.0%",
+      "result": "ROI=50.0%, Neto: ₹1,00,000"
+    }
+  ]
+}

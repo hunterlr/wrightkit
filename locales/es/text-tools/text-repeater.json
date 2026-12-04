@@ -1,0 +1,70 @@
+{
+  "title": "Repetidor de Texto",
+  "seoTitle": "Repetidor de Texto",
+  "seoDescription": "Repite cualquier texto o palabra múltiples veces con separadores opcionales. Repetidor de texto gratuito en línea para pruebas, formateo y aprendizaje.",
+  "seoKeywords": "Repite cualquier texto o palabra varias veces con separadores opcionales. Repetidor de texto en línea gratuito para pruebas, formato y aprendizaje.",
+  "intro": "¿Necesitas repetir un texto varias veces? Ya sea que estés generando datos de prueba, creando patrones, llenando plantillas o simplemente necesites la misma línea una y otra vez, este repetidor de texto hace el trabajo al instante. Ingresa tu texto, especifica cuántas veces repetirlo y obtén el resultado de inmediato. Puedes agregar separadores entre repeticiones: saltos de línea, comas, espacios o cualquier delimitador personalizado. Maneja desde repetir una palabra cinco veces hasta generar miles de líneas para pruebas de datos. No se requiere maratón de copiar y pegar. Solo configura tu número, elige un separador y deja que la herramienta haga el trabajo tedioso por ti.",
+  "whatIs": "La repetición de texto es una operación simple pero sorprendentemente útil en muchos flujos de trabajo. La herramienta toma una cadena de entrada y la concatena consigo misma un número específico de veces, opcionalmente insertando un separador entre cada repetición. Los casos de uso comunes incluyen generar datos de prueba para el desarrollo de software (crear grandes conjuntos de datos con patrones repetidos), crear separadores visuales o patrones en documentos de texto, probar sistemas con entradas repetidas y llenar plantillas que requieren contenido repetido. La opción de separador es flexible: saltos de línea para salida línea por línea, comas para listas estilo CSV, espacios para repetición en línea o cualquier cadena personalizada. La herramienta maneja grandes cantidades de repeticiones de manera eficiente, aunque las salidas extremadamente grandes (millones de repeticiones) pueden estar limitadas por la memoria del navegador. Para la mayoría de los casos de uso prácticos (cientos o miles de repeticiones), el rendimiento es instantáneo.",
+  "howToUse": [
+    "Escriba o pegue el texto que desea repetir en el campo de entrada.",
+    "Ingrese el número de veces que desea que se repita el texto.",
+    "Elija un separador: nueva línea, coma, espacio, o ingrese un delimitador personalizado.",
+    "Haga clic en Repetir para generar la salida instantáneamente.",
+    "Copie el texto repetido o descárguelo como archivo para su proyecto."
+  ],
+  "faq": [
+    {
+      "q": "¿Hay un límite de cuántas veces puedo repetir texto?",
+      "a": "La herramienta maneja cientos a miles de repeticiones al instante. Cantidades muy grandes (decenas de miles o más) pueden ralentizar o alcanzar los límites de memoria del navegador. Para necesidades de repetición extremadamente grandes, un script simple o una herramienta de línea de comandos sería más apropiada. Sin embargo, para la mayoría de los fines prácticos, la herramienta maneja lo que necesite."
+    },
+    {
+      "q": "¿Puedo repetir varias líneas de texto, no solo una palabra?",
+      "a": "Absolutamente. La herramienta repite cualquier texto que ingrese, ya sea una palabra, una oración, un párrafo o varias líneas. Si pega un bloque de varias líneas, todo el bloque se trata como la unidad a repetir, con el separador insertado entre cada repetición completa."
+    },
+    {
+      "q": "¿Qué separador debo usar?",
+      "a": "Depende de su caso de uso. Use nueva línea si desea cada repetición en su propia línea. Use coma o punto y coma si está creando una lista. Use espacio si desea repeticiones en línea. Use un separador personalizado si necesita algo específico como un guión o una barra vertical. La herramienta admite cualquier cadena como separador."
+    },
+    {
+      "q": "¿Puedo usar esto para generar datos de prueba?",
+      "a": "Sí, generar datos de prueba es uno de los usos más comunes. Los desarrolladores usan repetidores de texto para crear grandes conjuntos de datos para probar aplicaciones, bases de datos y APIs. Al combinar texto repetido con separadores, puede generar rápidamente datos similares a CSV, entradas de registro o contenido de marcador de posición para pruebas."
+    },
+    {
+      "q": "¿La herramienta conserva el formato en el texto repetido?",
+      "a": "Sí, la herramienta conserva el formato exacto de su texto de entrada, incluidos espacios, tabulaciones, saltos de línea y caracteres especiales. Cada repetición es una copia exacta de la entrada original. Lo único que se agrega es el separador entre repeticiones."
+    }
+  ],
+  "disclaimer": "Use el texto repetido de manera responsable. La generación automatizada excesiva puede estar restringida en algunas plataformas externas.",
+  "keywords": [
+    "repetidor de texto",
+    "repetidor de palabras",
+    "herramienta de repetición de texto",
+    "repetidor de frases",
+    "duplicador de texto",
+    "generador de repeticiones",
+    "repetidor de cadenas",
+    "copiar texto varias veces",
+    "repetir palabras en línea",
+    "multiplicador de texto",
+    "generador de texto por lotes",
+    "herramienta de repetición",
+    "generador de patrones de texto",
+    "copiador de texto múltiple",
+    "repetidor de pegado",
+    "herramienta de repetición de oraciones",
+    "ayudante de copiar y pegar",
+    "herramienta de automatización de texto"
+  ],
+  "examples": [
+    {
+      "input": "Texto: hello, Cantidad: 5, Separador: coma",
+      "calculation": "Repetir hello 5 veces con separador de coma",
+      "result": "hello, hello, hello, hello, hello"
+    },
+    {
+      "input": "Texto: ABC, Cantidad: 3, Separador: nueva línea",
+      "calculation": "Repetir ABC 3 veces separado por nuevas líneas",
+      "result": "ABC nueva línea ABC nueva línea ABC"
+    }
+  ]
+}

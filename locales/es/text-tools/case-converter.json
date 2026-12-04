@@ -1,0 +1,71 @@
+{
+  "title": "Convertidor de mayúsculas/minúsculas",
+  "seoTitle": "Convertidor de mayúsculas/minúsculas",
+  "seoDescription": "Convierta texto entre mayúsculas, minúsculas, mayúsculas en el título, mayúsculas en las oraciones y más. Herramienta gratuita de conversión de casos en línea.",
+  "seoKeywords": "Convierte texto entre mayúsculas, minúsculas, mayúsculas en el título, mayúsculas en las oraciones y más. Herramienta gratuita de conversión de casos en línea.",
+  "intro": "¿Pasó diez minutos arreglando manualmente las mayúsculas de un titular? ¿Dejó accidentalmente las MAYÚSCULAS BLOQUEADAS durante un párrafo completo? Nuestro convertidor de mayúsculas y minúsculas transforma instantáneamente su texto entre cualquier estilo de mayúsculas y minúsculas, Mayúsculas y minúsculas, Mayúsculas y minúsculas, Mayúsculas y minúsculas, Mayúsculas y minúsculas, Mayúsculas y minúsculas y más. Pegue su texto, elija su caso de destino y obtenga el resultado en un milisegundo. Es una de esas herramientas que crees que no necesitas hasta que realmente la usas, y luego te preguntas cómo has vivido sin ella. Perfecto para escritores, desarrolladores, profesionales de entrada de datos y cualquier persona que trabaje con texto con regularidad.",
+  "whatIs": "Un convertidor de mayúsculas y minúsculas es una herramienta de texto que cambia la capitalización (mayúsculas y minúsculas) de su texto de un estilo a otro. Los tipos de mayúsculas y minúsculas comunes incluyen: MAYÚSCULAS( todas mayúsculas), minúsculas( todas minúsculas), Mayúsculas y minúsculas (primera letra de cada palabra en mayúscula), Mayúsculas y minúsculas en oraciones( primera letra de la primera palabra en mayúscula), Mayúsculas y minúsculas alternas (alternando mayúsculas y minúsculas) y mayúsculas y minúsculas alternas (invirtiendo el caso actual de cada letra). La conversión de mayúsculas y minúsculas es esencial en la programación( convenciones de nomenclatura de variables), publicación (formato de titulares), procesamiento de datos (estandarización de campos de texto) y escritura general(corrección de mayúsculas accidentales). La herramienta procesa el texto instantáneamente independientemente de su longitud, lo que lo hace mucho más eficiente que la búsqueda y reemplazo manual. Más allá de las transformaciones básicas, los convertidores de mayúsculas y minúsculas avanzados manejan camelCase y PascalCase (utilizados en JavaScript y Java), snake_case( Python, Ruby), kebab-case(CSS, URL) y MACRO_CASE (constantes en C y Go). También pueden detectar automáticamente el caso de entrada, convertir identificadores de programación entre convenciones y procesar por lotes documentos completos o archivos de código sin romper el formato, las secuencias de escape o los bloques de código incrustados.",
+  "howToUse": [
+    "Pegue o escriba su texto en el área de entrada; cualquier longitud, desde una sola palabra hasta varios párrafos, funciona",
+    "Seleccione el estilo de mayúsculas y minúsculas de salida deseado de las opciones disponibles (MAYÚSCULAS, minúsculas, Mayúsculas del título, etc.)",
+    "La conversión ocurre instantáneamente a medida que selecciona, sin necesidad de hacer clic en un botón separado",
+    "Revise el resultado en el área de resultados para asegurarse de que coincida con sus expectativas",
+    "Haga clic en el botón copiar para copiar el texto convertido en su portapapeles",
+    "Use el botón intercambiar para alternar rápidamente entre versiones en mayúsculas y minúsculas"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre el Caso del Título y el caso de la Oración?",
+      "a": "El caso del título escribe en mayúscula la primera letra de cada palabra principal(como el título de un libro o artículo). El caso de la oración solo escribe en mayúscula la primera letra de la primera palabra y los nombres propios, al igual que una oración normal. Por ejemplo,' el zorro marrón rápido 'se convierte en' El Zorro Marrón Rápido ' en el Caso del Título, pero 'El zorro marrón rápido' en el caso de la Oración. La elección depende de su contexto: use el caso del título para encabezados y títulos, el caso de la oración para el texto del cuerpo normal."
+    },
+    {
+      "q": "¿Maneja caracteres y números especiales?",
+      "a": "Sí, el convertidor de mayúsculas y minúsculas maneja todos los caracteres, incluidos números, símbolos, signos de puntuación y letras acentuadas. Los números y símbolos permanecen sin cambios (no tienen mayúsculas y minúsculas), mientras que las letras se convierten de acuerdo con el estilo seleccionado. Los caracteres acentuados como e, n, u se convierten correctamente a sus equivalentes en mayúsculas (E, N, U). La herramienta funciona con todos los scripts de idiomas principales que tienen distinciones de casos."
+    },
+    {
+      "q": "¿Puedo convertir case en varios idiomas?",
+      "a": "La herramienta funciona con cualquier idioma que utilice distinciones de casos, incluidos Inglés, Francés, Alemán, Español y otros. Los idiomas sin distinción de mayúsculas y minúsculas (como chino, japonés o árabe) no mostrarán cambios al convertir mayúsculas y minúsculas, ya que sus caracteres no tienen mayúsculas/minúsculas. Para el alemán, el manejo especial garantiza que el eszett (ss) se convierta correctamente. La herramienta conserva todos los caracteres que no tienen equivalentes entre mayúsculas y minúsculas."
+    },
+    {
+      "q": "¿Hay un límite en la cantidad de texto que puedo convertir?",
+      "a": "No hay límite práctico. El convertidor de casos procesa el texto por completo en su navegador, por lo que incluso los documentos muy largos se convierten instantáneamente. Ya sea que esté convirtiendo una sola oración o un capítulo completo del libro, la herramienta lo maneja sin demora. La única limitación es la memoria de su navegador, que normalmente permite cientos de miles de caracteres sin problemas."
+    },
+    {
+      "q": "¿Puedo usar esto para programar nombres de variables?",
+      "a": "Absolutamente. Los desarrolladores suelen utilizar convertidores de mayúsculas y minúsculas para cambiar entre convenciones de nomenclatura: camelCase (myVariableName), snake_case( my_variable_name), PascalCase (MyVariableName) y kebab-case(my-variable-name). Si bien nuestra herramienta maneja las conversiones básicas de MAYÚSCULAS, minúsculas y mayúsculas en el título, para convenciones de programación específicas, es posible que deba realizar un formateo adicional. El convertidor de casos es un excelente primer paso para estandarizar las convenciones de nomenclatura de su código."
+    }
+  ],
+  "disclaimer": "Este convertidor de casos es una herramienta de formateo. Siempre revise el texto convertido para los nombres propios y los casos especiales.",
+  "keywords": [
+    "convertidor de casos",
+    "convertidor de mayúsculas",
+    "convertidor de minúsculas",
+    "convertidor de casos de título",
+    "convertidor de casos de oraciones",
+    "cambiador de mayúsculas y minúsculas",
+    "herramienta de capitalización",
+    "caso de palanca",
+    "transformador de texto",
+    "convertidor de casos en línea",
+    "capitalizar texto",
+    "conversor de mayúsculas y minúsculas",
+    "herramienta de formato de texto",
+    "cambiador de cajas en línea",
+    "convertir caso de texto",
+    "convertidor de casos adecuado",
+    "herramienta de conversión de casos",
+    "inversor de caja de texto"
+  ],
+  "examples": [
+    {
+      "input": "Text: 'hello world', Mode: Title Case",
+      "calculation": "Split by space → Capitalize first letter of each word → Join",
+      "result": "Hello World"
+    },
+    {
+      "input": "Text: 'Some Random Text', Mode: snake_case",
+      "calculation": "Lowercase all → Replace spaces with underscores",
+      "result": "some_random_text"
+    }
+  ]
+}

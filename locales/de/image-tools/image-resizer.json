@@ -1,0 +1,50 @@
+{
+  "title": "Bildgrößenänderer",
+  "seoTitle": "Bildgrößenänderer",
+  "seoDescription": "Kostenloser Online-Bildgrößenänderer - Bilder auf exakte Maße oder Prozent skalieren. Seitenverhältnis beibehalten, hohe Qualität.",
+  "seoKeywords": "Bildgrößenänderer, Bildgröße ändern, Bild skalieren, Fotogrößenänderer, Seitenverhältnis, Canvas-API",
+  "intro": "Skalieren Sie Bilder auf exakte Maße mit unserem kostenlosen Online-Bildresizer. Skalieren Sie Bilder nach Pixelabmessungen oder Prozentangaben, wobei optional das Seitenverhältnis beibehalten wird. Ideal zum Erstellen von Miniaturansichten, zur Größenanpassung für soziale Medien oder zur Vorbereitung von Bildern für die Webnutzung.",
+  "whatIs": "Image Resizer ist ein browserbasiertes Tool, das Bildabmessungen mithilfe der Canvas-API ändert. Es unterstützt die Größenänderung durch exakte Pixelbreite/-höhe, das Skalieren nach Prozent und den Modus mit festem Seitenverhältnis. Das Tool verwendet hochwertige Bildglättung, um bei jeder Größe scharfe Ergebnisse zu erzielen.",
+  "howToUse": [
+    "Öffnen Sie den Image Resizer in Ihrem Browser.",
+    "Laden Sie Ihr Bild durch Klicken oder Ziehen hoch.",
+    "Geben Sie die gewünschte Breite/Höhe in Pixeln ein oder verwenden Sie den prozentualen Schieberegler.",
+    "Umschalten der Option 'Seitenverhältnis beibehalten', um die andere Dimension automatisch zu berechnen.",
+    "Vorschau und Download in Ihrem bevorzugten Format."
+  ],
+  "faq": [
+    {
+      "q": "Kann ich die Größe ändern, ohne an Qualität zu verlieren?",
+      "a": "Verkleinern erhält die Qualität gut. Vergrößern verwendet bikubische Interpolation für beste Ergebnisse, kann aber keine ursprünglichen Details hinzufügen."
+    },
+    {
+      "q": "Maximale Bildgröße?",
+      "a": "Jede Größe funktioniert, aber sehr große Bilder (über 10000 Pixel) benötigen möglicherweise mehr Speicher."
+    },
+    {
+      "q": "Seitenverhältnis beibehalten?",
+      "a": "Ja, die Option berechnet automatisch die zweite Dimension."
+    }
+  ],
+  "keywords": [
+    "Bildgrößenänderer",
+    "Bilder in der Größe ändern",
+    "Bilder skalieren",
+    "Bildmaße",
+    "Foto-Resizer",
+    "Bildgrößenänderung",
+    "Online-Bildtool"
+  ],
+  "examples": [
+    {
+      "input": "Bild: 4000×3000 → Breite 800",
+      "calculation": "Größe nach Breite ändern, Seitenverhältnis beibehalten",
+      "result": "resized.jpg (800×600, -97% dateigröße)"
+    },
+    {
+      "input": "Bild: 1920×1080 → 50%",
+      "calculation": "Größenänderung in Prozent 50%",
+      "result": "resized.jpg (960×540)"
+    }
+  ]
+}

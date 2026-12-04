@@ -1,0 +1,61 @@
+{
+  "title": "Generador de códigos de barras",
+  "intro": "Barcode Generator es una herramienta gratuita en línea que crea códigos de barras Code 39 y EAN-13 escaneables al instante en tu navegador. Code 39 es adecuado para etiquetas de inventario, etiquetas de activos y códigos de seguimiento interno, mientras que EAN-13 es el código de barras minorista estándar para productos vendidos en todo el mundo. La herramienta utiliza codificadores reales: Code 39 con la tabla estándar de patrones anchos/estrechos y los caracteres de inicio/fin *, y EAN-13 con cálculo y validación automáticos del dígito de control. Puedes descargar el resultado en SVG, PNG o JPEG. Todo se procesa del lado del cliente: ninguna imagen ni dato sale de tu computadora, lo que lo hace seguro para generar códigos de barras de productos, etiquetas de inventario y etiquetas de activos.",
+  "whatIs": "Un código de barras es una representación de datos legible por máquina que utiliza patrones de líneas paralelas. El Generador de Códigos de Barras convierte tu entrada en una imagen de código de barras escaneable que se puede imprimir en productos, empaques, documentos o etiquetas.\n\nSe admiten dos simbologías:\n- Code 39: codifica dígitos, letras mayúsculas (las minúsculas se convierten automáticamente), espacios y los símbolos - . $ / + %, hasta 30 caracteres. Cada carácter utiliza el patrón estándar de 9 elementos anchos/estrechos con una proporción 3:1, envuelto en los caracteres de inicio/fin *. Se usa habitualmente en etiquetas de inventario, etiquetas de activos y aplicaciones industriales.\n- EAN-13: el código de barras minorista estándar de 13 dígitos utilizado en todo el mundo. Ingresa 12 dígitos y el dígito de control se calcula automáticamente, o ingresa 13 dígitos y se valida el dígito de control. La codificación utiliza las tablas de códigos L/G/R estándar, la tabla de paridad del primer dígito y los patrones de guarda 101 / 01010 / 101 (95 módulos en total).\n\nEsta herramienta no ofrece otras simbologías como Code 128, código QR o UPC-A.\n\nCómo funciona la salida:\n- El código de barras se renderiza como un SVG real con barras negras sobre fondo blanco, junto con el valor legible por humanos y el nombre de la simbología debajo.\n- Descargas: SVG (vectorial), PNG y JPEG (ambos renderizados al doble de resolución con el texto legible por humanos incluido).\n- La imagen exportada no incluye zona de silencio. Al colocarla en un diseño o imprimirla, deja espacio en blanco alrededor del código: al menos 10 anchos de módulo estrecho a cada lado para Code 39, y 11 módulos a la izquierda y 7 a la derecha para EAN-13.\n\nLos códigos de barras se utilizan en todas las industrias: sistemas de punto de venta minorista, seguimiento de inventario en almacenes, identificación de pacientes en hospitales, enrutamiento de equipaje en aerolíneas y venta de entradas para eventos. La capacidad de generar códigos de barras precisos y conformes a los estándares es esencial para los desarrolladores que crean sistemas de gestión de inventario, plataformas de comercio electrónico o cualquier aplicación que necesite producir o verificar datos de códigos de barras.\n\nLos codificadores siguen las especificaciones estándar de Code 39 y EAN-13 y se han verificado con valores de referencia conocidos, por lo que la salida funciona con escáneres de códigos de barras comerciales y aplicaciones de escaneo para teléfonos inteligentes.",
+  "howToUse": [
+    "Ingresa el valor que deseas codificar en el campo Enter Value. Para Code 39 puedes usar dígitos, letras mayúsculas (las minúsculas se convierten automáticamente), espacios y los símbolos - . $ / + %, hasta 30 caracteres. Para EAN-13 el campo solo acepta dígitos, hasta 13.",
+    "Elige la simbología en el menú desplegable Type: Code 39 para etiquetas alfanuméricas de inventario y activos, o EAN-13 para números de productos minoristas.",
+    "Revisa la vista previa en tiempo real. La herramienta valida tu entrada mientras escribes: EAN-13 acepta 12 dígitos (el dígito de control se calcula automáticamente) o 13 dígitos con un dígito de control válido; cualquier otra entrada muestra un mensaje de error en lugar de un código de barras. El código renderizado aparece sobre fondo blanco con el valor legible por humanos y el nombre de la simbología debajo; en EAN-13 la etiqueta muestra el número completo de 13 dígitos, incluido el dígito de control.",
+    "Descargue el código de barras en el formato que prefiera. Elija PNG para uso general e impresión, SVG para salida vectorial escalable que se mantiene nítida a cualquier resolución, o JPEG para tamaños de archivo más pequeños.",
+    "Imprima el código de barras descargado en etiquetas adhesivas, empaques de productos o documentos. Pruebe escanear el código de barras impreso con una aplicación de teléfono inteligente o un escáner de códigos de barras para verificar la precisión antes de la producción en masa."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué formatos de códigos de barras son compatibles?",
+      "a": "Dos simbologías: Code 39 y EAN-13. Code 39 codifica dígitos, letras mayúsculas, espacios y - . $ / + % (hasta 30 caracteres) y se usa ampliamente en etiquetas de inventario, etiquetas de activos y aplicaciones industriales. EAN-13 es el código de barras minorista estándar de 13 dígitos, con el dígito de control calculado o validado automáticamente. Esta herramienta no ofrece otros formatos como Code 128, código QR, UPC-A, EAN-8 o ITF-14."
+    },
+    {
+      "q": "¿Cuál es la cantidad máxima de datos que puedo codificar?",
+      "a": "Code 39 acepta hasta 30 caracteres de su conjunto admitido (dígitos, letras mayúsculas, espacios y - . $ / + %); los valores más largos simplemente producen un código más ancho. EAN-13 es fijo en 13 dígitos: ingresa 12 y el dígito de control se añade automáticamente, o ingresa los 13 y se valida el dígito de control. Si necesitas codificar URL o texto más largo, haría falta una simbología 2D como el código QR, que esta herramienta no genera."
+    },
+    {
+      "q": "¿Funcionará mi código de barras con escáneres estándar?",
+      "a": "Sí. Los codificadores utilizan la tabla de patrones estándar de Code 39 (proporción ancho/estrecho 3:1, caracteres de inicio/fin *) y las tablas L/G/R, la tabla de paridad y los patrones de guarda estándar de EAN-13, verificados con valores de referencia conocidos. Hay un detalle que debes gestionar tú: la imagen exportada no tiene zona de silencio, así que deja espacio en blanco alrededor del código al imprimir — al menos 10 anchos de módulo estrecho a cada lado para Code 39, y 11 módulos a la izquierda / 7 a la derecha para EAN-13. Recomendamos escanear una impresión de muestra antes de producir grandes cantidades."
+    },
+    {
+      "q": "¿Puedo cambiar los colores del código de barras?",
+      "a": "No: esta herramienta siempre renderiza barras negras sobre fondo blanco, que es la combinación óptima para la fiabilidad de escaneo. No hay ajustes de color, tamaño ni fuente. Si editas el archivo exportado por tu cuenta, mantén barras oscuras sobre fondo claro: a algunos escáneres les cuesta leer códigos invertidos (claro sobre oscuro), y muchos escáneres láser no detectan las barras rojas porque iluminan con luz roja."
+    },
+    {
+      "q": "¿Es esta herramienta adecuada para el etiquetado de productos comerciales?",
+      "a": "Esta herramienta genera imágenes de códigos de barras adecuadas para fines de diseño y prueba. Para productos minoristas oficiales vendidos en tiendas, debe obtener un prefijo de empresa único de GS1 (la organización global de estándares de códigos de barras) y generar códigos según sus especificaciones. El uso de números aleatorios para productos comerciales provocará fallos en el punto de venta. Para sistemas de inventario internos, etiquetas de activos o casos de uso no minoristas, este generador funciona perfectamente."
+    }
+  ],
+  "keywords": [
+    "generador de códigos de barras",
+    "código QR",
+    "UPC",
+    "EAN-13",
+    "Code 128"
+  ],
+  "seoTitle": "Generador de códigos de barras",
+  "seoDescription": "Genere códigos de barras Code 39 y EAN-13 en línea gratis. Codificación real con dígito de control EAN-13 automático. Descargue en SVG, PNG o JPEG. Sin registro.",
+  "seoKeywords": "generador de códigos de barras, generador de códigos QR, código de barras UPC, generador EAN-13, código de barras Code 128, creador de códigos de barras gratis, códigos de barras en línea",
+  "examples": [
+    {
+      "input": "Valor: 5901234123457 (EAN-13)",
+      "calculation": "Codificar 13 dígitos → Agregar guardas de inicio/medio/fin → Generar barras",
+      "result": "Imagen de código de barras EAN-13 + legible por humanos 5901234123457"
+    },
+    {
+      "input": "Valor: 123456789012 (UPC-A)",
+      "calculation": "Codificación de 12 dígitos → Cálculo de suma de verificación → Patrón de barras",
+      "result": "Código de barras UPC-A con dígito de control 8"
+    },
+    {
+      "input": "Valor: Hello123 (Code128)",
+      "calculation": "Codificación ASCII a Code128 → Código de inicio B → Suma de verificación",
+      "result": "Código de barras Code128 para texto alfanumérico"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Konverter von JSON zu TypeScript",
+  "intro": "Konvertieren Sie JSON-Daten mit unserem kostenlosen Online-Transformator automatisch in TypeScript-Schnittstellen und -Typen. Fügen Sie ein beliebiges JSON-Objekt ein, um genaue TypeScript-Typdefinitionen mit korrekter Typisierung für alle Eigenschaften zu generieren. Unabhängig davon, ob Sie APIs in TypeScript-Projekte integrieren, typsichere Datenmodelle aus API-Antworten erstellen, Frontend-Anwendungen erstellen, die JSON-Daten verwenden, Datenbank-Entitätstypdefinitionen einrichten oder Typsicherheit für Konfigurationsobjekte gewährleisten, dieser Konverter erzeugt sauberen, gut formatierten TypeScript-Code einschließlich Schnittstellen, Typaliase, Aufzählungen für Vereinigungstypen und ordnungsgemäße Behandlung optionaler Felder und verschachtelter Strukturen.",
+  "whatIs": "JSON to TypeScript Converter ist ein Entwicklungstool, das automatisch TypeScript-Typdefinitionen aus JSON-Datenbeispielen generiert. TypeScript, eine von Microsoft entwickelte typisierte Obermenge von JavaScript, fügt JavaScript statische Typdefinitionen hinzu und ermöglicht die Typprüfung zur Kompilierungszeit, IDE-Autovervollständigung und Refactoring-Unterstützung. Der Konverter analysiert Ihre JSON-Struktur, um den geeigneten TypeScript-Typ für jede Eigenschaft zu bestimmen: Zeichenfolgen werden zu Zeichenfolgentypen, Zahlen werden zu Zahlentypen, Boolesche Werte werden zu booleschen Typen, null wird zu null oder undefinierten Typen, Arrays werden zu typisierten Arrays (ArrayType []) und Objekte werden verschachtelte Schnittstellen oder Typaliase. Das Tool verarbeitet auch optionale Eigenschaften (Felder, die nicht in allen Objekten vorhanden sind), Vereinigungstypen (Felder, die über Stichproben hinweg unterschiedliche Typen enthalten), Aufzählungskandidaten (Zeichenfolgenfelder mit konsistenten Wertesätzen) und schreibgeschützte Modifikatoren (für unveränderliche Datenstrukturen). Generiertes TypoSkript folgt Best Practices mit exportierten Schnittstellen für Typen der obersten Ebene, PascalCase-Namenskonventionen und JSDoc-Kommentaren für Feldbeschreibungen.",
+  "howToUse": [
+    "Fügen Sie Ihre JSON-Beispieldaten in den Eingabebereich ein oder laden Sie eine hoch.json-Datei mit Beispieldaten, die die Struktur darstellen, die Sie in TypeScript eingeben möchten",
+    "Konfigurieren Sie die Ausgabeoptionen: Wählen Sie zwischen Schnittstellen- oder Typaliasstil, legen Sie das Präfix / Suffix des Schnittstellennamens fest, schalten Sie schreibgeschützte Modifikatoren um und wählen Sie aus, wie optionale Felder behandelt werden sollen",
+    "Klicken Sie auf die Schaltfläche TypeScript generieren, um Ihre JSON-Struktur zu analysieren und entsprechende TypeScript-Typdefinitionen im Ausgabebereich zu erstellen",
+    "Überprüfen Sie den generierten TypeScript-Code, der ordnungsgemäß typisierte Schnittstellen mit geeigneten TypeScript-Typen für jede Eigenschaft einschließlich verschachtelter Schnittstellen für Unterobjekte anzeigt",
+    "Kopieren Sie den generierten TypeScript-Code in Ihre Zwischenablage oder laden Sie ihn als Download herunter.ts-Datei zur direkten Verwendung in Ihrem TypeScript-Projekt"
+  ],
+  "faq": [
+    {
+      "q": "Welche TypeScript-Typen werden aus verschiedenen JSON-Werttypen generiert?",
+      "a": "Der Konverter ordnet JSON-Typen TypeScript-Typen wie folgt zu: JSON-Zeichenfolgen werden zu Zeichenfolgen; JSON-Nummern werden zu Zahlen (mit einer Warnung vor dem Fehlen ganzzahlspezifischer Typen in TypeScript); JSON-Boolesche Werte werden zu Booleschen Werten; JSON null wird je nach Konfiguration null oder undefiniert (wenn null angegeben wird, kann der Wert null sein, was bedeutet, dass der Wert explizit festgelegt werden muss, während undefiniert bedeutet, dass die Eigenschaft möglicherweise fehlt); JSON-Arrays werden zu Array<T> oder T[] wobei T der abgeleitete Elementtyp ist (gemischte Arrays verwenden Union-Typen); JSON-Objekte werden zu verschachtelten Schnittstellen mit Pascalfallnamen, die aus dem Kontext abgeleitet sind. Der Konverter erkennt auch: Aufzählungskandidaten (Zeichenfolgenfelder, die immer denselben Wertesatz haben, werden zu Zeichenfolgenliteral-Vereinigungstypen), schreibgeschützte Kandidaten (Felder, die über Beispiele hinweg unverändert bleiben) und optionale Felder (Eigenschaften, die nur in einigen Array-Elementen vorhanden sind)."
+    },
+    {
+      "q": "Soll ich Schnittstellen- oder Typalias für generierte TypeScript-Typen verwenden?",
+      "a": "Sowohl Schnittstellen- als auch Typalias haben ihre Vorteile. Interface wird für objektförmige Typen bevorzugt, weil: es erweitert werden kann (erweitert das Schlüsselwort für die Vererbung), das Zusammenführen von Deklarationen unterstützt (nützlich beim Erweitern vorhandener Typen), in den meisten Compilern klarere Fehlermeldungen erzeugt und die herkömmliche Wahl für API-Datenformen ist. Typalias (Typ) wird bevorzugt, wenn Sie Folgendes benötigen: Vereinigungstypen (A | B), Schnittpunkttypen (A & B), zugeordnete Typen, bedingte Typen oder um Grundelemente und Tupel zu benennen. Für die API-Datenmodellierung (der häufigste Anwendungsfall) ist die Schnittstelle im Allgemeinen die bessere Wahl, da API-Antwortformen normalerweise Objekttypen sind, die von Erweiterungsfunktionen profitieren. Wenn Sie jedoch Ihre generierten Typen mit Vereinigungs- oder Bedingungstypen kombinieren möchten, ist der Typalias möglicherweise flexibler. Der Konverter kann jedes Formular basierend auf Ihren Vorlieben generieren."
+    },
+    {
+      "q": "Wie behandelt der Konverter optionale Felder und Nullwerte in TypeScript?",
+      "a": "Der Konverter unterscheidet basierend auf den JSON-Beispieldaten zwischen optional (möglicherweise nicht vorhanden) und nullfähig (vorhanden, aber möglicherweise null). Wenn eine Eigenschaft in einigen Objekten, in anderen jedoch nicht in Ihrem Beispielarray vorkommt, wird sie optional mit dem ? Modifikator in TypoSkript (Adresse?: Zeichenfolge). Wenn eine Eigenschaft manchmal null enthält, wird der Typ zu einer Vereinigung mit null (Adresse: string | null ). Wenn eine Eigenschaft sowohl optional vorhanden ist ALS auch null sein kann, wenn sie vorhanden ist, wird sie zu Adresse?: Zeichenfolge / null. Für Projekte, die strenge Nullprüfungen in tsconfig verwenden.json (sehr zu empfehlen), diese Unterscheidungen sind entscheidend: Optionale Eigenschaften müssen mit if (obj.adresse) oder optionale Verkettung (obj.adresse?.stadt), während nullfähige nicht optionale Eigenschaften überprüft werden müssen, auch wenn die Eigenschaft definitiv im Objekt vorhanden ist."
+    },
+    {
+      "q": "Kann ich Typen aus mehreren JSON-Beispielen generieren, um mehr Variationen abzudecken?",
+      "a": "Ja, Sie können mehrere JSON-Objekte in ein Array einfügen, damit der Konverter Variationen erkennen kann. Wenn Sie mehrere Beispiele bereitstellen: Eigenschaften, die in allen Objekten vorhanden sind, werden als erforderlich markiert, Eigenschaften, die nur in einigen Objekten vorhanden sind, werden mit als optional markiert? werden Eigenschaften mit unterschiedlichen Typen über Stichproben hinweg mit Vereinigungstypen markiert, und Array-Elementtypen werden aus allen Elementen über alle Stichproben hinweg und nicht nur aus einem bestimmt. Mit einem Beispiel {name: string, age: number} erhalten Sie beispielsweise alle erforderlichen Felder. Bei zwei Beispielen, bei denen eines {name: string, email: string} und das andere {name: string, phone: string} enthält, erzeugt der Konverter name: string (erforderlich), email?: Zeichenfolge (optional), Telefon?: Zeichenfolge (optional). Dies ist besonders nützlich für APIs, bei denen unterschiedliche Endpunkte oder Antwortbedingungen unterschiedliche Teilmengen von Feldern zurückgeben."
+    },
+    {
+      "q": "Wie kann ich die generierten TypeScript-Typen in meinem Projekt mit API-Aufrufen verwenden?",
+      "a": "Die generierten Typen können mit HTTP-Clientbibliotheken für typsichere API-Aufrufe verwendet werden. Mit fetch: Definieren Sie den Antworttyp und verwenden Sie await response.json() als ApiResponseType. Mit Axios: Verwenden Sie Generika wie Axios.holen Sie sich<ApiResponseType>(URL). Mit React Query oder SWR: Übergeben Sie den Typ an den Hook useQuery<ApiResponseType>(key, fetcher). Mit GraphQL codegen: Die generierten Typen können als Basis für Ihre GraphQL-Schematypen dienen. Nach dem Kopieren der Typen in Ihr Projekt erhalten Sie: Kompilierungsfehler, wenn Sie auf nicht vorhandene Eigenschaften von API-Antworten zugreifen, IDE-Autovervollständigung für alle Antwortfelder mit Inline-Dokumentation, typsicheres Refactoring (einmaliges Umbenennen eines Felds und Aktualisierung aller Verwendungen) und Vertrauen, das der tatsächlichen API-Struktur entspricht. Denken Sie daran, Ihre Typen zu aktualisieren, wenn sich die API ändert — der Konverter macht dies schnell, indem Sie einfach das neueste JSON-Beispiel einfügen."
+    }
+  ],
+  "keywords": [
+    "json zu Typescript",
+    "json zu ts",
+    "typescript-Schnittstelle von json",
+    "typen aus JSON generieren",
+    "json-Typoskript-Typen",
+    "typescript-Typgenerator",
+    "json-Schema zu Typescript"
+  ],
+  "seoTitle": "Konverter von JSON zu TypeScript",
+  "seoDescription": "Kostenloser Online-Konverter von JSON zu Typoskript. Generieren Sie sofort TypeScript-Schnittstellen und -Typen aus JSON-Objekten.",
+  "seoKeywords": "JSON zu TypeScript, TypeScript-Generator, JSON-Schnittstelle, Typdefinitionsgenerator, TypeScript-Typen, JSON-Schema zu S",
+  "examples": [
+    {
+      "input": "JSON: {\"name\":\"John\",\"age\":30,\"active\":true}",
+      "calculation": "Infer TS types → Generate interface → Add optional markers",
+      "result": "interface Root { name: string; age: number; active: boolean; }"
+    },
+    {
+      "input": "Nested: {user:{address:{city:string}}}",
+      "calculation": "Create nested interfaces → Name parent + child",
+      "result": "interface User { address: Address; } interface Address { city: string; }"
+    }
+  ]
+}

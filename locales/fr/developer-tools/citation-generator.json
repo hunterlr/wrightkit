@@ -1,0 +1,57 @@
+{
+  "title": "Générateur de Citations",
+  "intro": "Citation Generator est un outil en ligne gratuit qui crée des citations académiques et des bibliographies correctement formatées dans plusieurs styles de citation. Que vous rédigiez un article de recherche, une thèse ou un article de revue, cet outil génère des citations précises aux formats APA, MLA, Chicago, Harvard, Vancouver et IEEE. Entrez les détails de la source—noms de l'auteur, titre, date de publication, éditeur, URL et DOI—et l'outil construit la chaîne de citation complète en suivant les règles de formatage exactes de chaque style. Parfait pour les étudiants, les chercheurs, les universitaires et tous ceux qui ont besoin de référencer des sources rapidement et avec précision sans mémoriser des directives de formatage complexes.",
+  "whatIs": "Une citation est une référence à une source utilisée dans la rédaction académique, donnant le crédit approprié aux auteurs originaux et permettant aux lecteurs de localiser le matériel. Différentes disciplines académiques suivent différents styles de citation, chacun avec des règles de formatage uniques pour la ponctuation, la capitalisation, la liste des auteurs et l'ordre des informations.\n\nStyles de citation pris en charge:\n- APA (American Psychological Association): Utilisé en psychologie, en éducation et en sciences sociales. Auteur-format de la date: Smith, J. (2024). Titre. Journal, 12(3), p. 45-67.\n- MLA (Association des Langues Modernes): Utilisé en sciences humaines et en littérature. Auteur-format de la page: Smith, John. \"Titre de l'article.\"Nom du journal, vol. 12, numéro 3, 2024, p. 45-67. \n- Chicago / Turabian: Utilisé dans l'histoire et certaines sciences humaines. Offre à la fois des systèmes auteur-date et notes-bibliographie.\n- Harvard: Courant dans les universités britanniques et australiennes. Similaire à APA mais avec de légères différences dans les détails de formatage.\n- Vancouver: Utilisé dans des revues médicales et scientifiques. Citations numérotées entre crochets.\n- IEEE: Utilisé en ingénierie et en informatique. Références numérotées entre parenthèses [1].\n\nTypes de sources pris en charge:\n- Articles de revues (avec volume, numéro, pages, DOI)\n- Livres (avec édition, éditeur, ISBN) \n- Chapitres de livres (avec éditeurs, titre du livre, plage de pages)\n- Documents de conférence (avec nom de la conférence, lieu, dates)\n- Sites Web et ressources en ligne (avec URL, date d'accès)\n- Rapports et thèses (avec institution, numéro de rapport)\n\nGénérer manuellement des citations précises est source d'erreurs et prend du temps. Cet outil automatise le processus en appliquant les règles de formatage correctes pour chaque style, garantissant que vos citations répondent aux normes académiques.",
+  "howToUse": [
+    "Sélectionnez le style de citation souhaité dans le menu déroulant (APA 7e, MLA 9e, Chicago 17e, Harvard, Vancouver, IEEE). Choisissez le style requis par votre institution ou publication.",
+    "Sélectionnez le type de source: Article de revue, Livre, Chapitre de livre, Document de conférence, Site Web, Rapport ou Thèse. Différents types de sources nécessitent différents champs à afficher.",
+    "Remplissez les détails de la source dans les champs du formulaire. Entrez les noms des auteurs (nom de famille, format du prénom), le titre, l'année de publication et le DOI ou l'URL. Les champs obligatoires sont marqués d'un astérisque.",
+    "Pour les articles de revue, entrez le nom de la revue, le numéro de volume, le numéro de numéro et la plage de pages. Pour les livres, entrez l'éditeur et éventuellement l'édition et l'ISBN.",
+    "Cliquez sur \"Générer une citation\" pour créer la chaîne de citation formatée. L'outil applique les règles exactes de ponctuation, de capitalisation et d'ordre du style sélectionné.",
+    "Copiez la citation générée dans votre presse-papiers et collez-la dans votre liste de références ou votre bibliographie. Utilisez le bouton \"Ajouter à la bibliographie\" pour enregistrer plusieurs citations et les exporter sous forme de liste de références formatée.",
+    "Pour les citations dans le texte, consultez la section d'aperçu qui montre comment citer dans votre texte papier (par exemple, (Smith, 2024) pour APA ou [1] pour IEEE). Utilisez le bouton \"Télécharger\" pour exporter l'intégralité de votre bibliographie en tant que .txt ou .fichier docx."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre la 6ème et la 7ème édition de l'APA?",
+      "a": "La 7e édition de l'APA (publiée en octobre 2019) a introduit plusieurs changements clés: 1) L'emplacement de l'éditeur n'est plus requis pour les livres. 2) Jusqu'à 20 noms d'auteurs sont répertoriés dans les références (contre 7 en 6ème). 3) Les numéros de numéros sont toujours inclus pour les articles de revues, même si la pagination est continue. 4) Les URL et les DOIS sont présentés comme des liens actifs sans préfixe \"Récupéré de\" (sauf si une date de récupération est nécessaire). 5) Les titres des livres n'incluent plus le format (par exemple, [Livre électronique]). Pour la plupart des papiers d'étudiants, APA 7th est maintenant l'exigence standard."
+    },
+    {
+      "q": "Puis-je générer des citations à partir d'un DOI ou d'un ISBN?",
+      "a": "Oui. Si vous entrez un DOI (Identifiant d'objet numérique) ou un ISBN dans le champ approprié, l'outil peut remplir automatiquement de nombreux champs de métadonnées en interrogeant les bases de données de citations ouvertes. Cela permet de gagner du temps et de réduire les erreurs dans les noms d'auteurs, les titres et les détails de la publication. Cependant, vérifiez toujours que les informations remplies automatiquement sont correctes—les bases de données de métadonnées contiennent parfois des erreurs ou des enregistrements incomplets."
+    },
+    {
+      "q": "Comment citer une source avec plusieurs auteurs?",
+      "a": "Différents styles gèrent plusieurs auteurs différemment. APA 7ème: Listez jusqu'à 20 auteurs avec une esperluette (&) avant le dernier auteur. MLA: Premier auteur inversé( Dernier, Premier), auteurs suivants dans l'ordre normal. Chicago: Similaire à l'APA. Vancouver: Répertorie jusqu'à 6 auteurs, puis utilise ' et al.'IEEE: Répertorie jusqu'à 6 auteurs, puis' et al.'L'outil formate automatiquement les listes d'auteurs en fonction des règles du style sélectionné lorsque vous entrez tous les noms d'auteurs."
+    },
+    {
+      "q": "Cet outil est-il adapté à la création d'une bibliographie complète?",
+      "a": "Oui. Le mode bibliographie vous permet d'ajouter plusieurs sources et de les organiser par ordre alphabétique (pour APA, MLA, Chicago) ou par numéro de citation (pour Vancouver, IEEE). Vous pouvez réorganiser les entrées, modifier des citations individuelles et exporter la bibliographie formatée complète sous forme de fichier texte. C'est beaucoup plus rapide que la mise en forme manuelle de chaque citation et garantit une mise en forme cohérente tout au long de votre liste de références."
+    },
+    {
+      "q": "L'outil stocke-t-il mes données de citation?",
+      "a": "Non. Tout le traitement des données se fait dans votre navigateur (côté client). Vos informations sources et les citations générées ne sont jamais envoyées à nos serveurs. Ils n'existent que dans la mémoire de votre navigateur et disparaissent lorsque vous fermez l'onglet. Cela garantit la confidentialité et la sécurité de vos documents de recherche. Pour enregistrer la progression, exportez votre bibliographie sous forme de fichier que vous pourrez importer ultérieurement."
+    }
+  ],
+  "keywords": [
+    "générateur de citations",
+    "référence apa",
+    "citation de député",
+    "bibliographie"
+  ],
+  "seoTitle": "Générateur de Citations",
+  "seoDescription": "Créez gratuitement des citations académiques correctement formatées. Prend en charge les styles APA, MLA, Chicago, Harvard, Vancouver et IEEE.",
+  "seoKeywords": "générateur de citations, citation apa, citation mla, citation chicago, citation harvard, créateur de bibliographie, citations académiques, générateur de références",
+  "examples": [
+    {
+      "input": "Livre: Gatsby le Magnifique, Auteur: F. Scott Fitzgerald, Année: 1925 (APA)",
+      "calculation": "Auteur Dernier, Initiales. (Année). Titre. Éditeur.",
+      "result": "Il s'agit de la plus grande ville du pays. Le Grand Gatsby. Scribe."
+    },
+    {
+      "input": "Site Web: example.com, Auteur: John Doe, Année: 2024 (Député provincial)",
+      "calculation": "Auteur. Titre. Site Web, Éditeur, Date, URL.",
+      "result": "Biche, John. Exemple de Titre. Example.com, 2024, example.com."
+    }
+  ]
+}

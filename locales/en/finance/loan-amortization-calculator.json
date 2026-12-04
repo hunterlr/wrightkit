@@ -1,0 +1,66 @@
+{
+  "title": "Loan Amortization Calculator",
+  "seoTitle": "Loan Amortization Calculator — Full Schedule",
+  "quickAnswer": "Enter a loan amount, rate, and term to see every monthly payment split between principal and interest, plus the remaining balance after each payment.",
+  "seeAlso": [
+    {
+      "href": "/data/loan-tenure-vs-total-interest/",
+      "label": "Loan tenure vs total interest"
+    }
+  ],
+  "seoDescription": "See the full amortization schedule for any loan. Track how each payment splits between principal and interest over time.",
+  "seoKeywords": "amortization schedule, loan amortization, payment schedule, loan breakdown, principal vs interest",
+  "intro": "Taking out a mortgage, car loan, or personal loan and want to understand exactly how each of your monthly payments gets split between principal and interest? Our Loan Amortization Calculator gives you a complete payment-by-payment breakdown of your entire loan term, showing you precisely how much of each installment goes toward reducing your balance versus how much goes to the lender as interest. This is invaluable for anyone who wants to see the true cost of borrowing over time, understand why early payments feel like they barely touch the principal, or plan strategic prepayments that can save thousands in total interest. Whether you are comparing loan offers from different banks, considering refinancing your existing mortgage, or simply want clarity on where your money goes each month, this tool delivers a full amortization schedule you can review or export in just a few seconds.",
+  "whatIs": "A loan amortization schedule is a detailed table that breaks down every single payment over the life of a loan, showing exactly how much of each payment covers interest and how much reduces the outstanding principal balance. In the early years of a typical loan like a 30-year mortgage, the overwhelming majority of each monthly payment goes toward interest rather than principal. For example, on a 300,000 dollar mortgage at 6 percent annual interest over 30 years, the very first monthly payment of about 1,799 dollars includes roughly 1,500 dollars in interest and only 299 dollars toward the principal. As the loan matures and the principal balance shrinks, the interest portion decreases and the principal portion grows, so by the final years almost the entire payment goes toward paying down the balance. This happens because interest is calculated on the remaining principal each month, so as that balance drops, the interest charge drops too. The total interest paid over the full term of that 300,000 dollar mortgage would be approximately 347,515 dollars, which is actually more than the original loan amount. Understanding this dynamic is crucial for making decisions about prepayments, refinancing, and loan term selection.",
+  "howToUse": [
+    "Enter the total loan amount or principal balance you are borrowing, which is the starting figure from which all amortization calculations will be derived.",
+    "Input the annual interest rate offered by your lender, making sure to use the nominal annual rate rather than the APR if the two figures are listed separately.",
+    "Specify the loan term in years or months depending on what your lender uses, as even small differences in term length can significantly impact total interest paid.",
+    "Optionally add any extra monthly payment amount you plan to make above the required installment to see how much faster you would pay off the loan and how much interest you would save.",
+    "Review the complete amortization schedule showing every payment broken down into its principal and interest components along with the remaining balance after each installment.",
+    "Look at the summary totals for the entire loan term including total principal paid, total interest paid, and the true all-in cost of borrowing before committing to the loan."
+  ],
+  "faq": [
+    {
+      "q": "Why does so much of my early payment go toward interest instead of principal?",
+      "a": "This is because interest is charged on your outstanding remaining balance, which is highest at the very beginning of the loan when you have barely made any payments. In the first month on a 200,000 dollar loan at 5 percent, the monthly interest alone is about 833 dollars, so if your total payment is 1,074 dollars, only 241 dollars goes to principal. As the balance decreases over time, the interest portion shrinks and more of each payment goes toward actually reducing what you owe. This front-loaded interest structure is standard for fixed-rate amortizing loans and is the main reason why paying down principal early saves so much money."
+    },
+    {
+      "q": "How does making extra payments affect my amortization schedule?",
+      "a": "Extra payments that go directly toward the principal reduce your outstanding balance faster than scheduled, which means less interest accrues on every remaining payment for the rest of the loan term. Even an extra 100 dollars per month on a typical 30-year mortgage can shave several years off the loan and save tens of thousands in total interest. The exact impact depends on when you start making extra payments, because earlier extra payments have a much larger compounding effect than ones started a decade into the loan."
+    },
+    {
+      "q": "Can I compare two different loan offers using this calculator?",
+      "a": "Absolutely. Run each loan scenario separately and compare the total interest costs, the amortization schedules, and the monthly payment amounts side by side. A loan with a slightly lower interest rate but higher fees might actually cost more overall, and seeing the full amortization helps you spot these differences. Pay special attention to how quickly each loan pays down principal in the early years, as this matters a lot if you plan to sell or refinance within the first five to seven years."
+    },
+    {
+      "q": "What happens if I have an interest-only period at the start of my loan?",
+      "a": "During an interest-only period, your monthly payments cover only the interest charges and none of the principal, so your balance stays unchanged. After the interest-only period ends, your payments jump significantly because they must now cover both interest and principal repayment over the remaining shorter term. This payment shock catches many borrowers off guard, so use the calculator to preview what your payments will look like after the interest-only period expires before committing to such a loan structure."
+    },
+    {
+      "q": "How is the amortization schedule different for a variable-rate loan?",
+      "a": "With a variable-rate loan, the interest rate can change at defined intervals based on market conditions, which means the split between interest and principal in each payment shifts whenever the rate adjusts. Most amortization calculators including this one assume a fixed rate, so for variable-rate loans you get an accurate snapshot based on the current rate but the actual schedule will differ if rates change. You can periodically rerun the calculator with updated rate assumptions to get a fresh picture of where your loan stands."
+    }
+  ],
+  "disclaimer": "This loan amortization calculator provides estimates based on the loan details you enter and assumes a fixed interest rate throughout the loan term. Actual loan terms, interest rates, fees, and payment structures may vary based on your lender and loan agreement. This tool is for informational purposes only and should not be considered financial advice. Please consult your lender or a financial advisor for specifics about your actual loan product.",
+  "keywords": [
+    "loan amortization schedule calculator",
+    "amortization table calculator",
+    "mortgage amortization",
+    "loan payoff schedule",
+    "principal and interest breakdown",
+    "monthly amortization calculator",
+    "car loan amortization",
+    "home loan amortization",
+    "amortization chart",
+    "full amortization schedule",
+    "extra payment amortization",
+    "balloon payment amortization",
+    "15 year amortization",
+    "30 year amortization",
+    "amortization calculator free",
+    "loan balance schedule",
+    "early payoff calculator",
+    "amortization with extra payments"
+  ]
+}

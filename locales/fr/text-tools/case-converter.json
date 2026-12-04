@@ -1,0 +1,71 @@
+{
+  "title": "Convertisseur de Cas",
+  "seoTitle": "Convertisseur de Cas",
+  "seoDescription": "Convertissez le texte entre majuscules, minuscules, casse du titre, casse de la phrase, etc. Outil de conversion de cas en ligne gratuit.",
+  "seoKeywords": "Convertissez le texte entre majuscules, minuscules, casse du titre, casse de la phrase, etc. Outil de conversion de cas en ligne gratuit.",
+  "intro": "Vous avez passé dix minutes à corriger manuellement la capitalisation d'un titre? Accidentellement laissé le VERROUILLAGE des MAJUSCULES activé pour un paragraphe entier? Notre convertisseur de casse transforme instantanément votre texte entre n'importe quel style de majuscule — MAJUSCULE, minuscule, Casse du titre, Casse de la phrase, Casse à bascule, etc. Collez votre texte, choisissez votre casse cible et obtenez le résultat en une milliseconde. C'est l'un de ces outils dont vous ne pensez pas avoir besoin jusqu'à ce que vous l'utilisiez réellement, et ensuite vous vous demandez comment vous avez pu vivre sans lui. Parfait pour les rédacteurs, les développeurs, les professionnels de la saisie de données et tous ceux qui travaillent régulièrement avec du texte.",
+  "whatIs": "Un convertisseur de casse est un outil de texte qui modifie la majuscule (casse des lettres) de votre texte d'un style à un autre. Les types de casse courants incluent: MAJUSCULE (toutes les lettres majuscules), minuscule (toutes les petites lettres), Casse du titre (première lettre de chaque mot en majuscule), Casse de la phrase (première lettre du premier mot en majuscule), Casse alternée (alternance supérieure et inférieure), et Basculer la casse (inverser la casse actuelle de chaque lettre). La conversion de casse est essentielle dans la programmation( conventions de dénomination des variables), la publication( formatage des titres), le traitement des données (normalisation des champs de texte) et l'écriture générale (correction des majuscules accidentelles). L'outil traite le texte instantanément, quelle que soit sa longueur, ce qui le rend beaucoup plus efficace que la recherche et le remplacement manuels. Au-delà des transformations de base, les convertisseurs de casse avancés gèrent CamelCase et PascalCase (utilisés en JavaScript et Java), snake_case (Python, Ruby), kebab-case (CSS, URL) et MACRO_CASE (constantes en C et Go). Ils peuvent également détecter automatiquement la casse d'entrée, convertir les identifiants de programmation entre les conventions et traiter par lots des documents entiers ou des fichiers de code sans casser le formatage, les séquences d'échappement ou les blocs de code incorporés.",
+  "howToUse": [
+    "Collez ou tapez votre texte dans la zone de saisie — n'importe quelle longueur d'un seul mot à plusieurs paragraphes fonctionne",
+    "Sélectionnez le style de casse de sortie souhaité parmi les options disponibles (MAJUSCULES, minuscules, Casse du titre, etc.)",
+    "La conversion se produit instantanément lorsque vous sélectionnez-pas besoin de cliquer sur un bouton séparé",
+    "Passez en revue les résultats dans la zone des résultats pour vous assurer qu'ils correspondent à vos attentes",
+    "Cliquez sur le bouton Copier pour copier le texte converti dans votre presse-papiers",
+    "Utilisez le bouton permuter pour basculer rapidement entre les versions majuscules et minuscules"
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre la casse du titre et la casse de la phrase?",
+      "a": "La casse du titre met en majuscule la première lettre de chaque mot majeur (comme le titre d'un livre ou d'un article). La casse de la phrase ne met en majuscule que la première lettre du premier mot et tous les noms propres, tout comme une phrase normale. Par exemple, \"le renard brun rapide\" devient \"Le Renard Brun Rapide\" dans la Casse du titre mais \"Le renard brun rapide\" dans la casse de la phrase. Le choix dépend de votre contexte-utilisez la casse du titre pour les en-têtes et les titres, la casse de la phrase pour le corps du texte normal."
+    },
+    {
+      "q": "Gère-t-il les caractères spéciaux et les chiffres?",
+      "a": "Oui, le convertisseur de casse gère tous les caractères, y compris les chiffres, les symboles, la ponctuation et les lettres accentuées. Les chiffres et les symboles restent inchangés (ils n'ont pas de casse), tandis que les lettres sont converties selon le style que vous avez sélectionné. Les caractères accentués comme e, n, u sont correctement convertis en leurs équivalents majuscules (E, N, U). L'outil fonctionne avec tous les principaux scripts de langue qui ont des distinctions de casse."
+    },
+    {
+      "q": "Puis-je convertir des cas en plusieurs langues?",
+      "a": "L'outil fonctionne avec n'importe quelle langue qui utilise des distinctions de casse, y compris l'anglais, le Français, l'Allemand, l'Espagnol et d'autres. Les langues sans distinction de casse (comme le chinois, le Japonais ou l'Arabe) ne montreront aucun changement lors de la conversion de la casse car leurs caractères n'ont pas de formes majuscules/minuscules. Pour l'allemand, une manipulation spéciale garantit que l'eszett (ss) est correctement converti. L'outil préserve tous les caractères qui n'ont pas d'équivalents de casse."
+    },
+    {
+      "q": "Y a-t-il une limite à la quantité de texte que je peux convertir?",
+      "a": "Il n'y a pas de limite pratique. Le convertisseur de cas traite entièrement le texte dans votre navigateur, de sorte que même les documents très longs sont convertis instantanément. Que vous convertissiez une seule phrase ou un chapitre entier de livre, l'outil le gère sans délai. La seule limitation est la mémoire de votre navigateur, qui permet généralement des centaines de milliers de caractères sans problème."
+    },
+    {
+      "q": "Puis-je l'utiliser pour programmer le nom des variables?",
+      "a": "Absolument. Les développeurs utilisent fréquemment des convertisseurs de casse pour basculer entre les conventions de dénomination: CamelCase (nom de ma variable), snake_case (nom de ma variable), PascalCase (nom de ma variable) et kebab-case (nom de ma variable). Alors que notre outil gère les conversions de base en MAJUSCULES, minuscules et en majuscules, pour des conventions de programmation spécifiques, vous devrez peut-être effectuer une mise en forme supplémentaire. Le convertisseur de casse est une excellente première étape dans la normalisation des conventions de dénomination de votre code."
+    }
+  ],
+  "disclaimer": "Ce convertisseur de casse est un outil de formatage. Relisez toujours le texte converti pour les noms propres et les cas particuliers.",
+  "keywords": [
+    "convertisseur de cas",
+    "convertisseur de majuscules",
+    "convertisseur de minuscules",
+    "convertisseur de casse de titre",
+    "convertisseur de casse de phrase",
+    "changeur de casse de texte",
+    "outil de capitalisation",
+    "étui à bascule",
+    "transformateur de texte",
+    "convertisseur de cas en ligne",
+    "mettre le texte en majuscule",
+    "convertisseur de cas de lettre",
+    "outil de formatage de texte",
+    "changeur de cas en ligne",
+    "convertir la casse du texte",
+    "convertisseur de cas approprié",
+    "outil de conversion de cas",
+    "inverseur de casse de texte"
+  ],
+  "examples": [
+    {
+      "input": "Texte: 'bonjour le monde', Mode: Casse du titre",
+      "calculation": "Split by space → Capitalize first letter of each word → Join",
+      "result": "Bonjour le Monde"
+    },
+    {
+      "input": "Texte: 'Du Texte Aléatoire', Mode: casse serpent",
+      "calculation": "Lowercase all → Replace spaces with underscores",
+      "result": "un_texte aléatoire"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Vérificateur de Contraste des Couleurs",
+  "intro": "Color Contrast Checker est un outil en ligne gratuit qui évalue le rapport de contraste entre deux couleurs pour s'assurer qu'elles respectent les normes d'accessibilité WCAG (Web Content Accessibility Guidelines). Entrez ou choisissez deux couleurs—premier plan (texte) et arrière—plan-et l'outil calcule instantanément le rapport de contraste, indiquant si la combinaison satisfait aux exigences WCAG 2.1 Niveau AA ou AAA pour le texte normal et volumineux. Essentiel pour les concepteurs Web, les développeurs et les créateurs de contenu qui doivent s'assurer que leur texte est lisible par les utilisateurs malvoyants ou dans des conditions d'éclairage difficiles.",
+  "whatIs": "Le contraste des couleurs est la différence de luminance (luminosité perçue) entre le texte de premier plan et son arrière-plan. Les Règles pour l'accessibilité des contenus Web (WCAG) 2.1 définissent des rapports de contraste minimaux pour garantir la lisibilité du texte pour les personnes malvoyantes.\n\nExigences de Contraste WCAG:\n- Niveau AA (minimum): 4,5:1 pour le texte normal (moins de 18pt/24px), 3: 1 pour le texte volumineux (18pt + gras ou 24pt + régulier)\n- Niveau AAA (amélioré): 7: 1 pour le texte normal, 4,5: 1 pour le texte volumineux\n- Éléments non textuels( icônes, composants de l'interface utilisateur): 3: 1 par rapport aux couleurs adjacentes\n\nComment le rapport de contraste est calculé:\nLa formule est la suivante: (L1 + 0,05) / (L2 + 0,05)\nOù L1 est la luminance relative de la couleur plus claire et L2 est la luminance relative de la couleur plus foncée. La luminance relative est calculée en convertissant les valeurs sRVB en lumière linéaire à l'aide de la correction gamma.\n\nLe rapport de contraste varie de 1: 1 (pas de contraste, même couleur) à 21:1 (contraste maximal, noir sur blanc).\n\nPourquoi le contraste est important:\n- 1 homme sur 12 a une déficience de la vision des couleurs\n- Le vieillissement réduit la sensibilité au contraste\n- La visualisation sur écran extérieur nécessite un contraste plus élevé\n- Les utilisateurs malvoyants dépendent d'un contraste élevé\n- Exigences légales: ADA, Section 508, EN 301 549\n\nCet outil n'accepte que des valeurs hexadécimales — 3 ou 6 chiffres, avec ou sans # — et recalcule le ratio ainsi que les quatre verdicts AA/AAA à chaque frappe. L'alpha n'est pas composé : un hexadécimal à 8 chiffres est lu comme ses trois premiers groupes, donc comme une couleur opaque.",
+  "howToUse": [
+    "Choisissez la couleur de premier plan (celle du texte) avec le sélecteur de couleurs ou en saisissant une valeur hexadécimale dans la case voisine : par exemple #333333, #0f172a ou le hex de votre marque.",
+    "Choisissez la couleur d'arrière-plan de la même façon : le sélecteur natif, ou une valeur hexadécimale comme #ffffff pour du blanc ou un gris clair.",
+    "Le ratio est recalculé à chaque modification ; il n'y a pas de bouton à lancer. Il s'affiche par exemple sous la forme 7.23:1 juste au-dessus des quatre badges de verdict.",
+    "Les quatre badges sont AA texte normal, AAA texte normal, AA grand texte et AAA grand texte, en vert si le seuil est atteint et en rouge sinon, selon les seuils WCAG 2.1 : 4,5:1, 7:1, 3:1 et 4,5:1.",
+    "Le bloc d'aperçu affiche les mots Sample Text dans votre couleur de premier plan sur votre arrière-plan, de quoi juger la paire d'un coup d'œil avant de copier quoi que ce soit.",
+    "« Inverser » échange premier plan et arrière-plan en un clic ; « Copier le résultat » copie dans le presse-papiers, en texte brut, la paire, le ratio et les verdicts AA/AAA du texte normal. Hexadécimal uniquement : 3 ou 6 chiffres, avec ou sans # ; l'alpha est ignoré."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'un rapport de contraste acceptable pour un texte normal?",
+      "a": "Pour le texte normal (moins de 18 points en gras ou 24 pixels réguliers), WCAG 2.1 niveau AA nécessite un rapport de contraste minimum de 4,5: 1. Le niveau AAA nécessite 7:1. Si votre ratio est inférieur à 4,5:1, vous devez assombrir le texte ou éclaircir l'arrière-plan. Un rapport de 7:1 ou plus satisfait à la fois AA et AAA pour un texte normal, offrant la meilleure accessibilité."
+    },
+    {
+      "q": "Le rapport de contraste change-t-il pour le texte volumineux?",
+      "a": "Oui. Le texte de grande taille (18 points en gras ou plus, ou 24 points réguliers ou plus) a des exigences de contraste minimales plus faibles:3: 1 pour AA et 4,5: 1 pour AAA. En effet, un texte plus grand est plus facile à lire même avec un contraste plus faible. Cependant, si votre texte peut passer à 4,5:1, c'est plus sûr car les utilisateurs peuvent ne pas toujours afficher les tailles attendues en raison du zoom du navigateur ou des différences entre les appareils."
+    },
+    {
+      "q": "Y a-t-il des exceptions aux exigences de contraste des WCAG ?",
+      "a": "Oui. Les WCAG exemptent: 1) Les logos et les noms de marque (aucune exigence de contraste). 2) Texte décoratif qui ne transmet aucune information. 3) Éléments d'interface utilisateur inactifs/désactivés. 4) Texte sur les photographies ou les images (bien qu'un texte alternatif doive être fourni). Cependant, si le texte transmet des informations, il doit répondre aux exigences de contraste quel que soit le contexte."
+    },
+    {
+      "q": "Puis-je utiliser un arrière-plan semi-transparent pour améliorer le contraste?",
+      "a": "Pas avec cet outil. Il compare deux couleurs opaques, donc un arrière-plan semi-transparent doit d'abord être résolu : calculez la couleur mélangée (ou prélevez-la sur une capture de la page rendue) et saisissez ce hexadécimal opaque. Le ratio obtenu est alors le vrai ratio du résultat composé."
+    },
+    {
+      "q": "Comment choisir des couleurs accessibles dans la palette de ma marque?",
+      "a": "Placez votre couleur de marque dans l'un des deux champs et ajustez l'autre jusqu'à ce que les badges passent au vert. Il n'y a pas de curseur ici : modifiez directement les chiffres hexadécimaux, essayez quelques pas dans le même ton (par exemple #1f2937 à #374151) et le ratio se met à jour à la frappe. Rester dans une même famille de tons préserve la marque tout en atteignant le seuil."
+    }
+  ],
+  "keywords": [
+    "vérificateur de contraste des couleurs",
+    "contraste des wcag",
+    "contraste d'accessibilité",
+    "rapport de contraste"
+  ],
+  "seoTitle": "Vérificateur de Contraste des Couleurs",
+  "seoDescription": "Vérifiez le rapport de contraste des couleurs par rapport aux normes WCAG. Testez les couleurs de premier plan et d'arrière-plan pour la conformité AA/AAA.",
+  "seoKeywords": "vérificateur de contraste de couleur, contraste wcag, vérificateur de rapport de contraste, contraste d'accessibilité, rapport de contraste de couleur, wcag aa, wcag aaa, accessibilité web",
+  "examples": [
+    {
+      "input": "Avant-plan: #000000, Arrière-plan: # FFFFFF",
+      "calculation": "L1=1.0, L2=0.0 → (L1+0.05)/(L2+0.05)",
+      "result": "Rapport de contraste: 21:1 (passe AAA pour toutes les tailles)"
+    },
+    {
+      "input": "Avant-plan: #767676, Arrière-plan: # FFFFFF",
+      "calculation": "Relative luminance calc → Ratio formula",
+      "result": "Rapport de contraste: 4,54:1 (passage AA, texte normal d'échec AAA)"
+    }
+  ]
+}

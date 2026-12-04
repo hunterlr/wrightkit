@@ -1,0 +1,64 @@
+{
+  "title": "HTML-Entitäten-Konverter",
+  "seoTitle": "HTML-Entitäten-Konverter",
+  "seoDescription": "Kostenloser Online-Konverter für HTML-Entitäten.  html, Entität, kodieren, entkommen.",
+  "seoKeywords": "HTML-Entitätscodierungs-Flucht",
+  "intro": "Konvertieren Sie Sonderzeichen in und aus HTML-Entitäten mit unserem kostenlosen Online-HTML-Entitäten-Konverter. Kodieren Sie einfach Text, der Sonderzeichen wie kaufmännische Und-Zeichen, Anführungszeichen, spitze Klammern und Zeichen mit Akzent enthält, in ihre HTML-Entitätsäquivalente, um ihn sicher in Webseiten aufzunehmen. Oder dekodieren Sie HTML-Entitäten zur besseren Lesbarkeit in ihre ursprünglichen Zeichen zurück. Dieses Tool verarbeitet alle HTML5-Entitäten, einschließlich benannter Entitäten, numerischer Zeichenreferenzen und hexadezimaler Referenzen. Perfekt für Entwickler, die mit mehrsprachigen Inhalten arbeiten, kopierten Text bereinigen, Inhalte für die CMS-Eingabe vorbereiten oder Codierungsprobleme beheben.",
+  "whatIs": "Der HTML-Entitäten-Konverter ist ein bidirektionales Werkzeug, das Text zwischen einfachen Zeichen und HTML-Entitätsnotation umwandelt. Es unterstützt drei Entitätscodierungsformate: benannte Entitäten (unter Verwendung des vollständigen HTML5-Entitätssatzes von über 2.000 benannten Referenzen wie &amp; &lt; &gt; &quot; &copy; usw.).), numerische Entitäten (Dezimalformat wie &#169;) und hexadezimale Entitäten (Hexadezimalformat wie &#xA9;). Der Konverter kann alle Nicht-ASCII-Zeichen, alle speziellen / reservierten HTML-Zeichen oder nur die minimal erforderlichen Zeichen (kaufmännisches Und, kleiner als, größer als, Anführungszeichen) codieren. Es kann auch jedes dieser Formate wieder in seine ursprünglichen Unicode-Zeichen dekodieren. Das Tool verarbeitet die vollständige HTML5-Entitätsliste, die von der WHATWG verwaltet wird, und stellt eine genaue Konvertierung für alle benannten Entitäten sicher. Das Tool wird kontinuierlich aktualisiert, um die neuesten Standards und Spezifikationen zu unterstützen und die Kompatibilität mit modernen Webentwicklungsworkflows und Best Practices in der gesamten Branche sicherzustellen.",
+  "howToUse": [
+    "Öffnen Sie den HTML Entities Converter in Ihrem Browser - keine Installation oder Registrierung erforderlich.",
+    "Geben Sie Ihren Text in den Eingabebereich ein oder fügen Sie ihn ein — entweder Klartext zum Kodieren oder HTML-Entitäten zum Dekodieren.",
+    "Wählen Sie die Konvertierungsrichtung: Kodieren (zu Entitäten) oder dekodieren (von Entitäten).",
+    "Wählen Sie das Kodierungsformat für die Kodierung aus: benannte Entitäten, dezimale numerische oder hexadezimale numerische.",
+    "Legen Sie zusätzliche Optionen fest, z. B. nur Sonderzeichen oder alle Nicht-ASCII-Zeichen kodieren.",
+    "Zeigen Sie die konvertierte Ausgabe an und kopieren Sie sie in Ihre Zwischenablage."
+  ],
+  "faq": [
+    {
+      "q": "Ist der HTML-Entitäten-Konverter kostenlos?",
+      "a": "Ja, dieses Tool ist völlig kostenlos mit unbegrenzten Conversions, ohne Konto und ohne Premium-Funktionen. Konvertieren Sie beliebig viel Text zwischen Entitäten und einfachen Zeichen ohne Einschränkungen oder Kosten."
+    },
+    {
+      "q": "Was sind HTML-Entitäten?",
+      "a": "HTML-Entitäten sind Codes, die zur Darstellung von Sonderzeichen in HTML-Markups verwendet werden. Sie beginnen mit & und enden mit ; und werden für Zeichen verwendet, die in HTML eine besondere Bedeutung haben (wie < > & ), Zeichen, die auf der Tastatur nicht verfügbar sind, und Zeichen, die von Browsern möglicherweise falsch interpretiert werden. Beispiele hierfür sind &lt; für weniger als, &Ampere; für kaufmännisches Und, und &Kopieren; für Copyright-Symbol."
+    },
+    {
+      "q": "Wann sollte ich Entitäten codieren?",
+      "a": "Kodieren Sie Entitäten beim Einfügen von benutzergenerierten Inhalten in HTML, um XSS-Angriffe zu verhindern, beim Anzeigen von Codebeispielen auf Webseiten, wenn Ihr Inhalt Zeichen enthält, die mit der HTML-Syntax in Konflikt stehen, oder wenn sichergestellt wird, dass Sonderzeichen in allen Browsern und Zeichenkodierungen korrekt angezeigt werden."
+    },
+    {
+      "q": "Soll ich alle Nicht-ASCII-Zeichen codieren?",
+      "a": "Nein, kodieren Sie nur Zeichen, die notwendig sind. Wenn Ihr Dokument die UTF-8-Codierung verwendet (die für moderne Webseiten Standard ist), können die meisten Unicode-Zeichen direkt ohne Codierung verwendet werden. Sie müssen Entitäten nur für die fünf reservierten HTML-Zeichen (& <> ' \") und möglicherweise geschützte Leerzeichen codieren."
+    },
+    {
+      "q": "Welches Kodierungsformat ist am besten?",
+      "a": "Benannte Entitäten sind am besten lesbar und werden für gängige Symbole empfohlen. Numerische Entitäten werden universeller unterstützt und funktionieren auch dann, wenn der Entitätsname unbekannt ist. Für die meisten Anwendungsfälle ist die Codierung nur der minimal erforderlichen Zeichen (& < > \") ausreichend und hält die Ausgabe sauber."
+    },
+    {
+      "q": "Kann ich in großen Mengen konvertieren?",
+      "a": "Ja, das Tool akzeptiert große Textblöcke und konvertiert alle Sonderzeichen auf einmal. Es gibt keine praktische Begrenzung für die Textmenge, die Sie in einer einzigen Konvertierung verarbeiten können. Die Konvertierung erfolgt sofort in Ihrem Browser, unabhängig von der Eingabegröße."
+    }
+  ],
+  "keywords": [
+    "HTML",
+    "Einheit",
+    "codieren",
+    "entkommen",
+    "HTML-Entitäten-Konverter",
+    "kostenlos online",
+    "browser-Werkzeug",
+    "keine Anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "Encode: <script>alert('xss')</script>",
+      "calculation": "Replace < with &lt; > with &gt; ' with &#039; → Entity map",
+      "result": "&lt;script&gt;alert(&#039;xss&#039;)&lt;/script&gt;"
+    },
+    {
+      "input": "Decode: &amp;lt; hello &amp;gt;",
+      "calculation": "Match HTML entity table → Replace &amp;lt; with < → Unescape",
+      "result": "< hello >"
+    }
+  ]
+}

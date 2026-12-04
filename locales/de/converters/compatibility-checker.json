@@ -1,0 +1,52 @@
+{
+  "title": "Browser-Kompatibilitätsprüfung",
+  "seoTitle": "Browser-Kompatibilität prüfen – was dein Browser unterstützt",
+  "seoDescription": "Über 50 Funktionstests im eigenen Browser: JavaScript-APIs, CSS-Layout, Grafik, Medien und Geräte-APIs, dazu Bildschirm, Speicher und Datenschutzeinstellungen.",
+  "seoKeywords": "browser kompatibilität prüfen, feature detection, can i use, browser unterstützung test, css unterstützung, javascript api unterstützung",
+  "intro": "Diese Seite führt eine Reihe von Funktionstests in dem Browser aus, den du gerade benutzt – JavaScript-APIs, CSS-Layout-Funktionen, Grafik- und Medienunterstützung, Geräte-APIs – und listet, was funktioniert. Sie berichtet außerdem, was sie von deinem Gerät sehen kann: Bildschirm- und Viewport-Größe, Pixelverhältnis, logische Kerne, Speicher, Sprache, Verbindungstyp und Datenschutzeinstellungen. Nichts wird hochgeladen, keine Seite abgerufen, und die Tests dauern unter einer Sekunde.",
+  "whatIs": "Feature Detection fragt den Browser direkt, statt aus dem User-Agent-String zu raten. Die JavaScript-Tests prüfen, ob ein Global oder eine Methode existiert (Promise.any, structuredClone, Object.groupBy, Intl.Segmenter). Die CSS-Tests nutzen CSS.supports(), denselben Mechanismus, den ein Stylesheet für @supports verwendet, und decken Grid, subgrid, Container Queries, :has(), color-mix(), dvh-Einheiten und mehr ab. Die Grafik-Tests erzeugen ein Canvas und fordern einen WebGL-2- oder WebGPU-Kontext an oder kodieren ein WebP- oder AVIF-Bild; die API-Tests suchen Service Worker, IndexedDB, WebRTC, WebAuthn, Web Bluetooth und so weiter. Das Geräte-Panel liest Bildschirm- und Viewport-Abmessungen, devicePixelRatio, hardwareConcurrency, deviceMemory, Sprache, effektiven Verbindungstyp, Cookie- und Do-Not-Track-Status sowie die Media Queries prefers-color-scheme und prefers-reduced-motion. Ein negatives Ergebnis hat mehrere mögliche Ursachen: Der Browser implementiert die Funktion nicht, deaktiviert sie per Richtlinie oder im privaten Fenster, oder dem Gerät fehlt die Hardware. Sieh es als Landkarte dessen, was genau dieser Browser heute kann – nicht als Browser-Ranking und nicht als Beweis, dass eine Funktion für deine Besucher funktioniert.",
+  "howToUse": [
+    "Drücke Kompatibilitätsprüfung starten. Alle Tests laufen lokal in diesem Tab und nichts wird irgendwohin gesendet.",
+    "Lies den Prozentsatz und die vier Gruppen: JavaScript, CSS-Layout, Grafik und Medien, Browser-APIs.",
+    "Öffne das Geräte-Panel, um Bildschirm, Speicher, Sprache, Verbindung und Datenschutzwerte zu sehen, die dieser Browser preisgibt.",
+    "Drücke Bericht kopieren, um das ganze Ergebnis als Klartext zu kopieren, etwa in einen Bugreport, und nach einer Änderung an den Browsereinstellungen Erneut prüfen."
+  ],
+  "faq": [
+    {
+      "q": "Sagt mir das, ob meine Website in anderen Browsern funktioniert?",
+      "a": "Nein. Es testet den Browser, in dem du es ausführst. Um andere Browser zu prüfen, öffne dieselbe Seite in jedem oder nutze einen Dienst wie BrowserStack; für Support-Tabellen pro Funktion nutze caniuse.com oder MDN."
+    },
+    {
+      "q": "Warum wird eine Funktion, die ich täglich nutze, als nicht unterstützt gemeldet?",
+      "a": "Der Test prüft den exakten API-Namen. Ein Browser kann das Verhalten hinter einem Präfix unterstützen, es nur in sicheren Kontexten bereitstellen oder es an eine Berechtigung oder ein Flag binden. Private Fenster und Unternehmensrichtlinien deaktivieren ebenfalls APIs."
+    },
+    {
+      "q": "Werden meine Daten irgendwohin gesendet?",
+      "a": "Nein. Jeder Test läuft in JavaScript in diesem Tab. Der Bericht wird lokal zusammengestellt und verlässt dein Gerät nur, wenn du Bericht kopieren drückst und ihn selbst woanders einfügst."
+    },
+    {
+      "q": "Welcher Browser bekommt die höchste Punktzahl?",
+      "a": "Die Punktzahl spiegelt, wie viele dieser konkreten Tests bestehen, und die Liste neigt zu modernen APIs. Ein Browser, der Bluetooth oder USB bewusst weglässt, kann für den Datenschutz die bessere Wahl sein, lies also die einzelnen Zeilen statt nur den Prozentsatz."
+    }
+  ],
+  "disclaimer": "Der Bericht beschreibt diesen Browser auf diesem Gerät in diesem Moment. Erweiterungen, Unternehmensrichtlinien, private Fenster, Berechtigungen und Hardware ändern die Antwort, und der Prozentsatz ist kein Ranking von Browsern.",
+  "keywords": [
+    "browser kompatibilität",
+    "feature detection",
+    "css unterstützung",
+    "javascript unterstützung",
+    "browser funktionen"
+  ],
+  "examples": [
+    {
+      "input": "Browser: aktuelles Chrome auf dem Desktop",
+      "calculation": "Funktionstests ausführen und Geräte-APIs lesen",
+      "result": "Die meisten Tests bestehen; Web Bluetooth und File System Access hängen von Berechtigungen und Flags ab"
+    },
+    {
+      "input": "Browser: Safari auf dem iPhone",
+      "calculation": "Dieselben Tests auf einem Mobilgerät",
+      "result": "Kein Web Bluetooth, Web USB oder File System Access – auf iOS zu erwarten; die CSS- und Medien-Tests bestehen"
+    }
+  ]
+}

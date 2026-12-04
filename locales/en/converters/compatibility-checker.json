@@ -1,0 +1,52 @@
+{
+  "title": "Browser Compatibility Check",
+  "seoTitle": "Browser Compatibility Check — What Your Browser Supports",
+  "seoDescription": "Run 50+ feature tests in your own browser: JavaScript APIs, CSS layout, graphics, media and device APIs, plus your screen, memory and privacy settings.",
+  "seoKeywords": "browser compatibility check, feature detection, can i use, browser support test, css support test, javascript api support",
+  "intro": "This page runs a set of feature tests in the browser you are using right now — JavaScript APIs, CSS layout features, graphics and media support, and device APIs — and lists what works. It also reports what it can see about your device: screen and viewport size, pixel ratio, logical cores, memory, language, connection type and privacy settings. Nothing is uploaded, no page is fetched, and the tests take under a second.",
+  "whatIs": "Feature detection asks the browser directly instead of guessing from the user-agent string. The JavaScript tests check whether a global or method exists (Promise.any, structuredClone, Object.groupBy, Intl.Segmenter). The CSS tests use CSS.supports(), the same mechanism a stylesheet uses for @supports, covering Grid, subgrid, container queries, :has(), color-mix(), dvh units and more. Graphics tests create a canvas and ask for a WebGL 2 or WebGPU context or encode a WebP or AVIF image; API tests look for Service Worker, IndexedDB, WebRTC, WebAuthn, Web Bluetooth and so on. The device panel reads screen and viewport dimensions, devicePixelRatio, hardwareConcurrency, deviceMemory, language, effective connection type, cookie and Do Not Track status, and the prefers-color-scheme and prefers-reduced-motion media queries. A negative result has several possible causes: the browser may not implement the feature, may disable it by policy or in a private window, or the device may lack the hardware. Use this as a map of what this exact browser can do today — not as a ranking of browsers, and not as proof that a feature will work for your visitors.",
+  "howToUse": [
+    "Press Run compatibility check. All tests run locally in this tab and nothing is sent anywhere.",
+    "Read the percentage and the four groups: JavaScript, CSS layout, graphics and media, browser APIs.",
+    "Open the device panel to see the screen, memory, language, connection and privacy values this browser exposes.",
+    "Press Copy report to copy the whole result as plain text, for example into a bug report, and press Run the check again after changing a browser setting."
+  ],
+  "faq": [
+    {
+      "q": "Does this tell me whether my website works in other browsers?",
+      "a": "No. It tests the browser you are running it in. To check other browsers, open the same page in each one or use a service such as BrowserStack; for per-feature support tables use caniuse.com or MDN."
+    },
+    {
+      "q": "Why is a feature I use every day reported as unsupported?",
+      "a": "The check tests the exact API name. A browser may support the behaviour behind a prefix, expose it only in secure contexts, or gate it behind a permission or a flag. Private windows and enterprise policies also disable APIs."
+    },
+    {
+      "q": "Is my data sent anywhere?",
+      "a": "No. Every test runs in JavaScript in this tab. The report is assembled locally and leaves your device only if you press Copy report and paste it somewhere yourself."
+    },
+    {
+      "q": "Which browser scores highest?",
+      "a": "The score reflects how many of these particular tests pass, and the list leans toward modern APIs. A browser that deliberately omits Bluetooth or USB can still be the better choice for privacy, so read the individual lines rather than the percentage."
+    }
+  ],
+  "disclaimer": "The report describes this browser on this device at this moment. Extensions, enterprise policy, private windows, permissions and hardware all change the answer, and the percentage is not a ranking of browsers.",
+  "keywords": [
+    "browser compatibility",
+    "feature detection",
+    "css support",
+    "javascript support",
+    "browser features"
+  ],
+  "examples": [
+    {
+      "input": "Browser: current Chrome on desktop",
+      "calculation": "Run the feature tests and read the device APIs",
+      "result": "Most tests pass; Web Bluetooth and File System Access depend on permissions and flags"
+    },
+    {
+      "input": "Browser: Safari on iPhone",
+      "calculation": "Same tests on a mobile device",
+      "result": "No Web Bluetooth, Web USB or File System Access — expected on iOS; the CSS and media tests pass"
+    }
+  ]
+}

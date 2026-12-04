@@ -1,0 +1,61 @@
+{
+  "title": "Calculadora de Subred IP",
+  "intro": "Calcule máscaras de subred, direcciones de red, direcciones de broadcast y rangos de host para cualquier subred IP. Esta potente herramienta admite subredes IPv4 e IPv6 con notación CIDR y entradas de máscara de subred. Ya sea que esté diseñando redes empresariales, preparándose para exámenes de certificación de TI, configurando infraestructura en la nube, planificando VLAN o solucionando problemas de enrutamiento, esta calculadora proporciona resultados instantáneos con explicaciones detalladas de cada campo. Simplemente ingrese una dirección IP con prefijo CIDR o máscara de subred para obtener información completa de la subred.",
+  "whatIs": "La Calculadora de Subredes IP es una herramienta de redes esencial que calcula todos los parámetros críticos para cualquier subred IP dada en formatos IPv4 e IPv6. Cuando ingresa una dirección IP con una longitud de prefijo CIDR (como 192.168.1.0/24) o una máscara de subred (como 255.255.255.0), la calculadora determina instantáneamente la dirección de red (la dirección base que identifica la subred), la máscara de subred tanto en forma decimal como binaria, la máscara wildcard utilizada en listas de control de acceso, la dirección de difusión (la última dirección en la subred utilizada para comunicación por difusión), la primera y última dirección de host utilizables, el número total de direcciones en la subred y el número de direcciones de host utilizables (total menos direcciones de red y difusión). La herramienta también proporciona la clase IP para direcciones IPv4, la máscara de bits de subred en notación binaria para comprensión visual e información de superred cuando sea aplicable. Los ingenieros de redes utilizan esta herramienta para diseñar redes corporativas y esquemas VLSM. Los administradores de nube la utilizan para configurar VPC, subredes y grupos de seguridad en AWS, Azure y GCP. Los estudiantes que se preparan para CCNA, Network+ y otras certificaciones de TI la utilizan para practicar y verificar cálculos manuales de subredes.",
+  "howToUse": [
+    "Ingrese una dirección IP en el campo de entrada, como 192.168.1.100 o 10.0.0.1",
+    "Especifique la subred usando notación CIDR (como /24) o ingrese la máscara de subred directamente (como 255.255.255.0)",
+    "Haga clic en el botón Calcular para calcular instantáneamente todos los parámetros de subred y mostrar los resultados en una tabla estructurada.",
+    "Revise la dirección de red, la dirección de difusión, la primera y última dirección de host útil, y el número total de hosts para su subred",
+    "Use la vista binaria para comprender exactamente cómo la máscara de subred divide las partes de red y host de la dirección."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es la notación CIDR y cómo difiere de las clases de subred tradicionales?",
+      "a": "La notación CIDR (Classless Inter-Domain Routing) se escribe como una dirección IP seguida de una barra y un número, por ejemplo, 192.168.1.0/24. El número después de la barra representa la cantidad de bits consecutivos en 1 en la máscara de subred, definiendo cuántos bits se asignan a la porción de red en comparación con la porción de host. Esto reemplazó el sistema tradicional de direccionamiento por clases con máscaras de subred fijas de /8, /16 y /24 para las clases A, B y C respectivamente. CIDR permite máscaras de subred de longitud variable (VLSM), brindando a los administradores de red flexibilidad para crear subredes de cualquier tamaño que se ajusten precisamente a sus necesidades sin desperdiciar direcciones IP."
+    },
+    {
+      "q": "¿Cómo calculo el número de hosts utilizables en una subred?",
+      "a": "La fórmula para calcular los hosts utilizables es 2 elevado a la potencia de (bits totales menos bits de red) menos 2. Para una subred /24 en IPv4: 2^(32-24) - 2 = 2^8 - 2 = 256 - 2 = 254 hosts utilizables. Para una subred /26: 2^(32-26) - 2 = 2^6 - 2 = 64 - 2 = 62 hosts utilizables. Restamos 2 porque la dirección de red (todos los bits de host en 0) y la dirección de broadcast (todos los bits de host en 1) están reservadas y no pueden asignarse a hosts individuales. La excepción son las subredes /31 utilizadas para enlaces punto a punto, donde ambas direcciones son utilizables según RFC 3021."
+    },
+    {
+      "q": "¿Qué es una máscara de subred y cómo divide una dirección IP?",
+      "a": "Una máscara de subred es un número de 32 bits para IPv4 que separa una dirección IP en dos partes: la porción de red y la porción de host. Los bits establecidos en 1 en la máscara de subred corresponden a la porción de red, y los bits en 0 corresponden a la porción de host. Por ejemplo, la máscara de subred 255.255.255.0 (/24) en binario es 11111111.11111111.11111111.00000000, lo que significa que los primeros 24 bits identifican la red y los últimos 8 bits identifican los hosts dentro de esa red. Cuando un dispositivo necesita determinar si otra IP está en la misma red local, realiza una operación AND bit a bit entre su propia IP y la máscara de subred, hace lo mismo con la IP de destino y compara los resultados."
+    },
+    {
+      "q": "¿Cuáles son los rangos de direcciones IP privadas y cuándo debo usarlos?",
+      "a": "Las direcciones IP privadas son rangos definidos por RFC 1918 que no son enrutables en Internet público. Para IPv4, los tres rangos privados son: 10.0.0.0/8 que soporta más de 16 millones de hosts, 172.16.0.0/12 que soporta alrededor de 1 millón de hosts, y 192.168.0.0/16 que soporta alrededor de 65,000 hosts. El rango 100.64.0.0/10 (RFC 6598) se usa para NAT de operador (Carrier-Grade NAT). Use IP privadas para toda la dirección de red interna, redes domésticas, LAN corporativas y túneles VPN. Su enrutador o firewall realiza NAT para mapear direcciones privadas internas a una IP pública para la comunicación por Internet, conservando el espacio IPv4 público y agregando seguridad."
+    },
+    {
+      "q": "¿Qué es VLSM y por qué es importante para la asignación eficiente de direcciones IP?",
+      "a": "VLSM (Máscara de Subred de Longitud Variable) permite diferentes máscaras de subred dentro de la misma red principal, asignando subredes de diferentes tamaños según las necesidades reales. Sin VLSM, un enlace WAN punto a punto que solo necesita 2 direcciones consumiría el mismo tamaño de subred (254 hosts para /24) que un segmento LAN grande. Con VLSM, puede asignar /30 para enlaces punto a punto (2 hosts utilizables), /27 para departamentos pequeños (30 hosts) y /23 para segmentos más grandes (510 hosts). VLSM se implementa subdividiendo una subred, comenzando con las subredes más grandes primero, maximizando la utilización de direcciones y conservando el limitado espacio de direcciones IPv4."
+    }
+  ],
+  "keywords": [
+    "calculadora de subredes",
+    "subred IP",
+    "calculadora CIDR",
+    "máscara de subred",
+    "calculadora de red",
+    "calculadora IP",
+    "subredes",
+    "VLSM",
+    "dirección de red",
+    "dirección de broadcast"
+  ],
+  "seoTitle": "Calculadora de Subred IP",
+  "seoDescription": "La Calculadora de Subredes IP es una herramienta de redes esencial que calcula todos los parámetros críticos para cualquier subred IP dada en formatos IPv4 e IPv6.",
+  "seoKeywords": "máscara cidr ip subred roja",
+  "examples": [
+    {
+      "input": "IP: 192.168.1.50/24",
+      "calculation": "Máscara 255.255.255.0 → Red:192.168.1.0 → Broadcast:192.168.1.255 → Hosts:254",
+      "result": "Red 192.168.1.0, Broadcast 192.168.1.255, 254 hosts utilizables"
+    },
+    {
+      "input": "IP: 10.0.0.0/28",
+      "calculation": "Subred /28 → 2^4=16 direcciones → 14 utilizables → Tamaño de bloque 16",
+      "result": "Rango 10.0.0.0-10.0.0.15, 14 hosts utilizables"
+    }
+  ]
+}

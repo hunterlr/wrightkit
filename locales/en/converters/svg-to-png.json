@@ -1,0 +1,67 @@
+{
+  "title": "SVG to PNG Converter",
+  "seoTitle": "SVG to PNG Converter",
+  "seoDescription": "Convert SVG vector graphics to PNG raster images online. Transform scalable vector files into high-quality PNG format with custom dimensions, transparency...",
+  "seoKeywords": "svg to png, svg converter, vector to raster, png converter, svg image tool, svg export, vector graphics converter",
+  "intro": "You've got an SVG file — maybe a logo from your designer, an icon set for your app, or a diagram you made in Illustrator — and you need it as a PNG. Maybe it's for a website that doesn't support SVG, a social media post, a Word document, or an email signature. The SVG to PNG Converter transforms your vector SVG files into raster PNG images right in your browser. No upload needed, no software to install, no quality loss from screenshotting. You control the output dimensions, background transparency, and scaling. Whether you're a developer needing PNG fallbacks, a marketer preparing assets for different platforms, or just someone who needs to convert a file format quickly, this tool handles it without the hassle of opening heavy design software.",
+  "whatIs": "An SVG to PNG converter transforms Scalable Vector Graphics (SVG) files into Portable Network Graphics (PNG) raster images. SVG is a vector format — it stores images as mathematical descriptions of shapes, lines, and curves, which means it can scale to any size without losing quality. PNG is a raster format — it stores images as a grid of pixels, which is what most platforms, applications, and devices expect. When you convert SVG to PNG, the tool renders the vector image at a specific resolution and saves it as a pixel-based image. Key advantages of this conversion include: broader compatibility (not all platforms support SVG), predictable rendering (SVG can look different across browsers), smaller file sizes for simple graphics at fixed sizes, and ease of use in applications that don't accept vector input. The converter also lets you specify the output resolution — you might want a 512×512 version for an app icon and a 1920×1080 version for a presentation slide, both from the same SVG source. Background transparency is preserved if the SVG has no background layer.",
+  "howToUse": [
+    "Upload your SVG file by dragging it onto the upload area or clicking to browse your files. The tool accepts .svg files and renders a preview instantly.",
+    "Set the output dimensions (width and height) for your PNG. You can enter specific pixel values or choose from common preset sizes like 128x128, 256x256, 512x512, or 1024x1024 pixels.",
+    "Choose your background preference: transparent background (preserves the SVG's transparency) or a solid color background (useful for SVGs with light-colored elements that need contrast).",
+    "Optionally adjust advanced settings like output quality, scaling factor, and margin/padding around the SVG content.",
+    "Click the convert button (or conversion happens automatically), then download the resulting PNG file. The conversion happens entirely in your browser — your SVG file is never uploaded to any server."
+  ],
+  "faq": [
+    {
+      "q": "Will the PNG look exactly like my SVG?",
+      "a": "For most SVG files, yes — the PNG will be a pixel-perfect rasterization of your vector file at the specified resolution. However, there are some SVG features that may not render identically across all converters: complex filters and gradients, custom fonts (if not embedded or available on the system), CSS animations (only the first frame is captured), and external references (linked images or stylesheets). To ensure the best results, use simple SVG features, embed any custom fonts, and make sure all visual elements are self-contained within the SVG file itself."
+    },
+    {
+      "q": "What resolution should I export my PNG at?",
+      "a": "It depends on how you'll use the image. For web use, match the display size: if your image will be shown at 200×200 pixels on your website, export at 200×200 (or 400×400 for retina/HiDPI displays). For print use, calculate based on DPI: a 4×6 inch photo at 300 DPI needs 1200×1800 pixels. For app icons, platforms have specific requirements (iOS app icons need 1024×1024, Android adaptive icons need 1080×1080). For social media, each platform has recommended dimensions (e.g., 1200×630 for link previews, 1080×1080 for Instagram posts). When in doubt, export larger — you can always downscale a PNG without quality loss, but upscaling introduces blur."
+    },
+    {
+      "q": "Can I convert multiple SVGs at once (batch conversion)?",
+      "a": "This depends on the specific tool implementation. Some SVG to PNG converters support batch processing where you upload multiple files and they all convert to PNG with the same settings. This is particularly useful for converting icon sets, logo variations, or multiple graphics for a project. If batch conversion isn't supported, you'll need to convert files one at a time. For large-scale batch needs, command-line tools like ImageMagick or dedicated desktop applications might be more efficient than browser-based tools."
+    },
+    {
+      "q": "Is my SVG file kept private during conversion?",
+      "a": "When using a browser-based converter, the answer is yes — your file never leaves your device. The conversion happens locally using your browser's built-in SVG rendering engine and the HTML canvas API. No files are uploaded to remote servers. This is one of the key advantages of browser-based conversion tools over online converters that require you to upload files to their servers. If you're working with sensitive or proprietary SVG files (like company logos or product designs), browser-based conversion ensures your files stay completely private."
+    },
+    {
+      "q": "What's the difference between SVG and PNG formats?",
+      "a": "SVG (Scalable Vector Graphics) is a vector format that describes images mathematically using shapes, paths, and coordinates. It can scale infinitely without quality loss, making it ideal for logos, icons, and illustrations that need to work at multiple sizes. PNG (Portable Network Graphics) is a raster format that stores images as a grid of pixels. It has a fixed resolution — scaling up causes blurriness. PNG supports lossless compression (no quality loss) and transparency. SVG is best for: logos, icons, diagrams, illustrations, and responsive graphics. PNG is best for: photographs (though JPEG is often better), complex images, situations where SVG isn't supported, and fixed-size graphics for specific platforms."
+    }
+  ],
+  "keywords": [
+    "svg to png",
+    "svg converter",
+    "vector to raster",
+    "png conversion",
+    "svg export tool",
+    "rasterize svg",
+    "svg file converter",
+    "vector graphics to png",
+    "svg image converter",
+    "online svg tool",
+    "svg png export",
+    "convert svg file",
+    "svg rasterizer",
+    "image format converter",
+    "vector converter online"
+  ],
+  "disclaimer": "Conversion quality depends on browser rendering engine SVG support. Complex SVG features like filters, animations, or embedded scripts may not fully convert to static PNG. All conversion is performed client-side - no files are uploaded to any server.",
+  "examples": [
+    {
+      "input": "File: logo.svg (vector, 500×500)",
+      "calculation": "Render SVG at 2× DPI → 1000×1000 raster",
+      "result": "logo.png (1000×1000, 256 KB)"
+    },
+    {
+      "input": "File: icon.svg (vector, 24×24)",
+      "calculation": "Render SVG at 1× DPI → 24×24 raster with transparency",
+      "result": "icon.png (24×24, 3 KB)"
+    }
+  ]
+}

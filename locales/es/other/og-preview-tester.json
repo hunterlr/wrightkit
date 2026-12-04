@@ -1,0 +1,53 @@
+{
+  "title": "Comprobador de vista previa de gráfico abierto",
+  "seoTitle": "Probador de vista previa Open Graph: obtén y revisa las etiquetas reales",
+  "seoDescription": "Obtén una página y previsualiza la tarjeta Open Graph que ven los rastreadores: og:title, og:description, og:image y twitter:card, con avisos de etiquetas ausentes y tamaño de imagen.",
+  "seoKeywords": "probador de og, comprobar open graph, vista previa twitter card, vista previa enlace facebook, tamaño og image, comprobar meta etiquetas",
+  "intro": "Pega la URL de una página y este probador la obtiene mediante la API de Microlink, lee las etiquetas Open Graph y Twitter Card que realmente recibe un rastreador y dibuja la tarjeta de compartir de Facebook y X. Las etiquetas que faltan, un viewport ausente, una imagen por debajo de 600×315 o un título que se cortará se marcan antes de publicar. Todos los campos siguen siendo editables, así que también puedes previsualizar un borrador.",
+  "whatIs": "Open Graph es el conjunto de metaetiquetas —og:title, og:description, og:image, og:url, og:type, og:site_name— que Facebook, LinkedIn, WhatsApp y X leen para construir la tarjeta de un enlace; X además lee sus propias twitter:card, twitter:title y twitter:image. Esta herramienta envía la URL a Microlink, que carga la página en el servidor y devuelve los valores de esas etiquetas exactas, más el título del documento, la meta descripción, la URL canónica y la etiqueta viewport. Después comprueba el conjunto obligatorio (og:title, og:description, og:image, og:site_name, twitter:card), marca las que faltan, mide el og:image en tu navegador y dibuja la tarjeta al estilo de Facebook o de X. Como las etiquetas vienen de la página en vivo, compruebas lo que reciben los rastreadores, no lo que pensabas publicar. Dos límites: Microlink carga la página como una petición de navegador normal, así que un sitio que bloquea rastreadores puede no devolver nada; y las plataformas cachean la tarjeta tras el primer compartido, así que usa sus depuradores (Facebook Sharing Debugger, LinkedIn Post Inspector) para forzar un refresco. Valores recomendados: og:title por debajo de 60 caracteres, og:description de 60 a 110, og:image de 1200×630 px (1.91:1) con URL absoluta y HTTPS, y og:url apuntando a la dirección canónica.",
+  "howToUse": [
+    "Pega la URL completa de la página y pulsa Obtener página. La petición va a Microlink, que carga la página por ti.",
+    "Lee la línea de resumen: qué etiquetas obligatorias faltan, si existe viewport móvil y el tamaño en píxeles del og:image.",
+    "Edita cualquier campo (título, nombre del sitio, descripción, URL de la imagen) para ver cómo se dibujaría otro texto. La tarjeta se actualiza mientras escribes.",
+    "Alterna entre Facebook y Twitter/X para comparar los dos diseños y ver dónde se trunca el texto.",
+    "Corrige las etiquetas en la plantilla de tu página y vuelve a obtener la URL para confirmar. Las plataformas cachean tarjetas antiguas, así que refresca con su depurador."
+  ],
+  "faq": [
+    {
+      "q": "¿Obtiene mi página o escribo yo las etiquetas?",
+      "a": "La obtiene. La URL va a la API de Microlink, que devuelve los valores reales de las etiquetas. Después puedes editar cada campo para probar otro texto."
+    },
+    {
+      "q": "Algunas etiquetas vuelven vacías aunque están en el HTML. ¿Por qué?",
+      "a": "La página se carga como la cargaría un navegador. Las etiquetas que inyecta JavaScript después de cargar suelen verse, pero un sitio que bloquea bots, exige iniciar sesión o está detrás de un reto puede no devolver nada. Compara con Ver código fuente."
+    },
+    {
+      "q": "La imagen se ve bien aquí pero no en Facebook. ¿Por qué?",
+      "a": "Facebook cachea la tarjeta desde la primera vez que se compartió la URL. Pasa la URL por el Sharing Debugger de Facebook y pulsa Scrape Again; comprueba también que la URL del og:image sea absoluta, HTTPS y accesible públicamente."
+    },
+    {
+      "q": "¿Qué tamaño de imagen debo usar?",
+      "a": "1200×630 px a 1.91:1 es el valor seguro por defecto para tarjetas grandes. Por debajo de 600×315 puede descartarse o mostrarse como miniatura pequeña."
+    }
+  ],
+  "disclaimer": "La consulta la realiza Microlink, una API de terceros, así que la URL que introduces se envía a ese servicio. No pruebes direcciones privadas ni internas. Los resultados reflejan las etiquetas servidas en el momento de la consulta, no lo que mostrará la caché de una plataforma.",
+  "keywords": [
+    "vista previa og",
+    "open graph",
+    "twitter card",
+    "vista previa social",
+    "metaetiquetas"
+  ],
+  "examples": [
+    {
+      "input": "URL: https://example.com/article",
+      "calculation": "Obtener con Microlink → leer og:* y twitter:* → comprobar el conjunto obligatorio → medir og:image",
+      "result": "Las cinco etiquetas obligatorias presentes, viewport presente, og:image 1200×630: la tarjeta se dibuja completa"
+    },
+    {
+      "input": "URL: https://example.com/old-page",
+      "calculation": "La misma consulta y las mismas comprobaciones",
+      "result": "Falta og:image, og:description tiene 210 caracteres: la tarjeta sale sin imagen y el texto se truncará"
+    }
+  ]
+}

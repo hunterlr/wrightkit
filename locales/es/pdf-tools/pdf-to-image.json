@@ -1,0 +1,59 @@
+{
+  "title": "PDF a Imagen",
+  "seoTitle": "PDF a Imagen-PDF a Imagen en Línea gratis",
+  "seoDescription": "Convertidor gratuito de PDF a imagen en línea. Convierta páginas PDF a imágenes PNG o JPG. Descargue páginas individuales o todas las páginas como imágenes.",
+  "seoKeywords": "PDF a imagen, convertir PDF a imagen, PDF a PNG, PDF a JPG, páginas PDF a imágenes, convertidor de PDF en línea",
+  "intro": "Convierta páginas PDF a imágenes al instante con nuestra herramienta gratuita en línea de PDF a imagen. Transforme cada página PDF en imágenes PNG o JPG de alta calidad, perfectas para presentaciones — redes sociales, miniaturas y más. Todo el procesamiento se realiza localmente en su navegador.",
+  "whatIs": "El convertidor de PDF a imagen es una herramienta en línea que transforma documentos PDF en archivos de imagen. Cada página del PDF se representa como una imagen separada en formato PNG (fondo transparente sin pérdidas) o JPG (tamaño de archivo comprimido y más pequeño). Puede ajustar la resolución de salida (PPP) para controlar la calidad de la imagen y el tamaño del archivo. La herramienta admite la conversión de todas las páginas o la selección de páginas específicas para la conversión. Esto es útil para crear miniaturas, compartir páginas de documentos en redes sociales, incrustar contenido PDF en presentaciones o archivar documentos como imágenes.",
+  "howToUse": [
+    "Abra el convertidor de PDF a imagen en su navegador.",
+    "Cargue su archivo PDF arrastrando y soltando o haciendo clic para navegar.",
+    "Seleccione el formato de imagen de salida: PNG (alta calidad) o JPG (tamaño más pequeño).",
+    "Elija el DPI (resolución): 72 DPI (web), 150 DPI (estándar) o 300 DPI(calidad de impresión).",
+    "Seleccione páginas para convertir: todas las páginas o números de página específicos.",
+    "Haga clic en 'Convertir' y descargue las imágenes resultantes individualmente o como un archivo ZIP."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué formatos de imagen son compatibles?",
+      "a": "La herramienta admite formatos PNG y JPG. PNG ofrece calidad sin pérdidas con soporte de transparencia. JPG produce archivos más pequeños pero usa compresión con pérdida."
+    },
+    {
+      "q": "¿Puedo elegir la calidad de la imagen?",
+      "a": "Sí, puede establecer el DPI (puntos por pulgada) para las imágenes de salida. 72 PPP son adecuados para uso web, 150 PPP para calidad estándar y 300 PPP para calidad de impresión."
+    },
+    {
+      "q": "¿Recibo una imagen por página?",
+      "a": "Sí, cada página PDF se convierte en un archivo de imagen independiente. Puede descargar imágenes individualmente o como un archivo ZIP que contenga todas las páginas."
+    },
+    {
+      "q": "¿Hay un límite en el número de páginas?",
+      "a": "No hay un límite estricto. La herramienta puede convertir archivos PDF con cualquier número de páginas, limitado solo por la memoria disponible de su navegador. Los documentos grandes pueden tardar más en procesarse."
+    },
+    {
+      "q": "¿Se cargan mis archivos PDF en un servidor?",
+      "a": "No. Toda la conversión ocurre localmente en su navegador usando JavaScript. Sus archivos nunca abandonan su dispositivo, lo que garantiza una total privacidad y seguridad."
+    }
+  ],
+  "keywords": [
+    "PDF a imagen",
+    "convertir PDF a PNG",
+    "PDF a JPG",
+    "Páginas PDF a imágenes",
+    "Conversor de imágenes PDF",
+    "PDF a imagen en línea",
+    "PDF a imagen"
+  ],
+  "examples": [
+    {
+      "input": "Archivo: slides.pdf (10 páginas)",
+      "calculation": "Convierta cada página a PNG a 150 PPP",
+      "result": "slides-page-01.png … slides-page-10.png"
+    },
+    {
+      "input": "Archivo: letter.pdf (1 página)",
+      "calculation": "Convertir a JPG a 200 PPP",
+      "result": "letter.jpg (imagen individual de alta resolución)"
+    }
+  ]
+}

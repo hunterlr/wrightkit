@@ -1,0 +1,67 @@
+{
+  "title": "Script to Unicode Converter",
+  "seoTitle": "Script to Unicode Converter",
+  "seoDescription": "Free online script to Unicode text converter. Convert between Unicode scripts superscript subscript and styled text.",
+  "seoKeywords": "unicode converter, script to unicode, unicode text, fancy text generator, superscript unicode, subscript unicode, unicode symbols",
+  "intro": "Convert your regular text into Unicode script characters that look like handwritten cursive, calligraphy, or decorative lettering. This tool maps standard Latin letters to their Unicode mathematical script equivalents, giving your text an elegant, stylized appearance without any design software. It works for social media posts, messaging, document headings, and anywhere you want text to look more refined. The output uses real Unicode characters -- not images -- so it works in any app that supports Unicode text input. Whether you want a subtle script style for a heading or a full decorative transformation for a special message, this tool gives you instant access to script-style text that stands out from ordinary typing.",
+  "whatIs": "Script to Unicode conversion works by mapping each standard letter to its corresponding Unicode mathematical script character. Unicode includes several script-style character sets: mathematical script (like 𝒜 ℬ 𝒞), mathematical bold script, and fraktur (like 𝔄 𝔅 ℭ). These characters were originally included in Unicode for mathematical notation, but people quickly adopted them as decorative text alternatives. Each letter A-Z and a-z has a corresponding script character in Unicode, so the conversion is a straightforward character-to-character mapping. The result is text that appears handwritten or calligraphic but is actually composed of standard Unicode characters. This means it can be copied, pasted, searched, and read like normal text -- it just looks fancier. The limitation is that not all Unicode script sets include every character, so some special characters or numbers may not have script equivalents.",
+  "howToUse": [
+    "Type or paste your regular text into the input field.",
+    "Select your preferred script style from the available Unicode script variants.",
+    "View the converted text in real-time as you type or after clicking Convert.",
+    "Copy the Unicode script text to your clipboard with one click.",
+    "Paste the styled text into your desired application or platform."
+  ],
+  "faq": [
+    {
+      "q": "Is this the same as a fancy text generator?",
+      "a": "This is a specific type of fancy text generation focused on script and calligraphic Unicode characters. A general fancy text generator might include many more styles like bold, italic, bubble letters, and upside-down text. This tool specializes in the script/calligraphy family of Unicode characters for a more refined, elegant look."
+    },
+    {
+      "q": "Can I use Unicode script text in document titles and headings?",
+      "a": "Yes, Unicode script characters work in most word processors, presentation software, and design tools that support Unicode. They will appear as styled text in your document. Just be aware that if someone tries to search for the text, they will need to search using the original standard characters, not the script versions."
+    },
+    {
+      "q": "Do these characters work on all devices and platforms?",
+      "a": "Most modern devices and platforms support Unicode script characters. However, some older systems or specific applications may not render them correctly, showing blank boxes or question marks instead. If your audience uses a wide range of devices, test on a few different platforms first."
+    },
+    {
+      "q": "Can I convert text back from Unicode script to regular text?",
+      "a": "Yes, the conversion is reversible. Since each script character maps to exactly one standard character, converting back is straightforward. Some fancy text tools include a reverse conversion feature, or you can use a Unicode normalizer to convert script characters back to their standard equivalents."
+    },
+    {
+      "q": "Are there numbers and punctuation in Unicode script sets?",
+      "a": "Unicode script character sets primarily cover letters (A-Z, a-z). Numbers and most punctuation marks do not have script equivalents in Unicode. If your text includes numbers, they will remain in standard form while the letters convert to script style. This is normal and usually looks fine in practice."
+    }
+  ],
+  "keywords": [
+    "unicode converter",
+    "script to unicode",
+    "unicode text generator",
+    "fancy text",
+    "bold text unicode",
+    "italic unicode",
+    "unicode symbols",
+    "stylish text",
+    "special text",
+    "unicode characters",
+    "copypasta text",
+    "social media text",
+    "unicode font",
+    "script converter",
+    "text transformer"
+  ],
+  "disclaimer": "Not all platforms support Unicode text. Verify rendering on your target platform before publishing.",
+  "examples": [
+    {
+      "input": "Text: hello, Style: superscript",
+      "calculation": "Map h,e,l,l,o to Unicode superscript chars",
+      "result": "ʰᵉˡˡᵒ"
+    },
+    {
+      "input": "Text: 123, Style: subscript",
+      "calculation": "Map 1,2,3 to Unicode subscript chars",
+      "result": "₁₂₃"
+    }
+  ]
+}

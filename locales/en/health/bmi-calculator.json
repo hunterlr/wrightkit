@@ -1,0 +1,78 @@
+{
+  "title": "BMI Calculator",
+  "seoTitle": "BMI Calculator — Metric & Imperial, With Category",
+  "quickAnswer": "Calculate BMI from metric or imperial height and weight, and see which weight category the result falls into. Free, no signup, and nothing is uploaded.",
+  "seoDescription": "Calculate BMI from metric or imperial height and weight and see which weight category the result falls into. Instant, free, and runs entirely in your browser.",
+  "seoKeywords": "BMI calculator, body mass index, BMI checker, healthy weight range, BMI chart, calculate BMI online, BMI formula, overweight checker, obesity calculator, weight health tool",
+  "intro": "Ever stepped on a scale and wondered what that number actually means for your health? Our BMI calculator takes the guesswork out of the equation. In less than 30 seconds, you will know your Body Mass Index — a number that tells you whether your weight is in a healthy range for your height. No confusing medical jargon, no waiting for a doctors appointment. Just type in your height and weight, hit calculate, and get an instant result that puts you into one of four categories: underweight, normal weight, overweight, or obese. Whether you are starting a fitness journey, tracking progress over time, or just curious about where you stand, this tool gives you a clear starting point. It is free, it is private nothing gets stored on our servers, and it works on any device. Millions of people use BMI as a first check — now you can too, without any hassle.",
+  "whatIs": "BMI, or Body Mass Index, is a simple mathematical formula developed by Belgian statistician Adolphe Quetelet in the 1830s. It divides your weight in kilograms by the square of your height in meters: BMI = weight(kg) / height(m) squared. For imperial units, the formula adjusts to BMI = [weight(lbs) / height(in) squared] times 703. So if you weigh 70 kg and are 1.75 m tall, your BMI is 70 divided by (1.75 times 1.75) = 22.9 — right in the normal range.\n\nThe World Health Organization uses BMI as a population-level screening tool because it is cheap, non-invasive, and correlates reasonably well with body fat percentage across large groups. The standard categories are: under 18.5 (underweight), 18.5 to 24.9 (normal), 25.0 to 29.9 (overweight), and 30.0 or above (obese). Obesity is further split into Class I (30 to 34.9), Class II (35 to 39.9), and Class III (40 plus).\n\nBut here is the thing — BMI does not directly measure body fat. It cannot tell the difference between a pound of muscle and a pound of fat. A muscular athlete might have a BMI of 27 and be incredibly lean, while someone with a normal BMI of 22 might carry too much visceral fat around their organs. That is why BMI is best used as a starting point, not a final verdict. Pair it with waist circumference measurements, body fat percentage, and blood work for a fuller picture of your metabolic health.",
+  "howToUse": [
+    "Choose your preferred unit system — metric (kilograms and centimeters) or imperial (pounds and feet/inches). The calculator handles the conversion automatically.",
+    "Enter your current height. For metric, type your height in centimeters (e.g. 175). For imperial, enter feet and inches separately (e.g. 5 feet 9 inches).",
+    "Enter your current weight. Use the most accurate number you have — morning weight after using the bathroom tends to be the most consistent.",
+    "Click the Calculate button. Your BMI number appears instantly along with the category you fall into.",
+    "Read your result and check the color-coded category: blue for underweight, green for normal, orange for overweight, or red for obese.",
+    "Use the result as a conversation starter with your healthcare provider, especially if you fall outside the normal range. BMI is a screening tool, not a diagnosis."
+  ],
+  "faq": [
+    {
+      "q": "What is a healthy BMI range for adults?",
+      "a": "For most adults, a BMI between 18.5 and 24.9 is considered the normal or healthy weight range. Below 18.5 signals underweight, which can indicate nutritional deficiencies or underlying health issues. A BMI of 25.0 to 29.9 falls into the overweight category, and 30.0 or above is classified as obese. Keep in mind these ranges are based on population averages — your personal ideal may differ based on muscle mass, bone density, and ethnicity. For example, some Asian populations face higher health risks at lower BMIs, so their cutoff for overweight is often set at 23 instead of 25."
+    },
+    {
+      "q": "Is BMI accurate for athletes and bodybuilders?",
+      "a": "Not really — BMI tends to overestimate body fat in people with high muscle mass. A bodybuilder who is 5 foot 10 and weighs 210 lbs of mostly muscle might have a BMI of 30.1, putting them in the obese category despite having very low body fat. Similarly, elite athletes in sports like rugby, football, or weightlifting often register as overweight or obese on the BMI scale while being in peak physical condition. If you are highly active and carry significant muscle, consider using body fat calipers, DEXA scans, or waist-to-hip ratio alongside BMI for a more accurate picture."
+    },
+    {
+      "q": "Can I use this BMI calculator for children and teenagers?",
+      "a": "BMI works differently for people under 20. Children and teens use age- and sex-specific percentiles rather than the fixed adult categories. A BMI that is normal for a 12-year-old boy might be underweight for a 16-year-old. Pediatric BMI is plotted on growth charts to see where a child falls compared to peers — below the 5th percentile is underweight, 5th to 85th is healthy, 85th to 95th is overweight, and above 95th is obese. For kids, always consult a pediatrician who can interpret BMI in the context of growth patterns, puberty stage, and family history."
+    },
+    {
+      "q": "My BMI says I am overweight but I feel fine. Should I worry?",
+      "a": "BMI is a screening tool, not a diagnostic one. Many people with a BMI in the overweight range are metabolically healthy — their blood pressure, blood sugar, cholesterol, and inflammation markers are all normal. However, research shows that higher BMI is statistically associated with increased risk for type 2 diabetes, heart disease, sleep apnea, and certain cancers over time. The best approach is to look at the full picture: waist circumference (over 40 inches for men or 35 inches for women raises concern), blood work results, family history, and lifestyle factors. If your BMI is elevated, it is worth discussing with your doctor even if you feel great right now."
+    },
+    {
+      "q": "How often should I check my BMI?",
+      "a": "For most adults, checking BMI once every few months is plenty. Your weight naturally fluctuates day to day due to water retention, food intake, and hormonal changes, so daily weigh-ins can be misleading. If you are actively trying to lose or gain weight, a weekly check-in at the same time of day (morning, after bathroom, before eating) gives you a more reliable trend. Rapid changes — losing or gaining more than 2 pounds per week without trying — warrant a conversation with your healthcare provider, as they can signal underlying medical conditions."
+    },
+    {
+      "q": "Does BMI account for differences in ethnicity?",
+      "a": "The standard WHO BMI categories were largely developed using data from white European populations, which is a known limitation. Research shows that people of Asian descent tend to have higher body fat percentages at lower BMIs and face elevated diabetes and cardiovascular risk at BMIs as low as 23. Because of this, some countries use lower cutoffs: in Japan, overweight starts at 23, and in China, it starts at 24. Pacific Islander populations, on the other hand, may have more muscle and bone mass at higher BMIs, meaning the standard cutoffs could overestimate their health risk. Always interpret BMI in the context of your ethnic background and individual health profile."
+    }
+  ],
+  "disclaimer": "This BMI calculator is intended for general informational and educational purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment. BMI is a screening tool with known limitations — it does not directly measure body fat, account for muscle mass, bone density, or fat distribution. Always consult a qualified healthcare provider before making decisions about your weight, diet, or exercise routine. If your BMI falls outside the normal range, please seek personalized guidance from a doctor or registered dietitian.",
+  "keywords": [
+    "bmi calculator",
+    "body mass index",
+    "bmi checker",
+    "healthy weight",
+    "weight calculator",
+    "bmi chart",
+    "bmi formula",
+    "obesity check",
+    "underweight check",
+    "fitness tool",
+    "metabolic health",
+    "weight status",
+    "bmi categories",
+    "bmi ranges",
+    "body composition"
+  ],
+  "examples": [
+    {
+      "input": "Weight: 75 kg, Height: 175 cm",
+      "calculation": "BMI=75/(1.75)²=24.5",
+      "result": "BMI=24.5 → Normal"
+    },
+    {
+      "input": "Weight: 60 kg, Height: 162 cm",
+      "calculation": "BMI=60/(1.62)²=22.9",
+      "result": "BMI=22.9 → Normal"
+    },
+    {
+      "input": "Weight: 90 kg, Height: 170 cm",
+      "calculation": "BMI=90/(1.7)²=31.1",
+      "result": "BMI=31.1 → Obese"
+    }
+  ]
+}

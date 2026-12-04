@@ -1,0 +1,72 @@
+{
+  "title": "HTML to Markdown",
+  "seoTitle": "HTML to Markdown Converter",
+  "seoDescription": "Convert HTML to clean Markdown, or Markdown back to HTML, for READMEs, documentation, and blog posts, with output ready to copy.",
+  "seoKeywords": "HTML to Markdown, HTML converter, Markdown converter, HTML Markdown tool, web to Markdown, HTML to MD",
+  "intro": "Convert HTML to clean Markdown instantly with our free online HTML to Markdown converter. Paste HTML code or upload an HTML file to get well-formatted Markdown output suitable for documentation, README files, blogs, and content management systems. This bidirectional converter also supports Markdown to HTML conversion. It handles complex HTML including tables, nested lists, code blocks, images, links, headings, emphasis, and blockquotes. Perfect for migrating content between platforms, converting web scraped data to Markdown, or preparing technical documentation. Smart formatting preserves the semantic structure intelligently.",
+  "whatIs": "The HTML to Markdown converter transforms HTML markup into clean, readable Markdown syntax. It supports comprehensive conversion of all major HTML elements: headings (h1-h6), paragraphs, blockquotes, ordered and unordered lists (nested), inline code and fenced code blocks with language detection, tables (with column alignment), images and links (inline and reference styles), text formatting (bold, italic, strikethrough, underline), horizontal rules, and HTML entities. The converter uses intelligent heuristics to choose the best Markdown representation for each HTML element, including choosing between inline and reference-style links based on complexity, detecting the appropriate code block style, and handling edge cases like self-closing tags and void elements. It also performs the reverse conversion from Markdown to HTML, supporting GitHub Flavored Markdown (GFM) extensions.",
+  "howToUse": [
+    "Open the HTML to Markdown converter in your browser — no installation or registration needed.",
+    "Select the conversion direction: HTML to Markdown or Markdown to HTML.",
+    "Paste your HTML or Markdown content into the input area.",
+    "For HTML input, the converter automatically detects and transforms elements to Markdown syntax.",
+    "Review the formatted output in the preview pane to ensure the conversion looks correct.",
+    "Copy the converted Markdown or HTML to your clipboard for use in your project."
+  ],
+  "faq": [
+    {
+      "q": "Is the HTML to Markdown converter free?",
+      "a": "Yes, this tool is completely free to use with unlimited conversions in both directions. No account registration, no premium features, and no usage limits. Convert as much content as needed for personal, commercial, or educational purposes."
+    },
+    {
+      "q": "Does it support GitHub Flavored Markdown?",
+      "a": "Yes, the converter supports GitHub Flavored Markdown (GFM) extensions including tables, task lists, strikethrough text, fenced code blocks with language specification, and autolinks. When converting from HTML, the output uses GFM syntax for better compatibility with GitHub, GitLab, and other platforms that support the extended Markdown specification."
+    },
+    {
+      "q": "Can it handle complex HTML with nested elements?",
+      "a": "Yes, the converter handles nested lists, nested blockquotes, tables within blockquotes, links within emphasis, and other complex nesting scenarios. The conversion algorithm recursively processes the HTML DOM tree to preserve the correct Markdown structure at all nesting levels."
+    },
+    {
+      "q": "What about CSS styles and JavaScript?",
+      "a": "CSS style attributes and JavaScript event handlers are not represented in Markdown (as Markdown has no equivalent). The converter strips style attributes and inline event handlers during conversion, preserving only the semantic content. style and script tag content is also excluded from the output as it has no Markdown equivalent."
+    },
+    {
+      "q": "Can I convert Markdown back to HTML?",
+      "a": "Yes, the tool supports bidirectional conversion. Select Markdown to HTML direction and paste your Markdown content to get HTML output. This is useful for previewing Markdown content or converting existing Markdown files to HTML for web publishing."
+    },
+    {
+      "q": "Is there a file size limit?",
+      "a": "Since conversion happens in your browser, the limit depends on your device's memory. Most modern browsers can handle documents with thousands of lines without issues. For extremely large documents (100,000+ lines), consider splitting into smaller sections. The conversion is typically near-instant even for large documents."
+    }
+  ],
+  "keywords": [
+    "HTML to Markdown",
+    "HTML converter",
+    "Markdown tool",
+    "HTML to MD",
+    "web to Markdown",
+    "HTML parser",
+    "Markdown generator",
+    "documentation tool",
+    "README converter",
+    "blog migration",
+    "content conversion",
+    "static site",
+    "CMS export",
+    "HTML transformer",
+    "text conversion"
+  ],
+  "disclaimer": "Always review the converted Markdown for accuracy, especially with complex tables and nested structures.",
+  "examples": [
+    {
+      "input": "HTML: <h1>Title</h1><p>Paragraph with <strong>bold</strong></p>",
+      "calculation": "Parse HTML → h1→# p→text strong→** → Strip tags, add markdown syntax",
+      "result": "# Title\\n\\nParagraph with **bold**"
+    },
+    {
+      "input": "HTML list: <ul><li>Item1</li><li>Item2</li></ul>",
+      "calculation": "Convert ul→bullet prefix - → Each li→list item",
+      "result": "- Item1\\n- Item2"
+    }
+  ]
+}

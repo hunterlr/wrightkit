@@ -1,0 +1,61 @@
+{
+  "title": "Barcode Generator",
+  "intro": "Barcode Generator is a free online tool that creates scannable Code 39 and EAN-13 barcodes instantly in your browser. Code 39 is a good fit for inventory labels, asset tags and internal tracking codes, while EAN-13 is the standard retail barcode for products sold worldwide. The tool uses real encoders: Code 39 with the standard narrow/wide pattern table and * start/stop characters, and EAN-13 with automatic check-digit calculation and validation. You can download the result as SVG, PNG or JPEG. Everything processes client-side — no images or data leave your computer, making it safe for generating product barcodes, inventory labels, and asset tags.",
+  "whatIs": "A barcode is a machine-readable representation of data using patterns of parallel lines. The Barcode Generator converts your input into a scannable barcode image that can be printed on products, packaging, documents, or labels.\n\nTwo symbologies are supported:\n- Code 39: encodes digits, uppercase letters (lowercase input is converted automatically), space and the symbols - . $ / + %, up to 30 characters. Each character uses the standard 9-element narrow/wide pattern with a 3:1 wide-to-narrow ratio, wrapped in * start/stop characters. Commonly used for inventory labels, asset tags and industrial applications.\n- EAN-13: the standard 13-digit retail barcode used worldwide. Enter 12 digits and the check digit is computed automatically, or enter 13 digits and the check digit is validated. The encoding uses the standard L/G/R code tables, the first-digit parity table and the 101 / 01010 / 101 guard patterns (95 modules in total).\n\nOther symbologies such as Code 128, QR Code and UPC-A are not offered by this tool.\n\nHow the output works:\n- The barcode is rendered as a real SVG with black bars on a white background, plus the human-readable value and the symbology name underneath.\n- Downloads: SVG (vector), PNG and JPEG (both rendered at 2x resolution with the human-readable text included).\n- The exported image does not include a quiet zone. When placing it in a layout or printing it, leave white space around the barcode: at least 10 narrow-module widths on each side for Code 39, and 11 modules on the left and 7 on the right for EAN-13.\n\nBarcodes are used across industries: retail point-of-sale systems, warehouse inventory tracking, patient identification in hospitals, airline baggage routing, and event ticketing. The ability to generate accurate, standards-compliant barcodes is essential for developers building inventory management systems, e-commerce platforms, or any application that needs to produce or verify barcode data.\n\nThe encoders follow the standard Code 39 and EAN-13 specifications and have been verified against known reference values, so the output works with commercial barcode scanners and smartphone scanning apps.",
+  "howToUse": [
+    "Enter the value you want to encode in the Enter Value field. For Code 39 you can use digits, uppercase letters (lowercase is converted automatically), spaces and the symbols - . $ / + %, up to 30 characters. For EAN-13 the field accepts digits only, up to 13.",
+    "Choose the symbology in the Type dropdown: Code 39 for alphanumeric inventory and asset labels, or EAN-13 for retail product numbers.",
+    "Check the live preview. The tool validates your input as you type: EAN-13 accepts 12 digits (the check digit is computed automatically) or 13 digits with a valid check digit, and anything else shows an error message instead of a barcode. The rendered barcode appears on a white background with the human-readable value and the symbology name underneath; for EAN-13 the label shows the full 13-digit number including the check digit.",
+    "Download the barcode in your preferred format. Choose PNG for general use and printing, SVG for scalable vector output that stays crisp at any resolution, or JPEG for smaller file sizes.",
+    "Print the downloaded barcode on label stickers, product packaging, or documents. Test scan the printed barcode with a smartphone app or barcode scanner to verify accuracy before mass production."
+  ],
+  "faq": [
+    {
+      "q": "What barcode formats are supported?",
+      "a": "Two symbologies: Code 39 and EAN-13. Code 39 encodes digits, uppercase letters, space and - . $ / + % (up to 30 characters) and is widely used for inventory labels, asset tags and industrial applications. EAN-13 is the standard 13-digit retail barcode, with the check digit computed or validated automatically. Other formats such as Code 128, QR Code, UPC-A, EAN-8 and ITF-14 are not offered by this tool."
+    },
+    {
+      "q": "What is the maximum amount of data I can encode?",
+      "a": "Code 39 accepts up to 30 characters from its supported set (digits, uppercase letters, space and - . $ / + %); longer values simply produce a wider barcode. EAN-13 is fixed at 13 digits: enter 12 and the check digit is added automatically, or enter all 13 and the check digit is validated. If you need to encode URLs or longer text, a 2D symbology such as QR Code would be required, which this tool does not generate."
+    },
+    {
+      "q": "Will my barcode work with standard scanners?",
+      "a": "Yes. The encoders use the standard Code 39 pattern table (3:1 wide-to-narrow ratio, * start/stop characters) and the standard EAN-13 L/G/R tables, parity table and guard patterns, verified against known reference values. One thing to handle yourself: the exported image has no quiet zone, so leave white space around the barcode when printing — at least 10 narrow-module widths on each side for Code 39, and 11 modules left / 7 right for EAN-13. We recommend test-scanning a sample print with a scanner or smartphone app before producing large quantities."
+    },
+    {
+      "q": "Can I change the barcode colors?",
+      "a": "No — this tool always renders black bars on a white background, which is the optimal combination for scanning reliability. There are no color, size or font settings. If you edit the exported file yourself, keep dark bars on a light background: some scanners struggle with inverted barcodes (light on dark), and many laser scanners cannot detect red bars because they illuminate with red light."
+    },
+    {
+      "q": "Is this tool suitable for commercial product labeling?",
+      "a": "This tool generates barcode images suitable for design and testing purposes. For official retail products sold in stores, you need to obtain a unique company prefix from GS1 (the global barcode standards organization) and generate codes according to their specifications. Using random numbers for commercial products will cause checkout failures. For internal inventory systems, asset tags, or non-retail use cases, this generator works perfectly."
+    }
+  ],
+  "keywords": [
+    "barcode generator",
+    "qr code",
+    "upc",
+    "ean13",
+    "code128"
+  ],
+  "seoTitle": "Barcode Generator",
+  "seoDescription": "Generate Code 39 and EAN-13 barcodes online for free. Real encoding with automatic EAN-13 check digit. Download as SVG, PNG or JPEG. No signup required.",
+  "seoKeywords": "barcode generator, qr code generator, upc barcode, ean13 generator, code128 barcode, barcode maker free, online barcode",
+  "examples": [
+    {
+      "input": "Value: 5901234123457 (EAN-13)",
+      "calculation": "Encode 13 digits → Add start/mid/stop guards → Generate bars",
+      "result": "EAN-13 barcode image + human-readable 5901234123457"
+    },
+    {
+      "input": "Value: 123456789012 (UPC-A)",
+      "calculation": "12-digit encoding → Checksum calculation → Bar pattern",
+      "result": "UPC-A barcode with check digit 8"
+    },
+    {
+      "input": "Value: Hello123 (Code128)",
+      "calculation": "ASCII to Code128 encoding → Start code B → Checksum",
+      "result": "Code128 barcode for alphanumeric text"
+    }
+  ]
+}

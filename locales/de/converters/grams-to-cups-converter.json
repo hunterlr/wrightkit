@@ -1,0 +1,55 @@
+{
+  "title": "Gramm in Tassen umrechnen",
+  "seoTitle": "Gramm in Tassen umrechnen — Wasser und Flüssigkeiten",
+  "seoDescription": "Gramm in Tassen und zurück umrechnen, mit Wasser als Bezug: 1 Tasse sind 236,59 g, 200 g ergeben also 0,845 Tassen. Mehl und Zucker brauchen ihre eigene Dichte.",
+  "seoKeywords": "gramm in tassen, gramm umrechnen, g in tassen, küchenmaße umrechnen",
+  "intro": "Gramm und Tassen lassen sich nur dann ohne Zusatzwissen umrechnen, wenn klar ist, was in der Tasse steckt: Eine Tasse Mehl wiegt deutlich weniger als eine Tasse Honig. Diese Seite nimmt Wasser als Bezug, 1 Tasse sind 236,59 g. Geben Sie einen Grammwert ein, und der Tassenwert erscheint beim Tippen; ⇄ Tauschen dreht die Richtung.",
+  "whatIs": "Die Umrechnung nutzt einen festen Faktor, 1 g = 0,00422675 Tassen, der für Wasser bei Raumtemperatur und für Flüssigkeiten ähnlicher Dichte stimmt: Brühe, Milch und Saft liegen innerhalb weniger Prozent. Für trockene Zutaten gilt er nicht: Eine US-Tasse Weizenmehl wiegt rund 125 g, Haushaltszucker etwa 200 g, Butter 227 g und roher Reis etwa 185 g. Wiegen Sie solche Zutaten ab oder teilen Sie die Grammzahl durch das Gewicht der jeweiligen Tasse. Werte unter 1 Tasse erscheinen mit drei signifikanten Stellen, 200 g werden also als 0,845 Tassen angezeigt.",
+  "howToUse": [
+    "Gramm eingeben. Das Feld startet bei 1.",
+    "Der Tassenwert aktualisiert sich bei jeder Eingabe, mit der Dichte von Wasser.",
+    "⇄ Tauschen rechnet Tassen in Gramm um.",
+    "Kopieren legt das Ergebnis samt Einheit in die Zwischenablage.",
+    "Zurücksetzen stellt Gramm → Tassen und den Wert 1 wieder her."
+  ],
+  "faq": [
+    {
+      "q": "Wie viel Gramm wiegt eine Tasse Wasser?",
+      "a": "236,59 g. Drücken Sie ⇄ Tauschen und geben Sie 1 ein. Eine US-Tasse fasst 236,588 mL, und 1 mL Wasser wiegt 1 g."
+    },
+    {
+      "q": "Warum sind 200 g Mehl nicht 0,845 Tassen?",
+      "a": "Weil Mehl kein Wasser ist. Eine Tasse Weizenmehl wiegt etwa 125 g, 200 g sind also ungefähr 1,6 Tassen — fast das Doppelte. Die Seite nennt die verwendete Dichte, damit das Ergebnis berechenbar ist und nicht stillschweigend falsch wird."
+    },
+    {
+      "q": "Wie schwer ist eine Tasse gängiger Zutaten?",
+      "a": "Weizenmehl etwa 125 g, Haushaltszucker 200 g, brauner Zucker 220 g, Butter 227 g, roher weißer Reis 185 g, Haferflocken 90 g. Teilen Sie die Grammzahl durch den passenden Wert."
+    },
+    {
+      "q": "Ist das eine US-Tasse oder eine metrische?",
+      "a": "Eine US-Tasse mit 236,588 mL. Die metrische Tasse in Australien, Neuseeland und Kanada fasst 250 mL, also rund 250 g Wasser — 5,7 Prozent mehr."
+    },
+    {
+      "q": "Kann ich hier Unzen oder Esslöffel umrechnen?",
+      "a": "Auf dieser Seite nicht. Der allgemeine Einheitenumrechner hat eine Kategorie Volumen mit Millilitern, Teelöffeln, Esslöffeln, Flüssigunzen, Tassen und Pints im selben Werkzeug."
+    }
+  ],
+  "keywords": [
+    "gramm in tassen",
+    "gramm umrechnen",
+    "tassen in gramm",
+    "backen maße umrechnen"
+  ],
+  "examples": [
+    {
+      "input": "200 g Wasser",
+      "calculation": "200 × 0,00422675",
+      "result": "0.845 cups"
+    },
+    {
+      "input": "500 g Wasser",
+      "calculation": "500 × 0,00422675",
+      "result": "2.11 cups"
+    }
+  ]
+}

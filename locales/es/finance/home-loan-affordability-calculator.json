@@ -1,0 +1,66 @@
+{
+  "title": "Calculadora de asequibilidad de préstamo hipotecario",
+  "seoTitle": "Calculadora de asequibilidad de préstamo hipotecario",
+  "seoDescription": "Introduce tu ingreso y gastos mensuales, el tipo de interés y el plazo para ver la cuota máxima y el préstamo máximo que puedes asumir. Gratis e inmediato.",
+  "seoKeywords": [
+    "home loan affordability calculator",
+    "home loan affordability calculator online",
+    "home loan affordability calculator free",
+    "home loan affordability calculator calculator",
+    "home loan affordability calculator tool",
+    "free home loan affordability calculator",
+    "online home loan affordability calculator",
+    "home calculator",
+    "loan calculator"
+  ],
+  "intro": "Los prestamistas miden la capacidad de pago por la cuota mensual que puedes asumir, no por el precio de la vivienda. Esta calculadora toma tu ingreso mensual y tus gastos mensuales actuales, calcula la cuota mensual máxima que puedes soportar con holgura y la convierte en el importe máximo de préstamo según el tipo de interés y el plazo que indiques. Con cuatro datos -ingreso mensual, gastos mensuales, tipo de interés anual y plazo en meses- obtienes la cuota máxima, el préstamo máximo que esa cuota sostiene y los intereses totales de todo el plazo.",
+  "whatIs": "La calculadora parte de la diferencia entre tu ingreso mensual y tus gastos mensuales y supone que puedes destinar la mitad de ese excedente a la cuota de la vivienda. Además limita la cuota al 40 % de tu ingreso mensual bruto y utiliza la menor de las dos cifras. El préstamo máximo es el valor actual de esa cuota a lo largo del plazo: préstamo = cuota x (1 - (1 + r)^-n) / r, donde r es el tipo mensual (tipo anual / 12 / 100) y n el número de meses. Los intereses totales son la cuota multiplicada por los meses menos el capital. Por ejemplo, con 3.000 EUR de ingreso, 1.000 EUR de gastos, un 7,5 % y 240 meses: el excedente es 2.000 EUR, la mitad son 1.000 EUR y el 40 % del ingreso son 1.200 EUR, así que la cuota máxima es 1.000 EUR, lo que equivale a un préstamo de unos 124.100 EUR y unos 115.900 EUR de intereses.",
+  "howToUse": [
+    "Escribe tu ingreso mensual total: la cifra sobre la que quieres basar el presupuesto.",
+    "Indica tus gastos mensuales actuales sin contar la nueva hipoteca: alquiler, otras cuotas, suministros y vida diaria.",
+    "Introduce el tipo de interés anual que te ha ofrecido el banco, por ejemplo 7,5.",
+    "Escribe el plazo en meses: 240 equivale a 20 años.",
+    "Pulsa Calcular para ver la cuota mensual máxima, el importe máximo del préstamo y los intereses totales.",
+    "Si los gastos son iguales o superiores al ingreso, la herramienta muestra un aviso en lugar del resultado: reduce los gastos o sube el ingreso."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se decide la cuota máxima?",
+      "a": "Se toma la mitad del excedente (ingreso menos gastos) y el 40 % del ingreso bruto, y se usa la cifra menor. Con 3.000 EUR de ingreso y 1.000 EUR de gastos, la mitad del excedente son 1.000 EUR y el 40 % del ingreso son 1.200 EUR, así que la cuota máxima es 1.000 EUR."
+    },
+    {
+      "q": "¿Por qué el plazo se pide en meses?",
+      "a": "Porque los cuadros de amortización se calculan mes a mes. Multiplica los años por 12: 15 años son 180 meses y 30 años son 360."
+    },
+    {
+      "q": "¿Incluye la entrada o el precio de la vivienda?",
+      "a": "No. El resultado es solo el importe del préstamo. Para comparar con una vivienda concreta, resta la entrada que vas a aportar: si el préstamo máximo es 124.100 EUR y aportas 30.000 EUR, el precio máximo aproximado es 154.100 EUR antes de impuestos y gastos."
+    },
+    {
+      "q": "¿Qué tipo de interés debo introducir?",
+      "a": "El tipo anual que te hayan ofrecido. La calculadora lo divide entre 12 para obtener el tipo mensual; las comisiones de apertura y los seguros no están incluidos."
+    },
+    {
+      "q": "¿Están incluidos los impuestos, el seguro y el mantenimiento?",
+      "a": "No. La cuota que calcula la herramienta solo contiene capital e intereses. Tu banco sumará además impuestos, seguros y otros gastos, así que deja margen en el presupuesto."
+    }
+  ],
+  "keywords": [
+    "calculadora de asequibilidad de préstamos hipotecarios",
+    "calculadora de asequibilidad de préstamos hipotecarios en línea",
+    "calculadora de asequibilidad de préstamos hipotecarios gratis",
+    "calculadora de asequibilidad de préstamos hipotecarios calculadora",
+    "herramienta de calculadora de asequibilidad de préstamos hipotecarios",
+    "calculadora gratuita de asequibilidad de préstamos hipotecarios",
+    "calculadora de asequibilidad de préstamos hipotecarios en línea",
+    "calculadora para el hogar",
+    "calculadora de préstamos",
+    "calculadora de asequibilidad del hogar en línea",
+    "herramienta de Planificador de Presupuesto de la casa",
+    "planificador de Calificación Hipotecaria",
+    "Calculadora del Poder Adquisitivo de la Vivienda",
+    "Herramienta de Pago de Vivienda Asequible",
+    "herramienta web gratuita"
+  ],
+  "disclaimer": "Esta calculadora ofrece estimaciones basadas en una regla de presupuesto sencilla y en los datos que introduzcas. El importe real que conceda un banco depende de tu historial crediticio, tus deudas, la estabilidad de tus ingresos y sus propios criterios. No incluye impuestos, seguros, comisiones ni gastos de mantenimiento. Solo para información y planificación."
+}

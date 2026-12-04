@@ -1,0 +1,64 @@
+{
+  "title": "Convertidor de Entidades HTML",
+  "seoTitle": "Convertidor de Entidades HTML",
+  "seoDescription": "Convertidor gratuito de entidades HTML en línea. html, entidad, codificar, escapar. Funciona en su navegador.",
+  "seoKeywords": "codificación y escape de entidades HTML",
+  "intro": "Convierta caracteres especiales a y desde entidades HTML con nuestro convertidor gratuito de entidades HTML en línea. Codifique fácilmente texto que contenga caracteres especiales como ampersands, comillas, corchetes angulares y caracteres acentuados en sus equivalentes de entidad HTML para una inclusión segura en páginas web. O decodifique entidades HTML de vuelta a sus caracteres originales para facilitar la lectura. Esta herramienta maneja todas las entidades HTML5, incluyendo entidades con nombre, referencias de caracteres numéricos y referencias hexadecimales. Perfecto para desarrolladores que trabajan con contenido multilingüe, limpiando texto copiado, preparando contenido para entrada en CMS, o depurando problemas de codificación.",
+  "whatIs": "El Convertidor de Entidades HTML es una herramienta bidireccional que transforma texto entre caracteres simples y notación de entidades HTML. Soporta tres formatos de codificación de entidades: entidades con nombre (usando el conjunto completo de entidades HTML5 de más de 2000 referencias con nombre como &amp; &lt; &gt; &quot; &copy; etc.), entidades numéricas (formato decimal como &#169;), y entidades hexadecimales (formato hexadecimal como &#xA9;). El convertidor puede codificar todos los caracteres no ASCII, todos los caracteres HTML especiales/reservados, o solo los caracteres mínimos requeridos (ampersand, menor que, mayor que, comillas). También puede decodificar cualquiera de estos formatos de vuelta a sus caracteres Unicode originales. La herramienta maneja la lista completa de entidades HTML5 mantenida por WHATWG, asegurando una conversión precisa para todas las entidades con nombre. La herramienta se actualiza continuamente para soportar los últimos estándares y especificaciones, garantizando compatibilidad con flujos de trabajo modernos de desarrollo web y las mejores prácticas de la industria.",
+  "howToUse": [
+    "Abra el Conversor de Entidades HTML en su navegador — no se necesita instalación ni registro.",
+    "Ingrese o pegue su texto en el área de entrada — ya sea texto sin formato para codificar o entidades HTML para decodificar.",
+    "Selecciona la dirección de conversión: codificar (a entidades) o decodificar (desde entidades).",
+    "Elige el formato de codificación para codificar: entidades con nombre, numérico decimal o numérico hexadecimal.",
+    "Establezca cualquier opción adicional, como codificar solo caracteres especiales o todos los caracteres no ASCII.",
+    "Vea la salida convertida y cópiela en su portapapeles."
+  ],
+  "faq": [
+    {
+      "q": "¿El convertidor de entidades HTML es gratuito?",
+      "a": "Sí, esta herramienta es completamente gratuita, con conversiones ilimitadas, no requiere cuenta y no tiene funciones premium. Convierta cualquier cantidad de texto entre entidades y caracteres simples sin restricciones ni costos."
+    },
+    {
+      "q": "¿Qué son las entidades HTML?",
+      "a": "Las entidades HTML son códigos utilizados para representar caracteres especiales en el marcado HTML. Comienzan con & y terminan con ;, y se usan para caracteres que tienen un significado especial en HTML (como < > &), caracteres no disponibles en el teclado y caracteres que podrían ser malinterpretados por los navegadores. Ejemplos incluyen &lt; para menor que, &amp; para ampersand y &copy; para el símbolo de copyright."
+    },
+    {
+      "q": "¿Cuándo debo codificar entidades?",
+      "a": "Codifique entidades al insertar contenido generado por el usuario en HTML para prevenir ataques XSS, al mostrar ejemplos de código en páginas web, cuando su contenido contenga caracteres que entren en conflicto con la sintaxis HTML, o para asegurar que los caracteres especiales se muestren correctamente en todos los navegadores y codificaciones de caracteres."
+    },
+    {
+      "q": "¿Debo codificar todos los caracteres no ASCII?",
+      "a": "No, solo codifique los caracteres que sean necesarios. Si su documento utiliza codificación UTF-8 (que es estándar para las páginas web modernas), la mayoría de los caracteres Unicode se pueden usar directamente sin codificar. Solo necesita codificar entidades para los cinco caracteres HTML reservados (& < > ' \") y posiblemente los espacios de no separación."
+    },
+    {
+      "q": "¿Qué formato de codificación es mejor?",
+      "a": "Las entidades con nombre son las más legibles y recomendadas para símbolos comunes. Las entidades numéricas tienen soporte más universal y funcionan incluso cuando se desconoce el nombre de la entidad. Para la mayoría de los casos de uso, codificar solo los caracteres mínimos requeridos (& < > \") es suficiente y mantiene la salida limpia."
+    },
+    {
+      "q": "¿Puedo convertir en lote?",
+      "a": "Sí, la herramienta acepta grandes bloques de texto y convierte todos los caracteres especiales a la vez. No hay un límite práctico en la cantidad de texto que puedes procesar en una sola conversión. La conversión ocurre al instante en tu navegador, independientemente del tamaño de la entrada."
+    }
+  ],
+  "keywords": [
+    "html",
+    "entidad",
+    "codificar",
+    "escapar",
+    "convertidor de entidades html",
+    "gratuito en línea",
+    "herramienta del navegador",
+    "sin registro"
+  ],
+  "examples": [
+    {
+      "input": "Codificar: <script>alert('xss')</script>",
+      "calculation": "Reemplazar < con &lt; > con &gt; ' con &#039; → Mapa de entidades",
+      "result": "&lt;script&gt;alert(&#039;xss&#039;)&lt;/script&gt;"
+    },
+    {
+      "input": "Decodificar: &amp;lt; hello &amp;gt;",
+      "calculation": "Coincidir con tabla de entidades HTML → Reemplazar &amp;lt; con < → Desescapar",
+      "result": "< hello >"
+    }
+  ]
+}

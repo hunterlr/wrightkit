@@ -1,0 +1,82 @@
+{
+  "title": "Memory Match — Jeu de concentration et de mémoire",
+  "seoTitle": "Memory Match — Jeu de concentration",
+  "seoDescription": "Jouez au Memory Match en ligne : appariez 8, 12 ou 18 paires de cartes et suivez vos coups, votre temps et votre précision. Entièrement dans le navigateur.",
+  "seoKeywords": "memory match jeu,memory game en ligne,jeu de concentration,paires de cartes,memory test,s jeu de mémoire gratuit,entraînement mémoire",
+  "intro": "Le Memory Match affiche de huit à dix-huit paires d'émojis sur une grille, toutes retournées face cachée. Vous retournez deux cartes à la fois : si elles portent le même symbole, la paire est validée et les cartes restent découvertes pour de bon ; sinon, les deux se referment environ 0,75 seconde plus tard. Le dos des cartes affiche un point d'interrogation, ce qui rend l'exercice impossible à deviner et entièrement dépendant de la mémoire. Le menu déroulant Difficulty en haut de la carte permet de choisir le niveau : Easy avec 8 paires sur 4 colonnes, Medium avec 12 paires sur 4 colonnes, et Hard avec 18 paires sur 6 colonnes. La barre de statistiques affiche en permanence le nombre de coups joués, les paires trouvées (par exemple 5/8), le temps au format MM:SS, le pourcentage de précision et votre meilleur temps sur le niveau sélectionné. Tout se passe dans votre navigateur : le jeu est mélangé avec Math.random et l'algorithme de Fisher-Yates, le chronomètre tourne côté client, et aucun serveur, aucun compte et aucune requête réseau ne sont nécessaires. Le bouton New game relance immédiatement une nouvelle partie et remet le compteur à zéro.",
+  "whatIs": "Le Memory Match, aussi appelé concentration game ou pair matching, est un jeu d'une règle simple : retourner deux cartes, vérifier si les symboles correspondent, et recommencer. Sous cette simplicité apparente, plusieurs systèmes de mémoire travaillent simultanément. D'abord la mémoire iconique, ce très bref stockage de ce que l'œil vient de capter et qui disparaît en une fraction de seconde. Ensuite l'encodage et l'effet de.spacing : au moment où une carte se retourne, le cerveau commence à convertir sa position en mots — la carte du bas, deuxième colonne — et c'est cette répétition silencieuse qui fabrique un souvenir durable. Vient ensuite la mémoire de travail, capable de ne maintenir que sept éléments environ ; c'est elle qui explique le sentiment très courant d'oublier ce que l'on cherchait au milieu du jeu. Enfin, la boucle encodage-récupération, c'est-à-dire le temps et les coups dépensés pour retrouver une information que l'on vient d'enregistrer.\n\nUn bon joueur n'est donc pas celui qui devine, mais celui qui restitue sans effort l'emplacement et le symbole de chaque carte déjà découverte. Lorsqu'une carte réapparaît, la reconnaissance devient beaucoup plus rapide : c'est l'effet de spacing bien documenté en psychologie mnésique — plus une information est répété, plus elle devient facile à récupérer. La stratégie la plus efficace consiste donc à nommer mentalement la carte dès qu'elle s'ouvre, et à éviter de retourner inutilement les cartes dont on est certain.\n\nUn point technique capital : ce jeu évalue la mémoire, pas la correspondance. Le symbole d'une carte ne devient connaissable qu'après avoir été retournée au moins une fois ; l'exercice travaille donc réellement le regroupement d'information (chunking) et la mémoire de la position. Les travaux de psychologie mnésique montrent qu'une information présentée à deux moments distincts se retient nettement mieux, ce qui explique qu'il soit judicieux de laisser les cartes déjà appariées bien visibles, surtout dans les niveaux difficiles.\n\nLe pourcentage de précision affiché repose sur cette même logique. Dans une partie parfaite, chaque paire ne coûte qu'un coup, la précision vaut donc (nombre de paires ÷ nombre de coups) × 100, plafonnée à 100 %. Réunir 8 paires en 11 coups affiche ainsi 73 %, car trois coups ont été perdus sur des erreurs d'appariement ou des ouvertures inutiles. Cette valeur condense votre mémoire et votre stratégie dans un seul indicateur, ce qui en fait un repère concret pour mesurer vos progrès d'une partie à l'autre.",
+  "howToUse": [
+    "Dans le menu déroulant Difficulty, choisissez Easy (8 pairs), Medium (12 pairs) ou Hard (18 pairs) : le paquet est remélangé et le chronomètre repart de zéro à chaque changement.",
+    "Cliquez sur une première carte pour la retourner, puis sur une deuxième carte : le coup est comptabilisé et les deux symboles sont comparés immédiatement.",
+    "Si les deux cartes sont identiques, la paire reste affichée en vert clair et définitivement validée ; sinon, elles redeviennent des points d'interrogation après environ 750 millisecondes.",
+    "Essayez de retenir la position et le symbole de chaque carte ouverte plutôt que de retourner tout le temps, car la précision est calculée directement à partir du nombre de coups.",
+    "Suivez la barre de statistiques en haut : Moves, Pairs (par exemple 5/8), le temps au format MM:SS, le pourcentage Accuracy et votre Best on this level.",
+    "Lorsque toutes les paires sont trouvées, le message Solved in récapitule vos coups et votre temps ; le bouton New game relance une partie identique pour tenter de battre ce score.",
+    "Jouez plusieurs parties de suite sur Easy pour établir un temps de référence, puis passez au niveau supérieur avec la même stratégie."
+  ],
+  "faq": [
+    {
+      "q": "Ce jeu améliore-t-il réellement ma mémoire au quotidien ?",
+      "a": "L'exercice entraîne deux compétences précises : encoder une information en y fixant toute l'attention, puis la restituer quelques secondes plus tard. Ce sont exactement les mêmes mécanismes que la mémorisation d'une leçon, d'un numéro de téléphone ou d'un visage. Cela dit, il ne s'agit pas d'un test mnésique clinique : les batteries de neuropsychologie mesurent des domaines distincts avec des normes beaucoup plus strictes, et leurs résultats ne sont interprétables que par un professionnel. Considérez donc ce jeu comme un entraînement amusant, à côté du comptage ou de la mémorisation de mots, et observez si votre nombre de coups diminue au fil des parties."
+    },
+    {
+      "q": "Comment le pourcentage de précision est-il calculé ?",
+      "a": "La formule est simple : précision = (nombre de paires ÷ nombre de coups) × 100, avec une limite maximale de 100 %. Dans une partie parfaite, chaque paire ne coûte exactement qu'un coup ; atteindre le nombre exact de paires du niveau donne donc 100 %. Sur le niveau facile, réussir 8 paires en 11 coups affiche 8 ÷ 11 × 100 = 72,7, arrondi à 73 %. L'écart de trois coups correspond aux tentatives d'appariement ratées ou aux cartes rouvertes inutilement. Cette valeur sert de référence objective pour comparer deux parties."
+    },
+    {
+      "q": "Pourquoi le niveau Hard est-il plus difficile alors que les cartes sont identiques ?",
+      "a": "Les symboles restent les mêmes, mais le nombre de paires passe de 8 à 12 puis 18, et la grille passe de quatre colonnes à six. La conséquence directe porte sur la mémoire de travail, qui ne maintient que sept éléments environ. Se souvenir de 16 ou 36 positions ouvertes est très coûteux, et beaucoup de joueurs voient leurs coups grimper fortement sur ce niveau. Ralentir, énoncer mentalement chaque carte qui s'ouvre et surtout laisser les paires déjà trouvées bien visibles sont trois gestes qui réduisent sensiblement la difficulté perçue."
+    },
+    {
+      "q": "Mon meilleur temps est-il sauvegardé ?",
+      "a": "Le meilleur temps est mémorisé séparément pour chaque niveau et s'affiche dans la barre de statistiques sous le libellé Best on this level, à condition d'avoir terminé au moins une partie à ce niveau. Le chrono est relevé à l'instant exact où la dernière paire est validée, il inclut donc le temps nécessaire pour trouver cette dernière paire. Attention toutefois : cette valeur reste dans la session du navigateur. Recharger la page peut la réinitialiser, car le jeu ne sauvegarde rien sur un serveur et tout le calcul se fait localement."
+    },
+    {
+      "q": "Puis-je jouer sur mobile ou sur tablette ?",
+      "a": "Oui, l'interface s'adapte à toutes les tailles d'écran et fonctionne dans un navigateur mobile comme sur tablette ou sur ordinateur, sans installation supplémentaire. Les cartes sont de véritables boutons, donc le tactile fonctionne aussi bien que la souris, et chaque carte porte une étiquette accessible pour les lecteurs d'écran. La grille s'ajuste à la largeur disponible, ce qui permet de jouer sans défilement horizontal. La seule limite pratique : si plusieurs onglets très lourds tournent en arrière-plan, le jeu peut devenir moins fluide."
+    }
+  ],
+  "keywords": [
+    "memory match",
+    "jeu de memory",
+    "memory game",
+    "jeu de concentration",
+    "jeu de mémoire",
+    "paires de cartes",
+    "jeu de mémoire gratuit",
+    "entraînement de la mémoire",
+    "test de mémoire",
+    "jeu de correspondance",
+    "jeu pour adultes",
+    "jeu de logique",
+    "jeu en ligne",
+    "jouer dans le navigateur",
+    "jeu de cartes à mémoriser",
+    "exercice de concentration",
+    "jeu de rétention",
+    "memory facile",
+    "memory pour adultes"
+  ],
+  "examples": [
+    {
+      "input": "Niveau facile (8 paires), partie terminée en 11 coups",
+      "calculation": "8 ÷ 11 × 100 = 72,7",
+      "result": "Précision affichée : 73 % (une partie parfaite donne 100 %)"
+    },
+    {
+      "input": "Niveau moyen (12 paires), terminé en 15 coups",
+      "calculation": "12 ÷ 15 × 100 = 80",
+      "result": "Précision de 80 %, soit 3 coups inutilement dépensés"
+    },
+    {
+      "input": "Niveau difficile (18 paires), terminé en 22 coups",
+      "calculation": "18 ÷ 22 × 100 = 81,8",
+      "result": "Précision de 82 % et nouveau meilleur temps enregistré sur ce niveau"
+    },
+    {
+      "input": "Partie parfaite sur le niveau facile, 8 coups en 00:24",
+      "calculation": "8 ÷ 8 × 100 = 100",
+      "result": "Précision de 100 % et meilleur temps de 24 secondes"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Générateur de Schéma JSON",
+  "intro": "Générez automatiquement des définitions de schéma JSON à partir de n'importe quelle instance de données JSON. Cet outil analyse la structure, les types de données et les propriétés de votre document JSON pour produire un schéma JSON valide (Brouillon 2020-12) qui décrit et valide le format des données. Que vous créiez des API nécessitant une validation de schéma, que vous créiez de la documentation pour les contrats de données,que vous génériez des interfaces TypeScript, que vous configuriez la validation de formulaire ou que vous normalisiez les formats de données entre les services, ce générateur produit des schémas précis avec des annotations de type appropriées, une détection de champ requise, des contraintes de modèle et des définitions d'objets imbriqués. Collez simplement votre JSON et obtenez instantanément un schéma prêt pour la production.",
+  "whatIs": "JSON Schema Generator est un puissant outil de développement qui crée automatiquement des définitions de schéma JSON à partir d'exemples d'instances de données JSON. JSON Schema est un langage déclaratif d'annotation et de validation de documents JSON, normalisé par l'IETF (actuellement au projet 2020-12). Le générateur analyse le JSON d'entrée pour déterminer tous les noms de propriétés et leurs types (chaîne, nombre, entier, booléen, null, tableau, objet), identifier quelles propriétés sont requises (apparaissent dans tous les exemples d'objets) ou facultatives (apparaissent dans certains mais pas tous), détecter des modèles dans les valeurs de chaîne (formats email, date, URI, UUID), déterminer les plages et contraintes numériques, déduire les types d'éléments de tableau et les nombres minimum/maximum, et générer récursivement des sous-schémas pour les objets et tableaux imbriqués. La sortie suit la norme de schéma JSON avec des définitions de type appropriées, des suggestions de titre et de description basées sur les noms de propriété, les valeurs par défaut, les contraintes d'énumération pour les champs avec des ensembles de valeurs cohérents et des exemples de valeurs tirées des données d'entrée. Le schéma généré sert de modèle pour valider les futurs JSON conformes à la même structure, permettant des tests automatisés, la validation des demandes/réponses API, la génération de documentation et la validation des formulaires côté client.",
+  "howToUse": [
+    "Collez un échantillon JSON représentatif dans la zone de saisie ou téléchargez-en un .fichier json contenant des exemples de données reflétant la structure que vous souhaitez décrire",
+    "Configurer les options de génération: choisissez la version préliminaire du schéma JSON (2020-12 recommandée), indiquez si vous souhaitez marquer tous les champs comme requis ou détecter à partir des données, et activez l'inférence de format",
+    "Cliquez sur le bouton Générer un schéma pour analyser votre structure JSON et produire une définition de schéma JSON correspondante dans le panneau de sortie",
+    "Examinez le schéma généré en affichant les définitions de type pour chaque propriété, le tableau des champs obligatoires, les schémas d'objets imbriqués et tous les modèles de format détectés",
+    "Copiez le schéma généré pour l'utiliser dans les bibliothèques de validation d'API, les outils de génération de types TypeScript ou la documentation, ou téléchargez-le de manière autonome .fichier de schéma json"
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'un schéma JSON et quels sont ses principaux cas d'utilisation?",
+      "a": "JSON Schema est un vocabulaire qui vous permet d'annoter et de valider des documents JSON. Il définit la structure, les types de données, les contraintes et la documentation des données JSON dans un format lisible par machine. Les principaux cas d'utilisation incluent: la validation des demandes et des réponses d'API (rejeter les entrées mal formées avant le traitement), la génération de documentation (des outils comme Swagger/OpenAPI utilisent le schéma JSON pour décrire les modèles de données d'API), la génération de formulaires (créer automatiquement des formulaires HTML à partir de schémas avec des règles de validation), les tests de contrat (vérifier que les services produisent des structures de données valides), la validation de la sérialisation des données (s'assurer que les données persistantes maintiennent le schéma attendu) et la validation des fichiers de configuration (valider les fichiers de configuration au démarrage pour détecter rapidement les erreurs). Le schéma JSON est indépendant du langage et pris en charge par des bibliothèques de validation dans pratiquement tous les langages de programmation."
+    },
+    {
+      "q": "Comment le générateur déduit-il les types et les champs obligatoires des échantillons JSON?",
+      "a": "Le générateur effectue une analyse structurelle de vos échantillons JSON. Pour l'inférence de type: il vérifie le type d'exécution JavaScript de chaque valeur de propriété (chaîne, nombre, entier vs flottant, booléen, null, tableau, objet), recherche des modèles cohérents dans les chaînes (format date-heure, modèle d'e-mail, format URI), détecte les tableaux avec des types d'éléments homogènes et examine récursivement les structures d'objets imbriquées. Pour la détection de champ obligatoire: si vous fournissez plusieurs objets d'échantillon, le générateur compare la présence de chaque propriété dans tous les échantillons — les propriétés présentes dans tous les échantillons sont marquées comme obligatoires, celles présentes dans seulement certaines sont marquées comme facultatives. Si vous ne fournissez qu'un seul échantillon, le comportement par défaut marque tous les champs comme requis (car le générateur ne peut pas déterminer l'optionnalité à partir d'un exemple) à moins que vous n'activiez le mode \"détecter l'optionnalité\" avec plusieurs échantillons."
+    },
+    {
+      "q": "Quels brouillons de schéma JSON sont pris en charge et lesquels dois-je utiliser?",
+      "a": "Notre générateur prend en charge les versions 4, 6, 7, 2019-09 et 2020-12. Draft 2020-12 est la dernière version stable et est recommandée pour les nouveaux projets car elle inclut des vocabulaires améliorés pour la validation, l'annotation et l'hypermédia. Principales différences: Le projet 2019-09 a introduit la validation dépendante des annotations (référence de données$) et amélioré le comportement des assertions de format; le projet 2020-12 a affiné davantage les vocabulaires, ajouté un ancrage dynamique et rendu les assertions de format par défaut uniquement les annotations (pas la validation). L'ébauche 7 est toujours la plus largement prise en charge par les bibliothèques de validation; si une compatibilité maximale des bibliothèques est nécessaire, choisissez l'ébauche 7. L'ébauche 2020-12 est le meilleur choix pour les nouveaux projets car elle représente la norme actuelle et toutes les principales bibliothèques de validation l'ont ajoutée ou l'ajoutent."
+    },
+    {
+      "q": "Le générateur peut-il produire des schémas pour des structures JSON imbriquées complexes?",
+      "a": "Oui, le générateur gère les structures JSON imbriquées arbitrairement, y compris les objets profondément imbriqués, les tableaux d'objets, les tableaux de tableaux et les tableaux de type mixte. Pour les objets imbriqués, il crée des définitions de schéma distinctes en suivant récursivement les mêmes règles d'inférence de type. Pour les tableaux, il analyse tous les éléments pour déterminer un type d'élément commun (ou utilise \"anyOf\" si les éléments ont des types différents). Pour les structures polymorphes où la même propriété peut contenir différents types en fonction du contexte (comme un champ d'état qui est parfois une chaîne et parfois un objet), le générateur utilise 'oneOf' ou 'anyOf' pour exprimer le type d'union. Pour les structures extrêmement complexes avec des références circulaires ou des schémas hautement variables, le générateur produit un schéma de base qui couvre la structure commune avec des propriétés supplémentaires définies sur true pour permettre une flexibilité pour les parties variables."
+    },
+    {
+      "q": "Quelles sont les limites de la génération automatique de schémas à partir d'échantillons JSON?",
+      "a": "La génération automatique de schéma a des limites inhérentes car elle déduit le schéma des instances de données plutôt que de la conception prévue. Les principales limitations incluent: le schéma généré est aussi complet que vos données d'échantillon — les champs facultatifs non présents dans l'échantillon seront manqués, les contraintes de casse marginale (comme la longueur minimale du mot de passe ou les formats personnalisés) ne peuvent pas être déduites des valeurs seules, les règles de validation de la logique métier (telles que dépendances de champs conditionnels) nécessitent un ajout manuel, les valeurs d'énumération ne sont détectées que si elles apparaissent dans l'échantillon et la signification sémantique des champs (comme \"email\" vs \"nom d'utilisateur\" qui peuvent tous deux être des chaînes) n'est pas automatiquement déterminée. Le schéma généré doit être traité comme un point de départ que vous affinez manuellement en fonction de vos exigences réelles en matière de données et de règles métier."
+    }
+  ],
+  "keywords": [
+    "générateur de schéma json",
+    "générer un schéma json",
+    "schéma json à partir de json",
+    "inférence de schéma json",
+    "validation de schéma",
+    "schéma de validation json",
+    "brouillon json 2020",
+    "schéma d'api"
+  ],
+  "seoTitle": "Générateur de Schéma JSON",
+  "seoDescription": "Générateur de schéma json en ligne gratuit.  json, schéma, générer, valider.",
+  "seoKeywords": "générer un schéma json valider",
+  "examples": [
+    {
+      "input": "JSON: {\"identifiant\": 1, \"nom\": \"Alice\", \"actif\": vrai}",
+      "calculation": "Infer types: id→integer name→string active→boolean → Generate schema",
+      "result": "{type: objet, propriétés: {id: {type: entier}, nom: {type: chaîne}, actif: {type: booléen}}}"
+    },
+    {
+      "input": "Tableau: [{\"x\": 1}, {\"x\": 2}]",
+      "calculation": "Detect array type → Infer items schema → Generate arrayOf",
+      "result": "{type: tableau, éléments: {type: objet, propriétés: {x: {type: entier}}}}"
+    }
+  ]
+}

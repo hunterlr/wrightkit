@@ -1,0 +1,60 @@
+{
+  "title": "Codificador/Decodificador de Entidades HTML",
+  "intro": "Codifique cualquier texto en entidades HTML para una visualización web segura con nuestro codificador de entidades HTML en línea gratuito. Convierta caracteres y símbolos especiales en sus equivalentes de entidad HTML para evitar problemas de representación y vulnerabilidades de seguridad. Esta herramienta enfocada maneja todos los caracteres HTML reservados, símbolos Unicode, emoji y codificación de texto multilingüe. Úselo para desinfectar la entrada del usuario antes de mostrarla en páginas web, codificar fragmentos de código para una vista previa segura, preparar contenido multilingüe para incrustar HTML o garantizar la compatibilidad entre navegadores para caracteres especiales. El codificador admite formatos de salida de entidades con nombre, decimales numéricos y hexadecimales.",
+  "whatIs": "El codificador de entidades HTML es una herramienta especializada de codificación de texto que convierte caracteres en representaciones de entidades HTML para un uso seguro en documentos HTML. A diferencia de un convertidor de entidades general, esta herramienta se enfoca en la dirección de codificación, transformando cualquier texto de entrada en su forma codificada por entidades. Admite la codificación en tres formatos de salida utilizando el conjunto completo de entidades con nombre HTML5 de más de 2000 referencias (como & amp; para&, & lt; para<, & copy; para el símbolo de derechos de autor, & euro; para el signo del euro), utilizando formato decimal numérico (como & #169; para derechos de autor, & #8364; para el signo del euro) y utilizando formato hexadecimal numérico (como & #xA9; para derechos de autor, & # x20AC; para el signo del euro). Los usuarios pueden optar por codificar solo los caracteres HTML mínimos requeridos (evitando la inyección de marcado) o todos los caracteres que no sean ASCII. La herramienta procesa texto completamente en el navegador sin interacción con el servidor.",
+  "howToUse": [
+    "Abra el codificador de entidades HTML en su navegador; no es necesario instalarlo ni registrarse.",
+    "Ingrese o pegue el texto que desea codificar en el área de entrada.",
+    "Seleccione su formato de salida preferido: entidades con nombre, numérico decimal o numérico hexadecimal.",
+    "Elija el ámbito de codificación: solo caracteres mínimos requeridos, todos los que no sean ASCII o todos los caracteres especiales.",
+    "La salida codificada aparece instantáneamente en el área de salida a medida que escribe.",
+    "Copie el texto codificado en su portapapeles para usarlo en sus documentos HTML."
+  ],
+  "faq": [
+    {
+      "q": "¿Es gratuito el Codificador de entidades HTML?",
+      "a": "Sí, esta herramienta es de uso completamente gratuito con operaciones de codificación ilimitadas, no se requiere una cuenta y no hay funciones premium. Puede codificar cualquier cantidad de texto y utilizar la salida en proyectos personales, comerciales y empresariales sin restricciones ni costos."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre este Codificador de entidades HTML y el Convertidor de entidades HTML?",
+      "a": "Esta herramienta se enfoca específicamente en codificar texto a entidades, ofreciendo más opciones y ámbitos de codificación. El convertidor de entidades HTML maneja tanto la codificación como la decodificación, pero con menos opciones de configuración. Utilice el codificador cuando necesite un control detallado sobre qué caracteres codificar y en qué formato."
+    },
+    {
+      "q": "¿Cuándo debo codificar entidades HTML?",
+      "a": "Codifique entidades al insertar contenido que no sea de confianza en páginas HTML para evitar ataques XSS (Secuencias de comandos entre sitios), al mostrar contenido generado por el usuario que pueda contener etiquetas HTML, al incrustar ejemplos de código en la documentación, al garantizar que los caracteres especiales se muestren correctamente en diferentes codificaciones y al trabajar con sistemas CMS que requieren contenido codificado por entidades."
+    },
+    {
+      "q": "¿Qué caracteres debo codificar?",
+      "a": "Como mínimo, codifique siempre estos cinco caracteres HTML reservados: & (ampersand), < (menor que), > (mayor que), \"(comillas dobles) y ' (comillas simples/apóstrofes). Esto evita problemas de inyección de marcado y representación. Para máxima seguridad, también codifique caracteres que no sean ASCII, aunque esto no es necesario si su documento declara codificación UTF-8."
+    },
+    {
+      "q": "Entidades con nombre frente a numéricas: ¿cuál es mejor?",
+      "a": "Las entidades nombradas son más legibles para el ser humano y más fáciles de entender (por ejemplo, &copy; vs & #169;). Las entidades numéricas tienen una compatibilidad más amplia con analizadores antiguos y funcionan incluso cuando una entidad nombrada no existe para un carácter. Para la mayoría de los desarrollos web modernos, se prefieren las entidades con nombre para facilitar la lectura, pero las entidades numéricas garantizan la máxima compatibilidad."
+    },
+    {
+      "q": "¿Puedo codificar símbolos emoji y Unicode?",
+      "a": "Sí, la herramienta puede codificar cualquier carácter Unicode, incluidos emoji (😀, 👍, ❤), símbolos matemáticos (∑, ∫, ∞), símbolos de moneda (€, £, ¥) y caracteres de cualquier sistema de escritura (chino, árabe, cirílico, etc.). Cada uno se codificará utilizando el formato de salida seleccionado."
+    }
+  ],
+  "keywords": [
+    "entidad html",
+    "codificar",
+    "decodificador",
+    "convertidor de html"
+  ],
+  "seoTitle": "Codificador/Decodificador de Entidades HTML",
+  "seoDescription": "Codifica y decodifica entidades HTML al instante.  Convierta caracteres especiales en entidades HTML y viceversa.",
+  "seoKeywords": "codificador de entidades html, decodificador de entidades html, entidades html, codificación de caracteres, caracteres especiales html",
+  "examples": [
+    {
+      "input": "Encode: © 2026 €100 日本語",
+      "calculation": "Map ©→&copy; €→&euro; 日→&#26085; → Numeric entities for CJK",
+      "result": "&copy; 2026 &euro;100 &#26085;&#26412;&#35486;"
+    },
+    {
+      "input": "Decode: &amp;copy; = &#169;",
+      "calculation": "Recognize named entities → Convert to UTF-8 characters",
+      "result": "© = ©"
+    }
+  ]
+}

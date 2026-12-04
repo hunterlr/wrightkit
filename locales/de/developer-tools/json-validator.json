@@ -1,0 +1,59 @@
+{
+  "title": "JSON-Validator",
+  "intro": "Validieren Sie JSON-Daten sofort auf Syntaxfehler mit unserem kostenlosen Online-Validator und Linter. Fügen Sie eine beliebige JSON-Zeichenfolge ein, um sofort eine Rückmeldung darüber zu erhalten, ob sie gültig ist, mit präzisen Fehlerortungsberichten, einschließlich Zeilennummern, Spaltenpositionen und genauen Zeichenoffsets. Unabhängig davon, ob Sie Konfigurationsdateien überprüfen, API-Anforderungs- / Antwortnutzlasten debuggen, Datenexporte überprüfen, vom Benutzer übermittelte JSON validieren oder die Einhaltung des JSON-Formats in CI / CD-Pipelines erzwingen - dieses Tool bietet eine umfassende Validierung gemäß der RFC 8259 JSON-Spezifikation mit hilfreichen Fehlermeldungen und Quick-Fix-Vorschlägen.",
+  "whatIs": "JSON Validator ist ein umfassendes Syntaxprüfungs- und Validierungstool, das überprüft, ob JSON-Daten der RFC 8259 JSON-Spezifikation (dem offiziellen Standard für das JSON-Format) entsprechen. Im Gegensatz zu einfachen Analyse- und Anzeigewerkzeugen bietet unser Validator detaillierte Diagnoseinformationen zu Validierungsfehlern: genaue Zeilennummern, bei denen Fehler auftreten, Spaltenpositionen, die das problematische Zeichen hervorheben, Beschreibung des Fehlers (fehlendes Komma, nachfolgendes Komma, nicht geschlossene Zeichenfolge, ungültige Escape-Sequenz usw.).), Vorschläge zur Behebung häufiger Probleme und Vorher / Nachher-Vergleich mit dem korrigierten JSON. Der Validator unterstützt sowohl den strikten Modus (strikte Einhaltung von RFC 8259 ohne nachgestellte Kommentare oder Kommentare) als auch den nachsichtigen Modus (der JSON5-Funktionen wie Kommentare, nachgestellte Kommas, Schlüssel ohne Anführungszeichen und einfache Anführungszeichen zulässt). Bei gültigem JSON wird ein Erfolgsindikator zusammen mit der Zusammenfassung der analysierten Struktur (Anzahl der Schlüssel, Verschachtelungstiefe, Gesamtgröße) angezeigt. Bei ungültigem JSON werden alle Fehlertypen aus der JSON-Spezifikation mit maximaler Detailgenauigkeit abgefangen und gemeldet, um das Debuggen zu beschleunigen.",
+  "howToUse": [
+    "Fügen Sie Ihre JSON-Daten in den großen Eingabetextbereich ein, laden Sie eine hoch .json-Datei von Ihrem lokalen Computer oder ziehen Sie eine Datei per Drag & Drop direkt in die Eingabezone",
+    "Wählen Sie den Validierungsmodus: streng (genaue Einhaltung von RFC 8259) oder nachsichtig (Zulassen von JSON5-Funktionen wie Kommentaren und abschließenden Kommas), und klicken Sie dann auf die Schaltfläche Validieren",
+    "Überprüfen Sie das Fenster Validierungsergebnis: Ein grünes Häkchen mit struktureller Zusammenfassung zeigt gültiges JSON an, während ein roter Fehlerindikator spezifische Fehlerdetails für ungültiges JSON anzeigt",
+    "Wenn Fehler gefunden werden, überprüfen Sie den Fehlerbericht mit der genauen Zeilennummer, Spaltenposition und Beschreibung jedes Syntaxfehlers mit vorgeschlagenen Korrekturen",
+    "Verwenden Sie die Schaltfläche vorgeschlagene Korrektur, um nach Möglichkeit automatische Korrekturen anzuwenden, oder kopieren Sie die formatierte gültige JSON-Datei zur Verwendung in Ihrer Anwendung"
+  ],
+  "faq": [
+    {
+      "q": "Was sind die häufigsten JSON-Syntaxfehler und wie hilft der Validator bei der Behebung?",
+      "a": "Zu den häufigsten JSON-Syntaxfehlern gehören: nachgestellte Kommas (das letzte Komma vor ] oder }, das in striktem JSON nicht zulässig ist), fehlende Kommas zwischen Array-Elementen oder Objekteigenschaften (das Kommatrennzeichen wird vergessen), Eigenschaftsnamen ohne oder mit einfachen Anführungszeichen (JSON erfordert doppelte Anführungszeichen für alle Schlüssel), nicht geschlossene Zeichenfolgenliterale (das abschließende Anführungszeichen fehlt häufig aufgrund von Sonderzeichen), ungültige Escape-Sequenzen (\\q, \\x ohne Hexadezimalziffern usw.), fehlende oder nicht übereinstimmende Klammern und geschweifte Klammern (strukturelle Nichtübereinstimmung zwischen [/{ und ]/}) und unerwartete Token (wie JavaScript undefined, NaN oder Funktionsaufrufe, die kein gültiges JSON sind). Der Validator lokalisiert jeden Fehler mit exakter Zeile und Spalte, erklärt, was schief gelaufen ist, und bietet für viele häufige Fehler eine automatische Korrektur an, die Sie mit einem Klick anwenden können."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen strengen und milden Validierungsmodi?",
+      "a": "Der strikte Modus erzwingt die exakte Einhaltung von RFC 8259: Nur Zeichenfolgen in doppelten Anführungszeichen, Eigenschaftsnamen müssen in doppelten Anführungszeichen stehen, keine Kommentare sind zulässig, keine abschließenden Kommas, kein abschließender Inhalt nach dem Stammwert und nur null ist zulässig (nicht undefiniert oder NaN). Dies ist der Modus, der bei der Validierung von JSON für APIs, Datenbanken und Produktionssysteme verwendet wird, die absolute Standardkonformität erfordern. Der milde Modus (JSON5-kompatibel) erlaubt: Kommentare (sowohl // einzeilig als auch /* * / mehrzeilig), nachgestellte Kommas in Arrays und Objekten, Schlüssel ohne Anführungszeichen (falls gültige JavaScript-Bezeichner), Zeichenfolgen in einfachen Anführungszeichen, mehrzeilige Zeichenfolgen, führende oder nachgestellte Dezimalstellen in Zahlen und zusätzliche Zahlenformate (hexadezimal, positive Unendlichkeit). Verwenden Sie den nachsichtigen Modus für Konfigurationsdateien (TypeScript tsconfig.b. json-, ESLint-, VS-Code-Einstellungen) und Situationen, in denen Menschen JSON von Hand schreiben und von einer entspannten Syntax profitieren."
+    },
+    {
+      "q": "Wie geht der Validator mit JSON-Daten um, die Sonderzeichen und Kodierungen enthalten?",
+      "a": "Der Validator behandelt alle UTF-8 / Unicode-Zeichen und codiert sie in der Fehlerberichterstattung entsprechend. Häufige Szenarien sind: Escapezeichen in Zeichenfolgen (\\n, \\t, \\\\, \\\", \\/ und \\uXXXX Unicode-Escapezeichen müssen gültig sein), literale Unicode-Zeichen (Chinesisch, Japanisch, Arabisch, Emoji sind in JSON-Zeichenfolgen ohne Escapezeichen gültig), BOM-Zeichen (Byte Order Mark) am Anfang von Dateien unterbrechen häufig die Analyse (der Validator erkennt und meldet das Vorhandensein von Stücklisten) und ungültige UTF-8-Byte-Sequenzen (der Validator fängt diese ab, bevor die JSON-Analyse beginnt). Bei der Fehlerberichterstattung normalisiert das Tool die Fehlerposition, um Multibyte-Zeichen zu berücksichtigen, sodass die Spaltennummern auch bei Inhalten mit gemischter Sprache korrekt sind. Bei der Behebung von Fehlern maskiert der Validator alle Zeichen, die in JSON-Zeichenfolgen maskiert werden müssen, ordnungsgemäß."
+    },
+    {
+      "q": "Kann ich diese JSON-Validierung in meine CI / CD-Pipeline oder meinen Entwicklungsworkflow integrieren?",
+      "a": "Ja, die JSON-Validierung sollte Teil jedes Entwicklungsworkflows sein. Verwenden Sie für CI / CD-Pipelines Befehlszeilenvalidatoren wie ajv-cli für Python jsonschema oder eslint-plugin-json für Pre-Commit-Hooks, die JSON-Dateien vor dem Commit validieren. Für unseren Online-Validator können Sie ihn als schnelle manuelle Überprüfung verwenden. Betten Sie für die programmgesteuerte Verwendung die JSON-Validierung mit schnellen JSON-Parsing-Bibliotheken (JSON.analysieren Sie in JavaScript, json.Marschall in Go, json.lädt in Python), die bei ungültigen Eingaben eindeutige Fehler auslösen. Verwenden Sie in Code-Editoren die JSON-Sprachunterstützung (VS Code verfügt über eine integrierte JSON-Validierung mit JSON-Schema-Unterstützung), die Echtzeit-Fehlerhervorhebung und IntelliSense bietet. Erzwingen Sie für die API-Entwicklung die JSON-Validierung auf Gateway-Ebene: API-Frameworks wie Express.js, FastAPI und Spring Boot können eingehende JSON-Dateien anhand von Schemata validieren, bevor Sie Ihre Geschäftslogik erreichen."
+    },
+    {
+      "q": "Was soll ich tun, wenn die Validierung erfolgreich ist, aber mein JSON in meiner Anwendung nicht funktioniert?",
+      "a": "Wenn die Validierung erfolgreich ist, Ihre Anwendung den JSON jedoch immer noch nicht korrekt verwendet, geht das Problem wahrscheinlich über die Syntax hinaus: Typinkongruenzen (der JSON ist gültig, aber Ihr Code erwartet eine Zahl, in der eine Zeichenfolge angegeben ist), Schemaverletzungen (der JSON ist syntaktisch gültig, stimmt jedoch nicht überein Die erwartete Struktur, wie fehlende Pflichtfelder oder falsche Verschachtelung), Codierungsprobleme (die Datei wird möglicherweise korrekt analysiert, aber die Anwendung empfängt sie mit einer falschen Codierungsspezifikation), Größenbeschränkungen (sehr große JSON-Dateien können HTTP-Body-Größenbeschränkungen oder Datenbankfeldgrößen überschreiten), semantische Fehler (gültiger JSON, aber ungültige Daten wie ein E-Mail-Feld, das kein an enthält), semantische Fehler (gültiger JSON, aber ungültige Daten wie ein E-Mail-Feld, das kein an enthält) -e-Mail) und Versionsinkongruenzen (die JSON-Struktur hat sich geändert, aber Ihr Code erwartet das alte Schema). So debuggen Sie diese Probleme: Überprüfen Sie anhand eines JSON-Schemas (nicht nur der Syntax), überprüfen Sie beim Senden über HTTP, ob der Inhaltstyp-Header application / json lautet, stellen Sie sicher, dass die Feldtypen mit den Erwartungen Ihres Codes übereinstimmen, und testen Sie mit dem genauen JSON Ihre Anwendung erhält (keine neu formatierte Version)."
+    }
+  ],
+  "keywords": [
+    "json Validator",
+    "json lint",
+    "json validieren",
+    "json-Syntaxprüfung",
+    "json-Fehlerprüfung",
+    "json-Formatprüfer",
+    "json-Parser",
+    "json-Checker"
+  ],
+  "seoTitle": "JSON-Validator – Syntax online prüfen",
+  "seoDescription": "Validieren, formatieren und verschönern Sie JSON-Daten online. Erkennen Sie Fehler sofort mit präzisen Zeilen- und Spaltennummern.",
+  "seoKeywords": "json validator, json Formatierer, json linter, json online validieren, json Verschönerer, json parser",
+  "examples": [
+    {
+      "input": "JSON: {\"name\":\"John\",\"age\":30}",
+      "calculation": "Parse with JSON.parse → Catch syntax errors → Report line:column",
+      "result": "✓ Valid JSON (2 keys, 1 level)"
+    },
+    {
+      "input": "JSON: {name: \"John\"} (unquoted key)",
+      "calculation": "Detect missing quotes → Identify position → Error message",
+      "result": "✗ Invalid: Property names must be quoted (line 1, col 2)"
+    }
+  ]
+}

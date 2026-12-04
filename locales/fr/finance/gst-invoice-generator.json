@@ -1,0 +1,82 @@
+{
+  "title": "Générateur de Facture de TPS",
+  "seoTitle": "Générateur de Facture de TPS",
+  "seoDescription": "Créez une facture GST : nom et GSTIN du client, une ligne avec quantité et prix unitaire, taux de GST et date. CGST et SGST sont répartis à parts égales.",
+  "seoKeywords": [
+    "gst invoice generator",
+    "gst invoice generator online",
+    "gst invoice generator free",
+    "gst invoice generator calculator",
+    "gst invoice generator tool",
+    "free gst invoice generator",
+    "online gst invoice generator",
+    "invoice calculator"
+  ],
+  "intro": "La création de factures professionnelles conformes à la réglementation sur la TPS est essentielle pour toute entreprise inscrite à la Taxe sur les produits et services, mais la création de factures à partir de zéro ou l'utilisation d'un logiciel de comptabilité complexe peut prendre inutilement du temps lorsque vous avez simplement besoin d'une facture rapide et conforme. Ce générateur de factures de TPS vous permet de créer des factures conformes aux taxes en quelques minutes en renseignant les détails de votre entreprise, les informations client, les descriptions des articles, les quantités et les taux de TPS applicables. L'outil calcule automatiquement la valeur imposable, les composants CGST, SGST ou IGST et le total général, puis formate le tout dans une mise en page de facture épurée que vous pouvez télécharger ou imprimer. Que vous soyez un pigiste facturant votre premier client, un propriétaire de petit magasin qui doit émettre des factures conformes à la TPS ou un fournisseur de services qui souhaite conserver une documentation appropriée pour la déclaration de revenus, ce générateur gère tous les calculs fiscaux afin que vous puissiez vous concentrer sur votre entreprise. Il prend en charge plusieurs éléments de campagne, différents taux de TPS pour différents produits et génère automatiquement le numéro et la date de facture pour la tenue des registres.",
+  "whatIs": "Un générateur de factures de TPS est un outil Web qui crée des factures conformes à la taxe pour les entreprises enregistrées sous le régime de la taxe sur les produits et services. Contrairement à un simple reçu ou facture, une facture de TPS doit inclure des champs obligatoires spécifiques tels que le numéro GSTIN du fournisseur, le numéro et la date de la facture, les coordonnées du destinataire, les codes HSN ou SAC pour chaque article, la valeur imposable, les taux de TPS applicables et la répartition de la taxe en composants tels que CGST et SGST pour les fournitures intra-Étatiques ou IGST pour les fournitures interétatiques. Ce générateur simplifie l'ensemble du processus en fournissant un formulaire structuré dans lequel vous entrez les informations de votre entreprise et les éléments pour lesquels vous facturez. En coulisses, il effectue tous les calculs nécessaires, y compris les totaux des postes, les calculs de taxes pour chaque catégorie de taux et le montant final de la facture avec taxes incluses. La facture générée suit le format standard de facture de TPS accepté par les autorités fiscales, ce qui la rend appropriée pour la tenue de registres officiels et la production de déclarations. Il est particulièrement utile pour les entreprises qui n'ont pas les moyens d'acheter un logiciel de comptabilité à grande échelle, mais qui doivent tout de même émettre des factures professionnelles et conformes à la réglementation. L'outil maintient également la numérotation séquentielle des factures, ce qui est une exigence de conformité à la TPS.",
+  "howToUse": [
+    "Entrez les détails de votre entreprise, y compris le nom, l'adresse et le numéro GSTIN dans la section Informations sur le fournisseur",
+    "Renseignez les coordonnées du client ou du destinataire, y compris son nom, son adresse et son GSTIN s'il est également enregistré",
+    "Ajoutez des éléments de campagne en entrant la description du produit ou du service, le code HSN/SAC, la quantité, le prix unitaire et le taux de TPS applicable pour chacun",
+    "L'outil calcule automatiquement les sous-totaux, les composantes fiscales individuelles comme CGST et SGST, et le total général pour vous",
+    "Vérifiez l'aperçu de la facture générée pour vous assurer que tous les détails sont corrects avant de finaliser",
+    "Téléchargez ou imprimez la facture dûment remplie en format PDF et enregistrez-en une copie pour vos dossiers de production de déclaration de TPS"
+  ],
+  "faq": [
+    {
+      "q": "Quelles informations sont obligatoires sur une facture de TPS?",
+      "a": "Une facture de TPS valide doit inclure le nom, l'adresse et le code GSTIN du fournisseur, un numéro de facture unique suivant la commande séquentielle, la date de la facture, le nom, l'adresse et le code GSTIN du destinataire s'il est enregistré, le code HSN pour les produits ou le code SAC pour les services, la description des produits ou des services, la quantité, la valeur taxable, les taux de TPS applicables et le montant de la taxe ventilé en CGST, SGST ou IGST. L'absence de l'un de ces champs peut entraîner des problèmes de conformité lors des contrôles fiscaux."
+    },
+    {
+      "q": "Puis-je générer plusieurs factures à la fois?",
+      "a": "Cet outil est conçu pour créer une facture à la fois, ce qui garantit l'exactitude et vous permet d'examiner chaque facture avant de la finaliser. Pour la facturation groupée, la plupart des entreprises utilisent un logiciel de comptabilité dédié, mais ce générateur est parfait pour les factures occasionnelles, les entreprises de services facturant des clients individuels ou les nouvelles entreprises qui n'ont pas encore investi dans des systèmes comptables."
+    },
+    {
+      "q": "Quelle est la différence entre CGST, SGST et IGST?",
+      "a": "CGST ou TPS centrale et SGST ou TPS d'État s'appliquent aux transactions intra-Étatiques lorsque le fournisseur et l'acheteur sont dans le même État. Les deux sont facturés à des taux égaux qui, ensemble, constituent le taux total de la TPS, de sorte qu'une TPS de 18% devient 9% CGST plus 9% SGST. IGST ou TPS intégrée s'applique aux transactions interétatiques et est facturée au taux plein, puis partagée entre les gouvernements central et des États. Votre facture doit indiquer le type correct selon que la fourniture est intra-étatique ou interétatique."
+    },
+    {
+      "q": "La facture générée est-elle légalement valide pour le dépôt de la TPS?",
+      "a": "Le format de facture généré suit le modèle de facture standard de la TPS et comprend tous les champs obligatoires requis par la loi. Cependant, pour que la facture soit légalement valide, les informations que vous entrez doivent être exactes et votre entreprise doit être correctement enregistrée sous la TPS. Vérifiez toujours les numéros GSTIN, les taux de taxe et les valeurs avant d'émettre la facture à vos clients."
+    },
+    {
+      "q": "Ai-je besoin d'un accès Internet pour utiliser cet outil?",
+      "a": "Vous avez besoin d'un accès Internet pour utiliser cet outil Web, mais une fois la facture générée, vous pouvez la télécharger pour une utilisation hors ligne et la tenue de registres. Il n'est pas nécessaire d'installer de logiciel et l'outil fonctionne sur n'importe quel appareil doté d'un navigateur Web moderne, y compris les téléphones, les tablettes et les ordinateurs."
+    }
+  ],
+  "keywords": [
+    "générateur de facture de TPS",
+    "générateur de facture de TPS en ligne",
+    "générateur de facture TPS gratuit",
+    "calculateur de générateur de facture de TPS",
+    "outil générateur de facture TPS",
+    "générateur de facture de TPS gratuit",
+    "générateur de facture de TPS en ligne",
+    "calculateur de facture",
+    "générateur de format de facture TPS",
+    "créateur de facture de taxe sur la TPS",
+    "facture avec numéro de TPS",
+    "outil de facturation de la TPS",
+    "créateur de factures conforme à la TPS",
+    "outil web gratuit",
+    "outil utilitaire en ligne"
+  ],
+  "disclaimer": "Cet outil génère des factures basées sur des formats de facture standard pour la TPS et est destiné à l'information et aux petites entreprises. Vérifiez toujours que vos factures sont conformes aux dernières règles de TPS en vigueur dans votre juridiction. Consultez un fiscaliste pour obtenir des conseils spécifiques en matière de conformité.",
+  "examples": [
+    {
+      "input": "18% de 1 50 000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% de 1,50,000=27000,00"
+    },
+    {
+      "input": "15% de 5 000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% de 5 000=750,00"
+    },
+    {
+      "input": "33,33% de 25 000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33,33% de 25 000=8332,50"
+    }
+  ]
+}

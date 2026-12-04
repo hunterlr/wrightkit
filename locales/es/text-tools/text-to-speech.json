@@ -1,0 +1,76 @@
+{
+  "title": "Texto a Voz",
+  "seoTitle": "Texto a Voz",
+  "seoDescription": "Escucha cualquier texto con las voces del navegador. Ajusta velocidad, tono y volumen, elige una voz y usa reproducir, pausa, continuar o detener.",
+  "seoKeywords": [
+    "texto a voz",
+    "texto a voz en línea",
+    "texto a voz gratis",
+    "calculadora de texto a voz",
+    "herramienta de texto a voz",
+    "texto a voz gratuito",
+    "texto a voz en línea",
+    "calculadora de texto",
+    "calculadora de voz"
+  ],
+  "intro": "Convierte cualquier texto escrito en audio hablado con esta herramienta de texto a voz. Pega tu texto y escúchalo leer en voz alta con una voz natural. Ya sea que estés revisando al oído (detectando errores que tus ojos pasaron por alto), creando versiones de audio de tu contenido, ayudando a usuarios con discapacidad visual a acceder al texto, o simplemente prefieras escuchar en lugar de leer, esta herramienta lo hace fácil. Puedes ajustar la velocidad del habla, elegir entre diferentes voces y descargar el audio como MP3. Funciona directamente en tu navegador sin necesidad de instalar software: solo escribe, haz clic en reproducir y escucha.",
+  "whatIs": "La tecnología de texto a voz (TTS) convierte el texto escrito en audio hablado utilizando voces sintéticas. Los sistemas TTS modernos utilizan redes neuronales profundas para producir un habla natural que imita de cerca la entonación, el ritmo y la pronunciación humana. La herramienta admite múltiples idiomas y opciones de voz, permitiéndote elegir una voz que se adapte a tu contenido. El control de velocidad del habla te permite acelerar para una escucha rápida o reducir la velocidad para una mejor comprensión. La tecnología subyacente divide el texto en fonemas (las unidades de sonido más pequeñas) y aplica reglas lingüísticas de acentuación, entonación y ritmo. El resultado es un audio que suena notablemente natural en comparación con los sistemas TTS más antiguos de sonido robótico. Esta herramienta utiliza la API de síntesis de voz integrada en tu navegador, lo que significa que funciona sin conexión después de la carga inicial de la página y no requiere procesamiento en el servidor.",
+  "howToUse": [
+    "Pega o escribe el texto que deseas convertir a voz en el área de entrada.",
+    "Selecciona tu voz e idioma preferidos de las opciones disponibles.",
+    "Ajusta la velocidad del habla: más lenta para escuchar con atención, más rápida para una revisión rápida.",
+    "Haz clic en Reproducir para escuchar tu texto en voz alta a través de tus altavoces o auriculares.",
+    "Descarga el audio como archivo MP3 si deseas guardarlo y compartirlo."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tan natural suena el habla?",
+      "a": "El TTS moderno basado en navegador suena notablemente natural, mucho mejor que los sistemas robóticos antiguos de texto a voz. Las voces manejan la entonación, las pausas y los patrones de acentuación de manera convincente. Sin embargo, aún pueden pronunciar mal ocasionalmente palabras inusuales, nombres o términos técnicos. No obstante, para la mayoría del texto estándar, la calidad es impresionante y perfectamente utilizable."
+    },
+    {
+      "q": "¿Puedo usar esto para idiomas distintos del inglés?",
+      "a": "Sí, la síntesis de voz del navegador admite muchos idiomas. La calidad varía según el idioma: los idiomas principales como español, francés, alemán y mandarín tienen un excelente soporte de voz. Los idiomas menos comunes pueden tener menos opciones de voz o una pronunciación menos natural. Selecciona el idioma correspondiente a tu texto para obtener los mejores resultados."
+    },
+    {
+      "q": "¿Se envía mi texto a un servidor para su procesamiento?",
+      "a": "No. Esta herramienta utiliza la síntesis de voz integrada de tu navegador, lo que significa que todo el procesamiento ocurre localmente en tu dispositivo. Tu texto nunca se envía a ningún servidor, lo que lo hace privado y seguro. También funciona sin conexión después de que la página se carga inicialmente."
+    },
+    {
+      "q": "¿Puedo usar el audio con fines comerciales?",
+      "a": "La salida de síntesis de voz del navegador generalmente es gratuita, pero consulta los términos de servicio específicos de tu navegador para conocer las políticas de uso comercial. Si necesitas derechos comerciales garantizados, considera servicios TTS dedicados como Google Cloud TTS o Amazon Polly, que tienen términos de licencia claros."
+    },
+    {
+      "q": "¿Por qué la herramienta pronuncia mal ciertas palabras?",
+      "a": "Los sistemas TTS utilizan diccionarios y reglas de pronunciación, pero pueden fallar con nombres propios, jerga técnica, abreviaturas y palabras con pronunciaciones inusuales. Si encuentras errores de pronunciación constantes, intenta escribir la palabra fonéticamente o agregar espacios entre letras para abreviaturas. Algunas herramientas permiten agregar reglas de pronunciación personalizadas."
+    }
+  ],
+  "keywords": [
+    "texto a voz",
+    "texto a voz en línea",
+    "texto a voz gratis",
+    "calculadora de texto a voz",
+    "herramienta de texto a voz",
+    "texto a voz gratuito",
+    "texto a voz en línea",
+    "calculadora de texto",
+    "calculadora de voz",
+    "texto a voz en línea gratis",
+    "herramienta de lectura de texto en línea",
+    "herramienta de lectura de texto en voz alta",
+    "conversor de texto a audio gratuito",
+    "lector de voz natural en línea",
+    "herramienta web gratuita"
+  ],
+  "examples": [
+    {
+      "input": "Texto: Welcome to WrightKit, Voz: femenino inglés",
+      "calculation": "Enviar texto al motor TTS y luego transmitir la salida de audio",
+      "result": "Reproducción de audio de Welcome to WrightKit con voz femenina"
+    },
+    {
+      "input": "Texto: 12345, Velocidad: 1.5x",
+      "calculation": "Ajustar la velocidad del habla y luego renderizar los números como dígitos",
+      "result": "Audio rápido diciendo 1 2 3 4 5"
+    }
+  ]
+}

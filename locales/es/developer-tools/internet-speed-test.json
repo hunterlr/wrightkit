@@ -1,0 +1,64 @@
+{
+  "title": "Prueba de Velocidad de Internet",
+  "intro": "Pruebe su velocidad de conexión a Internet al instante con nuestra herramienta gratuita basada en navegador. Mida la velocidad de descarga, la velocidad de carga, el ping y el jitter para obtener una imagen completa del rendimiento de su red. Ya sea que esté solucionando problemas de conexiones lentas, verificando que su ISP ofrezca las velocidades por las que está pagando, verificando si su red puede manejar videoconferencias y transmisión, o diagnosticando problemas de conectividad intermitentes, esta herramienta mide su conexión en tiempo real directamente en el navegador, sin necesidad de instalar software. Simplemente haga clic en Iniciar prueba y en cuestión de segundos tendrá un desglose detallado de la calidad de su conexión.",
+  "whatIs": "La prueba de velocidad de Internet es una herramienta en línea completa y gratuita que mide el rendimiento y la calidad de su conexión a Internet directamente en su navegador web. A diferencia de las aplicaciones independientes, este enfoque basado en navegador elimina la necesidad de descargar e instalar software al tiempo que proporciona mediciones confiables de las métricas clave que determinan su experiencia en línea. La herramienta mide cuatro parámetros críticos: velocidad de descarga (qué tan rápido se transfieren los datos de Internet a su dispositivo, lo que afecta la transmisión, la navegación y las descargas de archivos), velocidad de carga (qué tan rápido se transfieren los datos de su dispositivo a Internet, lo que afecta las videollamadas, el uso compartido de archivos y las copias de seguridad en la nube), ping / latencia(el tiempo de ida y vuelta para un paquete de datos pequeño, crítico para los juegos en línea y la comunicación en tiempo real) y jitter (la variación en la latencia a lo largo del tiempo, que afecta la calidad de la llamada y la estabilidad de la transmisión). La prueba funciona transfiriendo datos hacia y desde la red de medición de velocidad de Cloudflare (speed.cloudflare.com) mediante HTTPS: descarga archivos de 1 MB, 5 MB y 20 MB y sube cargas de 1 MB y 5 MB, cronometrando cada transferencia en su navegador. Las cifras de descarga y carga que se muestran son el promedio de las etapas de transferencia completadas; el ping es el menor de seis sondeos de latencia, y el jitter es la variación media entre sondeos consecutivos. Como la medición se realiza por HTTPS en el navegador y no mediante sockets sin procesar, refleja el rendimiento real del navegador y es representativa de su experiencia de usuario. Los resultados se muestran en Mbps (megabits por segundo) junto con clasificaciones que lo ayudan a comprender si su velocidad es adecuada para diversas actividades, como transmisión en HD, video 4K, juegos en línea o videoconferencias.",
+  "howToUse": [
+    "Haga clic en el botón Iniciar prueba para comenzar a medir la velocidad y calidad de su conexión.",
+    "Espere a que se complete la prueba de velocidad de descarga mientras la herramienta descarga datos de muestra y calcula el rendimiento.",
+    "Espere a que se complete la prueba de velocidad de carga mientras la herramienta sube datos de muestra para medir el rendimiento ascendente.",
+    "Revise el panel completo de resultados que muestra la velocidad de descarga, velocidad de subida, ping y valores de jitter con calificaciones de calidad.",
+    "Compare tus resultados con las velocidades anunciadas por tu ISP o vuelve a realizar la prueba en diferentes momentos para verificar inconsistencias"
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo funciona esta prueba de velocidad basada en el navegador y qué tan precisa es?",
+      "a": "Esta prueba de velocidad descarga y sube datos de tamaños progresivamente mayores hacia y desde la red de medición de Cloudflare (speed.cloudflare.com) mediante HTTPS, cronometrando cada transferencia en su navegador y calculando el rendimiento en Mbps. El ping es el menor de seis pequeños sondeos de latencia, el jitter es la diferencia media entre sondeos consecutivos, y las cifras de descarga y carga son promedios de las etapas completadas. Son mediciones reales, pero una prueba en el navegador no es de grado de referencia: la sobrecarga del navegador y de JavaScript, HTTP sobre TLS en lugar de sockets sin procesar, la distancia y la carga de los servidores de Cloudflare, otras pestañas o aplicaciones que consumen ancho de banda, las conexiones VPN y la diferencia entre WiFi y Ethernet afectan a los resultados. Para obtener los resultados más representativos, cierre otras pestañas del navegador y aplicaciones que usen internet y, si es posible, use una conexión por cable."
+    },
+    {
+      "q": "¿Cuáles son las buenas velocidades de descarga y carga para diferentes actividades en línea?",
+      "a": "Para la navegación web general y el correo electrónico, 5-10 Mbps de descarga es suficiente. La transmisión en HD (1080p) requiere 5-10 Mbps, mientras que la transmisión en 4K necesita 25+ Mbps. Las videoconferencias necesitan 3-5 Mbps de carga para calidad HD. Los juegos en línea requieren baja latencia (ping inferior a 50 ms) en lugar de un ancho de banda alto, típicamente solo 3-6 Mbps. Las descargas de archivos grandes, las copias de seguridad en la nube y el trabajo desde casa con múltiples dispositivos conectados se benefician de velocidades de descarga de 100+ Mbps. El trabajo desde casa con videollamadas y uso compartido de archivos se beneficia de velocidades de carga de 10-25+ Mbps. Las conexiones de fibra generalmente ofrecen velocidades simétricas (igual carga y descarga), mientras que el cable y DSL a menudo tienen velocidades de carga mucho más bajas."
+    },
+    {
+      "q": "¿Por qué mi velocidad medida es menor que la que anuncia mi ISP?",
+      "a": "Varios factores comúnmente causan velocidades más bajas de lo anunciado. La interferencia WiFi de redes vecinas, los obstáculos físicos y la distancia al enrutador pueden reducir notablemente las velocidades. La congestión de la red durante las horas pico de la tarde afecta las conexiones compartidas como el cable. Las capacidades de su dispositivo (tarjetas WiFi antiguas, puertos Ethernet limitados) pueden limitar las velocidades por debajo de su plan. La distancia al servidor y la carga del propio servidor de prueba también afectan los resultados. Los planes de ISP generalmente anuncian velocidades 'de hasta', no mínimos garantizados. El enrutamiento VPN agrega sobrecarga y latencia. Para probar de manera justa, use una conexión Ethernet por cable directamente a su módem, cierre otras aplicaciones y ejecute pruebas en diferentes momentos del día."
+    },
+    {
+      "q": "¿Qué son el ping y la fluctuación (jitter), y por qué son importantes para mi experiencia de internet?",
+      "a": "El ping (latencia) mide el tiempo en milisegundos que tarda un pequeño paquete de datos en viajar desde su dispositivo a un servidor y regresar. Un ping más bajo significa una respuesta más rápida. Por debajo de 20 ms es excelente (generalmente solo posible en fibra cercana), por debajo de 50 ms es ideal para juegos y videollamadas, 50-100 ms es aceptable para la mayoría de las actividades, y por encima de 150 ms causa un retraso notable. La fluctuación (jitter) mide la variación del ping en el tiempo; esta herramienta muestra la diferencia absoluta media entre sondeos de latencia consecutivos, por lo que refleja la variación típica y no un único pico máximo. Una fluctuación baja (por debajo de 30 ms) es crítica para llamadas de voz, videoconferencias y juegos en línea porque asegura una sincronización constante. Una fluctuación alta causa audio entrecortado, cuadros de video congelados y una respuesta inconsistente en los juegos. Si tiene una fluctuación alta, verifique la interferencia WiFi, las descargas en segundo plano o contacte a su ISP sobre la calidad de la línea."
+    },
+    {
+      "q": "¿Cómo puedo obtener los resultados de prueba de velocidad más precisos posibles?",
+      "a": "Para obtener los resultados más precisos: use una conexión Ethernet por cable en lugar de WiFi para eliminar la interferencia inalámbrica; cierre todas las demás pestañas del navegador y aplicaciones que puedan consumir ancho de banda (transmisión, descargas, sincronización en la nube); desactive temporalmente las conexiones VPN; conéctese directamente a su módem si es posible para evitar las limitaciones del enrutador; ejecute la prueba varias veces a diferentes horas y tome el promedio; las ejecuciones repetidas son directamente comparables porque la prueba siempre usa la misma red de Cloudflare; asegúrese de que ningún otro dispositivo en su red esté usando activamente ancho de banda durante la prueba; y pruebe diferentes navegadores para descartar limitaciones específicas del navegador. Para dispositivos móviles, los resultados variarán naturalmente más debido a las variaciones en la intensidad de la señal y las transferencias entre torres de la red celular."
+    }
+  ],
+  "keywords": [
+    "prueba de velocidad de internet",
+    "verificar velocidad de internet",
+    "velocidad de descarga",
+    "velocidad de subida",
+    "prueba de ping",
+    "prueba de latencia",
+    "prueba de ancho de banda",
+    "velocidad de red",
+    "velocidad de conexión",
+    "prueba de velocidad del ISP",
+    "prueba de velocidad wifi",
+    "prueba de banda ancha"
+  ],
+  "seoTitle": "Prueba de Velocidad de Internet",
+  "seoDescription": "Prueba la velocidad de tu conexión a Internet en segundos. Mide descarga, subida, ping y jitter con nuestra herramienta gratuita basada en navegador.",
+  "seoKeywords": "prueba de velocidad de internet, verificar velocidad de internet, prueba de velocidad de descarga, prueba de velocidad de subida, prueba de ping, velocidad de red, prueba de ancho de banda",
+  "examples": [
+    {
+      "input": "Prueba de descarga: 3 descargas de 25MB",
+      "calculation": "Medir bytes recibidos / tiempo → Promedio de 3 ejecuciones → Convertir a Mbps",
+      "result": "Descarga: 85.4 Mbps (10.7 MB/s)"
+    },
+    {
+      "input": "Prueba de ping: 5 paquetes a 8.8.8.8",
+      "calculation": "Enviar echo ICMP → Medir RTT → Calcular promedio/jitter/pérdida",
+      "result": "Ping: 24ms promedio, 2ms jitter, 0% pérdida de paquetes"
+    }
+  ],
+  "disclaimer": "Nota de privacidad y dependencia: esta prueba necesariamente envía y recibe datos reales hacia y desde un tercero — la red pública de medición de velocidad de Cloudflare (speed.cloudflare.com) — mediante HTTPS. Los resultados dependen de la distancia a esa red y de su carga actual, así como de su navegador y su red local; considérelos una medición práctica en el navegador, no una referencia de laboratorio."
+}

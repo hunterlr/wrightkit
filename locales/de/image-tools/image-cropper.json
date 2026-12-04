@@ -1,0 +1,80 @@
+{
+  "title": "Bild zuschneiden",
+  "seoTitle": "Bild zuschneiden",
+  "seoDescription": "Bilder im Browser auf einen exakten Pixelbereich zuschneiden: X, Y, Breite und Höhe eintippen, Vorschau prüfen und als PNG herunterladen. Ohne Upload.",
+  "seoKeywords": "Bild zuschneiden, Bildausschnitt, Foto zuschneiden, Cropper, Canvas API",
+  "intro": "Dieser Zuschneider arbeitet anders als die üblichen: Statt einen Auswahlrahmen aufzuziehen, tippen Sie vier Zahlen ein — linke obere Ecke X und Y sowie Breite und Höhe, alle in Pixeln. Das passt, wenn Sie schon wissen, welchen Ausschnitt Sie wollen: aus einem 1920×1080-Screenshot ein 1080×1080-Quadrat machen oder eine Tabelle aus einer gescannten Seite lösen. Das Bild wird im Browser verarbeitet und nicht hochgeladen.",
+  "whatIs": "Technisch ist es der normale drawImage-Aufruf mit neun Argumenten: drawImage(Bild, sx, sy, sw, sh, 0, 0, sw, sh). Die ersten vier Werte beschreiben das Quellrechteck, die letzten vier die Ziel-Leinwand; weil beide gleich sind, wird nichts skaliert — ein Quellpixel wird ein Ausgabepixel. Der Ursprung liegt links oben, X wächst nach rechts, Y nach unten, die Einheit ist das Pixel der Originaldatei. Nach dem Upload sind die vier Felder mit der vollen Bildgröße vorbelegt, ein Download ohne Änderung liefert also ein PNG in Originalgröße. Die beiden Knöpfe haben verschiedene Aufgaben: Vorschau zeichnet das Ergebnis nur auf die Seite, Herunterladen erzeugt die Datei cropped_dateiname.png. Was fehlt, sei klar gesagt: kein Auswahlrechteck und keine Griffe zum Ziehen, keine Sperre für Seitenverhältnisse, keine Drehung, kein Zurücksetzen-Knopf — um wieder das ganze Bild zu bekommen, laden Sie die Datei erneut hoch oder tippen die Originalmaße ein. Die Werte werden nicht auf das Bild begrenzt: Liegt X oder Y außerhalb, oder sind Breite und Höhe größer als die Quelle, entsteht die Leinwand trotzdem in der eingegebenen Größe und der überstehende Teil bleibt transparent. Schauen Sie deshalb vor dem Herunterladen auf die Vorschau. Die Ausgabe ist immer PNG, ein kleiner Ausschnitt aus einem JPEG kann also größer werden als das Original; für kleinere Dateien danach den Bildkompressor verwenden.",
+  "howToUse": [
+    "Bild hochladen — die vier Felder füllen sich automatisch mit X=0, Y=0 und der vollen Breite und Höhe.",
+    "Ausschnitt festlegen und die linke obere Ecke in X und Y eintragen, gemessen von der linken oberen Bildecke.",
+    "Breite und Höhe des Ausschnitts in Pixeln in die Felder Width und Height eintragen.",
+    "Vorschau drücken, um das Ergebnis anzusehen; stimmt es nicht, Zahlen ändern und erneut drücken.",
+    "Mit Herunterladen die Datei cropped_dateiname.png speichern.",
+    "Für einen neuen Ausschnitt ab dem ganzen Bild die Datei einfach neu hochladen."
+  ],
+  "seeAlso": [
+    { "href": "/de/image-tools/image-watermark/", "label": "Wasserzeichen hinzufügen" },
+    { "href": "/de/image-tools/image-resizer/", "label": "Bildgröße ändern" },
+    { "href": "/de/image-tools/image-converter/", "label": "Bildformat umwandeln" },
+    { "href": "/de/image-tools/image-flip-rotate/", "label": "Bild spiegeln oder drehen" }
+  ],
+  "faq": [
+    {
+      "q": "Kann ich den Ausschnitt mit der Maus aufziehen?",
+      "a": "Nein. Diese Version hat vier Zahlenfelder, kein Auswahlrechteck und keine Griffe. Wenn Sie die Koordinaten kennen, ist das schneller; wenn nicht, ist es unbequem."
+    },
+    {
+      "q": "Lässt sich ein Seitenverhältnis wie 1:1 oder 16:9 sperren?",
+      "a": "Nein, eine Sperre gibt es nicht. Für ein Quadrat tragen Sie bei Breite und Höhe dieselbe Zahl ein, für 16:9 rechnen Sie die Werte selbst aus."
+    },
+    {
+      "q": "Warum ist die Ausgabe immer PNG?",
+      "a": "Der Download läuft über den PNG-Encoder der Leinwand. Ein kleiner Ausschnitt aus einem JPEG kann als PNG größer sein als das Original; danach hilft der Bildkompressor."
+    },
+    {
+      "q": "Was passiert, wenn die Werte über den Bildrand hinausgehen?",
+      "a": "Die Leinwand entsteht trotzdem in der eingegebenen Größe, alles jenseits des Originals bleibt transparent. Es gibt keine Fehlermeldung und keine Korrektur — deshalb vorher die Vorschau ansehen."
+    },
+    {
+      "q": "Gibt es ein Rückgängig?",
+      "a": "Keinen Zurücksetzen-Knopf. Zahlen lassen sich jederzeit neu eintippen, und ein erneuter Upload stellt die Vollbild-Werte wieder her."
+    },
+    {
+      "q": "Wo beginnen X und Y?",
+      "a": "In der linken oberen Ecke des Bildes, X nach rechts, Y nach unten, gezählt in Pixeln der Originalauflösung."
+    },
+    {
+      "q": "Ändert das Zuschneiden die Auflösung?",
+      "a": "Nein. Ein Quellpixel entspricht einem Ausgabepixel, es wird nicht skaliert. Zum Verkleinern den Bildverkleinerer verwenden."
+    },
+    {
+      "q": "Werden mehrere Bilder gleichzeitig verarbeitet?",
+      "a": "Nein, immer eines. Eine Stapelverarbeitung gibt es nicht."
+    }
+  ],
+  "examples": [
+    {
+      "input": "1920×1080 Screenshot, gewünscht ist ein Quadrat mit 1080×1080",
+      "calculation": "X=420, Y=0, Breite=1080, Höhe=1080",
+      "result": "cropped_screenshot.png, 1080×1080"
+    },
+    {
+      "input": "800×600 Bild, gewünscht ist der Bereich oben links mit 400×300",
+      "calculation": "X=0, Y=0, Breite=400, Höhe=300",
+      "result": "cropped_foto.png, 400×300"
+    },
+    {
+      "input": "300×200 Bild, Breite versehentlich auf 500 gesetzt",
+      "calculation": "X=0, Y=0, Breite=500, Höhe=200",
+      "result": "500×200 Ausgabe, rechts ein transparenter Streifen"
+    }
+  ],
+  "keywords": [
+    "Bild zuschneiden",
+    "Bildausschnitt",
+    "Foto zuschneiden",
+    "Bild zuschneiden online",
+    "Online-Bildwerkzeug"
+  ]
+}

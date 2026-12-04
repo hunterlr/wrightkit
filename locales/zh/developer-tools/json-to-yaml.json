@@ -1,0 +1,62 @@
+{
+  "title": "JSON转YAML转换器",
+  "intro": "使用我们的免费在线工具即时将JSON数据转换为YAML格式。粘贴或上传JSON文档以获得干净、正确缩进的YAML输出，遵循YAML 1.2规范。无论您是在格式之间迁移配置文件、准备Docker Compose文件、编写Ansible playbook、将API响应数据转换为更易读的格式，还是处理Kubernetes manifest，此转换器都能处理所有JSON结构，包括嵌套对象、数组、混合数据类型和特殊字符。YAML因其人类可读性、简洁语法以及对注释和多行字符串的支持而受到许多开发者的青睐。",
+  "whatIs": "JSON转YAML转换器是一种数据格式转换工具，将JSON（JavaScript Object Notation）转换为YAML（YAML Ain't Markup Language），这是现代软件开发中最流行的两种数据序列化格式。YAML被设计为比JSON更易读，使用缩进而非大括号和方括号来表示结构，支持注释（以#开头的行），并提供更简洁的多行字符串表示。转换器处理结构翻译：JSON对象变为YAML映射（key: value对），JSON数组变为YAML序列（以-开头的行），JSON字符串变为YAML字符串（对需要它的字符串使用适当的引号），JSON数字和布尔值直接映射到YAML等效项。关键特性包括：自动类型检测、多行字符串处理、缩进配置、注释保留。",
+  "howToUse": [
+    "将JSON数据粘贴到文本输入区域或使用文件选择按钮从计算机上传.json文件",
+    "配置YAML输出偏好：选择缩进宽度（2或4空格）、选择字符串引用样式，以及切换键是否按字母顺序排序",
+    "点击转换为YAML按钮将您的JSON结构转换为结果面板中正确格式化的YAML输出",
+    "查看转换后的YAML显示基于缩进的简洁结构，适当使用YAML功能如多行值的块标量",
+    "将YAML输出复制到剪贴板用于配置文件、CI/CD流水线或基础设施即代码项目，或下载为.yaml文件"
+  ],
+  "faq": [
+    {
+      "q": "JSON和YAML有什么区别？什么时候应该使用每种格式？",
+      "a": "JSON是一种严格的、面向机器的格式，无注释，语法最简，在所有编程语言中都有通用的解析器支持。它是API通信和JavaScript原生应用程序的标准。YAML是一种面向人类的格式的格式，支持注释、无需转义序列的多行字符串、用于DRY数据的锚点/别名以及更宽容的语法。在以下情况下使用JSON：通过API发送数据、在数据库中存储数据或使用JavaScript/Node.js生态系统时。在以下情况下使用YAML：编写Docker Compose文件、Kubernetes manifests、Ansible playbooks、GitHub Actions工作流或任何人类可读性和注释文档很重要的配置文件时。"
+    },
+    {
+      "q": "转换器在将JSON转换为YAML时如何处理数据类型？",
+      "a": "YAML具有与JavaScript类型不同的丰富类型系统。字符串引用：看起来像数字（42）、布尔值（true/false）或null的字符串在YAML输出中会自动加引号以保留其字符串类型。Null值：JSON null映射到YAML null。数组和对象：JSON数组变为YAML序列（- item），JSON对象变为YAML映射（key: value）。多行字符串：带有\\n的JSON字符串转换为YAML文字块标量（|）以提高可读性。特殊字符：包含YAML特殊字符的字符串会自动加引号。"
+    },
+    {
+      "q": "如果需要的话，我可以将YAML转换回JSON吗？",
+      "a": "可以，此工具支持双向转换。当您粘贴.yaml或.yml扩展名的YAML内容时，工具自动检测格式并提供转换为JSON选项。YAML到JSON的转换处理所有标准YAML 1.2功能：映射变为JSON对象，序列变为JSON数组，标量变为适当的JSON类型。YAML注释被剥离（因为JSON不支持注释）。锚点和别名被展开为完全复制的值。"
+    },
+    {
+      "q": "在开发工作流中，JSON到YAML转换的常见用例是什么？",
+      "a": "常见用例包括：Docker和Kubernetes配置（将API响应数据或模板转换为YAML manifest）、CI/CD流水线配置（GitHub Actions、GitLab CircleCI都使用YAML格式）、基础设施即代码（Terraform、Ansible、Pulumi通常为了更好的可读性而偏好YAML）、API文档模式（许多OpenAPI规范支持两种格式）、将JSON配置文件转换为YAML以获得更好的可读性支持，以及从API文档提供的JSON示例生成YAML模板。"
+    },
+    {
+      "q": "将JSON转换为YAML时是否存在数据丢失或格式风险？",
+      "a": "JSON到YAML的转换对标准数据是无损的：所有JSON类型都映射到等效的YAML表示。唯一真正的丢失涉及：键排序（YAML规范不保证映射键顺序）、重复键（JSON技术上允许重复键但行为未定义）和数字精度。对于边缘情况：空数组和对象的表示方式不同，非常大的整数可能在YAML 1.1解析器中被误解为浮点数（我们的工具使用YAML 1.2，正确处理这些问题）。始终测试往返转换以确保数据完整性。"
+    }
+  ],
+  "keywords": [
+    "json转yaml",
+    "转换json为yaml",
+    "json yaml转换器",
+    "yaml来自json",
+    "json yaml转换"
+  ],
+  "seoTitle": "JSON转YAML转换器",
+  "seoDescription": "把 JSON 转换为 YAML，可设置缩进、字符串引号风格和键排序，适用于配置文件和 CI 流程。",
+  "seoKeywords": [
+    "JSON转YAML工具",
+    "json",
+    "yaml",
+    "convert",
+    "transform"
+  ],
+  "examples": [
+    {
+      "input": "JSON: {\"server\":{\"host\":\"localhost\",\"port\":3000}}",
+      "calculation": "转换{} → 缩进 → 安全处去除引号",
+      "result": "server:\\n  host: localhost\\n  port: 3000"
+    },
+    {
+      "input": "数组: [\"redis\",\"mysql\",\"mongo\"]",
+      "calculation": "转换JSON数组 → YAML破折号表示法",
+      "result": "- redis\\n- mysql\\n- mongo"
+    }
+  ]
+}

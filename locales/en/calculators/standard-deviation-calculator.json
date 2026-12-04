@@ -1,0 +1,93 @@
+{
+  "title": "Standard Deviation Calculator - Variance, Quartiles & More",
+  "seoTitle": "Standard Deviation Calculator - Sample or Pop",
+  "quickAnswer": "Calculate population and sample standard deviation, variance, mean, median, quartiles, and range from a list of numbers. Choose the sample option when your values are a subset of a larger group.",
+  "seeAlso": [
+    {
+      "href": "/calculators/average-calculator/",
+      "label": "Average calculator"
+    },
+    {
+      "href": "/calculators/percentage-change-calculator/",
+      "label": "Percentage change calculator"
+    }
+  ],
+  "seoDescription": "Free standard deviation calculator with sample and population variance, quartiles, IQR, coefficient of variation and standard error. Runs in your browser.",
+  "seoKeywords": "standard deviation calculator,calculate standard deviation online,sample standard deviation vs population,variance calculator,coefficient of variation calculator,standard error of the mean,interquartile range calculator,quartiles calculator,descriptive statistics calculator,mean median mode calculator,how to calculate standard deviation,standard deviation formula,variance formula n-1,relative standard deviation,data spread calculator,statistics calculator online,standard deviation of a list,population variance calculator,skewed data median iqr",
+  "intro": "Most people reach for a calculator the moment they have a list of numbers and a question about how tightly they cluster, and almost every online standard deviation tool answers it with one figure and no context. The problem is that a single standard deviation can mean two different things depending on how you got your data, and choosing the wrong one quietly biases every number that follows. This free standard deviation calculator refuses to hide that choice. Paste your values into the box, separated by spaces or commas, and you get the full descriptive picture at once: the count, the sum, the arithmetic mean, the median and every mode, the minimum and maximum, the range, the first and third quartiles, the interquartile range, both the population and the sample form of the variance and the standard deviation, the coefficient of variation as a percentage, and the standard error of the mean. A checkbox decides whether the headline variance and standard deviation divide by n or by n−1, so you can see exactly how much the choice moves the answer rather than guessing. It also flags anything it could not parse instead of silently dropping it, which matters more than it sounds when you are pasting a column out of a spreadsheet and one cell contains a stray unit. Numbers are entered with full decimal precision and results are shown live as you type, so there is no submit button to forget. Everything runs client-side in your browser; your data is never uploaded, logged or stored.",
+  "whatIs": "A data set has two kinds of centre, and they answer different questions. The mean is the arithmetic average, the sum divided by the count, and it uses every value in proportion to its magnitude, which makes it sensitive to outliers: one large measurement drags it noticeably. The median is the middle value once you sort the data, or the average of the two middle values when the count is even, and it ignores how far the extremes sit from the middle. When the distribution is roughly symmetric they agree, as they do for a list of exam scores. When it is skewed, by a few very large values or by a long lower tail, the median is the more honest description of a typical case and the mean is often the more useful one for further arithmetic. What neither of them tells you is spread. Two factories can both have a mean throughput of 100 units per hour while one is metronomic and the other swings between 40 and 160, and those two processes will behave completely differently under any change in demand, so measuring the dispersion is not a refinement, it is a different piece of information. The standard deviation is that measure, and it is defined as the square root of the variance, where the variance is the average squared distance of each value from the mean. The squaring is what makes the statistic computable, because without it values above and below the mean would cancel: a value 5 above the mean contributes −5 and a value 5 below contributes +5, and the sum would be zero for every data set. Squaring removes the sign, so every deviation contributes positively and the total measures how far the data sits from the centre. But squaring changes the units, and that is exactly why the square root is taken back out at the end. Variance in seconds squared is not a quantity anyone can reason about; a standard deviation of 2.5 seconds can be compared directly with a mean of 12 seconds, added to a specification or fed into a further calculation. The critical fork is whether you divide by n or by n−1. The population variance divides by n and treats your list as the complete set, which is the correct description of the data you actually hold: the average squared deviation of these values from their own mean. The sample variance divides by n−1 and treats your list as a partial glimpse of a larger population, which is the correct way to estimate how much the population as a whole would vary. The reason for the correction is a subtle bias: the mean you divide by was itself computed from the same data, so it sits slightly closer to every point than the true population mean would, which makes each squared deviation slightly too small. Dividing by n−1 rather than n inflates the result by the factor n/(n−1), enough to remove that downward bias. The difference is negligible at n = 1000 and about 5 percent at n = 20, but it is the reason a reported standard deviation without its n is incomplete. When the data is skewed or contains outliers, the standard deviation is inflated by those extremes and becomes hard to interpret, so report quartiles alongside it. The first quartile Q1 and third quartile Q3 bound the middle half of the data, and the interquartile range Q3 − Q1 measures spread while ignoring the bottom and top quarters entirely, which is why the IQR is the preferred measure whenever income, response time or any other heavy-tailed quantity is involved. To compare relative spread across quantities measured on different scales, use the coefficient of variation, which is the standard deviation divided by the magnitude of the mean and expressed as a percentage: 4 percent means the data spreads by about 4 percent of its own average. A standard deviation of 12 is meaningless on its own, but a coefficient of variation of 35 percent says this list is scattered relative to its size. Finally, the standard error of the mean, computed as the sample standard deviation divided by the square root of n, answers a subtly different question: it describes how precisely the mean itself has been estimated, and it shrinks as you collect more data at a rate of one over the square root of n, so quadrupling your sample size halves the uncertainty. The standard deviation describes your data; the standard error describes your knowledge of its mean. Keeping them apart is the difference between measuring a process and measuring your confidence in a measurement.",
+  "formula": [
+    "Population SD = √(Σ(x − mean)² ÷ n)",
+    "Sample SD = √(Σ(x − mean)² ÷ (n − 1))",
+    "Variance = SD²"
+  ],
+  "howToUse": [
+    "Open the Standard Deviation Calculator in your browser. Every figure is computed locally, so your values never leave your machine.",
+    "Type or paste your numbers into the textarea, separated by spaces, commas or semicolons. A worked example is already loaded so you can see the output shape before entering anything.",
+    "Check the red line under the box if one appears. Anything listed there was not parsed as a number, which usually means a stray unit, a percentage sign or a decimal comma slipped into the list.",
+    "Tick or untick the sample checkbox labelled Treat the values as a sample of a larger population. Ticked, the headline variance and standard deviation divide by n−1; unticked, they divide by n.",
+    "Read the count row first to confirm you pasted what you intended, then compare the mean with the median. A large gap between them means the data is skewed.",
+    "Use the quartiles and the interquartile range for skewed or outlier-heavy data, since they describe the middle half and ignore the tails entirely.",
+    "Use the coefficient of variation to compare two lists measured on different scales, and the standard error of the mean when you want to know how precisely the mean is known.",
+    "Open the How these numbers are computed panel if you need to justify the formula behind any row in a report or a piece of coursework."
+  ],
+  "faq": [
+    {
+      "q": "Should I divide by n or by n−1?",
+      "a": "Divide by n if your list is the complete population you care about, for example every reading taken during a two-hour shift when your question is how variable that shift was. Divide by n−1 if your list is a sample drawn from a larger population, for example fifty customers surveyed when you want to estimate the spread of your whole customer base. The correction exists because your mean was calculated from the same values you are measuring deviations from, which pulls it slightly toward the centre and makes each squared deviation slightly too small. Dividing by n−1 inflates the variance by n/(n−1) to cancel that bias. The practical effect is that sample standard deviations run about 5 percent above population standard deviations at n = 20, only 1 percent at n = 100, and is irrelevant past a few thousand values. Publishing a standard deviation without stating which form you used is the most common statistical omission there is."
+    },
+    {
+      "q": "What is the difference between the mean and the median, and which should I use?",
+      "a": "The mean is the sum divided by the count and it weights every value fully, so a single extreme observation pulls it a long way. The median is the middle value after sorting and it barely moves when an extreme value appears, because it depends only on the order of the data, not on how far apart the values are. They coincide on symmetric data and separate on skewed data. For a list such as 2, 4, 4, 4, 5, 5, 7, 9 the mean is exactly 5 while the median is 4.5, because the two largest values pull the average upward. Use the mean when you need it for further arithmetic, such as computing a percentage of the total or a weighted combination, and use the median when you want to describe a typical case in a distribution where a few large or small values dominate. If you report only one number for a skewed set, you will mislead whoever reads it."
+    },
+    {
+      "q": "Why do we take the square root of the variance?",
+      "a": "Because the variance is measured in squared units and nobody can think in seconds squared. The squaring is a mathematical necessity rather than a choice: deviations from the mean come in opposite signs, and without squaring, a value 5 above cancels a value 5 below exactly, so every data set would report a variance of zero. Squaring makes all contributions positive, and the resulting total scales with the square of the spread. Dividing by n or n−1 gives a variance in units of time squared, which cannot be compared with anything meaningful. Taking the square root restores the original units, so a standard deviation of 0.83 seconds means the data genuinely sits about 0.83 seconds from the mean, a statement that can be checked against a specification, added to a threshold or fed into a subsequent formula. This is why the standard deviation, not the variance, is what people quote when they say how much their data varies."
+    },
+    {
+      "q": "What is the interquartile range for, and when is it better than the standard deviation?",
+      "a": "The interquartile range, or IQR, is Q3 minus Q1 and it measures the width of the middle half of the data, discarding the bottom quarter and the top quarter entirely. That is exactly what makes it robust. The standard deviation uses every value in proportion to how far it sits from the mean, so one corrupted reading or one customer who entered their income as 900000 instead of 90000 inflates it dramatically. The IQR is unaffected. For the list 11.2, 11.5, 11.9, 12.1, 12.4, 13.8 the standard deviation is about 0.91 seconds and the IQR is about 0.73 seconds, a modest difference; add a single stray value of 500 and the standard deviation climbs past 180 while Q1 and Q3 barely move. Reporting the IQR alongside the median is the standard defensive pairing for skewed data such as income, house prices and latency. The common rule of thumb is that values more than 1.5 times the IQR beyond Q1 or Q3 are worth inspecting as possible outliers."
+    },
+    {
+      "q": "What does the coefficient of variation tell me that the standard deviation does not?",
+      "a": "The coefficient of variation divides the standard deviation by the absolute size of the mean and expresses the result as a percentage, which turns an absolute spread into a relative one. A standard deviation of 10 is uninterpretable on its own: it is enormous if the mean is 12 and negligible if the mean is 5000. Expressing it as a ratio removes the units and the scale entirely. In the calculator, the default list has a coefficient of variation of about 35.5 percent while a tighter set of exam scores has about 10.8 percent, which tells you at a glance that the first list is scattered relative to its own size while the second is not. This is what makes it the right statistic for comparing datasets measured in different units, such as comparing the relative variability of daily sales in euros against relative variability of daily sales in dollars, or across populations with very different scales. One caveat: it becomes meaningless when the mean is close to zero, since you are dividing by something tiny."
+    },
+    {
+      "q": "What is the standard error of the mean, and how is it different from the standard deviation?",
+      "a": "The standard error of the mean, written SEM, is the sample standard deviation divided by the square root of n. It answers a different question from the standard deviation itself. The standard deviation describes how far your individual data points sit from the mean; the standard error describes how precisely your estimate of the mean is known. Because the mean of many observations settles down around the true value, its uncertainty shrinks as more data arrives, specifically at a rate of one over the square root of n, which means you need four times as much data to halve the standard error and sixteen times as much to quarter it. For the default list of ten values with a sample standard deviation of 10.898, the standard error is about 3.45, so a mean of 29.1 carries an uncertainty on the order of plus or minus three or so. When you report a mean in a paper or a report, reporting the standard error alongside it tells the reader how much to trust it. Do not confuse it with the standard deviation of the raw data, which is usually the larger of the two."
+    },
+    {
+      "q": "Why does my mode say no mode?",
+      "a": "The calculator reports a mode only when at least one value occurs more than once, because a list where every value appears exactly once genuinely has no mode. This is the strict textbook definition and it differs from how some software behaves. Excel, for instance, can return multiple results or the lowest value in ways that surprise people. The tool also reports all tied modes rather than picking one, so the list 2, 4, 4, 4, 5, 5, 7, 9 returns both 4 and 5, since each appears three times. A bimodal distribution is often more informative than either value alone: two peaks usually mean your data contains two distinct populations, such as two customer groups or two operating conditions, and lumping them into one mean and one standard deviation will hide that structure. When you see two modes, split the data and analyse the halves separately."
+    }
+  ],
+  "keywords": [
+    "standard deviation calculator",
+    "calculate standard deviation",
+    "sample standard deviation",
+    "population standard deviation",
+    "variance calculator",
+    "coefficient of variation",
+    "standard error of the mean",
+    "interquartile range",
+    "quartiles",
+    "descriptive statistics",
+    "mean median mode",
+    "data spread",
+    "skewed data",
+    "relative standard deviation",
+    "sigma calculator",
+    "variance formula",
+    "outlier detection iqr",
+    "statistics online",
+    "confidence in the mean",
+    "spread of numbers"
+  ],
+  "examples": [
+    {
+      "input": "Values: 2, 4, 4, 4, 5, 5, 7, 9 (population)",
+      "calculation": "Mean 5; squared deviations sum 32; variance 32÷8 = 4",
+      "result": "Population SD 2.00; sample SD 2.14"
+    }
+  ]
+}

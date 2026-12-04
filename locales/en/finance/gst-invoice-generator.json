@@ -1,0 +1,82 @@
+{
+  "title": "GST Invoice Generator",
+  "seoTitle": "GST Invoice Generator",
+  "seoDescription": "Build a GST invoice: customer name and GSTIN, one line item with quantity and unit price, the GST rate and date. CGST and SGST are split evenly and totalled.",
+  "seoKeywords": [
+    "gst invoice generator",
+    "gst invoice generator online",
+    "gst invoice generator free",
+    "gst invoice generator calculator",
+    "gst invoice generator tool",
+    "free gst invoice generator",
+    "online gst invoice generator",
+    "invoice calculator"
+  ],
+  "intro": "Creating professional invoices that comply with GST regulations is essential for any business registered for Goods and Services Tax, but building invoices from scratch or using complex accounting software can be unnecessarily time-consuming when you just need a quick, compliant bill. This GST invoice generator lets you create tax-compliant invoices in minutes by filling in your business details, customer information, item descriptions, quantities, and the applicable GST rates. The tool automatically calculates the taxable value, CGST, SGST or IGST components, and the grand total, then formats everything into a clean invoice layout that you can download or print. Whether you are a freelancer billing your first client, a small shop owner who needs to issue GST-compliant bills, or a service provider who wants to maintain proper documentation for tax filing, this generator handles all the tax math so you can focus on your business. It supports multiple line items, different GST rates for different products, and automatically generates the invoice number and date for record keeping.",
+  "whatIs": "A GST invoice generator is a web-based tool that creates tax-compliant invoices for businesses registered under the Goods and Services Tax system. Unlike a simple receipt or bill, a GST invoice must include specific mandatory fields such as the supplier's GSTIN, the invoice number and date, the recipient's details, HSN or SAC codes for each item, the taxable value, applicable GST rates, and the break-up of tax into components like CGST and SGST for intra-state supplies or IGST for inter-state supplies. This generator simplifies that entire process by providing a structured form where you enter your business information and the items you are billing for. Behind the scenes, it performs all the necessary calculations including line item totals, tax computations for each rate category, and the final invoice amount with tax included. The generated invoice follows the standard GST invoice format accepted by tax authorities, making it suitable for official record-keeping and return filing. It is particularly valuable for businesses that cannot afford full-scale accounting software but still need to issue professional, regulation-compliant invoices. The tool also maintains sequential invoice numbering which is a GST compliance requirement.",
+  "howToUse": [
+    "Enter your business details including name, address, and GSTIN number in the supplier information section",
+    "Fill in the customer or recipient details including their name, address, and GSTIN if they are also registered",
+    "Add line items by entering the product or service description, HSN/SAC code, quantity, unit price, and applicable GST rate for each",
+    "The tool automatically calculates subtotals, individual tax components like CGST and SGST, and the grand total for you",
+    "Review the generated invoice preview to ensure all details are correct before finalizing",
+    "Download or print the completed invoice in PDF format, and save a copy for your GST return filing records"
+  ],
+  "faq": [
+    {
+      "q": "What information is mandatory on a GST invoice?",
+      "a": "A valid GST invoice must include the supplier's name, address, and GSTIN, a unique invoice number following sequential order, the invoice date, the recipient's name, address, and GSTIN if registered, the HSN code for goods or SAC code for services, description of goods or services, quantity, taxable value, applicable GST rates, and the amount of tax broken down into CGST, SGST, or IGST. Missing any of these fields can result in compliance issues during tax audits."
+    },
+    {
+      "q": "Can I generate multiple invoices at once?",
+      "a": "This tool is designed for creating one invoice at a time, which ensures accuracy and allows you to review each invoice before finalizing. For bulk invoicing, most businesses use dedicated accounting software, but this generator is perfect for occasional invoices, service businesses billing individual clients, or new businesses that have not yet invested in accounting systems."
+    },
+    {
+      "q": "What is the difference between CGST, SGST, and IGST?",
+      "a": "CGST or Central GST and SGST or State GST apply to intra-state transactions where both the supplier and buyer are in the same state. Both are charged at equal rates that together make up the total GST rate, so an 18% GST becomes 9% CGST plus 9% SGST. IGST or Integrated GST applies to inter-state transactions and is charged at the full rate, then shared between the central and state governments. Your invoice needs to show the correct type based on whether the supply is intra-state or inter-state."
+    },
+    {
+      "q": "Is the invoice generated legally valid for GST filing?",
+      "a": "The invoice format generated follows the standard GST invoice template and includes all mandatory fields required by law. However, for the invoice to be legally valid, the information you input must be accurate and your business must be properly registered under GST. Always double-check GSTIN numbers, tax rates, and values before issuing the invoice to your customers."
+    },
+    {
+      "q": "Do I need internet access to use this tool?",
+      "a": "You need internet access to use this web-based tool, but once the invoice is generated, you can download it for offline use and record-keeping. There is no need to install any software, and the tool works on any device with a modern web browser including phones, tablets, and computers."
+    }
+  ],
+  "keywords": [
+    "gst invoice generator",
+    "gst invoice generator online",
+    "gst invoice generator free",
+    "gst invoice generator calculator",
+    "gst invoice generator tool",
+    "free gst invoice generator",
+    "online gst invoice generator",
+    "invoice calculator",
+    "gst invoice format generator",
+    "gst tax invoice creator",
+    "invoice with gst number",
+    "gst billing tool",
+    "gst compliant invoice maker",
+    "free web tool",
+    "online utility tool"
+  ],
+  "disclaimer": "This tool generates invoices based on standard GST invoice formats and is for informational and small business use. Always verify that your invoices comply with the latest GST rules in your jurisdiction. Consult with a tax professional for specific compliance advice.",
+  "examples": [
+    {
+      "input": "18% of 1,50,000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% of 1,50,000=27000.00"
+    },
+    {
+      "input": "15% of 5,000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% of 5,000=750.00"
+    },
+    {
+      "input": "33.33% of 25,000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33.33% of 25,000=8332.50"
+    }
+  ]
+}

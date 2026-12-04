@@ -1,0 +1,88 @@
+{
+  "title": "Memory Match Game — Free Online Pair Puzzle",
+  "seoTitle": "Memory Match Game - Test Your Memory",
+  "seoDescription": "Play a free Memory Match game online. Clear 8, 12 or 18 pairs, track moves, accuracy and time, and beat your best score on each level.",
+  "seoKeywords": "memory match game,memory match game online,concentration game,pairs card game,visual memory test,working memory game,brain training game,short term memory game,free memory puzzle,memory recall game",
+  "intro": "Memory Match on WrightKit runs entirely inside your browser tab. There is nothing to download, no account to create, and no data leaving your device: the deck is shuffled with a Fisher-Yates pass and dealt face down the moment the page loads. Your task is to turn over two cards at a time and find matching pairs while holding as much of the board in your head as possible. A status strip above the grid keeps a running count of your moves, the number of pairs cleared against the level total, the elapsed time in mm:ss, and an accuracy percentage measured against the theoretical minimum of one move per pair. The Difficulty dropdown offers three settings: Easy deals 8 pairs across four columns, Medium deals 12 pairs across four columns, and Hard deals 18 pairs across six columns, which spreads 36 cards over a much wider visual field and pushes working memory well past the limit most people can sustain. Because a face-down card only becomes memorisable once it has been revealed at least once, the game is a test of recall rather than of visual comparison. Finish a board and you get a plain-language summary of your move count and time, and your best time for that difficulty is carried over so the next attempt has a number to beat.",
+  "whatIs": "Concentration memory — sold commercially as Pairs, Memory, or Pelmanism — is a recognition task wearing the costume of a card game. The mechanics are deliberately minimal: a grid of face-down cards, two flips per turn, and the requirement that a matched pair stays revealed while an unmatched pair returns to its hidden state. What makes it psychologically interesting is what it quietly measures. Because you are never allowed to compare two face-down cards, you cannot solve the board by matching shapes. You must actively encode each revealed symbol together with its grid position and hold that binding until the information is needed again. That is a binding of content to location, which is precisely the job of the visuospatial sketchpad component of working memory described in Baddeley's model. Human capacity for such spatial chunks is famously small: Nelson Cowan's review places reliable capacity at roughly four items, and many adults do considerably worse under time pressure. The 8-pair board sits close to that ceiling and is often completed without any true strategy, whereas the 18-pair board asks you to recall 36 positions, which is well beyond single-chunk capacity and forces chunking strategies, grouping by row, or sheer overlearning. Two further effects shape performance. First is the serial position curve: cards revealed early in the session are remembered better than those revealed late, because they receive more rehearsal and are still present when the serial recall task begins. Second is proactive and retroactive interference, where each newly revealed pair displaces an older one in the same grid cell neighbourhood. This is also why the accuracy metric here is defined as one move per pair. Every matched pair consumed at least one move, and every mismatch consumed exactly one extra move that revealed nothing new. Dividing the pair count by the move count therefore produces a single number expressing how much of your board was solved without wasted exposure. Reading the game correctly means reading the accuracy percentage and the time together: low accuracy with fast time suggests shallow scanning and shallow encoding, while high accuracy with slow time suggests careful, overlearned scanning that a shorter deck would reward more.",
+  "howToUse": [
+    "Open the Difficulty dropdown at the top right of the card and pick Easy (8 pairs), Medium (12 pairs), or Hard (18 pairs); the board reshuffles and redeals the instant you change it.",
+    "Read the status strip above the grid: it tracks Moves, Pairs cleared against the level total, Time as mm:ss, and Accuracy as a percentage, plus your Best on this level once you have completed a board.",
+    "Click a face-down card to reveal it, then click a second card. Those two clicks count as one move whether the pair matches or not.",
+    "A matching pair stays face up and dims to show it is cleared; a mismatched pair turns back over automatically after roughly three quarters of a second.",
+    "Watch the Accuracy figure as you play. Perfect play is exactly one move per pair, so 8 moves on Easy is 100% and each mismatch drags the percentage down proportionally.",
+    "Press the New game button whenever you want a fresh board at the current difficulty; the timer returns to 00:00 and the move counter resets to zero.",
+    "Clear every pair to trigger the solved summary with your final move count and time. Your best time for that difficulty stays on screen for the rest of the visit so you can race it.",
+    "On the 18-pair Hard board, scan in fixed horizontal or vertical sweeps rather than jumping randomly, since a consistent order is what makes serial position effects work in your favour."
+  ],
+  "faq": [
+    {
+      "q": "Is Memory Match a genuine memory test or just a game?",
+      "a": "It is a genuine recall task that happens to be framed as a game. You never get to compare two hidden cards, so the only way to succeed is to encode each revealed symbol together with its position in the grid and hold that pairing until you need it again. That binding of content to location is a working-memory operation, which is why the game responds so strongly to training and why scores often improve noticeably within a session."
+    },
+    {
+      "q": "What does the Accuracy percentage actually measure?",
+      "a": "Accuracy is the pair count divided by your move count, capped at 100%. Perfect play needs exactly one move per pair, so matching every pair on your first attempt scores 100%. In practice each mismatch burns one move that taught you nothing, which is why the figure drops fast: 12 pairs in 15 moves reads as 80%, and 18 pairs in 25 moves reads as 72%. It is a proxy for how much of the board you solved without wasted exposure."
+    },
+    {
+      "q": "Why is Hard mode so much harder when it is only twice the number of cards?",
+      "a": "Easy deals 8 pairs, so 16 positions, which sits close to the handful of spatial chunks most adults can hold at once. Hard deals 18 pairs, so 36 positions spread over a six-column grid. That is several times the reliable capacity of the visuospatial sketchpad, so the game stops being about holding the whole board and starts being about chunking it, scanning in a fixed order, and accepting that some early cards will be lost to interference."
+    },
+    {
+      "q": "Are there strategies that actually improve the score?",
+      "a": "Yes, and the most reliable one is a systematic scan: work across a row before moving down, and deal the board off in a fixed pattern rather than at random. Second, overlearn the position of a revealed card by deliberately re-reading it once. Third, avoid mentally photographing the whole board, because a single flat image gives you no retrieval cues; a set of explicit position-to-symbol notes does far better."
+    },
+    {
+      "q": "Does the game need an internet connection, an account, or an app?",
+      "a": "None of them. The page is statically generated and the game logic runs client-side in your browser, so the shuffle, the timer, the flip animation and the scoring all happen on your own machine. There is no sign-in, no installation, and nothing is uploaded. Once the page has loaded you can even play offline, and refreshing gives you a completely new random deal."
+    },
+    {
+      "q": "How long should a good time be for each difficulty?",
+      "a": "There is no single correct number because people vary widely, so treat the personal best the game stores for each difficulty as the real benchmark. As a rough guide, a competent player usually finishes the 8-pair board in well under a minute, the 12-pair board in a minute or two, and the 18-pair board in several minutes. Compare your own runs rather than anyone else's, and watch accuracy alongside the clock."
+    }
+  ],
+  "keywords": [
+    "memory match",
+    "memory game",
+    "concentration game",
+    "pair matching",
+    "card matching game",
+    "visual memory test",
+    "working memory",
+    "short term memory",
+    "brain training",
+    "brain teaser game",
+    "free memory game",
+    "memory puzzle",
+    "recall training",
+    "mental fitness",
+    "brain exercise",
+    "no download game",
+    "free online puzzle",
+    "grid memory game",
+    "mind training",
+    "memory challenge"
+  ],
+  "examples": [
+    {
+      "input": "Easy board (8 pairs), every pair found on the first or second card",
+      "calculation": "Perfect play needs exactly one move per pair: 8 pairs / 8 moves",
+      "result": "Solved in 8 moves, Accuracy = 100%, Time 00:22, best time saved for Easy"
+    },
+    {
+      "input": "Medium board (12 pairs), three mismatched attempts",
+      "calculation": "12 successful moves plus 3 wasted moves = 15 moves; accuracy = round(12 / 15 x 100)",
+      "result": "Solved in 15 moves, Accuracy = 80%, Time 01:47"
+    },
+    {
+      "input": "Hard board (18 pairs) finished in 25 moves",
+      "calculation": "accuracy = round(18 / 25 x 100) = 72; capped at 100 so it can never exceed the ceiling",
+      "result": "Solved in 25 moves, Accuracy = 72%, 36 cards on a 6-column grid"
+    },
+    {
+      "input": "Hard board (18 pairs) abandoned after 7 pairs in 90 seconds",
+      "calculation": "Pairs cleared 7/18, moves 11 so far; accuracy = round(7 / 11 x 100)",
+      "result": "Run incomplete: 64% accuracy so far, board reshuffles only on New game"
+    }
+  ]
+}

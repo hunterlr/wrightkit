@@ -1,0 +1,92 @@
+{
+  "title": "Calculadora de Desviación Estándar - Varianza, Cuartiles y Más",
+  "seoTitle": "Calculadora de Desviación Estándar",
+  "seoDescription": "Calculadora gratuita de desviación típica con varianza de muestra y población, cuartiles, IQR, coeficiente de variación y error estándar.",
+  "seoKeywords": "calculadora de desviación estándar,calcular desviación típica online,desviación estándar muestra o población,varianza de una muestra,varianza poblacional,coeficiente de variación,error estándar de la media,rango intercuartílico,calculadora de cuartiles,estadística descriptiva calculator,media mediana moda,cómo calcular la desviación estándar,fórmula de la desviación estándar,desviación típica fórmula,dispersión de datos,calculadora estadística online,abrir datos en línea,distribución normal estándar",
+  "intro": "Casi todo el mundo abre una calculadora en cuanto tiene una lista de números y una pregunta sobre cuán apretados están los datos, y casi todas las calculadoras de desviación estándar online responden con una sola cifra y ningún contexto. El problema es que una desviación estándar puede significar dos cosas distintas según de dónde hayan salido tus datos, y elegir la equivocada sesga en silencio todo lo que venga después. Esta calculadora de desviación estándar gratuita se niega a esconder esa elección. Pega tus valores separados por espacios o comas y obtendrás de una vez el panorama descriptivo completo: el número de datos, la suma, la media aritmética, la mediana y todas las modas, el mínimo y el máximo, el rango, el primer y el tercer cuartil, el rango intercuartílico, las dos formas de la varianza y de la desviación estándar, la de población y la de muestra, el coeficiente de variación en porcentaje y el error estándar de la media. Una casilla decide si la varianza y la desviación estándar que se muestran en headlines dividen entre n o entre n−1, de modo que ves exactamente cuánto mueve el resultado esa elección en lugar de adivinarla. También señala lo que no se ha podido interpretar en vez de descartarlo en silencio, algo que importa más de lo que parece cuando pegas una columna de una hoja de cálculo y una celda contiene una unidad pegada. Los números se procesan con toda la precisión decimal y los resultados se actualizan mientras escribes, así que no hay ningún botón que puedas olvidarte de pulsar. Todo se calcula en el navegador, y tus datos nunca se suben, se registran ni se guardan.",
+  "whatIs": "Un conjunto de datos tiene dos clases de centro, y responden a preguntas distintas. La media es el promedio aritmético, la suma dividida por el número de datos, y pondera cada valor según su magnitud, lo que la hace sensible a los valores extremos: una medición muy grande la desplaza de forma apreciable. La mediana es el valor central una vez ordenados los datos, o el promedio de los dos centrales cuando el número es par, y le da igual lo lejos que estén los extremos del centro. Cuando la distribución es aproximadamente simétrica coinciden, como ocurre con una lista de notas de examen. Cuando está sesgada, ya sea por unos pocos valores muy grandes o por una cola inferior larga, la mediana es una descripción más honesta de un caso típico y la media suele ser la más útil para cálculos posteriores. Pero ninguna de las dos dice nada sobre la dispersión. Dos fábricas pueden tener la misma producción media de 100 unidades por hora mientras una es metronómica y la otra oscila entre 40 y 160, y esos dos procesos se comportarán de forma completamente distinta ante cualquier cambio en la demanda, así que medir la dispersión no es un refinamiento sino información distinta. La desviación estándar es esa medida, y se define como la raíz cuadrada de la varianza, donde la varianza es el promedio de las distancias al cuadrado de cada valor respecto a la media. El elevar al cuadrado es lo que hace el cálculo posible, porque sin ello los valores por encima y por debajo de la media se cancelarían: un valor 5 por encima aporta −5 y uno 5 por debajo aporta +5, y la suma sería cero para cualquier conjunto de datos. Al elevar al cuadrado desaparece el signo, de modo que cada desviación aporta algo positivo y el total mide cuánto se aparta el dato del centro. Pero elevar al cuadrado cambia las unidades, y por eso se vuelve a extraer la raíz al final. Una varianza en segundos al cuadrado no es una magnitud con la que nadie pueda razonar; una desviación estándar de 2,5 segundos sí se puede comparar directamente con una media de 12 segundos, sumar a una especificación o alimentar un cálculo posterior. La bifurcación crítica es si divides entre n o entre n−1. La varianza poblacional divide entre n y trata tu lista como el conjunto completo, lo que describe correctamente los datos que tienes: la distancia cuadrada media de estos valores respecto a su propia media. La varianza muestral divide entre n−1 y trata tu lista como un vistazo parcial a una población mayor, que es la forma correcta de estimar cuánto variaría esa población. La razón de la corrección es un sesgo sutil: la media con la que divides se calculó a partir de los mismos datos, así que queda un poco más cerca de cada punto de lo que quedaría la media real de la población, y eso hace que cada distancia al cuadrado sea ligeramente pequeña. Dividir entre n−1 en lugar de entre n infla el resultado por el factor n/(n−1), lo justo para anular ese sesgo a la baja. La diferencia es irrelevante con n = 1000 y ronda el 5 por ciento con n = 20, y esa es la razón por la que un valor de desviación estándar publicado sin su n está incompleto. Cuando los datos están sesgados o contienen valores extremos, la desviación estándar se infla con ellos y se vuelve difícil de interpretar, así que conviene informar también los cuartiles. El primer cuartil Q1 y el tercer cuartil Q3 acotan la mitad central de los datos, y el rango intercuartílico Q3 − Q1 mide la dispersión ignorando por completo los dos cuartiles extremos, y por eso es la medida preferida en cuanto aparece una distribución con cola larga, como ingresos o tiempos de respuesta. Para comparar la dispersión relativa entre magnitudes con escalas distintas, usa el coeficiente de variación, que es la desviación estándar dividida entre el valor absoluto de la media y expresada en porcentaje: un 4 por ciento significa que los datos se dispersan alrededor de un 4 por ciento de su propia media. Una desviación de 12 no significa nada por sí sola, pero un coeficiente de variación del 35 por ciento dice que esta lista está dispersa respecto a su propio tamaño. Por último, el error estándar de la media, calculado como la desviación muestral dividida por la raíz cuadrada de n, responde a una pregunta ligeramente distinta: describe con qué precisión se ha estimado la propia media, y se reduce al reunir más datos a un ritmo de uno sobre la raíz de n, de forma que cuadruplicar la muestra reduce a la mitad la incertidumbre. La desviación estándar describe tus datos; el error estándar describe tu conocimiento sobre su media. Mantenerlos separados es la diferencia entre medir un proceso y medir la confianza en una medición.",
+  "howToUse": [
+    "Abre la Calculadora de Desviación Estándar en tu navegador. Todas las cifras se calculan localmente, así que tus valores nunca salen de tu equipo.",
+    "Escribe o pega tus números en el área de texto, separados por espacios, comas o punto y coma. Ya viene cargado un ejemplo para que veas la forma del resultado antes de escribir nada.",
+    "Revisa la línea roja que aparece bajo el campo si la hay. Lo que aparece allí no se ha podido interpretar como número, y eso suele significar una unidad pegada, un signo de porcentaje o una coma decimal colada en la lista.",
+    "Marca o desmarca la casilla Tratar los valores como una muestra de una población mayor. Marcada, la varianza y la desviación estándar destacadas dividen entre n−1; desmarcada, dividen entre n.",
+    "Lee primero la fila Count (n) para confirmar que pegaste lo que pretendías, y después compara la media con la mediana. Una diferencia grande entre ellas indica que los datos están sesgados.",
+    "Usa los cuartiles y el rango intercuartílico cuando los datos estén sesgados o tengan muchos valores extremos, porque describen la mitad central e ignoran las colas.",
+    "Usa el coeficiente de variación para comparar dos listas medidas en escalas distintas, y el error estándar de la media cuando quieras saber con qué precisión se conoce la media.",
+    "Abre el panel How these numbers are computed si necesitas justificar la fórmula que hay detrás de cualquier fila en un informe o en un trabajo."
+  ],
+  "faq": [
+    {
+      "q": "¿Debo dividir entre n o entre n−1?",
+      "a": "Divide entre n si tu lista es la población completa que te interesa, por ejemplo todas las lecturas tomadas durante un turno de dos horas y lo que quieres saber es cuánto varió ese turno. Divide entre n−1 si tu lista es una muestra extraída de una población mayor, por ejemplo cincuenta clientes encuestados cuando quieres estimar la dispersión de toda tu base de clientes. La corrección existe porque tu media se calculó a partir de los mismos valores que usas para medir las desviaciones, lo que la acerca ligeramente al centro y hace que cada distancia al cuadrado sea algo pequeña. Dividir entre n−1 en lugar de entre n infla la varianza por n/(n−1) para cancelar ese sesgo. El efecto práctico es que las desviaciones muestrales rondan un 5 por ciento por encima de las poblacionales con n = 20, un 1 por ciento con n = 100 y es irrelevante a partir de unos pocos miles de valores. Publicar una desviación estándar sin decir qué forma se usó es la omisión estadística más común que existe."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre la media y la mediana, y cuál debo usar?",
+      "a": "La media es la suma dividida por el número de datos y pondera por igual cada valor, así que una sola observación extrema la desplaza bastante. La mediana es el valor central tras ordenar y apenas se mueve cuando aparece un valor extremo, porque depende del orden de los datos, no de lo separados que estén entre sí. Coinciden en datos simétricos y se separan en datos sesgados. Para una lista como 2, 4, 4, 4, 5, 5, 7, 9 la media es exactamente 5 mientras que la mediana es 4,5, porque los dos valores mayores empujan el promedio hacia arriba. Usa la media cuando la necesites para cálculos posteriores, como obtener un porcentaje del total o una combinación ponderada, y usa la mediana cuando quieras describir un caso típico en una distribución donde unos pocos valores grandes o pequeños dominan los resultados. Si informas de un solo número en un conjunto sesgado, vas a engañar a quien lo lea."
+    },
+    {
+      "q": "¿Por qué se saca la raíz cuadrada de la varianza?",
+      "a": "Porque la varianza se mide en unidades al cuadrado y nadie piensa en segundos al cuadrado. El elevar al cuadrado es una necesidad matemática y no una elección: las desviaciones respecto a la media tienen signos opuestos y, sin elevar al cuadrado, un valor 5 por encima cancelaría exactamente a otro 5 por debajo, de modo que cualquier conjunto de datos daría varianza cero. Al elevar al cuadrado todas las contribuciones se vuelven positivas, y la suma resultante crece con el cuadrado de la dispersión. Dividir entre n o entre n−1 da una varianza en unidades de tiempo al cuadrado, que no se puede comparar con nada significativo. Sacar la raíz recupera las unidades originales, así que una desviación estándar de 0,83 segundos significa que los datos están de verdad a unos 0,83 segundos de la media, una afirmación que puede comprobarse contra una especificación, sumarse a un umbral o alimentar una fórmula posterior. Por eso la gente cita la desviación estándar y no la varianza cuando habla de cuánto varían sus datos."
+    },
+    {
+      "q": "¿Para qué sirve el rango intercuartílico y cuándo es mejor que la desviación estándar?",
+      "a": "El rango intercuartílico, o IQR, es Q3 menos Q1 y mide la anchura de la mitad central de los datos, descartando por completo el cuarto inferior y el cuarto superior. Eso es justo lo que lo hace robusto. La desviación estándar usa todos los valores ponderados según lo lejos que estén de la media, así que una lectura corrupta o un cliente que teclea 900000 en vez de 90000 en su salario la infla de forma apreciable. El IQR no se ve afectado. Para la lista 11,2, 11,5, 11,9, 12,1, 12,4, 13,8 la desviación estándar es de unos 0,91 segundos y el IQR de unos 0,73, una diferencia moderada; añade un único valor descuadrado de 500 y la desviación se dispara por encima de 180 mientras que Q1 y Q3 apenas se mueven. Informar del IQR junto a la mediana es la pareja defensiva habitual en datos sesgados como ingresos, precios de vivienda y latencias. La regla práctica más extendida es considerar sospechosos los valores que quedan a más de 1,5 veces el IQR fuera de Q1 o de Q3."
+    },
+    {
+      "q": "¿Qué me dice el coeficiente de variación que no me diga la desviación estándar?",
+      "a": "El coeficiente de variación divide la desviación estándar entre el tamaño absoluto de la media y expresa el resultado en porcentaje, convirtiendo una dispersión absoluta en una dispersión relativa. Una desviación estándar de 10 es ininterpretable por sí sola: es enorme si la media es 12 y despreciable si la media es 5000. Expresarla como razón elimina las unidades y la escala. En la calculadora, la lista por defecto tiene un coeficiente de variación de alrededor del 35,5 por ciento mientras que un conjunto de notas de examen más ajustado ronda el 10,8 por ciento, lo que dice de un vistazo que la primera lista está dispersa respecto a su propio tamaño y la segunda no. Eso lo convierte en el estadístico adecuado para comparar conjuntos medidos en unidades distintas, como comparar la variabilidad relativa de ventas diarias en euros con la de ventas en dólares, o entre poblaciones con escalas muy diferentes. Una advertencia: deja de tener sentido cuando la media está cerca de cero, porque estarías dividiendo por algo diminuto."
+    },
+    {
+      "q": "¿Qué es el error estándar de la media y en qué se diferencia de la desviación estándar?",
+      "a": "El error estándar de la media, abreviado SEM, es la desviación estándar muestral dividida por la raíz cuadrada de n. Responde a una pregunta distinta de la que responde la desviación estándar. La desviación estándar describe a qué distancia de la media están tus puntos de datos individuales; el error estándar describe con qué precisión se conoce tu estimación de la media. Como la media de muchas observaciones se estabiliza en torno al valor verdadero, su incertidumbre se reduce al reunir más datos, exactamente a un ritmo de uno sobre la raíz de n, lo que significa que necesitas cuatro veces más datos para reducir a la mitad el error estándar y dieciséis veces más para reducirlo a la cuarta parte. Para la lista por defecto de diez valores, con una desviación muestral de 10,898, el error estándar es de unos 3,45, así que una media de 29,1 lleva una incertidumbre del orden de más o menos tres. Cuando informes de una media en un artículo o informe, dar el error estándar junto a ella indica al lector cuánto fiarse. No lo confundas con la desviación estándar de los datos brutos, que suele ser el mayor de los dos."
+    },
+    {
+      "q": "¿Por qué mi moda dice que no hay moda?",
+      "a": "La calculadora solo informa de una moda cuando algún valor aparece más de una vez, porque una lista en la que cada valor aparece exactamente una vez no tiene modo de verdad. Esta es la definición estricta de los libros de texto y no coincide con lo que hace parte del software, ya que Excel en ocasiones devuelve resultados múltiples o el valor más bajo de forma sorprendente. La herramienta también informa de todas las modas empatadas en lugar de elegir una, así que la lista 2, 4, 4, 4, 5, 5, 7, 9 devuelve 4 y 5, porque cada uno aparece tres veces. Una distribución bimodal suele ser más informativa que cualquiera de los dos valores por separado: dos picos suelen significar que tus datos contienen dos poblaciones distintas, como dos grupos de clientes o dos condiciones de trabajo, y agruparlos en una sola media y una sola desviación estándar ocultará esa estructura. Cuando veas dos modas, divide los datos y analiza las mitades por separado."
+    }
+  ],
+  "keywords": [
+    "calculadora de desviación estándar",
+    "desviación típica",
+    "calcular desviación estándar",
+    "varianza muestral",
+    "varianza poblacional",
+    "coeficiente de variación",
+    "error estándar",
+    "rango intercuartílico",
+    "cuartiles",
+    "estadística descriptiva",
+    "media mediana moda",
+    "dispersión de datos",
+    "datos sesgados",
+    "desviación relativa",
+    "detección de valores atípicos",
+    "estadística online",
+    "sigma calculadora",
+    "fórmula de la varianza",
+    "amplitud de los datos",
+    "medidas de dispersión"
+  ],
+  "examples": [
+    {
+      "input": "12, 15, 22, 24, 29, 31, 34, 38, 41, 45 con la casilla de muestra marcada",
+      "calculation": "Media 29,1, suma de desviaciones al cuadrado 1068,9, dividida entre n−1 = 9",
+      "result": "Varianza muestral 118,7667 y desviación muestral 10,898; la forma poblacional daría 106,89 y 10,3388"
+    },
+    {
+      "input": "65, 70, 72, 75, 78, 80, 82, 85, 88, 95",
+      "calculation": "Datos simétricos, así que la media y la mediana caen ambas en 79",
+      "result": "Desviación muestral 8,9815, IQR 11,5, coeficiente de variación 10,79 % — lista ajustada respecto a su propio tamaño"
+    },
+    {
+      "input": "2, 4, 4, 4, 5, 5, 7, 9",
+      "calculation": "Media 5 pero mediana 4,5, porque los dos valores mayores empujan el promedio",
+      "result": "Desviación poblacional exactamente 2, IQR 1,5 y dos modas empatadas: 4 y 5"
+    },
+    {
+      "input": "11,2, 11,5, 11,9, 12,1, 12,4, 13,8 en segundos",
+      "calculation": "Media 12,15 s, varianza muestral 0,835 dividida entre 6 da un error estándar de 0,3731",
+      "result": "Desviación muestral 0,9138 s, error estándar 0,3731 s, coeficiente de variación 6,87 %"
+    }
+  ]
+}

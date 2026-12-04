@@ -1,0 +1,59 @@
+{
+  "title": "Générateur JWT",
+  "intro": "Générez instantanément des jetons Web JSON avec notre générateur JWT en ligne gratuit. Créez des jetons JWT signés avec des en-têtes et des charges utiles personnalisés pour tester les flux d'authentification, prototyper la sécurité des API ou apprendre la structure JWT. Que vous soyez un développeur backend implémentant l'authentification basée sur JWT, un développeur frontend testant la gestion des jetons, un ingénieur QA simulant des requêtes authentifiées ou un étudiant apprenant la sécurité basée sur les jetons, cet outil prend en charge les algorithmes HS256, HS384, HS512, RS256 et ES256 avec un contrôle total sur toutes les revendications de jetons et la signature secrète.",
+  "whatIs": "JWT Generator est un outil de développement et de test qui crée des jetons Web JSON correctement signés (RFC 7519) à utiliser dans des contextes de développement, de test et d'éducation. La génération de JWT valides nécessite de comprendre trois composants: l'en-tête (spécifiant l'algorithme de signature et le type de jeton), la charge utile (contenant des revendications telles que l'heure d'expiration, l'objet, l'émetteur et les données personnalisées) et la signature (calculée en hachant l'en-tête et la charge utile avec une clé de signature). Notre générateur vous permet de personnaliser les trois parties via des formulaires intuitifs: sélectionnez parmi les algorithmes courants (HS256, HS384, HS512 utilisant HMAC avec des secrets partagés; RS256 utilisant RSA avec des paires de clés publiques/privées; ES256 utilisant ECDSA avec des clés à courbe elliptique), définissez des revendications standard (heure d'expiration, pas avant l'heure, émises à, objet, émetteur, audience, ID JWT), ajoutez des revendications personnalisées pour les besoins de votre application, fournissez le secret ou la clé de signature et générez une copie JWT complète et validement signée pour une utilisation dans l'API test. Cet outil est inestimable pour tester le middleware d'authentification, simuler des demandes d'API authentifiées dans Postman ou curl et apprendre comment fonctionne la vérification des signatures JWT.",
+  "howToUse": [
+    "Sélectionnez votre algorithme de signature dans la liste déroulante: HS256 / HMAC-SHA256 (le plus simple, utilise un secret partagé), RS256 / RSA-SHA256 (utilise une paire de clés RSA) ou ES256 / ECDSA-SHA256 (utilise des clés à courbe elliptique)",
+    "Entrez vos revendications dans la section Charge utile: définissez des revendications standard (heure d'expiration sous forme d'horodatage Unix ou relative comme 1h pendant une heure), objet, émetteur, audience et toutes les paires clé-valeur personnalisées",
+    "Pour les algorithmes HMAC, collez ou tapez votre chaîne secrète partagée; pour les algorithmes RSA/ECDSA, collez votre clé privée au format PEM pour la signature",
+    "Cliquez sur le bouton Générer JWT pour créer le jeton, qui apparaît dans le champ de sortie sous la forme d'une chaîne JWT complète en trois parties (en-tête.charge utile.signature)",
+    "Copiez le JWT généré et utilisez-le dans votre en-tête d'autorisation (jeton porteur) pour tester les points de terminaison d'API authentifiés dans votre application"
+  ],
+  "faq": [
+    {
+      "q": "Quand dois-je utiliser HMAC vs RSA pour la signature JWT?",
+      "a": "Utilisez HMAC (HS256, HS384, HS512) lorsque la même application crée et vérifie à la fois des jetons — typique pour les applications monolithiques où votre serveur d'authentification et vos serveurs API sont contrôlés par la même équipe. HMAC utilise un secret partagé, ce qui signifie que la signature et la vérification utilisent la même clé. C'est plus simple à mettre en œuvre, mais le secret doit être partagé de manière sécurisée entre tous les composants qui vérifient les jetons. Utilisez RSA (RS256) ou ECDSA (ES256) lorsque vous souhaitez une signature asymétrique: le serveur d'authentification signe les jetons avec sa clé privée, et tout service avec la clé publique peut vérifier les jetons. C'est l'approche recommandée pour les architectures de microservices où plusieurs services doivent vérifier les jetons mais ne doivent pas être en mesure de signer de nouveaux jetons. Utilisez RSA / ECDSA lors de l'intégration avec des fournisseurs d'identité externes (Auth0, Okta) qui publient des clés publiques pour la vérification des jetons. Notre outil prend en charge les deux approches."
+    },
+    {
+      "q": "Comment puis-je choisir une date d'expiration appropriée pour mon JWT?",
+      "a": "L'expiration JWT (revendication exp) est une décision critique en matière de sécurité équilibrant la sécurité et l'expérience utilisateur. Jetons de courte durée (15 à 60 minutes) meilleure sécurité grâce à une fenêtre d'attaque plus courte en cas de compromission, mais gêne les utilisateurs avec une réauthentification fréquente. Jetons à longue durée de vie (24 heures ou plus) meilleure expérience utilisateur, mais le risque lié aux jetons compromis reste actif plus longtemps. Meilleures pratiques: les jetons d'accès doivent être de courte durée (15 minutes à 1 heure); utilisez des jetons d'actualisation (de longue durée, stockés en toute sécurité, comme 7 à 30 jours) pour obtenir de nouveaux jetons d'accès sans interaction de l'utilisateur; définissez l'expiration des opérations sensibles (suppression de compte, traitement des paiements) à moins de 15 minutes; vérifiez toujours la réclamation exp dans votre middleware de validation des jetons; et utilisez la rotation des jetons d'actualisation pour atténuer le vol de jetons. Notre générateur prend en charge les expressions de temps relatif (1h pour une heure, 7j pour sept jours) pour une génération facile du temps d'expiration."
+    },
+    {
+      "q": "Quelles sont les réclamations courantes que je devrais inclure dans mon JWT?",
+      "a": "Les revendications essentielles incluent: exp (délai d'expiration) — requis pour la sécurité, empêche les jetons à durée de vie infinie; iat (émis à)-utile pour déterminer l'âge des jetons et mettre en œuvre des politiques d'expiration; sub (sujet) — identifie le propriétaire du jeton, généralement l'ID utilisateur de votre base de données; iss (émetteur) — identifie quel serveur a émis le jeton, utile dans les configurations multi — serveurs; aud (audience)-identifie quels services doivent accepter ce jeton, empêche la réutilisation des jetons entre les services; et jti (ID JWT) — identifiant unique pour le jeton, active les listes de révocation des jetons et la prévention des attaques de relecture. Les revendications personnalisées courantes incluent: rôles/autorisations pour les décisions d'autorisation, ID de locataire pour les applications mutualisées et ID de session liant le jeton à une session côté serveur pour une déconnexion forcée. Évitez de stocker des données sensibles (mots de passe, PII) dans des JWT même si elles sont signées, car les données signées sont facilement décodées par toute personne possédant le jeton."
+    },
+    {
+      "q": "Comment puis-je tester la validation JWT de mon application à l'aide de jetons générés?",
+      "a": "Utilisez notre générateur pour créer des jetons de test pour différents scénarios: jeton valide avec des revendications et une signature correctes — votre application doit l'accepter; jeton expiré (définissez exp sur un horodatage passé) — votre application doit rejeter avec 401 Non autorisé; mauvais algorithme (générer avec HS256 mais votre application attend RS256) — votre application doit rejeter; charge utile falsifiée (décoder un jeton valide, modifier une revendication, réencoder sans re-signer)-votre application doit rejeter en raison d'une incompatibilité de signature; revendications requises manquantes (omettre exp ou sub) — votre application doit rejeter si ceux — ci sont requis; mauvaise audience (définissez aud sur un service différent) — votre candidature doit être rejetée; et jeton signé avec un mauvais secret — votre candidature doit être rejetée. Ces tests systématiques garantissent que votre middleware de validation JWT gère correctement tous les cas périphériques et scénarios de sécurité."
+    },
+    {
+      "q": "Est-il sûr de générer des JWT à l'aide d'un outil en ligne pour une utilisation en production?",
+      "a": "Notre outil est conçu uniquement à des fins de développement et de test. Pour la génération de JWT de production, utilisez toujours des bibliothèques établies dans votre code backend (jsonwebtoken pour Node.js, PJWT pour Python, java-jwt pour aller jwt pour Aller, etc.) fonctionnant sur vos serveurs sécurisés. Le problème de sécurité avec les outils en ligne est que les secrets entrés dans le navigateur pourraient potentiellement être interceptés ou enregistrés. Notre outil traite tout ce qui est côté client en JavaScript sans envoyer de données à aucun serveur, mais pour les secrets de production, vous ne devez jamais les saisir dans un outil Web. Utilisez notre générateur pour: créer des jetons de test pour les environnements de développement, apprendre la structure et les revendications JWT, prototyper les flux d'authentification et générer des exemples de jetons pour la documentation. Pour la production, générez des jetons dans votre code principal où les secrets sont stockés dans des variables d'environnement ou des systèmes de gestion des secrets."
+    }
+  ],
+  "keywords": [
+    "générateur JWT",
+    "générer des jwt",
+    "créer un jeton jwt",
+    "créateur de jetons jwt",
+    "signe de JWT",
+    "constructeur jwt",
+    "générateur de jetons web json",
+    "jeton de test jwt"
+  ],
+  "seoTitle": "Générateur JWT",
+  "seoDescription": "Générez, décodez et vérifiez les jetons Web JSON (JWT) en ligne. Prend en charge HS256, RS256 et plus encore.",
+  "seoKeywords": "générateur jwt, décodeur jwt, jeton Web json, vérification jwt, encodage jwt, outil jwt en ligne",
+  "examples": [
+    {
+      "input": "Charge utile: {sous: 1, rôle: administrateur}, Secret: ma clé, Alg: HS256",
+      "calculation": "Base64(Header) → Base64(Payload) → HMAC-SHA256 signature",
+      "result": "eyJhbGciOiJIUzI1NiJ9.Ce n'est pas le cas de l'EJZDWIIOJESINJVBGUIOIJHZG1PBIJ9.l"
+    },
+    {
+      "input": "Avec exp: maintenant + 3600s",
+      "calculation": "Add iat (issued at) + exp (1hr later) → Sign",
+      "result": "Jeton avec expiration de 1 heure, valide jusqu'à [horodatage]"
+    }
+  ]
+}

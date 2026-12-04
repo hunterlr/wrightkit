@@ -1,0 +1,71 @@
+{
+  "title": "HTML转Markdown工具",
+  "seoTitle": "HTML转Markdown工具",
+  "seoDescription": "免费在线HTML转Markdown工具。粘贴HTML代码，一键转换为标准Markdown格式。",
+  "seoKeywords": [
+    "HTML转Markdown",
+    "Markdown转换",
+    "HTML转换",
+    "在线转换",
+    "文档工具"
+  ],
+  "intro": "使用我们的免费在线HTML转Markdown转换器即时将HTML转换为干净的Markdown。粘贴HTML代码或上传HTML文件，获取适合文档、README文件、博客和内容管理系统的格式化Markdown输出。此双向转换器还支持Markdown到HTML的转换。处理复杂HTML，包括表格、嵌套列表、代码块、图片、链接、标题、强调和引用块。非常适合在平台间迁移内容、将网页抓取数据转换为Markdown或准备技术文档。智能格式化正确保留语义结构。",
+  "whatIs": "HTML转Markdown转换器将HTML标记转换为干净、可读的Markdown语法。支持所有主要HTML元素的全面转换：标题（h1-h6）、段落、引用块、有序和无序列表（嵌套）、内联代码和带语言检测的围栏代码块、表格（带列对齐）、图片和链接（内联和参考样式）、文本格式（粗体、italic、删除线和下划线）、水平线和HTML实体。转换器使用智能启发式方法为每个HTML元素选择最佳Markdown表示，包括基于复杂性选择内联和参考样式链接。还支持从Markdown到HTML的反向转换。工具采用先进的技术架构设计，确保转换处理的准确性和高效性。无论是简单的单次使用还是复杂的工作流程，都能提供稳定可靠的服务体验。支持在各种主流浏览器中运行，包括Chrome、Firefox、Safari和Edge等最新版本。",
+  "howToUse": [
+    "在浏览器中打开HTML转Markdown转换器——无需安装或注册。",
+    "选择转换方向：HTML转Markdown或Markdown转HTML。",
+    "将HTML或Markdown内容粘贴到输入区域。，您可以多次调整直到获得满意的结果",
+    "对于HTML输入，转换器自动检测并将元素转换为Markdown语法。",
+    "在预览窗格中查看格式化输出以确保转换看起来正确。，完成后您将看到实时的预览效果",
+    "将转换后的Markdown或HTML复制到剪贴板以供项目使用。"
+  ],
+  "faq": [
+    {
+      "q": "HTML转Markdown转换器是免费的吗？",
+      "a": "是的，此工具完全免费使用，双向无限次转换。无需注册账户，没有高级功能，没有使用限制。可以根据个人、商业或教育目的转换任意数量的内容。如果您在使用过程中遇到任何其他问题，欢迎随时联系我们的技术支持团队，我们将竭诚为您解答疑问并提供专业建议。"
+    },
+    {
+      "q": "是否支持GitHub风格Markdown？",
+      "a": "是的，转换器支持GitHub风格Markdown（GFM）扩展，包括表格、任务列表、删除线文本、带语言规范的围栏代码块和自动链接。从HTML转换时，输出使用GFM语法以更好地兼容GitHub、GitLab和其他支持扩展Markdown规范的平台。"
+    },
+    {
+      "q": "可以处理具有嵌套元素的复杂HTML吗？",
+      "a": "是的，转换器处理嵌套列表、嵌套引用块、引用块内的链接以及其他复杂嵌套场景。转换算法递归处理HTML DOM树以在所有嵌套级别保留正确的Markdown结构。如果您在使用过程中遇到任何其他问题，欢迎随时联系我们的技术支持团队，我们将竭诚为您解答疑问并提供专业建议。"
+    },
+    {
+      "q": "CSS样式和JavaScript怎么办？",
+      "a": "CSS样式属性和JavaScript事件处理器在Markdown中没有等效表示（Markdown不支持）。转换器在转换期间剥离样式属性和内联事件处理器，仅保留语义内容。style和脚本标签内容也被排除在输出之外。"
+    },
+    {
+      "q": "可以将Markdown转换回HTML吗？",
+      "a": "是的，工具支持双向转换。选择Markdown到HTML方向并粘贴Markdown内容以获取HTML输出。这对于预览Markdown内容或将现有Markdown文件转换为HTML以进行网页发布很有用。"
+    },
+    {
+      "q": "有文件大小限制吗？",
+      "a": "由于转换在浏览器中完成，限制取决于设备的内存。大多数现代浏览器可以处理数千行的文档而不会出现问题。对于超大文档（10万行以上），建议分成较小的部分。即使对于大型文档，转换通常也是近乎即时的。"
+    }
+  ],
+  "keywords": [
+    "HTML转Markdown",
+    "Markdown转换",
+    "HTML转换",
+    "在线转换",
+    "HTML转MD",
+    "Markdown编辑器",
+    "代码转换",
+    "文档格式",
+    "内容迁移"
+  ],
+  "examples": [
+    {
+      "input": "HTML: <h1>Title</h1><p>段落含<strong>加粗</strong></p>",
+      "calculation": "解析HTML → h1→# p→文本 strong→** → 去标签加markdown语法",
+      "result": "# Title\\n\\n段落含**加粗**"
+    },
+    {
+      "input": "HTML列表: <ul><li>项目1</li><li>项目2</li></ul>",
+      "calculation": "转换ul→前缀- → 每个li→列表项",
+      "result": "- 项目1\\n- 项目2"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Home Loan Affordability Calculator",
+  "seoTitle": "Home Loan Affordability Calculator",
+  "seoDescription": "Enter your monthly income, expenses, interest rate and loan tenure to see the maximum home loan and monthly EMI you can afford. Free and instant.",
+  "seoKeywords": [
+    "home loan affordability calculator",
+    "home loan affordability calculator online",
+    "home loan affordability calculator free",
+    "home loan affordability calculator calculator",
+    "home loan affordability calculator tool",
+    "free home loan affordability calculator",
+    "online home loan affordability calculator",
+    "home calculator",
+    "loan calculator"
+  ],
+  "intro": "Lenders judge affordability by the monthly instalment you can service, not by the price of the house. This calculator takes your monthly income and your current monthly expenses, works out the largest monthly EMI you can carry comfortably, and turns that EMI into the maximum loan amount at the interest rate and tenure you enter. Four inputs are enough - monthly income, monthly expenses, annual interest rate and loan tenure in months - and you get the maximum EMI, the maximum loan it supports, and the total interest over the full term.",
+  "whatIs": "The calculator starts from the gap between your monthly income and your monthly expenses and assumes you can put half of that surplus towards a housing EMI. It also caps the EMI at 40% of your gross monthly income, and uses whichever of the two figures is smaller. The maximum loan is then the present value of that EMI over your tenure: loan = EMI x (1 - (1 + r)^-n) / r, where r is the monthly rate (annual rate / 12 / 100) and n is the number of months. Total interest is the EMI multiplied by the number of months, minus the loan amount. For example, with $3,000 income, $1,000 expenses, 7.5% and 240 months: the surplus is $2,000, half of it is $1,000, and 40% of income is $1,200, so the maximum EMI is $1,000 - a loan of about $124,100 with about $115,900 of interest.",
+  "howToUse": [
+    "Enter your total monthly income - the figure you want the budget based on.",
+    "Enter your current monthly expenses, leaving out the new home loan: rent, other instalments, utilities and day-to-day spending.",
+    "Enter the annual interest rate your lender quoted, for example 7.5.",
+    "Enter the tenure in months: 240 months is 20 years.",
+    "Press Calculate to see the maximum monthly EMI, the maximum loan amount and the total interest.",
+    "If your expenses are equal to or higher than your income, the tool shows a message instead of a result - lower the expenses or raise the income."
+  ],
+  "faq": [
+    {
+      "q": "How is the maximum EMI decided?",
+      "a": "The tool takes half of your surplus (income minus expenses) and 40% of your gross income, then uses the smaller of the two. With $3,000 income and $1,000 expenses, half of the surplus is $1,000 and 40% of income is $1,200, so the maximum EMI is $1,000."
+    },
+    {
+      "q": "Why is the tenure entered in months?",
+      "a": "Because repayment schedules are calculated month by month. Multiply years by 12: 15 years is 180 months and 30 years is 360 months."
+    },
+    {
+      "q": "Does this include a down payment or the price of a property?",
+      "a": "No. The result is a loan amount only. To compare with a specific property, subtract the down payment you plan to make: if the maximum loan is $124,100 and you put down $30,000, the rough maximum price is $154,100 before taxes and fees."
+    },
+    {
+      "q": "Which interest rate should I enter?",
+      "a": "The annual rate you were quoted. The tool divides it by 12 to get the monthly rate; arrangement fees and insurance are not included."
+    },
+    {
+      "q": "Are taxes, insurance and maintenance included?",
+      "a": "No. The EMI calculated here contains principal and interest only. Your lender will add taxes, insurance and other costs on top, so keep some room in the budget."
+    }
+  ],
+  "keywords": [
+    "home loan affordability calculator",
+    "home loan affordability calculator online",
+    "home loan affordability calculator free",
+    "home loan affordability calculator calculator",
+    "home loan affordability calculator tool",
+    "free home loan affordability calculator",
+    "online home loan affordability calculator",
+    "home calculator",
+    "loan calculator",
+    "home affordability calculator online",
+    "house Budget Planner tool",
+    "mortgage Qualification Planner",
+    "Home Buying Power Calculator",
+    "Affordable House Payment Tool",
+    "free web tool"
+  ],
+  "disclaimer": "This calculator provides estimates based on a simple budgeting rule and the figures you enter. The amount a lender actually approves depends on your credit history, your existing debts, the stability of your income and that lender's own criteria. Taxes, insurance, fees and maintenance are not included. For information and planning only."
+}

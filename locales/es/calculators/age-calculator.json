@@ -1,0 +1,98 @@
+{
+  "title": "Calculadora de Edad",
+  "seoTitle": "Calculadora de Edad — Edad Exacta en Años, Meses y Días",
+  "quickAnswer": "Introduce una fecha de nacimiento, pulsa Calcular y obtén la edad exacta en años, meses, días, horas y minutos, además de los días vividos y la cuenta atrás hasta el próximo cumpleaños. Gratis, sin registro, calculado en tu navegador.",
+  "seoDescription": "Calcula tu edad exacta en años, meses, días, horas y minutos desde cualquier fecha de nacimiento, con los días vividos y la cuenta atrás al cumpleaños.",
+  "seoKeywords": "calculadora de edad, edad exacta desde la fecha de nacimiento, edad en años meses días, cuenta atrás de cumpleaños, cuántos años tengo",
+  "intro": "Calcular la edad exacta de alguien no es tan simple como restar el año de nacimiento al año actual: los años bisiestos, los meses de distinta duración y el día del mes desplazan el resultado. Esta calculadora hace esa aritmética por ti. Introduce una fecha de nacimiento, pulsa Calcular y obtendrás la edad en años, meses y días junto a los totales de días, semanas, horas y minutos vividos, además de cuántos días faltan para el próximo cumpleaños. Cambia la fecha objetivo para ver tu edad en un día pasado o futuro: sirve para formularios que piden la edad en una fecha concreta, para cumpleaños redondos o para comprobar un límite de edad.",
+  "whatIs": "Una calculadora de edad mide el tiempo exacto entre una fecha de nacimiento y una fecha objetivo, normalmente hoy. Una resta mental solo da los años; un cálculo correcto también resuelve las irregularidades del calendario: meses de 28, 30 o 31 días y el día extra de los años bisiestos. El resultado se desglosa en años completos, los meses y días restantes y los totales: días vividos, semanas, horas y minutos. La misma herramienta responde a la pregunta inversa: pon la fecha objetivo en un día futuro y sabrás qué edad tendrás entonces y cuánto falta para esa fecha.",
+  "howToUse": [
+    "Abre la calculadora: el campo Fecha de Nacimiento viene con 1990-01-01 para que veas un resultado de inmediato",
+    "Haz clic en Fecha de Nacimiento y elige el día en el selector de tu navegador; el campo muestra las fechas en el formato de tu idioma, por ejemplo 15/3/1990 o 15.03.1990",
+    "Deja Fecha Objetivo vacía para calcular con la fecha de hoy, o elige un día pasado o futuro para saber tu edad ese día",
+    "Pulsa el botón «Calcular la Edad»",
+    "Lee el resultado: arriba los años, meses y días completos; debajo los totales de días, semanas, horas y minutos",
+    "La última línea da la fecha del próximo cumpleaños y cuántos días faltan; usa el botón Copia para pegar el resumen completo en un documento o un mensaje"
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo maneja la calculadora los años bisiestos?",
+      "a": "Los años bisiestos añaden un día al calendario, el 29 de febrero. Entre 2000 y 2026 hay siete: 2000, 2004, 2008, 2012, 2016, 2020 y 2024. La calculadora cuenta cada 29 de febrero que cae entre tu fecha de nacimiento y la fecha objetivo, así que el total de días es exacto: quien nació el 1 de marzo de 2000 ha vivido los seis días bisiestos de 2004 a 2024, no siete."
+    },
+    {
+      "q": "¿Qué pasa si nací un 29 de febrero?",
+      "a": "Introduce el 29 de febrero con normalidad: la edad en años, meses y días es exacta en cualquier caso. Para la cuenta atrás, en los años no bisiestos el cumpleaños del 29 de febrero se cuenta el 1 de marzo, que es el día que ocupa esa fecha cuando febrero tiene 28 días; en un año bisiesto la cuenta atrás cae en el propio 29 de febrero."
+    },
+    {
+      "q": "¿Puedo usarla para calcular la edad de otra persona?",
+      "a": "Sí. Funciona con cualquier fecha de nacimiento válida, no solo la tuya. Los padres la usan para seguir la edad de sus hijos en meses y días, los departamentos de RR. HH. para verificar edades y las familias para comparar cumpleaños entre generaciones. Introduce la fecha de la otra persona y obtendrás el mismo desglose."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre la edad cronológica y el desglose mostrado?",
+      "a": "La edad cronológica son los años completos vividos, lo que la gente responde cuando dice «tengo 25». El desglose añade los meses y días que van más allá de esos años completos: 25 años, 3 meses y 12 días es una edad de 25 con una posición mucho más precisa dentro del año. Se muestran las dos cifras a la vez, así que puedes usar la que pida el formulario o la conversación."
+    },
+    {
+      "q": "¿Puedo calcular mi edad en una fecha futura?",
+      "a": "Sí: pon la fecha futura en Fecha Objetivo y pulsa «Calcular la Edad». Así se comprueba cuándo cumples una edad redonda como 50 o 65, si llegarás a la edad mínima para un evento en la fecha en que se celebra, o qué edad tendrás el día de tu jubilación."
+    },
+    {
+      "q": "¿Puedo ver el total de días en lugar de los años?",
+      "a": "Sí. Debajo del desglose de años, meses y días aparecen los totales de días, semanas, horas y minutos vividos. Se cuentan desde la medianoche de la fecha de nacimiento hasta la medianoche de la fecha objetivo, así que el total no se queda corto por unas horas, y los días bisiestos ya están incluidos."
+    },
+    {
+      "q": "¿Se almacenan o rastrean mis datos cuando uso esta herramienta?",
+      "a": "La fecha que escribes no sale de tu navegador: el cálculo se ejecuta con JavaScript en el lado del cliente y ninguna fecha de nacimiento se envía a un servidor. El sitio usa estadísticas de visitas (Google Analytics 4), que registran que se abrió una página, pero no las fechas que escribes. Al actualizar o cerrar la página, los campos se vacían."
+    }
+  ],
+  "disclaimer": "Esta calculadora es exacta para las fechas que introduces. Para trámites oficiales, confirma la fecha de nacimiento con el certificado de nacimiento o el documento de identidad.",
+  "keywords": [
+    "calculadora de edad",
+    "edad desde la fecha de nacimiento",
+    "calculadora de edad exacta",
+    "calculadora de cumpleaños",
+    "¿cuántos años tengo?",
+    "edad en años meses días",
+    "calculadora de edad en línea",
+    "calculadora de fecha de nacimiento",
+    "edad cronológica",
+    "calculadora de edad gratis",
+    "calcular mi edad",
+    "cuenta regresiva de cumpleaños",
+    "edad en segundos",
+    "edad en semanas",
+    "buscador de edad",
+    "edad en una fecha futura",
+    "calculadora de diferencia de edad"
+  ],
+  "examples": [
+    {
+      "input": "Nacimiento: 15/3/1990, Fecha objetivo: 31/8/2026",
+      "calculation": "2026 − 1990 = 36 años; el cumpleaños del 15 de marzo ya pasó, así que se suman los meses y días posteriores",
+      "result": "36 años, 5 meses, 16 días — 13.318 días vividos"
+    },
+    {
+      "input": "Nacimiento: 1/12/2000, Fecha objetivo: 31/8/2026",
+      "calculation": "2026 − 2000 = 26 años; el cumpleaños del 1 de diciembre aún no llega, así que se resta un año",
+      "result": "25 años, 8 meses, 30 días — 9.404 días vividos"
+    },
+    {
+      "input": "Nacimiento: 29/2/2000, Fecha objetivo: 18/11/2026",
+      "calculation": "2026 − 2000 = 26 años; el 29 de febrero de 2026 no existe, así que el próximo cumpleaños se cuenta el 1 de marzo de 2027",
+      "result": "26 años, 8 meses, 17 días — próximo cumpleaños 1/3/2027, dentro de 103 días"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/es/calculators/age-difference-calculator/",
+      "label": "Calculadora de Diferencia de Edad"
+    },
+    {
+      "href": "/es/calculators/date-calculator/",
+      "label": "Calculadora de Fechas"
+    },
+    {
+      "href": "/es/calculators/lunar-age-calculator/",
+      "label": "Calculadora de Edad Lunar"
+    }
+  ]
+}

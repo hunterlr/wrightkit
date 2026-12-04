@@ -1,0 +1,76 @@
+{
+  "title": "Text to Speech",
+  "seoTitle": "Text to Speech",
+  "seoDescription": "Hear any text read aloud with your browser voices. Adjust rate, pitch and volume, choose a voice, then play, pause, resume or stop.",
+  "seoKeywords": [
+    "text to speech",
+    "text to speech online",
+    "text to speech free",
+    "text to speech calculator",
+    "text to speech tool",
+    "free text to speech",
+    "online text to speech",
+    "text calculator",
+    "speech calculator"
+  ],
+  "intro": "Turn any written text into spoken audio with this text-to-speech tool. Paste your text and listen to it read aloud in a natural-sounding voice. Whether you are proofreading by ear (catching errors your eyes missed), creating audio versions of your content, helping visually impaired users access text, or just preferring to listen rather than read, this tool makes it easy. You can adjust the speech rate, choose from different voices, and download the audio as an MP3. It works right in your browser with no software to install -- just type, click play, and listen.",
+  "whatIs": "Text-to-speech (TTS) technology converts written text into spoken audio using synthetic voices. Modern TTS systems use deep neural networks to produce natural-sounding speech that closely mimics human intonation, rhythm, and pronunciation. The tool supports multiple languages and voice options, allowing you to choose a voice that fits your content. Speech rate control lets you speed up for quick listening or slow down for better comprehension. The underlying technology breaks text into phonemes (the smallest units of sound) and applies linguistic rules for stress, intonation, and pacing. The result is audio that sounds remarkably natural compared to older robotic-sounding TTS systems. This tool uses your browser built-in speech synthesis API, which means it works offline after the initial page load and requires no server processing.",
+  "howToUse": [
+    "Paste or type the text you want to convert to speech into the input area.",
+    "Select your preferred voice and language from the available options.",
+    "Adjust the speech rate: slower for careful listening, faster for quick review.",
+    "Click Play to hear your text read aloud through your speakers or headphones.",
+    "Download the audio as an MP3 file if you want to save and share it."
+  ],
+  "faq": [
+    {
+      "q": "How natural does the speech sound?",
+      "a": "Modern browser-based TTS sounds remarkably natural, much better than older robotic text-to-speech systems. The voices handle intonation, pauses, and stress patterns convincingly. However, they may still occasionally mispronounce unusual words, names, or technical terms. For most standard text though, the quality is impressive and perfectly usable."
+    },
+    {
+      "q": "Can I use this for languages other than English?",
+      "a": "Yes, the browser speech synthesis supports many languages. The quality varies by language -- major languages like Spanish, French, German, and Mandarin have excellent voice support. Less common languages may have fewer voice options or less natural pronunciation. Select the matching language for your text for best results."
+    },
+    {
+      "q": "Is my text sent to a server for processing?",
+      "a": "No. This tool uses your browser built-in speech synthesis, which means all processing happens locally on your device. Your text is never sent to any server, making it private and secure. It also works offline after the initial page loads."
+    },
+    {
+      "q": "Can I use the audio commercially?",
+      "a": "Browser speech synthesis output is generally free to use, but check your specific browser terms of service for commercial use policies. If you need guaranteed commercial rights, consider dedicated TTS services like Google Cloud TTS or Amazon Polly, which have clear licensing terms."
+    },
+    {
+      "q": "Why does the tool mispronounce certain words?",
+      "a": "TTS systems use pronunciation dictionaries and rules, but they can stumble on proper nouns, technical jargon, abbreviations, and words with unusual pronunciations. If you encounter consistent mispronunciations, try spelling the word phonetically or adding spaces between letters for abbreviations. Some tools let you add custom pronunciation rules."
+    }
+  ],
+  "keywords": [
+    "text to speech",
+    "text to speech online",
+    "text to speech free",
+    "text to speech calculator",
+    "text to speech tool",
+    "free text to speech",
+    "online text to speech",
+    "text calculator",
+    "speech calculator",
+    "text to speech online free",
+    "text reader tool online",
+    "speak text aloud tool",
+    "audio text converter free",
+    "natural voice reader online",
+    "free web tool"
+  ],
+  "examples": [
+    {
+      "input": "Text: Welcome to WrightKit, Voice: female English",
+      "calculation": "Send text to TTS engine then stream audio output",
+      "result": "Audio playback of Welcome to WrightKit in female voice"
+    },
+    {
+      "input": "Text: 12345, Speed: 1.5x",
+      "calculation": "Adjust speech rate then render numbers as digits",
+      "result": "Fast-paced audio saying 1 2 3 4 5"
+    }
+  ]
+}

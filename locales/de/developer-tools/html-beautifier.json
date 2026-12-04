@@ -1,0 +1,74 @@
+{
+  "title": "HTML-Verschönerer",
+  "seoTitle": "HTML-Verschönerer",
+  "seoDescription": "Formatieren und verschönern Sie Ihren HTML-Code sofort. Machen Sie minimiertes oder unordentliches HTML mit korrekten Einrückungen und Zeilenumbrüchen lesbar.",
+  "seoKeywords": "html-Verschönerer, HTML-Formatierer, HTML-verschönern, HTML-Code formatieren, HTML-Verschönerer, ordentliches HTML, HTML-Einzug",
+  "intro": "Formatieren und verschönern Sie unordentlichen HTML-Code mit unserem kostenlosen Online-HTML-Verschönerer. Verwandeln Sie minimiertes, unformatiertes oder schlecht strukturiertes HTML in sauberen, ordnungsgemäß eingerückten und lesbaren Code. Dieses wichtige Entwicklertool fügt automatisch konsistente Einrückungen, Zeilenumbrüche und Abstände hinzu, damit Ihr HTML-Markup einfach zu lesen und zu pflegen ist. Egal, ob Sie HTML von Drittanbietern debuggen, die Generatorausgabe bereinigen, den Code eines anderen überprüfen oder HTML für die Dokumentation vorbereiten, dieser Verschönerer spart Zeit und reduziert Fehler. Das Tool verarbeitet HTML5, XHTML und eingebettetes CSS / JavaScript mit anpassbaren Formatierungsoptionen.",
+  "whatIs": "Der HTML Beautifier ist ein Codeformatierungswerkzeug, das unformatierten oder minimierten HTML-Quellcode verwendet und sauber formatiertes, ordnungsgemäß eingerücktes Markup ausgibt. Es analysiert die HTML-Dokumentstruktur und wendet konsistente Formatierungsregeln an, einschließlich Einrückungen (konfigurierbar als Tabulatoren oder Leerzeichen mit einstellbarer Breite), Zeilenumbrüchen zwischen Elementen auf Blockebene, Inline-Elementbehandlung, Attributformatierung mit Optionen für einzeiliges oder mehrzeiliges Attributlayout und Erhaltung des Inhalts innerhalb von Pre-, Textarea- und Skript-Tags. Das Tool versteht semantische HTML5-Elemente, verarbeitet selbstschließende Tags korrekt, behält die richtige Verschachtelungshierarchie mit visueller Einrückung bei und behält Kommentare mit konfigurierbarer Formatierung bei. Es unterstützt Inline-CSS- und JavaScript-Formatierungen innerhalb von Stil- bzw. Skript-Tags. Der Verschönerer kann Dokumente jeder Größe verarbeiten und bietet Optionen zum Umbrechen der Zeilenlänge und zum erzwungenen Einrücken von Inline-Elementen.",
+  "howToUse": [
+    "Öffnen Sie den HTML-Verschönerer in Ihrem Browser - keine Installation oder Konto erforderlich.",
+    "Fügen Sie Ihren unformatierten oder verkleinerten HTML-Code in den Eingabebereich ein oder laden Sie eine HTML-Datei hoch.",
+    "Formatierungsoptionen konfigurieren: Wählen Sie den Einrückungsstil (Tabulatoren oder Leerzeichen), die Einrückungsgröße und die maximale Zeilenlänge.",
+    "Wählen Sie zusätzliche Optionen aus, z. B. Formatieren von Inline-CSS / JS, Beibehalten von Kommentaren oder Umbrechen von Attributen.",
+    "Klicken Sie auf die Schaltfläche Verschönern — Ihr HTML-Code wird sofort mit der richtigen Einrückung und dem richtigen Abstand formatiert.",
+    "Kopieren Sie die formatierte Ausgabe oder laden Sie sie als HTML-Datei herunter."
+  ],
+  "faq": [
+    {
+      "q": "Ist der HTML-Verschönerer kostenlos?",
+      "a": "Ja, dieses Tool ist völlig kostenlos, ohne Dateigrößenbeschränkungen, ohne Konto und ohne Premium-Funktionen. Sie können unbegrenzt HTML-Dokumente mit vollem Zugriff auf alle Formatierungsoptionen verschönern. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser, um vollständige Privatsphäre zu gewährleisten."
+    },
+    {
+      "q": "Verarbeitet es HTML5-Elemente?",
+      "a": "Ja, der Verschönerer unterstützt HTML5-Semantikelemente einschließlich Artikel, Abschnitt, Navigation, Beiseite, Kopfzeile, Fußzeile, Haupt-, Abbildung, Bildunterschrift, Details, Zusammenfassung und Uhrzeit vollständig. Es identifiziert Elemente auf Blockebene und Inline korrekt und wendet geeignete Formatierungsregeln basierend auf der HTML5-Spezifikation an."
+    },
+    {
+      "q": "Kann es CSS und JavaScript in HTML formatieren?",
+      "a": "Ja, der Verschönerer enthält optionale Inline-CSS- und JavaScript-Formatierungen. Wenn diese Option aktiviert ist, werden CSS in Stil-Tags und JavaScript in Skript-Tags mit den entsprechenden Verschönerungsmerkmalen für diese Sprachen formatiert. Dies bietet eine vollständige Formatierungslösung für HTML-Dateien, die eingebettete Stile und Skripte enthalten."
+    },
+    {
+      "q": "Wird es meine HTML-Struktur oder meinen Inhalt ändern?",
+      "a": "Nein, der Verschönerer ändert nur Leerzeichen (Einrückungen, Zeilenumbrüche, Abstände) und ändert nicht die HTML-Struktur, Attribute oder Inhalte. Die formatierte Ausgabe ist funktional identisch mit der Eingabe — sie sieht nur anders aus. Alle Tags, Attribute, Attributwerte und Textinhalte bleiben unverändert."
+    },
+    {
+      "q": "Was ist mit fehlerhaftem oder kaputtem HTML?",
+      "a": "Der Verschönerer verwendet einen nachsichtigen Parser, der viele gängige HTML-Probleme wie fehlende schließende Tags, falsch verschachtelte Elemente und nicht geschlossene Attribute behandeln kann. Es wird versucht, die bestmögliche Formatierung auch für unvollständiges Markup zu erzeugen. Stark beschädigtes HTML kann jedoch zu unerwarteten Ergebnissen führen - es wird empfohlen, HTML vor der Formatierung zu validieren."
+    },
+    {
+      "q": "Kann ich das Ausgabeformat konfigurieren?",
+      "a": "Ja, Sie können Einrückungszeichen (Tabulatoren gegen Leerzeichen), Einrückungsgröße (2, 4 oder 8 Leerzeichen), maximale Zeilenlänge für den Zeilenumbruch, Einrücken von geschweiften Klammern für Inline-CSS / JS, Umgang mit Attributen (einzeilig oder mehrzeilig) konfigurieren Zeile) und ob Leerzeilen aus der Quelle beibehalten werden sollen."
+    }
+  ],
+  "keywords": [
+    "html-Verschönerer",
+    "html-Formatierer",
+    "html verschönern",
+    "html formatieren",
+    "html-Verschönerer",
+    "ordentliches HTML",
+    "html-Einzug",
+    "sauberes HTML",
+    "html-Code-Formatierer",
+    "HTML-Umkehrung minimieren",
+    "html-Leser",
+    "html-Betrachter",
+    "html online formatieren",
+    "html verschönern werkzeug",
+    "hübsches HTML drucken",
+    "html-Formatierung",
+    "code-Verschönerer",
+    "werkzeuge für die Webentwicklung"
+  ],
+  "examples": [
+    {
+      "input": "HTML: <div><p>Hello</p><span>World</span></div>",
+      "calculation": "Parse DOM tree → Apply indentation (2 spaces per level) → Pretty print",
+      "result": "<div>\\n  <p>Hello</p>\\n  <span>World</span>\\n</div>"
+    },
+    {
+      "input": "Minified: <ul><li>A</li><li>B</li><li>C</li></ul>",
+      "calculation": "Detect nesting depth → Add proper newlines + indentation",
+      "result": "<ul>\\n  <li>A</li>\\n  <li>B</li>\\n  <li>C</li>\\n</ul>"
+    }
+  ]
+}

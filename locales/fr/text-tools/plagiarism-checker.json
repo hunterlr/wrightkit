@@ -1,0 +1,63 @@
+{
+  "title": "Vérificateur de Plagiat",
+  "seoTitle": "Comparateur de Similarité de Textes – Comparez Deux Textes",
+  "seoDescription": "Comparateur gratuit de similarité entre deux textes : collez un texte de référence et le texte à vérifier, obtenez un pourcentage de similarité cosinus et les mots communs surlignés. Aucune recherche web.",
+  "seoKeywords": "vérificateur de plagiat, contenu en double, détection de plagiat, vérification de l'originalité, vérificateur de contenu, détection de copie, intégrité académique",
+  "intro": "Comparez deux textes que vous fournissez vous-même : l'outil calcule la similarité cosinus sur des vecteurs de fréquences de mots, affiche un pourcentage et surligne le vocabulaire commun. Le calcul est instantané et s'exécute dans votre navigateur ; il n'interroge ni le web ni aucune base de données et mesure uniquement le recoupement des deux textes collés.",
+  "whatIs": "La similarité cosinus représente chaque texte comme un vecteur de fréquences de mots : elle mesure le vocabulaire partagé et ses proportions, pas les passages copiés, l'ordre des phrases ni le sens. Une paraphrase qui garde le même vocabulaire peut obtenir un score élevé, tandis qu'une copie littérale noyée dans un texte au vocabulaire très différent peut obtenir un score plus bas. Usages pertinents : comparer deux versions d'un brouillon, mesurer le recouvrement de deux documents, confronter une réécriture à sa source. Un score élevé ne prouve pas un plagiat et un score bas ne prouve pas l'originalité : le chiffre ne décrit que les deux textes fournis.",
+  "howToUse": [
+    "Collez le texte original (de référence) dans la zone de gauche.",
+    "Collez le texte à vérifier dans la zone de droite.",
+    "Cliquez sur « Vérifier la Similarité » : le résultat s'affiche immédiatement, tout est calculé dans votre navigateur.",
+    "Lisez le pourcentage de similarité et le nombre de mots communs ; les mots partagés sont surlignés dans le texte vérifié.",
+    "Interprétez le score comme un recouvrement de vocabulaire entre ces deux textes, pas comme un verdict de plagiat."
+  ],
+  "faq": [
+    {
+      "q": "Cet outil vérifie-t-il mon texte sur internet ?",
+      "a": "Non. Il n'interroge ni pages web, ni bases de données académiques, ni aucun corpus externe, et ne fournit aucun lien de source. Il compare uniquement les deux textes que vous collez et ne peut donc pas dire si un contenu a été copié sur internet."
+    },
+    {
+      "q": "Que mesure exactement le pourcentage de similarité ?",
+      "a": "La similarité cosinus entre vecteurs de fréquences de mots : le vocabulaire partagé par les deux textes et ses proportions. L'ordre des mots et la structure des phrases sont ignorés ; une paraphrase avec les mêmes mots peut donc obtenir un score élevé, et un passage copié dans un texte très différent un score plus bas."
+    },
+    {
+      "q": "Un score élevé signifie-t-il un plagiat ?",
+      "a": "Non. Deux textes indépendants sur le même sujet partagent naturellement du vocabulaire et peuvent obtenir un score élevé ; un score bas ne prouve pas non plus l'originalité. Pour un usage académique ou juridique, faites appel à un service professionnel de détection de plagiat qui interroge de vrais corpus web et académiques."
+    },
+    {
+      "q": "Mon texte est-il envoyé ou stocké ?",
+      "a": "Non. La comparaison s'effectue entièrement dans votre navigateur ; rien n'est transmis à un serveur, ce qui explique aussi le résultat instantané."
+    }
+  ],
+  "keywords": [
+    "vérificateur de plagiat",
+    "détection de plagiat",
+    "détecteur de contenu en double",
+    "vérification de l'originalité",
+    "originalité du contenu",
+    "outil de plagiat",
+    "honnêteté académique",
+    "vérificateur de copie",
+    "comparaison de contenu",
+    "originalité du texte",
+    "analyse du plagiat",
+    "vérificateur d'essais",
+    "vérificateur d'articles",
+    "numérisation de documents",
+    "plagiat gratuit"
+  ],
+  "disclaimer": "Cet outil n'interroge ni le web, ni des bases de données académiques, ni aucun corpus externe : il compare seulement les deux textes que vous collez et ne peut pas détecter une copie provenant d'une source non fournie. Un score élevé ne prouve pas un plagiat, un score bas ne prouve pas l'originalité. Pour un usage académique ou juridique, utilisez un service professionnel de détection de plagiat.",
+  "examples": [
+    {
+      "input": "Texte: extrait d'article de 200 mots",
+      "calculation": "Créez des jetons, puis recherchez l'index Web, puis comparez les correspondances à n grammes, puis calculez la similarité",
+      "result": "Originalité: 78%, Trouvé 2 correspondances partielles provenant de sources publiques"
+    },
+    {
+      "input": "Texte: paragraphe copié de Wikipedia",
+      "calculation": "Match contre des sources connues puis mettre en évidence des passages identiques",
+      "result": "Originalité: 12%, Correspondance directe trouvée sur Wikipedia.org"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Sozialversicherungsrechner",
+  "seoTitle": "Sozialversicherungsrechner",
+  "quickAnswer": "Schätzen Sie Ihre monatliche Social-Security-Rente anhand von Durchschnittseinkommen, Geburtsjahr und Bezugsalter und sehen Sie, wie sich ein früherer oder späterer Bezug auswirkt.",
+  "seoDescription": "Schätzen Sie Ihre Sozialversicherungsrentenleistungen basierend auf Ihrer Verdiensthistorie und Ihrem Anspruchsalter.",
+  "seoKeywords": "sozialversicherungsrechner, Sozialversicherungsleistungen, Schätzung der Altersleistungen, voller Rentenalter, Vorruhestandsstrafe, verspäte Altersgutschriften, SSA-Leistungen, Sozialversicherungseinkommen, PIA-Berechnung, AIME, Strategie für Sozialversicherungsansprüche, Ehegattenleistungen, Hinterbliebenenleistungen",
+  "intro": "Sie fragen sich, wie viel Sie von der Sozialversicherung erhalten werden, wenn Sie in Rente gehen – und wann Sie mit der Beantragung beginnen sollten, um Ihre Leistungen zu maximieren? Unser Sozialversicherungsrechner gibt Ihnen eine klare Schätzung Ihrer monatlichen Rentenleistung basierend auf Ihrem Einkommensverlauf und dem Alter, in dem Sie mit dem Bezug von Leistungen beginnen möchten. Geben Sie einfach Ihr durchschnittliches monatliches Einkommen und Ihr gewünschtes Renteneintrittsalter ein, und das Tool berechnet Ihren geschätzten Grundversicherungsbetrag (Primary Insurance Amount, PIA), wendet etwaige Kürzungen bei vorzeitigem Ruhestand oder Gutschriften für verzögerten Ruhestand an und zeigt Ihnen Ihre voraussichtlichen monatlichen und jährlichen Leistungen an. Egal, ob Sie 10 Jahre vor der Rente Ihre Einkommensstrategie planen oder versuchen zu entscheiden, ob Sie mit 62, dem regulären Rentenalter oder 70 in Rente gehen sollen – dieser Rechner hilft Ihnen, die finanziellen Auswirkungen Ihrer Entscheidung zu verstehen.",
+  "whatIs": "Social Security ist das US-Bundesprogramm, das Renten-, Erwerbsunfähigkeits- und Hinterbliebenenleistungen für berechtigte Arbeitnehmer und deren Familien bereitstellt. Finanziert durch Lohnsteuern (FICA – 6,2 % von Arbeitnehmern, die durch 6,2 % von Arbeitgebern ergänzt werden, insgesamt 12,4 %), dient es als Grundlage des Ruhestandseinkommens der meisten Amerikaner. Ihre Social Security-Rente wird auf der Grundlage Ihrer 35 besten Verdienstjahre berechnet, die um die Lohninflation indexiert sind. Die Social Security Administration berechnet zunächst Ihr durchschnittliches indexiertes Monatseinkommen (AIME) aus diesen 35 Jahren und wendet dann eine progressive Formel an, um Ihren primären Versicherungsbetrag (PIA) zu ermitteln – die Leistung, die Sie bei Erreichen Ihres vollen Rentenalters (FRA) erhalten würden. Für Personen, die 1960 oder später geboren wurden, beträgt das FRA 67 Jahre. Sie können bereits mit 62 Jahren Leistungen beantragen, jedoch wird Ihre Leistung im Vergleich zum Warten bis zum FRA dauerhaft um bis zu 30 % gekürzt. Umgekehrt erhalten Sie bei einem Aufschub der Leistungen über das FRA hinaus verzögerte Rentengutschriften von 8 % pro Jahr bis zum Alter von 70 Jahren, wodurch Ihre Leistung um bis zu 24 % über Ihrem PIA steigt. Die Knickpunkte in der PIA-Formel für 2024 sind: 90 % der ersten 1.174 $ des AIME, plus 32 % des AIME zwischen 1.174 $ und 7.078 $, plus 15 % des AIME über 7.078 $. Ehegattenleistungen ermöglichen es einem Ehepartner, bis zu 50 % des PIA des Arbeitnehmers zu erhalten. Hinterbliebenenleistungen bieten Einkommen für Witwen, Witwer und Angehörige. Das Programm umfasst auch jährliche Anpassungen der Lebenshaltungskosten (COLA) zum Schutz vor Inflation. Das Verständnis dieser Regeln hilft Ihnen, fundierte Entscheidungen darüber zu treffen, wann Sie Leistungen beantragen und wie Sie die lebenslangen Leistungen maximieren können.",
+  "howToUse": [
+    "Geben Sie Ihr durchschnittliches monatliches Einkommen über Ihre 35 höchsten Berufsjahre ein (der Rechner wird diese für die Inflation indexieren, wenn Sie Beträge in aktuellen Dollar eingeben)",
+    "Geben Sie Ihr Geburtsjahr ein, um Ihr volles Renteneintrittsalter (FRA) zu bestimmen — 67 für Personen, die 1960 oder später geboren wurden, etwas früher für ältere Geburtsjahre.",
+    "Wählen Sie das Alter, in dem Sie planen, mit dem Bezug von Sozialversicherung zu beginnen: 62 (frühestmöglich), Ihr FRA, 70 (maximaler Nutzen) oder jedes Alter dazwischen",
+    "Der Rechner berechnet Ihren primären Versicherungsbetrag (PIA) mithilfe der Bend-Point-Formel der SSA und wendet dann die entsprechende Kürzung oder Gutschrift basierend auf Ihrem gewählten Renteneintrittsalter an.",
+    "Zeigen Sie Ihre geschätzte monatliche Leistung, die jährliche Leistung und die prozentuale Differenz im Vergleich zur Inanspruchnahme im vollen Rentenalter an",
+    "Vergleichen Sie mehrere Anspruchsalter nebeneinander, um die Auswirkungen des lebenslangen Nutzens zu sehen - das Tool zeigt kumulative Vorteile in verschiedenen Altersstufen an, damit Sie die optimale Anspruchsstrategie für Ihre Situation ermitteln können"
+  ],
+  "faq": [
+    {
+      "q": "Wann sollte ich mit der Inanspruchnahme von Sozialversicherungsleistungen beginnen?",
+      "a": "Das optimale Anspruchsalter hängt von Ihrer Gesundheit, Ihrer Lebenserwartung, anderen Alterseinkommen und Ihren finanziellen Bedürfnissen ab. Wenn Sie mit 62 Jahren Anspruch erheben, erhalten Sie die längste Auszahlungsfrist, reduzieren jedoch Ihre monatliche Leistung um bis zu 30%. Wenn Sie bis zum vollen Rentenalter warten (67 für die meisten derzeitigen Arbeitnehmer), erhalten Sie 100% Ihrer PIA. Eine Verzögerung auf 70 erhöht Ihren Nutzen um 24% über PIA und bietet den höchsten monatlichen Betrag. Wenn Sie über das ungefähre Alter von 78 bis 80 Jahren hinaus leben, zahlt eine Verzögerung der FRA in der Regel mehr lebenslange Leistungen. Wenn Sie jedoch gesundheitliche Probleme haben oder sofort Einkommen benötigen, kann eine frühzeitige Inanspruchnahme die richtige Wahl sein. Verheiratete Paare sollten ihre Anspruchsstrategien koordinieren, da der Höherverdiener in der Regel die Maximierung der Hinterbliebenenleistungen verzögert."
+    },
+    {
+      "q": "Wie wird meine Sozialversicherungsleistung berechnet?",
+      "a": "Ihre Leistung basiert auf Ihrem höchsten 35-jährigen Einkommen, bereinigt um die Lohninflation. Die SSA berechnet Ihren durchschnittlichen indexierten Monatsverdienst (AIME) aus diesen Jahren und wendet dann die PIA-Formel mit Biegepunkten an. Für 2024: PIA = 90% der ersten 1.174 USD von AIME + 32% von AIME zwischen 1.174 USD und 7.078 USD + 15% von AIME über 7.078 USD. Dies gibt Ihnen die Leistung im vollen Rentenalter. Wenn Sie einen vorzeitigen Antrag stellen, wird er in den ersten 36 Monaten vor FRA um 5/9 von 1% pro Monat und in den weiteren Monaten um 5/12 von 1% reduziert. Wenn Sie über FRA hinaus verzögern, verdienen Sie 2/3 von 1% pro Monat (8% pro Jahr) in verzögerten Rentengutschriften bis zum Alter von 70 Jahren."
+    },
+    {
+      "q": "Kann ich arbeiten und trotzdem Sozialleistungen erhalten?",
+      "a": "Ja, aber wenn Sie unter dem vollen Rentenalter sind, können Ihre Leistungen basierend auf Ihrem Einkommen vorübergehend gekürzt werden. Wenn Sie im Jahr 2024 das ganze Jahr über unter FRA stehen, wird für jeden 2 US-Dollar, den Sie über 22.320 US-Dollar verdienen, 1 US-Dollar an Leistungen einbehalten. In dem Jahr, in dem Sie FRA erreichen, wird 1 USD für jeden verdienten 3 USD über 59.520 USD einbehalten (nur für Monate vor Erreichen von FRA). Sobald Sie FRA erreicht haben, gibt es keine Einkommensgrenze — Sie können jeden Betrag ohne Leistungskürzung verdienen. Wichtig ist, dass alle aufgrund des Verdiensttests einbehaltenen Leistungen nicht verloren gehen — sie werden zu Ihrem Vorteil zurückgerechnet, wenn Sie FRA erreichen, was zu einer höheren monatlichen Zahlung führt. Dies macht den Verdiensttest eher zu einem Aufschub als zu einer dauerhaften Kürzung."
+    },
+    {
+      "q": "Was sind Ehegatten- und Hinterbliebenenleistungen?",
+      "a": "Ehegattenleistungen ermöglichen es einem Ehepartner (einschließlich geschiedener Ehepartner, die über 10 Jahre verheiratet sind), bis zu 50% der PIA des Arbeitnehmers zu erhalten, wenn diese seine eigene Leistung übersteigt. Der Arbeitnehmer muss Leistungen für den Ehegatten beantragt haben, um Ehegattenleistungen zu beantragen. Hinterbliebenenleistungen bieten Witwen / Witwern Einkommen — bis zu 100% der Leistung des verstorbenen Arbeitnehmers (wenn der Hinterbliebene seine eigene FRA erreicht oder überschritten hat). Hinterbliebenenleistungen können bereits im Alter von 60 Jahren (oder 50 Jahren bei Invalidität) in Anspruch genommen werden. Eine Schlüsselstrategie für Ehepaare: Der Höherverdiener verzögert die Geltendmachung des 70.Lebensjahres, um die Hinterbliebenenleistung zu maximieren und sicherzustellen, dass der überlebende Ehepartner das höchstmögliche monatliche Einkommen erhält. Dies ist eine der wichtigsten Überlegungen bei der Altersvorsorge für Paare."
+    },
+    {
+      "q": "Ist die Sozialversicherung noch da, wenn ich in Rente gehe?",
+      "a": "Die soziale Sicherheit steht vor langfristigen Finanzierungsherausforderungen. Der Treuhandfonds für die Alters- und Hinterlassenenversicherung (AHV) wird voraussichtlich um 2033-2035 aufgebraucht sein, wonach die eingehenden Lohnsteuern ungefähr 77-80% der geplanten Leistungen decken würden. Dies bedeutet nicht, dass die Sozialversicherung verschwinden wird - es bedeutet, dass die Leistungen ohne Maßnahmen des Kongresses um 20-23% gekürzt werden könnten. In der Vergangenheit hat der Kongress Anpassungen vorgenommen, um die Zahlungsfähigkeit des Programms sicherzustellen, und weitere Änderungen (Erhöhung des Lohnsteuersatzes, Erhöhung des steuerpflichtigen Maximums, Anpassung des Rentenalters oder Änderung der Leistungsformel) sind wahrscheinlich. Die Planung Ihres Ruhestands mit der Annahme, dass die Sozialversicherung mindestens 75-80% der derzeit geplanten Leistungen erbringt, ist ein vorsichtiger Ansatz, während Sie gleichzeitig zusätzliche Altersvorsorge aufbauen, um mögliche Defizite auszugleichen."
+    },
+    {
+      "q": "Wie wirkt sich die Anpassung der Lebenshaltungskosten (COLA) auf meine Leistungen aus?",
+      "a": "COLA ist eine jährliche Erhöhung der Sozialversicherungsleistungen, die mit der Inflation Schritt halten soll. Er basiert auf dem Verbraucherpreisindex für städtische Lohnempfänger und Büroangestellte (VPI-W), gemessen vom dritten Quartal des Vorjahres bis zum dritten Quartal des laufenden Jahres. Zum Beispiel betrug die COLA für 2024 3,2% und für 2025 2,5%. Diese Erhöhungen verstärken sich im Laufe der Zeit — ein Rentner, der 2015 angefangen hat, 2.000 USD / Monat zu erhalten, hat gesehen, dass sein Nutzen durch kumulative COLA-Getränke auf etwa 2.500 USD / Monat gestiegen ist. Während COLA zur Erhaltung der Kaufkraft beiträgt, argumentieren einige, dass der VPI-W die Ausgabenmuster der Senioren (insbesondere die Gesundheitskosten) nicht genau widerspiegelt, was zu Vorschlägen führt, stattdessen den VPI-Seniorenindex zu verwenden, was zu etwas höheren Anpassungen führen könnte."
+    }
+  ],
+  "disclaimer": "Dieser Sozialversicherungsrechner liefert Schätzungen basierend auf aktuellen SSA-Formeln und -Bestimmungen. Die tatsächlichen Leistungen können aufgrund Ihrer vollständigen Verdiensthistorie, zukünftiger Gesetzesänderungen und individueller Umstände abweichen. Dieses Tool ist nicht mit der Sozialversicherungsverwaltung verbunden oder wird von dieser unterstützt. Offizielle Nutzenschätzungen finden Sie unter ssa.gov oder erstellen Sie ein My Social Security-Konto. Bitte wenden Sie sich an einen qualifizierten Finanzplaner, um eine personalisierte Beratung zur Altersvorsorge zu erhalten.",
+  "keywords": [
+    "sozialversicherungsrechner",
+    "leistungen der sozialen Sicherheit",
+    "schätzung der Altersleistungen",
+    "volles Rentenalter",
+    "Vorruhestandsstrafe",
+    "verzögerte Altersgutschriften",
+    "PIA-Berechnung",
+    "AIME",
+    "anspruch auf soziale Sicherheit",
+    "ehegattenleistungen",
+    "hinterbliebenenleistungen",
+    "COLA",
+    "FICA Steuer",
+    "einkommen der sozialen Sicherheit",
+    "biegepunkte",
+    "Alterseinkommensplanung",
+    "Vorteile von SSA",
+    "Treuhandfonds für soziale Sicherheit"
+  ],
+  "examples": [
+    {
+      "input": "AIME: $5,000 | FRA: 67 | Claim at 62",
+      "calculation": "PIA=90%×1174+32%×(5000-1174)=1056.6+1224.32=2280.92. Reduction=30%",
+      "result": "Monthly benefit≈$1,597 (30% reduction)"
+    },
+    {
+      "input": "AIME: $8,000 | FRA: 67 | Claim at 70",
+      "calculation": "PIA=90%×1174+32%×(7078-1174)+15%×(8000-7078)=1056.6+1889.28+138.3=3084.18. Credit=24%",
+      "result": "Monthly benefit≈$3,824 (24% increase)"
+    },
+    {
+      "input": "AIME: $3,500 | FRA: 67 | Claim at 67",
+      "calculation": "PIA=90%×1174+32%×(3500-1174)=1056.6+744.32=1800.92",
+      "result": "Monthly benefit=$1,801 (full PIA at FRA)"
+    }
+  ]
+}

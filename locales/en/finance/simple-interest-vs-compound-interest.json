@@ -1,0 +1,80 @@
+{
+  "title": "Simple Interest vs Compound Interest Calculator",
+  "seoTitle": "Simple Interest vs Compound Interest Calculator",
+  "seoDescription": "Instantly compare simple interest and compound interest on your savings or investments. See side-by-side results, growth charts, and understand",
+  "seoKeywords": "simple interest calculator, compound interest calculator, simple vs compound interest, interest comparison tool, compound growth calculator, simple interest formula, compound interest formula, investment growth calculator, savings interest comparison, compound vs simple, A = P(1+r/n)^nt, interest rate comparison, principal growth, compounding frequency, APY calculator",
+  "intro": "Trying to understand the real difference between simple interest and compound interest — and how it affects your savings, investments, or loan repayments? Our Simple Interest vs Compound Interest Calculator gives you an instant, side-by-side comparison of both methods so you can see exactly how much more (or less) you'd earn depending on how interest is calculated. Just enter your principal amount, the annual interest rate, and the time period. The tool immediately shows you the final amount under simple interest, the final amount under compound interest (with your chosen compounding frequency), the difference between the two, and a visual growth comparison. Whether you're comparing fixed deposit offers, evaluating investment products, teaching financial literacy, or just curious about how compounding works its magic over decades, this calculator makes the concept crystal clear with real numbers you can act on.",
+  "whatIs": "Simple interest and compound interest are the two fundamental methods by which money grows — or how the cost of borrowing is calculated — and understanding the difference between them is one of the most important concepts in personal finance. Simple interest is calculated only on the original principal amount throughout the entire period. The formula is straightforward: SI = P x r x t, where P is the principal, r is the annual interest rate (as a decimal), and t is the time in years. For example, $10,000 at 6% simple interest for 5 years earns exactly $3,000 in interest, giving you $13,000 at the end. Compound interest, on the other hand, is calculated on both the principal AND the accumulated interest from previous periods. The formula is A = P(1 + r/n)^(nt), where n is the number of compounding periods per year. That same $10,000 at 6% compounded annually for 5 years grows to $13,382.26 — an extra $382.26 just from compounding. And the longer the time period, the more dramatic this difference becomes. Over 30 years, the simple interest total would be $28,000, while compound interest would grow to $57,434.91 — more than double. This is why Einstein reportedly called compound interest the eighth wonder of the world. The frequency of compounding also matters: monthly compounding yields slightly more than annual compounding, and continuous compounding yields even more. Our calculator lets you explore all these scenarios interactively so you can see exactly how compounding works for your specific numbers.",
+  "howToUse": [
+    "Enter your starting principal amount (e.g., $10,000 in savings or $50,000 in a fixed deposit)",
+    "Type in the annual interest rate as a percentage (e.g., 6.5% — check your bank's advertised rate for accuracy)",
+    "Select the time period in years or months (try 1, 5, 10, or 30 years to see how the difference compounds over time)",
+    "Choose the compounding frequency: annually, semi-annually, quarterly, monthly, or daily — each option shows a different compound interest result",
+    "Click Calculate to see the side-by-side comparison: simple interest total, compound interest total, the dollar difference, and the percentage advantage of compounding",
+    "Experiment with different rates and tenures on the fly — the results update instantly so you can explore multiple scenarios and build intuition about how compounding accelerates growth"
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between simple interest and compound interest?",
+      "a": "Simple interest is calculated only on the original principal amount throughout the entire period, using the formula SI = P x r x t. Compound interest is calculated on both the principal and the accumulated interest from previous periods, using A = P(1 + r/n)^(nt). The key distinction is that compound interest earns 'interest on interest,' which causes your money to grow exponentially over time rather than linearly. For short periods or small amounts, the difference is minimal. But over longer durations or with higher rates, compound interest significantly outperforms simple interest. For example, $10,000 at 7% for 20 years yields $14,000 with simple interest but $38,697 with annual compounding — a difference of nearly $25,000."
+    },
+    {
+      "q": "Which is better: simple interest or compound interest for savers?",
+      "a": "For savers and investors, compound interest is almost always better because your money grows faster. The 'interest on interest' effect accelerates your wealth accumulation, especially over long periods. However, if you're a borrower, simple interest loans are preferable because you pay less total interest. Some financial products like certificates of deposit (CDs), savings accounts, and fixed deposits use compound interest to your advantage. Understanding which method applies to your financial product helps you make better decisions about where to save and how to manage debt."
+    },
+    {
+      "q": "How does compounding frequency affect my returns?",
+      "a": "Compounding frequency determines how often interest is calculated and added to your principal. More frequent compounding means slightly higher returns because interest is being calculated on a growing balance more often. For example, $10,000 at 6% for 1 year grows to $10,600 with annual compounding, $10,613.64 with semi-annual, $10,616.78 with quarterly, $10,617.57 with monthly, and $10,618.31 with daily compounding. The differences seem small in year one, but over decades, more frequent compounding can add thousands of dollars to your final balance. Most savings accounts compound monthly or daily, while bonds often compound semi-annually."
+    },
+    {
+      "q": "Can I use this calculator for loan interest too?",
+      "a": "Yes, this calculator works for both investment growth analysis and loan interest estimation. If you're comparing loan offers that use simple interest (common for some personal loans and auto loans) versus compound interest products, this tool helps you see the true cost difference. Be aware that most mortgages, credit cards, and student loans use compound interest, while many short-term personal loans and some auto loans use simple interest. Always check whether your lender's quoted rate is an APR (which may include compounding effects) or a flat simple interest rate — the total cost can differ significantly."
+    },
+    {
+      "q": "Why does compound interest grow so much faster over long periods?",
+      "a": "Compound interest grows faster because of exponential growth — each period's interest is calculated on an ever-increasing base. Think of it like a snowball rolling downhill: it starts small, but as it picks up more snow, its surface area grows, allowing it to pick up even more snow. Mathematically, compound interest follows an exponential curve (A = P(1+r/n)^(nt)), while simple interest follows a straight line (A = P(1+rt)). In the early years, the two curves are close together. But as time passes, the exponential curve pulls away dramatically. This is why starting to save early — even with small amounts — is so powerful: you give compounding more time to work its magic."
+    },
+    {
+      "q": "What is a real-world example of simple interest vs compound interest?",
+      "a": "Consider two investment options for a $20,000 lump sum over 25 years at 7% annual return. Option A pays simple interest: after 25 years, you'd have $20,000 + ($20,000 x 0.07 x 25) = $55,000. Option B offers compound interest (annual compounding): after 25 years, you'd have $20,000 x (1.07)^25 = $108,347. That's $53,347 more — nearly double the simple interest result. This dramatic difference illustrates why most long-term investment vehicles (stocks, mutual funds, retirement accounts) rely on compound growth, and why understanding this concept is essential for retirement planning and long-term wealth building."
+    }
+  ],
+  "disclaimer": "This calculator provides educational comparisons based on standard mathematical formulas for simple and compound interest. Actual investment returns may vary due to fees, taxes, inflation, market conditions, and other factors. The results do not constitute financial advice or investment recommendations. Please consult with a qualified financial advisor before making investment decisions.",
+  "keywords": [
+    "simple interest vs compound interest",
+    "simple interest calculator",
+    "compound interest calculator",
+    "interest comparison",
+    "compound growth",
+    "simple interest formula",
+    "compound interest formula",
+    "A = P(1+r/n)^nt",
+    "compounding frequency",
+    "annual compounding",
+    "monthly compounding",
+    "daily compounding",
+    "investment growth comparison",
+    "savings interest",
+    "principal growth rate",
+    "compound vs simple",
+    "interest on interest",
+    "APY comparison"
+  ],
+  "examples": [
+    {
+      "input": "P=$10,000 | r=6% | t=5yr | Annual",
+      "calculation": "SI=P×r×t=$3,000. A=P(1+r)^t=$13,382",
+      "result": "Simple=$13,000 | Compound=$13,382 | +$382"
+    },
+    {
+      "input": "P=$25,000 | r=7% | t=20yr | Monthly",
+      "calculation": "SI=P×r×t=$35,000. A=P(1+r/12)^(12t)=$103,254",
+      "result": "Simple=$60,000 | Compound=$103,254 | +$43,254"
+    },
+    {
+      "input": "P=$5,000 | r=5% | t=30yr | Daily",
+      "calculation": "SI=P×r×t=$7,500. A=P(1+r/365)^(365t)=$22,409",
+      "result": "Simple=$12,500 | Compound=$22,409 | +$9,909"
+    }
+  ]
+}

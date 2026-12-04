@@ -1,0 +1,69 @@
+{
+  "title": "Convertidor de viñetas a párrafo",
+  "seoTitle": "Convertidor de viñetas a párrafo — convierte una lista en prosa",
+  "seoDescription": "Pega un elemento por línea y obtén un solo párrafo. Quita viñetas y números, une los elementos con espacio, coma, punto y coma o punto, y copia el resultado con un clic.",
+  "seoKeywords": "viñetas a párrafo, convertidor de viñetas, lista a párrafo, viñetas a texto, generador de párrafos, convertir lista en texto",
+  "intro": "Pega una lista —un elemento por línea— y recíbelo como un bloque de texto continuo. La herramienta quita las viñetas y la numeración y une los elementos con el separador que elijas: espacio para un flujo continuo, coma o punto y coma para mantenerlos separados, o punto para convertir cada elemento en su propia oración. No reescribe nada: las palabras siguen siendo tuyas, algo importante cuando la lista es un resumen que tendrás que defender. Sirve para notas de reunión, viñetas de diapositivas, listas de funciones y puntos de un esquema.",
+  "whatIs": "Un convertidor de viñetas a párrafo hace una sola cosa: toma una lista vertical y devuelve el mismo texto en prosa horizontal. A cada línea le quita el marcador inicial —guiones, asteriscos, viñetas, o números como 1. y 2)— y une el texto restante con el separador elegido. El modo espacio se lee como una frase continua, los modos coma y punto y coma mantienen los elementos contables y el modo oración pone un punto entre ellos y escribe con mayúscula inicial cada uno. Lo que no hace es inventar transiciones: no inserta fórmulas como «además» o «por otra parte», no reordena los puntos y no cambia tus palabras, así que el resultado es tan coherente como la lista que pegaste. En la práctica eso es lo útil: el párrafo conserva tu significado y los conectores los añades tú donde de verdad hacen falta. Usos habituales: pasar viñetas de diapositivas a un primer borrador, convertir una lista de comprobación en un párrafo de correo o limpiar el formato copiado de un documento o una hoja de cálculo.",
+  "howToUse": [
+    "Pega tu lista en el cuadro, un elemento por línea; el texto copiado de un documento, hoja de cálculo o presentación sirve tal cual",
+    "Las viñetas, los guiones y números como 1. o 2) se eliminan automáticamente; las líneas vacías se ignoran",
+    "Elige un separador: Espacio, Coma, Punto y coma u Oración (punto entre los elementos)",
+    "El párrafo aparece debajo del cuadro y se actualiza al escribir: no hay botón Convertir",
+    "Pulsa Copiar para llevar el resultado al portapapeles"
+  ],
+  "faq": [
+    {
+      "q": "¿Añade conectores como «además» o «por otra parte»?",
+      "a": "No. Solo quita los marcadores de lista y une los elementos; no genera, reescribe ni reordena texto. Si necesitas conectores, añádelos después de copiar: así el tono queda en tus manos y no en las de la herramienta."
+    },
+    {
+      "q": "¿Funciona con listas numeradas?",
+      "a": "Sí. Se eliminan marcadores como 1., 2) y a), igual que los guiones, asteriscos y viñetas. Queda el texto de cada elemento, así que un procedimiento numerado se puede convertir en prosa de una sola pasada."
+    },
+    {
+      "q": "¿Qué separador elijo?",
+      "a": "Espacio si los elementos son fragmentos cortos que deben leerse como una frase; coma o punto y coma si quieres que sigan distinguiéndose; Oración si cada elemento ya es una frase completa y buscas un párrafo normal con puntos."
+    },
+    {
+      "q": "¿Se sube mi texto a algún servidor?",
+      "a": "No. La conversión ocurre en tu navegador y no se envía nada. Por eso tampoco hay historial ni resultados guardados: copia lo que necesites antes de cerrar la pestaña."
+    },
+    {
+      "q": "¿Por qué el resultado aún necesita edición?",
+      "a": "Porque unir frases no es escribir. El orden, las repeticiones y el contexto que falta no se arreglan con puntuación. Trátalo como un borrador: léelo una vez por el significado y añade después las transiciones y el detalle que tu lector necesita."
+    }
+  ],
+  "keywords": [
+    "viñetas a párrafo",
+    "convertidor de viñetas",
+    "lista a párrafo",
+    "puntos a prosa",
+    "párrafo desde viñetas",
+    "convertir lista en texto",
+    "quitar viñetas",
+    "notas a párrafo",
+    "herramienta de formato de texto",
+    "esquema a texto",
+    "generador de párrafos",
+    "convertidor de texto"
+  ],
+  "quickAnswer": "Pega un elemento por línea, elige separador —espacio, coma, punto y coma u oración— y la lista se convierte en un solo párrafo. Se eliminan viñetas y números, el texto no se reescribe y el resultado se copia con un clic.",
+  "formula": [
+    "elemento = línea.trim(); quitar [• * - –] y [1. 2) a)] iniciales; descartar líneas vacías",
+    "espacio / coma / punto y coma → unir con el separador, mayúscula inicial",
+    "oración → cada elemento con mayúscula, unidos con «. » y punto final"
+  ],
+  "examples": [
+    {
+      "input": "• Pago más rápido\n• Envío más barato\n• Seguimiento mejorado",
+      "calculation": "Quitar «•» de 3 líneas → unir con «, »",
+      "result": "Pago más rápido, envío más barato, seguimiento mejorado"
+    },
+    {
+      "input": "1. Redactar el orden del día\n2. Enviarlo al equipo\n3. Recoger preguntas",
+      "calculation": "Quitar 1. 2. 3. → unir con «. » → mayúscula inicial",
+      "result": "Redactar el orden del día. Enviarlo al equipo. Recoger preguntas."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "JavaScript Minifier",
+  "intro": "Compress and optimize JavaScript code instantly with our free online minifier. Remove unnecessary whitespace, comments, line breaks, and optionally shorten variable and function names to produce the smallest possible file size for production deployment. Whether you are optimizing a website for faster page loads, reducing bandwidth costs for high-traffic applications, preparing code for CDN distribution, or simply learning how JavaScript minification works, this tool provides professional-grade compression with real-time previews. Our minifier preserves all functionality while dramatically reducing file size, typically achieving 40-70% compression ratios.",
+  "whatIs": "JavaScript Minifier is a development tool that transforms human-readable JavaScript source code into a compressed, optimized version that is functionally identical but significantly smaller in file size. Minification is a standard web performance optimization technique that removes all unnecessary characters from source code without changing its functionality. This includes removing whitespace (spaces, tabs, newlines), removing comments (both single-line and multi-line), removing semicolons where safe, shortening variable and function names (mangling), and applying various code optimizations like constant folding and dead code elimination when safe to do so. Our tool supports multiple compression levels: Basic (whitespace and comment removal only, safest option), Standard (basic plus minor optimizations like removing unnecessary parentheses and braces), and Advanced (full mangling with variable and function renaming for maximum compression). The tool also supports generating source maps for debugging minified code in production, preserving license comments, and handling ES6+ syntax. Unlike command-line tools that require build pipeline integration, our browser-based minifier is perfect for quick one-off compression tasks, educational purposes, or situations where you need to compress code without setting up a build environment.",
+  "howToUse": [
+    "Paste your JavaScript code into the input editor area or upload a .js file from your computer using the file upload button",
+    "Choose your desired minification level: Basic for safe whitespace removal, Standard for moderate compression, or Advanced for maximum compression with variable renaming",
+    "Optionally enable or disable specific options such as preserving license comments, generating source maps, or handling ES modules syntax",
+    "Click the Minify button to process your code and view the compressed output alongside the original in a side-by-side comparison view",
+    "Review the compression statistics showing original size, minified size, and compression ratio, then copy or download the minified JavaScript code"
+  ],
+  "faq": [
+    {
+      "q": "Does minification break my JavaScript code functionality?",
+      "a": "Safe minification at the Basic and Standard levels will never break your code functionality because they only remove characters that do not affect execution (whitespace, comments, redundant syntax). Advanced mangling that renames local variables and internal function names is also safe because it operates within the code's scope. However, if your code relies on eval() with string references to variable names, dynamic property access using string literals, or global variable names that must remain unchanged, advanced mangling could cause issues. In such cases, use Basic or Standard level, or use our exclusion list feature to protect specific variable names from being renamed. The tool preserves string literals, reserved words, and public API names by default."
+    },
+    {
+      "q": "How do I debug minified JavaScript code effectively?",
+      "a": "The most effective way to debug minified code is using source maps. A source map is a file that maps each position in the minified code back to the original source locations. When you enable source map generation alongside your minified code, browser developer tools can show you the original, unminified code while executing the minified version. To use source maps, download both the minified .js file and the accompanying .map file, host them together, and access the page through a browser with developer tools open. Chrome DevTools, Firefox Developer Tools, and Edge DevTools all support source maps natively. For production debugging without source maps, tools like Chrome's Pretty Print feature can reformat minified code for readability, though restored variable names will still be minified ones."
+    },
+    {
+      "q": "How much file size reduction can I expect from JavaScript minification?",
+      "a": "Typical JavaScript minification achieves 30-60% file size reduction. Basic level (whitespace and comment removal) usually achieves 20-40% reduction depending on how densely your original code is formatted. Standard level adds minor optimizations that bring additional 5-15% savings. Advanced level with variable rewriting can achieve 40-60% reduction for most codebases. With additional GZIP compression applied by your web server, total savings relative to the original unminified source can reach 70-80%. The exact ratio depends on your source code: files with many comments and verbose formatting see the largest gains from basic minification, while files with many local variable references benefit most from variable mangling. Very small files may see less dramatic percentage savings in absolute terms."
+    },
+    {
+      "q": "When should I use minification and is it still necessary with modern HTTP?",
+      "a": "Minification remains necessary and beneficial even with HTTP/2 multiplexing and modern compression algorithms like Brotli and GZIP. While GZIP already removes many patterns that minification removes, the two are complementary: minification first reduces the structural overhead (repeated variable names, comment blocks, whitespace patterns), then entropy encoding like GZIP compresses what remains more efficiently. Many CDN and hosting platforms automatically apply GZIP/Brotli but do not minify your code. Best practice is to minify during your build process and let the server handle compression. For production deployments, always minify. For development, never minify so you maintain readable, debuggable code. If your existing build tools already minify (Webpack, Vite, Rollup, esbuild), you typically do not need standalone minification unless you are processing code outside your normal build pipeline."
+    },
+    {
+      "q": "What is the difference between minification, uglification, and bundling?",
+      "a": "Minification is the process of removing unnecessary characters (whitespace, comments, newlines) from code without changing functionality. Uglification combines minification with additional optimizations: variable and function renaming to shorter names, dead code removal, constant inlining, and statement aggregation. Our Advanced level performs uglification. Bundling is the separate process of combining multiple JavaScript files into a single file to reduce HTTP requests. Bundling tools like Webpack, Rollup, and Parcel typically include minification/uglification as part of their pipeline. You do not need a standalone minifier if your bundler already handles it, but standalone minifiers are useful for quick tasks, educational purposes, or when working with individual files that are not part of a bundled application. Some projects use a CDN-hosted library that is already minified, making standalone minification irrelevant for those files."
+    }
+  ],
+  "keywords": [
+    "javascript minifier",
+    "js minifier",
+    "minify javascript",
+    "js compressor",
+    "javascript optimizer",
+    "script compression",
+    "js minify tool",
+    "uglify js",
+    "js optimization"
+  ],
+  "seoTitle": "JavaScript Minifier",
+  "seoDescription": "Compress JavaScript by stripping whitespace and comments at basic, standard, or advanced levels, and see the smaller output before you copy it.",
+  "seoKeywords": "JavaScript minifier, JS minifier, minify JS, JS compressor, JavaScript optimizer, script compression",
+  "examples": [
+    {
+      "input": "JS: function add(a,b){return a+b;}",
+      "calculation": "Remove whitespace + comments → Rename local vars → Mangle",
+      "result": "function add(a,b){return a+b} (31% smaller)"
+    },
+    {
+      "input": "JS: const greeting = 'Hello World'; console.log(greeting);",
+      "calculation": "Remove newlines → Remove console.log (optional) → Compress",
+      "result": "const greeting='Hello World';console.log(greeting)"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "title": "Calculateur d'Âge",
+  "seoTitle": "Calculateur d'Âge — Âge Exact en Années, Mois et Jours",
+  "quickAnswer": "Saisissez une date de naissance, cliquez sur Calculer et obtenez l'âge exact en années, mois, jours, heures et minutes, ainsi que les jours vécus et le compte à rebours jusqu'au prochain anniversaire. Gratuit, sans inscription, calculé dans votre navigateur.",
+  "seoDescription": "Calculez votre âge exact en années, mois, jours, heures et minutes depuis n'importe quelle date de naissance, avec le compte à rebours jusqu'à l'anniversaire.",
+  "seoKeywords": "calculateur d'âge, âge exact à partir de la date de naissance, âge en années mois jours, compte à rebours anniversaire, quel âge ai-je",
+  "intro": "Calculer un âge exact ne se résume pas à soustraire l'année de naissance de l'année en cours : les années bissextiles, les mois de longueurs différentes et le jour du mois décalent le résultat. Ce calculateur fait ce calcul à votre place. Saisissez une date de naissance, cliquez sur Calculer, et vous obtenez l'âge en années, mois et jours, à côté des totaux de jours, semaines, heures et minutes vécus, ainsi que le nombre de jours avant le prochain anniversaire. Changez la date cible pour connaître votre âge un jour passé ou futur : utile pour un formulaire qui demande l'âge à une date précise, pour un anniversaire rond ou pour vérifier une limite d'âge.",
+  "whatIs": "Un calculateur d'âge mesure le temps exact entre une date de naissance et une date cible, généralement aujourd'hui. Un calcul mental ne donne que les années ; un calcul correct traite aussi les irrégularités du calendrier : les mois de 28, 30 ou 31 jours et le jour supplémentaire des années bissextiles. Le résultat est décomposé en années complètes, en mois et jours restants, puis en totaux : jours vécus, semaines, heures et minutes. Le même outil répond à la question inverse : mettez la date cible dans le futur et vous saurez quel âge vous aurez ce jour-là et combien de temps il reste jusque-là.",
+  "howToUse": [
+    "Ouvrez le calculateur : le champ Date de Naissance contient déjà 1990-01-01 pour afficher un résultat immédiatement",
+    "Cliquez sur Date de Naissance et choisissez le jour dans le sélecteur de votre navigateur ; le champ affiche les dates au format de votre langue, par exemple 15/03/1990 ou 15.03.1990",
+    "Laissez Date Cible vide pour calculer à la date du jour, ou choisissez un jour passé ou futur pour connaître votre âge ce jour-là",
+    "Cliquez sur le bouton « Calculer l'Âge »",
+    "Lisez le résultat : en haut les années, mois et jours complets, en dessous les totaux de jours, semaines, heures et minutes",
+    "La dernière ligne donne la date du prochain anniversaire et le nombre de jours restants ; utilisez « Copier » pour coller le résumé dans un document ou un message"
+  ],
+  "faq": [
+    {
+      "q": "Comment le calculateur gère-t-il les années bissextiles ?",
+      "a": "Les années bissextiles ajoutent un jour au calendrier, le 29 février. Entre 2000 et 2026 il y en a sept : 2000, 2004, 2008, 2012, 2016, 2020 et 2024. Le calculateur compte chaque 29 février compris entre votre date de naissance et la date cible, donc le total de jours reste exact : une personne née le 1er mars 2000 a vécu les six jours bissextiles de 2004 à 2024, pas sept."
+    },
+    {
+      "q": "Que se passe-t-il si je suis né un 29 février ?",
+      "a": "Saisissez le 29 février normalement : l'âge en années, mois et jours reste exact. Seul le compte à rebours a besoin d'une convention : les années non bissextiles, l'anniversaire du 29 février est compté le 1er mars, jour qu'occupe cette date quand février compte 28 jours ; une année bissextile, le compte à rebours tombe sur le 29 février lui-même."
+    },
+    {
+      "q": "Puis-je l'utiliser pour calculer l'âge de quelqu'un d'autre ?",
+      "a": "Oui. Il fonctionne avec n'importe quelle date de naissance valide, pas seulement la vôtre. Les parents l'utilisent pour suivre l'âge d'un enfant en mois et en jours, les services RH pour vérifier une majorité, les familles pour comparer des anniversaires entre générations. Saisissez la date de l'autre personne et vous obtenez la même décomposition."
+    },
+    {
+      "q": "Quelle est la différence entre l'âge chronologique et la décomposition affichée ?",
+      "a": "L'âge chronologique est le nombre d'années complètes vécues, ce que l'on répond quand on dit « j'ai 25 ans ». La décomposition ajoute les mois et les jours au-delà de ces années complètes : 25 ans, 3 mois et 12 jours, c'est un âge de 25 avec une position beaucoup plus précise dans l'année. Les deux chiffres s'affichent ensemble : utilisez celui que demande le formulaire ou la conversation."
+    },
+    {
+      "q": "Puis-je calculer mon âge à une date future ?",
+      "a": "Oui : mettez la date future dans Date Cible et cliquez sur « Calculer l'Âge ». C'est ainsi que l'on vérifie la date d'un anniversaire rond comme 50 ou 65 ans, si l'on aura l'âge minimum pour un événement le jour où il a lieu, ou quel âge on aura à la date de son départ en retraite."
+    },
+    {
+      "q": "Puis-je obtenir le nombre total de jours plutôt que les années ?",
+      "a": "Oui. Sous la décomposition en années, mois et jours figurent les totaux de jours, semaines, heures et minutes vécus. Ils sont comptés de minuit à la date de naissance jusqu'à minuit à la date cible : le total de jours n'est donc jamais écourté de quelques heures, et les jours bissextiles sont déjà inclus."
+    },
+    {
+      "q": "Mes données sont-elles stockées ou suivies lorsque j'utilise cet outil ?",
+      "a": "La date saisie ne quitte pas votre navigateur : le calcul s'exécute en JavaScript côté client et aucune date de naissance n'est envoyée à un serveur. Le site utilise une mesure d'audience (Google Analytics 4), qui enregistre qu'une page a été ouverte, mais pas les dates saisies. Actualiser ou fermer la page vide les champs."
+    }
+  ],
+  "disclaimer": "Ce calculateur est exact pour les dates que vous saisissez. Pour un usage officiel, confirmez la date de naissance avec l'acte de naissance ou une pièce d'identité.",
+  "keywords": [
+    "calculateur d'âge",
+    "âge à partir de la date de naissance",
+    "calculateur d'âge exact",
+    "calculatrice d'anniversaire",
+    "quel âge ai-je",
+    "âge en années mois jours",
+    "calculateur d'âge en ligne",
+    "calculateur de date de naissance",
+    "âge chronologique",
+    "calculateur d'âge gratuit",
+    "calculer mon âge",
+    "compte à rebours d'anniversaire",
+    "âge en secondes",
+    "âge en semaines",
+    "recherche d'âge",
+    "âge à une date future",
+    "calculateur de différence d'âge"
+  ],
+  "examples": [
+    {
+      "input": "Naissance : 15/03/1990, date cible : 31/08/2026",
+      "calculation": "2026 − 1990 = 36 ans ; l'anniversaire du 15 mars est passé, on ajoute les mois et jours suivants",
+      "result": "36 ans, 5 mois, 16 jours — 13 318 jours vécus"
+    },
+    {
+      "input": "Naissance : 01/12/2000, date cible : 31/08/2026",
+      "calculation": "2026 − 2000 = 26 ans ; l'anniversaire du 1er décembre n'est pas encore arrivé, on retire un an",
+      "result": "25 ans, 8 mois, 30 jours — 9 404 jours vécus"
+    },
+    {
+      "input": "Naissance : 29/02/2000, date cible : 18/11/2026",
+      "calculation": "2026 − 2000 = 26 ans ; le 29 février 2026 n'existe pas, le prochain anniversaire est donc compté le 1er mars 2027",
+      "result": "26 ans, 8 mois, 17 jours — prochain anniversaire le 01/03/2027, dans 103 jours"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/fr/calculators/age-difference-calculator/",
+      "label": "Calculateur de Différence d'Âge"
+    },
+    {
+      "href": "/fr/calculators/date-calculator/",
+      "label": "Calculateur de Date"
+    },
+    {
+      "href": "/fr/calculators/lunar-age-calculator/",
+      "label": "Calculateur d'Âge Lunaire"
+    }
+  ]
+}

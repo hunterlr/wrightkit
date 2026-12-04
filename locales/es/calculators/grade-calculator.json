@@ -1,0 +1,77 @@
+{
+  "title": "Calculadora de Calificaciones",
+  "seoTitle": "Calculadora de Calificaciones – GPA y Nota del Examen Final",
+  "quickAnswer": "Introduce tus notas de trabajos y exámenes con sus pesos para ver tu calificación actual y calcular qué nota necesitas en el examen final para alcanzar un objetivo. Se ejecuta en tu navegador, sin registro.",
+  "seoDescription": "Calculadora de calificaciones gratis para estudiantes y profesores. Calcula notas ponderadas, GPA y la nota mínima del examen final.",
+  "seoKeywords": "Calcula tus calificaciones, GPA y puntuación necesaria del examen final. Calculadora de calificaciones en línea gratuita para estudiantes y profesores.",
+  "intro": "¿Te preguntas qué necesitas en el examen final para obtener una A? ¿Intentando calcular tu calificación actual a mitad del semestre? Nuestra Calculadora de Calificaciones elimina el estrés de seguir tu rendimiento académico. Ingresa tus tareas, cuestionarios, exámenes y sus respectivos pesos o puntos, y la calculadora muestra al instante tu calificación general actual. También puedes establecer una calificación objetivo y descubrir exactamente qué puntuación necesitas en las evaluaciones restantes para alcanzar esa meta. Ya seas un estudiante de secundaria que aspira a la universidad, un estudiante universitario protegiendo tu GPA, o un padre ayudando a tu hijo a mantenerse al día con sus estudios, esta herramienta te brinda claridad y control sobre tu situación académica.",
+  "whatIs": "Una Calculadora de Calificaciones es una herramienta académica que calcula la calificación actual de un estudiante en un curso en función de las puntuaciones obtenidas en tareas individuales, cuestionarios, exámenes y otras evaluaciones. Existen dos tipos principales: una calculadora simple basada en puntos que divide el total de puntos obtenidos por el total de puntos posibles, y una calculadora de calificaciones ponderadas que considera diferentes categorías (como tareas, parciales, finales) que tienen diferentes porcentajes de la calificación final. El enfoque ponderado es más común en la educación superior, donde un examen final puede valer el 40% de la calificación mientras que las tareas solo el 10%. Una buena calculadora de calificaciones también permite proyectar calificaciones futuras ingresando puntuaciones hipotéticas en trabajos próximos, ayudándote a planificar tu estrategia de estudio de manera efectiva. Algunas calculadoras avanzadas se integran con escalas de calificación institucionales y mapean automáticamente los porcentajes a letras de calificación o puntos GPA. También pueden hacer el cálculo inverso: dado un objetivo de calificación final, la herramienta te dice la puntuación mínima que necesitas en los trabajos restantes. Esta capacidad de planificación de escenarios hace que la calculadora de calificaciones sea invaluable durante la semana de exámenes finales y a lo largo del semestre.",
+  "howToUse": [
+    "Comience ingresando la escala de calificación que usa su clase (porcentaje, calificación con letras o escala de GPA).",
+    "Agregue cada evaluación por nombre, ingresando la puntuación que recibió y el total de puntos posibles.",
+    "Si tu curso utiliza categorías ponderadas, asigna cada evaluación a su categoría (tarea, examen corto, examen, etc.)",
+    "Ingrese el peso de cada categoría según lo especificado en el programa de su curso",
+    "Ve tu calificación actual mostrada como un porcentaje y una calificación con letra",
+    "Usa la función '¿Qué necesito?' para ingresar una calificación objetivo y ver qué puntuación necesitas en el trabajo restante"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre la calificación basada en puntos y la calificación ponderada?",
+      "a": "En un sistema basado en puntos, cada punto de cada tarea tiene el mismo peso — simplemente divide los puntos totales obtenidos entre los puntos totales posibles. En un sistema ponderado, diferentes categorías contribuyen con diferentes porcentajes a tu calificación final. Por ejemplo, las tareas podrían ser el 20%, los cuestionarios el 30% y el examen final el 50%. Dos estudiantes podrían tener los mismos puntos totales pero diferentes calificaciones ponderadas si uno obtuvo mejores resultados en los elementos con mayor peso. La mayoría de los cursos universitarios usan calificación ponderada, por lo que entender el desglose de tu plan de estudios es crucial."
+    },
+    {
+      "q": "¿Puedo calcular lo que necesito en el examen final?",
+      "a": "Sí, este es uno de los usos más populares de la Calculadora de Calificaciones. Ingresa todas tus calificaciones actuales y sus pesos, luego establece tu calificación final objetivo. La calculadora trabajará hacia atrás para decirte la puntuación mínima que necesitas en el examen final (o cualquier evaluación restante) para alcanzar ese objetivo. Esto te ayuda a priorizar tu tiempo de estudio — si ya tienes una A, es posible que solo necesites una C en el final para mantenerla, pero si estás en el límite, sabrás exactamente cuánto esfuerzo necesitas hacer."
+    },
+    {
+      "q": "¿Cómo manejo el crédito extra en la calculadora?",
+      "a": "El crédito extra se puede ingresar como una tarea donde los puntos obtenidos superan los puntos posibles, o como un bono independiente. Si tu profesor agrega puntos de crédito extra a tu total, simplemente ingrésalo como una tarea con los puntos de bonificación. Si el crédito extra está integrado en una tarea existente (como preguntas de bonificación en un examen), ingresa la puntuación real que recibiste incluyendo el bono. La calculadora manejará las matemáticas correctamente de cualquier manera."
+    },
+    {
+      "q": "¿Esto funciona también para el cálculo del GPA?",
+      "a": "Si bien esta calculadora se enfoca en calificaciones de cursos individuales, la calificación con letra que produce se puede convertir a GPA usando la escala estándar 4.0 (A=4.0, B=3.0, etc.). Para el GPA acumulativo en varios cursos, necesitarías considerar las horas de crédito de cada clase. Algunas versiones de la calculadora de calificaciones incluyen un modo GPA donde puedes ingresar todos tus cursos, sus horas de crédito y calificaciones con letra para calcular tu GPA semestral o acumulativo."
+    },
+    {
+      "q": "Mi escuela usa una escala de calificación diferente. ¿Puedo usar esto de todos modos?",
+      "a": "Absolutamente. La Calculadora de Calificaciones admite escalas de calificación personalizadas. Aunque el valor predeterminado usa la escala estándar de EE. UU. (90%=A, 80%=B, etc.), puede ajustar el porcentaje mínimo para cada calificación con letra para que coincida con la política de su institución. Algunas escuelas usan una escala de 7 puntos (93%+ para una A), mientras que otras usan una escala de 10 puntos. Los usuarios internacionales pueden establecer sus propios umbrales para que coincidan con sistemas como la clasificación de Primera Clase/Segundo Superior del Reino Unido o sistemas basados en porcentajes utilizados en muchos países."
+    }
+  ],
+  "disclaimer": "Esta calculadora de calificaciones proporciona estimaciones. Las calificaciones reales pueden variar según las políticas de calificación de su institución.",
+  "keywords": [
+    "calculadora de calificaciones",
+    "calculadora de GPA",
+    "calculadora de calificaciones finales",
+    "calculadora de calificaciones ponderadas",
+    "calculadora de calificaciones en línea",
+    "calculadora de calificaciones para estudiantes",
+    "calculadora de calificaciones del semestre",
+    "calculadora de calificaciones del curso",
+    "calculadora de calificaciones universitarias",
+    "calculadora de GPA de secundaria",
+    "calculadora de calificaciones de pruebas",
+    "calculadora de calificaciones de exámenes",
+    "calculadora de calificaciones de clase",
+    "calculadora de calificaciones porcentuales",
+    "calculadora de promedio de calificaciones",
+    "calculadora de puntuaciones",
+    "calculadora académica",
+    "calculadora de examen final"
+  ],
+  "examples": [
+    {
+      "input": "125 × 4 + 68 ÷ 2",
+      "calculation": "PEMDAS: 125×4=500, 68÷2=34, 500+34=534",
+      "result": "534"
+    },
+    {
+      "input": "√144 + 3²",
+      "calculation": "√144=12, 3²=9, 12+9=21",
+      "result": "21"
+    },
+    {
+      "input": "15% de 240 + 8% de 350",
+      "calculation": "0.15×240=36, 0.08×350=28, 36+28=64",
+      "result": "64"
+    }
+  ]
+}

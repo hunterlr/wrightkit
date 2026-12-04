@@ -1,0 +1,87 @@
+{
+  "title": "Reordenar Páginas PDF - Mover y Eliminar Páginas",
+  "seoTitle": "Reordenar Páginas PDF",
+  "seoDescription": "Reordena o elimina páginas de un PDF sin instalar nada. Mueve páginas arriba y abajo, guarda un documento nuevo y deja el original intacto.",
+  "seoKeywords": "reordenar páginas pdf,cambiar orden de páginas pdf,mover páginas en pdf,eliminar páginas de un pdf,ordenar páginas pdf online,reordenar pdf gratis,corregir orden de páginas pdf,quitar páginas en blanco pdf,invertir páginas pdf,pdf páginas desordenadas,reordenar páginas pdf sin adobe,editar páginas pdf online,ordenar pdf escaneado,secuencia de páginas pdf,mover página pdf online,eliminar páginas pdf online,arreglar orden páginas pdf,pdf páginas fuera de orden",
+  "intro": "En cuanto un PDF llega con las páginas desordenadas, casi nada de lo que tienes instalado puede arreglarlo. La mayoría de los lectores gratuitos ofrecen un cuadro de diálogo de impresión y un campo de rango de páginas, que te permite obtener una impresión correcta pero deja el archivo exactamente igual, y las buenas herramientas de gestión de páginas de Acrobat, Preview o un editor de escritorio de pago suelen estar detrás de una suscripción o de una instalación que no quieres hacer por un único encargo. Peor aún: los documentos que llegan rotos casi nunca son pequeños. Un escaneado duplex de un informe de cuarenta páginas sale con las páginas impares en un bloque y las pares detrás. Dos capítulos exportados de un procesador de textos acaban en la secuencia equivocada. Un lote de formularios firmados llega con una página en blanco intercalada entre cada pareja. Arreglar esto a mano significa contar páginas, arrastrar cada una hasta su sitio y guardar una exportación, una y otra vez por documento, y contar es justo lo que la gente se equivoca. Esta herramienta para reordenar páginas PDF convierte todo eso en una lista que se puede leer: al cargar el archivo, cada página aparece como una fila numerada que muestra a la vez su nueva posición y el número de página original del que procede, de modo que la secuencia que construyes nunca es una suposición. Usa las flechas de arriba y abajo de cada fila para llevar una página a su sitio paso a paso, o pulsa la equis de su derecha para descartar una página que no quieras, y una línea de estado bajo el nombre del archivo lleva la cuenta de cuántas de las páginas originales siguen ahí. Cuando la secuencia esté correcta, Guardar nuevo PDF escribe un documento nuevo y lo descarga con un sufijo de reordenado; el archivo que abriste nunca se modifica, así que una secuencia mal juzgada no te cuesta nada. Los bytes originales se leen con la API de archivos del propio navegador y el documento nuevo se monta en la misma pestaña, de modo que un contrato, un historial clínico o un alquiler ya firmado nunca salen de tu máquina.",
+  "whatIs": "Un PDF no guarda las páginas en una secuencia impresa. Guarda un árbol de objetos de página, con un nodo raíz de páginas al que apunta el catálogo, y cada nodo de ese árbol lleva un arreglo Kids con sus hijos y un Count. Un documento grande divide ese árbol en subárboles equilibrados de dos, cuatro o más páginas para que un lector pueda abrir una sola página sin tener que interpretar el archivo entero, y esa es la razón por la que los números de objeto dentro del archivo rara vez tienen algo que ver con los números de página que tú ves. El orden que muestra un visor es el recorrido en profundidad de ese árbol, y nada en el flujo de bytes lo impone: dos documentos con objetos de página casi idénticos pueden presentarlos en órdenes completamente distintos. Encima de todo esto está la tabla de referencias cruzadas, un índice que asocia cada número de objeto con el desplazamiento de bytes donde vive, más un tráiler que registra dónde se encuentran el catálogo y la raíz del árbol de páginas. Una tabla de referencias cruzadas no secuencia nada: es una tabla de consulta que permite saltar a un objeto sin barrer el archivo entero, y por eso reordenar un documento no exige reescribir ni reubicar ni un solo flujo de contenido. Los archivos linealizados añaden otra complicación, porque un PDF linealizado se escribe deliberadamente en un orden de lectura aproximado como optimización para la visualización web, y ese orden físico de escritura es completamente independiente del árbol lógico de páginas. Aquí el reordenamiento funciona al revés que la edición sobre el propio archivo: en lugar de reescribir el grafo de objetos original, la herramienta lee el documento de origen, crea un documento de destino vacío y copia las páginas una a una en la secuencia que has construido. Una página copiada llega con su flujo de contenido, donde viven los operadores de dibujo que pintan texto, trazados vectoriales e imágenes incrustadas, junto con todos los recursos que ese flujo referencia, como los programas de fuente, las XObject de imagen y las definiciones de espacio de color. Precisamente por eso el diseño no se desplaza cuando las páginas se mueven: nada se rasteriza, nada se refluja y nada se recodifica; el diccionario de página y su diccionario de recursos viajan como una unidad junto al flujo de contenido. Lo que no viaja es aquello que está unido al documento y no a la página. El esquema, es decir el árbol de marcadores con sus títulos y destinos, pertenece al catálogo y no se traslada, así que un marcador que apuntaba a la página cuatro pasará a apuntar a lo que ahora ocupe el cuarto lugar. Los valores de los campos de formulario viven en una estructura AcroForm de nivel de documento y pueden no sobrevivir, lo que deja un formulario con aspecto vacío aunque sus casillas sigan siendo pulsables. Las acciones de JavaScript incrustado, los scripts de nivel de documento y el comportamiento interactivo también se pierden, igual que los archivos adjuntos, el diccionario de información del documento con su autor y su título, los metadatos XMP, las etiquetas de página y el historial de actualizaciones incrementales. Las firmas digitales quedan invalidadas por cualquier cambio estructural, así que una copia reordenada de un documento firmado ya no es un documento firmado. Nada de esto es un daño a las páginas: es la diferencia entre el contenido por página, que migra con fiabilidad, y el andamiaje del documento, que hay que reconstruir deliberadamente.",
+  "howToUse": [
+    "Abre la herramienta de reordenar páginas PDF en tu navegador. El análisis y la escritura ocurren en local, así que el documento no se sube y ninguna copia llega a un servidor.",
+    "Haz clic en el selector «Elegir un PDF» y elige el documento. Los archivos cifrados o protegidos con contraseña no se pueden leer, y la herramienta lo indica en lugar de mostrar la lista de páginas.",
+    "Comprueba la línea de estado bajo el selector, que confirma cuántas páginas se han cargado, y la línea de resumen que nombra el archivo y muestra cuántas de las páginas originales siguen presentes.",
+    "Recorre la lista numerada: cada fila muestra la nueva posición como #1, #2, etc., seguida del número de página original, y las filas que están fuera de sitio se marcan como movidas.",
+    "Pulsa la flecha hacia arriba de una fila para subir esa página una posición, o la flecha hacia abajo para bajarla. La primera y la última fila tienen la flecha exterior atenuada porque no hay más recorrido posible.",
+    "Pulsa la equis del extremo derecho de una fila para quitar esa página del resultado. Es la forma más rápida de descartar separadores en blanco, portadillas o escaneos duplicados.",
+    "Si el resultado se tuerce, pulsa Restablecer orden para devolver todas las páginas a su posición original de una vez y reconstruir la secuencia con más calma.",
+    "Pulsa Guardar nuevo PDF. La herramienta escribe un documento nuevo con tu secuencia y lo descarga con el nombre original seguido del sufijo de reordenado.",
+    "Vuelve a leer la línea de estado: indica cuántas páginas contiene el documento nuevo y, si has borrado alguna, cuántas se han eliminado."
+  ],
+  "faq": [
+    {
+      "q": "¿Reordenar las páginas puede dañar la maquetación, las fuentes o las imágenes?",
+      "a": "No. Las páginas se copian en lugar de redibujarse, de modo que cada una llega al documento nuevo con su flujo de contenido intacto y con todos los recursos que ese flujo referencia: los programas de fuente incrustados, las XObject de imagen, las definiciones de espacio de color y el estado gráfico. Como no hay rasterización, ni reflujo, ni recodificación, las posiciones de los glifos, el interletraje, las curvas vectoriales, la resolución y el color se quedan exactamente como estaban, y una página que se renderizaba bien antes se renderiza igual después. Las páginas de tamaños mezclados, como una portada vertical seguida de páginas apaisadas, también se conservan, porque cada página conserva su propio MediaBox. Lo que sí conviene revisar después es todo lo que queda fuera de la página en sí, como los marcadores que apuntaban a páginas concretas."
+    },
+    {
+      "q": "¿Por qué mi PDF mostraba las páginas en un orden distinto al del archivo?",
+      "a": "Porque un PDF guarda un árbol de páginas, no una secuencia impresa. El catálogo apunta a un nodo raíz Pages, cada nodo lleva un arreglo Kids con sus hijos y un Count, y el orden que muestra el lector es el recorrido en profundidad de ese árbol. Los números de objeto dentro del archivo se asignan según se crean los objetos, así que la página editada al final puede ser el primer objeto del flujo de bytes, y los documentos grandes dividen el árbol en subárboles equilibrados para que el lector salte a una página sin interpretar todo. La tabla de referencias cruzadas convive con esto como consulta de número de objeto a desplazamiento de bytes: localiza objetos, pero no los ordena. Los PDF linealizados van más allá y escriben deliberadamente los objetos en un orden de lectura aproximado para la web, por lo que el orden físico del archivo dice muy poco sobre el orden de las páginas."
+    },
+    {
+      "q": "¿Qué no sobrevive cuando las páginas se copian a un documento nuevo?",
+      "a": "No sobrevive nada de lo que pertenece al documento en lugar de a la página. El esquema, es decir el árbol de marcadores con sus títulos y destinos, está unido al catálogo y no se traslada, así que un marcador que apuntaba a la página cuatro señalará a la que ahora ocupe esa posición. Los valores de los campos de formulario viven en una estructura AcroForm de nivel de documento y pueden no conservarse, dejando un formulario cuyas casillas siguen siendo pulsables pero vacías. También se pierden las acciones de JavaScript incrustado y el comportamiento interactivo, los archivos adjuntos, el diccionario de información del documento con su autor y su título, los metadatos XMP, las etiquetas de página y el historial de actualizaciones incrementales. Las firmas digitales quedan invalidadas por cualquier cambio estructural, de modo que una copia reordenada deja de ser un documento firmado. El contenido de la página, las imágenes, las fuentes y las anotaciones referenciadas por la propia página son lo que migra con fiabilidad."
+    },
+    {
+      "q": "¿Puedo usarlo para borrar páginas en blanco de un escaneado?",
+      "a": "Sí, y es una de las razones más comunes por las que se llega aquí. Carga el documento y pulsa la equis del extremo derecho de cada fila que quieras eliminar: portadillas, reversos en blanco, separadores que dejó el alimentador duplex o una primera página duplicada. La línea de estado bajo el nombre del archivo lleva la cuenta de cuántas páginas originales quedan, y la línea de resumen muestra el total en curso, así que puedes confirmar que has quitado tres y no cuatro. Tras guardar, la línea de estado confirma el resultado en forma de número de páginas del documento nuevo seguido de cuántas se eliminaron. Las páginas que descartas solo quedan excluidas del archivo nuevo: el documento original que tienes en el disco nunca se modifica, así que si pulsas la equis en la fila equivocada basta con volver a cargar el original."
+    },
+    {
+      "q": "¿Cuál es el límite de páginas que puedo reordenar?",
+      "a": "El límite real es la memoria, no un tope fijo de páginas, porque el documento entero y la salida montada se guardan a la vez en la memoria del navegador. Los documentos de unos cientos de páginas, incluidos escaneados e informes habituales, funcionan sin problema en un portátil normal, y el trabajo por página es una operación de diccionario y no un redibujado, lo que lo mantiene rápido incluso con archivos grandes. Los archivos escaneados muy voluminosos, en especial los que contienen cientos de megabytes de imagen, tienen más probabilidades de alcanzar un límite de memoria o de mostrar una pausa apreciable mientras se escribe el archivo nuevo. Si ocurre, divide el documento en partes más pequeñas, reordena cada una y combínalas después, o libera memoria cerrando otras pestañas antes de empezar."
+    },
+    {
+      "q": "¿Se sube mi PDF a algún servidor al reordenar las páginas?",
+      "a": "Con esta herramienta, no. El archivo se lee con la API de archivos del propio navegador, se interpreta como un modelo de documento dentro de la pestaña y se vuelve a escribir en esa misma pestaña como descarga, de manera que los bytes nunca viajan a una máquina remota y ningún tercero llega a tener el documento. Esta distinción importa para los archivos que más se reordenan: alquileres y contratos firmados, historiales médicos y legales, extractos bancarios, declaraciones de impuestos, pruebas que se presentan a un expediente público, informes internos y todo lo que esté bajo un acuerdo de confidencialidad. Un servicio basado en subida expondría cada uno de ellos a quien lo opere, diga lo que diga su página de privacidad sobre el borrado posterior. Comprueba que cualquier herramienta que utilices procesa en el cliente antes de entregarle un documento que no tienes permiso para compartir."
+    }
+  ],
+  "keywords": [
+    "reordenar páginas pdf",
+    "cambiar orden páginas pdf",
+    "eliminar páginas pdf",
+    "mover páginas pdf",
+    "ordenar páginas pdf",
+    "pdf páginas desordenadas",
+    "quitar páginas en blanco",
+    "invertir páginas pdf",
+    "reordenar pdf online",
+    "pdf escaneado orden páginas",
+    "reordenar sin adobe",
+    "editar páginas pdf gratis",
+    "eliminar página pdf online",
+    "ordenar pdf online gratis",
+    "arreglar orden pdf escaneado",
+    "mover páginas pdf online",
+    "pdf reordenado",
+    "secuencia de páginas pdf"
+  ],
+  "examples": [
+    {
+      "input": "Escaneado duplex de un informe de 24 páginas, impares y pares en bloques separados",
+      "calculation": "Sube una posición cada fila con número impar hasta que ambos bloques se junten",
+      "result": "24 páginas en orden de lectura, guardadas como informe-reordenado.pdf con la maquetación intacta"
+    },
+    {
+      "input": "Lote de formularios firmados con 3 separadores en blanco y una portada duplicada",
+      "calculation": "Pulsa la equis en las filas 1, 5 y 12 y guarda el resultado",
+      "result": "El estado indica Guardado, 9 páginas en el nuevo orden, 4 eliminadas; el original queda intacto"
+    },
+    {
+      "input": "Tres capítulos exportados aparte y combinados en el orden 3, 1 y 2",
+      "calculation": "Sube la página original 13 por encima de la 1 y baja la original 25 al final",
+      "result": "Capítulos en orden numérico y cada uno empezando en su página original"
+    },
+    {
+      "input": "Informe de ventas protegido con contraseña en el portal del cliente",
+      "calculation": "Se intenta cargar el archivo y falla en la fase de análisis",
+      "result": "El aviso indica que los archivos cifrados no se pueden reordenar: quita la contraseña y vuelve a cargarlo"
+    }
+  ]
+}

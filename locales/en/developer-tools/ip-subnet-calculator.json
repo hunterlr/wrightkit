@@ -1,0 +1,61 @@
+{
+  "title": "IP Subnet Calculator",
+  "intro": "Calculate subnet masks, network addresses, broadcast addresses, and host ranges for any IP subnet. This powerful tool supports both IPv4 and IPv6 subnetting with CIDR notation and subnet mask inputs. Whether you are designing enterprise networks, preparing for IT certification exams, configuring cloud infrastructure, planning VLANs, or troubleshooting routing issues, this calculator provides instant results with detailed explanations of each field. Simply enter an IP address with CIDR prefix or subnet mask to get comprehensive subnet information.",
+  "whatIs": "IP Subnet Calculator is an essential networking tool that computes all critical parameters for any given IP subnet in both IPv4 and IPv6 formats. When you input an IP address with a CIDR prefix length (such as 192.168.1.0/24) or a subnet mask (such as 255.255.255.0), the calculator instantly determines the network address (the base address identifying the subnet), the subnet mask in both decimal and binary forms, the wildcard mask used in access control lists, the broadcast address (the last address in the subnet used for broadcast communication), the first and last usable host addresses, the total number of addresses in the subnet, and the number of usable host addresses (total minus network and broadcast addresses). The tool also provides the IP class for IPv4 addresses, the subnet bit mask in binary notation for visual understanding, and supernetting information when applicable. Network engineers use this tool for designing corporate networks and VLSM schemes. Cloud administrators use it for configuring VPCs, subnets, and security groups in AWS, Azure, and GCP. Students preparing for CCNA, Network+, and other IT certifications use it to practice and verify manual subnetting calculations.",
+  "howToUse": [
+    "Enter an IP address in the input field such as 192.168.1.100 or 10.0.0.1",
+    "Specify the subnet using CIDR notation (such as /24) or enter the subnet mask directly (such as 255.255.255.0)",
+    "Click the Calculate button to instantly compute all subnet parameters and display the results in a structured table",
+    "Review the network address, broadcast address, first and last usable host addresses, and total host count for your subnet",
+    "Use the binary view to understand exactly how the subnet mask divides the network and host portions of the address"
+  ],
+  "faq": [
+    {
+      "q": "What is CIDR notation and how does it differ from traditional subnet classes?",
+      "a": "CIDR (Classless Inter-Domain Routing) notation is written as an IP address followed by a slash and a number such as 192.168.1.0/24. The number after the slash represents the number of consecutive 1 bits in the subnet mask, defining how many bits are allocated to the network portion versus the host portion. This replaced the traditional classful addressing system with fixed subnet masks of /8, /16, and /24 for classes A, B, and C respectively. CIDR allows for variable-length subnet masks (VLSM), giving network administrators flexibility to create subnets of any size that precisely match their needs without wasting IP addresses."
+    },
+    {
+      "q": "How do I calculate the number of usable hosts in a subnet?",
+      "a": "The formula for calculating usable hosts is 2 raised to the power of (total bits minus network bits) minus 2. For a /24 subnet in IPv4: 2^(32-24) - 2 = 2^8 - 2 = 256 - 2 = 254 usable hosts. For a /26 subnet: 2^(32-26) - 2 = 2^6 - 2 = 64 - 2 = 62 usable hosts. We subtract 2 because the network address (all host bits set to 0) and the broadcast address (all host bits set to 1) are reserved and cannot be assigned to individual hosts. The exception is /31 subnets used for point-to-point links where both addresses are usable per RFC 3021."
+    },
+    {
+      "q": "What is a subnet mask and how does it divide an IP address?",
+      "a": "A subnet mask is a 32-bit number for IPv4 that separates an IP address into two parts: the network portion and the host portion. The bits set to 1 in the subnet mask correspond to the network portion, and the bits set to 0 correspond to the host portion. For example, the subnet mask 255.255.255.0 (/24) in binary is 11111111.11111111.11111111.00000000, meaning the first 24 bits identify the network and the last 8 bits identify hosts within that network. When a device needs to determine if another IP is on the same local network, it performs a bitwise AND between its own IP and subnet mask, does the same for the destination IP, and compares the results."
+    },
+    {
+      "q": "What are private IP address ranges and when should I use them?",
+      "a": "Private IP addresses are RFC 1918 defined ranges that are not routable on the public internet. For IPv4, the three private ranges are: 10.0.0.0/8 supporting over 16 million hosts, 172.16.0.0/12 supporting about 1 million hosts, and 192.168.0.0/16 supporting about 65,000 hosts. The 100.64.0.0/10 range (RFC 6598) is used for Carrier-Grade NAT. Use private IPs for all internal network addressing, home networks, corporate LANs, and VPN tunnels. Your router or firewall performs NAT to map internal private addresses to a public IP for internet communication, conserving public IPv4 space and adding security."
+    },
+    {
+      "q": "What is VLSM and why is it important for efficient IP address allocation?",
+      "a": "VLSM (Variable Length Subnet Masking) allows different subnet masks within the same major network, allocating subnets of different sizes based on actual needs. Without VLSM, a point-to-point WAN link needing only 2 addresses would consume the same size subnet (254 hosts for /24) as a large LAN segment. With VLSM, you can assign /30 for point-to-point links (2 usable hosts), /27 for small departments (30 hosts), and /23 for larger segments (510 hosts). VLSM is implemented by subnetting a subnet, starting with the largest subnets first, maximizing address utilization and conserving the limited IPv4 address space."
+    }
+  ],
+  "keywords": [
+    "subnet calculator",
+    "ip subnet",
+    "cidr calculator",
+    "subnet mask",
+    "network calculator",
+    "ip calculator",
+    "subnetting",
+    "vlsm",
+    "network address",
+    "broadcast address"
+  ],
+  "seoTitle": "IP Subnet Calculator",
+  "seoDescription": "Enter an IPv4 or IPv6 address with a CIDR prefix or subnet mask to get the network address, broadcast address, host range, and usable host count.",
+  "seoKeywords": "ip subnet network cidr mask",
+  "examples": [
+    {
+      "input": "IP: 192.168.1.50/24",
+      "calculation": "Mask 255.255.255.0 → Network:192.168.1.0 → Broadcast:192.168.1.255 → Hosts:254",
+      "result": "Network 192.168.1.0, Broadcast 192.168.1.255, 254 usable hosts"
+    },
+    {
+      "input": "IP: 10.0.0.0/28",
+      "calculation": "Subnet /28 → 2^4=16 addresses → 14 usable → Block size 16",
+      "result": "Range 10.0.0.0-10.0.0.15, 14 usable hosts"
+    }
+  ]
+}

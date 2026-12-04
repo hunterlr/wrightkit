@@ -1,0 +1,56 @@
+{
+  "title": "Calculateur de Marché Boursier",
+  "seoTitle": "Calculateur de Marché Boursier",
+  "seoDescription": "Un calculateur de marché boursier est un outil financier qui aide les investisseurs à évaluer leurs transactions en calculant des indicateurs clés avant et après l'opération.",
+  "intro": "Investir en bourse peut sembler écrasant lorsque vous essayez de déterminer combien d'actions vous pouvez acheter, quel sera votre rendement réel après frais et taxes, et si une transaction particulière a du sens compte tenu de votre budget et de vos objectifs. Un calculateur de marché boursier élimine les conjectures liées à la négociation d'actions en vous aidant à calculer votre profit ou perte potentiel sur n'importe quelle transaction, le nombre d'actions que vous pouvez vous permettre, votre prix d'équilibre par action et l'impact des frais de courtage et des taxes sur vos rendements. Que vous soyez un débutant essayant de comprendre comment fonctionne l'investissement en actions ou un trader expérimenté qui souhaite évaluer rapidement les opportunités avant d'appuyer sur le bouton d'achat, cet outil vous donne les chiffres dont vous avez besoin. Il gère à la fois les transactions intrajournalières où les frais et le traitement fiscal sont différents, et les investissements basés sur la livraison où vous détenez des actions à plus long terme et pouvez payer des impôts sur les gains en capital au lieu de l'impôt sur le revenu sur les bénéfices.",
+  "whatIs": "Un calculateur de marché boursier est un outil financier qui aide les investisseurs à évaluer leurs transactions en calculant des indicateurs clés avant et après l'opération. Le calcul de base des gains et pertes est simple : le profit est égal à la différence entre le prix de vente et le prix d'achat, multipliée par le nombre d'actions. La réalité inclut toutefois les commissions de courtage, la taxe sur les transactions sur titres, les frais de change, la TPS sur le courtage et les droits de timbre, qui réduisent tous votre bénéfice net. Si vous achetez 100 actions à 50 $ chacune et les revendez à 62 $, votre bénéfice brut est de 1 200 $, mais après 30 $ de courtage, 12 $ de taxe sur les transactions et 5 $ de frais de change, votre bénéfice net est de 1 153 $. Le calculateur détermine aussi le nombre d'actions que vous pouvez acheter avec un budget donné, en divisant votre capital disponible par le prix de l'action majoré des coûts de transaction par action. Il calcule votre prix d'équilibre par action, c'est-à-dire le prix auquel vous devez vendre pour couvrir tous vos coûts. Pour les positions livrées ou de long terme, l'outil tient compte de l'impôt sur les gains en capital, souvent plus faible pour les titres détenus plus d'un an. Certains pays taxent les gains à court terme comme un revenu ordinaire tout en offrant des taux réduits sur le long terme, ce qui crée un écart important sur le rendement après impôt. La calculatrice peut également exprimer votre retour sur investissement en pourcentage, utile pour comparer différentes transactions ou différents placements sur des périodes variées.",
+  "howToUse": [
+    "Entrez le nombre d'actions que vous envisagez d'acheter et le prix d'achat par action pour établir votre base de coûts.",
+    "Saisissez le prix de vente attendu par action pour calculer votre profit ou perte potentiel avant coûts.",
+    "Ajoutez les frais de courtage applicables, qui peuvent être des frais fixes par transaction, un pourcentage de la valeur de la transaction ou des frais par action selon votre courtier.",
+    "Incluez toutes les taxes et frais statutaires tels que la taxe sur les transactions sur titres, les frais de change, les droits de timbre et la TPS sur les services de courtage.",
+    "Examinez votre bénéfice net ou votre perte nette, le pourcentage de retour sur investissement, le prix d'équilibre et le coût effectif par action après tous les coûts de transaction."
+  ],
+  "faq": [
+    {
+      "q": "Comment puis-je calculer mon bénéfice réel après tous les frais de négociation?",
+      "a": "Commencez par calculer votre marge brute, qui correspond au prix de vente moins le prix d'achat multiplié par le nombre d'actions. Ensuite, soustrayez tous les coûts de transaction, y compris les frais de courtage, la taxe sur les transactions sur titres, les frais de change, les frais SEBI en Inde ou les frais de réglementation équivalents, les droits de timbre et la TPS ou la TVA sur le courtage. Ces coûts peuvent représenter jusqu'à 0,1 à 0,5% de la valeur de votre transaction en fonction de votre juridiction et de votre courtier, ce qui, sur une transaction de 10 000 USD, pourrait représenter des coûts totaux de 10 à 50 USD. La calculatrice le fait automatiquement pour que vous voyiez votre véritable rendement net."
+    },
+    {
+      "q": "Quelle est la différence entre le trading intrajournalier et l'investissement basé sur la livraison à des fins fiscales?",
+      "a": "Dans la plupart des juridictions, les transactions intrajournalières où vous achetez et vendez le même jour sans prendre livraison d'actions sont traitées comme un revenu d'entreprise spéculatif et imposées à votre taux d'imposition habituel. Les transactions basées sur la livraison où vous détenez les actions de votre compte démat sont soumises à l'impôt sur les gains en capital. Les gains en capital à court terme sur les actions détenues moins d'un an sont généralement imposés à un taux plus élevé, tandis que les gains en capital à long terme sur les actions détenues au-delà d'un an bénéficient souvent d'un traitement fiscal préférentiel ou d'exonérations. Cette différence fiscale signifie que votre rendement après impôt peut varier considérablement en fonction de votre période de détention."
+    },
+    {
+      "q": "Comment savoir combien d'actions je peux acheter avec mon budget disponible?",
+      "a": "Divisez votre capital total disponible par la somme du cours de l'action et des coûts de transaction estimés par action. Si vous avez 5 000 $ à investir, que l'action vaut 48 $ et que les coûts de transaction sont estimés à 15 $ par opération, vous pouvez acheter 104 actions à 48 $, pour un total de 4 992 $, ce qui vous laisse 8 $, moins 15 $ de frais. Certains courtiers n'acceptent que des actions entières : la calculatrice vous aide donc à trouver le maximum que vous pouvez acheter sans dépasser votre budget."
+    },
+    {
+      "q": "Qu'est-ce qu'un prix d'équilibre et en quoi est-il différent de mon prix d'achat?",
+      "a": "Votre prix d'équilibre est le prix auquel vous pouvez vendre vos actions et récupérer exactement tous vos coûts, y compris le prix d'achat, les frais d'achat et les frais de vente estimés. Si vous avez acheté des actions à 100 USD et payé 10 USD au total des coûts côté acheteur, vous devrez peut-être vendre à environ 100,20 USD par action pour atteindre le seuil de rentabilité une fois les coûts côté vendeur inclus. Connaître votre prix de rentabilité vous empêche de penser que vous avez réalisé un profit alors que vous n'avez en fait couvert que vos coûts."
+    },
+    {
+      "q": "Cette calculatrice peut-elle aider à calculer la moyenne à la baisse ou à la hausse d'une position boursière?",
+      "a": "Oui. Si vous ajoutez à une position existante, le calculateur peut vous aider à déterminer votre nouvelle base de coût moyen en combinant le montant total dépensé pour tous les achats divisé par le nombre total d'actions détenues. Par exemple, si vous avez acheté 50 actions à 50 $, puis 50 autres à 40 $, votre coût moyen est de 45 $ par action. C'est important pour la gestion des positions et pour comprendre où se déplace votre seuil de rentabilité lorsque vous ajoutez des actions à des prix différents."
+    }
+  ],
+  "disclaimer": "Cette calculatrice fournit des estimations à titre informatif uniquement et ne doit pas être considérée comme un conseil en investissement, financier ou fiscal. Les résultats de négociation réels, les frais et les implications fiscales varient selon le courtier, la juridiction et les conditions du marché. Les investissements en actions comportent un risque de perte. Veuillez consulter des conseillers financiers et des fiscalistes qualifiés avant de prendre des décisions d'investissement.",
+  "keywords": [
+    "calculateur de marché boursier",
+    "calculateur de stock",
+    "investissement boursier",
+    "calculateur de dividendes",
+    "bénéfice d'actions",
+    "rendement des actions",
+    "calculateur d'équité",
+    "calculateur de retour de stock",
+    "calculateur d'investissement",
+    "calculateur de perte de profit sur actions",
+    "calculateur de revenu de dividendes",
+    "calculateur de la valeur de l'action",
+    "outil d'analyse de stock",
+    "calculateur de rendement des placements",
+    "calculateur de portefeuille",
+    "calculatrice financière",
+    "calculateur de stock en ligne"
+  ]
+}

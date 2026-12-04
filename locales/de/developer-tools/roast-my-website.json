@@ -1,0 +1,52 @@
+{
+  "title": "Röste meine Website",
+  "seoTitle": "Roast My Website – ein schonungsloser, aber echter Seiten-Check",
+  "seoDescription": "URL eingeben und einen benoteten Check der echten Seite bekommen: Statuscode, Länge von Titel und Beschreibung, OG-Tags, Security-Header, DNS und Zertifikatsablauf. Frech, aber ehrlich.",
+  "seoKeywords": "roast my website, website check, website analyse, security header prüfen, titel länge, website kritik tool",
+  "quickAnswer": "Es ruft die Seite ab, liest ihre Meta-Tags und Antwort-Header, löst ihr DNS auf und schlägt ihr Zertifikat nach, dann bewertet es das Gefundene. Die Sprüche stecken im Ton; jede Zeile im Bericht ist aus einer echten Antwort berechnet.",
+  "intro": "Gib eine URL ein, und diese Seite prüft sie wirklich: Sie ruft die Seite ab, liest Titel, Beschreibung und Social-Tags, prüft die Antwort-Header, löst DNS auf und schaut nach, wann das Zertifikat abläuft. Dann bewertet sie das Ergebnis von 100 und listet, was bestanden hat, was wackelt und was kaputt ist. Der Ton ist frech; die Befunde sind nicht erfunden.",
+  "whatIs": "Vier Quellen fließen in einen Bericht. Microlink lädt die Seite und liefert HTTP-Status, Titel, Meta-Beschreibung, og:title, og:description, og:image, Canonical-Link, lang des html und Viewport-Tag. HackerTarget gibt die Antwort-Header zurück, dort werden Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options und Referrer-Policy geprüft. Ein öffentlicher DNS-over-HTTPS-Resolver bestätigt, dass der Host einen A-Record hat, und Cert Spotter meldet, wann das neueste protokollierte Zertifikat abläuft. Jede Prüfung wird als bestanden, Warnung oder Fehler gewertet; die Punktzahl ist (bestanden + die Hälfte der Warnungen) ÷ Prüfungen gesamt × 100. Sie misst also Hygiene, nicht Design: Sie sieht weder dein Layout noch deine Bilder, Texte oder Core Web Vitals und kann dich bei Google nicht besser platzieren. Die Schwellen sind Faustregeln – 15–60 Zeichen für einen Titel, 50–160 für eine Beschreibung – keine Rankingfaktoren. Für Performance nutze Lighthouse oder PageSpeed Insights, für Barrierefreiheit axe oder WAVE, und sieh ein paar echten Nutzern zu, wie sie eine Aufgabe erledigen; nichts davon deckt diese Seite ab.",
+  "howToUse": [
+    "Füge die vollständige URL einer öffentlichen Seite ein – https:// wird ergänzt, wenn es fehlt – und drücke Prüfung starten.",
+    "Warte auf den Bericht. Die Seite wird abgerufen, die Header gelesen, DNS aufgelöst und das Zertifikatsprotokoll abgefragt, langsame Seiten brauchen also ein paar Sekunden.",
+    "Lies die Punktzahl, dann die Liste: grüne Punkte bestanden, gelbe lohnen eine Korrektur, rote sind fehlende Grundlagen.",
+    "Behebe die roten und gelben Punkte und starte die Prüfung erneut. Wurde eine Header- oder Zertifikatsprüfung übersprungen, steht der Grund unter der Liste."
+  ],
+  "faq": [
+    {
+      "q": "Schaut es sich an, wie meine Seite aussieht?",
+      "a": "Nein. Es macht keinen Screenshot und nutzt kein Bildmodell: Es prüft Statuscode, Meta-Tags, Security-Header, DNS und Zertifikatsablauf. Design, Texte und Geschwindigkeit liegen außerhalb seines Umfangs."
+    },
+    {
+      "q": "Ist die Punktzahl ein Google-Rankingfaktor?",
+      "a": "Nein. Es ist eine Hygienepunktzahl mit willkürlichen Gewichten: bestanden zählt 1, Warnungen 0,5, Fehler 0. Google nutzt sie nicht, und 100 hier heißt nicht, dass du rankst."
+    },
+    {
+      "q": "Warum wurden manche Prüfungen übersprungen?",
+      "a": "Der Header-Dienst und das Zertifikatsprotokoll sind kostenlose öffentliche APIs mit Ratenlimits. Wenn eine ablehnt, sagt die Prüfung das und bewertet nur die tatsächlich gelaufenen Prüfungen, statt eine Antwort zu erfinden."
+    },
+    {
+      "q": "Kann ich eine lokale oder private Seite prüfen?",
+      "a": "Nein. Die Seite muss aus dem öffentlichen Internet erreichbar sein, weil Microlink, HackerTarget und die CT-Protokolle sie von außerhalb deines Netzwerks abrufen."
+    }
+  ],
+  "keywords": [
+    "roast my website",
+    "website check",
+    "security header",
+    "titel länge",
+    "website analyse"
+  ],
+  "examples": [
+    {
+      "input": "URL: https://example.com",
+      "calculation": "Seite abrufen → Tags lesen → Header lesen → DNS auflösen → Zertifikat prüfen",
+      "result": "Punktzahl 71 – Titel und Beschreibung in Ordnung; HSTS und CSP fehlen; Zertifikat noch 68 Tage gültig"
+    },
+    {
+      "input": "URL: http://example.com",
+      "calculation": "Dieselben Prüfungen, als unverschlüsseltes http eingegeben",
+      "result": "Punktzahl 46 – über http ausgeliefert, kein Viewport-Tag, kein Canonical-Link, HSTS fehlt"
+    }
+  ]
+}

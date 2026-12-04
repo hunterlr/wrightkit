@@ -1,0 +1,59 @@
+{
+  "title": "PDF Rotator",
+  "seoTitle": "PDF Rotator",
+  "seoDescription": "Free online PDF rotator tool. Rotate PDF pages by 90°, 180°, or 270°. Fix upside-down or sideways pages instantly.",
+  "seoKeywords": "PDF rotator, rotate PDF, PDF rotation, rotate PDF pages, fix PDF orientation, online PDF rotate",
+  "intro": "Rotate PDF pages instantly with our free online PDF Rotator. Fix incorrectly oriented pages, rotate entire documents or specific pages by 90°, 180°, or 270° — all processed locally in your browser.",
+  "whatIs": "The PDF Rotator is an online tool that allows you to rotate pages within PDF documents. You can rotate all pages at once or select specific pages for rotation. Supported rotation angles are 90° clockwise, 180° (upside-down), and 270° clockwise (90° counter-clockwise). This tool is especially useful for fixing scanned documents with incorrect orientation, adjusting pages from mixed-orientation source materials, or preparing documents for print. All rotation operations are performed client-side without uploading files to any server.",
+  "howToUse": [
+    "Open the PDF Rotator in your browser.",
+    "Upload the PDF file you want to rotate by dragging and dropping or clicking to browse.",
+    "Select which pages to rotate: all pages, current page only, or specific page numbers.",
+    "Choose the rotation angle: 90° CW, 180°, or 270° CW.",
+    "Use the preview to verify the rotation result.",
+    "Click 'Apply Rotation' and download your corrected PDF."
+  ],
+  "faq": [
+    {
+      "q": "Can I rotate specific pages only?",
+      "a": "Yes, you can rotate all pages, select individual pages, or specify page ranges for rotation. This is useful when only some pages in your document are misoriented."
+    },
+    {
+      "q": "Will rotating a PDF reduce its quality?",
+      "a": "No, rotation is a lossless operation. The content quality remains exactly the same — only the page orientation changes."
+    },
+    {
+      "q": "Can I rotate a password-protected PDF?",
+      "a": "Password-protected PDFs must be unlocked before rotation. Please use an unlock tool first if your file requires a password to open."
+    },
+    {
+      "q": "What rotation angles are supported?",
+      "a": "The tool supports three rotation angles: 90° clockwise, 180° (flip upside-down), and 270° clockwise (equivalent to 90° counter-clockwise)."
+    },
+    {
+      "q": "Is the tool free to use?",
+      "a": "Yes, the PDF Rotator is completely free with no usage limits. All processing happens locally in your browser."
+    }
+  ],
+  "keywords": [
+    "rotate PDF",
+    "PDF rotation tool",
+    "rotate PDF pages",
+    "fix PDF orientation",
+    "PDF rotate online",
+    "turn PDF pages",
+    "PDF page rotation"
+  ],
+  "examples": [
+    {
+      "input": "File: invoice.pdf, rotate 90°",
+      "calculation": "Rotate all pages clockwise 90°",
+      "result": "invoice-rotated.pdf (all pages 90° CW)"
+    },
+    {
+      "input": "File: scan.pdf, page 3 → 180°",
+      "calculation": "Rotate only page 3 by 180°",
+      "result": "scan-rotated.pdf (page 3 flipped)"
+    }
+  ]
+}

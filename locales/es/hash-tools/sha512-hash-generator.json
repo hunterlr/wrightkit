@@ -1,0 +1,54 @@
+{
+  "title": "Generador de Hash SHA-512",
+  "seoTitle": "Generador de Hash SHA-512",
+  "seoDescription": "Herramienta de desarrollo de generador de hash SHA-512 en línea gratuita. Genere hashes SHA - 512 a partir de cualquier texto.",
+  "seoKeywords": "Generador SHA-512, hash SHA-512, hash de 512 bits, hash de alta seguridad, familia SHA-2, hash criptográfico",
+  "intro": "Genere valores hash SHA - 512 instantáneamente desde cualquier entrada de texto. SHA-512 (Algoritmo Hash seguro de 512 bits) proporciona el margen de seguridad más alto de la familia SHA-2 con su salida de 512 bits, lo que lo hace ideal para aplicaciones que requieren la máxima resistencia a colisiones y seguridad preparada para el futuro. En sistemas de 64 bits, SHA - 512 a menudo supera a SHA-256 al tiempo que ofrece el doble de longitud de hash. Nuestra herramienta gratuita basada en navegador calcula hashes SHA-512 localmente, manteniendo sus datos completamente privados.",
+  "whatIs": "SHA-512 es miembro de la familia SHA-2 de funciones hash criptográficas, publicada por NIST en 2001 junto con SHA-256. Produce un valor hash de 512 bits (64 bytes), normalmente representado como una cadena hexadecimal de 128 caracteres. A diferencia de SHA-256, que usa palabras de 32 bits, SHA-512 opera con palabras de 64 bits y realiza 80 rondas de funciones de compresión, lo que lo hace particularmente eficiente en los procesadores modernos de 64 bits. El algoritmo procesa bloques de mensajes de 1024 bits y proporciona resistencia a colisiones de 256 bits, el nivel de seguridad teórico contra ataques de cumpleaños. SHA-512 se utiliza en aplicaciones de alta seguridad, incluidas comunicaciones gubernamentales clasificadas, firmas digitales a largo plazo, preparación de criptografía poscuántica y sistemas que requieren los márgenes de seguridad más altos posibles. También es la base de SHA - 512/256 y SHA-512/224, que truncan la salida a diferentes longitudes al tiempo que mantienen los beneficios de seguridad del algoritmo completo.",
+  "howToUse": [
+    "Abra el generador de Hash SHA - 512 en su navegador, completamente gratis y sin necesidad de registrarse.",
+    "Ingrese su texto en el área de entrada o cargue un archivo usando la zona de arrastrar y soltar o el selector de archivos.",
+    "El hash SHA-512 se calcula instantáneamente y se muestra como una cadena hexadecimal de 128 caracteres.",
+    "Elija entre formatos de salida en mayúsculas y minúsculas para que coincidan con los requisitos de su proyecto.",
+    "Copie el hash de 512 bits generado en su portapapeles usando el botón copiar.",
+    "Utilice el hash para aplicaciones de alta seguridad, verificación de integridad de datos a largo plazo o requisitos de cumplimiento."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuándo debo usar SHA - 512 en lugar de SHA-256?",
+      "a": "Se prefiere SHA-512 cuando necesita el máximo margen de seguridad disponible en la familia SHA-2, cuando trabaja en sistemas de 64 bits donde ofrece un mejor rendimiento o cuando los requisitos de cumplimiento exigen la función hash más sólida disponible. Es particularmente adecuado para firmas digitales a largo plazo que deben permanecer seguras durante décadas, protección de información clasificada, preparación de criptografía poscuántica y sistemas donde el costo de una posible colisión sería catastrófico. Para la mayoría de las aplicaciones de uso general, SHA-256 proporciona suficiente seguridad con una compatibilidad más amplia y un tamaño de salida más pequeño."
+    },
+    {
+      "q": "¿Es SHA - 512 más rápido que SHA-256?",
+      "a": "En procesadores de 64 bits, SHA - 512 suele ser más rápido que SHA-256 a pesar de producir un hash más grande. Este resultado contrario a la intuición ocurre porque SHA-512 opera en palabras de 64 bits de forma nativa, procesando más datos por operación en arquitecturas de 64 bits. SHA-256 usa palabras de 32 bits, lo que significa que requiere más operaciones para procesar la misma cantidad de datos en una CPU de 64 bits. Sin embargo, en sistemas de 32 bits, SHA - 256 es más rápido porque coincide con el tamaño de palabra nativo. La diferencia de rendimiento suele ser del 20 al 40% a favor de SHA - 512 en hardware moderno de 64 bits."
+    },
+    {
+      "q": "¿Cuál es la resistencia a colisiones de SHA-512?",
+      "a": "SHA-512 proporciona resistencia a colisiones de 256 bits, lo que significa que un atacante necesitaría aproximadamente 2^256 cálculos de hash para encontrar dos entradas con el mismo hash SHA-512 a través de un ataque de cumpleaños. Este es el mismo nivel de resistencia a colisiones que SHA - 256, a pesar de la mayor producción de SHA-512. La razón es que los ataques de cumpleaños en un hash de n bits requieren aproximadamente 2 ^ (n/2) operaciones, por lo que tanto SHA-256 (2^128) como SHA-512 (2^256) tienen una resistencia a colisiones determinada por la mitad de su longitud de salida. Sin embargo, el estado interno más grande de SHA-512 y más rondas proporcionan una mayor resistencia contra ciertas técnicas criptoanalíticas que podrían reducir el nivel de seguridad efectivo."
+    },
+    {
+      "q": "¿Puede SHA - 512 resistir los ataques informáticos cuánticos?",
+      "a": "SHA - 512 proporciona una mejor resistencia a los ataques cuánticos que SHA-256 debido a su mayor tamaño de salida. Bajo el algoritmo de Grover, una computadora cuántica podría buscar preimágenes en un tiempo de 2^256 para SHA-512 versus 2^128 para SHA-256. Si bien ambos se consideran seguros postcuánticos para la resistencia a colisiones (que requieren operaciones cuánticas 2^170 y 2^85, respectivamente, según el algoritmo BHT), SHA-512 ofrece un margen de seguridad significativamente mayor. El NIST considera que SHA - 512 es adecuado para proteger información clasificada hasta la clasificación de ALTO SECRETO y lo recomienda para aplicaciones que requieren seguridad a largo plazo en la era posterior a la cuántica."
+    }
+  ],
+  "keywords": [
+    "SHA-512",
+    "hash de 512 bits",
+    "alta seguridad",
+    "Familia SHA - 2",
+    "hash de 64 bits",
+    "máxima seguridad"
+  ],
+  "examples": [
+    {
+      "input": "Texto: \"hello\"",
+      "calculation": "SHA-512(\"hello\")",
+      "result": "9b71d224bd62f3785d96d46ad3ea3d73319bfbc2890caadae2dff72519673ca72323c3d99ba5c11d7c7acc6e14b8c5da0c4663475c2e5c3adef46f73bcdec043"
+    },
+    {
+      "input": "Texto: \"WrightKit\"",
+      "calculation": "SHA-512(\"WrightKit\")",
+      "result": "63964bae1f6fe1d3d29dce620cb5f7c0a9cbc10b92fd8280f612efc32bc97c4d2af7cc029f22e834ef31790c91939a0966af647e71fb8db4b7d536c33b9352ab"
+    }
+  ]
+}

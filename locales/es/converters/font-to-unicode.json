@@ -1,0 +1,68 @@
+{
+  "title": "Convertidor de Fuente a Unicode",
+  "seoTitle": "Convertidor de Fuente a Unicode",
+  "seoDescription": "Convierte texto con fuentes estilizadas a caracteres Unicode al instante. Transforma fuentes elegantes, texto en negrita, letras en cursiva en símbolos",
+  "seoKeywords": "fuente a unicode, convertidor de fuentes, generador de texto elegante, convertidor de fuentes unicode, herramienta de texto estilizado, generador de estilos unicode",
+  "intro": "Has visto esas publicaciones en redes sociales con texto elegante — 𝔣𝔞𝔫𝔠𝔶 𝔣𝔬𝔫𝔱𝔰, z̴̢i̴̢b̴̢b̴̢e̴̢r̴̢i̴̢s̴̢h̴̢, o texto ⓒⓘⓡⓒⓛⓔⓓ — y te preguntabas cómo la gente escribe así. La respuesta es Unicode. La conversión de fuente a Unicode te permite transformar texto normal en caracteres Unicode estilizados que funcionan en cualquier plataforma, cualquier dispositivo, cualquier aplicación. No se necesita software especial. Ya sea que quieras destacar tu biografía de Instagram, agregar énfasis a un mensaje de Discord, crear un nombre de usuario único, o convertir el Unicode elegante de vuelta a texto plano legible, esta herramienta maneja ambas direcciones. También es útil para desarrolladores que necesitan normalizar texto Unicode para búsqueda, almacenamiento o comparación — eliminando los caracteres decorativos para volver a las letras base subyacentes.",
+  "whatIs": "La conversión de fuentes a Unicode transforma texto estándar en variantes estilizadas de caracteres Unicode y viceversa. Unicode es un estándar universal de codificación de caracteres que incluye mucho más que las letras básicas que ves en un teclado. Contiene letras matemáticas en negrita (𝐀𝐁𝐂), letras en estilo caligráfico (𝒜ℬ𝒞), letras de doble trazo (𝔸𝔹ℂ), letras fraktur (𝔞𝔟𝔠), letras en círculo (ⒶⒷⒸ), letras en cuadrado (🄰🄱🄲) y cientos de otras variantes estilísticas. Estas no son fuentes reales — son puntos de código Unicode distintos que se parecen a versiones estilizadas de letras regulares. Esto significa que funcionan en cualquier lugar donde se admita Unicode, que es prácticamente todas las plataformas modernas: redes sociales, aplicaciones de mensajería, navegadores web, procesadores de texto y dispositivos móviles. El conversor también funciona a la inversa: puede tomar texto Unicode estilizado y convertirlo de nuevo a ASCII simple o caracteres Unicode estándar. Esto se llama normalización Unicode y es esencial para el procesamiento de texto, la indexación de búsqueda y las tareas de limpieza de datos donde los caracteres decorativos interferirían con la coincidencia o la clasificación.",
+  "howToUse": [
+    "Escribe o pega tu texto en el campo de entrada. Puede ser texto plano que quieras estilizar, o texto Unicode elegante que quieras convertir de vuelta a normal.",
+    "Elige la dirección de conversión: convertir texto plano a un estilo Unicode (negrita, cursiva, script, fraktur, circulado, etc.), o convertir Unicode estilizado de vuelta a texto plano.",
+    "Si está convirtiendo a Unicode, seleccione el estilo específico que desee de las opciones disponibles. Cada estilo asigna las letras normales a sus equivalentes Unicode.",
+    "El texto convertido aparece instantáneamente en el área de salida. Previsualiza cómo se ve antes de copiarlo.",
+    "Copia el resultado y péguelo donde quieras — biografías de redes sociales, mensajes, nombres de usuario, documentos o código. Los caracteres Unicode se mostrarán correctamente en cualquier plataforma moderna."
+  ],
+  "faq": [
+    {
+      "q": "¿Se mostrará correctamente el texto Unicode elegante en todos los dispositivos?",
+      "a": "La mayoría de los dispositivos y plataformas modernos soportan bien los caracteres estilizados Unicode, pero hay algunas advertencias. Los dispositivos muy antiguos o sistemas operativos podrían mostrar cuadros en blanco o signos de interrogación en lugar de los caracteres elegantes. Algunas plataformas filtran o eliminan ciertos caracteres Unicode por razones de seguridad. Y algunos caracteres estilizados (especialmente las marcas diacríticas combinadas usadas en z̴̢i̴̢b̴̢b̴̢e̴̢r̴̢i̴̢s̴̢h̴̢ texto) pueden verse diferentes o romperse en ciertas plataformas. Para máxima compatibilidad, use variantes de un solo carácter como 𝐛𝐨𝐥𝐝 o ⓒⓘⓡⓒⓛⓔⓓ en lugar de marcas combinadas."
+    },
+    {
+      "q": "¿Pueden las personas buscar texto que utilice fuentes Unicode?",
+      "a": "Generalmente no — si alguien busca 'hello' no encontrará '𝕙𝕖𝕝𝕝𝕠' porque los caracteres subyacentes son diferentes puntos de código Unicode. Por eso la normalización Unicode (convertir de nuevo a texto plano) es importante para la funcionalidad de búsqueda. Si usas texto Unicode decorativo en un nombre de usuario o perfil, las personas que busquen tu nombre con caracteres normales no te encontrarán. Por esta razón, es buena idea mantener tu nombre real o identificador en texto plano en algún lugar visible, o usar la versión decorativa solo como nombre para mostrar."
+    },
+    {
+      "q": "¿Hay alguna diferencia entre una fuente Unicode y un archivo de fuente normal?",
+      "a": "Sí, son cosas completamente diferentes. Un archivo de fuente normal (como .ttf o .woff) es una colección de formas vectoriales que el sistema operativo utiliza para renderizar texto. Los caracteres estilizados de Unicode son puntos de código individuales en el estándar Unicode que se ven como letras estilizadas pero en realidad son caracteres separados. No necesitas instalar nada para usarlos — son parte del propio estándar Unicode. Cualquier dispositivo que soporte Unicode puede mostrarlos. Piénsalo de esta manera: una fuente cambia el aspecto de la letra A, mientras que una A negrita matemática de Unicode (𝐀) es un carácter completamente diferente que resulta parecerse a una A en negrita."
+    },
+    {
+      "q": "¿Por qué un desarrollador necesitaría la normalización Unicode?",
+      "a": "Los desarrolladores necesitan la normalización Unicode por varias razones prácticas. Búsqueda: si un usuario escribe 'resume' pero los datos almacenados tienen 'résumé' con acentos combinados, la normalización ayuda a coincidirlos. Ordenación: los caracteres Unicode decorativos pueden interferir con la ordenación alfabética. Almacenamiento: normalizar el texto antes de guardarlo asegura consistencia. Seguridad: algunos caracteres Unicode son visualmente idénticos a otros (ataques homógrafos), y la normalización ayuda a detectarlos. Procesamiento de datos: al agregar o comparar texto de múltiples fuentes, tener una representación de caracteres consistente evita duplicados y desajustes."
+    },
+    {
+      "q": "¿Cuántos estilos de letra Unicode hay?",
+      "a": "El estándar Unicode define decenas de alfabetos decorativos. Este conversor admite doce para el alfabeto latino: negrita, cursiva, negrita cursiva, manuscrita, manuscrita negrita, gótica, gótica negrita, doble trazo, sin serifa, sin serifa negrita, monoespaciada y círculos. Cada estilo es un conjunto distinto de puntos de código, así que las letras convertidas son texto normal: conservan la forma pero ya no coinciden al buscar la palabra original. Los números, la puntuación y los caracteres no latinos se mantienen igual."
+    }
+  ],
+  "keywords": [
+    "fuente a unicode",
+    "convertidor de fuentes unicode",
+    "convertidor de fuentes elegantes",
+    "generador de estilos de texto",
+    "herramienta de texto unicode",
+    "generador de texto en negrita",
+    "convertidor de unicode en cursiva",
+    "herramienta de fuentes para redes sociales",
+    "convertidor de caracteres unicode",
+    "creador de texto elegante",
+    "transformación de fuente Unicode",
+    "herramienta de fuente universal",
+    "texto multiplataforma",
+    "generador de símbolos Unicode",
+    "decoración de texto Unicode"
+  ],
+  "disclaimer": "La precisión de la conversión de fuentes y los resultados visuales pueden variar entre diferentes plataformas y dispositivos. Esta herramienta utiliza asignaciones de caracteres Unicode que se representan de manera diferente según el entorno de visualización. Recomendamos probar el texto convertido en su plataforma de destino antes de su uso en publicación.",
+  "examples": [
+    {
+      "input": "Hello World",
+      "calculation": "Cada letra → punto de código de negrita matemática (A = U+1D400, a = U+1D41A)",
+      "result": "𝐇𝐞𝐥𝐥𝐨 𝐖𝐨𝐫𝐥𝐝"
+    },
+    {
+      "input": "𝒲𝓇𝒾ℊ𝒽𝓉𝒦𝒾𝓉",
+      "calculation": "El modo inverso devuelve cada letra estilizada a su original ASCII",
+      "result": "WrightKit"
+    }
+  ],
+  "quickAnswer": "Escribe o pega un texto, elige uno de los doce estilos Unicode —negrita, cursiva, manuscrita, gótica, doble trazo, monoespaciada, círculos y más— y las letras se sustituyen por caracteres decorativos. El modo inverso devuelve el texto estilizado a letras normales. Todo ocurre en el navegador."
+}

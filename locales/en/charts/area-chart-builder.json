@@ -1,0 +1,76 @@
+{
+  "title": "Area Chart Builder",
+  "seoTitle": "Area Chart Builder — Filled Line Chart From Your Values",
+  "seoDescription": "Type a label and a value per point and get a filled area chart: a gradient under the line, a dot on every point, labels on the axis. Free, no signup.",
+  "seoKeywords": "area chart builder, area chart online, filled line chart, cumulative trend chart, free area chart maker",
+  "quickAnswer": "Add one label and one value per row: the points are joined by a straight line and the space beneath it is filled with a gradient. Each point gets a dot and a label on the axis. One series, no stacking, redrawn on every keystroke.",
+  "intro": "An area chart is a line chart with the space underneath filled in, which makes volume as visible as direction: a rising line also means a growing area. Type your points and the shape appears immediately — straight segments, a dot on each value, a soft gradient below the line. Useful for stock levels, headcount, traffic, cumulative sales — anything where both the movement and the size of the number matter.",
+  "whatIs": "This builder holds a single series and draws it as a closed area: the line joins each point to the next with a straight segment, and the region between that line and the baseline is filled with a vertical gradient. There is one dot and one axis label per point. Heights are relative — each point sits at value ÷ largest value of the plot height, so the highest point touches the top and the vertical axis carries no numeric scale, which means exact figures come from the table, not from the picture. Everything is one series: there is no stacked or 100%-stacked mode, no overlap between two series, no smoothing, no stepped fill and no way to switch the gradient off. Values must be positive, because the fill is computed from the baseline downwards. The chart is inline SVG and is recalculated on every keystroke — no render button, no upload, no account.",
+  "howToUse": [
+    "Type a label (a date, a month, a name) and a value, then press Add. The table starts with A, B, C, D already filled in, so there is a chart on screen immediately.",
+    "Add the rest of your points in order: the line follows the order of the rows, not the numeric order of the labels, so sort them yourself if the axis must be chronological.",
+    "Edit any label or value in the list below — the area redraws as you type — and use ✕ to delete a row.",
+    "Read the height: each point is placed at value ÷ the largest value, so the top of the plot is always your maximum and the differences between points are what the shape shows.",
+    "Keep the result with a screenshot or the browser's print dialog (Ctrl/Cmd + P); there is no image export."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between an area chart and a line chart?",
+      "a": "Same data, different emphasis. A line chart shows direction and slope; an area chart fills the space beneath the line, which also shows magnitude and makes the chart read as a volume — good for cumulative figures. This site has both, drawing from the same kind of table: line chart creator for a plain line, this page for the filled version."
+    },
+    {
+      "q": "Can I stack two series or show 100% composition?",
+      "a": "No. There is one value column, so there is one area. Stacked and 100%-stacked charts need at least two series plus a total, and this page deliberately does one series at a time. To compare two sets, build them separately, or use the bar graph generator for side-by-side categories."
+    },
+    {
+      "q": "Why does the curve look angular?",
+      "a": "Because the segments are straight lines between your points. Smoothing would invent values you never entered, which is misleading for data — the straight segment is the honest interpolation. There is no smoothing switch in this version."
+    },
+    {
+      "q": "Is there a numeric scale on the vertical axis?",
+      "a": "No. The vertical axis is a plain line with no tick labels: each point is placed at its value divided by the maximum, so you can read relative height and change but not an exact figure. The numbers stay in the table above the chart."
+    },
+    {
+      "q": "Can I download the chart or change the colours?",
+      "a": "There is no download button and no colour picker: the area always uses the same cyan gradient with a matching line and dots, on a white card. For a copy, take a screenshot or print the page to PDF."
+    }
+  ],
+  "keywords": [
+    "area chart builder",
+    "filled line chart",
+    "area chart online",
+    "cumulative trend chart",
+    "free area chart maker"
+  ],
+  "examples": [
+    {
+      "input": "Q1 40, Q2 55, Q3 48, Q4 70",
+      "calculation": "Largest value 70 sets the plot height, so the quarters sit at 57%, 79%, 69% and 100%",
+      "result": "A line rising to Q2, dipping at Q3 and climbing to the top at Q4, with the gradient filling the space beneath it"
+    },
+    {
+      "input": "Jan 1200, Feb 1450, Mar 1380, Apr 1700, May 1900",
+      "calculation": "1900 is the maximum, so February's 1450 is drawn at 76% of the height",
+      "result": "An upward trend with one dip in March and the steepest climb between April and May"
+    }
+  ],
+  "formula": [
+    "Point height = value ÷ largest value in the list",
+    "Horizontal position = row order, evenly spaced across the plot",
+    "Area = the line path closed down to the baseline and filled with a vertical gradient"
+  ],
+  "seeAlso": [
+    {
+      "href": "/charts/line-chart-creator/",
+      "label": "Line Chart Creator"
+    },
+    {
+      "href": "/charts/bar-graph-generator/",
+      "label": "Bar Graph Generator"
+    },
+    {
+      "href": "/charts/scatter-plot-generator/",
+      "label": "Scatter Plot Generator"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "HTML/CSS/JS Editor",
+  "seoTitle": "HTML/CSS/JS Editor",
+  "seoDescription": "Free online HTML, CSS, and JavaScript editor with live preview. Code, test, and share web projects instantly in your browser.",
+  "seoKeywords": "HTML CSS JS editor, online code editor, live preview editor, web editor, code sandbox, frontend editor, web development tool",
+  "intro": "Code, preview, and experiment with HTML, CSS, and JavaScript in real-time using our free online HTML-CSS-JS Editor. This interactive development environment lets you write code in three panels and see the rendered output instantly in a live preview pane. Perfect for prototyping web components, testing code snippets, learning web development, or sharing code examples. The editor features syntax highlighting for all three languages, auto-completion, error detection, responsive preview modes, and the ability to save and share your work via URL. No setup required — start coding immediately in your browser.",
+  "whatIs": "The HTML-CSS-JS Editor is an online integrated development environment (IDE) that combines three code editors with a live preview pane for rapid web development. It provides separate panels for HTML markup, CSS styles, and JavaScript code, with changes in any panel instantly reflected in the preview area. Key features include: syntax highlighting with language-specific color schemes, auto-indentation and bracket matching, responsive preview modes (desktop, tablet, mobile viewport sizes), console output capture for JavaScript debugging, support for popular libraries and frameworks via CDN links, local storage persistence so your code is saved between sessions, and URL sharing that encodes the entire project in the URL hash for easy collaboration. The editor uses contentEditable and iframe sandboxing to provide a secure, isolated preview environment.",
+  "howToUse": [
+    "Open the HTML-CSS-JS Editor in your browser — no installation or registration needed.",
+    "Write your HTML code in the top panel — this defines the structure and content of your page.",
+    "Add CSS styles in the middle panel to control the visual appearance and layout of your HTML elements.",
+    "Write JavaScript in the bottom panel to add interactivity, dynamic behavior, and logic.",
+    "The live preview pane updates instantly as you type — see your changes in real-time without refreshing.",
+    "Use the share button to generate a URL with your code, or save your project for later editing."
+  ],
+  "faq": [
+    {
+      "q": "Is the HTML-CSS-JSS Editor free?",
+      "a": "Yes, this tool is completely free to use with all features available immediately. There are no premium tiers, usage limits, or account requirements. You can create unlimited projects, use all editor features, and share your work without any restrictions."
+    },
+    {
+      "q": "Can I use external libraries and frameworks?",
+      "a": "Yes, you can include any external CSS or JavaScript library via CDN links in your HTML. Popular frameworks like Bootstrap, Tailwind CSS, React, Vue, jQuery, and many others are supported. Simply add the CDN link in your HTML head section and use the library in your code."
+    },
+    {
+      "q": "Does it support preprocessors like Sass or TypeScript?",
+      "a": "The editor provides syntax highlighting for Sass, SCSS, Less, TypeScript, and CoffeeScript, but does not compile them. For compiled languages, you would need to use the compiled output. The live preview runs standard HTML, CSS, and JavaScript only."
+    },
+    {
+      "q": "Is my code saved automatically?",
+      "a": "Yes, your code is automatically saved to your browser's local storage as you type. When you return to the editor, your previous work will be restored. For permanent storage and sharing, use the share button to generate a URL containing your code."
+    },
+    {
+      "q": "Can I export my project?",
+      "a": "You can copy the code from each panel to use in your own projects, or use the share URL to save a link to your work. The share URL encodes all three code panels in the URL hash, making it easy to bookmark or send to others. For full project export, copy the HTML, CSS, and JavaScript into separate files."
+    },
+    {
+      "q": "Does it work offline?",
+      "a": "Once the page loads, the editor works fully offline. Code editing, preview rendering, and local storage all function without an internet connection. The only online features are CDN library loading and URL sharing, which require connectivity."
+    }
+  ],
+  "keywords": [
+    "HTML CSS JS editor",
+    "online code editor",
+    "live preview",
+    "web code sandbox",
+    "frontend editor",
+    "web development online",
+    "HTML editor",
+    "code playground",
+    "web prototyping",
+    "online IDE",
+    "code sharing",
+    "responsive preview",
+    "syntax browser editor",
+    "HTML tester",
+    "web tool"
+  ],
+  "disclaimer": "This editor is for development and testing purposes. Use a proper IDE for production applications.",
+  "examples": [
+    {
+      "input": "HTML: <h1>Hello</h1> + CSS: h1{color:red} + JS: alert(1)",
+      "calculation": "Combine 3 code panels → Sandbox in iframe → Live render output",
+      "result": "Live preview showing red 'Hello' heading"
+    },
+    {
+      "input": "Responsive test: viewport 375px vs 1024px",
+      "calculation": "Set iframe dimensions → Re-render at different breakpoints",
+      "result": "Side-by-side comparison of mobile vs desktop rendering"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Cm to Inches Converter",
+  "seoTitle": "Cm to Inches Converter — Free Online",
+  "seoDescription": "Convert centimetres to inches and back. One inch is exactly 2.54 cm, so 10 cm is 3.94 in and a height of 170 cm is 66.93 in. No sign-up needed.",
+  "seoKeywords": "centimeters to inches, cm to inches, convert cm to inches, height converter",
+  "intro": "Centimetres are the everyday unit almost everywhere, inches are still used for screen sizes, clothing, bike frames and body measurements. Enter a centimetre value and the inch equivalent appears as you type. Use ⇄ Swap to turn it around and convert inches into centimetres with the same page.",
+  "whatIs": "One inch is exactly 2.54 centimetres, a ratio fixed by the 1959 international yard and pound agreement. To go from centimetres to inches you divide by 2.54, which is the same as multiplying by 0.393701. Values below 1 inch are shown with three significant digits (1 cm is 0.394 in) and larger values to two decimals, so a height like 170 cm reads 66.93 in. If you want feet and inches, convert to inches here and divide the result by 12.",
+  "howToUse": [
+    "Enter the number of centimetres in the input field. It starts at 1.",
+    "The inches value updates with every keystroke; no button to press.",
+    "Press ⇄ Swap to convert inches into centimetres instead.",
+    "Copy copies the result to the clipboard together with its unit.",
+    "Reset clears the direction and the value back to centimetres → inches and 1."
+  ],
+  "faq": [
+    {
+      "q": "How many inches is 1 cm?",
+      "a": "0.394 in, shown to three significant digits. The exact value is 1 ÷ 2.54, which is 0.3937007874…"
+    },
+    {
+      "q": "Is 30 cm the same as 12 inches?",
+      "a": "Not quite. 30 cm is 11.81 in and 12 in is 30.48 cm. The two are close enough for a rough estimate but not for cutting material to size."
+    },
+    {
+      "q": "How do I turn my height into feet and inches?",
+      "a": "Convert centimetres to inches here — 175 cm gives 68.9 in — then divide by 12. 68.9 in is 5 ft 8.9 in. The page works in inches only, so the feet step is done by hand."
+    },
+    {
+      "q": "Why are screen sizes given in inches if most countries use centimetres?",
+      "a": "Diagonal measurements were standardised in the inch when the display industry grew up in the United States and Japan, and the convention stuck. A 27-inch monitor is a 68.6 cm diagonal."
+    },
+    {
+      "q": "Does the converter round the result?",
+      "a": "Yes, for display: three significant digits below 1 and two decimals above. The conversion itself is a single exact multiplication, so nothing accumulates when you swap."
+    }
+  ],
+  "keywords": [
+    "centimeters to inches",
+    "cm to inches",
+    "convert cm to inches",
+    "height in feet and inches"
+  ],
+  "examples": [
+    {
+      "input": "10 cm",
+      "calculation": "10 ÷ 2.54",
+      "result": "3.94 in"
+    },
+    {
+      "input": "170 cm",
+      "calculation": "170 × 0.393701",
+      "result": "66.93 in"
+    }
+  ]
+}

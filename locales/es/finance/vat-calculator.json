@@ -1,0 +1,76 @@
+{
+  "title": "Calculadora de IVA",
+  "seoTitle": "Calculadora de IVA",
+  "seoDescription": "Calcule montos de IVA, precios con impuesto incluido y sin impuesto. Calculadora de IVA gratuita en línea para empresas y consumidores.",
+  "seoKeywords": "Calcule montos de IVA, precios con impuesto incluido y sin impuesto. Calculadora de IVA gratuita en línea para empresas y consumidores.",
+  "intro": "Si dirige un negocio o trabaja como autónomo, lidiar con el Impuesto al Valor Agregado es una parte inevitable de su vida financiera. Una calculadora de IVA le ayuda a calcular rápidamente cuánto IVA añadir a sus precios al vender bienes o servicios, o cuánto IVA está incluido en un precio que ha pagado. Diferentes países tienen diferentes tasas de IVA, y algunos productos están exentos o tienen tasas reducidas, lo que puede hacer que los cálculos manuales sean confusos y propensos a errores. Ya sea que esté facturando a un cliente, presentando una declaración de impuestos o simplemente tratando de entender el costo real de una compra, tener una calculadora de IVA confiable le ahorra tiempo y le ayuda a evitar errores costosos.",
+  "whatIs": "Una calculadora de IVA realiza dos funciones principales: agregar IVA a un precio neto para obtener el precio bruto, y extraer IVA de un precio bruto para encontrar el precio neto y el monto del IVA. La fórmula para agregar IVA es Precio Bruto = Precio Neto × (1 + Tasa de IVA). Por ejemplo, si vende un producto por $200 neto y la tasa de IVA es del 20%, el precio bruto es $200 × 1.20 = $240, siendo $40 el IVA. Para extraer IVA de un precio bruto, la fórmula es Monto de IVA = Precio Bruto × (Tasa de IVA / (1 + Tasa de IVA)). Por lo tanto, si pagó $240 incluyendo el 20% de IVA, el monto de IVA es $240 × (20/120) = $40, y el precio neto es $200. Las tasas de IVA varían significativamente según el país. El Reino Unido tiene una tasa estándar del 20% con una tasa reducida del 5% para ciertos bienes. Alemania cobra un 19% estándar y un 7% reducido. Algunos países como EE.UU. no tienen un IVA federal, pero tienen impuestos a las ventas a nivel estatal que funcionan de manera diferente. Comprender estos cálculos es esencial para una facturación precisa, el cumplimiento tributario y una correcta presentación de informes financieros.",
+  "howToUse": [
+    "Ingrese el precio neto del producto o servicio antes de aplicar el IVA.",
+    "Seleccione la tasa de IVA aplicable del menú desplegable, como 5%, 10%, 15% o 20% según su país y tipo de producto.",
+    "Haga clic en el botón agregar IVA para calcular el precio bruto incluido el IVA para las facturas de sus clientes.",
+    "Alternativamente, ingrese un precio bruto y use la función de eliminar IVA para encontrar el precio neto y el monto de IVA ya incluido.",
+    "Revise el desglose que muestra el precio neto, el monto del IVA y el precio bruto total para sus registros.",
+    "Utilice los resultados para preparar facturas precisas, presentar declaraciones de IVA o verificar que los proveedores hayan cobrado el monto correcto de IVA."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre el IVA y el impuesto sobre las ventas?",
+      "a": "El IVA se cobra en cada etapa de la cadena de suministro, y las empresas pueden recuperar el IVA que pagan en las compras. El impuesto sobre las ventas, común en EE. UU., solo se cobra en el punto de venta final al consumidor final. Esto significa que el IVA es pagado en última instancia por el consumidor, pero se recauda de forma incremental, mientras que el impuesto sobre las ventas es un impuesto de una sola etapa. Los sistemas de IVA generalmente generan ingresos más estables para los gobiernos y son más difíciles de evadir."
+    },
+    {
+      "q": "¿Quién necesita registrarse para el IVA?",
+      "a": "Los umbrales de registro de IVA varían según el país. En el Reino Unido, las empresas deben registrarse para el IVA cuando su volumen de negocios imponible supera las £90,000. En muchos países de la UE, el umbral se sitúa entre 35,000 € y 85,000 €. Algunos países no tienen umbral y exigen que todas las empresas se registren. Incluso si está por debajo del umbral, el registro voluntario puede ser beneficioso si tiene gastos significativos que incluyan IVA, ya que puede recuperar el IVA que paga en compras comerciales."
+    },
+    {
+      "q": "¿Qué artículos están exentos de IVA?",
+      "a": "Los artículos comunes exentos de IVA incluyen servicios financieros, seguros, educación, atención médica y ciertos productos alimenticios. Los artículos con tasa cero son técnicamente gravables, pero a una tasa del 0%, lo que significa que aún puede recuperar el IVA en compras relacionadas. La distinción es importante porque si vende artículos exentos, no puede recuperar el IVA en sus insumos comerciales, mientras que con los artículos de tasa cero sí puede. Siempre verifique las regulaciones específicas de IVA de su país para la clasificación exacta de sus productos o servicios."
+    },
+    {
+      "q": "¿Con qué frecuencia necesito presentar declaraciones de IVA?",
+      "a": "La frecuencia de presentación de declaraciones de IVA depende de su país y del tamaño de su empresa. En el Reino Unido, la mayoría de las empresas presentan declaraciones trimestrales de IVA. Algunas empresas más grandes presentan mensualmente, mientras que las pequeñas empresas pueden presentar anualmente. Cada declaración requiere que informe sus ventas totales, el IVA repercutido cobrado, las compras y el IVA soportado pagado. La diferencia entre el IVA repercutido y el soportado determina si debe dinero a la autoridad fiscal o tiene derecho a un reembolso."
+    },
+    {
+      "q": "¿Puedo usar una calculadora de IVA para varios países?",
+      "a": "Sí, pero debes tener cuidado con las reglas y tasas específicas de cada país. Algunos países tienen múltiples tasas de IVA para diferentes categorías de bienes y servicios. Otros tienen reglas especiales para servicios digitales, importaciones o pequeñas empresas. Siempre verifica las tasas y regulaciones actuales para cada jurisdicción en la que operes, ya que las reglas del IVA cambian con frecuencia y las penalizaciones por incumplimiento pueden ser severas."
+    }
+  ],
+  "disclaimer": "Esta calculadora de IVA proporciona estimaciones basadas en las tasas y datos que usted proporciona. Las tasas y regulaciones del IVA varían según el país y cambian con frecuencia. Los resultados deben usarse solo como guía y pueden no reflejar el tratamiento exacto del IVA requerido para sus transacciones específicas. Consulte a un profesional fiscal calificado o a su autoridad fiscal local para obtener cálculos precisos de IVA y asesoramiento sobre cumplimiento.",
+  "keywords": [
+    "Calculadora de IVA",
+    "calculadora de impuesto al valor agregado",
+    "Calculadora de tasa de IVA",
+    "Calculadora con IVA incluido",
+    "Calculadora de IVA excluido",
+    "Calculadora de bruto a neto",
+    "Calculadora de neto a bruto",
+    "calculadora de impuesto a las ventas",
+    "calculadora de IVA europeo",
+    "calculadora de IVA del Reino Unido",
+    "calculadora de GST",
+    "calculadora de importe de IVA",
+    "precio con impuesto incluido",
+    "precio sin impuesto",
+    "calculadora de impuesto empresarial",
+    "calculadora de declaración de IVA",
+    "calculadora de deducción de IVA",
+    "calculadora de IVA inverso"
+  ],
+  "examples": [
+    {
+      "input": "18% de 1,50,000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% de 1,50,000=27000.00"
+    },
+    {
+      "input": "15% de 5,000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% de 5,000=750.00"
+    },
+    {
+      "input": "33.33% de 25,000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33.33% de 25,000=8332.50"
+    }
+  ]
+}

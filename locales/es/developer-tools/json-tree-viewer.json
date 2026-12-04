@@ -1,0 +1,59 @@
+{
+  "title": "Visor de árbol JSON",
+  "intro": "Visualice, explore y navegue por las estructuras de datos JSON con nuestro visor interactivo gratuito de árboles. Pegue JSON sin formato para obtener instantáneamente una representación de árbol plegable y codificada por colores que muestre la jerarquía y las relaciones entre todos los elementos de datos. Ya sea que esté depurando respuestas API profundamente anidadas, explorando estructuras de datos desconocidas, compartiendo datos JSON con miembros del equipo en un formato legible, analizando estructuras de archivos de configuración o documentando esquemas JSON, este visor proporciona potentes funciones que incluyen nodos plegables, copia de rutas, resaltado de tipos, navegación por rutas de navegación, búsqueda y filtro, y expandir/contraer todos los controles para una exploración JSON eficiente.",
+  "whatIs": "JSON Tree Viewer es una herramienta de visualización interactiva que transforma los datos JSON sin procesar en una pantalla de árbol jerárquica y expandible para la exploración y el análisis intuitivos de estructuras JSON complejas. Cuando se trabaja con datos JSON en el desarrollo de API, el análisis de datos o la gestión de la configuración, el texto JSON sin formato es difícil de analizar visualmente debido a su naturaleza anidada, especialmente cuando los objetos tienen siete o más niveles de profundidad con matrices de objetos que contienen sus propias estructuras anidadas. El visor de árbol resuelve esto al representar el JSON como un árbol de nodos visual donde: los objetos aparecen como nodos expandibles similares a carpetas que muestran nombres de propiedades como etiquetas, las matrices aparecen como nodos expandibles que muestran el recuento de elementos, las primitivas (cadena, número, booleano, nulo) aparecen como nodos hoja con un color apropiado para el tipo, y la profundidad de anidamiento se representa visualmente a través de sangría y líneas de conexión. Las características clave incluyen: hacer clic para expandir/contraer nodos individuales o subárboles completos, ruta de navegación que muestra su posición actual desde la raíz, visualización de JSONPath en la posición del cursor que muestra la ruta exacta al nodo actual, valores de insignia de tipo que muestran el tipo de JavaScript de cada valor, copiar al hacer clic para valores y JSONPath, buscar / filtrar entre claves y valores, y modo oscuro para una visualización cómoda.",
+  "howToUse": [
+    "Pegue sus datos JSON en el panel de entrada, cargue un .archivo json, o proporcione una URL para obtener datos JSON de una fuente remota",
+    "Haga clic en el botón Analizar y Ver para transformar el JSON sin formato en una estructura de árbol interactiva en el panel de visualización",
+    "Expanda y contraiga los nodos haciendo clic en los iconos de flecha o haciendo doble clic en las etiquetas de los nodos para navegar por su jerarquía JSON.",
+    "Use la ruta de navegación en la parte superior para rastrear su posición actual dentro de la estructura del documento y volver rápidamente a los niveles principales",
+    "Use la barra de búsqueda para encontrar claves o valores específicos y haga clic con el botón derecho en cualquier nodo para ver la expresión JSONPath apuntando a su ubicación en el documento"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuáles son los beneficios de ver JSON como un árbol en lugar de texto formateado?",
+      "a": "La vista de árbol ofrece varias ventajas sobre el texto formateado para trabajar con JSON: la profundidad de navegación es visible de un vistazo a través de sangrías y líneas de conexión, contraer ramas le permite concentrarse en secciones relevantes mientras oculta otras (especialmente útil para respuestas API profundamente anidadas donde solo necesita datos específicos), la jerarquía visual hace que las relaciones padre-hijo sean inmediatamente obvias (sin necesidad de contar corchetes), la información de tipo se muestra a través de códigos de colores e insignias (cadenas en verde, números en azul, booleanos en morado, nulo en gris) y la estructura plegable le permite expandir solo los nodos que necesita inspeccionar en lugar de desplazarse por ellos.cientos de líneas. La colaboración en equipo también se beneficia: compartir un enlace de vista de árbol o una captura de pantalla comunica la estructura con mayor claridad que pegar JSON sin formato en Slack o correo electrónico."
+    },
+    {
+      "q": "¿Puedo buscar y filtrar el árbol para encontrar datos específicos dentro de documentos JSON grandes?",
+      "a": "Sí, el visor de árboles incluye potentes capacidades de búsqueda y filtrado. La búsqueda por nombre de clave encuentra todas las propiedades que coinciden con su consulta (útil para encontrar todos los campos relacionados con el precio en una gran respuesta de API), la búsqueda por valor encuentra todos los nodos que contienen un valor específico (útil para localizar un artículo por ID o nombre), la coincidencia de patrones de expresiones regulares permite búsquedas complejas (\\\\d{4}-\\ \\ d{2} - \\\\d{2} encuentra todas las cadenas de fechas ISO) y la búsqueda basada en rutas utiliza expresiones JSONPath para localizar nodos específicos. Las opciones de filtrado incluyen: mostrar solo cadenas, mostrar solo números, mostrar solo objetos/matrices (filtrando primitivas) y limitación de profundidad (mostrar solo los primeros N niveles). Los resultados de la búsqueda resaltan las coincidencias y expanden automáticamente el árbol para que los nodos encontrados sean visibles, con el recuento de coincidencias que se muestra en la barra de búsqueda."
+    },
+    {
+      "q": "¿Cómo puedo extraer el JSONPath de un nodo específico de la vista de árbol?",
+      "a": "El visor de árbol muestra la ruta JSONPath a cualquier nodo sobre el que pase el mouse o seleccione. Al pasar el mouse, se muestra una información sobre herramientas con la expresión exacta de JSONPath (como $..libro[0].título) y al hacer clic en un nodo, se copia su JSONPath en el portapapeles para usarlo en el código. Esto es particularmente útil cuando se trabaja con documentos JSON grandes y necesita escribir lógica de extracción — navega hasta el valor que desea en el árbol y copia el JSONPath para pegarlo en su código usando una biblioteca JSONPath. La herramienta admite notación de puntos y notación de corchetes en la JSONPath generada, y puede incluir o excluir el operador de descenso recursivo dependiendo de si desea la ruta más específica (más profunda) o la ruta más general (usando .. para encontrar todos los nodos coincidentes)."
+    },
+    {
+      "q": "¿Cuáles son las limitaciones en el tamaño del archivo al ver JSON como un árbol?",
+      "a": "Para documentos JSON de hasta aproximadamente 5 MB, la vista de árbol se procesa completamente en su navegador con un rendimiento fluido. El visor utiliza una representación DOM eficiente con desplazamiento virtual para el área visible, por lo que el rendimiento sigue siendo bueno incluso con miles de nodos (solo se representan los nodos visibles). Para documentos de entre 5 y 20 MB, el análisis inicial puede tardar unos segundos, pero la navegación en el árbol sigue siendo fluida debido a la representación diferida. Los documentos que excedan los 20 MB pueden causar una desaceleración notable durante el análisis inicial y el procesamiento. Si encuentra problemas de rendimiento: use el límite de profundidad para mostrar solo los niveles superiores inicialmente, cargue el documento y contraiga inmediatamente las secciones que no necesita, o use la función de búsqueda para encontrar nodos relevantes sin expandir todo. Para análisis de registros extremadamente grandes (más de 100 MB), considere filtrar el JSON a través de herramientas de línea de comandos como jq antes de cargarlo en el visor."
+    },
+    {
+      "q": "¿Puedo editar datos JSON directamente dentro del visor de árbol?",
+      "a": "El visor de árboles es principalmente una herramienta de exploración de solo lectura diseñada para visualización y navegación en lugar de edición. Sin embargo, proporciona opciones de exportación para diferentes vistas: puede exportar el estado expandido/contraído actual como un texto JSON completo, copiar valores de nodo individuales al portapapeles, generar expresiones JSONPath para nodos seleccionados o descargar el JSON original con formato opcional. Para editar, el flujo de trabajo recomendado es: use el visor de árbol para comprender la estructura y ubicar el área que necesita modificar, copie la ruta JSONPath relevante y realice sus ediciones en el panel del editor JSON o en su IDE. Si necesita una experiencia de edición JSON completa, considere usar nuestra herramienta complementaria JSON Editor, que proporciona edición en línea con validación y formato en una interfaz combinada."
+    }
+  ],
+  "keywords": [
+    "visor de árboles json",
+    "visor json",
+    "visualizador json",
+    "explorador json",
+    "vista de árbol json",
+    "vista de estructura json",
+    "visor json interactivo",
+    "jerarquía json"
+  ],
+  "seoTitle": "Visor de árbol JSON",
+  "seoDescription": "JSON Tree Viewer es una herramienta de visualización interactiva que transforma los datos JSON sin procesar en una pantalla de árbol jerárquica y expandible para la…",
+  "seoKeywords": "visor de árboles json",
+  "examples": [
+    {
+      "input": "JSON: {\"a\":1,\"b\":{\"c\":2,\"d\":[1,2,3]}}",
+      "calculation": "Parse depth → Render expandable nodes → Show type icons",
+      "result": "Tree: root(object)→a(number:1), b(object)→c(number:2), d(array[3])"
+    },
+    {
+      "input": "Large JSON: 5 levels deep, 20 keys",
+      "calculation": "Lazy render → Collapse beyond level 2 → Show item count",
+      "result": "Collapsible tree with expand/collapse on each node"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Term Deposit & Savings Calculator",
+  "seoTitle": "FD & RD Calculator — Compound Interest",
+  "seoDescription": "Calculate term deposit and regular savings maturity. Compare lump-sum deposits vs periodic savings with compound interest.",
+  "seoKeywords": "term deposit calculator, savings calculator, compound interest, fixed deposit, recurring deposit, maturity calculator, interest calculator",
+  "intro": "Fixed Deposits and Recurring Deposits remain among the most popular savings instruments for conservative investors who prioritize capital protection over high returns. Our FD RD Calculator helps you accurately project the maturity amount and interest earnings for both Fixed Deposits where you invest a lump sum upfront and Recurring Deposits where you contribute a fixed amount every month. Whether you are comparing FD rates across different banks, planning a ladder of FDs for regular income, or figuring out how much your monthly RD contributions will grow into over 5 years, this calculator gives you precise numbers to plan your savings strategy.",
+  "whatIs": "A Fixed Deposit or FD is a financial instrument offered by banks and NBFCs where you deposit a lump sum amount for a fixed tenure at a predetermined interest rate, earning guaranteed returns that are typically higher than savings account interest. The interest can be cumulative, where you receive the entire amount at maturity, or non-cumulative, where you receive periodic interest payouts monthly or quarterly. FD interest is calculated using the compound interest formula A = P(1 + r/n)^(nt), where quarterly compounding is most common in India. For example, a Rs 1 lakh FD for 2 years at 7.5 percent annual interest with quarterly compounding yields approximately Rs 1,16,125 at maturity. A Recurring Deposit or RD works differently: you deposit a fixed amount every month for a chosen tenure, and each installment earns interest from the month of deposit until maturity. RD maturity value uses the formula MV = P x [((1 + r/n)^(nt) - 1) / (1 - (1 + r/n)^(-1/n))], where P is the monthly installment. For instance, Rs 2,000 monthly RD for 3 years at 7 percent interest matures to approximately Rs 80,826. Both FDs and RDs offer guaranteed returns but lock your money until maturity, and premature withdrawals attract penalties typically 0.5 to 1 percent below the applicable rate.",
+  "howToUse": [
+    "Choose whether you want to calculate for a Fixed Deposit with a lump sum amount or a Recurring Deposits with monthly contributions",
+    "Enter the principal amount for FD or the monthly installment amount for RD that you plan to invest or deposit",
+    "Input the annual interest rate offered by your bank or financial institution. Senior citizens often get 0.25 to 0.5 percent higher rates",
+    "Specify the investment tenure in months or years. FD tenures typically range from 7 days to 10 years, and RD from 6 months to 10 years",
+    "Select the compounding frequency if applicable, with quarterly compounding being standard for most bank FDs in India",
+    "Calculate to see the maturity amount, total interest earned, and a breakdown showing how your money grows over the deposit period"
+  ],
+  "faq": [
+    {
+      "q": "Which is better, FD or RD?",
+      "a": "FD is better if you have a lump sum available right now and want to maximize guaranteed returns. For the same amount, tenure, and rate, a one-time FD will earn slightly more than the equivalent RD because the entire principal starts earning interest immediately, whereas RD installments accrue interest gradually one month at a time. For example, Rs 1.2 lakh invested as FD for 1 year at 7 percent yields Rs 1,28,610, while Rs 10,000 monthly RD for the same period at the same rate yields Rs 1,24,570, a difference of over Rs 4,000. RD is the better choice for those who want to build a savings habit through monthly contributions and do not have a large lump sum available upfront. The choice ultimately depends on your cash flow situation and financial goals."
+    },
+    {
+      "q": "How is FD interest taxed?",
+      "a": "FD interest is fully taxable and added to your total income under the head Income from Other Sources, then taxed at your applicable income tax slab rate. This means if you fall in the 30 percent tax bracket, your effective post-tax return on a 7.5 percent FD drops to just 5.25 percent. Banks deduct TDS at 10 percent on FD interest exceeding Rs 40,000 per financial year per bank (Rs 50,000 for senior citizens). However, this TDS is just an advance tax deduction and you still need to pay the remaining tax liability when filing your ITR if your total income puts you in a higher slab. Tax-saver FDs with a 5-year lock-in offer a deduction of up to Rs 1.5 lakh under Section 80C, which can significantly improve your after-tax returns."
+    },
+    {
+      "q": "What happens if I break my FD before maturity?",
+      "a": "Premature FD withdrawal is allowed by most banks but comes with a penalty, typically 0.5 to 1 percent below the rate that was applicable for the actual period your deposit remained with the bank. If you booked a 2-year FD at 7.5 percent but withdraw after 1 year when the 1-year rate was 6.5 percent, you would earn only 5.5 percent to 6 percent after the penalty. Some banks offer sweep-in facilities that automatically break the minimum required amount when you need funds through linked savings accounts, keeping the rest of your FD intact. Liquid FDs and FDs with no penalty for premature withdrawal are also available at some banks, though they offer slightly lower interest rates than regular FDs."
+    },
+    {
+      "q": "Are FDs and RDs safe? What if the bank fails?",
+      "a": "Bank FDs and RDs in India are insured by DICGC, the Deposit Insurance and Credit Guarantee Corporation, up to Rs 5 lakh per depositor per bank. This means even if your bank fails, your principal and interest up to Rs 5 lakh are guaranteed by the government. Coverage includes savings accounts, FDs, RDs, and current accounts combined. For amounts above Rs 5 lakh, the safety depends on the financial health of the bank. Public sector banks like SBI, PNB, and Bank of Baroda are considered virtually risk-free due to government backing. Private sector banks like HDFC, ICICI, and Axis are well-regulated by RBI but do not carry explicit government guarantee beyond the Rs 5 lakh insurance limit. NBFC FDs, while offering higher returns, carry higher risk as they are not covered by DICGC insurance."
+    },
+    {
+      "q": "What is FD laddering and should I use it?",
+      "a": "FD laddering is a strategy where you split your investment across multiple FDs with different maturity dates instead of locking everything in one long-term FD. For example, instead of one Rs 5 lakh FD for 5 years, you create five FDs of Rs 1 lakh each maturing in 1, 2, 3, 4, and 5 years respectively. As each FD matures, you reinvest it for the longest tenure. This gives you liquidity every year while still earning higher long-term rates, and protects you from interest rate fluctuations. If rates rise, your maturing FDs can be reinvested at higher rates. If rates fall, you still have locked-in higher rates on your longer FDs. Laddering is particularly useful for retirees who need regular income and for anyone who wants a balance between FD returns and liquidity."
+    }
+  ],
+  "disclaimer": "This FD RD calculator provides estimates based on standard compound interest formulas for quarterly compounding as commonly used by Indian banks. Actual returns may vary based on the specific bank policies, compounding method, and applicable taxes. Interest rates used in calculations are for illustrative purposes and may differ from current market rates. Please consult your bank for exact maturity amounts and terms before making any deposit decisions.",
+  "keywords": [
+    "term deposit calculator",
+    "savings calculator",
+    "fixed deposit",
+    "recurring deposit",
+    "compound interest",
+    "maturity calculator",
+    "interest calculator",
+    "savings plan",
+    "deposit calculator",
+    "investment calculator",
+    "FD calculator",
+    "RD calculator",
+    "time deposit",
+    "savings growth",
+    "interest earnings"
+  ]
+}

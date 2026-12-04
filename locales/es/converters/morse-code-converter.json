@@ -1,0 +1,76 @@
+{
+  "title": "Convertidor de código Morse",
+  "seoTitle": "Convertidor de código Morse",
+  "seoDescription": "Convierte texto a código Morse o descifra Morse a texto. Cubre A-Z, 0-9 y . , ? !, con una barra por cada espacio. Elige la dirección y pulsa Convertir.",
+  "seoKeywords": [
+    "convertidor de código morse",
+    "convertidor de código morse en línea",
+    "convertidor de código morse gratuito",
+    "calculadora convertidora de código morse",
+    "herramienta convertidora de código morse",
+    "convertidor de código morse gratuito",
+    "convertidor de código morse en línea",
+    "calculadora de Morse",
+    "calculadora de código"
+  ],
+  "intro": "El código Morse es una de esas cosas que parecen una reliquia del pasado — hasta que te das cuenta de que todavía lo usan los radioaficionados, aparece en películas y juegos, y es una forma fascinante de entender la comunicación en su nivel más básico. El Convertidor de Código Morse te permite traducir texto a código Morse y viceversa al instante. Escribe un mensaje y obtén los puntos y rayas. Pega código Morse y obtén el texto descifrado. Ya sea que estés aprendiendo código Morse por diversión, preparándote para una insignia de explorador, trabajando en un rompecabezas o sala de escape, enviando un mensaje secreto a un amigo, o simplemente tengas curiosidad por saber cómo se ve tu nombre en puntos y rayas, esta herramienta lo hace fácil y accesible.",
+  "whatIs": "Un convertidor de código Morse traduce entre texto estándar y código Morse, un sistema de telecomunicación que codifica caracteres como secuencias de dos duraciones de señal diferentes llamadas puntos (señales cortas) y rayas (señales largas). Desarrollado en la década de 1830 por Samuel Morse y Alfred Vail para el telégrafo, el código Morse fue el principal medio de comunicación a larga distancia durante más de un siglo. Cada letra, número y signo de puntuación tiene una secuencia única de código Morse. Por ejemplo, SOS es ... --- ... (tres puntos, tres rayas, tres puntos), y la letra A es .- (punto-raya). El convertidor maneja el estándar completo de Código Morse Internacional, que incluye letras A-Z, dígitos 0-9 y puntuación común. Más allá de la simple conversión, entender el código Morse te da una visión de cómo funciona la comunicación binaria — es esencialmente el primer sistema de codificación digital, precediendo a las computadoras por más de cien años. La gente aprende código Morse para la licencia de radioaficionados (ham radio), interés histórico, señalización de emergencia (se puede transmitir solo con luz o sonido), resolución de acertijos y la simple satisfacción de dominar una habilidad única.",
+  "howToUse": [
+    "Selecciona la dirección de conversión: texto a código Morse (codificar) o código Morse a texto (decodificar).",
+    "Para codificar: escribe o pega tu mensaje en texto plano. La traducción a código Morse aparece instantáneamente debajo. Los puntos se muestran como puntos (.) y las rayas como guiones (-), con espacios separando letras y barras separando palabras.",
+    "Para decodificar: ingresa código Morse usando puntos (.) y rayas (-), separando letras con espacios y palabras con barras (/) o espacios dobles. El texto decodificado aparece instantáneamente.",
+    "Usa la función de reproducción de audio (si está disponible) para escuchar tu mensaje en código Morse como pitidos reales — esto ayuda con el aprendizaje y la verificación.",
+    "Copia el resultado para compartirlo. El código Morse codificado es excelente para pistas de acertijos, contenido de juegos o mensajes divertidos. El texto decodificado revela el mensaje oculto en cualquier código Morse que encuentres."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo memorizo el código Morse?",
+      "a": "Existen varios métodos populares. El método mnemotécnico asigna una palabra a cada letra, donde las sílabas con 'o' o 'ah' representan rayas y las sílabas con vocales cortas representan puntos. Por ejemplo, A (.-) podría ser 'al-igh' y B (-...) podría ser 'bea-u-ti-ful'. El método Koch es un enfoque más estructurado utilizado por los estudiantes de radioafición: comienzas con solo dos letras a toda velocidad, y una vez que puedes copiarlas con un 90% de precisión, agregas otra letra. Esto aumenta la velocidad gradualmente. Las aplicaciones de práctica y los sitios web que generan código Morse aleatorio para que lo copies también son muy efectivos. La mayoría de las personas pueden aprender el código Morse básico en unas pocas semanas de práctica regular."
+    },
+    {
+      "q": "¿Cómo se ve SOS en código Morse?",
+      "a": "SOS es ... --- ... — tres puntos, tres rayas, tres puntos. Fue elegido como la señal internacional de socorro en 1905 porque es inconfundible, fácil de transmitir y fácil de recordar. Contrariamente a la creencia popular, SOS no significa 'save our souls' ni 'save our ship' — fue elegido puramente por su distintivo patrón Morse. En código Morse, las tres señales cortas (S = ...) seguidas inmediatamente de tres señales largas (O = ---) y luego tres señales cortas nuevamente (S = ...) crean un patrón que difícilmente se confundirá con cualquier otra transmisión, incluso en malas condiciones."
+    },
+    {
+      "q": "¿Se sigue usando el código Morse hoy en día?",
+      "a": "Sí, el código Morse todavía se utiliza en varios contextos. Los operadores de radioaficionados (ham) lo usan regularmente, especialmente para comunicación de larga distancia a baja potencia donde las señales de voz serían demasiado débiles. Algunas fuerzas militares todavía lo enseñan como método de comunicación de respaldo. La aviación utiliza identificadores en código Morse para balizas de navegación. Y aparece con frecuencia en el entretenimiento — videojuegos, películas, programas de televisión y salas de escape a menudo incluyen acertijos en código Morse. Más allá del uso práctico, la gente aprende código Morse por el desafío intelectual y la conexión con la historia de las comunicaciones. También es útil para la accesibilidad, ya que el código Morse se puede usar como método de entrada alternativo para personas con movilidad limitada."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre el Código Morse Americano y el Internacional?",
+      "a": "El Código Morse Americano fue la versión original desarrollada en la década de 1840, utilizada principalmente en Estados Unidos para la comunicación ferroviaria y telegráfica. El Código Morse Internacional (también llamado Morse Continental) es la versión estandarizada utilizada en todo el mundo hoy en día. La principal diferencia radica en cómo se manejan las rayas y los espacios. El Morse Americano tiene tiempos diferentes para algunos caracteres e incluye una 'raya larga' para la letra L y una 'raya corta' para la letra T. El Morse Internacional simplificó estos aspectos y estandarizó los tiempos. A efectos prácticos hoy en día, cuando la gente dice 'código Morse', se refiere al Código Morse Internacional. El Morse Americano tiene principalmente interés histórico."
+    },
+    {
+      "q": "¿Se puede transmitir el código Morse sin equipo especial?",
+      "a": "Absolutamente. El código Morse se puede transmitir usando cualquier cosa que pueda producir una señal de encendido/apagado: una linterna (encendido = raya, destello breve = punto), un silbato (soplo largo = raya, pitido corto = punto), golpear una superficie, encender y apagar un interruptor de luz, o incluso parpadear los ojos. Esta simplicidad es lo que hace que el código Morse sea tan valioso para situaciones de emergencia — si estás varado y tienes alguna forma de producir una señal repetitiva, puedes enviar SOS (... --- ...) para llamar la atención. Los pilotos, marineros, excursionistas y personal militar a menudo aprenden código Morse específicamente por esta razón. Cualquier dispositivo que pueda encenderse y apagarse siguiendo un patrón controlado puede transmitir código Morse."
+    }
+  ],
+  "keywords": [
+    "convertidor de código morse",
+    "convertidor de código morse en línea",
+    "convertidor de código morse gratuito",
+    "calculadora convertidora de código morse",
+    "herramienta convertidora de código morse",
+    "convertidor gratuito de código morse",
+    "convertidor en línea de código morse",
+    "calculadora morse",
+    "calculadora de código",
+    "traductor de código morse en línea",
+    "codificador decodificador de código morse",
+    "convertidor de alfabeto morse",
+    "traductor de puntos y rayas",
+    "herramienta de código morse internacional",
+    "herramienta web gratuita"
+  ],
+  "examples": [
+    {
+      "input": "Texto: SOS",
+      "calculation": "S → ...; O → - - -; S → ...",
+      "result": "... --- ..."
+    },
+    {
+      "input": "Texto: Hola Mundo",
+      "calculation": "Convierta cada carácter al código Morse, espacio entre letras",
+      "result": ".... . .-.. .-.. --- / .-- --- .-. .-.. -.."
+    }
+  ]
+}

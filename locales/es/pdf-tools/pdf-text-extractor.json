@@ -1,0 +1,59 @@
+{
+  "title": "Extractor de Texto PDF",
+  "seoTitle": "Extractor de Texto PDF",
+  "seoDescription": "Extractor de texto PDF en línea gratuito. Extraiga el contenido de texto de archivos PDF al instante. Copie o descargue el texto extraído sin software.",
+  "seoKeywords": "extractor de texto PDF, extraer texto de PDF, PDF a texto, extracción de texto PDF, obtener texto de PDF, extractor de PDF en línea",
+  "intro": "Extraiga texto de archivos PDF al instante con nuestro extractor de texto PDF gratuito en línea. Extraiga todo el contenido de texto de sus documentos PDF para edición, análisis o reutilización, todo procesado localmente en su navegador para total privacidad.",
+  "whatIs": "El Extractor de Texto PDF es una herramienta en línea que lee y extrae todo el contenido de texto de documentos PDF. Procesa PDF basados en texto (no imágenes escaneadas) y produce texto limpio y legible. La herramienta admite la extracción de todas las páginas o rangos de páginas específicos, con opciones para conservar el formato original o generar texto plano. Maneja múltiples idiomas, caracteres especiales y diversas codificaciones de fuente. Toda la extracción ocurre localmente en su navegador, asegurando que el contenido de su documento permanezca privado y seguro.",
+  "howToUse": [
+    "Abre el Extractor de Texto PDF en tu navegador.",
+    "Cargue su archivo PDF arrastrando y soltando o haciendo clic en el área de carga.",
+    "Seleccione opciones de extracción: todas las páginas o rango de páginas personalizado.",
+    "Elige el formato de salida: texto plano o formato preservado.",
+    "Haga clic en 'Extraer texto' para comenzar el procesamiento.",
+    "Copie el texto extraído al portapapeles o descárguelo como un archivo .txt."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo extraer texto de PDFs escaneados?",
+      "a": "No, esta herramienta solo extrae texto de PDFs basados en texto. Los PDFs escaneados contienen imágenes de texto y requieren tecnología OCR (Reconocimiento Óptico de Caracteres) para extraer el contenido de texto."
+    },
+    {
+      "q": "¿Conserva el formato y el diseño?",
+      "a": "La herramienta ofrece dos modos: texto plano (elimina todo el formato) y formato preservado (mantiene la estructura de párrafos y el diseño básico). Los diseños complejos, como el texto en varias columnas, pueden no extraerse perfectamente."
+    },
+    {
+      "q": "¿Qué idiomas son compatibles?",
+      "a": "La herramienta admite la extracción de texto en todos los idiomas, incluidos inglés, chino, japonés, coreano, árabe y otros idiomas compatibles con Unicode."
+    },
+    {
+      "q": "¿Hay un límite de tamaño de archivo?",
+      "a": "La herramienta puede procesar archivos PDF de cualquier tamaño, limitado por la memoria disponible de su navegador. Los documentos muy grandes (más de 100 páginas) pueden tardar más en procesarse."
+    },
+    {
+      "q": "¿Puedo extraer texto solo de páginas específicas?",
+      "a": "Sí, puedes especificar rangos de páginas (por ejemplo, '1-5, 10, 15-20') para extraer texto solo de esas páginas. Esto es útil para documentos grandes donde necesitas secciones específicas."
+    }
+  ],
+  "keywords": [
+    "extraer texto de PDF",
+    "PDF a texto",
+    "extracción de texto de PDF",
+    "obtener texto de PDF",
+    "extractor de texto de PDF",
+    "extractor de texto de PDF en línea",
+    "copiar texto de PDF"
+  ],
+  "examples": [
+    {
+      "input": "Archivo: contract.pdf (12 páginas)",
+      "calculation": "Extraer todas las capas de texto",
+      "result": "contract.txt (texto completo, 3.420 palabras)"
+    },
+    {
+      "input": "Archivo: form.pdf (1 página)",
+      "calculation": "Extraer valores de campo de formulario",
+      "result": "form.txt (todos los nombres de campo + valores)"
+    }
+  ]
+}

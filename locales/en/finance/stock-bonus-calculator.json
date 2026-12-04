@@ -1,0 +1,57 @@
+{
+  "title": "Stock Bonus & Rights Calculator",
+  "seoTitle": "Stock Bonus & Rights Calculator",
+  "seoDescription": "Calculate stock bonus shares, rights issue impact and ex-rights price instantly. Free stock distribution calculator for investors.",
+  "intro": "If your company offers stock bonuses, restricted stock units, or equity compensation as part of your package, you're dealing with a form of pay that can be incredibly valuable but also comes with vesting schedules, tax implications, and market risk that your regular salary doesn't have. A stock bonus calculator helps you understand exactly what your equity grants are worth today, how much they might be worth at various future prices, and what you'll actually take home after taxes when they vest or you exercise them. Whether you're evaluating a new hire equity grant, trying to decide whether to hold or sell shares after they vest, or planning your tax strategy around a big vesting event, this tool puts real numbers to what can otherwise feel confusing. It handles RSUs, stock options, employee stock purchase plans, and performance shares, showing you the pre-tax and post-tax value so you can make informed decisions about your equity compensation.",
+  "whatIs": "A stock bonus calculator estimates the current and future value of equity compensation including restricted stock units, incentive stock options, non-qualified stock options, and employee stock purchase plan shares. For RSUs, the value is straightforward: when the shares vest, they're taxed as ordinary income based on the stock's fair market value on the vesting date. If you receive 100 RSUs and the stock price at vesting is $50 per share, you have $5,000 of taxable income, which might be taxed at your marginal federal rate of 22 to 32 percent plus state tax and payroll taxes. After taxes, your net value might be around $3,200 to $3,500 depending on your tax situation. For stock options, the calculation is different. Incentive stock options have the potential for favorable tax treatment if you hold them for the required period, while non-qualified stock options are taxed at ordinary income rates when exercised. The spread between the exercise price and the market price at exercise is your taxable gain. The calculator factors in the exercise price, current market price, number of shares, vesting schedule, expected stock price growth, tax rates, and whether the options are ISOs or NSOs. It shows you the break-even stock price where exercising becomes profitable, the after-tax profit at various price levels, and the impact of different selling strategies. For someone with 1,000 options at a $20 exercise price and a current stock price of $45, the pre-tax spread is $25 per share or $25,000 total. After taxes at a combined 40 percent rate, the net proceeds would be around $15,000 if exercised and sold immediately.",
+  "howToUse": [
+    "Select the type of equity compensation you have, such as RSUs, incentive stock options, non-qualified stock options, or ESPP shares.",
+    "Enter the number of shares or units granted, the grant price or exercise price, and the current market price of the stock.",
+    "Input your vesting schedule including the total vesting period, how much has already vested, and any cliff period before vesting begins.",
+    "Provide your estimated tax rates including federal income tax, state income tax, and payroll taxes that will apply when shares vest or options are exercised.",
+    "Review the current value at today's price, projected value at various future stock prices, tax liability estimates, and net after-tax proceeds."
+  ],
+  "faq": [
+    {
+      "q": "How are RSUs taxed when they vest?",
+      "a": "RSUs are taxed as ordinary income in the year they vest, based on the fair market value of the shares on the vesting date. Your employer is required to withhold taxes, often by selling a portion of the shares to cover the tax obligation, which is called sell-to-cover. The withheld amount typically covers federal supplemental withholding at 22 percent, Social Security up to the wage base, Medicare, and applicable state taxes. If your actual tax rate is higher than the supplemental withholding rate, you may owe additional tax when you file your return."
+    },
+    {
+      "q": "What happens to my stock options if I leave the company?",
+      "a": "When you leave a company, your unvested options are typically forfeited immediately. Your vested options usually have a limited exercise window, often 90 days from your departure date, after which they expire worthless. This is why it's important to understand your vesting schedule and plan accordingly. If you have a significant number of vested options with intrinsic value, you'll need to decide whether to exercise them before the window closes, which requires cash to pay the exercise price and potentially a large tax bill."
+    },
+    {
+      "q": "Should I sell my RSUs as soon as they vest or hold them?",
+      "a": "This depends on your financial situation, your outlook for the company's stock, and your risk tolerance. Selling immediately after vesting converts the equity to cash and eliminates the risk of the stock price dropping. However, if you believe the stock will appreciate significantly, holding could result in larger gains. The risk is that a single company's stock can be volatile, and having too much of your net wealth concentrated in employer stock means if the company struggles, both your job and your investments suffer. Many financial advisors recommend diversifying by selling RSUs at vest."
+    },
+    {
+      "q": "What is the difference between ISOs and NSOs?",
+      "a": "Incentive stock options can qualify for favorable tax treatment where the spread at exercise isn't taxed as ordinary income but instead is subject to capital gains tax when you eventually sell the shares, provided you meet a holding period of at least one year from exercise and two years from grant. Non-qualified stock options don't qualify for this treatment and the spread at exercise is taxed as ordinary income plus payroll taxes in the exercise year. ISOs can also trigger alternative minimum tax, which complicates tax planning, so it's wise to model your specific situation with a tax professional."
+    },
+    {
+      "q": "How do employee stock purchase plans work and what's the value?",
+      "a": "ESPPs allow you to purchase company stock at a discount, typically 5 to 15 percent below market price, through payroll deductions over an offering period. The value comes from the immediate discount, and depending on the plan structure, there may be a lookback feature that prices your purchase based on the lower of the starting or ending stock price during the offering period. The discount portion is generally taxed as ordinary income, while any additional gain above the discount is taxed as capital gains when you sell. ESPPs often represent one of the highest return, lowest risk components of equity compensation."
+    }
+  ],
+  "disclaimer": "This calculator provides estimates for informational purposes only and should not be considered financial, tax, or investment advice. Actual equity compensation values, tax implications, and market outcomes vary significantly. Stock values fluctuate and past performance does not guarantee future results. Please consult qualified financial advisors and tax professionals for personalized guidance.",
+  "keywords": [
+    "stock bonus calculator",
+    "rights issue calculator",
+    "bonus shares calculator",
+    "ex-rights price calculator",
+    "stock distribution calculator",
+    "equity dilution calculator",
+    "scrip dividend calculator",
+    "stock split impact calculator",
+    "shareholder bonus calculator",
+    "capitalization issue calculator",
+    "rights offering calculator",
+    "share bonus ratio calculator",
+    "post-issue stock price",
+    "stock dividend calculator",
+    "ex-right market value",
+    "bonus issue impact",
+    "investment portfolio calculator",
+    "equity restructuring tool"
+  ]
+}

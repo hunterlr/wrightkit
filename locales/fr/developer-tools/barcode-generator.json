@@ -1,0 +1,61 @@
+{
+  "title": "Générateur de Codes à Barres",
+  "intro": "Barcode Generator est un outil en ligne gratuit qui crée instantanément dans votre navigateur des codes-barres Code 39 et EAN-13 réellement scannables. Le Code 39 convient aux étiquettes d'inventaire, aux étiquettes d'actifs et aux codes de suivi internes, tandis que l'EAN-13 est le code-barres standard des produits de détail vendus dans le monde entier. L'outil utilise de vrais encodeurs : Code 39 avec la table standard de motifs étroits/larges et les caractères de début/fin *, et EAN-13 avec calcul et validation automatiques du chiffre de contrôle. Vous pouvez télécharger le résultat en SVG, PNG ou JPEG. Tout est traité côté client — aucune image ni donnée ne quitte votre ordinateur, ce qui le rend sûr pour générer des codes-barres de produits, des étiquettes d'inventaire et des étiquettes d'actifs.",
+  "whatIs": "Un code-barres est une représentation lisible par machine de données à l'aide de motifs de lignes parallèles. Le générateur de codes-barres convertit votre saisie en une image de code-barres scannable, imprimable sur des produits, des emballages, des documents ou des étiquettes.\n\nDeux symbologies sont prises en charge :\n- Code 39 : encode les chiffres, les lettres majuscules (les minuscules sont converties automatiquement), l'espace et les symboles - . $ / + %, jusqu'à 30 caractères. Chaque caractère utilise le motif standard à 9 éléments étroits/larges avec un rapport 3:1, encadré par les caractères de début/fin *. Couramment utilisé pour les étiquettes d'inventaire, les étiquettes d'actifs et les applications industrielles.\n- EAN-13 : le code-barres de détail standard à 13 chiffres utilisé dans le monde entier. Saisissez 12 chiffres et le chiffre de contrôle est calculé automatiquement, ou saisissez 13 chiffres et le chiffre de contrôle est validé. L'encodage utilise les tables de codes L/G/R standard, la table de parité du premier chiffre et les motifs de garde 101 / 01010 / 101 (95 modules au total).\n\nLes autres symbologies telles que Code 128, QR Code et UPC-A ne sont pas proposées par cet outil.\n\nFonctionnement de la sortie :\n- Le code-barres est rendu sous forme d'un véritable SVG, barres noires sur fond blanc, avec la valeur lisible par l'homme et le nom de la symbologie en dessous.\n- Téléchargements : SVG (vectoriel), PNG et JPEG (tous deux rendus en résolution 2x avec le texte lisible par l'homme inclus).\n- L'image exportée n'inclut pas de zone de garde. Lors de la mise en page ou de l'impression, laissez un espace blanc autour du code : au moins 10 largeurs de module étroit de chaque côté pour le Code 39, et 11 modules à gauche et 7 à droite pour l'EAN-13.\n\nLes codes-barres sont utilisés dans tous les secteurs : systèmes de point de vente, suivi des stocks en entrepôt, identification des patients dans les hôpitaux, acheminement des bagages et billetterie événementielle. La capacité de générer des codes-barres précis et conformes aux normes est essentielle pour les développeurs qui créent des systèmes de gestion des stocks, des plates-formes de commerce électronique ou toute application devant produire ou vérifier des données de codes-barres.\n\nLes encodeurs suivent les spécifications standard Code 39 et EAN-13 et ont été vérifiés par rapport à des valeurs de référence connues ; la sortie fonctionne donc avec les lecteurs de codes-barres commerciaux et les applications de scan sur smartphone.",
+  "howToUse": [
+    "Saisissez la valeur à encoder dans le champ Enter Value. Pour le Code 39, vous pouvez utiliser des chiffres, des lettres majuscules (les minuscules sont converties automatiquement), des espaces et les symboles - . $ / + %, jusqu'à 30 caractères. Pour l'EAN-13, le champ n'accepte que des chiffres, jusqu'à 13.",
+    "Choisissez la symbologie dans le menu déroulant Type : Code 39 pour les étiquettes alphanumériques d'inventaire et d'actifs, ou EAN-13 pour les numéros de produits de détail.",
+    "Vérifiez l'aperçu en temps réel. L'outil valide votre saisie au fur et à mesure : l'EAN-13 accepte 12 chiffres (le chiffre de contrôle est calculé automatiquement) ou 13 chiffres avec un chiffre de contrôle valide ; toute autre saisie affiche un message d'erreur au lieu d'un code-barres. Le code-barres généré s'affiche sur fond blanc avec la valeur lisible par l'homme et le nom de la symbologie en dessous ; pour l'EAN-13, l'étiquette affiche le numéro complet à 13 chiffres, chiffre de contrôle inclus.",
+    "Téléchargez le code-barres dans le format de votre choix. Choisissez PNG pour une utilisation et une impression générales, SVG pour une sortie vectorielle évolutive qui reste nette à n'importe quelle résolution, ou JPEG pour des fichiers de plus petite taille.",
+    "Imprimez le code-barres téléchargé sur des étiquettes autocollantes, des emballages de produits ou des documents. Test scannez le code-barres imprimé avec une application pour smartphone ou un lecteur de codes-barres pour vérifier l'exactitude avant la production en série."
+  ],
+  "faq": [
+    {
+      "q": "Quels formats de codes-barres sont pris en charge ?",
+      "a": "Deux symbologies : Code 39 et EAN-13. Le Code 39 encode les chiffres, les lettres majuscules, l'espace et - . $ / + % (jusqu'à 30 caractères) ; il est largement utilisé pour les étiquettes d'inventaire, les étiquettes d'actifs et les applications industrielles. L'EAN-13 est le code-barres de détail standard à 13 chiffres, avec chiffre de contrôle calculé ou validé automatiquement. Les autres formats tels que Code 128, QR Code, UPC-A, EAN-8 et ITF-14 ne sont pas proposés par cet outil."
+    },
+    {
+      "q": "Quelle est la quantité maximale de données que je peux encoder ?",
+      "a": "Le Code 39 accepte jusqu'à 30 caractères de son jeu pris en charge (chiffres, lettres majuscules, espace et - . $ / + %) ; une valeur plus longue produit simplement un code-barres plus large. L'EAN-13 est fixé à 13 chiffres : saisissez-en 12 et le chiffre de contrôle est ajouté automatiquement, ou saisissez les 13 et le chiffre de contrôle est validé. Pour encoder des URL ou un texte plus long, il faudrait une symbologie 2D comme le QR Code, que cet outil ne génère pas."
+    },
+    {
+      "q": "Mon code-barres fonctionnera-t-il avec les scanners standard ?",
+      "a": "Oui. Les encodeurs utilisent la table de motifs standard du Code 39 (rapport large/étroit 3:1, caractères de début/fin *) ainsi que les tables L/G/R, la table de parité et les motifs de garde standard de l'EAN-13, vérifiés par rapport à des valeurs de référence connues. Un point à gérer vous-même : l'image exportée n'a pas de zone de garde, laissez donc un espace blanc autour du code-barres à l'impression — au moins 10 largeurs de module étroit de chaque côté pour le Code 39, et 11 modules à gauche / 7 à droite pour l'EAN-13. Nous recommandons de tester un échantillon imprimé avec un scanner ou une application smartphone avant de produire de grandes quantités."
+    },
+    {
+      "q": "Puis-je changer les couleurs du code-barres ?",
+      "a": "Non — cet outil rend toujours des barres noires sur fond blanc, la combinaison optimale pour la fiabilité de lecture. Il n'y a aucun réglage de couleur, de taille ou de police. Si vous modifiez vous-même le fichier exporté, conservez des barres sombres sur fond clair : certains scanners lisent mal les codes-barres inversés (clair sur foncé), et de nombreux scanners laser ne détectent pas les barres rouges car ils éclairent en lumière rouge."
+    },
+    {
+      "q": "Cet outil est-il adapté à l'étiquetage des produits commerciaux?",
+      "a": "Cet outil génère des images de codes à barres adaptées à des fins de conception et de test. Pour les produits de détail officiels vendus en magasin, vous devez obtenir un préfixe d'entreprise unique auprès de GS1 (l'organisation mondiale de normalisation des codes à barres) et générer des codes en fonction de leurs spécifications. L'utilisation de nombres aléatoires pour les produits commerciaux entraînera des échecs de paiement. Pour les systèmes d'inventaire internes, les balises d'actifs ou les cas d'utilisation non liés à la vente au détail, ce générateur fonctionne parfaitement."
+    }
+  ],
+  "keywords": [
+    "générateur de codes à barres",
+    "le code qr",
+    "CUP",
+    "ane13",
+    "code128"
+  ],
+  "seoTitle": "Générateur de Codes à Barres",
+  "seoDescription": "Générez gratuitement des codes-barres Code 39 et EAN-13 en ligne. Encodage réel avec chiffre de contrôle EAN-13 automatique. Téléchargez en SVG, PNG ou JPEG.",
+  "seoKeywords": "générateur de code à barres, générateur de code qr, code à barres upc, générateur ean13, code à barres code128, créateur de codes à barres gratuit, code à barres en ligne",
+  "examples": [
+    {
+      "input": "Valeur: 5901234123457 (EAN-13)",
+      "calculation": "Encode 13 digits → Add start/mid/stop guards → Generate bars",
+      "result": "Image de code à barres EAN-13 + lisible par l'homme 5901234123457"
+    },
+    {
+      "input": "Valeur: 123456789012 (CUP-A)",
+      "calculation": "12-digit encoding → Checksum calculation → Bar pattern",
+      "result": "UPC-Un code à barres avec chiffre de contrôle 8"
+    },
+    {
+      "input": "Valeur: Hello123 (Code128)",
+      "calculation": "ASCII to Code128 encoding → Start code B → Checksum",
+      "result": "Code à barres Code128 pour le texte alphanumérique"
+    }
+  ]
+}

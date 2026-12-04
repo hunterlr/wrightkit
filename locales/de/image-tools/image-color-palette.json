@@ -1,0 +1,49 @@
+{
+  "title": "Bildfarbpalette",
+  "seoTitle": "Bildfarbpalette",
+  "seoDescription": "Kostenloses Online-Tool zur Bildfarbpalette – dominante Farben aus jedem Bild extrahieren. Klicken zum Auswählen, HEX/RGB/HSL-Werte.",
+  "seoKeywords": "Bildfarbpalette, Farbauswahl aus Bild, Farben extrahieren, dominante Farben, Canvas-API",
+  "intro": "Extrahieren Sie dominante Farben aus Bildern mit unserem kostenlosen Online-Tool zur Bildfarbpalette. Klicken Sie auf einen beliebigen Teil eines Bildes, um sofort Farbwerte in den Formaten HEX, RGB und HSL zu erhalten. Erstellen Sie eine vollständige Palette dominanter Farben.",
+  "whatIs": "Bildfarbpalette analysiert Bilder, um dominante Farben und einzelne Pixelfarben zu extrahieren. Mit Klick-auswählen erhalten Sie präzise Farbwerte von jedem Punkt. Erzeugt automatisch eine Palette der häufigsten Farben.",
+  "howToUse": [
+    "Öffnen Sie das Bildfarbpaletten-Werkzeug in Ihrem Browser.",
+    "Laden Sie Ihr Bild hoch.",
+    "Klicken Sie irgendwo auf das Bild, um eine Farbe auszuwählen.",
+    "Ausgewählte Farbe in HEX, RGB und HSL anzeigen.",
+    "Erstelle eine automatische Palette dominanter Farben."
+  ],
+  "faq": [
+    {
+      "q": "Wie funktioniert die Farbextraktion?",
+      "a": "Verwendet die Canvas-API, um Pixeldaten auszulesen und RGBA in HEX/RGB/HSL umzuwandeln."
+    },
+    {
+      "q": "Wie viele Farben in der Palette?",
+      "a": "Standardmäßig 8 dominante Farben, einstellbar von 4 bis 16."
+    },
+    {
+      "q": "Kann ich Farbwerte kopieren?",
+      "a": "Ja, klicke auf ein beliebiges Farbfeld, um HEX in die Zwischenablage zu kopieren."
+    }
+  ],
+  "keywords": [
+    "Bildfarbpalette",
+    "Farbauswahl aus Bild",
+    "Farben aus Foto extrahieren",
+    "dominante Farben",
+    "Farbpaletten-Generator",
+    "Online-Bildtool"
+  ],
+  "examples": [
+    {
+      "input": "Bild: sunset.png (1920×1080)",
+      "calculation": "Dominante Farben extrahieren (k-means Clustering)",
+      "result": "#FF6B35, #2E4057, #F7C331, #8FB8DE, #4C5C68"
+    },
+    {
+      "input": "Bild: logo.png (512×512)",
+      "calculation": "Dominante Farben extrahieren (k-means Clustering)",
+      "result": "#3366CC, #99CCFF, #0D47A1, #B3D4FF"
+    }
+  ]
+}

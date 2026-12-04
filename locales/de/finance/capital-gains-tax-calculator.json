@@ -1,0 +1,80 @@
+{
+  "title": "Kapitalertragsteuerrechner",
+  "seoTitle": "Kapitalertragsteuerrechner",
+  "seoDescription": "Berechnen Sie Ihre Kapitalgewinnsteuerschuld für Aktien, Investmentfonds, Immobilien und andere Vermögenswerte.",
+  "seoKeywords": "Kapitalgewinnsteuerrechner, kurzfristige Kapitalgewinne, langfristige Kapitalgewinne, LTCG-Steuer, STCG-Steuer, Befreiung von Kapitalgewinnen, Befreiung von Abschnitt 54, Abschnitt 54 EG, Indexierungsleistung, Anschaffungskosten, Stempelsteuerwert, LTCG-Aktien, Gewinne aus Schuldtiteln, Immobilienkapitalgewinne, Kryptosteuer",
+  "intro": "Verkaufen Sie Aktien, Investmentfonds, Immobilien oder andere Vermögenswerte und fragen Sie sich, wie viel Steuern Sie auf den Gewinn schulden? Unser Kapitalertragsteuerrechner ermöglicht Ihnen eine schnelle und genaue Berechnung Ihrer Kapitalertragsteuerpflicht - unabhängig davon, ob es sich um kurzfristige oder langfristige Gewinne handelt. Geben Sie einfach Ihren Verkaufserlös, die Anschaffungskosten, die Haltedauer und den Asset-Typ ein. Der Rechner ermittelt automatisch, ob Ihr Gewinn kurzfristig oder langfristig ist, basierend auf der Anlageklasse, wendet den korrekten Steuersatz an und zeigt Ihnen Ihre gesamte zu zahlende Steuer an. Egal, ob Sie ein Aktieninvestor sind, der Gewinne bucht, ein Hausbesitzer, der Immobilien verkauft, oder ein Investmentfondsinvestor, der Anteile einlöst, dieses Tool hilft Ihnen bei der Planung Ihrer Steuerschuld, bevor Sie einreichen. Es werden auch verfügbare Ausnahmen gemäß den Abschnitten 54, 54EC und 54F hervorgehoben, die Ihre Steuerbelastung erheblich verringern oder sogar beseitigen könnten.",
+  "whatIs": "Kapitalgewinnsteuer ist die Steuer, die Sie auf den Gewinn zahlen, der durch den Verkauf eines Kapitalvermögens erzielt wird — wie Aktien, Investmentfonds, Immobilien, Gold oder Anleihen. Der Gewinn errechnet sich aus der Differenz zwischen dem Verkaufspreis und dem Kaufpreis (bereinigt um Verbesserungskosten und Anschaffungskosten). Kapitalgewinne werden basierend auf der Haltedauer in zwei Kategorien eingeteilt: Kurzfristige Kapitalgewinne (STCG) und langfristige Kapitalgewinne (LTCG). Die Haltedauer variiert je nach Vermögenswerttyp: Für börsennotierte Aktien und Aktienfonds beträgt sie 12 Monate (länger gehaltene Gewinne sind LTCG); Für Schuldtitelfonds und Anleihen sind es je nach Vermögenswert 24-36 Monate; Für Immobilien und nicht börsennotierte Aktien sind es 24 Monate (verlängert von 36 Monaten in den letzten Budgets); Für Gold und andere Vermögenswerte sind es 36 Monate. STCG auf börsennotiertes Eigenkapital wird mit 20% besteuert (Abschnitt 111A), während LTCG auf Eigenkapital über Rs 1,25 Lakh pro Jahr mit 12,5% (Abschnitt 112A) ohne Indexierung besteuert wird. Bei Nicht-Aktien-Vermögenswerten wird STCG zu Ihrem Einkommen addiert und mit Ihrem Slab-Satz besteuert, während LTCG ohne Indexierung mit 12,5% besteuert wird (für die meisten Vermögenswerte nach dem Geschäftsjahr 2024-25). Die Indexierung — die Ihre Anschaffungskosten anhand des Kosteninflationsindex (CII) an die Inflation anpasst — war bis zum Geschäftsjahr 2023-24 bei LTCG für Nicht-Aktienanlagen verfügbar, wurde jedoch für die meisten Anlagen ab dem Geschäftsjahr 2024-25 entfernt und durch eine pauschale Rate von 12,5% ersetzt. Ausnahmen sind verfügbar: Abschnitt 54 (Reinvestition von Wohnimmobiliengewinnen in eine andere Wohnimmobilie), Abschnitt 54EC (Anlage in bestimmte Anleihen bis zu Rs 50 Lakh), Abschnitt 54F (Reinvestition von Verkaufserlösen von Nicht-Immobilienvermögen in Wohnimmobilien) und die grundlegende Freigrenze von Rs 1,25 Lakh pro Jahr auf Aktien LTCG. Das Verständnis dieser Regeln hilft Ihnen, Ihre Verkäufe strategisch zu planen und Ihre Steuerschuld zu minimieren.",
+  "howToUse": [
+    "Wählen Sie den von Ihnen verkauften Anlagetyp aus: börsennotierte Aktien, Aktienfonds, Schuldtitelfonds, Immobilien, Gold, Anleihen oder andere Kapitalanlagen",
+    "Geben Sie den Verkaufserlös ein (Gesamtbetrag aus dem Verkauf, abzüglich etwaiger Makler- oder Transaktionsgebühren)",
+    "Geben Sie die Anschaffungskosten ein (ursprüngliche Anschaffungskosten einschließlich Maklergebühren, Stempelsteuer und etwaiger Verbesserungskosten, die während des Eigentums anfallen)",
+    "Geben Sie das Kaufdatum und das Verkaufsdatum ein — der Rechner ermittelt automatisch, ob Ihr Gewinn kurzfristig oder langfristig ist, basierend auf den Regeln für die Haltedauer der Anlageklasse",
+    "Geben Sie gegebenenfalls die Freistellungsbeträge ein, die Sie in Anspruch nehmen möchten: Abschnitt 54 (Wiederanlage von Immobilien), Abschnitt 54EC (Anlage in Anleihen) oder Abschnitt 54F (Reinvestition von Vermögenswerten, die keine Immobilien sind)",
+    "Überprüfen Sie die vollständige Aufschlüsselung: Ihr Kapitalgewinnbetrag, der anwendbare Steuersatz, die Steuerschuld vor Befreiungen, die beanspruchte Befreiung und die zu zahlende Endsteuer — alles wird übersichtlich für Ihre Einreichungsreferenz angezeigt"
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen kurzfristigen und langfristigen Kapitalgewinnen?",
+      "a": "Die Unterscheidung basiert darauf, wie lange Sie den Vermögenswert gehalten haben, bevor Sie ihn verkauft haben. Bei börsennotierten Aktien und aktienorientierten Investmentfonds sind Gewinne aus Vermögenswerten, die länger als 12 Monate gehalten werden, langfristig; 12 Monate oder weniger sind kurzfristig. Für Immobilien und nicht börsennotierte Aktien beträgt die Schwelle 24 Monate. Für Gold, Schuldtitelfonds und andere Vermögenswerte sind es 36 Monate. Kurzfristige Gewinne werden in der Regel zu höheren Sätzen besteuert (20% für Aktien-STCG gemäß Abschnitt 111A oder Ihr Einkommensteuersatz für Nicht-Aktien-STCG), während langfristige Gewinne von niedrigeren Sätzen profitieren (12,5% für die meisten LTCG nach dem Geschäftsjahr 2024-25). Die Haltedauer wird vom Kaufdatum bis zum Verkaufsdatum berechnet, und für Bonusaktien, Bezugsrechtsemissionen und geerbtes Eigentum gelten andere Regeln."
+    },
+    {
+      "q": "Wie wird die Kapitalertragsteuer beim Verkauf von Immobilien berechnet?",
+      "a": "Wenn Sie eine Wohn- oder Gewerbeimmobilie verkaufen, die länger als 24 Monate gehalten wird, ist der Gewinn langfristig und wird mit 12,5% besteuert (ohne Indexierung ab dem Geschäftsjahr 2024-25). Der Gewinn berechnet sich wie folgt: Verkaufsgegenleistung minus (indexierte Anschaffungskosten + Verbesserungskosten + Übertragungskosten). Zuvor reduzierte die Indexierung anhand des Kosteninflationsindex (CII) die zu versteuernden Gewinne erheblich, indem die Anschaffungskosten auf aktuelle Werte angehoben wurden. Ab dem Geschäftsjahr 2024-25 wird die Indexierungsleistung für die meisten Vermögenswerte gestrichen und durch einen Pauschalsatz von 12,5% ersetzt. Sie können eine Befreiung gemäß Abschnitt 54 beantragen, indem Sie die Kapitalgewinne (unter bestimmten Bedingungen) in bis zu zwei Wohnimmobilien reinvestieren, oder gemäß Abschnitt 54EC, indem Sie innerhalb von 6 Monaten nach dem Verkauf bis zu Rs 50 Lakh in REC- oder NHAI-Anleihen investieren."
+    },
+    {
+      "q": "Gibt es eine Befreiung von langfristigen Kapitalgewinnen?",
+      "a": "Ja, es gibt mehrere Ausnahmen. Gemäß Abschnitt 112A ist LTCG für börsennotierte Aktien und Aktienfonds bis zu Rs 1,25 Lakh pro Geschäftsjahr völlig steuerfrei. Gewinne über dieser Schwelle werden mit 12,5% besteuert. Für Immobilienverkäufe befreit Abschnitt 54 LTCG, wenn Sie den Gewinn in ein oder zwei Wohnhäuser in Indien reinvestieren (mit Bedingungen für Kaufzeitpunkt und -betrag). Abschnitt 54EC erlaubt eine Befreiung von bis zu Rs 50 Lakh durch Anlage in bestimmte Anleihen innerhalb von 6 Monaten. Abschnitt 54F sieht eine vollständige Befreiung vom Verkauf von Vermögenswerten vor, die keine Immobilien sind, wenn der gesamte Verkaufsgegenwert (nicht nur der Gewinn) in eine Wohnimmobilie reinvestiert wird. Zusätzlich gilt die grundlegende Freigrenze (Rs 2,5 Lakh unter altem Regime, Rs 3 Lakh unter neuem Regime) — wenn Ihr Gesamteinkommen einschließlich LTCG unter dieser Grenze liegt, ist keine Steuer zu zahlen."
+    },
+    {
+      "q": "Wie werden Kapitalgewinne auf Investmentfonds besteuert?",
+      "a": "Die Besteuerung von Investmentfonds hängt von der Fondsart ab. Aktienorientierte Fonds (mit 65% + Aktienanteil): STCG (gehalten ≤ 12 Monate) mit 20% besteuert, LTCG (gehalten> 12 Monate) mit 12,5% über Rs 1,25 Lakh / Jahr besteuert. Schuldenorientierte Fonds: Ab dem Geschäftsjahr 2024-25 werden alle Gewinne unabhängig von der Haltedauer mit Ihrem Einkommenssteuersatz besteuert (die bisherige Unterscheidung zwischen kurz- und langfristig mit Indexierung wurde für die meisten Schuldenfonds aufgehoben). Hybridfonds werden nach ihrem prozentualen Anteil an der Aktienallokation klassifiziert. Diese Änderung macht Aktienfonds aus steuerlicher Sicht für langfristige Anleger attraktiver, während Schuldenfonds für Steuerzahler mit höherem Einkommen weniger steuereffizient geworden sind."
+    },
+    {
+      "q": "Kann ich Kapitalverluste mit Kapitalgewinnen verrechnen?",
+      "a": "Ja, das Einkommensteuergesetz erlaubt die Aufrechnung und den Vortrag von Kapitalverlusten. Kurzfristige Kapitalverluste (STCL) können sowohl mit kurzfristigen als auch mit langfristigen Kapitalgewinnen verrechnet werden. Langfristige Kapitalverluste (LTCL) können nur mit langfristigen Kapitalgewinnen verrechnet werden. Ein nicht absorbierter Verlust kann für 8 nachfolgende Veranlagungsjahre vorgetragen werden. Um Verluste vorzutragen, müssen Sie Ihre Einkommensteuererklärung jedoch vor dem Fälligkeitsdatum einreichen. Verluste aus einer Anlageklasse können im Allgemeinen nicht mit Gewinnen aus einer anderen Klasse verrechnet werden (z. B. Vermögensverlust gegen Aktiengewinn), obwohl die spezifischen Regeln variieren. Eine ordnungsgemäße Verlustverrechnungsplanung kann Ihre Gesamtsteuerschuld über mehrere Jahre hinweg erheblich reduzieren."
+    },
+    {
+      "q": "Welche Aufzeichnungen sollte ich für die Berechnung der Kapitalgewinne aufbewahren?",
+      "a": "Führen Sie detaillierte Aufzeichnungen über alle Kauf- und Verkaufstransaktionen: Vertragsnotizen Ihres Maklers mit Datum, Menge, Preis und Maklergeschäft; Eigentumsregistrierungsdokumente mit Stempelsteuer und Registrierungsgebühren; Verbesserungskosten mit Quittungen (für Immobilien); Aufzeichnungen über Kapitalmaßnahmen (Bonusaktien, Splits, Fusionen), die sich auf Ihre Kostenbasis auswirken; und Nachweis etwaiger geltend gemachter Befreiungen (Anleihezertifikate für Abschnitt 54EC, neue Immobilienkaufdokumente für Abschnitt 54). Für in Demat gehaltenes Eigenkapital dienen Ihre Demat-Kontoauszüge und Maklervertragsnotizen als primäre Aufzeichnungen. Bewahren Sie diese Unterlagen mindestens 6 Jahre ab dem Ende des jeweiligen Veranlagungsjahres auf, da die Steuerabteilung bei Veranlagungen oder Prüfungen eine Überprüfung beantragen kann."
+    }
+  ],
+  "disclaimer": "Dieser Kapitalertragsteuerrechner liefert Schätzungen auf der Grundlage der aktuellen Steuervorschriften und spiegelt möglicherweise nicht die neuesten Änderungen oder Mitteilungen wider. Die steuerliche Behandlung variiert je nach Art des Vermögenswerts, Haltedauer und individuellen Umständen. Dieses Tool stellt keine Steuer- oder Anlageberatung dar. Bitte konsultieren Sie einen qualifizierten Wirtschaftsprüfer oder Steuerberater für eine genaue Berechnung der Kapitalgewinne und Steuerplanung.",
+  "keywords": [
+    "Kapitalertragsteuerrechner",
+    "kurzfristige Kapitalgewinne",
+    "langfristige Kapitalgewinne",
+    "LTCG-Steuer",
+    "STCG-Steuer",
+    "befreiung von Kapitalgewinnen",
+    "Abschnitt 54",
+    "Abschnitt 54EC",
+    "Abschnitt 54F",
+    "indexierungsleistung",
+    "kosteninflationsindex",
+    "aktien LTCG",
+    "Steuer auf Schuldenfonds auf Gegenseitigkeit",
+    "Kapitalgewinne aus Immobilien",
+    "kapitalgewinne aus Aktien",
+    "besteuerung von Investmentfonds",
+    "verrechnung von Kapitalverlusten",
+    "Abschnitt 112A"
+  ],
+  "examples": [
+    {
+      "input": "Equity: Buy Rs 2L, Sale Rs 3.5L, Held 18 months",
+      "calculation": "LTCG=3.5L-2L=1.5L. Exempt=1.25L. Taxable=25K. Tax=12.5%×25K",
+      "result": "Tax=Rs 3,125"
+    },
+    {
+      "input": "Property: Buy Rs 40L, Sale Rs 75L, Held 5 years",
+      "calculation": "LTCG=75L-40L=35L. No indexation. Tax=12.5%×35L",
+      "result": "Tax=Rs 4,37,500 (before exemptions)"
+    },
+    {
+      "input": "Debt MF: Buy Rs 5L, Sale Rs 5.8L, Held 2 years",
+      "calculation": "Gain=80K. Taxed at slab rate (assume 30%)=24K+cess",
+      "result": "Tax=Rs 24,960 (at 30% slab)"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "IP-Subnetz-Rechner",
+  "intro": "Berechnen Sie Subnetzmasken, Netzwerkadressen, Broadcast-Adressen und Hostbereiche für jedes IP-Subnetz. Dieses leistungsstarke Tool unterstützt sowohl IPv4- als auch IPv6-Subnetzung mit CIDR-Notation und Subnetzmaskeneingaben. Ob Sie Unternehmensnetzwerke entwerfen, sich auf IT-Zertifizierungsprüfungen vorbereiten, Cloud-Infrastruktur konfigurieren, VLANs planen oder Routing-Probleme beheben – dieser Rechner liefert sofortige Ergebnisse mit detaillierten Erklärungen zu jedem Feld. Geben Sie einfach eine IP-Adresse mit CIDR-Präfix oder Subnetzmaske ein, um umfassende Subnetzinformationen zu erhalten.",
+  "whatIs": "Der IP-Subnetzrechner ist ein unverzichtbares Netzwerk-Tool, das alle kritischen Parameter für jedes beliebige IP-Subnetz in sowohl IPv4- als auch IPv6-Formaten berechnet. Wenn Sie eine IP-Adresse mit CIDR-Präfixlänge (z. B. 192.168.1.0/24) oder eine Subnetzmaske (z. B. 255.255.255.0) eingeben, ermittelt der Rechner sofort die Netzwerkadresse (die Basisadresse, die das Subnetz identifiziert), die Subnetzmaske in dezimaler und binärer Form, die Wildcard-Maske, die in Zugriffslisten verwendet wird, die Broadcast-Adresse (die letzte Adresse im Subnetz, die für Broadcast-Kommunikation verwendet wird), die erste und letzte nutzbare Hostadresse, die Gesamtzahl der Adressen im Subnetz und die Anzahl der nutzbaren Hostadressen (Gesamt minus Netzwerk- und Broadcast-Adressen). Das Tool liefert außerdem die IP-Klasse für IPv4-Adressen, die Subnetz-Bitmaske in binärer Notation für visuelles Verständnis und gegebenenfalls Supernetting-Informationen. Netzwerkingenieure verwenden dieses Tool für das Design von Unternehmensnetzwerken und VLSM-Schemata. Cloud-Administratoren nutzen es zur Konfiguration von VPCs, Subnetzen und Sicherheitsgruppen in AWS, Azure und GCP. Studierende, die sich auf CCNA, Network+ und andere IT-Zertifizierungen vorbereiten, verwenden es, um manuelle Subnetzberechnungen zu üben und zu überprüfen.",
+  "howToUse": [
+    "Geben Sie eine IP-Adresse in das Eingabefeld ein, z. B. 192.168.1.100 oder 10.0.0.1",
+    "Geben Sie das Subnetz mithilfe der CIDR-Notation (z. B. /24) an oder geben Sie die Subnetzmaske direkt ein (z. B. 255.255.255.0)",
+    "Klicken Sie auf die Schaltfläche Berechnen, um sofort alle Subnetzparameter zu berechnen und die Ergebnisse in einer strukturierten Tabelle anzuzeigen",
+    "Überprüfen Sie die Netzwerkadresse, Broadcast-Adresse, erste und letzte nutzbare Hostadresse sowie die Gesamtzahl der Hosts für Ihr Subnetz",
+    "Nutzen Sie die Binäransicht, um genau zu verstehen, wie die Subnetzmaske die Netzwerk- und Hostteile der Adresse unterteilt"
+  ],
+  "faq": [
+    {
+      "q": "Was ist CIDR-Notation und wie unterscheidet sie sich von traditionellen Subnetzklassen?",
+      "a": "Die CIDR-Notation (Classless Inter-Domain Routing) wird als IP-Adresse gefolgt von einem Schrägstrich und einer Zahl geschrieben, z. B. 192.168.1.0/24. Die Zahl nach dem Schrägstrich gibt die Anzahl der aufeinanderfolgenden 1-Bits in der Subnetzmaske an und definiert, wie viele Bits dem Netzwerk- bzw. Hostteil zugewiesen sind. Dies ersetzte das traditionelle klassische Adressierungssystem mit festen Subnetzmasken von /8, /16 und /24 für die Klassen A, B bzw. C. CIDR ermöglicht variable Subnetzmasken (VLSM), was Netzwerkadministratoren die Flexibilität gibt, Subnetze beliebiger Größe zu erstellen, die genau ihren Anforderungen entsprechen, ohne IP-Adressen zu verschwenden."
+    },
+    {
+      "q": "Wie berechne ich die Anzahl der nutzbaren Hosts in einem Subnetz?",
+      "a": "Die Formel zur Berechnung der nutzbaren Hosts lautet: 2 hoch (Gesamtbits minus Netzwerkbits) minus 2. Für ein /24-Subnetz in IPv4: 2^(32-24) - 2 = 2^8 - 2 = 256 - 2 = 254 nutzbare Hosts. Für ein /26-Subnetz: 2^(32-26) - 2 = 2^6 - 2 = 64 - 2 = 62 nutzbare Hosts. Wir subtrahieren 2, weil die Netzwerkadresse (alle Hostbits auf 0) und die Broadcast-Adresse (alle Hostbits auf 1) reserviert sind und nicht einzelnen Hosts zugewiesen werden können. Eine Ausnahme bilden /31-Subnetze für Punkt-zu-Punkt-Verbindungen, bei denen beide Adressen gemäß RFC 3021 nutzbar sind."
+    },
+    {
+      "q": "Was ist eine Subnetzmaske und wie teilt sie eine IP-Adresse auf?",
+      "a": "Eine Subnetzmaske ist eine 32-Bit-Zahl für IPv4, die eine IP-Adresse in zwei Teile trennt: den Netzwerkanteil und den Hostanteil. Die Bits, die in der Subnetzmaske auf 1 gesetzt sind, entsprechen dem Netzwerkanteil, und die Bits auf 0 dem Hostanteil. Zum Beispiel ist die Subnetzmaske 255.255.255.0 (/24) binär 11111111.11111111.11111111.00000000, was bedeutet, dass die ersten 24 Bits das Netzwerk identifizieren und die letzten 8 Bits die Hosts innerhalb dieses Netzwerks. Wenn ein Gerät feststellen muss, ob eine andere IP im selben lokalen Netzwerk liegt, führt es ein bitweises UND zwischen seiner eigenen IP und der Subnetzmaske durch, macht dasselbe für die Ziel-IP und vergleicht die Ergebnisse."
+    },
+    {
+      "q": "Was sind private IP-Adressbereiche und wann sollte ich sie verwenden?",
+      "a": "Private IP-Adressen sind gemäß RFC 1918 definierte Bereiche, die im öffentlichen Internet nicht routbar sind. Für IPv4 gibt es drei private Bereiche: 10.0.0.0/8 mit über 16 Millionen Hosts, 172.16.0.0/12 mit etwa 1 Million Hosts und 192.168.0.0/16 mit etwa 65.000 Hosts. Der Bereich 100.64.0.0/10 (RFC 6598) wird für Carrier-Grade NAT verwendet. Verwenden Sie private IPs für die gesamte interne Netzwerkadressierung, Heimnetzwerke, Unternehmens-LANs und VPN-Tunnel. Ihr Router oder Ihre Firewall führt NAT durch, um interne private Adressen für die Internetkommunikation auf eine öffentliche IP abzubilden, wodurch der öffentliche IPv4-Raum geschont und die Sicherheit erhöht wird."
+    },
+    {
+      "q": "Was ist VLSM und warum ist es wichtig für eine effiziente IP-Adresszuweisung?",
+      "a": "VLSM (Variable Length Subnet Masking) erlaubt unterschiedliche Subnetzmasken innerhalb desselben Hauptnetzwerks und weist Subnetze je nach tatsächlichem Bedarf in verschiedenen Größen zu. Ohne VLSM würde eine Punkt-zu-Punkt-WAN-Verbindung, die nur 2 Adressen benötigt, genauso viel Platz (254 Hosts für /24) verbrauchen wie ein großes LAN-Segment. Mit VLSM können Sie /30 für Punkt-zu-Punkt-Verbindungen (2 nutzbare Hosts), /27 für kleine Abteilungen (30 Hosts) und /23 für größere Segmente (510 Hosts) zuweisen. VLSM wird implementiert, indem man ein Subnetz weiter unterteilt, beginnend mit den größten Subnetzen, um die Adressausnutzung zu maximieren und den begrenzten IPv4-Adressraum zu schonen."
+    }
+  ],
+  "keywords": [
+    "Subnetzrechner",
+    "IP-Subnetz",
+    "CIDR-Rechner",
+    "Subnetzmaske",
+    "Netzwerk-Rechner",
+    "IP-Rechner",
+    "Subnetting",
+    "VLSM",
+    "Netzwerkadresse",
+    "Broadcast-Adresse"
+  ],
+  "seoTitle": "IP-Subnetz-Rechner",
+  "seoDescription": "Der IP-Subnetzrechner ist ein unverzichtbares Netzwerk-Tool, das alle kritischen Parameter für jedes beliebige IP-Subnetz in sowohl IPv4- als auch IPv6-Formaten berechnet.",
+  "seoKeywords": "IP-Subnetz Netzwerk CIDR-Maske",
+  "examples": [
+    {
+      "input": "IP: 192.168.1.50/24",
+      "calculation": "Maske 255.255.255.0 → Netzwerk:192.168.1.0 → Broadcast:192.168.1.255 → Hosts:254",
+      "result": "Netzwerk 192.168.1.0, Broadcast 192.168.1.255, 254 nutzbare Hosts"
+    },
+    {
+      "input": "IP: 10.0.0.0/28",
+      "calculation": "Subnetz /28 → 2^4=16 Adressen → 14 nutzbar → Blockgröße 16",
+      "result": "Bereich 10.0.0.0-10.0.0.15, 14 nutzbare Hosts"
+    }
+  ]
+}

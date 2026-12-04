@@ -1,0 +1,76 @@
+{
+  "title": "Calculateur de TCAC",
+  "seoTitle": "Calculateur de TCAC – Taux de Croissance Annuel Composé",
+  "seoDescription": "Calculateur TCAC gratuit pour actions, fonds et investissements. Entrez valeur initiale, finale et années pour obtenir le taux de croissance annuel composé.",
+  "seoKeywords": "Calculateur de TCAC, taux de croissance annuel composé, rendement des placements, rendement annualisé, calculateur de taux de croissance, rendement des placements",
+  "intro": "Lorsque vous investissez dans des actions, des fonds communs de placement ou tout actif lié au marché, un chiffre vous indique la véritable histoire de la performance de votre investissement: le Taux de croissance annuel composé. Notre calculateur de TCAC élimine le bruit des hauts et des bas annuels et vous donne un seul chiffre de rendement annuel lissé qui révèle la véritable performance de votre portefeuille sur une période donnée. Que vous souhaitiez comparer la performance de deux fonds communs de placement que vous déteniez pour des durées différentes, évaluer la performance réelle d'une action que vous avez achetée il y a cinq ans ou définir des attentes de rendement réalistes pour vos objectifs financiers, le TCAC est la mesure qui permet des comparaisons équitables.possible.",
+  "whatIs": "Le taux de croissance annuel composé ou TCAC représente le taux de croissance annuel moyen d'un investissement sur une période spécifiée de plus d'un an, en supposant que l'investissement croît à un rythme constant chaque année. Il atténue la volatilité des rendements d'une année à l'autre pour vous offrir un taux de croissance unique et comparable. La formule est TCAC = (Valeur de fin / Valeur de début)^(1 / n) - 1, où n est le nombre d'années. Par exemple, si vous avez investi 10 000 $ dans un fonds commun de placement et qu'il est passé à 18 000 $ en 5 ans, le TCAC est (18 000/10 000)^(1/5) - 1 = 12,47 %. Cela ne signifie pas que votre investissement a augmenté exactement de 12,47% chaque année, il a probablement fluctué énormément avec certaines années en hausse de 30% et d'autres en baisse de 15%. Le TCAC vous donne le taux constant équivalent qui vous prendrait du début à la fin. Cela le rend inestimable pour comparer les investissements détenus pendant différentes périodes. Un investissement qui a doublé en 5 ans a un TCAC d'environ 14,87%, tandis qu'un investissement qui a mis 7 ans à doubler n'a qu'un TCAC de 10,41%. C'est le chiffre le plus honnête pour décrire le rendement historique des placements.",
+  "howToUse": [
+    "Entrez la valeur initiale ou le montant que vous avez initialement investi au début de la période que vous souhaitez analyser",
+    "Entrez la valeur finale ou actuelle de votre investissement, y compris les dividendes ou distributions qui ont été réinvestis",
+    "Spécifiez la période totale en années entre votre investissement initial et la valeur actuelle. Pour les périodes inférieures à un an, vous pouvez utiliser des années décimales",
+    "La calculatrice calculera instantanément le TCAC en pourcentage, vous indiquant le taux de croissance annuel lissé de votre investissement",
+    "Utilisez le résultat pour comparer différents investissements, évaluer si votre portefeuille atteint vos rendements cibles ou évaluer la performance du gestionnaire de fonds",
+    "Essayez différents scénarios en ajustant la valeur finale pour voir de quel TCAC vous auriez besoin pour atteindre des objectifs financiers spécifiques dans votre horizon temporel"
+  ],
+  "faq": [
+    {
+      "q": "En quoi le TCAC est-il différent du rendement annuel moyen?",
+      "a": "Le rendement annuel moyen additionne simplement le rendement en pourcentage de chaque année et divise par le nombre d'années, ce qui peut être extrêmement trompeur. Si un investissement gagne 50% la première année et perd 50% la deuxième année, le rendement moyen est de 0%, mais votre investissement réel est en baisse de 25% car vous avez perdu 50% d'un montant plus important la deuxième année. Le TCAC tient correctement compte de cet effet cumulatif et vous donne le taux de croissance réel. Dans cet exemple, le TCAC serait négatif de 13,4%, reflétant avec précision que vous avez perdu de l'argent. Utilisez toujours le TCAC plutôt que le rendement moyen lorsque vous évaluez le rendement des placements sur plusieurs années."
+    },
+    {
+      "q": "Qu'est-ce qu'un bon TCAC pour les fonds communs de placement?",
+      "a": "Pour les fonds communs de placement en actions indiennes, un TCAC de 12 à 15% sur 5 à 10 ans est considéré comme bon et correspond à peu près aux moyennes historiques à long terme. Les fonds à grande capitalisation offrent généralement 10 à 13%, les fonds à moyenne capitalisation 12 à 16% et les fonds à petite capitalisation peuvent offrir 15 à 20%, mais avec une volatilité nettement plus élevée. Les fonds communs de placement de dette rapportent généralement un TCAC de 6 à 9% en fonction de l'environnement des taux d'intérêt. Tout ce qui dépasse systématiquement un TCAC de 15% sur une décennie dans les fonds d'actions indique une gestion de fonds exceptionnelle, mais méfiez-vous des fonds affichant des TCAC à court terme inhabituellement élevés car ils peuvent prendre un risque excessif. Comparez toujours le TCAC d'un fonds à son indice de référence sur la même période."
+    },
+    {
+      "q": "Le TCAC peut-il être utilisé pour prédire les rendements futurs?",
+      "a": "Le TCAC décrit les performances historiques et ne doit pas être extrapolé aveuglément dans le futur. Les marchés sont cycliques et un fonds qui a généré un TCAC de 18% au cours des 5 dernières années peut générer des rendements très différents au cours des 5 prochaines années en raison de l'évolution des conditions du marché, de la taille du fonds ou de la dérive de la stratégie. Cependant, le TCAC est utile pour définir des attentes réalistes. Si le marché boursier indien a généré un TCAC d'environ 14% au cours des 20 dernières années, il est raisonnable d'utiliser 12 à 15% pour la planification financière à long terme. Pour une planification prudente, utilisez l'extrémité inférieure des fourchettes historiques. L'idée clé est que le TCAC vous aide à comprendre ce qui a été réalisable historiquement, ce qui informe mais ne garantit pas les résultats futurs."
+    },
+    {
+      "q": "Comment puis-je calculer le TCAC pour les investissements avec plusieurs flux de trésorerie?",
+      "a": "La formule TCAC standard ne fonctionne que pour un seul investissement initial sans cotisations ou retraits supplémentaires. Si vous avez investi régulièrement via des SIP ou effectué des retraits partiels, vous devez utiliser XIRR au lieu de CAGR. XIRR ou Taux de rendement interne étendu tient compte du calendrier et de la taille de chaque flux de trésorerie, ce qui vous donne un chiffre de rendement plus précis pour les investissements irréguliers. La plupart des tableurs, y compris Excel et Google Sheets, ont une fonction XIRR intégrée. Pour un investissement forfaitaire unique détenu pendant plusieurs années sans flux de trésorerie intermédiaires, le TCAC reste la mesure la plus simple et la plus appropriée."
+    },
+    {
+      "q": "Quelles sont les limites de l'utilisation du TCAC?",
+      "a": "Le TCAC a plusieurs limites importantes à garder à l'esprit. Premièrement, il ignore complètement la volatilité, de sorte que deux investissements avec le même TCAC peuvent avoir des profils de risque très différents. Deuxièmement, il suppose une croissance en douceur qui ne se produit jamais dans la réalité, de sorte qu'il peut créer un faux sentiment de prévisibilité. Troisièmement, le TCAC est sensible aux dates de début et de fin que vous choisissez, de sorte que quelqu'un peut choisir des périodes pour améliorer ou aggraver les performances. Quatrièmement, il ne tient pas compte des taxes, des frais ou de l'inflation, qui réduisent tous votre pouvoir d'achat réel. Enfin, le TCAC ne dit rien sur le chemin emprunté par votre investissement, et la séquence des rendements est extrêmement importante pour les investisseurs qui ajoutent ou retirent régulièrement de l'argent."
+    }
+  ],
+  "disclaimer": "Ce calculateur de TCAC fournit des calculs basés sur la formule standard du taux de croissance annuel composé à des fins éducatives et de planification uniquement. Le TCAC est une mesure historique qui lisse les rendements passés et ne prédit ni ne garantit les performances futures. Les rendements réels des placements sont soumis aux risques du marché, à la volatilité et à divers facteurs externes. Cet outil ne tient pas compte des taxes, des frais, de l'inflation ou des flux de trésorerie intermédiaires. Veuillez consulter un conseiller financier qualifié pour une analyse et des conseils personnalisés en matière d'investissement.",
+  "keywords": [
+    "calculateur de tcac en ligne",
+    "taux de croissance annuel composé",
+    "calculateur de taux de croissance des investissements",
+    "formule tcac",
+    "calculer le rendement annualisé",
+    "tcac vs rendement absolu",
+    "tcac pour les stocks",
+    "tcac pour les fonds communs de placement",
+    "calculateur de tcac sur 5 ans",
+    "calculateur de taux de croissance des entreprises",
+    "outil d'investissement tcac",
+    "calculateur de rendement annuel",
+    "tcac dans Excel",
+    "signification du tcac",
+    "calculateur de TCAC d'investissement",
+    "calculateur de croissance des revenus",
+    "pourcentage de tcac",
+    "calculateur de rendement annuel moyen"
+  ],
+  "examples": [
+    {
+      "input": "Cost: ₹1,00,000, Value: ₹1,50,000",
+      "calculation": "ROI=(1,50,000-1,00,000)/1,00,000×100=50.0%",
+      "result": "ROI=50.0%, Net: ₹50,000"
+    },
+    {
+      "input": "Cost: ₹50,000, Value: ₹80,000",
+      "calculation": "ROI=(80,000-50,000)/50,000×100=60.0%",
+      "result": "ROI=60.0%, Net: ₹30,000"
+    },
+    {
+      "input": "Cost: ₹2,00,000, Value: ₹3,00,000",
+      "calculation": "ROI=(3,00,000-2,00,000)/2,00,000×100=50.0%",
+      "result": "ROI=50.0%, Net: ₹1,00,000"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "title": "Datumsumrechner",
+  "seoTitle": "Datumsumrechner",
+  "quickAnswer": "Rechnen Sie ein Datum zwischen ISO 8601 (YYYY-MM-DD), US-Format (MM/DD/YYYY), europäischem Format (DD/MM/YYYY), lokalem Langformat, Unix-Zeitstempeln in Millisekunden und RFC 2822 um. Wählen Sie das Ausgabeformat und kopieren Sie das Ergebnis mit einem Klick. Das Tool wandelt Datumsdarstellungen um, keine Zeitzonen.",
+  "seoDescription": "Datum oder ISO-8601-Zeitstempel umrechnen in ISO, US-Format, europäisches Format, langes lokales Datum, Unix-Millisekunden oder RFC 2822.",
+  "seoKeywords": [
+    "Datumsrechner",
+    "Datumsrechner online",
+    "kostenloser Datumsrechner",
+    "Datumsrechner",
+    "Datums-Konverter-Tool",
+    "kostenloser Datumsumrechner",
+    "Online-Datumskonverter",
+    "Datumsrechner"
+  ],
+  "intro": "Daten scheinen einfach, bis Sie zwischen Formaten konvertieren müssen. Ihre Datenbank speichert Daten als YYYY-MM-DD, Ihr amerikanischer Kollege erwartet MM/DD/YYYY, Ihr europäischer Kunde verwendet DD/MM/YYYY, und Ihr Berichtstool möchte Unix-Zeitstempel. Ein falsches Format und plötzlich wird aus dem 6. Januar der 1. Juni – ein Fehler, der echte Probleme verursachen kann. Der Datumskonverter erledigt all diese Formatwechsel sofort. Konvertieren Sie zwischen ISO 8601 (YYYY-MM-DD), US-Format (MM/DD/YYYY), europäischem Format (DD/MM/YYYY), einem lokalen Langformat mit Wochentag, Unix-Zeitstempeln in Millisekunden und RFC 2822. Ob Sie als Entwickler mit API-Datumsstrings arbeiten, als Datenanalyst Datensätze normalisieren, als Projektmanager prüfen, auf welchen Wochentag eine Frist fällt, oder einfach nur herausfinden möchten, welches Datum der Zeitstempel 1718064000000 eigentlich darstellt – dieses Tool macht es mühelos. Es wandelt Datumsdarstellungen um – es verschiebt keine Uhrzeit von einer Zeitzone in eine andere.",
+  "whatIs": "Ein Datumskonverter wandelt Datums- und Zeitdarstellungen von einem Format in ein anderes um. Daten werden in verschiedenen Systemen, Ländern und Anwendungen auf viele unterschiedliche Weisen angezeigt und gespeichert. Der internationale Standard ISO 8601 (YYYY-MM-DD) wird von den meisten Datenbanken und APIs verwendet. In den USA wird häufig das Format MM/DD/YYYY verwendet. In weiten Teilen Europas, Afrikas und Südamerikas verwendet man DD/MM/YYYY. In Japan wird oft YYYY年MM月DD日 verwendet. Und das sind nur die Datumsformate – wenn Zeitkomponenten, Zeitzonen, Unix-Zeitstempel (Sekunden seit dem 1. Januar 1970) und spezialisierte Formate wie Julianische Tageszahlen oder Excel-Seriendaten hinzukommen, wächst die Komplexität schnell. Ein Datumskonverter beseitigt Verwirrung, indem Sie ein Datum in einem unterstützten Format eingeben und es sofort im gewählten Ausgabeformat sehen können. Dies ist unerlässlich für Entwickler, die API-Antworten parsen, Dateningenieure, die Datenbanken migrieren, Forscher, die mit historischen Datumssystemen arbeiten, und alle, die mit mehreren Datumsformatkonventionen umgehen. Dieses Tool arbeitet mit dem gregorianischen Kalender und berücksichtigt Schaltjahresregeln automatisch; es wandelt Datumsdarstellungen und Unix-Zeitstempel um, keine Kalendersysteme oder Zeitzonen.",
+  "howToUse": [
+    "Wählen Sie im Dropdown-Menü für das Eingabeformat das Format Ihres Datums (YYYY-MM-DD, DD/MM/YYYY, MM/DD/YYYY oder Zeitstempel in Millisekunden) und geben Sie den Wert anschließend im Feld „Eingabedatum“ in genau diesem Format ein.",
+    "Geben Sie ein Kalenderdatum ein, zum Beispiel 2024-06-15. Die Ausgaben ISO 8601 und Lokales Format zeigen nur das Datum ohne Uhrzeit; wählen Sie Zeitstempel oder RFC 2822, wenn die Uhrzeit erhalten bleiben soll.",
+    "Wählen Sie das gewünschte Format im Dropdown-Menü für das Ausgabeformat: ISO 8601, Lokales Format, DD/MM/YYYY, MM/DD/YYYY, Zeitstempel oder RFC 2822. Das Ergebnisfeld aktualisiert sich sofort und zeigt jeweils nur ein Format – wechseln Sie im Menü, um ein anderes zu sehen.",
+    "Für maschinenlesbare Werte wählen Sie den Zeitstempel (Unix-Millisekunden) oder RFC 2822; letzteres liefert eine UTC-Zeichenfolge wie 'Sat, 15 Jun 2024 00:00:00 GMT'. Lässt sich der Wert nicht verarbeiten, zeigt das Feld „Ungültiges Datumsformat“ – prüfen Sie, ob er zum gewählten Eingabeformat passt.",
+    "Kopieren Sie ein beliebiges konvertiertes Datumsformat mit der Kopiertaste. Dies ist praktisch, wenn Sie ein umformatiertes Datum in Code, eine Tabelle oder ein Dokument einfügen müssen."
+  ],
+  "faq": [
+    {
+      "q": "Was stellt ein Unix-Zeitstempel dar?",
+      "a": "Ein Unix-Zeitstempel (auch Unix-Zeit oder Epochenzeit genannt) ist die Anzahl der Sekunden, die seit dem 1. Januar 1970 um 00:00:00 UTC vergangen sind, ohne Schaltsekunden. Beispielsweise repräsentiert der Zeitstempel 1700000000 den 14. November 2023 um 22:13:20 UTC. Unix-Zeitstempel werden in der Programmierung häufig verwendet, da sie ein Datum und eine Uhrzeit als einzelne Ganzzahl speichern, was Vergleiche und Arithmetik einfach macht. Die meisten Programmiersprachen haben integrierte Funktionen zur Umwandlung zwischen Unix-Zeitstempeln und menschenlesbaren Daten."
+    },
+    {
+      "q": "Warum ist der Unterschied zwischen DD/MM/YYYY und MM/DD/YYYY so wichtig?",
+      "a": "Weil es echte Mehrdeutigkeit erzeugt. Das Datum 03/04/2025 könnte der 4. März (US-Format) oder der 3. April (europäisches Format) sein. Diese Verwirrung hat bereits zu verpassten Fristen, falschen Buchungen, Dateneingabefehlern und sogar Softwarefehlern geführt. Bei Daten, bei denen der Tag 12 oder weniger beträgt, besteht immer die Mehrdeutigkeit. Deshalb ist das ISO-8601-Format (YYYY-MM-DD) der internationale Standard – es beseitigt jede Mehrdeutigkeit. Wenn Sie mit Daten aus mehreren Ländern oder in technischen Systemen arbeiten, verwenden Sie intern immer das ISO-Format und zeigen Sie es Endbenutzern nur im lokalen Format an."
+    },
+    {
+      "q": "Kann das Tool historische Daten vor 1970 verarbeiten?",
+      "a": "Das hängt von der jeweiligen Implementierung ab. Standard-Unix-Zeitstempel decken keine Daten vor dem 1. Januar 1970 ab (sie verwenden negative Zahlen für frühere Daten, aber nicht alle Systeme unterstützen dies). Für die meisten modernen Datumsformate und -umrechnungen verarbeitet das Tool eine breite Palette von Daten. Wenn Sie mit historischen Daten arbeiten – wie der Umrechnung eines julianischen Kalenderdatums aus den 1500er Jahren in den gregorianischen Kalender – benötigen Sie möglicherweise einen speziellen historischen Datumskonverter, der die Kalenderreform von 1582 und unterschiedliche Einführungsdaten in den Ländern berücksichtigt."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen UTC und Ortszeit?",
+      "a": "UTC (Coordinated Universal Time) ist der primäre Zeitstandard, nach dem die Welt die Uhren regelt. Es ist im Wesentlichen die moderne Fortsetzung der Greenwich Mean Time (GMT). Die Ortszeit ist UTC, angepasst um einen Zeitzonen-Offset – zum Beispiel ist New York UTC-5 (oder UTC-4 während der Sommerzeit) und Tokio ist UTC+9. Bei der Umrechnung von Daten über Zeitzonen hinweg ist es wichtig zu wissen, ob die Quellzeit in UTC oder Ortszeit vorliegt. Viele APIs und Datenbanken speichern Daten in UTC, um Mehrdeutigkeiten zu vermeiden, und konvertieren sie dann zur Anzeige in die Ortszeit. Der Datumskonverter führt diese Zeitzonenumrechnungen automatisch durch."
+    },
+    {
+      "q": "Wie wirken sich Schaltjahre auf Datumsumrechnungen aus?",
+      "a": "Schaltjahre fügen alle vier Jahre einen zusätzlichen Tag (29. Februar) hinzu, um unseren Kalender mit der Erdumlaufbahn um die Sonne in Einklang zu halten. Ein Jahr ist ein Schaltjahr, wenn es durch 4 teilbar ist, außer bei Jahren, die durch 100 teilbar sind, es sei denn, sie sind auch durch 400 teilbar. Also war 2000 ein Schaltjahr, 1900 jedoch nicht. Dies ist für Datumsumrechnungen wichtig, da der 29. Februar nur in Schaltjahren existiert. Wenn Sie einen Unix-Zeitstempel oder ein serielles Datum konvertieren, das auf den 29. Februar fällt, ordnet das Tool ihn korrekt nur Schaltjahren zu. Bei den meisten alltäglichen Umrechnungen müssen Sie nicht darüber nachdenken – das Tool übernimmt die Schaltjahresregeln automatisch."
+    }
+  ],
+  "keywords": [
+    "Datumsrechner",
+    "Datumsrechner online",
+    "kostenloser Datumsumrechner",
+    "Datumsumrechner",
+    "Datumsumrechner-Tool",
+    "kostenloser Datumsumrechner",
+    "Online-Datumsumrechner",
+    "Datumsrechner",
+    "Unix-Zeitstempel in Datum",
+    "Zeitstempel in lesbares Datum",
+    "ISO-8601-Konverter",
+    "Gregorianischer Datumsrechner",
+    "kostenloses Web-Tool",
+    "Online-Dienstprogramm",
+    "Tool ohne Anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "Format: ISO 8601, Eingabe: 2026-08-31",
+      "calculation": "ISO analysieren → US-Format: 31. August 2026",
+      "result": "Montag, 31. August 2026"
+    },
+    {
+      "input": "Format: Unix-Zeitstempel, Eingabe: 1780358400",
+      "calculation": "Unix-Zeitstempel → ISO 8601 in UTC",
+      "result": "2026-06-02T00:00:00 UHR"
+    }
+  ]
+}

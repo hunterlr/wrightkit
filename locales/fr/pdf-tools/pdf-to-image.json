@@ -1,0 +1,59 @@
+{
+  "title": "PDF à l'image",
+  "seoTitle": "PDF en Image — PDF en Image en ligne gratuit",
+  "seoDescription": "Convertisseur PDF en image en ligne gratuit. Convertissez des pages PDF en images PNG ou JPG. Téléchargez des pages individuelles ou toutes les pages",
+  "seoKeywords": "PDF en image, convertir PDF en image, PDF en PNG, PDF en JPG, pages PDF en images, convertisseur PDF en ligne",
+  "intro": "Convertissez instantanément des pages PDF en images avec notre outil gratuit en ligne PDF en image. Transformez chaque page PDF en images PNG ou JPG de haute qualité, parfaites pour les présentations, les médias sociaux, les vignettes, etc. Tout le traitement se fait localement dans votre navigateur.",
+  "whatIs": "Le convertisseur PDF en image est un outil en ligne qui transforme les documents PDF en fichiers image. Chaque page du PDF est rendue sous la forme d'une image distincte au format PNG (arrière-plan transparent sans perte) ou JPG (fichier compressé de plus petite taille). Vous pouvez régler la résolution de sortie (DPI) pour contrôler la qualité de l'image et la taille du fichier. L'outil prend en charge la conversion de toutes les pages ou la sélection de pages spécifiques à convertir. Ceci est utile pour créer des vignettes, partager des pages de document sur les réseaux sociaux, intégrer du contenu PDF dans des présentations ou archiver des documents sous forme d'images.",
+  "howToUse": [
+    "Ouvrez le convertisseur PDF en image dans votre navigateur.",
+    "Téléchargez votre fichier PDF par glisser-déposer ou en cliquant pour parcourir.",
+    "Sélectionnez le format d'image de sortie: PNG (haute qualité) ou JPG (taille plus petite).",
+    "Choisissez le DPI (résolution): 72 DPI (web), 150 DPI (standard) ou 300 DPI (qualité d'impression).",
+    "Sélectionnez les pages à convertir: toutes les pages ou des numéros de page spécifiques.",
+    "Cliquez sur \"Convertir\" et téléchargez les images résultantes individuellement ou sous forme de fichier ZIP."
+  ],
+  "faq": [
+    {
+      "q": "Quels formats d'image sont pris en charge?",
+      "a": "L'outil prend en charge les formats PNG et JPG. PNG offre une qualité sans perte avec prise en charge de la transparence. JPG produit des fichiers plus petits mais utilise une compression avec perte."
+    },
+    {
+      "q": "Puis-je choisir la qualité d'image?",
+      "a": "Oui, vous pouvez définir le DPI (points par pouce) pour les images de sortie. 72 DPI conviennent à une utilisation Web, 150 DPI pour une qualité standard et 300 DPI pour une sortie de qualité d'impression."
+    },
+    {
+      "q": "Est-ce que je reçois une image par page?",
+      "a": "Oui, chaque page PDF est convertie en un fichier image distinct. Vous pouvez télécharger des images individuellement ou sous forme d'archive ZIP contenant toutes les pages."
+    },
+    {
+      "q": "Y a-t - il une limite au nombre de pages?",
+      "a": "Il n'y a pas de limite stricte. L'outil peut convertir des PDF avec n'importe quel nombre de pages, limité uniquement par la mémoire disponible de votre navigateur. Les documents volumineux peuvent prendre plus de temps à traiter."
+    },
+    {
+      "q": "Mes fichiers PDF sont-ils téléchargés sur un serveur?",
+      "a": "Non. Toutes les conversions se font localement dans votre navigateur en utilisant JavaScript. Vos fichiers ne quittent jamais votre appareil, garantissant une confidentialité et une sécurité totales."
+    }
+  ],
+  "keywords": [
+    "PDF à l'image",
+    "convertir un PDF en PNG",
+    "PDF à JPG",
+    "Pages PDF en images",
+    "Convertisseur d'image PDF",
+    "PDF en ligne à l'image",
+    "PDF à l'image"
+  ],
+  "examples": [
+    {
+      "input": "Fichier: slides.pdf (10 pages)",
+      "calculation": "Convertissez chaque page en PNG à 150 DPI",
+      "result": "slides-page-01.png … slides-page-10.png"
+    },
+    {
+      "input": "Fichier: letter.pdf (1 page)",
+      "calculation": "Convertir en JPG à 200 DPI",
+      "result": "letter.jpg (une seule image haute résolution)"
+    }
+  ]
+}

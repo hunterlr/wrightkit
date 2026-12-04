@@ -1,0 +1,78 @@
+{
+  "title": "Calculadora SIP",
+  "seoTitle": "Calculadora SIP",
+  "quickAnswer": "Introduce una inversión mensual, la rentabilidad anual esperada y el plazo para ver el valor futuro, el total invertido y las ganancias estimadas de un plan de inversión sistemática (SIP).",
+  "seoDescription": "Calcula tus retornos de inversión SIP al instante. Ve el corpus proyectado, total invertido y riqueza ganada con retornos reales de fondos mutuos.",
+  "seoKeywords": "Calculadora SIP",
+  "intro": "Un Plan de Inversión Sistemática (SIP) es una de las formas más inteligentes de generar riqueza a largo plazo a través de fondos mutuos, y nuestra Calculadora SIP le ayuda a visualizar exactamente cómo pequeñas inversiones regulares pueden convertirse en un corpus significativo con el tiempo. La belleza del SIP radica en su simplicidad: usted invierte una cantidad fija a intervalos regulares, independientemente de las condiciones del mercado, y permite que el costo promedio en rupias y la capitalización trabajen a su favor. Ya sea que esté comenzando su primer SIP con tan solo Rs 500 al mes o planificando una estrategia de múltiples SIP para diferentes objetivos financieros, esta calculadora le muestra el valor proyectado de su inversión basado en los rendimientos esperados.",
+  "whatIs": "Un Plan de Inversión Sistemática o SIP es un método de inversión en fondos mutuos en el que se aporta una cantidad fija a intervalos regulares, generalmente mensuales, a un esquema de fondos mutuos seleccionado. A diferencia de una inversión global o lump sum, donde se invierte todo el dinero de una vez, el SIP distribuye la inversión a lo largo del tiempo, lo que reduce el impacto de la volatilidad del mercado mediante un concepto llamado promediación del costo en rupias (rupee cost averaging). Cuando los mercados están altos, la cantidad fija compra menos unidades; cuando están bajos, la misma cantidad compra más unidades. Con el tiempo, esto promedia el costo de compra y a menudo resulta en un precio de entrada general mejor que tratar de sincronizar el mercado. La base matemática de los rendimientos del SIP es la fórmula del valor futuro de una serie: FV = P x [((1 + r)^n - 1) / r] x (1 + r), donde P es el monto de inversión mensual, r es la tasa de rendimiento mensual (tasa anual dividida por 12), y n es el número total de meses. Por ejemplo, invertir Rs 5,000 mensuales al 12 por ciento de rendimiento anual durante 15 años produce aproximadamente Rs 25.2 lakh, de una inversión total de solo Rs 9 lakh. Los Rs 16.2 lakh restantes son crecimiento compuesto puro. Los SIP disciplinan la inversión al automatizar las contribuciones y eliminan el elemento emocional de intentar sincronizar los altibajos del mercado.",
+  "howToUse": [
+    "Ingrese el monto de inversión mensual que planea contribuir a través de SIP. Este puede ser cualquier monto desde tan solo Rs 500 dependiendo del esquema del fondo mutuo.",
+    "Ingrese la tasa de rendimiento anual esperada basada en el rendimiento histórico de la categoría del fondo que está considerando, típicamente del 10 al 15 por ciento para fondos mutuos de renta variable",
+    "Especifique el plazo de inversión en años. Los plazos más largos permiten que la capitalización funcione de manera más efectiva, aumentando significativamente su patrimonio final.",
+    "Elija entre la frecuencia SIP mensual o trimestral, aunque la mensual es la más común y se alinea bien con los ciclos salariales",
+    "Opcionalmente ajuste por inflación esperada para ver el poder adquisitivo real de su corpus de inversión en términos actuales",
+    "Calcule para ver su monto total invertido, rendimientos estimados, valor final del corpus y una proyección de crecimiento año por año de su inversión SIP"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es el monto mínimo necesario para iniciar un SIP?",
+      "a": "La mayoría de las casas de fondos mutuos permiten iniciar un SIP con tan solo Rs 100 a Rs 500 por mes, haciéndolo accesible para prácticamente cualquier persona con ingresos regulares. Algunas casas de fondos han reducido el mínimo aún más, a solo Rs 50 por mes, para alentar a los inversionistas primerizos. El mínimo bajo es intencional porque el SIP está diseñado para crear el hábito de invertir regularmente, independientemente de cuánto pueda permitirse. Comenzar con poco está perfectamente bien porque siempre puede aumentar su monto SIP anualmente a medida que sus ingresos crecen. Muchos inversionistas utilizan la función de SIP escalonado para aumentar automáticamente su contribución mensual en un 5 a 10 por ciento cada año."
+    },
+    {
+      "q": "¿Qué es mejor, SIP o inversión de suma global?",
+      "a": "El SIP generalmente es mejor para la mayoría de las personas porque elimina el riesgo de invertir una gran cantidad en un pico del mercado. Los datos de los últimos 20 años muestran que incluso si comenzó un SIP en el peor momento absoluto, como el pico del mercado de 2008, aún habría obtenido rendimientos saludables en 10 años porque las correcciones posteriores del mercado redujeron su costo de compra promedio. La suma global puede superar al SIP en mercados consistentemente alcistas, pero muy pocas personas tienen la disciplina para invertir sumas globales de manera óptima. Para la mayoría de los asalariados, el SIP es la elección natural porque se alinea con el flujo de ingresos mensual. Un enfoque híbrido también funciona bien: invierta una suma global cuando reciba bonificaciones o ganancias inesperadas, pero mantenga su SIP regular para objetivos a largo plazo."
+    },
+    {
+      "q": "¿Cómo elijo el fondo mutuo adecuado para mi SIP?",
+      "a": "Busque fondos con rendimiento consistente a través de múltiples ciclos de mercado, no solo el de mejor rendimiento en un solo año. Verifique el índice de gastos del fondo, ya que una diferencia del 1% en las comisiones puede reducir su corpus final en lakhs durante 20 años. Considere el historial del administrador del fondo y la reputación de la casa de fondos. Los fondos indexados ofrecen comisiones más bajas y rendimientos que igualan al mercado, mientras que los fondos activos buscan superar al mercado pero conllevan mayor riesgo y costo. Para principiantes, una combinación de un fondo indexado de base amplia y un fondo flexi-cap o mid-cap proporciona una buena diversificación. Siempre ajuste su elección de fondo a su tolerancia al riesgo y horizonte de inversión."
+    },
+    {
+      "q": "¿Puedo pausar o detener mi SIP en cualquier momento?",
+      "a": "Sí, los SIP ofrecen una flexibilidad completa para pausar, modificar o detener en cualquier momento sin penalización, a diferencia de los depósitos fijos o pólizas de seguro que bloquean su dinero. La mayoría de las casas de fondos permiten pausar por 1 a 3 meses si enfrenta dificultades financieras temporales. También puede aumentar su monto SIP, disminuirlo o agregar nuevos SIP a medida que su situación financiera evoluciona. Esta flexibilidad es una de las mayores ventajas del SIP porque nunca estará atrapado en un compromiso que no pueda pagar. Sin embargo, trate de evitar detener su SIP durante las caídas del mercado porque es precisamente cuando está acumulando la mayor cantidad de unidades a precios bajos, lo que impulsa sus rendimientos a largo plazo."
+    },
+    {
+      "q": "¿Qué rendimientos puedo esperar realistamente de un SIP en fondos mutuos de renta variable?",
+      "a": "Los fondos mutuos de renta variable indios han generado históricamente rendimientos anualizados del 12 al 15 por ciento en períodos de 10 a 15 años, aunque puede haber una variación significativa de un año a otro. En un año cualquiera, los rendimientos pueden oscilar entre un 30 por ciento negativo y un 50 por ciento positivo o más. Es por esto que los SIP en fondos de renta variable se recomiendan solo para horizontes de al menos 5 a 7 años, dando tiempo al mercado para suavizar la volatilidad a corto plazo. Los inversores conservadores deberían usar un 10 a 12 por ciento en sus cálculos de planificación, mientras que las estimaciones agresivas del 14 al 15 por ciento pueden usarse para una planificación optimista de escenarios. Recuerde que los rendimientos están vinculados al mercado y no están garantizados, a diferencia de los depósitos fijos o el PPF."
+    },
+    {
+      "q": "¿Cómo se gravan los rendimientos de los SIP en la India?",
+      "a": "Los rendimientos de los SIP se gravan como ganancias de capital según el tipo de fondo y el período de tenencia. Para los fondos mutuos de renta variable, las ganancias en unidades mantenidas por más de 12 meses se consideran ganancias de capital a largo plazo y se gravan al 12.5 por ciento por encima de Rs 1.25 lakh por año fiscal. Las ganancias en unidades mantenidas por menos de 12 meses son ganancias de capital a corto plazo gravadas al 20 por ciento. Para los fondos mutuos de deuda, todas las ganancias se gravan a su tasa del tramo del impuesto sobre la renta, independientemente del período de tenencia. Cada cuota del SIP se trata como una inversión separada a efectos fiscales, por lo que al rescatar, las unidades compradas más temprano generalmente se venden primero según el método FIFO."
+    }
+  ],
+  "disclaimer": "Esta calculadora de SIP proporciona proyecciones basadas en la fórmula del valor futuro de inversiones periódicas y asume una tasa de rendimiento constante durante todo el período de inversión. Los rendimientos reales de los fondos mutuos están sujetos a riesgos de mercado y pueden variar significativamente de la tasa asumida. El rendimiento pasado de los fondos mutuos no garantiza resultados futuros. Esta herramienta es solo para fines educativos y de planificación y no constituye asesoramiento de inversión. Considere consultar a un asesor de inversiones registrado en SEBI antes de tomar cualquier decisión de inversión.",
+  "keywords": [
+    "Calculadora de SIP",
+    "plan de inversión sistemática",
+    "calculadora de SIP para fondos mutuos",
+    "calculadora de rendimientos de SIP",
+    "calculadora de inversión SIP",
+    "calculadora SIP en línea",
+    "monto de vencimiento SIP",
+    "calculadora SIP mensual",
+    "tasa de interés SIP",
+    "calcular rendimientos SIP",
+    "mejor calculadora SIP",
+    "planificador SIP",
+    "inversión en fondos mutuos",
+    "planificador de metas SIP",
+    "calculadora SIP escalonada"
+  ],
+  "examples": [
+    {
+      "input": "Mensual: ₹5,000 | Rendimiento: 12% | Años: 10",
+      "calculation": "FV=P×((1+r)^n-1)÷r×(1+r)=11,61,695",
+      "result": "Invertido: ₹6,00,000. Vencimiento: ₹11,61,695. Ganancia: ₹5,61,695 (1.94x)"
+    },
+    {
+      "input": "Mensual: ₹10,000 | Rendimiento: 15% | Años: 15",
+      "calculation": "FV=P×((1+r)^n-1)÷r×(1+r)=67,68,631",
+      "result": "Invertido: ₹18,00,000. Vencimiento: ₹67,68,631. Ganancia: ₹49,68,631 (3.76x)"
+    },
+    {
+      "input": "Mensual: ₹2,000 | Rendimiento: 10% | Años: 20",
+      "calculation": "FV=P×((1+r)^n-1)÷r×(1+r)=15,31,394",
+      "result": "Invertido: ₹4,80,000. Vencimiento: ₹15,31,394. Ganancia: ₹10,51,394 (3.19x)"
+    }
+  ]
+}

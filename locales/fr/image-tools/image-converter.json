@@ -1,0 +1,50 @@
+{
+  "title": "Convertisseur d'Image",
+  "seoTitle": "Convertisseur d'Image",
+  "seoDescription": "Convertisseur d'image en ligne gratuit - convertissez instantanément entre les formats JPEG, PNG, WebP et BMP. Conversion par lots.",
+  "seoKeywords": "convertisseur d'image, convertir des images, conversion de format, JPEG en PNG, PNG en WebP, API Canvas",
+  "intro": "Convertissez des images entre les formats JPEG, PNG, WebP et BMP avec notre convertisseur d'images en ligne gratuit. Convertissez par lots plusieurs fichiers et téléchargez instantanément. Tout le traitement se fait localement dans votre navigateur.",
+  "whatIs": "Image Converter transforme les images entre JPEG ( avec perte, photos), PNG (sans perte, transparence), WebP (compression moderne) et BMP (non compressé) à l'aide de l'API Canvas.",
+  "howToUse": [
+    "Ouvrez le convertisseur d'image dans votre navigateur.",
+    "Téléchargez une ou plusieurs images.",
+    "Sélectionnez le format de sortie cible (JPEG, PNG, WebP, BMP).",
+    "Ajustez la qualité pour JPEG / WebP.",
+    "Téléchargez des images converties."
+  ],
+  "faq": [
+    {
+      "q": "Quel format dois-je choisir?",
+      "a": "JPEG pour les photos, PNG pour la transparence/graphiques, WebP pour la compression Web."
+    },
+    {
+      "q": "La qualité sera-t-elle réduite?",
+      "a": "PNG / BMP préservent la qualité. JPEG / WebP peut le réduire en fonction du réglage."
+    },
+    {
+      "q": "Conversion par lots ?",
+      "a": "Oui, téléchargez plusieurs images à la fois."
+    }
+  ],
+  "keywords": [
+    "convertisseur d'image",
+    "convertir des images",
+    "conversion de format",
+    "JPEG à PNG",
+    "PNG à WebP",
+    "outil de formatage d'image",
+    "outil d'image en ligne"
+  ],
+  "examples": [
+    {
+      "input": "Image: logo.svg (vecteur)",
+      "calculation": "Convertir SVG → PNG (1024px)",
+      "result": "logo.png (PNG, fond transparent)"
+    },
+    {
+      "input": "Image: photo.heic (depuis l'iPhone)",
+      "calculation": "Convertir HEIC → JPEG",
+      "result": "photo.jpg (JPEG, 85% qualité)"
+    }
+  ]
+}

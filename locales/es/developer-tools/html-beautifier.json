@@ -1,0 +1,74 @@
+{
+  "title": "Embellecedor HTML",
+  "seoTitle": "Embellecedor HTML",
+  "seoDescription": "Formatee y embellezca su código HTML al instante. Haga que HTML minimizado o desordenado sea legible con la sangría y los saltos de línea adecuados.",
+  "seoKeywords": "embellecedor html, formateador html, embellecer html, formatear código html, embellecedor html, html ordenado, sangría html",
+  "intro": "Formatee y embellezca el código HTML desordenado con nuestro embellecedor HTML en línea gratuito. Transforme HTML minimizado, sin formato o mal estructurado en código limpio, con sangría adecuada y legible. Esta herramienta esencial para desarrolladores agrega automáticamente sangrías, saltos de línea y espaciado consistentes para que su marcado HTML sea fácil de leer y mantener. Ya sea que esté depurando HTML de terceros, limpiando la salida del generador, revisando el código de otra persona o preparando HTML para la documentación, este embellecedor ahorra tiempo y reduce los errores. La herramienta maneja HTML5, XHTML y CSS/JavaScript incrustado con opciones de formato personalizables.",
+  "whatIs": "El embellecedor HTML es una herramienta de formato de código que toma código fuente HTML sin formato o minimizado y genera un marcado con formato limpio y sangría adecuada. Analiza la estructura del documento HTML y aplica reglas de formato consistentes que incluyen sangría (configurable como pestañas o espacios con ancho ajustable), saltos de línea entre elementos a nivel de bloque, manejo de elementos en línea, formato de atributos con opciones para diseño de atributos de una o varias líneas y preservación del contenido dentro de las etiquetas pre, textarea y script. La herramienta comprende los elementos semánticos de HTML5, maneja correctamente las etiquetas de cierre automático, mantiene una jerarquía de anidamiento adecuada con sangría visual y conserva los comentarios con formato configurable. Admite el formato CSS y JavaScript en línea dentro de las etiquetas de estilo y script, respectivamente. El embellecedor puede manejar documentos de cualquier tamaño y ofrece opciones para envolver la longitud de la línea y sangrar a la fuerza los elementos en línea.",
+  "howToUse": [
+    "Abra el embellecedor HTML en su navegador; no se necesita instalación ni cuenta.",
+    "Pegue su código HTML sin formato o minimizado en el área de entrada, o cargue un archivo HTML.",
+    "Configure las opciones de formato: elija el estilo de sangría( pestañas o espacios), el tamaño de sangría y la longitud máxima de línea.",
+    "Seleccione cualquier opción adicional, como formatear CSS/JS en línea, conservar comentarios o ajustar atributos.",
+    "Haga clic en el botón Embellecer: su HTML se formateará instantáneamente con la sangría y el espaciado adecuados.",
+    "Copie la salida formateada o descárguela como un archivo HTML."
+  ],
+  "faq": [
+    {
+      "q": "¿El embellecedor HTML es gratuito?",
+      "a": "Sí, esta herramienta es de uso completamente gratuito, sin límites de tamaño de archivo, sin necesidad de una cuenta y sin funciones premium. Puede embellecer documentos HTML ilimitados con acceso completo a todas las opciones de formato. Todo el procesamiento se realiza localmente en su navegador para una total privacidad."
+    },
+    {
+      "q": "¿Maneja elementos HTML5?",
+      "a": "Sí, el embellecedor admite completamente elementos semánticos HTML5, incluidos artículo, sección, navegación, aparte, encabezado, pie de página, principal, figura, capitulación de figura, detalles, resumen y hora. Identifica correctamente los elementos en línea y a nivel de bloque y aplica las reglas de formato adecuadas basadas en la especificación HTML5."
+    },
+    {
+      "q": "¿Puede formatear CSS y JavaScript dentro de HTML?",
+      "a": "Sí, el embellecedor incluye formato CSS y JavaScript en línea opcional. Cuando esté habilitado, CSS dentro de las etiquetas de estilo y JavaScript dentro de las etiquetas de script se formatearán utilizando los embellecedores respectivos para esos idiomas. Esto proporciona una solución de formato completa para archivos HTML que contienen estilos y scripts incrustados."
+    },
+    {
+      "q": "¿Cambiará mi estructura o contenido HTML?",
+      "a": "No, el embellecedor solo cambia los espacios en blanco (sangría, saltos de línea, espaciado) y no altera la estructura, los atributos ni el contenido HTML. La salida formateada es funcionalmente idéntica a la entrada, solo que se ve diferente. Todas las etiquetas, atributos, valores de atributos y contenido de texto permanecen sin cambios."
+    },
+    {
+      "q": "¿Qué pasa con HTML mal formado o roto?",
+      "a": "El embellecedor utiliza un analizador indulgente que puede manejar muchos problemas HTML comunes, como etiquetas de cierre faltantes, elementos anidados incorrectamente y atributos no cerrados. Intentará producir el mejor formato posible incluso para marcas imperfectas. Sin embargo, el HTML gravemente dañado puede producir resultados inesperados; se recomienda validar el HTML antes de formatearlo."
+    },
+    {
+      "q": "¿Puedo configurar el formato de salida?",
+      "a": "Sí, puede configurar el carácter de sangría (pestañas frente a espacios), el tamaño de sangría( 2, 4 u 8 espacios), la longitud máxima de línea para ajustar, si se sangran las llaves para CSS/JS en línea, cómo manejar los atributos (una sola línea frente a varias líneas) y si se conservan las líneas en blanco desde el origen."
+    }
+  ],
+  "keywords": [
+    "embellecedor html",
+    "formateador html",
+    "embellecer html",
+    "formato html",
+    "embellecedor html",
+    "html ordenado",
+    "sangría html",
+    "limpiar html",
+    "formateador de código html",
+    "minificar html inverso",
+    "lector de html",
+    "visor de html",
+    "formato html en línea",
+    "herramienta embellecer html",
+    "html de impresión bonita",
+    "formato html",
+    "embellecedor de código",
+    "herramientas de desarrollo web"
+  ],
+  "examples": [
+    {
+      "input": "HTML: <div><p>Hello</p><span>World</span></div>",
+      "calculation": "Parse DOM tree → Apply indentation (2 spaces per level) → Pretty print",
+      "result": "<div>\\n  <p>Hello</p>\\n  <span>World</span>\\n</div>"
+    },
+    {
+      "input": "Minified: <ul><li>A</li><li>B</li><li>C</li></ul>",
+      "calculation": "Detect nesting depth → Add proper newlines + indentation",
+      "result": "<ul>\\n  <li>A</li>\\n  <li>B</li>\\n  <li>C</li>\\n</ul>"
+    }
+  ]
+}

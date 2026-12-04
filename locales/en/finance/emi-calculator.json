@@ -1,0 +1,74 @@
+{
+  "title": "EMI Calculator",
+  "seoTitle": "EMI Calculator — Monthly Payment & Total Interest",
+  "quickAnswer": "Enter a loan amount, annual interest rate, and tenure to see the monthly EMI, total interest, and a full amortization schedule. Works for home, car, and personal loans.",
+  "seeAlso": [
+    {
+      "href": "/data/loan-tenure-vs-total-interest/",
+      "label": "Loan tenure vs total interest"
+    },
+    {
+      "href": "/data/emi-rate-comparison-250000/",
+      "label": "EMI rate comparison"
+    }
+  ],
+  "seoDescription": "Enter loan amount, interest rate, and tenure to see the monthly EMI, total interest, and a full amortization schedule. Works for home, car, and personal loans.",
+  "seoKeywords": "EMI calculator, loan EMI calculator, home loan EMI, car loan EMI, personal loan EMI, monthly payment calculator, EMI formula, loan repayment schedule, amortization calculator, interest rate calculator, loan tenure, EMI breakup, housing loan calculator, vehicle loan EMI, education loan EMI, compare loan rates",
+  "intro": "Planning to take a home loan, car loan, or personal loan and wondering what your monthly payment will look like? Our EMI Calculator gives you an instant, accurate breakdown of your Equated Monthly Installment — no spreadsheets, no manual math. Just enter three simple numbers: your loan amount, the interest rate, and the tenure. Within seconds you'll see exactly how much you'll pay each month, how much total interest you'll shell out over the life of the loan, and a complete amortization schedule showing how every payment chips away at your principal. Whether you're comparing offers from different lenders, planning your monthly budget, or just curious about that new car you've had your eye on, this tool helps you make smarter borrowing decisions with real numbers — not guesswork.",
+  "whatIs": "EMI stands for Equated Monthly Installment — the fixed amount you pay your lender every month until your loan is fully repaid. Each EMI payment consists of two parts: the principal (the original amount you borrowed) and the interest (the cost of borrowing). What makes EMI interesting is how these proportions shift over time. In the early months, a larger chunk of your payment goes toward interest; as the principal shrinks, more of each payment reduces the actual balance. This pattern is called amortization, and understanding it can save you significant money through strategic prepayments.\n\nThe standard EMI formula every bank and lender uses is:\n\nEMI = P x r x (1 + r)^n / ((1 + r)^n - 1)\n\nWhere P = principal loan amount, r = monthly interest rate (annual rate / 12 / 100), n = loan tenure in months. For example, a $200,000 home loan at 7.5% annual interest for 20 years (240 months) gives r = 0.00625 and results in an EMI of approximately $1,611. The total repayment would be $386,640 — meaning you'd pay $186,640 in pure interest over two decades. That's why even a small reduction in interest rate or a slight increase in EMI can save you tens of thousands over the loan term.",
+  "howToUse": [
+    "Enter the total loan amount you want to borrow (e.g., $250,000 for a home or $15,000 for a car)",
+    "Type in the annual interest rate offered by your lender (e.g., 7.5% — check your loan offer letter for the exact rate)",
+    "Choose the loan tenure in months or years (common options: 5, 10, 15, 20, or 25 years for homes; 1-5 years for vehicles)",
+    "Click Calculate to see your exact monthly EMI, total interest payable, and total amount due",
+    "Review the detailed amortization schedule — it shows month-by-month how much of each payment goes to principal vs. interest",
+    "Try different scenarios: increase the tenure to see lower EMI (but more total interest), or add a prepayment amount to see how many months you'll shave off"
+  ],
+  "faq": [
+    {
+      "q": "How is EMI calculated? What's the exact formula banks use?",
+      "a": "Banks use the standard amortization formula: EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), where P is the principal amount, r is the monthly interest rate (annual rate divided by 12 and then by 100 to get a decimal), and n is the total number of monthly payments. For example, a $100,000 loan at 8% annual interest for 5 years (60 months) gives r = 0.00667, resulting in an EMI of about $2,028. The total repayment would be $121,680, meaning $21,680 goes to interest. Online calculators and Excel's PMT function use this same formula."
+    },
+    {
+      "q": "Can I prepay my loan? Will prepayment actually save me money?",
+      "a": "Yes, most lenders allow prepayment, and it can save you a substantial amount of interest. When you make a prepayment, the amount goes directly toward reducing your principal balance. Since interest is calculated on the remaining principal, a lower balance means less interest accrues every month. For example, on a $200,000 loan at 7.5% over 20 years, a one-time prepayment of $20,000 early in the loan term could save you roughly $35,000-$40,000 in total interest and cut 2-3 years off your tenure. However, some lenders charge a prepayment penalty (typically 1-3% of the prepaid amount), so always check your loan agreement before making extra payments."
+    },
+    {
+      "q": "What three factors affect my EMI the most?",
+      "a": "Your EMI is determined by three variables: the loan amount (principal), the interest rate, and the tenure. The loan amount has a direct proportional effect — borrow 20% more, pay roughly 20% more each month. The interest rate has a compounding effect: a seemingly small difference of 0.5% on a 20-year home loan can add up to tens of thousands in extra interest. The tenure has an inverse relationship: longer tenure means lower monthly EMIs but dramatically more total interest. For instance, a $100,000 loan at 8% costs about $2,028/month for 5 years (total interest $21,680) vs. $955/month for 10 years (total interest $46,600). Doubling the tenure doesn't halve the total interest — it more than doubles it."
+    },
+    {
+      "q": "Should I choose a shorter or longer loan tenure?",
+      "a": "It depends on your monthly budget and financial goals. A shorter tenure means higher monthly EMIs but you'll pay far less interest overall and own your asset sooner. A longer tenure keeps monthly payments manageable but you'll pay significantly more over the life of the loan. A good rule of thumb: keep your total EMIs (all loans combined) under 40-50% of your monthly take-home income. If you can comfortably afford higher payments, choose the shortest tenure you can manage — the interest savings are substantial. If cash flow is tight, opt for a longer tenure and make periodic prepayments when you have extra funds."
+    },
+    {
+      "q": "How accurate is this EMI calculator compared to my bank's figures?",
+      "a": "This calculator uses the exact same mathematical formula that banks use, so the core EMI figure should match precisely. Small differences may arise from how individual lenders handle processing fees, rounding conventions, or whether they use a 360-day vs. 365-day year for daily interest calculations. Some banks also add insurance premiums or administrative charges to the EMI. For the most accurate figure, check your loan agreement's amortization schedule, but this calculator will give you a reliable estimate within $1-$5 of the bank's number for typical loan products."
+    },
+    {
+      "q": "What's the difference between fixed-rate and floating-rate EMI?",
+      "a": "With a fixed-rate loan, your interest rate stays the same throughout the entire tenure, so your EMI never changes — this makes budgeting predictable but you might miss out if market rates drop. With a floating-rate loan (also called variable or adjustable rate), the bank can change the interest rate based on market conditions, which means your EMI or tenure may increase or decrease during the loan. In a rising rate environment, floating-rate borrowers might see their EMI jump by 10-25%. Most home loans today are floating-rate. Use this calculator with the current rate, but build in a buffer of 1-2 percentage points to see your worst-case EMI scenario."
+    }
+  ],
+  "disclaimer": "This EMI calculator provides estimates based on standard amortization formulas. Actual EMI amounts may vary depending on your lender's specific terms, processing fees, insurance requirements, insurance premiums, and rounding conventions. The figures shown do not constitute financial advice or a loan offer. Please consult with a qualified financial advisor and your lending institution for precise calculations before making borrowing decisions.",
+  "keywords": [
+    "EMI calculator",
+    "loan EMI",
+    "home loan calculator",
+    "car loan EMI",
+    "personal loan EMI",
+    "interest calculation",
+    "loan repayment",
+    "amortization",
+    "EMI formula",
+    "EMI breakup",
+    "monthly payment calculator",
+    "loan tenure",
+    "interest rate",
+    "finance calculator",
+    "loan planning",
+    "prepayment calculator",
+    "fixed vs floating rate",
+    "loan comparison"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Bar Graph Generator",
+  "seoTitle": "Bar Graph Generator — Vertical Bars From Your Own Data",
+  "seoDescription": "Turn categories and values into a bar graph: bars scale to the largest value and each one is labelled with its number. Free, drawn in your browser, no signup.",
+  "seoKeywords": "bar graph generator, bar chart maker, make a bar graph online, column chart, category comparison chart, free bar graph",
+  "quickAnswer": "Add a label and a value per row and a vertical bar appears for each, with the value printed above it and the label underneath. Bar height is the value divided by the largest value in the list. Colours follow a fixed palette by row order, and the chart redraws on every keystroke.",
+  "intro": "Comparing categories is the job a bar graph does best: one bar per item, height proportional to the number, so the tallest bar is the biggest item without reading any axis. Type a label and a value for each row and the graph is already there — no chart wizard, no spreadsheet, no upload. Bars are drawn as SVG inside the page, so they stay sharp at any zoom and print cleanly. Nothing you type leaves the browser.",
+  "whatIs": "This generator holds one series of labelled values. Each row becomes one vertical bar: its height is the value divided by the largest value in the list, so the tallest bar always touches the top of the plot and everything else is drawn relative to it. The number is printed above each bar and the label sits under the axis, which means you can read exact values without a y-axis scale — the axis is drawn as a single line with no tick marks. Colours come from a fixed ten-colour palette assigned by row order, so the first row is always blue and the eleventh starts the palette again. There is no orientation switch, no grouped or stacked mode, no sorting and no gridlines: rows stay in the order you typed them, and changing one number redraws the whole graph immediately. Values must be positive — a negative value produces no visible bar, because the height is computed as a fraction of the maximum and clipped at the baseline.",
+  "howToUse": [
+    "Type a category name in the label field and its number in the value field, then press Add. The table starts with A, B, C, D already filled in.",
+    "Repeat for every category. The graph redraws on each change, so you can watch it take shape row by row.",
+    "Edit a label or a value directly in the list below — the bar follows as you type — and use ✕ to delete a row you do not need.",
+    "Read the result: bar height is relative to the largest value, and the exact number is printed above each bar.",
+    "Clear resets the whole table. To keep the picture, use a screenshot or your browser's print dialog; there is no download button."
+  ],
+  "faq": [
+    {
+      "q": "How is the bar height calculated?",
+      "a": "Height = value ÷ the largest value in the list, scaled to the plot area. That is why the tallest bar touches the top and everything else is proportional to it. Because there are no tick marks on the vertical axis, read the exact figure from the number printed above each bar rather than measuring the bar."
+    },
+    {
+      "q": "Can I switch to horizontal bars, or stack two series?",
+      "a": "No. This generator draws one series as vertical bars, in the order you entered. Stacking needs a second value per row and a second colour, and this page has a single number column. For a part-to-whole comparison, the pie chart maker handles proportions; for a filled trend line, use the area chart builder."
+    },
+    {
+      "q": "Can I choose the colours?",
+      "a": "Not in this version. Colours follow a fixed ten-colour palette by row order, which keeps series consistent between charts of the same shape. If you want a specific category in a specific colour, move it to that position in the list."
+    },
+    {
+      "q": "Can I download the image?",
+      "a": "There is no export button. The chart is inline SVG, so a screenshot or the browser's print-to-PDF (Ctrl/Cmd + P) gives you a usable copy. If you need the interactive tool on your own site, the 'Embed this tool' block at the bottom of the page provides an iframe snippet."
+    },
+    {
+      "q": "What happens with zero or negative values?",
+      "a": "Zero produces a flat bar with its number sitting on the axis. A negative number produces no visible bar: the height is a fraction of the maximum, and the shape is clipped at the baseline, so the bar is not drawn below the axis. Use absolute values, or shift the whole series so the smallest number becomes zero, if your data contains negatives."
+    }
+  ],
+  "keywords": [
+    "bar graph generator",
+    "bar chart maker",
+    "make a bar graph",
+    "column chart online",
+    "category comparison chart",
+    "free bar graph tool"
+  ],
+  "examples": [
+    {
+      "input": "A 30, B 50, C 20, D 40 (the default rows)",
+      "calculation": "Largest value 50, so each height is value ÷ 50 of the plot area",
+      "result": "Four bars in blue, red, green and amber; B is tallest at full height, C is 40% of it, and every bar carries its number above it"
+    },
+    {
+      "input": "Monday 120, Tuesday 95, Wednesday 143, Thursday 88",
+      "calculation": "Largest value 143 sets the scale; the other three are drawn at 84%, 66% and 62% of that height",
+      "result": "Wednesday reaches the top of the plot, Thursday is the shortest bar, and the weekday labels sit under the axis"
+    }
+  ],
+  "formula": [
+    "Bar height = value ÷ largest value in the list",
+    "Slot width = min(50px, (chart width − 50) ÷ number of rows); bar width = min(40px, slot − 8), so many rows produce thinner bars that still fit",
+    "Colour = palette[row index mod 10]"
+  ],
+  "seeAlso": [
+    {
+      "href": "/charts/histogram-generator/",
+      "label": "Histogram Generator"
+    },
+    {
+      "href": "/charts/pie-chart-maker/",
+      "label": "Pie Chart Maker"
+    },
+    {
+      "href": "/charts/line-chart-creator/",
+      "label": "Line Chart Creator"
+    }
+  ]
+}

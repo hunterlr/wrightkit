@@ -1,0 +1,82 @@
+{
+  "title": "Generador de Facturas GST",
+  "seoTitle": "Generador de Facturas GST",
+  "seoDescription": "Crea una factura GST: nombre y GSTIN del cliente, una línea con cantidad y precio unitario, la tasa de GST y la fecha.",
+  "seoKeywords": [
+    "generador de facturas GST",
+    "generador de facturas GST en línea",
+    "generador de facturas GST gratis",
+    "calculadora generadora de facturas GST",
+    "herramienta generadora de facturas GST",
+    "generador de facturas GST gratis",
+    "generador de facturas GST en línea",
+    "calculadora de facturas"
+  ],
+  "intro": "Crear facturas profesionales que cumplan con las regulaciones GST es esencial para cualquier negocio registrado en el Impuesto sobre Bienes y Servicios, pero crear facturas desde cero o usar software de contabilidad complejo puede ser innecesariamente lento cuando solo necesitas una factura rápida y conforme. Este generador de facturas GST te permite crear facturas conformes en minutos completando los detalles de tu negocio, información del cliente, descripciones de artículos, cantidades y las tasas GST aplicables. La herramienta calcula automáticamente el valor imponible, los componentes CGST, SGST o IGST, y el total general, luego formatea todo en un diseño de factura limpio que puedes descargar o imprimir. Ya seas un trabajador independiente facturando a tu primer cliente, un pequeño comerciante que necesita emitir facturas conformes con GST, o un proveedor de servicios que desea mantener la documentación adecuada para la declaración de impuestos, este generador maneja todos los cálculos fiscales para que puedas concentrarte en tu negocio. Soporta múltiples líneas de artículos, diferentes tasas GST para diferentes productos, y genera automáticamente el número y la fecha de factura para el mantenimiento de registros.",
+  "whatIs": "Un generador de facturas GST es una herramienta basada en web que crea facturas conformes para negocios registrados bajo el sistema de Impuesto sobre Bienes y Servicios. A diferencia de un simple recibo o factura, una factura GST debe incluir campos obligatorios específicos como el GSTIN del proveedor, el número y fecha de la factura, los datos del destinatario, los códigos HSN o SAC para cada artículo, el valor imponible, las tasas GST aplicables y el desglose del impuesto en componentes como CGST y SGST para suministros intraestatales o IGST para suministros interestatales. Este generador simplifica todo ese proceso al proporcionar un formulario estructurado donde ingresas la información de tu negocio y los artículos que estás facturando. Detrás de escena, realiza todos los cálculos necesarios, incluidos los totales de cada línea, los cálculos de impuestos para cada categoría de tasa y el monto final de la factura con impuestos incluidos. La factura generada sigue el formato estándar de factura GST aceptado por las autoridades fiscales, lo que la hace adecuada para el mantenimiento de registros oficiales y la presentación de declaraciones. Es particularmente valiosa para negocios que no pueden pagar un software de contabilidad completo pero aún necesitan emitir facturas profesionales y conformes a la normativa. La herramienta también mantiene una numeración secuencial de facturas, que es un requisito de cumplimiento GST.",
+  "howToUse": [
+    "Ingrese los detalles de su negocio, incluidos nombre, dirección y número GSTIN en la sección de información del proveedor",
+    "Complete los datos del cliente o destinatario, incluidos nombre, dirección y GSTIN si también están registrados",
+    "Agregue líneas de artículos ingresando la descripción del producto o servicio, código HSN/SAC, cantidad, precio unitario y tasa GST aplicable para cada uno",
+    "La herramienta calcula automáticamente los subtotales, los componentes impositivos individuales como CGST y SGST, y el total general por usted",
+    "Revise la vista previa de la factura generada para asegurarse de que todos los detalles sean correctos antes de finalizar",
+    "Descargue o imprima la factura completa en formato PDF y guarde una copia para sus registros de presentación de declaraciones GST"
+  ],
+  "faq": [
+    {
+      "q": "¿Qué información es obligatoria en una factura GST?",
+      "a": "Una factura GST válida debe incluir el nombre, la dirección y el GSTIN del proveedor, un número de factura único en orden secuencial, la fecha de factura, el nombre, la dirección y el GSTIN del destinatario si está registrado, el código HSN para bienes o el código SAC para servicios, la descripción de los bienes o servicios, la cantidad, el valor imponible, las tasas GST aplicables y el monto del impuesto desglosado en CGST, SGST o IGST. La falta de alguno de estos campos puede resultar en problemas de cumplimiento durante las auditorías fiscales."
+    },
+    {
+      "q": "¿Puedo generar varias facturas a la vez?",
+      "a": "Esta herramienta está diseñada para crear una factura a la vez, lo que garantiza precisión y le permite revisar cada factura antes de finalizarla. Para facturación masiva, la mayoría de las empresas utilizan software de contabilidad dedicado, pero este generador es perfecto para facturas ocasionales, empresas de servicios que facturan a clientes individuales o nuevas empresas que aún no han invertido en sistemas de contabilidad."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre CGST, SGST e IGST?",
+      "a": "CGST (GST Central) y SGST (GST Estatal) se aplican a transacciones intraestatales donde tanto el proveedor como el comprador están en el mismo estado. Ambos se cobran a tasas iguales que juntas conforman la tasa total de GST, por lo que un 18% de GST se convierte en 9% de CGST más 9% de SGST. IGST (GST Integrado) se aplica a transacciones interestatales y se cobra a la tasa completa, luego se distribuye entre el gobierno central y los gobiernos estatales. Su factura debe mostrar el tipo correcto según si el suministro es intraestatal o interestatal."
+    },
+    {
+      "q": "¿La factura generada es legalmente válida para la declaración de GST?",
+      "a": "El formato de factura generado sigue la plantilla estándar de factura GST e incluye todos los campos obligatorios exigidos por la ley. Sin embargo, para que la factura sea legalmente válida, la información que ingrese debe ser precisa y su empresa debe estar debidamente registrada bajo GST. Siempre verifique los números GSTIN, las tasas impositivas y los valores antes de emitir la factura a sus clientes."
+    },
+    {
+      "q": "¿Necesito acceso a internet para usar esta herramienta?",
+      "a": "Necesita acceso a internet para usar esta herramienta basada en web, pero una vez generada la factura, puede descargarla para usarla sin conexión y mantener registros. No es necesario instalar ningún software, y la herramienta funciona en cualquier dispositivo con un navegador web moderno, incluidos teléfonos, tabletas y computadoras."
+    }
+  ],
+  "keywords": [
+    "generador de facturas GST",
+    "generador de facturas GST en línea",
+    "generador de facturas GST gratuito",
+    "calculadora generadora de facturas GST",
+    "herramienta generadora de facturas GST",
+    "generador de facturas GST gratuito",
+    "generador de facturas GST en línea",
+    "calculadora de facturas",
+    "generador de formato de facturas GST",
+    "creador de facturas fiscales GST",
+    "factura con número GST",
+    "herramienta de facturación GST",
+    "generador de facturas compatible con GST",
+    "herramienta web gratuita",
+    "herramienta de utilidad en línea"
+  ],
+  "disclaimer": "Esta herramienta genera facturas basadas en formatos estándar de factura GST y es de uso informativo y para pequeñas empresas. Siempre verifique que sus facturas cumplan con las últimas reglas GST en su jurisdicción. Consulte con un profesional de impuestos para obtener asesoramiento específico sobre cumplimiento.",
+  "examples": [
+    {
+      "input": "18% de 1,50,000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% de 1,50,000=27000.00"
+    },
+    {
+      "input": "15% de 5,000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% de 5,000=750.00"
+    },
+    {
+      "input": "33.33% de 25,000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33.33% de 25,000=8332.50"
+    }
+  ]
+}

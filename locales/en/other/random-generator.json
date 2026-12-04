@@ -1,0 +1,70 @@
+{
+  "title": "Random Generator",
+  "seoTitle": "Random Number Generator",
+  "seoDescription": "Generate random numbers, passwords, dice rolls, coin flips, and more. Free online random generator tool.",
+  "seoKeywords": "Generate random numbers, passwords, dice rolls, coin flips, and more. Free online random generator tool.",
+  "intro": "Need a random number, a pick from a list, a shuffled sequence, or a completely random choice? Our random generator does all of that and more — right in your browser with zero setup. Whether you're picking a winner for a giveaway, shuffling a playlist, generating a random password, or trying to settle a heated debate with 'let the tool decide,' this is the fastest way to get a fair, unbiased result. Just set your range or paste your options and let randomness do the work. It's free, instant, and works on any device.",
+  "whatIs": "A random generator is a tool that produces unpredictable outcomes — numbers, selections from a list, coin flips, dice rolls, or shuffled sequences — using algorithms designed to simulate true randomness. Most random generators on the web use pseudo-random number generation algorithms that produce results statistically indistinguishable from true randomness for everyday purposes. The tool handles the heavy lifting so you don't have to come up with creative ways to make fair decisions. Need to pick one person from twenty? Paste the names. Need a number between 1 and 100? Set the range and generate. Want to shuffle a list of tasks into random order? Drop them in and get a freshly randomized version. People use random generators for giveaways, deciding where to eat, creating secure passwords, simulating dice rolls for board games, randomizing test question order, and even creative writing prompts. The key advantage is fairness — a generator has no bias, no favorite, and no hidden agenda, making it the ultimate tiebreaker.",
+  "howToUse": [
+    "Choose your generation type: random number, random pick from a list, coin flip, dice roll, or shuffle sequence.",
+    "For numbers, set your minimum and maximum range — any valid numbers work, including decimals if you need them.",
+    "For list picks, paste your items one per line or separated by commas, then choose how many results you want.",
+    "Click generate and watch the random result appear instantly — generate again anytime for a fresh outcome.",
+    "Copy your result with one click and use it however you need, whether that's a contest winner, a decision, or a test value."
+  ],
+  "faq": [
+    {
+      "q": "Is this truly random or predictable?",
+      "a": "Web-based random generators use pseudo-random number generation algorithms that produce results statistically indistinguishable from true randomness for everyday uses. They're not suitable for cryptographic purposes like generating encryption keys, but for picking giveaway winners, making casual decisions, shuffling playlists, or any everyday randomization need, they're perfectly random. The algorithms produce sequences that pass statistical tests for randomness, meaning you won't get biased or patterned results."
+    },
+    {
+      "q": "Can I generate multiple results at once?",
+      "a": "Yes, most random generators let you produce multiple results in a single generation — pick 5 names from a list of 50, generate 10 random numbers in your range, or roll multiple dice at once. This is useful for scenarios like picking multiple giveaway winners, assigning random groups, or generating a batch of test data. Just specify how many results you need along with your input."
+    },
+    {
+      "q": "Can I use this for giveaways and contests?",
+      "a": "Absolutely — picking giveaway winners is one of the most popular uses for a random generator. As long as you enter all eligible participants fairly and transparently, the result is provably unbiased. Many creators and small businesses use random generators for this exact purpose. For high-stakes contests with legal requirements, consider recording the generation process to demonstrate fairness."
+    },
+    {
+      "q": "What's the largest range I can use?",
+      "a": "Most random generators handle very large ranges — typically up to billions or more. The practical limit depends on the specific tool, but for everyday use you'll never hit a ceiling. Whether you need a number between 1 and 10 or between 1 and 10 million, the generator handles it just as easily. If you need extremely large numbers for specialized purposes, check the tool's specific limits."
+    },
+    {
+      "q": "Can I shuffle a list without repeating items?",
+      "a": "Yes — when you use the shuffle or random pick function, the generator randomizes the order without repeating items. Each item appears exactly once in the shuffled result. This is different from generating random numbers in a range, where repeats are possible. If you need to pick multiple unique items from a list, use the random pick function with the count set to however many unique selections you need."
+    }
+  ],
+  "disclaimer": "Random results are generated using browser-based algorithms and should not be used for cryptographic or gambling purposes.",
+  "keywords": [
+    "random generator",
+    "random number generator",
+    "random password generator",
+    "coin flip",
+    "dice roller",
+    "random picker",
+    "randomizer online",
+    "online random generator",
+    "random tool",
+    "random number",
+    "random choice generator",
+    "lottery number generator",
+    "random name picker",
+    "random decision maker",
+    "free random generator",
+    "random results",
+    "random dice",
+    "random selector"
+  ],
+  "examples": [
+    {
+      "input": "Type: number, Range: 1-100, Count: 5",
+      "calculation": "Generate 5 random integers between 1 and 100",
+      "result": "42, 7, 89, 63, 25 (5 unique random numbers)"
+    },
+    {
+      "input": "Type: string, Length: 16, Charset: alphanumeric",
+      "calculation": "Pick 16 random chars from charset",
+      "result": "aB3kR9xP2mQ7wZ5n"
+    }
+  ]
+}

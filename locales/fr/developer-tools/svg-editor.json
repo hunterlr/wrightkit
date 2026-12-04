@@ -1,0 +1,59 @@
+{
+  "title": "Éditeur SVG",
+  "seoTitle": "Éditeur SVG",
+  "seoDescription": "Un éditeur SVG est un outil Web qui vous permet de créer, de modifier et d'optimiser des fichiers SVG (Scalable Vector Graphics) sans nécessiter de logiciel de bureau comme…",
+  "seoKeywords": "graphique vectoriel de l'éditeur svg",
+  "intro": "Créez, modifiez et optimisez des graphiques SVG directement dans votre navigateur avec notre éditeur SVG en ligne gratuit. Que vous soyez un développeur Web créant des icônes évolutives, un concepteur créant des illustrations vectorielles ou un spécialiste du marketing préparant des logos nets pour toutes les tailles d'écran, cet outil fournit une interface intuitive pour tous vos besoins SVG. Modifiez le code SVG en temps réel avec un aperçu visuel instantané, manipulez les formes et les chemins, ajustez les couleurs et les dégradés et exportez des fichiers SVG propres et optimisés. L'éditeur prend en charge à la fois une vue de code pour un contrôle précis et un mode d'édition visuelle pour des ajustements rapides. Importez des fichiers SVG existants pour les modifier ou partez de zéro avec les outils de forme intégrés. L'optimiseur intégré nettoie les métadonnées inutiles, supprime les groupes vides et réduit votre sortie SVG pour un chargement de page plus rapide.",
+  "whatIs": "Un éditeur SVG est un outil Web qui vous permet de créer, de modifier et d'optimiser des fichiers SVG (Scalable Vector Graphics) sans nécessiter de logiciel de bureau comme Adobe Illustrator ou Inkscape. SVG est un format d'image vectorielle basé sur XML qui utilise des équations mathématiques pour définir des formes, des chemins, du texte et des dégradés, rendant les images infiniment évolutives sans perte de qualité. Contrairement aux formats raster (PNG, JPEG) qui stockent des données de pixels, les fichiers SVG contiennent du code lisible par l'homme qui peut être modifié directement dans un éditeur de texte ou manipulé par programme. Notre éditeur SVG en ligne gratuit fournit une interface à double vue: un éditeur de code avec coloration syntaxique pour une manipulation directe du balisage SVG et un volet d'aperçu en direct qui se met à jour instantanément au fur et à mesure que vous tapez. Les principales fonctionnalités incluent des outils de création de formes (rectangles, cercles, ellipses, lignes, polygones et chemins de forme libre), l'édition de couleurs et de dégradés, les opérations de transformation (translation, rotation, mise à l'échelle, inclinaison), la gestion des calques et un moteur d'optimisation qui réduit la taille du fichier tout en préservant la qualité visuelle. Toutes les modifications se font localement dans votre navigateur, de sorte que vos graphiques restent privés et se chargent instantanément.",
+  "howToUse": [
+    "Commencez par coller du code SVG existant dans l'éditeur ou utilisez les outils de forme pour créer de nouveaux graphiques à partir de zéro dans l'éditeur visuel.",
+    "Modifiez le balisage SVG directement dans le panneau Code avec la coloration syntaxique, ou utilisez les commandes visuelles pour manipuler les formes, les couleurs et les transformations.",
+    "Utilisez le volet d'aperçu en direct pour voir vos modifications reflétées instantanément lorsque vous modifiez le code ou les éléments visuels.",
+    "Ajustez les couleurs, les dégradés, la largeur du trait, l'opacité et d'autres propriétés de style à l'aide du panneau de propriétés ou en modifiant directement les attributs SVG.",
+    "Cliquez sur le bouton Télécharger ou copier pour exporter votre fichier SVG terminé, ou utilisez l'optimiseur pour réduire la taille du fichier avant de l'enregistrer."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'un fichier SVG?",
+      "a": "SVG (Scalable Vector Graphics) est un format d'image vectorielle basé sur XML pour les graphiques bidimensionnels. Contrairement aux images raster (PNG, JPEG, GIF) qui stockent des informations de couleur pour chaque pixel, SVG utilise des formules mathématiques pour définir des formes, des chemins et du texte. Cela signifie que les images SVG peuvent être redimensionnées à n'importe quelle taille — d'un minuscule favicon à un panneau d'affichage massif — sans aucune perte de qualité ou de netteté. Les fichiers SVG sont lisibles par l'homme, peuvent être modifiés dans n'importe quel éditeur de texte et sont pris en charge de manière native par tous les navigateurs Web modernes."
+    },
+    {
+      "q": "En quoi le SVG est-il différent du PNG ou du JPEG?",
+      "a": "La différence fondamentale est que SVG est un format vectoriel tandis que PNG et JPEG sont des formats raster. Les graphiques vectoriels utilisent des équations mathématiques pour définir les formes, ce qui les rend infiniment évolutives sans perte de qualité. Les images raster sont constituées d'une grille fixe de pixels, de sorte que leur agrandissement provoque un flou et une pixellisation. SVG est idéal pour les icônes, logos, graphiques et illustrations avec des lignes épurées et des couleurs unies. PNG et JPEG sont meilleurs pour les photographies et les images complexes avec des transitions de couleurs progressives. Les fichiers SVG sont souvent de plus petite taille et peuvent être manipulés avec CSS et JavaScript."
+    },
+    {
+      "q": "Puis-je convertir PNG ou JPEG en SVG?",
+      "a": "La conversion d'images raster (PNG, JPEG) en SVG est possible grâce à un processus appelé traçage ou vectorisation, qui détecte les bords et les formes de l'image raster et les recrée sous forme de chemins vectoriels. Cela fonctionne bien pour les logos et icônes simples avec des couleurs unies, mais produit des fichiers complexes et surdimensionnés pour les photographies. Notre éditeur SVG se concentre sur la création et l'édition de SVG à partir de zéro. Pour la conversion de raster en vecteur, des outils dédiés tels que des traceurs en ligne ou un logiciel vectoriel de bureau produiront de meilleurs résultats pour les images complexes."
+    },
+    {
+      "q": "Le SVG fonctionnera-t-il dans tous les navigateurs?",
+      "a": "Oui, SVG est pris en charge par tous les navigateurs Web modernes, y compris Chrome, Firefox, Safari, Edge et Opera. SVG est un standard du Web depuis la fin des années 1990 et a un support de navigateur quasi universel aujourd'hui. Les formes de base, les chemins, le texte, les dégradés et les animations fonctionnent de manière cohérente sur tous les navigateurs. Certaines fonctionnalités avancées telles que les filtres SVG ou certaines interactions CSS peuvent présenter des différences mineures dans les anciens navigateurs, mais des solutions de repli peuvent être implémentées pour les éléments visuels critiques."
+    },
+    {
+      "q": "Comment puis-je réduire la taille de mon fichier SVG?",
+      "a": "Les fichiers SVG contiennent souvent des métadonnées inutiles, des commentaires, des groupes vides, des attributs redondants et des nombres décimaux trop précis qui augmentent la taille du fichier sans améliorer la qualité visuelle. Notre optimiseur intégré résout ces problèmes en supprimant les métadonnées de l'éditeur, en supprimant les commentaires et les éléments vides, en arrondissant la précision décimale, en convertissant les formes en chemins le cas échéant et en réduisant la sortie. Les techniques d'optimisation manuelle incluent l'utilisation de couleurs hexadécimales plus courtes, la réutilisation d'éléments avec la balise <use> et la simplification de chemins complexes."
+    }
+  ],
+  "keywords": [
+    "svg",
+    "éditeur",
+    "vecteur",
+    "graphique",
+    "éditeur svg",
+    "gratuit en ligne",
+    "outil de navigation",
+    "pas d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "Forme: rect x=10 y=20 largeur = 100 hauteur=50 remplissage = #3b82f6",
+      "calculation": "Parse attributes → Render SVG element → Update canvas",
+      "result": "Rectangle bleu rendu à (10,20) taille 100x50"
+    },
+    {
+      "input": "Chemin: M10 80 C 40 10, 65 10, 95 80 S 150 150, 180 80",
+      "calculation": "Parse SVG path commands → Cubic Bézier curves → Render",
+      "result": "Courbe en S lisse rendue avec des points de contrôle"
+    }
+  ]
+}

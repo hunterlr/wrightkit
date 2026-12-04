@@ -1,0 +1,57 @@
+{
+  "title": "Generador de histogramas",
+  "seoTitle": "Generador de histogramas — Agrupa tus valores y mira la forma",
+  "seoDescription": "Pega una lista de números y obtén un histograma: los valores se agrupan en intervalos automáticos y cada barra cuenta cuántos caen dentro. Gratis, sin subir archivos.",
+  "seoKeywords": "generador de histogramas, crear histograma online, distribución de frecuencias, agrupar datos en intervalos, histograma gratis",
+  "quickAnswer": "Escribe tus números, uno por fila, y se agrupan solos en intervalos: cada barra cuenta cuántos valores caen en su rango, con el rango bajo el eje y el recuento encima. Hasta ocho intervalos, elegidos según el número de valores. No se sube nada.",
+  "intro": "Un histograma responde a otra pregunta que un gráfico de barras: no «qué categoría es la mayor» sino «cómo se reparten mis números». Escribe una lista de medidas, notas o precios y la herramienta los agrupa en intervalos; después dibuja una barra por intervalo cuya altura es cuántos valores cayeron dentro. El resultado es la forma de los datos —un pico, dos picos, una cola larga— de un vistazo. Todo se calcula en la página mientras escribes.",
+  "whatIs": "El generador toma una lista de valores numéricos y los agrupa. El número de intervalos es min(8, techo(√n)): 4 valores dan 2 intervalos, 16 dan 4 y 64 dan 8; el ancho de cada intervalo es el rango entre el valor menor y el mayor dividido entre ese número. La altura de cada barra es el recuento de valores de su intervalo, escalado al intervalo más lleno; el recuento se imprime encima y el intervalo (por ejemplo 12.5-18.0) se escribe bajo el eje. El color es un único morado fijo, porque las barras son una serie y no categorías. Hay dos consecuencias que conviene saber. La columna de etiqueta no se usa en un histograma: solo importa el valor, así que puedes dejar A, B, C o anotar ahí de dónde viene cada número. Y las reglas de agrupación son fijas: no hay Sturges, Scott ni Freedman-Diaconis, ni ancho personalizado, ni modo de densidad o acumulado, ni curva normal superpuesta. El conjunto de datos es la lista que escribiste, así que 20 números darán una imagen tosca: eso es el dato, no un fallo de dibujo.",
+  "howToUse": [
+    "Escribe una etiqueta (opcional) y un valor numérico por fila, y pulsa Añadir. Cada fila es una observación, no una categoría.",
+    "Sigue añadiendo valores: los intervalos se recalculan con la lista completa, así que la forma se afina a medida que crece.",
+    "Mira las etiquetas del eje: muestran cada intervalo redondeado a un decimal, del valor menor al mayor.",
+    "El recuento encima de cada barra dice cuántos valores caen en ese intervalo; la barra más alta es el rango más frecuente.",
+    "Usa la ✕ para quitar un valor atípico y ver cómo cambia la forma. Borrar vacía la lista y el gráfico desaparece."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuántos intervalos usa?",
+      "a": "min(8, techo(√n)), donde n es el número de valores: 4 valores producen 2 intervalos, 9 producen 3, 16 producen 4, 49 producen 7 y 64 o más producen 8. El ancho de cada intervalo es la diferencia entre tu valor mayor y el menor dividida entre ese número. Con pocos valores la imagen es tosca, y eso es honesto: un histograma de diez números no puede mostrar una distribución sutil."
+    },
+    {
+      "q": "¿Qué diferencia hay entre un histograma y un gráfico de barras?",
+      "a": "Un gráfico de barras compara categorías distintas y las barras suelen estar separadas. Un histograma agrupa una variable continua en intervalos y las barras se tocan, porque los intervalos son continuos y están ordenados. Aquí la entrada es una lista de valores en lugar de un número por categoría, y las barras muestran recuentos, no los valores."
+    },
+    {
+      "q": "¿Por qué pide una etiqueta en cada fila si no se dibuja?",
+      "a": "Porque la tabla de entrada es la misma que la de las otras herramientas de gráficos del sitio. En un histograma solo se usa la columna de valor; la etiqueta se conserva para que anotes de dónde viene cada medida. Las etiquetas largas no se dibujan, así que el eje sigue siendo legible."
+    },
+    {
+      "q": "¿Puedo fijar el ancho de los intervalos o superponer una curva normal?",
+      "a": "No. El número y el ancho de los intervalos se derivan de tus datos con la regla anterior, y esta versión no tiene opciones de densidad, acumulado ni superposición. Si necesitas un ancho concreto, redondea antes tus valores a ese ancho y cuéntalos a mano, o usa el generador de gráficos de barras, donde controlas cada categoría."
+    },
+    {
+      "q": "¿Puedo exportar el histograma?",
+      "a": "No hay botón de descarga. El gráfico es SVG en línea, así que una captura de pantalla o el diálogo de impresión del navegador (Ctrl/Cmd + P) te da una copia para un documento o una diapositiva."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Dieciséis notas: 55, 58, 61, 62, 64, 65, 67, 68, 70, 71, 72, 74, 76, 79, 83, 91",
+      "calculation": "16 valores dan techo(√16) = 4 intervalos sobre el rango 55-91, así que cada uno mide 9",
+      "result": "Cuatro barras moradas etiquetadas 55.0-64.0, 64.0-73.0, 73.0-82.0 y 82.0-91.0, con 4, 7, 3 y 2 encima"
+    },
+    {
+      "input": "Cuatro valores: 10, 12, 14, 20",
+      "calculation": "techo(√4) = 2 intervalos sobre el rango 10-20: de 10 a 15 y de 15 a 20",
+      "result": "Dos barras etiquetadas 10.0-15.0 y 15.0-20.0; la primera agrupa 10, 12 y 14, la segunda solo el 20"
+    }
+  ],
+  "keywords": [
+    "generador de histogramas",
+    "crear histograma",
+    "distribución de frecuencias",
+    "agrupar datos en intervalos",
+    "histograma gratis"
+  ]
+}

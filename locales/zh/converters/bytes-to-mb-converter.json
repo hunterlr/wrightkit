@@ -1,0 +1,54 @@
+{
+  "title": "字节转MB转换器",
+  "seoTitle": "字节转MB转换器",
+  "seoDescription": "使用我们的免费在线工具即时将bytes转换为megabytes。",
+  "seoKeywords": "bytes转megabytes, bytes-to-mb-converter, 单位换算, 转换器, 换算计算",
+  "intro": "使用我们的免费在线字节转MB转换器快速准确地将bytes转换为megabytes。无论您是旅行、烹饪还是学习，此工具都为您提供即时、无错误的换算。bytes到megabytes的换算基于简单的数学公式。无需手动计算或记忆复杂的换算系数。只需输入bytes值，立即显示精确的megabytes值。",
+  "whatIs": "字节转MB转换器是一款专门用于将bytes转换为megabytes的在线换算工具。bytes和megabytes是不同测量系统中的单位。两者之间的换算系数是国际标准化的。要将bytes转换为megabytes，只需将bytes值乘以换算系数即可。例如，1bytes等于相应数量的megabytes。此工具消除了猜测，为任何输入值提供准确结果。",
+  "howToUse": [
+    "在输入字段中输入bytes数值",
+    "结果显示在megabytes中",
+    "使用交换按钮反转方向",
+    "复制结果",
+    "重置字段"
+  ],
+  "faq": [
+    {
+      "q": "1 字节等于多少 MB？",
+      "a": "1 字节 = 9.54×10⁻⁷ MB，也就是 1 ÷ 1,048,576。结果小于 1 时按三位有效数字显示（这里是科学计数法），大于 1 时保留两位小数。点 ⇄ 交换 可以改为用 MB 求字节。"
+    },
+    {
+      "q": "换算公式是什么？",
+      "a": "bytes转megabytes的公式为：megabytes值 = bytes值 × 换算系数。反向转换则除以换算系数。"
+    },
+    {
+      "q": "为什么需要换算？",
+      "a": "当您在国外旅行、烹饪外国食谱或查看天气预报时，需要在bytes和megabytes之间进行转换。"
+    },
+    {
+      "q": "这个转换在世界各地都一样吗？",
+      "a": "是的，换算系数由国际协议定义，全球统一。"
+    },
+    {
+      "q": "能处理小数吗？",
+      "a": "是的，此转换器接受任何数字输入，结果显示精度为两到三位小数。"
+    }
+  ],
+  "keywords": [
+    "bytes转megabytes",
+    "单位换算",
+    "换算器"
+  ],
+  "examples": [
+    {
+      "input": "输入：5242880 bytes",
+      "calculation": "5,242,880 ÷ 1,048,576",
+      "result": "5 MB"
+    },
+    {
+      "input": "输入：1048576 bytes",
+      "calculation": "1,048,576 ÷ 1,048,576",
+      "result": "1 MB"
+    }
+  ]
+}

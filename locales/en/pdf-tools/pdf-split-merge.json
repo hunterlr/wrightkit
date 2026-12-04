@@ -1,0 +1,77 @@
+{
+  "title": "PDF Split/Merge",
+  "seoTitle": "Merge PDF Files Online — Or Split a PDF Into Pages",
+  "seoDescription": "Merge several PDFs into one document, or split a PDF into one file per page. Free, no signup, and the files never leave your browser.",
+  "seoKeywords": "merge pdf, join pdf files, split pdf, pdf splitter, combine pdf, pdf merger online, split pdf into pages",
+  "quickAnswer": "Add at least two PDFs and press Process: Merge is selected by default and copies their pages, in the order you added the files, into one merged.pdf. Switch to Split to turn every page into its own PDF, packed into a single ZIP. Nothing is uploaded — the work happens in your browser.",
+  "intro": "Join several PDFs into one file, or go the other way and break a document apart page by page. You add the files, choose Merge or Split, and the result downloads immediately. Pages are copied as they are, keeping their original size and orientation. All the processing runs in your browser, so no file is sent to a server.",
+  "whatIs": "This tool does two things and only two. In Merge mode it takes at least two PDFs and copies their pages, in order, into a new document — the merge order is the order in which you added the files. In Split mode it turns every page of a PDF into a standalone PDF file, collected in a single ZIP you download at once. It does not extract a specific page range (pages 3 to 7, say): for that, split the document first and keep only the files you need. The files are read and rewritten locally by your browser, which is why there is no upload, no account, and no server-side size limit.",
+  "howToUse": [
+    "Drag your PDF files onto the drop area, or click it to pick them from your device.",
+    "Choose the mode: Merge (the default) assembles several PDFs into one file; Split turns each page into a separate PDF. You can switch at any time before pressing Process.",
+    "Check the order in the file list — in Merge mode that is exactly the merge order. The ✕ button removes a file.",
+    "Press Process: merging produces a single merged.pdf, splitting produces a ZIP archive.",
+    "Download the result shown under the button, then start again with other files if you need to."
+  ],
+  "faq": [
+    {
+      "q": "How do I join several PDFs into one file?",
+      "a": "Add at least two PDFs, choose Merge and run the process: the pages are copied one after another into a new file called merged.pdf. The order of the files in the list decides the page order, and the merge happens entirely in your browser."
+    },
+    {
+      "q": "Can I change the order of the files before merging?",
+      "a": "Not by dragging — the order is the order you added them. If a file is in the wrong place, remove it with the ✕ and add it again so it lands at the end. For finer control, merge in groups first and then merge the results."
+    },
+    {
+      "q": "How do I split a PDF by page range?",
+      "a": "This tool does not take ranges like '1-5, 8, 11-15': Split produces one file per page. Split the document, then keep only the pages you want from the ZIP archive."
+    },
+    {
+      "q": "Can I merge PDFs with different page sizes?",
+      "a": "Yes. Pages are copied with their original dimensions and orientation, so an A4 page and a landscape page can sit in the same file without being resized."
+    },
+    {
+      "q": "Is there a limit on the number of files?",
+      "a": "The tool sets no limit; the only constraint is your browser's memory. For many large files, close other tabs before running the process."
+    },
+    {
+      "q": "Are my files uploaded to a server?",
+      "a": "No. Reading, merging and splitting all happen locally in your browser. Your files never leave your device, and there is no account and no upload."
+    }
+  ],
+  "keywords": [
+    "merge pdf",
+    "join pdf files",
+    "combine pdf",
+    "split pdf",
+    "split pdf into pages",
+    "pdf splitter",
+    "pdf merger online"
+  ],
+  "examples": [
+    {
+      "input": "a.pdf (12 pages) + b.pdf (8 pages) + c.pdf (5 pages), Merge mode",
+      "calculation": "The pages of all three files are copied in sequence, in the order they were added",
+      "result": "merged.pdf, 25 pages, original page sizes kept"
+    },
+    {
+      "input": "report.pdf (4 pages), Split mode",
+      "calculation": "Each page becomes a standalone PDF and the set is packed into an archive",
+      "result": "report_split.zip containing four one-page files"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/pdf-tools/pdf-page-reorder/",
+      "label": "Reorder PDF Pages"
+    },
+    {
+      "href": "/pdf-tools/pdf-compressor/",
+      "label": "PDF Compressor"
+    },
+    {
+      "href": "/pdf-tools/pdf-to-image/",
+      "label": "PDF to Image"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Eliminar líneas duplicadas",
+  "seoTitle": "Eliminar líneas duplicadas",
+  "seoDescription": "Pega un elemento por línea para quitar duplicados, con opción de distinguir mayúsculas y recortar espacios, orden original, alfabético o por longitud.",
+  "seoKeywords": [
+    "eliminar líneas duplicadas",
+    "eliminar líneas duplicadas en línea",
+    "eliminar líneas duplicadas gratis",
+    "calculadora para eliminar líneas duplicadas",
+    "herramienta para eliminar líneas duplicadas",
+    "eliminar líneas duplicadas gratis",
+    "eliminar líneas duplicadas online",
+    "eliminar calculadora",
+    "calculadora de duplicados",
+    "calculadora de líneas"
+  ],
+  "intro": "¿Tienes una lista llena de entradas duplicadas? Ya sean direcciones de correo electrónico, nombres de productos, URL o cualquier texto con líneas repetidas, esta herramienta lo limpia al instante. Pega tu texto y elimina cada línea duplicada, dejando solo entradas únicas. Puedes optar por mantener el orden original o ordenar los resultados alfabéticamente. También maneja la sensibilidad a mayúsculas/minúsculas: decide si 'Apple' y 'apple' deben tratarse como la misma línea. No más revisión manual de cientos de líneas buscando repeticiones. Esta herramienta procesa miles de líneas en un segundo, lo que la hace perfecta para limpiar listas de correo, deduplicar investigaciones de palabras clave, eliminar entradas repetidas de registros, o cualquier situación donde necesites una lista limpia y única rápidamente.",
+  "whatIs": "La eliminación de líneas duplicadas es una tarea de procesamiento de texto que identifica y elimina líneas repetidas de un bloque de texto. La herramienta lee cada línea, la compara con todas las líneas vistas anteriormente y solo muestra aquellas que aparecen por primera vez. Hay varias opciones que afectan cómo funciona esto. La sensibilidad a mayúsculas/minúsculas determina si las versiones en mayúsculas y minúsculas de la misma palabra se tratan como duplicados. El recorte de espacios en blanco decide si se ignoran los espacios iniciales o finales durante la comparación. La opción de preservar el orden controla si la salida mantiene la secuencia original o ordena los resultados alfabéticamente. Detrás de escena, la herramienta utiliza una estructura de datos de conjunto hash para búsquedas eficientes, lo que significa que puede procesar textos muy grandes rápidamente, incluso decenas de miles de líneas se completan en menos de un segundo. Esto es significativamente más rápido que la deduplicación manual y elimina el error humano de pasar por alto duplicados durante la inspección visual.",
+  "howToUse": [
+    "Pega tu texto que contiene líneas duplicadas en el área de entrada.",
+    "Elige tus opciones: coincidencia sensible a mayúsculas/minúsculas o insensible, y si deseas preservar el orden original.",
+    "Haz clic en Eliminar duplicados para procesar tu texto al instante.",
+    "Revisa la salida que muestra solo las líneas únicas, con un recuento de cuántos duplicados se eliminaron.",
+    "Copia el texto limpio o descárgalo como archivo para usar en tu proyecto."
+  ],
+  "faq": [
+    {
+      "q": "¿Esta herramienta elimina todos los duplicados o solo los consecutivos?",
+      "a": "Por defecto, elimina todas las líneas duplicadas en todo el texto, no solo las consecutivas. Si 'manzana' aparece en la línea 1 y en la línea 50, se elimina la segunda aparición. También existe la opción de eliminar solo duplicados consecutivos si eso es lo que necesita, útil para limpiar texto donde las líneas repetidas adyacentes son el problema."
+    },
+    {
+      "q": "¿Puedo usar esto para deduplicar una lista de direcciones de correo electrónico?",
+      "a": "Absolutamente. Este es uno de los casos de uso más comunes. Pegue su lista de correos electrónicos, use coincidencia sin distinción de mayúsculas y minúsculas (ya que Email@dominio.com y email@dominio.com son la misma dirección), y obtendrá una lista limpia y única. Es perfecto para limpiar listas de correo antes de campañas de email."
+    },
+    {
+      "q": "¿Qué sucede con las líneas en blanco en mi texto?",
+      "a": "Las líneas en blanco se tratan como cualquier otra línea. Si tiene varias líneas en blanco, se deduplicarán a una sola línea en blanco. Si desea eliminar todas las líneas en blanco por completo, busque una opción separada de eliminación de líneas en blanco o ejecute el texto a través de una herramienta de limpieza de líneas primero."
+    },
+    {
+      "q": "¿Hay un límite en la cantidad de líneas que puedo procesar?",
+      "a": "La herramienta maneja la mayoría de las listas prácticas sin problema. Los textos muy grandes (cientos de miles de líneas) pueden tomar un poco más de tiempo, pero aún así se procesan rápidamente ya que el algoritmo es eficiente. Para conjuntos de datos extremadamente grandes (millones de líneas), una herramienta de línea de comandos o una consulta de base de datos podría ser más apropiada."
+    },
+    {
+      "q": "¿La herramienta cambiará el contenido de mis líneas o solo eliminará duplicados?",
+      "a": "La herramienta solo elimina líneas duplicadas completas; no modifica el contenido de ninguna línea que permanezca. Sus líneas únicas se conservan exactamente como estaban, incluido cualquier formato, espaciado o caracteres especiales dentro de la línea."
+    }
+  ],
+  "keywords": [
+    "eliminar líneas duplicadas",
+    "eliminar líneas duplicadas en línea",
+    "eliminar líneas duplicadas gratis",
+    "calculadora de eliminación de líneas duplicadas",
+    "herramienta para eliminar líneas duplicadas",
+    "eliminar líneas duplicadas gratis",
+    "eliminar líneas duplicadas en línea",
+    "calculadora de eliminación",
+    "calculadora de duplicados",
+    "calculadora de líneas",
+    "eliminar líneas de texto duplicadas",
+    "extractor de líneas únicas",
+    "herramienta para eliminar líneas repetidas",
+    "líneas de texto distintas gratis",
+    "herramienta en línea para eliminar redundancia"
+  ],
+  "examples": [
+    {
+      "input": "Líneas: manzana, banana, manzana, cereza, banana",
+      "calculation": "Aplicar hash a cada línea, luego conservar la primera aparición y luego eliminar duplicados posteriores",
+      "result": "manzana, banana, cereza (3 líneas únicas de 5)"
+    },
+    {
+      "input": "Insensible a mayúsculas/minúsculas: Hola, hola, HOLA",
+      "calculation": "Normalizar a minúsculas, luego comparar y luego conservar la primera aparición",
+      "result": "Hola (deduplicación sin distinción de mayúsculas y minúsculas, 1 línea única)"
+    }
+  ]
+}

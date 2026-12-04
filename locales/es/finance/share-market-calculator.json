@@ -1,0 +1,56 @@
+{
+  "title": "Calculadora de Mercado de Acciones",
+  "seoTitle": "Calculadora de Mercado de Acciones",
+  "seoDescription": "Calcule los rendimientos de las inversiones en acciones al instante. Calculadora gratuita del mercado de valores para la planificación de inversiones",
+  "intro": "Invertir en el mercado de valores puede resultar abrumador cuando intentas calcular cuántas acciones puedes comprar, cuál será tu rendimiento real después de comisiones e impuestos, y si una operación en particular tiene sentido dado tu presupuesto y objetivos. Una calculadora del mercado de valores elimina las conjeturas en la negociación de acciones al ayudarte a calcular tu ganancia o pérdida potencial en cualquier operación, la cantidad de acciones que puedes pagar, tu precio de equilibrio por acción y el impacto de las comisiones de corretaje e impuestos en tus rendimientos. Ya seas un principiante que intenta entender cómo funciona la inversión en acciones o un operador experimentado que quiere evaluar rápidamente las oportunidades antes de presionar el botón de compra, esta herramienta te proporciona los números que necesitas. Maneja tanto el trading intradía, donde las comisiones y el tratamiento fiscal son diferentes, como la inversión basada en entrega, donde mantienes acciones a largo plazo y puedes pagar impuesto a las ganancias de capital en lugar de impuesto sobre la renta sobre las ganancias.",
+  "whatIs": "Una calculadora del mercado de valores es una herramienta financiera que ayuda a los inversores a evaluar operaciones bursátiles calculando métricas clave antes y después de una transacción. El cálculo básico de ganancias y pérdidas es simple: la ganancia es igual al precio de venta menos el precio de compra multiplicado por el número de acciones. Sin embargo, el panorama real incluye comisiones de corretaje, impuestos sobre transacciones de valores, tarifas de intercambio, GST sobre el corretaje y timbre, todo lo cual reduce su beneficio neto. Si compra 100 acciones a $50 cada una y las vende a $62, su ganancia bruta es de $1,200, pero después de pagar, digamos, $30 en corretaje, $12 en impuesto de transacción y $5 en tarifas de intercambio, su ganancia neta es de $1,153. La calculadora también determina cuántas acciones puede comprar con un presupuesto dado dividiendo su capital disponible entre el precio de la acción más los costos de transacción por acción. Calcula su precio de equilibrio por acción, que es el precio al que necesita vender solo para cubrir todos sus costos. Para inversiones de entrega o a largo plazo, la herramienta considera el impuesto a las ganancias de capital, que en muchas jurisdicciones es más bajo para tenencias de más de un año. Algunos países gravan las ganancias a corto plazo como ingresos ordinarios mientras ofrecen tasas reducidas para tenencias a largo plazo, lo que crea una diferencia significativa en los rendimientos después de impuestos. La calculadora también puede calcular su retorno de inversión como porcentaje, lo cual es útil para comparar el rendimiento de diferentes operaciones o inversiones en diferentes períodos de tiempo.",
+  "howToUse": [
+    "Ingrese el número de acciones que planea comprar y el precio de compra por acción para establecer su base de costos.",
+    "Ingrese el precio de venta esperado por acción para calcular su posible ganancia o pérdida antes de costos.",
+    "Agregue las tarifas de corretaje aplicables, que pueden ser una tarifa fija por operación, un porcentaje del valor de la operación o un cargo por acción según su corredor.",
+    "Incluya cualquier impuesto y cargos estatutarios como el impuesto a las transacciones de valores, tarifas de intercambio, timbre fiscal y GST sobre servicios de corretaje.",
+    "Revise su ganancia o pérdida neta, porcentaje de retorno de inversión, precio de equilibrio y el costo efectivo por acción después de todos los costos de transacción."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo calculo mi beneficio real después de todos los costos de negociación?",
+      "a": "Comience calculando su beneficio bruto, que es el precio de venta menos el precio de compra multiplicado por el número de acciones. Luego reste todos los costos de transacción, incluyendo comisiones de corretaje, impuesto a las transacciones de valores, tarifas de intercambio, tarifas de SEBI en India o tarifas de organismos reguladores equivalentes, impuesto de timbre e IVA o GST sobre el corretaje. Estos costos pueden sumar entre el 0.1% y el 0.5% del valor de su operación dependiendo de su jurisdicción y corredor, lo que en una operación de $10,000 podría significar entre $10 y $50 en costos totales. La calculadora hace esto automáticamente para que vea su verdadero rendimiento neto."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre el trading intradía y la inversión basada en entrega a efectos fiscales?",
+      "a": "En la mayoría de las jurisdicciones, las operaciones intradía en las que compra y vende el mismo día sin tomar posesión de las acciones se tratan como ingresos comerciales especulativos y se gravan a su tasa impositiva ordinaria. Las operaciones basadas en entrega en las que mantiene las acciones en su cuenta demat están sujetas al impuesto sobre las ganancias de capital. Las ganancias de capital a corto plazo sobre acciones mantenidas menos de un año suelen tributar a una tasa más alta, mientras que las ganancias de capital a largo plazo sobre acciones mantenidas más de un año a menudo reciben un tratamiento fiscal preferencial o exenciones. Esta diferencia fiscal significa que su rendimiento después de impuestos puede variar significativamente según su período de tenencia."
+    },
+    {
+      "q": "¿Cómo calculo cuántas acciones puedo comprar con mi presupuesto disponible?",
+      "a": "Divida su capital total disponible por la suma del precio de la acción más los costos de transacción estimados por acción. Si tiene $5,000 para invertir y el precio de la acción es de $48 con costos totales de transacción estimados de $15 por operación, puede comprar 104 acciones a $48 cada una, totalizando $4,992, dejándole $8 menos los $15 en comisiones. Algunos corredores redondean a la baja a acciones enteras, por lo que la calculadora le ayuda a encontrar el máximo que puede comprar sin exceder su presupuesto."
+    },
+    {
+      "q": "¿Qué es un precio de equilibrio y en qué se diferencia de mi precio de compra?",
+      "a": "Su precio de equilibrio es el precio al que puede vender sus acciones y recuperar exactamente todos sus costos, incluyendo el precio de compra, las comisiones de compra y las comisiones de venta estimadas. Si compró acciones a $100 y pagó $10 en costos totales de compra, es posible que necesite vender a alrededor de $100.20 por acción para alcanzar el punto de equilibrio una vez que se incluyan los costos de venta. Conocer su precio de equilibrio evita que piense que ha obtenido una ganancia cuando en realidad solo ha cubierto sus costos."
+    },
+    {
+      "q": "¿Puede esta calculadora ayudar con el promediado a la baja o al alza en una posición de acciones?",
+      "a": "Sí. Si está agregando a una posición existente, la calculadora puede ayudarle a determinar su nuevo costo promedio combinando el monto total gastado en todas las compras dividido por el número total de acciones mantenidas. Por ejemplo, si compró 50 acciones a $50 y luego compró otras 50 a $40, su costo promedio es de $45 por acción. Esto es importante para la gestión de la posición y para comprender cómo se mueve su punto de equilibrio a medida que agrega acciones a diferentes precios."
+    }
+  ],
+  "disclaimer": "Esta calculadora proporciona estimaciones solo con fines informativos y no debe considerarse como asesoramiento de inversión, financiero o fiscal. Los resultados reales de las operaciones, las comisiones y las implicaciones fiscales varían según el bróker, la jurisdicción y las condiciones del mercado. Las inversiones en acciones conllevan riesgo de pérdida. Consulte a asesores financieros calificados y profesionales fiscales antes de tomar decisiones de inversión.",
+  "keywords": [
+    "calculadora del mercado de acciones",
+    "calculadora de acciones",
+    "inversión en acciones",
+    "calculadora de dividendos",
+    "ganancia de acciones",
+    "rendimiento de acciones",
+    "calculadora de capital",
+    "calculadora de rendimiento de acciones",
+    "calculadora de inversiones",
+    "calculadora de ganancias y pérdidas de acciones",
+    "calculadora de ingresos por dividendos",
+    "calculadora de valor de acciones",
+    "herramienta de análisis de acciones",
+    "calculadora de rendimiento de inversiones",
+    "calculadora de cartera",
+    "calculadora financiera",
+    "calculadora de acciones en línea"
+  ]
+}

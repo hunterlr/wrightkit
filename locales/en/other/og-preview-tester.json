@@ -1,0 +1,53 @@
+{
+  "title": "Open Graph Preview Tester",
+  "seoTitle": "Open Graph Preview Tester — Fetch and Check Real Tags",
+  "seoDescription": "Fetch a page and preview the Open Graph card crawlers actually see: og:title, og:description, og:image and twitter:card, with missing-tag and image-size checks.",
+  "seoKeywords": "og preview tester, open graph checker, twitter card preview, facebook link preview, og image size, meta tag checker",
+  "intro": "Paste a page URL and this tester fetches it through the Microlink API, reads the Open Graph and Twitter Card tags that a crawler actually receives, and renders the share card for Facebook and X. Missing tags, a missing viewport, an image below 600×315 or a title that will be cut off are flagged before you publish. Every field stays editable, so you can still preview a draft.",
+  "whatIs": "Open Graph is the set of meta tags — og:title, og:description, og:image, og:url, og:type, og:site_name — that Facebook, LinkedIn, WhatsApp and X read to build a link's share card; X also reads its own twitter:card, twitter:title and twitter:image. This tool sends the URL to Microlink, which loads the page server-side and returns the values of those exact tags, plus the document title, the meta description, the canonical URL and the viewport tag. It then checks the required set (og:title, og:description, og:image, og:site_name, twitter:card), flags any that are missing, measures the og:image in your browser, and renders the card in Facebook or X style. Because the tags come from the live page, you are checking what crawlers get rather than what you meant to publish. Two limits: Microlink loads the page like a normal browser request, so a site that blocks crawlers may return nothing; and platforms cache a card after the first share, so use their debuggers (Facebook Sharing Debugger, LinkedIn Post Inspector) to force a refresh. Recommended values: og:title under 60 characters, og:description 60–110, og:image 1200×630 px (1.91:1) at an absolute HTTPS URL, and og:url set to the canonical address.",
+  "howToUse": [
+    "Paste the full page URL and press Fetch page. The request goes to Microlink, which loads the page for you.",
+    "Read the summary line: which required tags are missing, whether a mobile viewport exists, and the pixel size of the og:image.",
+    "Edit any field — title, site name, description, image URL — to see how different wording would render. The card updates as you type.",
+    "Switch between Facebook and Twitter/X to compare the two layouts and see where text gets truncated.",
+    "Fix the tags in your page template, then fetch the URL again to confirm. Platforms cache old cards, so refresh with their debugger."
+  ],
+  "faq": [
+    {
+      "q": "Does it fetch my page, or do I type the tags myself?",
+      "a": "It fetches. The URL goes to the Microlink API, which returns the actual tag values. You can still edit every field afterwards to test alternative wording."
+    },
+    {
+      "q": "Some tags come back empty although they are in the HTML. Why?",
+      "a": "The page is loaded the way a browser would load it. Tags injected by JavaScript after load are usually visible, but a site that blocks bots, requires a login or sits behind a challenge may return nothing. View Page Source to compare."
+    },
+    {
+      "q": "The image looks right here but not on Facebook. Why?",
+      "a": "Facebook caches the card from the first time the URL was shared. Run the URL through Facebook's Sharing Debugger and press Scrape Again; also check that the og:image URL is absolute, HTTPS and publicly reachable."
+    },
+    {
+      "q": "What image size should I use?",
+      "a": "1200×630 px at 1.91:1 is the safe default for large cards. Anything below 600×315 may be dropped or shown as a small thumbnail."
+    }
+  ],
+  "disclaimer": "The fetch is performed by Microlink, a third-party API, so the URL you enter is sent to that service. Do not test private or internal addresses. Results reflect the tags served at fetch time, not what a platform's cache will show.",
+  "keywords": [
+    "og preview",
+    "open graph",
+    "twitter card",
+    "social preview",
+    "meta tags"
+  ],
+  "examples": [
+    {
+      "input": "URL: https://example.com/article",
+      "calculation": "Microlink fetch → read og:* and twitter:* → check required set → measure og:image",
+      "result": "All five required tags present, viewport present, og:image 1200×630 — card renders in full"
+    },
+    {
+      "input": "URL: https://example.com/old-page",
+      "calculation": "Same fetch and checks",
+      "result": "og:image missing, og:description 210 characters — the card shows no picture and the text will be truncated"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Trieur de Texte",
+  "seoTitle": "Trieur de Texte-Outil En Ligne Gratuit",
+  "seoDescription": "Triez les lignes de texte par ordre alphabétique, numérique ou par longueur. Inverser le tri, supprimer les doublons et randomiser en un seul clic.",
+  "seoKeywords": "trieur de texte, trier les lignes par ordre alphabétique, trier le texte en ligne, trieur de lignes, tri alphabétique, organisateur de texte, outil de liste de tri",
+  "intro": "Vous avez une liste confuse à organiser? Ce trieur de texte organise instantanément vos lignes de texte par ordre alphabétique ou numérique. Collez votre liste et elle trie de A à Z, de Z à A, ou par numéro -- tout ce dont vous avez besoin. Il gère les noms, les mots, les URL, les nombres et le contenu mixte avec une logique de tri intelligente. Que vous organisiez une liste de contacts, que vous alphabétisiez des références, que vous triiez des mots clés pour le référencement ou que vous mettiez n'importe quelle liste en ordre, cet outil vous évite les corvées de tri manuel. Il offre également un tri unique pour éliminer les doublons lors de la commande et des options sensibles à la casse lorsque la capitalisation est importante.",
+  "whatIs": "Le tri du texte organise les lignes de texte selon un ordre défini. L'outil prend en charge plusieurs modes de tri: alphabétique (A-Z), alphabétique inverse (Z-A), numérique (du plus petit au plus grand) et basé sur la longueur (de la ligne la plus courte à la plus longue). Le tri alphabétique utilise l'ordre lexicographique standard, comparant les caractères de gauche à droite. Le tri numérique détecte les nombres dans le texte et trie par leur valeur numérique plutôt que par leur représentation sous forme de chaîne-donc 2 vient avant 10, ce qui ne se produit pas avec un tri alphabétique pur. L'outil offre également des options sensibles à la casse et insensibles à la casse. Le tri sensible à la casse met toutes les majuscules avant les minuscules (A, B, C, a, b, c), tandis que le tri insensible à la casse les traite de la même manière. Pour les listes avec des doublons, l'option unique uniquement trie et déduplique en une seule étape. L'algorithme de tri est efficace et gère des milliers de lignes instantanément.",
+  "howToUse": [
+    "Collez votre liste de lignes de texte dans la zone de saisie - chaque ligne sera triée individuellement.",
+    "Choisissez votre ordre de tri: alphabétique A-Z, inverse Z-A, numérique ou par longueur de ligne.",
+    "Définissez les options: sensible à la casse ou insensible à la casse, et s'il faut supprimer les lignes en double.",
+    "Cliquez sur Trier pour réorganiser instantanément votre liste en fonction des critères sélectionnés.",
+    "Copiez la liste triée ou téléchargez-la sous forme de fichier à utiliser dans votre projet."
+  ],
+  "faq": [
+    {
+      "q": "Puis-je trier les nombres correctement, pas seulement par ordre alphabétique?",
+      "a": "Oui. L'outil dispose d'un mode de tri numérique qui reconnaît les nombres et les trie par valeur. Cela signifie que 2 vient avant 10, ce qui est mathématiquement correct. Le tri alphabétique pur mettrait 10 avant 2 car 1 vient avant 2 par ordre alphabétique. Utilisez le mode numérique pour les listes contenant des nombres."
+    },
+    {
+      "q": "Que se passe-t-il avec un contenu mixte-certaines lignes sont des mots, d'autres des nombres?",
+      "a": "L'outil gère le contenu mixte avec élégance. En mode alphabétique, tout est trié sous forme de chaînes. En mode numérique, les lignes contenant des nombres sont triées numériquement tandis que les lignes non numériques sont triées par ordre alphabétique. Pour de meilleurs résultats avec un contenu mixte, envisagez de séparer les éléments numériques et textuels en différentes listes."
+    },
+    {
+      "q": "Puis-je trier par la longueur de chaque ligne?",
+      "a": "Oui, l'outil prend en charge le tri basé sur la longueur qui trie les lignes du plus court au plus long ou vice versa. Ceci est utile pour organiser le contenu par taille, trouver les entrées les plus longues ou les plus courtes d'une liste ou préparer des données lorsque la longueur de la ligne est importante."
+    },
+    {
+      "q": "Le tri supprime-t-il automatiquement les doublons?",
+      "a": "Pas par défaut sorting le tri ne réorganise que les lignes. Cependant, il existe une option pour supprimer les doublons lors du tri, ce qui vous donne une liste triée avec uniquement des entrées uniques. Il s'agit essentiellement de trier plus dédupliquer en une seule opération."
+    },
+    {
+      "q": "Y a-t - il une limite au nombre de lignes que je peux trier?",
+      "a": "L'outil gère des milliers de lignes sans problème. De très grandes listes (des dizaines de milliers de lignes) peuvent prendre un peu plus de temps mais toujours traiter rapidement. Pour les ensembles de données extrêmement volumineux, une application de tableur ou une requête de base de données peut offrir plus de fonctionnalités, mais pour la plupart des besoins de tri de listes, cet outil est rapide et pratique."
+    }
+  ],
+  "keywords": [
+    "trieur de texte",
+    "trier les lignes par ordre alphabétique",
+    "trier le texte en ligne",
+    "outil d'ordre alphabétique",
+    "organisateur de ligne",
+    "outil de tri de texte",
+    "trier la liste par ordre alphabétique",
+    "texte de tri numérique",
+    "trier par longueur",
+    "randomiser les lignes de texte",
+    "supprimer les lignes en double",
+    "organisateur de texte",
+    "trieur de liste",
+    "trier les paragraphes",
+    "outil d'arrangement de texte"
+  ],
+  "examples": [
+    {
+      "input": "Lignes: banane, pomme, cerise, datte",
+      "calculation": "Tri alphabétique puis sortie de la liste triée",
+      "result": "pomme, banane, cerise, datte"
+    },
+    {
+      "input": "Numéros: 42, 7, 100, 23",
+      "calculation": "Tri numérique (non lexicographique) puis sortie",
+      "result": "7, 23, 42, 100"
+    }
+  ]
+}

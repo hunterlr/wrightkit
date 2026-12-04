@@ -1,0 +1,69 @@
+{
+  "title": "Testdatengenerator",
+  "seoTitle": "Testdatengenerator",
+  "seoDescription": "Generieren Sie realistische Testdaten, einschließlich Namen, E-Mails, Adressen, Telefonnummern und mehr. Perfekt für Entwicklung und QA-Tests.",
+  "seoKeywords": "Testdatengenerator, Fake-Datengenerator, Mockdaten, Beispiele, Testdatenersteller, Dummy-Daten, Entwicklungstestdaten",
+  "intro": "Generieren Sie realistische, anpassbare Testdaten für Entwicklung und Qualitätssicherung mit unserem kostenlosen Online-Testdatengenerator. Egal, ob Sie Datenbank-Seed-Dateien erstellen, Demo-Umgebungen befüllen, Mock-API-Antworten erzeugen oder Datensätze für Lasttests vorbereiten – dieses Tool spart Ihnen stundenlange manuelle Dateneingabe. Generieren Sie Namen, Adressen, E-Mails, Telefonnummern, Daten, Kreditkartennummern, Firmennamen, Lorem-Ipsum-Text und Dutzende anderer Datentypen – alle mit korrekter Formatierung und realistischen Werten. Legen Sie die Anzahl der Datensätze fest, wählen Sie Ihr Ausgabeformat (JSON, CSV, SQL oder JavaScript-Array) und passen Sie die Feldoptionen an Ihr Schema an. Die generierten Daten eignen sich perfekt für Unit-Tests, Integrationstests, UI-Prototyping und Datenbankentwicklung. Alle Daten werden lokal in Ihrem Browser generiert – es werden niemals Daten an einen Server übertragen.",
+  "whatIs": "Ein Testdatengenerator ist ein Entwicklerwerkzeug, das realistische, fiktive Daten für Softwaretests, Anwendungsentwicklung, Demoumgebungen und Datenbankbefüllung erstellt. Beim Erstellen und Testen von Anwendungen benötigen Entwickler repräsentative Daten, die reale Muster nachahmen, ohne tatsächliche sensible Informationen aus Produktionsdatenbanken zu verwenden. Ein guter Testdatengenerator erzeugt Daten, die realistischen Formaten und Mustern folgen: Namen, die legitim aussehen, Adressen, die den Postformatierungsregeln entsprechen, E-Mail-Adressen mit gültigen Domainstrukturen, Daten innerhalb plausibler Bereiche und numerische Werte mit angemessenen Einschränkungen. Unser kostenloser Online-Testdatengenerator unterstützt über 40 Datentypen, die in Kategorien organisiert sind, darunter persönliche Informationen (Namen, Geschlechter, Alter, Geburtsdaten), Kontaktdaten (E-Mails, Telefonnummern, Adressen), Finanzdaten (Kreditkartennummern, Währungen, Kontonummern), Internetdaten (URLs, IP-Adressen, User Agents, UUIDs), Textinhalte (Lorem Ipsum, Sätze, Absätze) und technische Daten (Boolesche Werte, Zahlen, Farben). Sie können die Anzahl der Datensätze konfigurieren, das Ausgabeformat auswählen (JSON, CSV, SQL INSERT-Anweisungen oder JavaScript-Arrays) und einzelne Datenfelder anpassen. Alles läuft lokal in Ihrem Browser für vollständige Privatsphäre.",
+  "howToUse": [
+    "Durchsuchen oder suchen Sie die verfügbaren Datentypen und wählen Sie die Felder aus, die Sie in Ihren Testdatensatz aufnehmen möchten. Jedes Feld erzeugt realistische, korrekt formatierte Werte.",
+    "Konfigurieren Sie optionale Einstellungen für jedes Feld, wie Datumsbereiche, Zahlen-Minima und -Maxima, Namensformate oder Textlängenbeschränkungen.",
+    "Legen Sie die Anzahl der Datensätze fest, die Sie mit der Mengensteuerung generieren möchten. Sie können zwischen einem und Tausenden von Datensätzen generieren.",
+    "Wählen Sie Ihr bevorzugtes Ausgabeformat aus JSON, CSV, SQL INSERT-Anweisungen, JavaScript-Arrays oder Klartext.",
+    "Klicken Sie auf die Schaltfläche 'Generieren', um Ihre Testdaten zu erstellen, und kopieren Sie sie dann in die Zwischenablage oder laden Sie sie als Datei herunter, um sie in Ihrem Projekt zu verwenden."
+  ],
+  "faq": [
+    {
+      "q": "Welche Arten von Testdaten kann ich generieren?",
+      "a": "Unser Testdatengenerator unterstützt über 40 verschiedene Datentypen in mehreren Kategorien. Persönliche Daten umfassen Vornamen, Nachnamen, vollständige Namen, Geschlechter, Alter, Geburtsdaten und Berufsbezeichnungen. Kontaktdaten umfassen E-Mail-Adressen, Telefonnummern, Straßenadressen, Städte, Bundesländer, Postleitzahlen und Länder. Finanzdaten umfassen Kreditkartennummern, CVV-Codes, Währungen, Preise und Kontonummern. Internetdaten umfassen URLs, Domainnamen, IP-Adressen, MAC-Adressen, User-Agent-Strings und UUIDs. Textdaten umfassen Lorem Ipsum, zufällige Sätze, Absätze und Wörter. Technische Daten umfassen Booleans, Ganzzahlen, Gleitkommazahlen, Hex-Farben und Binärdaten."
+    },
+    {
+      "q": "Sind die generierten Daten realistisch?",
+      "a": "Ja, der Generator verwendet sorgfältig kuratierte Wortlisten, realistische Formatierungsregeln und kontextbezogene Logik, um Daten zu erzeugen, die realen Werten sehr nahekommen. Namen stammen aus gängigen Vornamen- und Nachnamen-Datenbanken, Adressen folgen echten Postformatierungsmustern und E-Mail-Adressen verwenden plausible Domainnamen. Die Daten sind jedoch vollständig fiktiv – generierte Namen entsprechen keinen echten Personen, generierte Kreditkartennummern bestehen den Luhn-Algorithmus, können aber nicht für tatsächliche Transaktionen verwendet werden, und generierte Adressen entsprechen möglicherweise keinen realen Standorten. Dies macht die Daten sicher für Tests ohne Datenschutzbedenken."
+    },
+    {
+      "q": "Wie viele Datensätze kann ich auf einmal generieren?",
+      "a": "Sie können bis zu mehreren tausend Datensätzen in einem einzigen Vorgang generieren. Die genaue Grenze hängt vom Speicher Ihres Browsers und der Komplexität der ausgewählten Datenfelder ab. Für die meisten Anwendungsfälle funktioniert das Generieren von 100, 500 oder 1000 Datensätzen reibungslos. Wenn Sie größere Datensätze benötigen, sollten Sie die Generierung in mehreren Stapeln durchführen und die Ausgabedateien kombinieren. Sehr große Generierungen (über 10.000 Datensätze) können während der Verarbeitung zu Browserverlangsamungen oder vorübergehender Nichtreaktionsfähigkeit führen."
+    },
+    {
+      "q": "Kann ich das Format bestimmter Felder anpassen?",
+      "a": "Ja, die meisten Datenfelder unterstützen Anpassungsoptionen, um Ihren spezifischen Anforderungen gerecht zu werden. Sie können zum Beispiel Datumsfelder so einstellen, dass Werte innerhalb eines bestimmten Bereichs generiert werden, Zahlenfelder, um Werte zwischen einem Minimum und Maximum zu erzeugen, Namensfelder, um nur Vornamen oder auch Mittelnamen auszugeben, und Textfelder, um die Wortanzahl oder Absatzlänge zu steuern. Diese Anpassungsoptionen stellen sicher, dass die generierten Daten exakt Ihrem Schema oder Ihren Testanforderungen entsprechen. Die Konfigurationsoptionen werden im Felddetailbereich angezeigt, wenn Sie einen bestimmten Datentyp auswählen."
+    },
+    {
+      "q": "Werden die Testdaten privat gehalten?",
+      "a": "Ja, absolut. Die gesamte Datengenerierung erfolgt lokal in Ihrem Browser mit JavaScript. Es werden keine Daten an einen Server übertragen, in einer Datenbank gespeichert oder in irgendeiner Weise weitergegeben. Sie können dies überprüfen, indem Sie die Netzwerkaktivität Ihres Browsers während der Nutzung des Tools überwachen — es werden keine Anfragen an externe Server gesendet. Dadurch ist das Tool absolut sicher für die Generierung von Daten, die Ihrem Produktionsschema entsprechen oder sensible Feldnamen enthalten, da niemals etwas Ihr Gerät verlässt."
+    }
+  ],
+  "keywords": [
+    "Testdatengenerator",
+    "Fake-Datengenerator",
+    "Mock-Daten",
+    "Beispieldaten",
+    "Dummy-Daten",
+    "Testdaten-Ersteller",
+    "Zufallsdatengenerator",
+    "Entwicklungstests",
+    "QA-Testdaten",
+    "Datenbank-Seeding",
+    "Prototyp-Daten",
+    "Fake-Namensgenerator",
+    "Fake-E-Mail-Generator",
+    "Testdaten online",
+    "Mock-API-Daten",
+    "Datengenerator-Tool",
+    "Testwerkzeuge",
+    "Entwickler-Tools"
+  ],
+  "examples": [
+    {
+      "input": "Schema: {name: Vorname, email: E-Mail, age: int(18-65)} × 5 Zeilen",
+      "calculation": "Pro Typ generieren → firstName: zufällig, email: Format, age: Bereich",
+      "result": "5 realistische gefälschte Datensätze mit gültigen Name/E-Mail/Alter-Kombinationen"
+    },
+    {
+      "input": "Typ: uuid × 10",
+      "calculation": "RFC4122 v4 UUIDs generieren → Zufälliges Hex",
+      "result": "3f9d2a1b-..., 7c4e8f2a-..., (10 eindeutige UUIDs)"
+    }
+  ]
+}

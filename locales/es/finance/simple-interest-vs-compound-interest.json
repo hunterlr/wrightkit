@@ -1,0 +1,80 @@
+{
+  "title": "Calculadora de interés simple vs compuesto",
+  "seoTitle": "Calculadora de Interés Simple vs Interés Compuesto",
+  "seoDescription": "Compara instantáneamente el interés simple y el interés compuesto en tus ahorros o inversiones. Ve resultados lado a lado, gráficos de crecimiento, y comprende",
+  "seoKeywords": "calculadora de intereses simple",
+  "intro": "¿Intentando entender la diferencia real entre interés simple e interés compuesto — y cómo afecta tus ahorros, inversiones o pagos de préstamos? Nuestra Calculadora de Interés Simple vs Interés Compuesto te brinda una comparación instantánea y lado a lado de ambos métodos para que puedas ver exactamente cuánto más (o menos) ganarías dependiendo de cómo se calcula el interés. Simplemente ingresa el monto principal, la tasa de interés anual y el período de tiempo. La herramienta te muestra de inmediato el monto final bajo interés simple, el monto final bajo interés compuesto (con la frecuencia de capitalización que elijas), la diferencia entre ambos y una comparación visual del crecimiento. Ya sea que estés comparando ofertas de depósitos a plazo fijo, evaluando productos de inversión, enseñando educación financiera o simplemente sintiendo curiosidad sobre cómo la capitalización hace su magia a lo largo de décadas, esta calculadora hace que el concepto sea claro como el agua con números reales en los que puedes actuar.",
+  "whatIs": "El interés simple y el interés compuesto son los dos métodos fundamentales mediante los cuales el dinero crece — o cómo se calcula el costo del préstamo — y entender la diferencia entre ellos es uno de los conceptos más importantes en las finanzas personales. El interés simple se calcula únicamente sobre el monto del capital original durante todo el período. La fórmula es sencilla: SI = P x r x t, donde P es el capital, r es la tasa de interés anual (como decimal) y t es el tiempo en años. Por ejemplo, $10,000 al 6% de interés simple durante 5 años generan exactamente $3,000 en intereses, lo que le da $13,000 al final. El interés compuesto, por otro lado, se calcula tanto sobre el capital como sobre el interés acumulado de períodos anteriores. La fórmula es A = P(1 + r/n)^(nt), donde n es el número de períodos de capitalización por año. Ese mismo $10,000 al 6% capitalizado anualmente durante 5 años crece a $13,382.26 — $382.26 adicionales solo por la capitalización. Y cuanto más largo es el período de tiempo, más dramática se vuelve esta diferencia. En 30 años, el total de interés simple sería $28,000, mientras que el interés compuesto crecería a $57,434.91 — más del doble. Es por esto que Einstein, según se informa, llamó al interés compuesto la octava maravilla del mundo. La frecuencia de capitalización también importa: la capitalización mensual genera un poco más que la capitalización anual, y la capitalización continua genera aún más. Nuestra calculadora le permite explorar todos estos escenarios de forma interactiva para que pueda ver exactamente cómo funciona la capitalización para sus números específicos.",
+  "howToUse": [
+    "Ingrese el monto de capital inicial (por ejemplo, $10,000 en ahorros o $50,000 en un depósito fijo)",
+    "Introduzca la tasa de interés anual como porcentaje (p. ej., 6.5% — verifique la tasa anunciada por su banco para mayor precisión)",
+    "Seleccione el período de tiempo en años o meses (pruebe 1, 5, 10 o 30 años para ver cómo se acumula la diferencia con el tiempo)",
+    "Elija la frecuencia de capitalización: anual, semestral, trimestral, mensual o diaria — cada opción muestra un resultado de interés compuesto diferente.",
+    "Haga clic en Calcular para ver la comparación lado a lado: total de interés simple, total de interés compuesto, la diferencia en dólares y el porcentaje de ventaja del interés compuesto.",
+    "Experimente con diferentes tasas y plazos sobre la marcha — los resultados se actualizan al instante para que pueda explorar múltiples escenarios y desarrollar intuición sobre cómo la capitalización acelera el crecimiento."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre interés simple e interés compuesto?",
+      "a": "El interés simple se calcula solo sobre el monto principal original durante todo el período, usando la fórmula SI = P x r x t. El interés compuesto se calcula tanto sobre el principal como sobre los intereses acumulados de períodos anteriores, usando A = P(1 + r/n)^(nt). La diferencia clave es que el interés compuesto genera 'interés sobre interés', lo que hace que su dinero crezca exponencialmente con el tiempo en lugar de linealmente. Para períodos cortos o cantidades pequeñas, la diferencia es mínima. Pero en períodos más largos o con tasas más altas, el interés compuesto supera significativamente al interés simple. Por ejemplo, $10,000 al 7% durante 20 años genera $14,000 con interés simple pero $38,697 con capitalización anual — una diferencia de casi $25,000."
+    },
+    {
+      "q": "¿Cuál es mejor: interés simple o interés compuesto para los ahorradores?",
+      "a": "Para los ahorradores e inversores, el interés compuesto es casi siempre mejor porque su dinero crece más rápido. El efecto del 'interés sobre interés' acelera la acumulación de riqueza, especialmente durante largos períodos. Sin embargo, si usted es un prestatario, los préstamos con interés simple son preferibles porque paga menos interés total. Algunos productos financieros como los certificados de depósito (CD), cuentas de ahorro y depósitos a plazo fijo utilizan el interés compuesto a su favor. Comprender qué método aplica a su producto financiero le ayuda a tomar mejores decisiones sobre dónde ahorrar y cómo gestionar las deudas."
+    },
+    {
+      "q": "¿Cómo afecta la frecuencia de capitalización a mis rendimientos?",
+      "a": "La frecuencia de capitalización determina con qué frecuencia se calcula y agrega el interés a su principal. Una capitalización más frecuente significa rendimientos ligeramente más altos porque el interés se calcula sobre un saldo creciente con mayor frecuencia. Por ejemplo, $10,000 al 6% durante 1 año crece a $10,600 con capitalización anual, $10,613.64 con semestral, $10,616.78 con trimestral, $10,617.57 con mensual y $10,618.31 con capitalización diaria. Las diferencias parecen pequeñas en el primer año, pero durante décadas, una capitalización más frecuente puede agregar miles de dólares a su saldo final. La mayoría de las cuentas de ahorro capitalizan mensual o diariamente, mientras que los bonos a menudo capitalizan semestralmente."
+    },
+    {
+      "q": "¿Puedo usar esta calculadora también para intereses de préstamos?",
+      "a": "Sí, esta calculadora funciona tanto para análisis de crecimiento de inversiones como para estimación de intereses de préstamos. Si está comparando ofertas de préstamos que usan interés simple (común en algunos préstamos personales y préstamos para automóviles) versus productos con interés compuesto, esta herramienta le ayuda a ver la diferencia real en el costo. Tenga en cuenta que la mayoría de las hipotecas, tarjetas de crédito y préstamos estudiantiles usan interés compuesto, mientras que muchos préstamos personales a corto plazo y algunos préstamos para automóviles usan interés simple. Siempre verifique si la tasa cotizada por su prestamista es una APR (que puede incluir efectos de capitalización) o una tasa de interés simple plana — el costo total puede diferir significativamente."
+    },
+    {
+      "q": "¿Por qué el interés compuesto crece mucho más rápido a largo plazo?",
+      "a": "El interés compuesto crece más rápido debido al crecimiento exponencial: cada período, el interés se calcula sobre una base cada vez mayor. Piense en ello como una bola de nieve rodando cuesta abajo: comienza pequeña, pero a medida que recoge más nieve, su superficie crece, lo que le permite recoger aún más nieve. Matemáticamente, el interés compuesto sigue una curva exponencial (A = P(1+r/n)^(nt)), mientras que el interés simple sigue una línea recta (A = P(1+rt)). En los primeros años, las dos curvas están juntas. Pero con el paso del tiempo, la curva exponencial se separa drásticamente. Por eso comenzar a ahorrar temprano, incluso con pequeñas cantidades, es tan poderoso: le da al interés compuesto más tiempo para hacer su magia."
+    },
+    {
+      "q": "¿Cuál es un ejemplo del mundo real de interés simple versus interés compuesto?",
+      "a": "Considere dos opciones de inversión para un monto único de $20,000 durante 25 años con un rendimiento anual del 7%. La opción A paga interés simple: después de 25 años, tendría $20,000 + ($20,000 x 0.07 x 25) = $55,000. La opción B ofrece interés compuesto (capitalización anual): después de 25 años, tendría $20,000 x (1.07)^25 = $108,347. Eso es $53,347 más, casi el doble del resultado del interés simple. Esta diferencia dramática ilustra por qué la mayoría de los vehículos de inversión a largo plazo (acciones, fondos mutuos, cuentas de jubilación) dependen del crecimiento compuesto, y por qué entender este concepto es esencial para la planificación de la jubilación y la acumulación de riqueza a largo plazo."
+    }
+  ],
+  "disclaimer": "Esta calculadora proporciona comparaciones educativas basadas en fórmulas matemáticas estándar para interés simple y compuesto. Los rendimientos reales de la inversión pueden variar debido a comisiones, impuestos, inflación, condiciones del mercado y otros factores. Los resultados no constituyen asesoramiento financiero ni recomendaciones de inversión. Consulte a un asesor financiero calificado antes de tomar decisiones de inversión.",
+  "keywords": [
+    "interés simple vs interés compuesto",
+    "calculadora de interés simple",
+    "calculadora de interés compuesto",
+    "comparación de intereses",
+    "crecimiento compuesto",
+    "fórmula de interés simple",
+    "fórmula de interés compuesto",
+    "A = P (1 + r / n) ^ nt",
+    "frecuencia de capitalización",
+    "capitalización anual",
+    "capitalización mensual",
+    "capitalización diaria",
+    "comparación del crecimiento de la inversión",
+    "interés de ahorros",
+    "tasa de crecimiento del capital",
+    "compuesto vs simple",
+    "interés sobre interés",
+    "comparación de APY"
+  ],
+  "examples": [
+    {
+      "input": "P=$10,000 | r=6% | t=5años | Anual",
+      "calculation": "SI=P×r×t=$3,000. A=P(1+r)^t=$13,382",
+      "result": "Simple=$13,000 | Compuesto=$13,382 | +$382"
+    },
+    {
+      "input": "P=$25,000 | r=7% | t=20años | Mensual",
+      "calculation": "SI=P×r×t=$35,000. A=P(1+r/12)^(12t)=$103,254",
+      "result": "Simple=$60,000 | Compuesto=$103,254 | +$43,254"
+    },
+    {
+      "input": "P=$5,000 | r=5% | t=30años | Diario",
+      "calculation": "SI=P×r×t=$7,500. A=P(1+r/365)^(365t)=$22,409",
+      "result": "Simple=$12,500 | Compuesto=$22,409 | +$9,909"
+    }
+  ]
+}

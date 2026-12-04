@@ -1,0 +1,77 @@
+{
+  "title": "Grade Calculator",
+    "seoTitle": "Grade Calculator — Weighted Grades & Final Exam Score",
+    "quickAnswer": "Enter your assignment and exam scores with their weights to see your current grade, and find the score you need on the final to reach a target. Runs in your browser, no signup.",
+    "seoDescription": "Free grade calculator for students and teachers. Compute weighted grades, GPA and the minimum final exam score needed to reach your target.",
+  "seoKeywords": "Calculate your grades, GPA, and final exam score needed. Free online grade calculator for students and teachers.",
+  "intro": "Wondering what you need on the final exam to get an A? Trying to figure out your current grade halfway through the semester? Our Grade Calculator takes the stress out of tracking your academic performance. Enter your assignments, quizzes, tests, and their respective weights or points, and the calculator instantly shows your current overall grade. You can also set a target grade and find out exactly what score you need on remaining assessments to hit that goal. Whether you're a high school student aiming for college, a college student protecting your GPA, or a parent helping your child stay on top of their studies, this tool gives you clarity and control over your academic standing.",
+  "whatIs": "A Grade Calculator is an academic tool that computes a student's current grade in a course based on the scores received on individual assignments, quizzes, tests, and other assessments. There are two main types: a simple points-based calculator that divides total points earned by total points possible, and a weighted grade calculator that accounts for different categories (like homework, midterms, finals) carrying different percentages of the final grade. The weighted approach is more common in higher education, where a final exam might be worth 40% of the grade while homework is only 10%. A good grade calculator also lets you project future grades by inputting hypothetical scores on upcoming work, helping you plan your study strategy effectively. Some advanced grade calculators integrate with institutional grading scales and automatically map percentage scores to letter grades or GPA points. They can also reverse-calculate — given a target final grade, the tool tells you the minimum score you need on the remaining coursework. This scenario-planning capability makes the grade calculator invaluable during finals week and throughout the semester.",
+  "howToUse": [
+    "Start by entering the grading scale your class uses (percentage, letter grade, or GPA scale)",
+    "Add each assessment by name, entering the score you received and the total points possible",
+    "If your course uses weighted categories, assign each assessment to its category (homework, quiz, exam, etc.)",
+    "Enter the weight of each category as specified in your course syllabus",
+    "View your current grade displayed as both a percentage and a letter grade",
+    "Use the 'What do I need?' feature to enter a target grade and see what score you need on remaining work"
+  ],
+  "faq": [
+    {
+      "q": "What's the difference between points-based and weighted grading?",
+      "a": "In a points-based system, every point from every assignment carries equal weight — you simply divide total points earned by total points possible. In a weighted system, different categories contribute different percentages to your final grade. For example, homework might be 20%, quizzes 30%, and the final exam 50%. Two students could have the same total points but different weighted grades if one did better on heavily weighted items. Most college courses use weighted grading, which is why understanding your syllabus breakdown is crucial."
+    },
+    {
+      "q": "Can I calculate what I need on the final exam?",
+      "a": "Yes, this is one of the most popular uses of the Grade Calculator. Enter all your current grades and their weights, then set your target final grade. The calculator will work backward to tell you the minimum score you need on the final exam (or any remaining assessment) to achieve that target. This helps you prioritize study time — if you already have an A, you might only need a C on the final to maintain it, but if you're borderline, you'll know exactly how hard you need to push."
+    },
+    {
+      "q": "How do I handle extra credit in the calculator?",
+      "a": "Extra credit can be entered as an assignment where the points earned exceed the points possible, or as a standalone bonus. If your teacher adds extra credit points to your total, simply enter it as an assignment with the bonus points. If extra credit is built into an existing assignment (like bonus questions on a test), enter the actual score you received including the bonus. The calculator will handle the math correctly either way."
+    },
+    {
+      "q": "Does this work for GPA calculation too?",
+      "a": "While this calculator focuses on individual course grades, the letter grade it outputs can be converted to GPA using the standard 4.0 scale (A=4.0, B=3.0, etc.). For cumulative GPA across multiple courses, you would need to factor in credit hours for each class. Some versions of the grade calculator include a GPA mode where you can enter all your courses, their credit hours, and letter grades to compute your semester or cumulative GPA."
+    },
+    {
+      "q": "My school uses a different grading scale. Can I still use this?",
+      "a": "Absolutely. The Grade Calculator supports custom grading scales. While the default uses the standard US scale (90%=A, 80%=B, etc.), you can adjust the minimum percentage for each letter grade to match your institution's policy. Some schools use a 7-point scale (93%+ for an A), while others use a 10-point scale. International users can set their own thresholds to match systems like the UK's First Class/Upper Second classification or percentage-based systems used in many countries."
+    }
+  ],
+  "disclaimer": "This grade calculator provides estimates. Actual grades may vary based on your institution grading policies.",
+  "keywords": [
+    "grade calculator",
+    "GPA calculator",
+    "final grade calculator",
+    "weighted grade calculator",
+    "grade calculator online",
+    "student grade calculator",
+    "semester grade calculator",
+    "course grade calculator",
+    "college grade calculator",
+    "high school GPA calculator",
+    "test grade calculator",
+    "exam grade calculator",
+    "class grade calculator",
+    "percentage grade calculator",
+    "grade average calculator",
+    "score calculator",
+    "academic calculator",
+    "final exam calculator"
+  ],
+  "examples": [
+    {
+      "input": "125 × 4 + 68 ÷ 2",
+      "calculation": "PEMDAS: 125×4=500, 68÷2=34, 500+34=534",
+      "result": "534"
+    },
+    {
+      "input": "√144 + 3²",
+      "calculation": "√144=12, 3²=9, 12+9=21",
+      "result": "21"
+    },
+    {
+      "input": "15% of 240 + 8% of 350",
+      "calculation": "0.15×240=36, 0.08×350=28, 36+28=64",
+      "result": "64"
+    }
+  ]
+}

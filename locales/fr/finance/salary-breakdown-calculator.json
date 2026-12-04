@@ -1,0 +1,79 @@
+{
+  "title": "Calculateur De Répartition Des Salaires",
+  "seoTitle": "Calculateur de répartition des salaires — répartir un salaire mensuel en pourcentages",
+  "seoDescription": "Saisissez un salaire mensuel brut et quatre pourcentages (base, poste, performance, indemnités) pour obtenir le montant de chaque part et leur total.",
+  "seoKeywords": "calculateur de décomposition du salaire, structure salariale, salaire de base pourcentage, prime de poste, part variable, répartition du salaire, composantes du salaire",
+  "intro": "Saisissez un salaire mensuel et quatre pourcentages : le calculateur indique combien d'argent se cache derrière chaque part de la structure — salaire de base, prime de poste, part variable et indemnités. Chaque part vaut simplement salaire × pourcentage, et la ligne du bas additionne les quatre pour vérifier que les pourcentages couvrent bien la totalité du montant. C'est un calculateur de répartition, pas un outil de paie : aucune retenue n'est appliquée, aucun barème fiscal n'est utilisé et aucune règle nationale n'est supposée. Si votre fiche de paie est construite sur un rapport fixe entre le salaire de base et le reste, c'est le moyen le plus rapide de vérifier l'arithmétique.",
+  "whatIs": "Un calculateur de décomposition du salaire découpe un montant en parts nommées. Les quatre champs reprennent ce que l'on rencontre le plus souvent dans les structures salariales fondées sur des pourcentages : salaire de base (la part fixe), prime de poste (un complément lié au grade ou à la fonction), part variable (celle qui suit les objectifs) et indemnités (montants fixes de logement, transport ou repas). Chaque part est calculée séparément comme salaire × pourcentage / 100, et la ligne de total additionne les quatre résultats. C'est cette dernière ligne qui compte : les pourcentages viennent de vous, ils ne totalisent donc pas toujours 100 — une répartition annoncée pour la seule part variable, une indemnité suspendue certains mois, ou simplement une faute de frappe. L'outil ne renorme jamais vos chiffres : si les parts totalisent 95 % du salaire, la ligne de total affichera 95 % et la phrase au-dessus du bouton le signalera avant le calcul. Ce qu'il ne fait pas compte autant : il n'applique ni impôt sur le revenu, ni cotisations sociales ou retraite, ne connaît aucune règle de paie nationale, ne convertit pas les devises et ignore ce que votre employeur appelle « prime de poste ». Les libellés sont des conventions génériques ; si votre contrat les définit autrement, saisissez les pourcentages fournis et lisez les montants, pas les mots.",
+  "howToUse": [
+    "Saisissez votre salaire mensuel brut dans la devise affichée à côté du champ",
+    "Renseignez le pourcentage de chaque part — le 60 / 15 / 15 / 10 par défaut n'est qu'un exemple, remplacez-le par votre structure",
+    "Regardez la ligne sous les champs : si les quatre pourcentages ne totalisent pas 100 %, elle en indique la somme avant le calcul",
+    "Cliquez sur Calculer la répartition : chaque part s'affiche avec son montant et le pourcentage saisi",
+    "Vérifiez la ligne de total, puis utilisez Copier si vous devez transmettre la décomposition dans un message ou un tableur"
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi mes quatre parts ne totalisent-elles pas mon salaire ?",
+      "a": "Parce que les quatre pourcentages ne font pas 100. Chaque part est calculée comme salaire × son propre pourcentage et l'outil ne remet jamais vos données à l'échelle pour forcer la correspondance : une répartition 60 / 15 / 15 / 5 laisse donc 5 % du salaire non affecté. C'est généralement l'information recherchée — c'est le même signal qu'une fiche de paie lorsqu'un élément manque."
+    },
+    {
+      "q": "Que désignent base, poste, performance et indemnités ici ?",
+      "a": "Ce sont des libellés génériques pour les quatre parts habituelles d'une structure salariale en pourcentages : une base fixe, un complément de fonction ou de grade, une part variable liée aux objectifs et des indemnités fixes. Les définitions varient selon l'employeur et le pays : considérez ces noms comme des cases. L'arithmétique reste identique : chaque part est votre salaire multiplié par le pourcentage saisi."
+    },
+    {
+      "q": "Déduit-il les impôts, la retraite ou les cotisations sociales ?",
+      "a": "Non. Le montant saisi est explicitement brut et aucune retenue n'est appliquée : ni impôt sur le revenu, ni cotisations retraite, ni assurance maladie, ni assurance chômage. Pour un net, répartissez d'abord le salaire ici, puis appliquez les retenues avec un calculateur de paie ou d'impôt."
+    },
+    {
+      "q": "Puis-je l'utiliser avec un montant annuel plutôt que mensuel ?",
+      "a": "Oui. Le champ indique « mensuel », mais le calcul est purement proportionnel : en saisissant un montant annuel, vous obtenez le montant annuel de chaque part. Notez simplement que le résultat porte le symbole de la devise sans unité : précisez la base utilisée avant de le partager."
+    },
+    {
+      "q": "Quelles structures salariales ressemblent à cela ?",
+      "a": "Au Japon, en Corée, à Taïwan et dans une partie de l'Asie du Sud-Est, la rémunération s'exprime souvent en salaire de base complété de primes de poste et de performance, et beaucoup d'industriels publient une répartition fixe par grade. Le calculateur ne suppose aucune de ces règles : il applique uniquement les pourcentages saisis, ce qui le rend utilisable pour tout employeur qui exprime la paie en proportions."
+    }
+  ],
+  "disclaimer": "Ce calculateur multiplie uniquement le salaire saisi par les pourcentages saisis. Il n'applique ni taux d'imposition, ni cotisations sociales, ni retraite, ni règle de paie d'un pays, et les noms des composantes sont génériques : reportez-vous à votre contrat ou à votre fiche de paie pour les définitions de votre employeur.",
+  "keywords": [
+    "calculateur de décomposition du salaire",
+    "structure salariale",
+    "salaire de base pourcentage",
+    "prime de poste",
+    "part variable",
+    "répartition du salaire",
+    "composantes du salaire",
+    "détail de la fiche de paie",
+    "calculateur d'indemnités",
+    "mix salarial",
+    "salaire brut détaillé",
+    "proportion salariale"
+  ],
+  "quickAnswer": "Saisissez un salaire mensuel brut et le pourcentage de chaque part — base, poste, performance, indemnités — et le calculateur affiche le montant de chacune ainsi que leur total. Il ne fait que multiplier et additionner : ni impôt ni retenue, et si les quatre pourcentages ne totalisent pas 100 %, il le signale avant le calcul.",
+  "examples": [
+    {
+      "input": "Salaire 20 000 | Base 60 % | Poste 15 % | Performance 15 % | Indemnités 10 %",
+      "calculation": "20 000×0,60=12 000 ; ×0,15=3 000 ; ×0,15=3 000 ; ×0,10=2 000 ; total 20 000",
+      "result": "Base 12 000 + Poste 3 000 + Performance 3 000 + Indemnités 2 000 = 20 000 (100 %)"
+    },
+    {
+      "input": "Salaire 20 000 | Base 60 % | Poste 15 % | Performance 15 % | Indemnités 5 %",
+      "calculation": "Les pourcentages totalisent 95 % → 12 000 + 3 000 + 3 000 + 1 000 = 19 000",
+      "result": "Total 19 000 : 1 000 du salaire n'est affecté à aucune part"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/fr/finance/salary-calculator/",
+      "label": "Calculateur de salaire"
+    },
+    {
+      "href": "/fr/finance/income-tax-calculator/",
+      "label": "Calculateur d'impôt sur le revenu"
+    },
+    {
+      "href": "/fr/finance/emi-calculator/",
+      "label": "Calculateur d'EMI"
+    }
+  ]
+}

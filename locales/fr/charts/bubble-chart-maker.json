@@ -1,0 +1,57 @@
+{
+  "title": "Créateur de graphiques à bulles",
+  "seoTitle": "Créateur de graphiques à bulles — Tailles depuis une liste",
+  "seoDescription": "Transformez une liste de valeurs en graphique à bulles : chaque ligne devient un cercle dont la taille et l'opacité augmentent avec le nombre. Gratuit, sans compte.",
+  "seoKeywords": "créateur de graphiques à bulles, graphique à bulles en ligne, comparer des tailles, graphique de cercles, graphique à bulles gratuit",
+  "quickAnswer": "Ajoutez un libellé et une valeur par ligne : chacune devient un cercle, le rayon augmente avec la valeur et l'opacité aussi, le libellé est placé sous la bulle. Les positions sont réparties automatiquement, elles ne viennent pas de coordonnées x/y. Un nombre par bulle, redessiné à chaque frappe.",
+  "intro": "Un graphique à bulles montre la magnitude par l'aire plutôt que par la hauteur, ce qui facilite la comparaison de nombreux éléments sans long axe. Saisissez un libellé et une valeur par ligne : vous obtenez un cercle par ligne, dimensionné proportionnellement à son nombre. Il se lit plus vite qu'un graphique à barres quand la liste est longue et les écarts importants, et il est honnête sur un point : ici, la position de chaque bulle ne signifie rien ; seules la taille et le libellé informent.",
+  "whatIs": "Ce créateur prend une valeur par ligne et dessine un cercle par ligne. Le rayon est la valeur divisée par la plus grande, ramenée entre 6 et 25 pixels : la plus grosse bulle garde donc la même taille quelles que soient vos unités ; l'opacité monte de 0,4 à 0,9 avec le même rapport, ce qui rend les petites bulles plus claires et les grandes plus pleines. Les cercles sont remplis avec une palette fixe de dix couleurs selon l'ordre des lignes, et chaque libellé est imprimé sous son cercle. La limite importante : les positions suivent un motif fixe — chaque bulle avance d'un pas constant et reste dans la zone — et non vos données. Un vrai graphique à bulles représente trois variables (x, y et taille) et cette page n'a qu'une colonne numérique : elle ne lit pas de coordonnées x/y. Prenez-la comme une comparaison de tailles dessinée en cercles ; pour un vrai graphique à deux variables, utilisez le générateur de nuages de points. Pas de légende, pas d'infobulle, pas de libellé d'axe, pas d'export d'image : le graphique est un SVG dans la page et se redessine à chaque frappe.",
+  "howToUse": [
+    "Saisissez un libellé et une valeur, puis cliquez sur Ajouter. Le tableau démarre avec A, B, C et D déjà remplis.",
+    "Répétez pour chaque élément à comparer : chaque ligne ajoute un cercle et la disposition est recalculée sur toute la liste.",
+    "Modifiez un libellé ou une valeur dans la liste en dessous pour voir la bulle grandir ou rétrécir, et utilisez la ✕ pour retirer un élément.",
+    "Lisez les tailles : la plus grande valeur est dessinée au rayon maximal, le reste est proportionnellement plus petit et plus clair.",
+    "Pour garder l'image, faites une capture d'écran ou passez par la boîte d'impression du navigateur : il n'y a pas de bouton de téléchargement."
+  ],
+  "faq": [
+    {
+      "q": "Que signifient les positions des bulles ?",
+      "a": "Rien. Elles viennent d'un motif de décalage fixe pour que les bulles se répartissent dans la zone au lieu de s'empiler ; elles ne sont pas déduites de vos données. Seuls le rayon, l'opacité et le libellé portent une information. C'est la différence avec un vrai graphique à bulles, qui exige une valeur x et une valeur y par point en plus de la taille."
+    },
+    {
+      "q": "Comment la taille est-elle calculée ?",
+      "a": "Rayon = valeur ÷ la plus grande valeur, ramené entre 6 et 25 pixels, avec une opacité de 0,4 à 0,9 selon le même rapport. L'échelle est relative : le graphique est identique avec 3, 5 et 9 qu'avec 3 000, 5 000 et 9 000. Lisez les nombres, pas le diamètre absolu."
+    },
+    {
+      "q": "Puis-je définir des coordonnées x et y ?",
+      "a": "Non, cet outil n'a qu'une valeur par ligne. Pour un vrai graphique à deux variables, ouvrez le générateur de nuages de points, qui prend des couples x et y. Pour un graphique dont la hauteur est la valeur, utilisez le générateur de graphiques à barres."
+    },
+    {
+      "q": "Pourquoi certaines bulles semblent-elles transparentes ?",
+      "a": "L'opacité augmente avec la valeur : la plus petite bulle est dessinée à 0,4 et la plus grande à 0,9, ce qui laisse voir ce qui se trouve dessous en cas de chevauchement. C'est un repère visuel de magnitude, pas un réglage : il n'y a pas de curseur d'opacité."
+    },
+    {
+      "q": "Puis-je changer les couleurs ou exporter l'image ?",
+      "a": "Les couleurs suivent une palette fixe de dix teintes selon l'ordre des lignes et ne sont pas modifiables dans cette version. Il n'y a pas d'export PNG ou SVG : le graphique est un SVG dans la page, une capture d'écran ou l'impression PDF du navigateur est donc le moyen de garder une copie."
+    }
+  ],
+  "examples": [
+    {
+      "input": "A 30, B 50, C 20, D 40 (les lignes par défaut)",
+      "calculation": "La plus grande valeur, 50, fixe l'échelle : les rayons valent 30/50, 50/50, 20/50 et 40/50 du maximum",
+      "result": "B est la bulle la plus grande et la plus pleine, C la plus petite et la plus pâle, et chaque libellé est imprimé sous son cercle"
+    },
+    {
+      "input": "Cinq produits : 120, 95, 240, 60, 300",
+      "calculation": "La plus grande valeur est 300, le deuxième produit (95) est donc dessiné à 32 % du rayon maximal",
+      "result": "Cinq bulles en bleu, rouge, vert, ambre et violet ; celle de 300 est la plus grande, celle de 60 la plus petite"
+    }
+  ],
+  "keywords": [
+    "créateur de graphiques à bulles",
+    "graphique à bulles en ligne",
+    "comparaison de tailles",
+    "graphique de cercles",
+    "graphique à bulles gratuit"
+  ]
+}

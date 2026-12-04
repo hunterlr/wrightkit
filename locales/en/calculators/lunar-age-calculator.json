@@ -1,0 +1,54 @@
+{
+  "title": "Lunar Age Calculator",
+  "seoTitle": "Lunar Age Calculator",
+  "seoDescription": "Find your lunar age based on the traditional Chinese lunar calendar. Enter your birth date and discover your age in both Gregorian and Lunar years.",
+  "seoKeywords": "lunar age calculator, Chinese lunar calendar, lunar age, Chinese age, traditional age, lunar birthday, lunar year calculator, Chinese zodiac age, lunar calendar converter, East Asian age reckoning",
+  "intro": "The Lunar Age Calculator determines your age according to the traditional Chinese lunar calendar system. Unlike the Western Gregorian method that counts age from the date of birth, traditional East Asian age reckoning considers a person to be one year old at birth and adds a year at each Lunar New Year. This calculator helps you quickly find your lunar age for cultural celebrations, family gatherings, or personal curiosity. Simply enter your Gregorian birth date, and the tool calculates both your traditional lunar age and your international age side by side.",
+  "whatIs": "Lunar age, also known as East Asian age reckoning, is a traditional method of calculating age used in China, Korea, and other East Asian countries. In this system, a person is considered one year old at birth—reflecting the time spent in the womb—and everyone ages together on Lunar New Year (also called Chinese New Year or Spring Festival), rather than on individual birthdays. This means your lunar age can be one or two years older than your international age. For example, if you were born on January 15, 2000, and the Lunar New Year falls on January 24, 2000, your lunar age would still increment on that Lunar New Year date in 2000. The lunar calendar is based on the cycles of the moon, with each month beginning on the day of the new moon. A lunar year consists of 12 or 13 lunar months (approximately 354 or 384 days), which is why Lunar New Year falls on a different Gregorian date each year, typically between January 21 and February 20. Understanding your lunar age is important for many cultural and traditional contexts, including determining compatibility in Chinese astrology, celebrating milestone birthdays like the 60th year (a complete zodiac cycle), and participating in traditional customs that reference lunar age.",
+  "howToUse": [
+    "Select or enter your Gregorian (solar) birth date using the date picker provided",
+    "The tool automatically detects whether you have already had your birthday in the current Gregorian calendar year",
+    "The calculator determines the Lunar New Year date for your birth year and each subsequent year",
+    "Your lunar age is displayed alongside your international age for easy comparison",
+    "Use the results to plan traditional celebrations or fill out forms that require lunar age"
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between lunar age and international age?",
+      "a": "International age, also called Western age, counts the exact number of years since your birthday—you are zero at birth and gain a year on each birthday. Lunar age starts at one at birth and increases by one on each Lunar New Year, making it typically one to two years older than your international age. This difference exists because lunar age reflects the traditional East Asian cultural perspective that time in the womb counts as the first year of life, and that everyone ages collectively with the lunar calendar cycle rather than individually."
+    },
+    {
+      "q": "Why does the lunar calendar have leap months?",
+      "a": "The lunar calendar is based on moon cycles—each month is about 29.5 days, making a 12-month lunar year approximately 354 days, which is about 11 days shorter than the solar year of 365.25 days. To prevent the lunar calendar from drifting too far from the seasons, a leap (intercalary) month is added approximately every three years. This ensures that Lunar New Year always falls between late January and mid-February, keeping the lunar calendar aligned with the solar year and agricultural seasons."
+    },
+    {
+      "q": "Can I use this calculator for Korean or other East Asian lunar age?",
+      "a": "Yes, this calculator follows the traditional East Asian age reckoning system shared across China, Korea, Japan, Vietnam, and other countries influenced by Chinese culture. While specific customs may vary slightly by country, the fundamental principle of starting at one and aging on Lunar New Year is consistent. Note that South Korea officially switched to international age for legal purposes in 2023, but traditional lunar age is still used in many family and cultural contexts."
+    },
+    {
+      "q": "How accurate is the lunar age calculation for babies born near Lunar New Year?",
+      "a": "Babies born in the weeks before Lunar New Year may turn two years old in lunar age within days of being born under the traditional system. For example, a baby born one day before Lunar New Year would be considered one year old at birth, and then become two years old the very next day when Lunar New Year arrives. This is a unique feature of the East Asian age reckoning system and can lead to significant differences between lunar and international age for very young children born in January or February."
+    }
+  ],
+  "keywords": [
+    "lunar age calculator",
+    "Chinese lunar age",
+    "East Asian age reckoning",
+    "lunar calendar",
+    "Chinese New Year age",
+    "traditional age",
+    "Korean lunar age"
+  ],
+  "examples": [
+    {
+      "input": "Solar birth date: 1990-05-15",
+      "calculation": "Convert to lunar calendar, compute years",
+      "result": "Lunar age: 35 (adds ~1 year to solar age)"
+    },
+    {
+      "input": "Solar birth date: 2000-01-01",
+      "calculation": "Convert to lunar calendar, compute years",
+      "result": "Lunar age: 27 (lunar year starts later)"
+    }
+  ]
+}

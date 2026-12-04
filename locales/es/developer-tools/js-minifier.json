@@ -1,0 +1,60 @@
+{
+  "title": "Minificador de JavaScript",
+  "intro": "Comprima y optimice el código JavaScript al instante con nuestro minificador en línea gratuito. Elimine espacios en blanco, comentarios, saltos de línea innecesarios y, opcionalmente, acorte los nombres de variables y funciones para producir el tamaño de archivo más pequeño posible para la implementación en producción. Ya sea que esté optimizando un sitio web para cargas de página más rápidas, reduciendo los costos de ancho de banda para aplicaciones de alto tráfico, preparando código para la distribución de CDN o simplemente aprendiendo cómo funciona la minificación de JavaScript, esta herramienta proporciona compresión de nivel profesional con vistas previas en tiempo real. Nuestro minificador conserva toda la funcionalidad al tiempo que reduce drásticamente el tamaño del archivo, logrando típicamente relaciones de compresión del 40-70%.",
+  "whatIs": "JavaScript Minifier es una herramienta de desarrollo que transforma el código fuente JavaScript legible por humanos en una versión comprimida y optimizada que es funcionalmente idéntica pero significativamente más pequeña en tamaño de archivo. La minificación es una técnica estándar de optimización del rendimiento web que elimina todos los caracteres innecesarios del código fuente sin cambiar su funcionalidad. Esto incluye eliminar espacios en blanco (espacios, tabulaciones, saltos de línea), eliminar comentarios (tanto de una línea como de varias líneas), eliminar puntos y coma cuando sea seguro, acortar nombres de variables y funciones (mangling), y aplicar varias optimizaciones de código como el plegado de constantes y la eliminación de código muerto cuando sea seguro. Nuestra herramienta admite múltiples niveles de compresión: Básico (solo eliminación de espacios en blanco y comentarios, la opción más segura), Estándar (básico más optimizaciones menores como eliminar paréntesis y llaves innecesarios) y Avanzado (mangling completo con cambio de nombre de variables y funciones para máxima compresión). La herramienta también admite la generación de mapas de origen para depurar código minificado en producción, conservar comentarios de licencia y manejar la sintaxis ES6+. A diferencia de las herramientas de línea de comandos que requieren integración en un flujo de compilación, nuestro minificador basado en navegador es perfecto para tareas rápidas de compresión puntual, fines educativos o situaciones en las que necesitas comprimir código sin configurar un entorno de compilación.",
+  "howToUse": [
+    "Pegue su código JavaScript en el área del editor de entrada o cargue un archivo .js desde su computadora usando el botón de carga de archivos.",
+    "Elige tu nivel de minificación deseado: Básico para eliminación segura de espacios en blanco, Estándar para compresión moderada, o Avanzado para compresión máxima con cambio de nombre de variables",
+    "Opcionalmente habilite o deshabilite opciones específicas como conservar comentarios de licencia, generar mapas de origen o manejar la sintaxis de módulos ES",
+    "Haga clic en el botón Minificar para procesar su código y ver la salida comprimida junto con la original en una vista de comparación lado a lado.",
+    "Revise las estadísticas de compresión que muestran el tamaño original, el tamaño minificado y la relación de compresión, luego copie o descargue el código JavaScript minificado."
+  ],
+  "faq": [
+    {
+      "q": "¿La minificación rompe la funcionalidad de mi código JavaScript?",
+      "a": "La minificación segura en los niveles Básico y Estándar nunca romperá la funcionalidad de su código porque solo eliminan caracteres que no afectan la ejecución (espacios en blanco, comentarios, sintaxis redundante). El renombrado avanzado que renombra variables locales y nombres de funciones internas también es seguro porque opera dentro del ámbito del código. Sin embargo, si su código depende de eval() con referencias de cadena a nombres de variables, acceso dinámico a propiedades usando cadenas literales, o nombres de variables globales que deben permanecer sin cambios, el renombrado avanzado podría causar problemas. En tales casos, use el nivel Básico o Estándar, o use nuestra función de lista de exclusión para proteger nombres de variables específicos de ser renombrados. La herramienta conserva los literales de cadena, las palabras reservadas y los nombres de API públicos por defecto."
+    },
+    {
+      "q": "¿Cómo depurar código JavaScript minificado de manera efectiva?",
+      "a": "La forma más efectiva de depurar código minificado es utilizando mapas de fuente (source maps). Un mapa de fuente es un archivo que asigna cada posición en el código minificado a las ubicaciones originales del código fuente. Cuando habilitas la generación de mapas de fuente junto con tu código minificado, las herramientas de desarrollo del navegador pueden mostrarte el código original sin minificar mientras se ejecuta la versión minificada. Para usar mapas de fuente, descarga tanto el archivo .js minificado como el archivo .map asociado, alójalo junto y accede a la página a través de un navegador con las herramientas de desarrollo abiertas. Chrome DevTools, Firefox Developer Tools y Edge DevTools son compatibles de forma nativa con los mapas de fuente. Para depuración en producción sin mapas de fuente, herramientas como la función Pretty Print de Chrome pueden reformatear el código minificado para hacerlo legible, aunque los nombres de las variables restauradas seguirán siendo los minificados."
+    },
+    {
+      "q": "¿Cuánta reducción de tamaño de archivo puedo esperar de la minificación de JavaScript?",
+      "a": "La minificación típica de JavaScript logra una reducción del tamaño del archivo del 30-60%. El nivel básico (eliminación de espacios en blanco y comentarios) suele lograr una reducción del 20-40% dependiendo de cuán densamente esté formateado tu código original. El nivel estándar agrega optimizaciones menores que generan un ahorro adicional del 5-15%. El nivel avanzado con reescritura de variables puede lograr una reducción del 40-60% en la mayoría de los códigos base. Con la compresión GZIP adicional aplicada por tu servidor web, el ahorro total en relación con el código fuente original sin minificar puede alcanzar el 70-80%. La proporción exacta depende de tu código fuente: los archivos con muchos comentarios y formato verboso obtienen las mayores ganancias de la minificación básica, mientras que los archivos con muchas referencias a variables locales se benefician más del cambio de nombre de variables. Los archivos muy pequeños pueden experimentar un ahorro porcentual menos drástico en términos absolutos."
+    },
+    {
+      "q": "¿Cuándo debo usar la minificación y sigue siendo necesaria con HTTP moderno?",
+      "a": "La minificación sigue siendo necesaria y beneficiosa incluso con la multiplexación de HTTP/2 y algoritmos de compresión modernos como Brotli y GZIP. Si bien GZIP ya elimina muchos patrones que la minificación elimina, ambos son complementarios: la minificación primero reduce la sobrecarga estructural (nombres de variables repetidos, bloques de comentarios, patrones de espacios en blanco), luego la codificación de entropía como GZIP comprime lo que queda de manera más eficiente. Muchas plataformas CDN y de hospedaje aplican automáticamente GZIP/Brotli pero no minifican tu código. La mejor práctica es minificar durante tu proceso de compilación y dejar que el servidor maneje la compresión. Para implementaciones de producción, siempre minifica. Para desarrollo, nunca minifiques para mantener un código legible y depurable. Si tus herramientas de compilación existentes ya minifican (Webpack, Vite, Rollup, esbuild), normalmente no necesitas minificación independiente a menos que estés procesando código fuera de tu flujo de compilación normal."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre minificación, ofuscación y agrupación (bundling)?",
+      "a": "La minificación es el proceso de eliminar caracteres innecesarios (espacios en blanco, comentarios, nuevas líneas) del código sin cambiar la funcionalidad. La ofuscación combina la minificación con optimizaciones adicionales: renombrar variables y funciones a nombres más cortos, eliminación de código muerto, inserción de constantes y agregación de declaraciones. Nuestro nivel Avanzado realiza ofuscación. La agrupación (bundling) es el proceso separado de combinar múltiples archivos JavaScript en un solo archivo para reducir las solicitudes HTTP. Herramientas de agrupación como Webpack, Rollup y Parcel suelen incluir minificación/ofuscación como parte de su flujo. No necesitas un minificador independiente si tu empaquetador ya lo maneja, pero los minificadores independientes son útiles para tareas rápidas, propósitos educativos o cuando trabajas con archivos individuales que no forman parte de una aplicación empaquetada. Algunos proyectos usan una biblioteca alojada en CDN que ya está minificada, lo que hace que la minificación independiente sea irrelevante para esos archivos."
+    }
+  ],
+  "keywords": [
+    "minificador de javascript",
+    "minificador de js",
+    "minificar javascript",
+    "compresor js",
+    "optimizador javascript",
+    "compresión de scripts",
+    "herramienta de minificación js",
+    "uglify js",
+    "optimización js"
+  ],
+  "seoTitle": "Minificador de JavaScript",
+  "seoDescription": "Minificador de JavaScript gratuito en línea para comprimir y optimizar código JS. Reduce el tamaño del archivo para tiempos de carga más rápidos.",
+  "seoKeywords": "Minificador de JavaScript, minificador JS, minificar JS, compresor JS, optimizador de JavaScript, compresión de scripts",
+  "examples": [
+    {
+      "input": "JS: function add(a,b){return a+b;}",
+      "calculation": "Eliminar espacios en blanco + comentarios → Renombrar variables locales → Ofuscar",
+      "result": "function add(a,b){return a+b} (31% más pequeño)"
+    },
+    {
+      "input": "JS: const greeting = 'Hello World'; console.log(greeting);",
+      "calculation": "Eliminar saltos de línea → Eliminar console.log (opcional) → Comprimir",
+      "result": "const greeting='Hello World';console.log(greeting)"
+    }
+  ]
+}

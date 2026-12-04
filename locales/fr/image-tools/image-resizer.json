@@ -1,0 +1,50 @@
+{
+  "title": "Redimensionneur d'Image",
+  "seoTitle": "Redimensionneur d'Image",
+  "seoDescription": "Redimensionneur d'image en ligne gratuit-redimensionnez les images aux dimensions exactes ou au pourcentage.",
+  "seoKeywords": "redimensionnement d'image, redimensionnement d'image, redimensionnement d'image, redimensionnement de photo, format d'image, API de canevas",
+  "intro": "Redimensionnez les images aux dimensions exactes avec notre redimensionneur d'image en ligne gratuit. Redimensionnez les images en pixels ou en pourcentage tout en conservant éventuellement les proportions. Parfait pour créer des vignettes, redimensionner pour les médias sociaux ou préparer des images pour une utilisation sur le Web.",
+  "whatIs": "Image Resizer est un outil basé sur un navigateur qui modifie les dimensions de l'image à l'aide de l'API Canvas. Il prend en charge le redimensionnement en fonction de la largeur/hauteur exacte des pixels, de la mise à l'échelle en pourcentage et du mode de rapport hauteur / largeur verrouillé. L'outil utilise un lissage d'image de haute qualité pour produire des résultats nets à n'importe quelle taille.",
+  "howToUse": [
+    "Ouvrez le redimensionneur d'image dans votre navigateur.",
+    "Téléchargez votre image en cliquant ou en faisant glisser.",
+    "Entrez la largeur/hauteur souhaitée en pixels ou utilisez le curseur de pourcentage.",
+    "Basculez Maintenir le rapport hauteur / largeur pour calculer automatiquement l'autre dimension.",
+    "Prévisualisez et téléchargez dans votre format préféré."
+  ],
+  "faq": [
+    {
+      "q": "Puis-je redimensionner sans perte de qualité?",
+      "a": "La réduction d'échelle préserve bien la qualité. La mise à l'échelle utilise l'interpolation bicubique pour de meilleurs résultats, mais ne peut pas ajouter de détails d'origine."
+    },
+    {
+      "q": "Taille maximale de l'image?",
+      "a": "Toutes les dimensions fonctionnent, mais les très grandes images (plus de 10000 pixels) peuvent nécessiter plus de mémoire."
+    },
+    {
+      "q": "Maintenir les proportions?",
+      "a": "Oui, l'option calcule automatiquement la deuxième dimension."
+    }
+  ],
+  "keywords": [
+    "redimensionneur d'image",
+    "redimensionner les images",
+    "mise à l'échelle des images",
+    "dimensions de l'image",
+    "redimensionneur de photos",
+    "redimensionnement de l'image",
+    "outil d'image en ligne"
+  ],
+  "examples": [
+    {
+      "input": "Image: 4000×3000 → largeur 800",
+      "calculation": "Redimensionner par largeur, conserver les proportions",
+      "result": "resized.jpg (800×600, -97% taille du fichier)"
+    },
+    {
+      "input": "L'Image: 1920×1080 → 50%",
+      "calculation": "Redimensionner par pourcentage 50%",
+      "result": "resized.jpg (960×540)"
+    }
+  ]
+}

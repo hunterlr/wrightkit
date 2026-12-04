@@ -1,0 +1,102 @@
+{
+  "title": "Zahlen in Wörtern",
+  "seoTitle": "Zahlen in Wörtern — und Wörter in Ziffern",
+  "quickAnswer": "Zahl oder Betrag eingeben und Sie erhalten die englische Wortform plus eine Scheckzeile wie One Thousand Two Hundred Forty-Seven and 50/100. Fügen Sie stattdessen englische Zahlwörter ein, etwa three million and forty, liefert dasselbe Feld 3,000,040. Jede Zeile lässt sich mit einem Klick kopieren.",
+  "seoDescription": "1.247,50 in Wörter und eine Scheckzeile umwandeln oder three million and forty einfügen und 3,000,040 erhalten. Beide Richtungen, Kopieren per Klick.",
+  "seoKeywords": "Zahlen in englische Wörter und Wörter in Ziffern umwandeln. Kostenloser Online-Zahlen-in-Wörter-Konverter für Schecks, Rechnungen und Dokumente.",
+  "intro": "Auf einem Scheck über 1.247,50 muss in der Betragszeile „One Thousand Two Hundred Forty-Seven and 50/100“ stehen. Dieses Tool erzeugt beide Fassungen aus einer Eingabe: die Zahl in englischen Wörtern und die Scheckzeile mit den Cent als Bruchteil von 100. Es akzeptiert Ziffern, eingefügte Beträge mit Tausenderzeichen oder Währungssymbol und negative Werte; das Ergebnis erscheint während der Eingabe, ohne Umrechnen-Button. Sowohl 1,247.50 als auch 1.247,50 werden verstanden. Dezimalstellen werden vor dem Ausschreiben auf zwei Stellen gerundet, aus 1.247,555 wird also 1.247,56. Zusammengesetzte Zahlen behalten den Bindestrich (Forty-Seven, Ninety-Nine), jedes Wort beginnt mit einem Großbuchstaben – so stehen Beträge üblicherweise auf Schecks und Rechnungsvorlagen. Die Ausgabe ist immer Englisch und enthält weder „dollars“ noch „cents“; derselbe Text passt für Euro oder Pfund, die Währung ergänzen Sie selbst. Das Feld arbeitet auch in die andere Richtung: englische Zahlwörter einfügen und es liefert die Ziffern — „three million and forty“ ergibt 3,000,040, „one hundred twenty-three point five“ ergibt 123.5. Es versteht „and“, Bindestriche, „minus“ oder „negative“, „point“ und die Kommas in 1,000; ein Wort, das nicht zu einer Zahl gehört, zeigt einen Hinweis statt eines geratenen Werts.",
+  "whatIs": "Ein Zahlen-in-Wörter-Konverter ist ein Werkzeug, das numerische Ziffern in ihre geschriebenen Wortäquivalente in Englisch (oder anderen Sprachen) übersetzt. Auf den ersten Blick scheint dies einfach — nur die Zahlen ausschreiben — aber das englische Zahlennamenssystem hat seine eigene Komplexität. Die Zahlen 0-19 haben eindeutige Namen (zero, one, two... nineteen). Die Zehner von 20-90 haben ihre eigenen Namen (twenty, thirty, forty... ninety). Zusammengesetzte Zahlen von 21-99 werden mit Bindestrich geschrieben (twenty-one, thirty-five). Hunderter werden als 'X hundred' mit dem Rest ausgedrückt (one hundred twenty-three). Tausender, Millionen, Milliarden und Billionen folgen dem gleichen Muster von 'X thousand/million/billion' plus dem Rest. Der Konverter behandelt auch Dezimalzahlen, indem er sie als 'point X' für allgemeine Zahlen oder 'and X/100' für Währungen ausdrückt, und negative Zahlen durch das Hinzufügen von 'negative' oder 'minus' vor dem geschriebenen Betrag. Dieses Werkzeug ist besonders nützlich beim Ausfüllen von Schecks, bei denen sowohl numerische als auch ausgeschriebene Beträge erforderlich sind, bei der Programmierung von Sprachassistenten, die Zahlen natürlich vorlesen müssen, bei der Erstellung von Lehrmaterialien zum Erlernen von Zahlennamen, bei der Erstellung von Rechtsdokumenten, die Mengen ausschreiben, und bei jeder Anwendung, bei der Zahlen aus Gründen der Klarheit oder Formalität als Wörter angezeigt werden müssen. Der Rückweg wendet dieselbe Grammatik umgekehrt an: Ein Skalenwort multipliziert die Gruppe davor, also ist „three million and forty“ 3,000,000 + 40 = 3,000,040, während „forty million three“ 40,000,003 ergibt. „and“ wird ignoriert, Bindestriche werden getrennt, und jedes Wort, das nicht zu einer Zahl gehört, wird abgelehnt.",
+  "howToUse": [
+    "Betrag eingeben oder einfügen. Tausenderzeichen (Komma oder Punkt) und Währungssymbol sind erlaubt: 1,247.50, 1.247,50, $1,247.50 und -42,5 funktionieren.",
+    "Die erste Zeile zeigt die Zahl in Wörtern: One Thousand Two Hundred Forty-Seven Point Five.",
+    "Die zweite Zeile zeigt die Scheckzeile: One Thousand Two Hundred Forty-Seven and 50/100. Glatte Beträge enden auf and 00/100.",
+    "Mit Kopieren unter einer Zeile landet genau dieser Text in der Zwischenablage; beide Zeilen werden getrennt kopiert.",
+    "Für die Gegenrichtung das Feld leeren und englische Zahlwörter einfügen, etwa three million and forty. Die einzelne Zeile heißt dann Betrag in Ziffern und zeigt 3,000,040.",
+    "Die Obergrenze ist 999.999.999.999. Darüber erscheint ein Hinweis statt eines Ergebnisses, weil die Skalenwörter bei Billion enden."
+  ],
+  "faq": [
+    {
+      "q": "Wie schreibt man 50 Cent auf einen Scheck?",
+      "a": "0.50 eingeben, dann lautet die Scheckzeile „Zero and 50/100“. Für fünfzig Einheiten 50 eingeben, das ergibt „Fifty and 00/100“. Die Wörter enthalten nie „dollars“ oder „cents“, weil die Währung auf dem Scheck vorgedruckt ist; die Cent stehen nur als Bruch hinter „and“."
+    },
+    {
+      "q": "Wie werden Dezimalstellen ausgeschrieben?",
+      "a": "Zuerst wird auf zwei Dezimalstellen gerundet. In der Wortzeile wird jede Dezimalstelle einzeln nach „Point“ gelesen: 1,247.50 ergibt „One Thousand Two Hundred Forty-Seven Point Five“, 0,05 ergibt „Zero Point Zero Five“. In der Scheckzeile werden dieselben Cent über 100 gesetzt: „... and 50/100“."
+    },
+    {
+      "q": "Warum endet die Scheckzeile auf 00/100?",
+      "a": "Ein Scheckbetrag wird als Wörter plus Bruchteil von 100 geschrieben, auch ohne Cent, denn „and 00/100“ zeigt, dass das Feld nicht leer geblieben ist. Das Tool erzeugt diese Zeile deshalb immer."
+    },
+    {
+      "q": "Wie groß darf die Zahl sein?",
+      "a": "Bis 999.999.999.999, also knapp unter einer Billion, weil die Skalenwörter bei Billion enden. Darüber erscheint ein Hinweis statt einer falschen Schreibweise; Trillion und Quadrillion liegen außerhalb."
+    },
+    {
+      "q": "Lassen sich Wörter in Zahlen umwandeln?",
+      "a": "Ja. Beim Einfügen englischer Zahlwörter wechselt das Feld in den Rückwärtsmodus: „three million and forty“ ergibt 3,000,040, „one hundred twenty-three point five“ ergibt 123.5. „and“ und Bindestriche werden ignoriert, „minus“ oder „negative“ als Vorzeichen gelesen und „point“ als Dezimaltrennzeichen. Ein Wort, das nicht zu einer Zahl gehört, etwa ein Währungsname, zeigt einen Hinweis statt eines geratenen Werts."
+    },
+    {
+      "q": "Steht „and“ zwischen Hundertern und Zehnern?",
+      "a": "Nein. Die Gruppen werden innen ohne „and“ gelesen: 123 heißt „One Hundred Twenty-Three“. Das einzige „and“ steht in der Scheckzeile zwischen ganzem Betrag und Bruch."
+    }
+  ],
+  "disclaimer": "Dieser Zahlen-in-Wörter-Konverter bietet eine standardmäßige englische Umwandlung. Überprüfen Sie für rechtliche Dokumente die offiziellen Richtlinien.",
+  "keywords": [
+    "Zahl in Wörter",
+    "Zahlen-in-Wörter-Konverter",
+    "Zahl in Text",
+    "Zahl in Wörter umwandeln",
+    "Zahlen in Wörter schreiben",
+    "Zahl in Englisch",
+    "Zahl ausschreiben",
+    "Zahlenausschreibung",
+    "Scheckbetragsumrechner",
+    "Betrag in Worten",
+    "Währungsumrechner in Worte",
+    "Zahl in Worten online",
+    "Zahl-zu-Wort-Umrechner",
+    "Zahlen in Buchstaben",
+    "Zahlenübersetzer",
+    "Zahlenbuchstabierer",
+    "Zahlenlesen",
+    "Zahl online buchstabieren",
+    "Wörter in Ziffern",
+    "three million and forty in Ziffern"
+  ],
+  "examples": [
+    {
+      "input": "1.247,50",
+      "calculation": "1.247,50 → Wörter und Scheckzeile",
+      "result": "One Thousand Two Hundred Forty-Seven and 50/100"
+    },
+    {
+      "input": "-42,5",
+      "calculation": "Vorzeichen wird gesprochen; 0,5 wird 50/100",
+      "result": "Negative Forty-Two and 50/100"
+    },
+    {
+      "input": "50",
+      "calculation": "Glatte Beträge bekommen trotzdem 00/100",
+      "result": "Fifty and 00/100"
+    },
+    {
+      "input": "three million and forty",
+      "calculation": "Rückwärtsmodus: 3,000,000 + 40",
+      "result": "3,000,040"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/de/converters/roman-numeral-converter/",
+      "label": "Umrechner für römische Ziffern"
+    },
+    {
+      "href": "/de/converters/scientific-notation-converter/",
+      "label": "Konverter für wissenschaftliche Notation"
+    },
+    {
+      "href": "/de/text-tools/word-counter/",
+      "label": "Wortzähler"
+    }
+  ]
+}

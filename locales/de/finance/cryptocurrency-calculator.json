@@ -1,0 +1,64 @@
+{
+  "title": "Kryptowährungsrechner",
+  "seoTitle": "Kryptowährungsrechner",
+  "seoDescription": "Krypto-Bestand bewerten: Menge × Stückpreis, danach 1,5 % fester Gebühr abziehen und den Nettowert sehen. Es wird kein Live-Kurs geladen.",
+  "seoKeywords": [
+    "cryptocurrency calculator",
+    "cryptocurrency calculator online",
+    "cryptocurrency calculator free",
+    "cryptocurrency calculator calculator",
+    "cryptocurrency calculator tool",
+    "free cryptocurrency calculator",
+    "online cryptocurrency calculator"
+  ],
+  "intro": "Kryptowährungsinvestitionen können sich überwältigend anfühlen, wenn Sie versuchen, Ihre tatsächlichen Gewinne oder Verluste nach all den Handelsgebühren, Preisschwankungen und Marktvolatilitäten herauszufinden. Ein Kryptowährungsrechner hilft Ihnen bei der Ermittlung der tatsächlichen Rendite Ihrer Kryptoinvestitionen, indem Kaufpreis, Verkaufspreis, Menge und alle damit verbundenen Transaktionsgebühren berücksichtigt werden. Egal, ob Sie Bitcoin für 30.000 USD gekauft haben und Ihren Gewinn bei 45.000 USD wissen möchten oder ob Sie versuchen, den Breakeven-Preis für Ihre Ethereum-Bestände nach Zahlung von Umtauschgebühren zu berechnen, dieses Tool liefert Ihnen klare, genaue Zahlen. Es ist nützlich für Tageshändler, die schnelle Gewinnberechnungen benötigen, langfristige Inhaber, die ihre Portfolioperformance verfolgen, und alle, die ihre jährlichen Steuererklärungen erstellen, die Kapitalgewinne aus Kryptotransaktionen melden müssen. Der Rechner unterstützt mehrere Kryptowährungen und kann sowohl einfache Kauf-Verkauf-Szenarien als auch komplexere Berechnungen mit mehreren Käufen zu unterschiedlichen Preisen durchführen.",
+  "whatIs": "Ein Kryptowährungsrechner ist ein digitales Tool zur Berechnung von Gewinn, Verlust, prozentualer Rendite und Gewinnschwelle von Kryptowährungsinvestitionen. Im Kern ist die Berechnung einfach: Der Gewinn entspricht dem Verkaufspreis abzüglich des Kaufpreises, multipliziert mit der gehaltenen Menge, abzüglich etwaiger Transaktionsgebühren. Das Tool wird jedoch leistungsfähiger, wenn es sich um reale Szenarien wie Mehrfachkäufe zu unterschiedlichen Preisen handelt, bei denen die gewichtete Durchschnittskostenbasis berechnet wird. Wenn Sie beispielsweise 0,5 Bitcoin zu 30.000 USD und weitere 0,3 Bitcoin zu 40.000 USD gekauft haben, beträgt Ihre durchschnittliche Kostenbasis (0,5 mal 30.000 plus 0,3 mal 40.000) geteilt durch 0,8, was 33.750 USD pro Bitcoin entspricht. Wenn Bitcoin jetzt bei 45.000 USD gehandelt wird, beträgt Ihr Gewinn pro Bitcoin 11.250 USD und Ihr Gesamtgewinn bei 0,8 Bitcoin 9.000 USD. Der Rechner ermittelt auch die prozentuale Rendite, indem er den Nettogewinn durch die Gesamtkostenbasis dividiert und mit 100 multipliziert. Für Steuerzwecke hilft es Ihnen, Kapitalgewinne zu berechnen, indem Sie die Kostenbasis vom Erlös abziehen, was für eine genaue Steuerberichterstattung in Ländern, in denen Kryptowährungsgewinne steuerpflichtig sind, unerlässlich ist.",
+  "howToUse": [
+    "Geben Sie die Kryptowährung ein, für die Sie berechnen, z. B. Bitcoin, Ethereum oder eine andere Münze oder einen anderen Token",
+    "Geben Sie den Kaufpreis pro Einheit und die von Ihnen gekaufte Menge ein, einschließlich aller von der Börse berechneten Einstiegstransaktionsgebühren",
+    "Geben Sie den aktuellen Marktpreis oder den Preis ein, zu dem Sie Ihre Kryptowährungsbestände verkaufen möchten",
+    "Fügen Sie alle Ausstiegsgebühren oder Auszahlungsgebühren hinzu, die abgezogen werden, wenn Sie Ihre Krypto verkaufen oder übertragen",
+    "Klicken Sie auf Berechnen, um Ihren Nettogewinn oder -verlust, die prozentuale Rendite und den Breakeven-Preis für Ihre Investition anzuzeigen",
+    "Fügen Sie bei mehreren Einkäufen jede Transaktion separat hinzu, um eine genaue Berechnung der gewichteten durchschnittlichen Kostenbasis zu erhalten"
+  ],
+  "faq": [
+    {
+      "q": "Wie werden Kryptowährungsgewinne für Steuerzwecke berechnet?",
+      "a": "In den meisten Gerichtsbarkeiten werden Kryptowährungsgewinne als Kapitalgewinne behandelt und als Verkaufspreis abzüglich des Kaufpreises abzüglich etwaiger zulässiger Transaktionsgebühren berechnet. Der Steuersatz hängt davon ab, wie lange Sie den Vermögenswert gehalten haben, wobei kurzfristige Gewinne in der Regel höher besteuert werden als langfristige Gewinne. In einigen Ländern können Sie zwischen FIFO (First in, First out) oder spezifischen Identifikationsmethoden zur Berechnung der Kostenbasis wählen, wenn Sie mehrere Einkäufe zu unterschiedlichen Preisen tätigen. Überprüfen Sie immer Ihre lokalen Steuervorschriften, da die Kryptosteuervorschriften von Land zu Land erheblich variieren."
+    },
+    {
+      "q": "Kann ich Gewinne für mehrere Kryptowährungen gleichzeitig berechnen?",
+      "a": "Dieser Rechner verarbeitet aus Gründen der Genauigkeit jeweils eine Kryptowährung. Wenn Sie ein diversifiziertes Portfolio mit Bitcoin, Ethereum und mehreren Altcoins haben, würden Sie die Berechnung für jedes einzeln durchführen. Einige Portfolio-Tracking-Apps bieten Multi-Asset-Ansichten, aber für präzise Gewinn- und Verlustberechnungen ist die individuelle Münzanalyse zuverlässiger."
+    },
+    {
+      "q": "Welche Gebühren sollte ich in meine Berechnung einbeziehen?",
+      "a": "Sie sollten alle Gebühren einbeziehen, die in direktem Zusammenhang mit dem Erwerb und der Entsorgung der Kryptowährung stehen. Dies umfasst in der Regel Börsenhandelsgebühren (sowohl Hersteller- als auch Abnehmergebühren), Netzwerk- oder Blockchain-Transaktionsgebühren sowie etwaige Auszahlungsgebühren. In einigen Gerichtsbarkeiten können Sie auch Überweisungsgebühren zwischen Brieftaschen einbeziehen. Einschließlich aller relevanten Gebühren erhalten Sie eine genauere Nettogewinnzahl und stellen sicher, dass Sie Ihre Gewinne für Steuerzwecke nicht überbewerten."
+    },
+    {
+      "q": "Wie berechne ich meinen Breakeven-Preis?",
+      "a": "Der Breakeven-Preis ist der Preis, zu dem Ihr Gesamterlös Ihren Gesamtkosten entspricht, was zu einem Gewinn von Null führt. Sie wird als Gesamtkostenbasis (einschließlich aller Gebühren) dividiert durch die Menge der von Ihnen gehaltenen Kryptowährung berechnet. Wenn Sie 1 Bitcoin für 35.000 USD gekauft und 500 USD an Gebühren bezahlt haben, beträgt Ihr Breakeven-Preis 35.500 USD. Der Rechner macht das automatisch, aber das Verständnis des Konzepts hilft Ihnen, realistische Verkaufsziele zu setzen."
+    },
+    {
+      "q": "Berücksichtigt dieser Rechner das Setzen von Belohnungen oder Airdrops?",
+      "a": "Dieser Basisrechner konzentriert sich auf Kauf-Verkauf-Gewinne und -Verluste. Staking-Belohnungen und Airdrops werden zum Zeitpunkt des Eingangs in der Regel als Einkommen behandelt, basierend auf dem fairen Marktwert zu diesem Zeitpunkt, und dann ist jede nachfolgende Preisänderung ein separater Kapitalgewinn oder -verlust. Für eine umfassende Kryptosteuerberichterstattung, die Staking, Kreditvergabe und DeFi-Einkommen umfasst, benötigen Sie möglicherweise eine spezielle Kryptosteuersoftware."
+    }
+  ],
+  "keywords": [
+    "kryptowährungsrechner",
+    "kryptowährungsrechner online",
+    "kryptowährungsrechner kostenlos",
+    "kryptowährungsrechner Rechner",
+    "kryptowährungsrechner-Tool",
+    "kostenloser Kryptowährungsrechner",
+    "online-Kryptowährungsrechner",
+    "kryptorechner online",
+    "bitcoin ethereum Wertrechner",
+    "kryptowährungs-Konverter-Tool",
+    "preisrechner für digitale Währungen",
+    "münzwert-Konverter kostenlos",
+    "kostenloses Web-Tool",
+    "online-Hilfsprogramm",
+    "kein Anmelde-Tool"
+  ],
+  "disclaimer": "Dieser Rechner liefert Schätzungen nur zu Informationszwecken und stellt keine Finanz- oder Steuerberatung dar. Kryptowährungsinvestitionen bergen ein hohes Risiko und die Preise können extrem volatil sein. Die steuerliche Behandlung von Kryptowährung variiert je nach Gerichtsbarkeit. Wenden Sie sich immer an einen qualifizierten Steuerfachmann, um Ratschläge zur Meldung von Kryptogewinnen und -verlusten zu erhalten."
+}

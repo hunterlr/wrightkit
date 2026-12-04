@@ -1,0 +1,57 @@
+{
+  "title": "Generador de Paleta de Colores",
+  "intro": "El Generador de Paletas de Colores es una herramienta en línea gratuita que crea paletas de colores armoniosas para tus proyectos de diseño al instante. Genera paletas ingresando un color base, usando reglas de armonía predefinidas (complementario, análogo, triádico, tetrádico, monocromático), extrayendo colores de una imagen o explorando paletas aleatorias curadas. Cada paleta incluye múltiples variaciones de tono, códigos hex, valores RGB/HSL y muestras de vista previa. Perfecto para diseñadores de UI, desarrolladores web, diseñadores de marca y cualquier persona que necesite esquemas de color consistentes y estéticamente agradables para sus proyectos.",
+  "whatIs": "El Generador de Paletas de Colores produce conjuntos de colores que funcionan bien juntos siguiendo principios establecidos de teoría del color. Los colores son más que simples elecciones estéticas—afectan las emociones del usuario, la legibilidad, la percepción de la marca y la accesibilidad.\n\nReglas de armonía explicadas:\n- Monocromático: Variaciones de un solo tono con diferente luminosidad/saturación. Crea un aspecto cohesivo y elegante.\n- Análogo: Colores adyacentes en la rueda de color (dentro de 30 grados). Natural y armonioso.\n- Complementario: Colores opuestos en la rueda (a 180 grados). Alto contraste e impacto visual.\n- Complementario dividido: Color base más dos colores adyacentes a su complemento. Menos tensión que el complementario completo.\n- Triádico: Tres colores igualmente espaciados en la rueda (120 grados). Vibrante y equilibrado.\n- Tetrádico (doble división): Cuatro colores, dos pares complementarios. Rico y complejo.\n- Cuadrado: Cuatro colores igualmente espaciados (a 90 grados).\n\nExtracción de color de imágenes:\nSube una imagen y la herramienta analiza los datos de píxeles para identificar los colores dominantes mediante cuantización de color (algoritmo de corte mediano). Esto permite crear paletas inspiradas en fotografías, obras de arte o imágenes de marca.\n\nLa salida de la paleta incluye:\n- 5 tonos de color coordinados (de claro a oscuro)\n- Valores HEX, RGB, HSL y CSS para cada color\n- Vista previa de accesibilidad que muestra las relaciones de contraste entre los colores de la paleta\n- Visualización de cómo se ven los colores aplicados a componentes de UI (botones, tarjetas, texto)\n\nFormatos de exportación:\n- Variables CSS (--color-primary: #...;) o variables SCSS ($color-primary: #...;)\n- Formato de configuración de Tailwind CSS\n- JSON compatible con Adobe ASE, Sketch, Figma\n- Imagen (PNG) con muestras de paleta\n- Copiar códigos hex individuales o la paleta completa como lista",
+  "howToUse": [
+    "Elija un método de generación: ingrese un color base (hex, RGB o use el selector), seleccione una regla de armonía, cargue una imagen para extracción, o haga clic en 'Aleatorio' para una paleta aleatoria seleccionada.",
+    "Si usas un método de color base: ingresa tu color en el campo de entrada. La herramienta genera una paleta completa basada en la regla de armonía seleccionada. Prueba diferentes reglas de armonía para ver cuál se adapta mejor al ambiente de tu proyecto.",
+    "Si se extrae de una imagen: sube una imagen JPG, PNG o WebP. La herramienta analiza los colores dominantes y crea una paleta. Ajusta la sensibilidad de extracción para obtener más o menos colores distintos.",
+    "Revisa la paleta generada con tonos etiquetados (por ejemplo, 50, 100, 200...900 como usan los sistemas de diseño). Cada tono muestra su código hexadecimal, valores RGB y HSL.",
+    "Prueba la accesibilidad verificando la matriz de contraste que muestra qué colores de la paleta funcionan bien juntos para combinaciones de texto/fondo. Ajusta colores individuales usando el selector de color en línea si es necesario.",
+    "Bloquee los colores que le gusten y regenere el resto de la paleta para encontrar tonos complementarios que complementen sus opciones bloqueadas. Ajuste finamente colores individuales usando los deslizadores HSL.",
+    "Exporte la paleta en el formato elegido (variables CSS, SCSS, configuración de Tailwind o imagen). Copie valores de color individuales o toda la lista de paletas con un solo clic."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la mejor armonía de colores para un sitio web profesional?",
+      "a": "Para sitios web profesionales, las armonías monocromáticas o análogas funcionan mejor. Comience con el color principal de su marca, luego genere tonos más claros para fondos y sombras más oscuras para el texto. Use colores complementarios con moderación para botones de llamada a la acción o acentos. Evite esquemas triádicos/tetrádicos para industrias conservadoras (finanzas, salud, legal) ya que se perciben como divertidos. Las startups tecnológicas y agencias creativas pueden optar por armonías más vibrantes."
+    },
+    {
+      "q": "¿Puedo extraer una paleta de colores de mi logotipo?",
+      "a": "Sí. Sube la imagen de tu logotipo (PNG con fondo transparente funciona mejor) y la herramienta identifica los colores dominantes. Usa el control deslizante de sensibilidad para controlar cuántos colores distintos se extraen. Para un logotipo simple con 2-3 colores, una sensibilidad baja funciona mejor. Para ilustraciones complejas con degradados, aumenta la sensibilidad para capturar más variedad de colores."
+    },
+    {
+      "q": "¿Cómo creo una paleta de modo oscuro a partir de mis colores de modo claro?",
+      "a": "Comience con su paleta de modo claro existente como base. Para el modo oscuro, invierta el mapeo: su fondo claro se convierte en el fondo oscuro (pero ligeramente más claro), y su texto claro se convierte en texto oscuro. Un enfoque común es tomar el color principal de su marca y generar una versión con un 20-30% más de luminosidad para fondos de modo oscuro. La generación de sombras de la herramienta ayuda a crear mapeos sistemáticos claro/oscuro."
+    },
+    {
+      "q": "¿Las paletas generadas son aptas para daltonismo?",
+      "a": "La herramienta incluye una vista previa de simulación de daltonismo que muestra cómo se ve su paleta bajo protanopía, deuteranopía y tritanopía. Las combinaciones de colores que dependen únicamente de la diferencia de tono pueden volverse indistinguibles bajo CVD. Use la matriz de contraste para asegurar diferencias de luminosidad suficientes entre pares de colores críticos. El azul/naranja es una combinación segura y apta para daltonismo."
+    },
+    {
+      "q": "¿Puedo guardar y volver a ver mis paletas más tarde?",
+      "a": "Puede exportar paletas como archivos JSON y volver a subirlas más tarde. La herramienta también genera una URL única para cada paleta que crea, que puede marcar como favorito y compartir con miembros del equipo. Para equipos, exportar en formato de variable CSS permite un uso consistente de la paleta en toda su base de código."
+    }
+  ],
+  "keywords": [
+    "generador de paletas de colores",
+    "esquema de colores",
+    "armonía de colores",
+    "generador de paletas"
+  ],
+  "seoTitle": "Generador de Paleta de Colores",
+  "seoDescription": "Genera hermosas paletas de colores al instante. Elige entre reglas de armonía de colores, extrae de imágenes u obtén paletas aleatorias.",
+  "seoKeywords": "generador de paletas de colores, esquema de colores, armonía de colores, generador de paletas, paleta de colores, generador de esquemas de colores, colores de diseño, paleta de UI",
+  "examples": [
+    {
+      "input": "Base: #3B82F6 (Azul), Esquema: Complementario",
+      "calculation": "Tono HSL + 180° → Generar paleta de 5 colores",
+      "result": "#3B82F6, #82A7F6, #F6A53B, #6E3BF6, #BFC9D9"
+    },
+    {
+      "input": "Base: #10B981 (Verde), Esquema: Análogo",
+      "calculation": "Tono HSL ± 30° → Colores análogos",
+      "result": "#10B981, #10B9A8, #10B95E, #34D399, #047857"
+    }
+  ]
+}

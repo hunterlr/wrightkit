@@ -1,0 +1,64 @@
+{
+  "title": "Generador de Efectos de Texto CSS",
+  "seoTitle": "Generador de Efectos de Texto CSS",
+  "seoDescription": "Generador gratuito de efectos de texto CSS en línea.  css, texto, efecto, generador.",
+  "seoKeywords": "generador de efectos de texto css",
+  "intro": "Mejora tu tipografía con nuestro generador gratuito de efectos de texto CSS en línea. Crea una amplia variedad de efectos de estilo de texto llamativos que incluyen sombras, contornos, brillos, neón, 3D, relieve, grabado, desenfoque y mucho más. Esta herramienta versátil es perfecta para diseñadores web, desarrolladores y creadores de contenido que quieren hacer que sus titulares y elementos de texto se destaquen. Simplemente selecciona el efecto deseado, personaliza los parámetros y obtén código CSS instantáneo listo para copiar y pegar en tu proyecto. La herramienta proporciona una vista previa en tiempo real para que puedas experimentar con diferentes combinaciones y ver los resultados de inmediato. Todos los efectos se logran usando CSS puro sin necesidad de JavaScript ni dependencias externas.",
+  "whatIs": "El Generador de Efectos de Texto CSS es una herramienta completa que produce código CSS para aplicar varios efectos decorativos a elementos de texto HTML. Admite una extensa biblioteca de efectos que incluyen sombras de texto (sombras simples y múltiples en capas), contornos de texto usando -webkit-text-stroke, efectos de neón y brillo usando sombras borrosas en capas, texto 3D usando múltiples sombras con desplazamiento, efectos de relieve y grabado usando sombras claras y oscuras contrastantes, texto borroso usando text-shadow con color transparente, texto degradado usando background-clip, y efectos animados usando keyframes de CSS. Cada efecto viene con parámetros ajustables como color, distancia de desplazamiento, intensidad de desenfoque y opacidad. El CSS generado es compatible con múltiples navegadores y utiliza mejora progresiva para garantizar que el texto siga siendo legible incluso cuando los efectos no sean totalmente compatibles.",
+  "howToUse": [
+    "Abre el Generador de Efectos de Texto CSS en tu navegador — no se requiere instalación ni registro.",
+    "Navega y selecciona entre las categorías de efectos de texto disponibles, que incluyen sombra, resplandor, neón, 3D y más.",
+    "Personaliza los parámetros del efecto usando los controles proporcionados — ajusta colores, distancias, valores de desenfoque y opacidad.",
+    "Usa la vista previa en tiempo real para ver cómo se ve tu efecto de texto mientras ajustas la configuración.",
+    "Ajusta el efecto hasta que estés satisfecho con el resultado visual.",
+    "Copia el código CSS generado al portapapeles y aplícalo a tus elementos de texto en tu hoja de estilos."
+  ],
+  "faq": [
+    {
+      "q": "¿El Generador de Efectos de Texto CSS es gratuito?",
+      "a": "Sí, esta herramienta es completamente gratuita, no requiere cuenta, no tiene límites de uso ni niveles premium. Todos los efectos de texto están disponibles de inmediato y puedes generar variaciones ilimitadas para cualquier proyecto — personal, comercial o empresarial."
+    },
+    {
+      "q": "¿Qué efectos de texto puedo crear?",
+      "a": "Puedes crear numerosos efectos, incluyendo sombras de texto estándar, sombras multicapa para profundidad, efectos de brillo neón, texto 3D extruido, efectos de relieve y grabado, texto con contorno/trazado, efectos de desenfoque, rellenos degradados, animaciones de vibración/temblor, animaciones de neón parpadeante y estilos de texto retro/vintage. Cada efecto es totalmente personalizable."
+    },
+    {
+      "q": "¿Estos efectos funcionan en todos los navegadores?",
+      "a": "La mayoría de los efectos funcionan en todos los navegadores modernos (Chrome, Firefox, Safari, Edge). Algunos efectos como -webkit-text-stroke y background-clip: text pueden requerir prefijos de proveedor para compatibilidad total. El CSS generado incluye los prefijos adecuados y se degrada correctamente en navegadores antiguos."
+    },
+    {
+      "q": "¿Puedo combinar múltiples efectos de texto?",
+      "a": "Sí, muchos efectos se pueden combinar editando manualmente el CSS generado. Por ejemplo, puedes agregar una sombra sutil junto con un efecto de brillo, o combinar texto degradado con un contorno fino. La herramienta proporciona cada efecto individualmente, dándote los componentes básicos para crear combinaciones personalizadas."
+    },
+    {
+      "q": "¿Cómo me aseguro de que los efectos de texto sean accesibles?",
+      "a": "Mantén siempre un contraste de color suficiente entre el texto y el fondo. Efectos como un desenfoque intenso o sombras muy sutiles pueden reducir la legibilidad. Prueba tu texto con lectores de pantalla para asegurarte de que siga siendo accesible. Las pautas WCAG recomiendan una relación de contraste mínima de 4.5:1 para texto normal y 3:1 para texto grande."
+    },
+    {
+      "q": "¿Se envía algún dato a los servidores?",
+      "a": "No, todo el procesamiento ocurre completamente en tu navegador. No se transmite ninguna entrada de texto, selección de color o configuración de efectos a ningún servidor. La herramienta funciona sin conexión después de la carga inicial de la página, garantizando total privacidad."
+    }
+  ],
+  "keywords": [
+    "css",
+    "texto",
+    "efecto",
+    "generador",
+    "generador de efectos de texto css",
+    "gratuito en línea",
+    "herramienta de navegador",
+    "sin registro"
+  ],
+  "examples": [
+    {
+      "input": "Resplandor: text-shadow con 0 0 10px #00f, 0 0 20px #00f, 0 0 30px #00f",
+      "calculation": "Capa de 3 sombras → Aumento de desenfoque 10/20/30px → Mismo color → Efecto de resplandor",
+      "result": "text-shadow:0 0 10px #00f, 0 0 20px #00f, 0 0 30px #00f"
+    },
+    {
+      "input": "Retro: 4 sombras con desplazamientos de 1-4px en colores oscurecidos",
+      "calculation": "Desplazar cada sombra 1px más → Oscurecer color progresivamente → Relieve 3D",
+      "result": "text-shadow:1px 1px 0 #555, 2px 2px 0 #444, 3px 3px 0 #333, 4px 4px 0 #222"
+    }
+  ]
+}

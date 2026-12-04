@@ -1,0 +1,70 @@
+{
+  "title": "Text Repeater",
+  "seoTitle": "Text Repeater",
+  "seoDescription": "Repeat any text or word multiple times with optional separators. Free online text repeater for testing, formatting, and learning.",
+  "seoKeywords": "Repeat any text or word multiple times with optional separators. Free online text repeater for testing, formatting, and learning.",
+  "intro": "Need to repeat a piece of text multiple times? Whether you are generating test data, creating patterns, filling templates, or just need the same line over and over, this text repeater does the job instantly. Enter your text, specify how many times to repeat it, and get the result immediately. You can add separators between repetitions -- newlines, commas, spaces, or any custom delimiter. It handles everything from repeating a word five times to generating thousands of lines for data testing. No copy-paste marathon required. Just set your count, choose a separator, and let the tool do the tedious work for you.",
+  "whatIs": "Text repetition is a simple but surprisingly useful operation in many workflows. The tool takes an input string and concatenates it with itself a specified number of times, optionally inserting a separator between each repetition. Common use cases include generating test data for software development (creating large datasets with repeated patterns), creating visual separators or patterns in text documents, stress-testing systems with repeated inputs, and filling templates that require repeated content. The separator option is flexible: newlines for line-by-line output, commas for CSV-style lists, spaces for inline repetition, or any custom string. The tool handles large repetition counts efficiently, though extremely large outputs (millions of repetitions) may be limited by browser memory. For most practical use cases -- hundreds or thousands of repetitions -- performance is instant.",
+  "howToUse": [
+    "Type or paste the text you want to repeat into the input field.",
+    "Enter the number of times you want the text repeated.",
+    "Choose a separator: newline, comma, space, or enter a custom delimiter.",
+    "Click Repeat to generate the output instantly.",
+    "Copy the repeated text or download it as a file for your project."
+  ],
+  "faq": [
+    {
+      "q": "Is there a limit to how many times I can repeat text?",
+      "a": "The tool handles hundreds to thousands of repetitions instantly. Very large counts (tens of thousands or more) may slow down or hit browser memory limits. For extremely large repetition needs, a simple script or command-line tool would be more appropriate. For most practical purposes though, the tool handles whatever you need."
+    },
+    {
+      "q": "Can I repeat multiple lines of text, not just a single word?",
+      "a": "Absolutely. The tool repeats whatever text you input, whether it is a single word, a sentence, a paragraph, or multiple lines. If you paste a multi-line block, the entire block is treated as the unit to repeat, with the separator inserted between each full repetition."
+    },
+    {
+      "q": "What separator should I use?",
+      "a": "It depends on your use case. Use newline if you want each repetition on its own line. Use comma or semicolon if you are creating a list. Use space if you want repetitions inline. Use a custom separator if you need something specific like a dash or pipe character. The tool supports any string as a separator."
+    },
+    {
+      "q": "Can I use this to generate test data?",
+      "a": "Yes, generating test data is one of the most common uses. Developers use text repeaters to create large datasets for testing applications, databases, and APIs. By combining repeated text with separators, you can quickly generate CSV-like data, log entries, or placeholder content for testing."
+    },
+    {
+      "q": "Does the tool preserve formatting in the repeated text?",
+      "a": "Yes, the tool preserves the exact formatting of your input text, including spaces, tabs, line breaks, and special characters. Each repetition is an exact copy of the original input. The only thing added is the separator between repetitions."
+    }
+  ],
+  "disclaimer": "Use repeated text responsibly. Excessive automated generation may be restricted on some external platforms.",
+  "keywords": [
+    "text repeater",
+    "word repeater",
+    "repeat text tool",
+    "phrase repeater",
+    "text duplicator",
+    "repeat generator",
+    "string repeater",
+    "copy text multiple times",
+    "repeat words online",
+    "text multiplier",
+    "batch text generator",
+    "repetition tool",
+    "text pattern generator",
+    "multiple text copier",
+    "paste repeater",
+    "repeat sentence tool",
+    "copy paste helper",
+    "text automation tool"
+  ],
+  "examples": [
+    {
+      "input": "Text: hello, Count: 5, Separator: comma",
+      "calculation": "Repeat hello 5 times with comma separator",
+      "result": "hello, hello, hello, hello, hello"
+    },
+    {
+      "input": "Text: ABC, Count: 3, Separator: newline",
+      "calculation": "Repeat ABC 3 times separated by newlines",
+      "result": "ABC newline ABC newline ABC"
+    }
+  ]
+}

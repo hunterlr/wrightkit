@@ -1,0 +1,135 @@
+{
+  "title": "Temperature Converter",
+  "seoTitle": "Temperature Converter — Celsius, Fahrenheit & Kelvin",
+  "quickAnswer": "Convert between Celsius, Fahrenheit, and Kelvin in either direction. Enter one value and the other two scales update instantly in your browser.",
+  "seoDescription": "Convert between Celsius, Fahrenheit and Kelvin as you type: the other two scales follow instantly. Reference points from absolute zero to boiling water.",
+  "seoKeywords": "temperature converter, celsius to fahrenheit, fahrenheit to celsius, celsius to kelvin, kelvin to celsius, convert temperature units, oven temperature conversion, body temperature in fahrenheit",
+  "intro": "You're following a recipe from a British oven that says 180°C, but your American oven only shows Fahrenheit. Or you're watching a US weather forecast that says 95°F and you have no idea if that's hot or cold by your standards. Or you're doing a chemistry experiment that requires temperatures in Kelvin. Temperature conversion is one of the most common unit conversions people need, and the Temperature Converter makes it effortless. Convert between Celsius, Fahrenheit, and Kelvin instantly. Whether you're cooking, traveling, doing science homework, monitoring weather, or working in any field that involves temperature measurements, this tool gives you the right number in the right scale every time.",
+  "whatIs": "A temperature converter translates temperature readings between the three scales used worldwide: Celsius (°C), Fahrenheit (°F), and Kelvin (K). Celsius is the metric standard used by most of the world for everyday temperature measurement, science, and cooking. Water freezes at 0°C and boils at 100°C. Fahrenheit is used primarily in the United States, its territories, and a few Caribbean nations. Water freezes at 32°F and boils at 212°F. Kelvin is the SI base unit for temperature, used in scientific contexts where absolute measurements matter. It starts at absolute zero (-273.15°C, the theoretical lowest possible temperature) and each Kelvin unit equals one Celsius degree. The conversion formulas are: °F = (°C × 9/5) + 32, °C = (°F - 32) × 5/9, K = °C + 273.15, °C = K - 273.15, °F = (K - 273.15) × 9/5 + 32, K = (°F - 32) × 5/9 + 273.15. The converter covers all six directions between those three scales, recalculates on every keystroke and rounds each result to two decimals. Rankine is not included.",
+  "howToUse": [
+    "Type the temperature into the field — decimals like 37.5 and negatives like -40 are both fine.",
+    "Choose the scale you are converting from and the scale you want. The result updates on every keystroke; there is no button to submit.",
+    "Click a reference chip — freezing point, room temperature, body temperature, boiling point — to load that value in Celsius with one click.",
+    "The large number is the target scale; the line beneath it repeats the same reading in the other two scales, rounded to two decimals.",
+    "Copy puts the target value and its unit on the clipboard."
+  ],
+  "faq": [
+    {
+      "q": "Why do the US and most of the world use different temperature scales?",
+      "a": "The Fahrenheit scale was developed by Daniel Gabriel Fahrenheit in 1724 and was widely adopted in English-speaking countries. The Celsius scale was proposed by Anders Celsius in 1742 and became the standard in most metric-system countries. The United States attempted to metricate in the 1970s (the Metric Conversion Act of 1975) but the effort was voluntary and never fully adopted, partly due to public resistance and the cost of conversion. As a result, the US still uses Fahrenheit for weather forecasts, cooking temperatures, and everyday temperature references, while science and medicine in the US use Celsius."
+    },
+    {
+      "q": "At what temperature do Celsius and Fahrenheit read the same?",
+      "a": "At -40 degrees, Celsius and Fahrenheit are exactly equal: -40°C = -40°F. This is the only point where the two scales intersect. You can verify this: plug -40 into the conversion formula: (-40 × 9/5) + 32 = -72 + 32 = -40. This fun fact is often used as a memorable teaching point in math and science classes to help students understand that the two scales, while different, do converge at exactly one temperature."
+    },
+    {
+      "q": "What is absolute zero and why does Kelvin start there?",
+      "a": "Absolute zero (-273.15°C, -459.67°F, 0 K) is the theoretical lowest possible temperature, where molecular motion reaches its minimum. It cannot be reached in practice, though scientists have come within billionths of a degree. Kelvin starts at absolute zero because it's an absolute temperature scale — every Kelvin degree represents the same energy change, with zero meaning zero thermal energy. This makes Kelvin essential for scientific calculations involving gas laws, thermodynamics, and quantum mechanics, where ratios of temperatures matter. For example, doubling a temperature from 200 K to 400 K means doubling the thermal energy, but doubling from 200°C to 400°C does NOT double thermal energy because Celsius doesn't start at zero energy."
+    },
+    {
+      "q": "What's a comfortable room temperature in each scale?",
+      "a": "Comfortable room temperature is generally considered to be: 20-22°C (68-72°F), which is 293-295 K. For sleeping, slightly cooler is recommended: 18-20°C (65-68°F). For cooking, common oven temperatures are: 150°C (300°F) for slow cooking, 180°C (350°F) for general baking, 200°C (400°F) for roasting, and 230°C (450°F) for high-heat baking. Human body temperature is approximately 37°C (98.6°F), 310 K. A fever is generally defined as body temperature above 38°C (100.4°F). These reference points help you quickly estimate whether a temperature conversion result makes sense."
+    },
+    {
+      "q": "How do you convert between Celsius and Fahrenheit without a tool?",
+      "a": "For quick mental estimates: to roughly convert Celsius to Fahrenheit, double the Celsius value and add 30 (exact formula is × 9/5 + 32). So 20°C → 20×2+30 = 70°F (exact answer is 68°F — close enough for travel). To roughly convert Fahrenheit to Celsius, subtract 30 then halve: 86°F → (86-30)/2 = 28°C (exact answer is 30°C). These approximations are within a few degrees for typical weather and cooking temperatures. For exact conversions — scientific work, medical temperatures, or precision cooking — use the exact formulas or this converter. Remember: the precise formulas are °F = (°C × 9/5) + 32 and °C = (°F - 32) × 5/9."
+    }
+  ],
+  "keywords": [
+    "temperature conversion calculator",
+    "celsius to fahrenheit",
+    "fahrenheit to celsius",
+    "kelvin to celsius converter",
+    "online temperature converter",
+    "convert temperature units",
+    "body temperature conversion",
+    "oven temperature conversion",
+    "c to f converter",
+    "f to c conversion",
+    "temperature unit calculator",
+    "free temp converter",
+    "weather temperature conversion",
+    "cooking temperature converter",
+    "digital thermometer conversion",
+    "celsius fahrenheit chart",
+    "absolute temperature converter",
+    "temperature scale converter"
+  ],
+  "examples": [
+    {
+      "input": "100°C to °F",
+      "calculation": "100×9/5+32=212",
+      "result": "100°C=212°F"
+    },
+    {
+      "input": "32°F to °C",
+      "calculation": "(32-32)×5/9=0",
+      "result": "32°F=0°C"
+    },
+    {
+      "input": "37°C to °F",
+      "calculation": "37×9/5+32=98.6",
+      "result": "37°C=98.6°F"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Temperature reference points in °C, °F and K",
+      "body": "The three scales measure the same quantity on different grids: a difference of 1 °C equals 1 K and 1.8 °F, and only the zero point moves. Kelvin has no negative values — 0 K is absolute zero, the coldest temperature possible. Use the table to check a result: 37 °C of body temperature must come back as 98.6 °F and 310.15 K.",
+      "table": {
+        "head": [
+          "Reference",
+          "°C",
+          "°F",
+          "K"
+        ],
+        "rows": [
+          [
+            "Absolute zero",
+            "-273.15",
+            "-459.67",
+            "0"
+          ],
+          [
+            "Water freezes",
+            "0",
+            "32",
+            "273.15"
+          ],
+          [
+            "Room temperature",
+            "21",
+            "69.8",
+            "294.15"
+          ],
+          [
+            "Body temperature",
+            "37",
+            "98.6",
+            "310.15"
+          ],
+          [
+            "Water boils",
+            "100",
+            "212",
+            "373.15"
+          ]
+        ]
+      }
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/converters/unit-converter/",
+      "label": "Unit Converter"
+    },
+    {
+      "href": "/converters/cooking-measurement-converter/",
+      "label": "Cooking Measurement Converter"
+    },
+    {
+      "href": "/converters/celsius-to-fahrenheit-converter/",
+      "label": "Celsius to Fahrenheit Converter"
+    }
+  ]
+}

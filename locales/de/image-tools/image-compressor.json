@@ -1,0 +1,55 @@
+{
+  "title": "Bildkomprimierung",
+  "seoTitle": "Bildkomprimierung",
+  "seoDescription": "Kostenloser Online-Bildkomprimierer - Reduzieren Sie JPEG-, PNG- und WebP-Dateigrößen sofort. Einstellbare Qualität, 100% browserseitig.",
+  "seoKeywords": "Bildkompressor, Bild komprimieren, Bildgröße reduzieren, JPEG-Kompressor, PNG-Kompressor, WebP, Canvas API",
+  "intro": "Komprimieren Sie Bilder sofort mit unserem kostenlosen Online-Bildkomprimierer. Reduzieren Sie die Dateigröße unter Beibehaltung der Qualität mithilfe einstellbarer Komprimierungsstufen. Unterstützt JPEG, PNG und WebP-Formate. Perfekt für Weboptimierung, E-Mail-Anhänge und Social-Media-Uploads. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser.",
+  "whatIs": "Image Compressor ist ein browserbasiertes Tool, das die Dateigröße von Bildern durch Anpassen des Komprimierungsqualitätsparameters reduziert. Es verwendet die Canvas-API, um Bilder zu decodieren und bei niedrigeren Qualitätseinstellungen neu zu codieren, wodurch deutlich kleinere Dateien entstehen. Höhere Komprimierungsraten ergeben kleinere Dateien, können aber sichtbare Artefakte verursachen. Das Tool unterstützt die Ausgabeformate JPEG, PNG und WebP.",
+  "howToUse": [
+    "Öffnen Sie den Image Compressor in Ihrem Browser.",
+    "Laden Sie Ihr Bild hoch, indem Sie auf den Upload-Bereich klicken oder eine Datei per Drag & Drop ablegen.",
+    "Passen Sie den Schieberegler für die Komprimierungsqualität (0-100 %) an, um die Qualität und die Dateigröße auszugleichen.",
+    "Vorschau des komprimierten Ergebnisses und Vergleich der Dateigrößenreduzierung.",
+    "Laden Sie das komprimierte Bild in Ihrem bevorzugten Format (JPEG, PNG oder WebP) herunter."
+  ],
+  "faq": [
+    {
+      "q": "Ist der Bildkompressor kostenlos?",
+      "a": "Ja, völlig kostenlos und ohne Einschränkungen. Die gesamte Verarbeitung erfolgt lokal."
+    },
+    {
+      "q": "Welche Formate werden unterstützt?",
+      "a": "JPEG, PNG und WebP sowohl für Eingabe als auch Ausgabe."
+    },
+    {
+      "q": "Verringert die Komprimierung die Qualität?",
+      "a": "Bei moderaten Stufen (70-85%) ist der Qualitätsunterschied oft nicht wahrnehmbar, während eine Größenreduzierung von 50-80% erreicht wird."
+    },
+    {
+      "q": "Sind meine Daten privat?",
+      "a": "Absolut. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser."
+    }
+  ],
+  "keywords": [
+    "Bildkompressor",
+    "Bilder komprimieren",
+    "Bildgröße reduzieren",
+    "Bilder optimieren",
+    "Bildkomprimierung",
+    "Fotos verkleinern",
+    "Fotokompressor",
+    "Online-Bildtool"
+  ],
+  "examples": [
+    {
+      "input": "Bild: photo.jpg (4.5 MB → 80% qualität)",
+      "calculation": "Komprimieren mit Qualität 80%",
+      "result": "photo-compressed.jpg (1.2 MB, -73%)"
+    },
+    {
+      "input": "Bild: banner.png (2.0 MB → 60% qualität)",
+      "calculation": "Komprimieren mit Qualität 60%",
+      "result": "banner-compressed.png (640 KB, -68%)"
+    }
+  ]
+}

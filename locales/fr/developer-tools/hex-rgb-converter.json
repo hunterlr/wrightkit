@@ -1,0 +1,72 @@
+{
+  "title": "Convertisseur HEXADÉCIMAL en RVB",
+  "seoTitle": "Convertisseur HEXADÉCIMAL en RVB",
+  "seoDescription": "Convertisseur de couleur HEXADÉCIMAL en RVB en ligne gratuit. Convertissez instantanément entre les codes de couleur hexadécimaux et les valeurs RVB.",
+  "seoKeywords": "Convertisseur hexadécimal en RVB, convertisseur de couleur, code hexadécimal en RVB, RVB en HEXADÉCIMAL, convertisseur de code de couleur, outil de couleur web",
+  "intro": "Convertissez instantanément les couleurs entre les formats HEXADÉCIMAL, RVB, RGBA, HSL et HSV avec notre convertisseur Hexadécimal-RVB en ligne gratuit. Cet outil essentiel pour les concepteurs Web et les développeurs frontaux facilite la traduction des valeurs de couleur entre les différents modèles de couleurs utilisés dans les CSS, les logiciels de conception et les outils d'édition d'images. Entrez simplement une couleur dans n'importe quel format pris en charge et obtenez des conversions instantanées vers tous les autres formats. L'outil comprend un sélecteur de couleurs visuel pour une sélection intuitive et affiche les valeurs converties avec une fonctionnalité de copie en un clic. Parfait pour convertir les codes HEXADÉCIMAUX fournis par le concepteur en valeurs RVB pour JavaScript, ou pour reconvertir les valeurs HSL en HEXADÉCIMAL pour l'utilisation de feuilles de style.",
+  "whatIs": "Le convertisseur Hex-RGB est un outil de conversion de format de couleur qui traduit les valeurs de couleur entre plusieurs modèles de couleurs utilisés dans le développement Web et la conception numérique. Les formats pris en charge incluent HEXADÉCIMAL (3 chiffres, 6 chiffres et 8 chiffres avec alpha), RVB (notation fonctionnelle et virgule), RGBA (avec transparence alpha), HSL (teinte, saturation, luminosité), HSLA (avec alpha), HSV (teinte, saturation, valeur) et CMJN. L'outil fournit une conversion bidirectionnelle-entrez une valeur dans n'importe quel format et voyez des valeurs équivalentes dans tous les autres. Il comprend un sélecteur de couleurs visuel pour la sélection interactive, prend en charge l'extension abrégée hexadécimale à 3 caractères, valide les formats d'entrée avec des messages d'erreur utiles et fournit des indicateurs de couleur sécurisés pour le Web. Toutes les conversions utilisent des formules mathématiquement précises garantissant la précision des couleurs dans tous les formats.",
+  "howToUse": [
+    "Ouvrez le convertisseur Hex-RGB dans votre navigateur-aucune installation ni inscription n'est nécessaire.",
+    "Entrez une valeur de couleur dans n'importe quel format pris en charge (HEXADÉCIMAL, RVB, HSL, etc.) dans le champ de saisie.",
+    "Vous pouvez également utiliser le sélecteur de couleurs visuel pour sélectionner une couleur de manière interactive.",
+    "L'outil convertit instantanément la couleur dans tous les autres formats et les affiche.",
+    "Affichez l'échantillon d'aperçu des couleurs pour confirmer que la couleur convertie semble correcte.",
+    "Cliquez sur le bouton Copier à côté de n'importe quelle valeur convertie pour la copier dans votre presse-papiers."
+  ],
+  "faq": [
+    {
+      "q": "Le convertisseur Hex-RGB est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit à utiliser avec des conversions illimitées, aucun compte requis et aucune fonctionnalité premium. Convertissez autant de couleurs que nécessaire entre tous les formats pris en charge sans aucune restriction ni coût."
+    },
+    {
+      "q": "Quels formats de couleurs sont pris en charge?",
+      "a": "L'outil prend en charge HEX (#RVB, #RRGGBB, #RRGGBBAA), RGB (rgb(r, g, b)), RGBA (rgba(r, g, b, a)), HSL (hsl(h, s%, l%)), HSLA (hsla(h, s%, l%, a)), HSV/HSB (hsv(h, s%, v%)) et CMJN (c, m, y, k). Tous les formats peuvent être convertis dans les deux sens : saisissez n'importe quel format et obtenez tous les autres."
+    },
+    {
+      "q": "Les conversions de couleurs sont-elles précises ?",
+      "a": "Oui, toutes les conversions utilisent des formules mathématiquement précises qui tiennent compte des caractéristiques d'arrondi et d'espace colorimétrique appropriées. La conversion HEXADÉCIMALE en RVB est exacte, tandis que les conversions HSL et HSV utilisent des formules standard de théorie des couleurs. Les résultats peuvent présenter des différences d'arrondi mineures dues à la précision en virgule flottante, mais celles-ci sont imperceptibles à l'œil humain."
+    },
+    {
+      "q": "Puis-je convertir plusieurs couleurs à la fois?",
+      "a": "L'outil convertit une couleur à la fois pour plus de clarté. Cependant, les conversions sont instantanées (se produisant au fur et à mesure que vous tapez), vous pouvez donc saisir rapidement une couleur, copier les résultats, puis saisir la suivante. Il n'y a pas de limite au nombre de conversions que vous pouvez effectuer dans une session."
+    },
+    {
+      "q": "Prend-il en charge la transparence alpha?",
+      "a": "Oui, l'outil prend entièrement en charge les canaux de transparence alpha. Les formats de notation HEXADÉCIMALE à 8 chiffres (#RRGGBBAA), RGBA et HSLA incluent des valeurs alpha. Lors de la conversion à partir de formats sans alpha (HEXADÉCIMAL à 3 ou 6 chiffres, RVB, HSL), l'alpha par défaut est 1.0 (entièrement opaque). Vous pouvez ajuster la valeur alpha pour obtenir la transparence souhaitée."
+    },
+    {
+      "q": "Puis-je utiliser les valeurs converties directement en CSS?",
+      "a": "Oui, toutes les valeurs de sortie sont formatées pour une utilisation directe en CSS. La sortie RGB est en notation fonctionnelle rgb() ou rgba(), la sortie HSL en notation hsl() ou hsla(), et la sortie hexadécimale utilise la notation standard #RRGGBB. Il suffit de copier et coller dans votre feuille de style."
+    }
+  ],
+  "keywords": [
+    "HEXADÉCIMAL à RVB",
+    "RVB à HEXADÉCIMAL",
+    "convertisseur de couleur",
+    "code couleur hexadécimal",
+    "Couleur RVB",
+    "code couleur",
+    "convertisseur hexadécimal",
+    "couleurs web",
+    "couleurs du frontend",
+    "couleurs de conception",
+    "sélecteur de couleurs",
+    "format de couleur",
+    "valeurs de couleur",
+    "valeurs hexadécimales",
+    "Valeurs RVB"
+  ],
+  "disclaimer": "La conversion des couleurs est mathématique et exacte. Vérifiez l'apparence sur les écrans cibles pour une correspondance des couleurs critique.",
+  "examples": [
+    {
+      "input": "HEXADÉCIMAL: # FF5733",
+      "calculation": "FF=255, 57=87, 33=51 → Split into R,G,B channels",
+      "result": "RVB (255, 87, 51)"
+    },
+    {
+      "input": "RVB (0, 128, 255)",
+      "calculation": "0=00, 128=80, 255=FF → Concatenate hex values",
+      "result": "SORTILÈGE: #0080FF"
+    }
+  ]
+}

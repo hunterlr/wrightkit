@@ -1,0 +1,64 @@
+{
+  "title": "Generador de Neumorfismo CSS",
+  "seoTitle": "Generador de Neumorfismo CSS",
+  "seoDescription": "Generador gratuito de neumorfismos css en línea.  css, neumorfismo, suave, interfaz de usuario.",
+  "seoKeywords": "interfaz de usuario suave de neumorfismo css",
+  "intro": "Diseñe hermosos elementos de interfaz de usuario suaves con nuestro generador gratuito de neumorfismo CSS en línea. Cree componentes de interfaz elegantes y de aspecto extruido que parezcan emerger o hundirse en el fondo utilizando sombras claras y oscuras cuidadosamente colocadas. El neumorfismo, también conocido como interfaz de usuario suave, es una tendencia de diseño que combina el minimalismo con elementos táctiles y tridimensionales. Este generador le permite crear botones, tarjetas, campos de entrada, interruptores de palanca y otros componentes de la interfaz de usuario con un estilo neumórfico auténtico. Ajuste la distancia de las sombras, el radio de desenfoque, los colores de las sombras claras y oscuras y el fondo para lograr el efecto suave perfecto que coincida con su sistema de diseño.",
+  "whatIs": "El Generador de neumorfismo CSS crea código de Hojas de estilo en cascada que implementa el estilo de diseño neumorfismo (interfaz de usuario suave). El neumorfismo se caracteriza por elementos que parecen ser extruidos o presionados en la superficie del fondo, logrados mediante el uso estratégico de dos sombras de caja: una sombra clara en un borde y una sombra oscura en el borde opuesto. La clave para un neumorfismo auténtico es usar un color de fondo que coincida con el color del elemento, creando la ilusión de que el elemento y el fondo están hechos del mismo material. Nuestro generador proporciona un control completo sobre las propiedades de las sombras, incluida la distancia, el radio de desenfoque, la dispersión y la opacidad de las sombras claras y oscuras. También controla el color de fondo del elemento, el radio del borde y las dimensiones generales. El CSS generado produce efectos sutiles y elegantes que funcionan mejor con paletas de colores suaves y apagadas.",
+  "howToUse": [
+    "Abra el Generador de neumorfismos CSS en su navegador; no se necesita configuración ni cuenta.",
+    "Establezca el color de fondo base: el neumorfismo funciona mejor con tonos apagados suaves como grises claros o pasteles.",
+    "Ajuste la posición y el color de la sombra clara, generalmente un tinte más claro del fondo colocado en la parte superior izquierda.",
+    "Configure la sombra oscura: use un tono más oscuro del fondo, ubicado en la parte inferior derecha para crear profundidad.",
+    "Ajuste con precisión la distancia de las sombras, el radio de desenfoque y la dispersión para controlar qué tan pronunciado aparece el efecto de extrusión 3D.",
+    "Establezca el radio del borde para la forma de su elemento y copie el código CSS generado en su proyecto."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el neumorfismo en el diseño de UI?",
+      "a": "El neumorfismo (interfaz de usuario suave) es un estilo de diseño en el que los elementos de la interfaz parecen extruirse o presionarse hacia el fondo, como si estuvieran hechos del mismo material. Utiliza sombras claras y oscuras emparejadas en un color de fondo a juego para crear un efecto tridimensional suave. El estilo enfatiza el minimalismo al tiempo que agrega profundidad táctil a las interfaces planas. Ganó popularidad en 2019-2020 y se usa comúnmente para tarjetas, botones y controles de formulario."
+    },
+    {
+      "q": "¿Es gratuito el Generador de Neumorfismos?",
+      "a": "Sí, esta herramienta es completamente gratuita, no se requiere una cuenta, no hay límites de uso y no hay funciones premium. Todo el código CSS generado se puede utilizar en proyectos personales y comerciales sin restricciones ni requisitos de atribución."
+    },
+    {
+      "q": "¿Qué colores funcionan mejor para el neumorfismo?",
+      "a": "El neumorfismo funciona mejor con colores suaves y apagados; los grises claros, los pasteles y los blancos apagados son ideales. El color de fondo debe estar desaturado y relativamente claro. Evite los fondos blancos puros o negros puros, ya que no proporcionan suficiente rango tonal para que las sombras sean visibles. Los colores de las sombras deben ser variaciones más claras y oscuras del mismo color base."
+    },
+    {
+      "q": "¿Cuáles son las preocupaciones de accesibilidad con el neumorfismo?",
+      "a": "El neumorfismo puede presentar desafíos de accesibilidad debido al bajo contraste entre elementos y fondos. Es posible que los efectos de sombra suaves no proporcionen una distinción visual suficiente para los usuarios con discapacidad visual. Para mejorar la accesibilidad, asegúrese de que los elementos interactivos tengan estados de enfoque claros, use señales visuales adicionales más allá de las sombras y pruebe con herramientas de verificación de contraste."
+    },
+    {
+      "q": "¿Puedo combinar el neumorfismo con otros estilos de diseño?",
+      "a": "Sí, el neumorfismo se puede combinar con elementos de diseño plano, vidrio o diseño de materiales para interfaces mixtas. Sin embargo, úselo con moderación: aplicar neumorfismo a cada elemento puede crear una apariencia monótona. Resérvalo para elementos interactivos clave como botones principales, tarjetas destacadas o interruptores de palanca donde el efecto 3D agrega significado funcional."
+    },
+    {
+      "q": "¿Requiere esta herramienta una conexión a Internet?",
+      "a": "No, una vez que se carga la página, todo el procesamiento ocurre localmente en su navegador usando JavaScript. No se envían datos a ningún servidor y la herramienta funciona sin conexión. Sus opciones de color y configuraciones de diseño permanecen privadas en su dispositivo."
+    }
+  ],
+  "keywords": [
+    "css",
+    "neumorfismo",
+    "suave",
+    "ui",
+    "generador de neumorfismo css",
+    "gratis en línea",
+    "herramienta de navegador",
+    "sin registro"
+  ],
+  "examples": [
+    {
+      "input": "Background: #e0e5ec, Light shadow: #ffffff at -5px -5px, Dark shadow: #a3b1c6 at 5px 5px, Blur: 10px",
+      "calculation": "Single bg color → Light shadow top-left → Dark shadow bottom-right → Soft blur",
+      "result": "background:#e0e5ec; box-shadow:-5px -5px 10px #ffffff, 5px 5px 10px #a3b1c6"
+    },
+    {
+      "input": "Pressed/inset version same colors",
+      "calculation": "Invert shadow direction → Inset shadows → Sunken appearance",
+      "result": "box-shadow:inset -5px -5px 10px #ffffff, inset 5px 5px 10px #a3b1c6"
+    }
+  ]
+}

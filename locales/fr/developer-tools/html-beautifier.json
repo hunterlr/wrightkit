@@ -1,0 +1,74 @@
+{
+  "title": "Embellisseur HTML",
+  "seoTitle": "Embellisseur HTML",
+  "seoDescription": "Formatez et embellissez votre code HTML instantanément. Rendez le HTML minifié ou désordonné lisible avec une indentation et des sauts de ligne appropriés.",
+  "seoKeywords": "embellisseur html, formateur html, embellir html, former le code html, embellir html, html ordonné, retrait html",
+  "intro": "Formatez et embellissez le code HTML désordonné avec notre embellisseur HTML en ligne gratuit. Transformez du code HTML minifié, non formaté ou mal structuré en un code propre, correctement indenté et lisible. Cet outil de développement essentiel ajoute automatiquement une indentation, des sauts de ligne et des espacements cohérents pour rendre votre balisage HTML facile à lire et à gérer. Que vous déboguiez du HTML tiers, nettoyiez la sortie du générateur, examiniez le code de quelqu'un d'autre ou prépariez du HTML pour la documentation, cet embellisseur fait gagner du temps et réduit les erreurs. L'outil gère HTML5, XHTML et CSS/JavaScript intégré avec des options de formatage personnalisables.",
+  "whatIs": "L'embellisseur HTML est un outil de formatage de code qui prend du code source HTML non formaté ou minifié et génère un balisage proprement formaté et correctement indenté. Il analyse la structure du document HTML et applique des règles de mise en forme cohérentes, notamment l'indentation (configurable sous forme d'onglets ou d'espaces à largeur réglable), les sauts de ligne entre les éléments de niveau bloc, la gestion des éléments en ligne, la mise en forme des attributs avec des options de mise en page des attributs sur une ou plusieurs lignes, et préservation du contenu dans les balises pre, textarea et script. L'outil comprend les éléments sémantiques HTML5, gère correctement les balises à fermeture automatique, maintient une hiérarchie d'imbrication appropriée avec une indentation visuelle et préserve les commentaires avec une mise en forme configurable. Il prend en charge le formatage CSS et JavaScript en ligne dans les balises de style et de script respectivement. L'embellisseur peut gérer des documents de toutes tailles et fournit des options pour envelopper la longueur de la ligne et forcer l'indentation des éléments en ligne.",
+  "howToUse": [
+    "Ouvrez l'embellisseur HTML dans votre navigateur-aucune installation ni compte requis.",
+    "Collez votre code HTML non formaté ou minifié dans la zone de saisie ou téléchargez un fichier HTML.",
+    "Configurez les options de formatage: choisissez le style d'indentation (tabulations ou espaces), la taille de l'indentation et la longueur maximale de la ligne.",
+    "Sélectionnez des options supplémentaires telles que la mise en forme CSS/JS en ligne, la préservation des commentaires ou les attributs d'habillage.",
+    "Cliquez sur le bouton Embellir — votre code HTML sera instantanément formaté avec une indentation et un espacement appropriés.",
+    "Copiez la sortie formatée ou téléchargez-la sous forme de fichier HTML."
+  ],
+  "faq": [
+    {
+      "q": "L'embellisseur HTML est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit, sans limite de taille de fichier, sans compte requis et sans fonctionnalités premium. Vous pouvez embellir un nombre illimité de documents HTML avec un accès complet à toutes les options de formatage. Tout le traitement se fait localement dans votre navigateur pour une confidentialité totale."
+    },
+    {
+      "q": "Gère-t-il les éléments HTML5?",
+      "a": "Oui, l'embellisseur prend entièrement en charge les éléments sémantiques HTML5, notamment l'article, la section, la navigation, le côté, l'en-tête, le pied de page, le principal, la figure, la légende, les détails, le résumé et l'heure. Il identifie correctement les éléments au niveau du bloc et en ligne et applique les règles de formatage appropriées basées sur la spécification HTML5."
+    },
+    {
+      "q": "Peut-il former du CSS et du JavaScript en HTML?",
+      "a": "Oui, l'embellisseur inclut une mise en forme CSS et JavaScript en ligne facultative. Lorsqu'il est activé, CSS dans les balises de style et JavaScript dans les balises de script seront formatés à l'aide des embellisseurs respectifs pour ces langues. Cela fournit une solution de formatage complète pour les fichiers HTML contenant des styles et des scripts intégrés."
+    },
+    {
+      "q": "Cela changera-t-il ma structure ou mon contenu HTML?",
+      "a": "Non, l'embellisseur ne modifie que les espaces (retrait, sauts de ligne, espacement) et ne modifie pas la structure HTML, les attributs ou le contenu. La sortie formatée est fonctionnellement identique à l'entrée — elle semble seulement différente. Toutes les balises, attributs, valeurs d'attribut et contenu textuel restent inchangés."
+    },
+    {
+      "q": "Qu'en est-il du HTML mal formé ou cassé?",
+      "a": "L'embellisseur utilise un analyseur indulgent qui peut gérer de nombreux problèmes HTML courants tels que des balises de fermeture manquantes, des éléments imbriqués de manière incorrecte et des attributs non fermés. Il tentera de produire le meilleur formatage possible même pour un balisage imparfait. Cependant, un code HTML gravement endommagé peut produire des résultats inattendus — il est recommandé de valider le code HTML avant le formatage."
+    },
+    {
+      "q": "Puis-je configurer le format de sortie?",
+      "a": "Oui, vous pouvez configurer le caractère d'indentation (tabulations vs espaces), la taille d'indentation (2, 4 ou 8 espaces), la longueur de ligne maximale pour l'habillage, l'indentation des accolades pour CSS/JS en ligne, la gestion des attributs (ligne unique vs multiligne), et s'il faut conserver les lignes vides de la source."
+    }
+  ],
+  "keywords": [
+    "embellisseur html",
+    "formateur html",
+    "embellir le html",
+    "mise en page html",
+    "html prettifier",
+    "html ordonné",
+    "retrait html",
+    "nettoyer le html",
+    "formateur de code html",
+    "réduire l'inverse html",
+    "lecteur html",
+    "visionneuse html",
+    "formater le html en ligne",
+    "outil d'embellissement html",
+    "jolie impression html",
+    "formatage html",
+    "code embellisseur",
+    "outils de développement web"
+  ],
+  "examples": [
+    {
+      "input": "HTML:<div> < p>Bonjour</p><span>Monde < / span > < / div>",
+      "calculation": "Parse DOM tree → Apply indentation (2 spaces per level) → Pretty print",
+      "result": "<div>\\n < p>Bonjour < / p>\\n < span>Monde< / span > \\n< / div>"
+    },
+    {
+      "input": "Il s'agit d'une version réduite:<ul> < li>A< / li> < li>B< / li> < li>C< / li > < / ul>",
+      "calculation": "Detect nesting depth → Add proper newlines + indentation",
+      "result": "<ul> \\ n < lien>A < / lien>\\n < lien>B< / lien> \\ n < lien>C< / lien > \\n< / lien>"
+    }
+  ]
+}

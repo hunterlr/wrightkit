@@ -1,0 +1,67 @@
+{
+  "title": "Convertisseur de Script en Unicode",
+  "seoTitle": "Convertisseur de Script en Unicode",
+  "seoDescription": "Convertisseur de texte en ligne gratuit de script en Unicode. Conversion entre les scripts Unicode exposant indice et texte stylisé.",
+  "seoKeywords": "convertisseur unicode, script en unicode, texte unicode, générateur de texte fantaisie, exposant unicode, indice unicode, symboles unicode",
+  "intro": "Convertissez votre texte normal en caractères de script Unicode qui ressemblent à une écriture cursive manuscrite, à une calligraphie ou à un lettrage décoratif. Cet outil mappe les lettres latines standard à leurs équivalents de script mathématique Unicode, donnant à votre texte une apparence élégante et stylisée sans aucun logiciel de conception. Cela fonctionne pour les publications sur les réseaux sociaux, la messagerie, les en-têtes de documents et partout où vous souhaitez que le texte soit plus raffiné. La sortie utilise de vrais caractères Unicode-pas des images-donc cela fonctionne dans n'importe quelle application qui prend en charge la saisie de texte Unicode. Que vous souhaitiez un style de script subtil pour un en-tête ou une transformation décorative complète pour un message spécial, cet outil vous donne un accès instantané à un texte de style script qui se démarque de la saisie ordinaire.",
+  "whatIs": "La conversion de script en Unicode fonctionne en mappant chaque lettre standard à son caractère de script mathématique Unicode correspondant. Unicode inclut plusieurs jeux de caractères de style script: script mathématique (comme 𝒜 ℬ 𝒞), script gras mathématique et fraktur (comme 𝔄 𝔅 ℭ). Ces caractères étaient à l'origine inclus dans Unicode pour la notation mathématique, mais les gens les ont rapidement adoptés comme alternatives textuelles décoratives. Chaque lettre A-Z et a-z a un caractère de script correspondant en Unicode, de sorte que la conversion est un mappage simple de caractère à caractère. Le résultat est un texte qui semble manuscrit ou calligraphié mais qui est en fait composé de caractères Unicode standard. Cela signifie qu'il peut être copié, collé, recherché et lu comme du texte normal-il a juste l'air plus chic. La limitation est que tous les jeux de scripts Unicode n'incluent pas tous les caractères, de sorte que certains caractères spéciaux ou nombres peuvent ne pas avoir d'équivalents de script.",
+  "howToUse": [
+    "Tapez ou collez votre texte habituel dans le champ de saisie.",
+    "Sélectionnez votre style de script préféré parmi les variantes de script Unicode disponibles.",
+    "Affichez le texte converti en temps réel pendant que vous tapez ou après avoir cliqué sur Convertir.",
+    "Copiez le texte du script Unicode dans votre presse-papiers en un seul clic.",
+    "Collez le texte stylisé dans l'application ou la plate-forme souhaitée."
+  ],
+  "faq": [
+    {
+      "q": "Est - ce la même chose qu'un générateur de texte sophistiqué?",
+      "a": "Il s'agit d'un type spécifique de génération de texte sophistiqué axé sur les caractères Unicode scriptés et calligraphiques. Un générateur de texte sophistiqué général peut inclure de nombreux autres styles tels que gras, italique, lettres à bulles et texte à l'envers. Cet outil est spécialisé dans la famille de caractères Unicode script / calligraphie pour un look plus raffiné et élégant."
+    },
+    {
+      "q": "Puis-je utiliser du texte de script Unicode dans les titres et en-têtes de documents?",
+      "a": "Oui, les caractères de script Unicode fonctionnent dans la plupart des traitements de texte, logiciels de présentation et outils de conception prenant en charge Unicode. Ils apparaîtront sous forme de texte stylisé dans votre document. Sachez simplement que si quelqu'un essaie de rechercher le texte, il devra rechercher en utilisant les caractères standard d'origine, pas les versions du script."
+    },
+    {
+      "q": "Ces personnages fonctionnent-ils sur tous les appareils et plates-formes?",
+      "a": "La plupart des appareils et plates-formes modernes prennent en charge les caractères de script Unicode. Cependant, certains systèmes plus anciens ou applications spécifiques peuvent ne pas les rendre correctement, affichant des cases vides ou des points d'interrogation à la place. Si votre public utilise une large gamme d'appareils, testez d'abord sur quelques plates-formes différentes."
+    },
+    {
+      "q": "Puis-je reconvertir le texte Unicode en texte normal ?",
+      "a": "Oui, la conversion est réversible. Étant donné que chaque caractère de script correspond exactement à un caractère standard, la reconversion est simple. Certains outils de texte sophistiqués incluent une fonction de conversion inverse, ou vous pouvez utiliser un normalisateur Unicode pour reconvertir les caractères de script en leurs équivalents standard."
+    },
+    {
+      "q": "Y a-t-il des chiffres et de la ponctuation dans les jeux de scripts Unicode ?",
+      "a": "Jeux de caractères de script Unicode principalement des lettres d'accompagnement (A-Z, a-z). Les nombres et la plupart des signes de ponctuation n'ont pas d'équivalents de script en Unicode. Si votre texte comprend des chiffres, ils resteront sous forme standard pendant que les lettres seront converties en style d'écriture. Ceci est normal et semble généralement bien en pratique."
+    }
+  ],
+  "keywords": [
+    "convertisseur unicode",
+    "script au format unicode",
+    "générateur de texte unicode",
+    "texte fantaisie",
+    "texte en gras unicode",
+    "unicode italique",
+    "symboles unicode",
+    "texte élégant",
+    "texte spécial",
+    "caractères unicode",
+    "copypasta texte",
+    "texte sur les médias sociaux",
+    "police unicode",
+    "convertisseur de script",
+    "transformateur de texte"
+  ],
+  "disclaimer": "Toutes les plateformes ne prennent pas en charge le texte Unicode. Vérifiez le rendu sur votre plate-forme cible avant de publier.",
+  "examples": [
+    {
+      "input": "Texte: bonjour, Style: exposant",
+      "calculation": "Mapper h, e, l,l, o en caractères exposant Unicode",
+      "result": "ʰᵉˡˡᵒ"
+    },
+    {
+      "input": "Texte: 123, Style: indice",
+      "calculation": "Mappez 1,2,3 en caractères d'indice Unicode",
+      "result": "₁₂₃"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Calculateur de Date",
+  "seoTitle": "Calculateur de Date",
+  "seoDescription": "Calculez la différence entre deux dates ou additionnez / soustrayez des jours d'une date. Calculateur de date en ligne gratuit pour la planification",
+  "seoKeywords": "Calculez la différence entre deux dates ou ajoutez / soustrayez des jours d'une date. Calculateur de date en ligne gratuit pour la planification et la planification.",
+  "intro": "Vous planifiez un événement dans 90 jours? Besoin de savoir exactement combien de semaines avant votre date d'accouchement? Vous essayez de calculer le nombre de jours ouvrables entre aujourd'hui et une date limite? Notre calculateur de date élimine les conjectures mathématiques obsolètes. Additionnez ou soustrayez des jours, des semaines, des mois ou des années de n'importe quelle date, ou calculez la durée exacte entre deux dates en jours, semaines, mois ou années. Il gère automatiquement les années bissextiles, peut exclure les week-ends pour les calculs des jours ouvrables et vous donne des résultats extrêmement simples à lire. Plus besoin de compter les carrés du calendrier sur vos doigts.",
+  "whatIs": "Un calculateur de date est un outil qui effectue des opérations arithmétiques sur les dates. Il a deux fonctions principales: l'addition/soustraction de date (trouver une date qui correspond à X jours, semaines, mois ou années avant ou après une date donnée) et la différence de date (calculer l'intervalle de temps exact entre deux dates). L'outil tient compte des complexités du calendrier réel — des mois de longueurs variables, des années bissextiles et la répartition irrégulière des jours entre les mois. Les calculatrices de dates professionnelles peuvent exclure les week-ends et éventuellement les jours fériés pour vous donner un décompte précis des jours ouvrables. Ceci est essentiel pour la planification du projet, les délais légaux, le suivi de la grossesse, les règlements financiers et toute situation où les mathématiques de date précises sont importantes. Les calculatrices de date avancées prennent également en charge les conversions de fuseau horaire, les calculs de jours ouvrables uniquement, l'identification du numéro de semaine et la planification des dates récurrentes. De nombreux utilisateurs s'appuient sur des calculateurs de dates pour les délais de visa et d'immigration, le suivi du renouvellement des abonnements, les fenêtres de déclaration de revenus et la planification de la retraite. En supprimant les frais généraux mentaux liés au comptage des jours sur un calendrier, ces outils éliminent les erreurs et permettent de gagner un temps considérable dans la planification professionnelle et personnelle.",
+  "howToUse": [
+    "Choisissez votre type de calcul: additionnez / soustrayez des jours d'une date, ou trouvez la différence entre deux dates",
+    "Pour le mode addition/soustraction, entrez votre date de début à l'aide du sélecteur de date",
+    "Spécifiez le nombre de jours, semaines, mois ou années que vous souhaitez ajouter ou soustraire",
+    "Pour le mode différence, entrez à la fois la date de début et la date de fin",
+    "Cliquez sur Calculer pour voir votre résultat affiché dans un format clair et facile à lire",
+    "Si vous calculez des jours ouvrables, activez l'option \"Exclure les week-ends\" avant de calculer"
+  ],
+  "faq": [
+    {
+      "q": "Comment la calculatrice gère-t-elle les années bissextiles?",
+      "a": "Le calculateur de date tient automatiquement compte des années bissextiles lors de l'exécution de toute arithmétique de date. Lors de l'addition ou de la soustraction d'années au-delà d'une limite d'année bissextile, le 29 février est correctement pris en compte. Par exemple, en ajoutant exactement un an au 29 février 2024, vous obtenez le 28 février 2025 (puisque 2025 n'est pas une année bissextile). Lors du calcul des différences de date, les années bissextiles ajoutent un jour supplémentaire au nombre total, de sorte que l'écart entre le 1er mars 2023 et le 1er mars 2024 est de 366 jours et non de 365."
+    },
+    {
+      "q": "Puis-je calculer uniquement les jours ouvrables ?",
+      "a": "Oui, le calculateur de dates a une option pour exclure les week-ends (samedis et dimanches) du calcul. Ceci est particulièrement utile pour la gestion de projet, les délais légaux et la planification du lieu de travail où seuls les jours ouvrables comptent. Certaines versions vous permettent également d'exclure les jours fériés personnalisés pour des calculs encore plus précis des jours ouvrables. La semaine de travail standard du lundi au vendredi est utilisée par défaut."
+    },
+    {
+      "q": "Quelle est la différence entre les mois civils et les périodes de 30 jours?",
+      "a": "Lorsque vous ajoutez un mois civil au 31 janvier, vous obtenez le 28 février (ou le 29 dans une année bissextile), car février n'a tout simplement pas de 31e jour. Mais si vous ajoutez exactement 30 jours au 31 janvier, vous obtenez le 2 mars. Le calendrier des dates utilise la véritable arithmétique des mois calendaires, ce qui signifie qu'il passe au même numéro de jour le mois suivant lorsque cela est possible, en s'ajustant pour les mois avec moins de jours. C'est généralement ce que les gens veulent dire quand ils disent \" dans un mois.'"
+    },
+    {
+      "q": "Puis-je calculer la durée entre les dates en semaines et en mois?",
+      "a": "Oui, la calculatrice peut exprimer la durée entre deux dates quelconques dans plusieurs formats. Vous verrez le nombre total de jours, l'équivalent en semaines complètes (plus les jours restants) et l'équivalent en mois complets (plus les jours restants). Cette sortie multiformat est utile car différents contextes nécessitent différentes unités — un calendrier de projet peut être mesuré en semaines, un contrat de location en mois et un défi de remise en forme en jours."
+    },
+    {
+      "q": "Y a-t-il une limite à la distance dans le futur ou le passé que je peux calculer?",
+      "a": "La calculatrice gère les dates sur une très large plage, généralement de l'année 1 à l'année 9999, ce qui couvre essentiellement tout cas d'utilisation réaliste. Vous pouvez calculer la date 100 ans dans le passé pour la recherche généalogique ou 50 ans dans le futur pour la planification à long terme. La principale limitation pratique est que les changements de calendrier historiques (comme le passage du calendrier julien au calendrier grégorien en 1752) ne sont pas pris en compte dans le calcul."
+    }
+  ],
+  "disclaimer": "Ce calculateur de date fournit des calculs précis basés sur le calendrier grégorien. Vérifiez les dates importantes auprès des sources officielles.",
+  "keywords": [
+    "calculateur de date",
+    "jours entre les dates",
+    "calculateur de différence de date",
+    "ajouter des jours à la date",
+    "soustracteur de date",
+    "calculateur de durée de date",
+    "calculateur de date en ligne",
+    "calculateur de jours entre les dates",
+    "calculatrice de calendrier",
+    "calculateur de jours ouvrables",
+    "calculateur de jours ouvrables",
+    "temps entre les dates",
+    "date mathématiques",
+    "planificateur de rendez-vous",
+    "âge entre les dates",
+    "jours à partir d'aujourd'hui",
+    "semaines entre les dates",
+    "mois entre les dates"
+  ],
+  "examples": [
+    {
+      "input": "Début: 15/01/2026, Fin: 31/08/2026",
+      "calculation": "Jours entre: 228",
+      "result": "228 jours"
+    },
+    {
+      "input": "Début: 01/03/2026, Fin: 31/03/2026",
+      "calculation": "1er mars au 31 mars exclusif: 30 jours",
+      "result": "30 jours"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Répéteur de Texte",
+  "seoTitle": "Répéteur de Texte",
+  "seoDescription": "Répétez n'importe quel texte ou mot plusieurs fois avec des séparateurs facultatifs. Répéteur de texte en ligne gratuit pour les tests, le formatage",
+  "seoKeywords": "Répétez n'importe quel texte ou mot plusieurs fois avec des séparateurs facultatifs. Répétiteur de texte en ligne gratuit pour les tests, le formatage et l'apprentissage.",
+  "intro": "Besoin de répéter un morceau de texte plusieurs fois? Que vous génériez des données de test, créiez des modèles, remplissiez des modèles ou que vous ayez simplement besoin de la même ligne encore et encore, ce répéteur de texte fait le travail instantanément. Entrez votre texte, spécifiez combien de fois le répéter et obtenez le résultat immédiatement. Vous pouvez ajouter des séparateurs entre les répétitions-sauts de ligne, virgules, espaces ou tout délimiteur personnalisé. Il gère tout, de la répétition d'un mot cinq fois à la génération de milliers de lignes pour le test des données. Aucun marathon de copier-coller requis. Réglez simplement votre nombre, choisissez un séparateur et laissez l'outil faire le travail fastidieux pour vous.",
+  "whatIs": "La répétition de texte est une opération simple mais étonnamment utile dans de nombreux flux de travail. L'outil prend une chaîne d'entrée et la concatène avec elle-même un nombre spécifié de fois, en insérant éventuellement un séparateur entre chaque répétition. Les cas d'utilisation courants incluent la génération de données de test pour le développement de logiciels (création de grands ensembles de données avec des motifs répétés), la création de séparateurs visuels ou de motifs dans des documents texte, des systèmes de test de résistance avec des entrées répétées et le remplissage de modèles nécessitant un contenu répété. L'option de séparation est flexible: retours à la ligne pour la sortie ligne par ligne, virgules pour les listes de style CSV, espaces pour la répétition en ligne ou toute chaîne personnalisée. L'outil gère efficacement les grands nombres de répétitions, bien que des sorties extrêmement importantes (des millions de répétitions) puissent être limitées par la mémoire du navigateur. Pour la plupart des cas d'utilisation pratiques-des centaines ou des milliers de répétitions-les performances sont instantanées.",
+  "howToUse": [
+    "Tapez ou collez le texte que vous souhaitez répéter dans le champ de saisie.",
+    "Entrez le nombre de fois que vous souhaitez que le texte soit répété.",
+    "Choisissez un séparateur: nouvelle ligne, virgule, espace ou entrez un délimiteur personnalisé.",
+    "Cliquez sur Répéter pour générer la sortie instantanément.",
+    "Copiez le texte répété ou téléchargez-le sous forme de fichier pour votre projet."
+  ],
+  "faq": [
+    {
+      "q": "Y a-t-il une limite au nombre de fois que je peux répéter un texte?",
+      "a": "L'outil gère des centaines à des milliers de répétitions instantanément. De très grands nombres (des dizaines de milliers ou plus) peuvent ralentir ou atteindre les limites de mémoire du navigateur. Pour des besoins de répétition extrêmement importants, un simple script ou un outil en ligne de commande serait plus approprié. Pour la plupart des raisons pratiques cependant, l'outil gère tout ce dont vous avez besoin."
+    },
+    {
+      "q": "Puis-je répéter plusieurs lignes de texte, pas seulement un seul mot?",
+      "a": "Absolument. L'outil répète le texte que vous saisissez, qu'il s'agisse d'un seul mot, d'une phrase, d'un paragraphe ou de plusieurs lignes. Si vous collez un bloc multiligne, le bloc entier est traité comme l'unité à répéter, le séparateur étant inséré entre chaque répétition complète."
+    },
+    {
+      "q": "Quel séparateur dois-je utiliser?",
+      "a": "Cela dépend de votre cas d'utilisation. Utilisez la nouvelle ligne si vous voulez que chaque répétition soit sur sa propre ligne. Utilisez une virgule ou un point-virgule si vous créez une liste. Utilisez de l'espace si vous voulez des répétitions en ligne. Utilisez un séparateur personnalisé si vous avez besoin de quelque chose de spécifique comme un tiret ou un caractère pipe. L'outil prend en charge n'importe quelle chaîne comme séparateur."
+    },
+    {
+      "q": "Puis - je l'utiliser pour générer des données de test?",
+      "a": "Oui, la génération de données de test est l'une des utilisations les plus courantes. Les développeurs utilisent des répéteurs de texte pour créer de grands ensembles de données pour tester des applications, des bases de données et des API. En combinant du texte répété avec des séparateurs, vous pouvez rapidement générer des données de type CSV, des entrées de journal ou du contenu d'espace réservé pour les tests."
+    },
+    {
+      "q": "L'outil préserve-t-il la mise en forme dans le texte répété?",
+      "a": "Oui, l'outil préserve la mise en forme exacte de votre texte d'entrée, y compris les espaces, les tabulations, les sauts de ligne et les caractères spéciaux. Chaque répétition est une copie exacte de l'entrée d'origine. La seule chose ajoutée est le séparateur entre les répétitions."
+    }
+  ],
+  "disclaimer": "Utilisez le texte répété de manière responsable. La génération automatisée excessive peut être restreinte sur certaines plateformes externes.",
+  "keywords": [
+    "répéteur de texte",
+    "répétiteur de mots",
+    "outil répéter le texte",
+    "répétition de phrase",
+    "duplicateur de texte",
+    "générateur de répétition",
+    "répétiteur de cordes",
+    "copier du texte plusieurs fois",
+    "répétez les mots en ligne",
+    "multiplicateur de texte",
+    "générateur de texte par lots",
+    "outil de répétition",
+    "générateur de motifs de texte",
+    "copieur de texte multiple",
+    "répéteur de pâte",
+    "outil de répétition de phrase",
+    "aide copier-coller",
+    "outil d'automatisation de texte"
+  ],
+  "examples": [
+    {
+      "input": "Texte: bonjour, Nombre: 5, Séparateur: virgule",
+      "calculation": "Répétez bonjour 5 fois avec un séparateur de virgules",
+      "result": "bonjour, bonjour, bonjour, bonjour, bonjour"
+    },
+    {
+      "input": "Texte: ABC, Nombre: 3, Séparateur: saut de ligne",
+      "calculation": "Répétez ABC 3 fois séparés par des sauts de ligne",
+      "result": "ABC nouvelle ligne ABC nouvelle ligne ABC"
+    }
+  ]
+}

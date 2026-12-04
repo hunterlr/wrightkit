@@ -1,0 +1,87 @@
+{
+  "title": "PDF-Seiten Umstellen - Reihenfolge ändern & Löschen",
+  "seoTitle": "PDF-Seiten Umstellen",
+  "seoDescription": "PDF-Seiten im Browser umsortieren oder löschen: Seiten nach oben und unten verschieben, neues Dokument speichern, Original bleibt unangetastet.",
+  "seoKeywords": "pdf seiten umsortieren,pdf seiten reihenfolge ändern,pdf seiten verschieben,pdf seiten löschen,pdf seiten online sortieren,seiten im pdf anordnen,leere seiten aus pdf entfernen,pdf seitenfolge ändern,scan seiten falsche reihenfolge,pdf seiten kostenlos verschieben,pdf seiten umstellen ohne adobe,doppelseitiger scan falsch,pdf seiten entnehmen,seitenreihenfolge pdf,pdf seitensortierer,pdf reihenfolge richtig stellen",
+  "intro": "In dem Augenblick, in dem ein PDF mit den Seiten in falscher Reihenfolge ankommt, kann fast nichts, was Sie besitzen, das reparieren. Die meisten kostenlosen Reader bieten nur einen Druckdialog und ein Feld für den Seitenbereich: Damit bekommen Sie einen korrekten Ausdruck, die Datei selbst bleibt aber genau wie sie war, und die brauchbaren Werkzeuge zur Seiteneinrichtung in Acrobat, Preview oder einem kostenpflichtigen Desktop-Editor liegen meist hinter einem Abonnement oder einer Installation, die Sie für einen einzigen Auftrag nicht möchten. Schlimmer noch, die Dokumente, die kaputt ankommen, sind selten klein. Ein Duplex-Scan eines vierzigseitigen Berichts landet so, dass alle ungeraden Seiten hinteninander und die geraden dahinter folgen. Zwei aus einem Textverarbeitungsprogramm exportierte Kapitel landen in der falschen Abfolge. Ein Stapel unterschriebener Formulare trifft mit einer Leerseite zwischen jedem Paar ein. Das von Hand zu reparieren heißt, Seiten zu zählen, jede einzeln an ihren Platz zu ziehen und einen Export zu speichern, Dokument für Dokument, und beim Zählen passieren die meisten Fehler. Dieses Werkzeug macht daraus eine lesbare Liste: Sobald die Datei geladen ist, erscheint jede Seite als nummerierte Zeile, die zugleich ihre neue Position und die Nummer der Seite im Original anzeigt, aus der sie stammt; die Reihenfolge, die Sie aufbauen, beruht daher nie auf einer Vermutung. Mit den Auf- und Ab-Pfeilen einer Zeile bringen Sie eine Seite Schritt für Schritt an ihren Platz, oder Sie drücken das Kreuz rechts daneben, um eine unerwünschte Seite auszuschließen, und eine Statuszeile unter dem Dateinamen führt Buch darüber, wie viele der Originalseiten noch vorhanden sind. Wenn die Reihenfolge stimmt, schreibt „Neues PDF speichern\" ein frisches Dokument und lädt es mit dem Zusatz „reordered\" im Namen herunter; die Datei, die Sie geöffnet haben, wird nie verändert, eine falsch beurteilte Reihenfolge kostet Sie also nichts. Die Originalbytes werden über die Datei-API des Browsers selbst gelesen und das neue Dokument wird im selben Tab zusammengebaut, sodass ein Vertrag, eine Krankenakte oder ein bereits unterschriebener Mietvertrag Ihre Maschine nie verlässt.",
+  "whatIs": "Ein PDF speichert seine Seiten nicht in einer Druckreihenfolge. Es speichert einen Baum aus Seitenobjekten, dessen Wurzelknoten der Katalog adressiert, und jeder Knoten dieses Baums trägt ein Kids-Array mit seinen Kindern sowie ein Count. Ein großes Dokument teilt diesen Baum in ausgeglichene Teilbäume aus zwei, vier oder mehr Seiten, damit ein Betrachter eine einzelne Seite öffnen kann, ohne die ganze Datei zu parsen, und genau deshalb haben die Objektnummern im Inneren der Datei selten etwas mit den Seitennummern zu tun, die Sie sehen. Die Reihenfolge, die ein Betrachter anzeigt, ist die Tiefensuche durch diesen Baum, und nichts im Byte-Strom schreibt sie vor: Zwei Dokumente mit nahezu identischen Seitenobjekten können ihre Seiten in völlig unterschiedlichen Reihenfolgen darstellen. Darüber liegt die Querverweistabelle, ein Index, der jede Objektnummer mit dem Byte-Offset verknüpft, an dem sie wohnt, dazu ein Trailer, der vermerkt, wo Katalog und Wurzel des Seitenbaums zu finden sind. Eine Querverweistabelle sortiert nichts: Sie ist eine Nachschlagetabelle, die es erlaubt, zu einem Objekt zu springen, ohne die gesamte Datei zu durchsuchen, und genau deshalb erfordert ein Umsortieren eines Dokuments weder ein Neuschreiben noch ein Umpositionieren auch nur eines einzigen Inhaltsstroms. Linearisierte Dateien bringen eine weitere Falte mit, denn ein linearisiertes PDF wird absichtlich in einer groben Lesereihenfolge geschrieben, als Optimierung für die Webanzeige, und diese physische Schreibreihenfolge ist von der logischen Seitenstruktur vollständig unabhängig. Hier wird umgekehrt gearbeitet wie beim direkten Bearbeiten: Statt den ursprünglichen Objektgraphen umzuschreiben, liest das Werkzeug das Quelldokument, erzeugt ein leeres Zieldokument und kopiert die Seiten einzeln in der von Ihnen aufgebauten Reihenfolge hinein. Eine kopierte Seite kommt mit ihrem Inhaltsstrom an, in dem die Zeichenbefehle liegen, die Text, Vektorpfade und eingebettete Bilder malen, zusammen mit allen Ressourcen, auf die dieser Strom verweist, etwa Fontprogramme, Bild-XObjects und Farbraumdefinitionen. Genau deshalb verschiebt sich beim Verschieben der Seiten kein Layout: Nichts wird gerastert, nichts neu umgebrochen und nichts neu kodiert; das Seitenwörterbuch und sein Ressourcenwörterbuch reisen als eine Einheit mit dem Inhaltsstrom. Was nicht mitreist, ist alles, was am Dokument hängt und nicht an der Seite. Die Gliederung, also der Lesezeichenbaum mit Titeln und Zielorten, gehört zum Katalog und wird nicht übernommen, sodass ein Lesezeichen, das auf Seite vier zeigte, künftig auf die Seite zeigt, die an vierter Stelle steht. Formularfeldwerte liegen in einer dokumentweiten AcroForm-Struktur und überleben den Kopiervorgang möglicherweise nicht, wodurch ein Formular leer erscheint, obwohl seine Kästchen weiterhin anklickbar sind. Eingebettete JavaScript-Aktionen, dokumenteigene Skripte und interaktives Verhalten gehen ebenso verloren wie Dateianhänge, das Dokumentinformationswörterbuch mit Autor und Titel, XMP-Metadaten, Seitenetiketten und die Historie inkrementeller Aktualisierungen. Digitale Signaturen werden durch jede strukturelle Änderung ungültig, eine umsortierte Kopie eines signierten Dokuments ist also kein signiertes Dokument mehr. Nichts davon ist ein Schaden an den Seiten; es ist der Unterschied zwischen Seiteninhalt, der zuverlässig mitwandert, und dokumentweiter Gerüstbau, der bewusst neu aufgebaut werden muss.",
+  "howToUse": [
+    "Öffnen Sie das Werkzeug „PDF-Seiten umstellen\" in Ihrem Browser. Parsen und Schreiben erfolgen lokal, das Dokument wird nicht hochgeladen und keine Kopie erreicht einen Server.",
+    "Klicken Sie auf die Dateiauswahl „PDF auswählen\" und wählen Sie das Dokument. Verschlüsselte oder passwortgeschützte Dateien lassen sich nicht lesen; das Werkzeug meldet das, statt eine Seitenliste zu zeigen.",
+    "Prüfen Sie die Statuszeile unter der Auswahl, die die Anzahl der geladenen Seiten bestätigt, sowie die Zusammenfassungszeile, die den Dateinamen und die Zahl der verbliebenen Originalseiten nennt.",
+    "Gehen Sie die nummerierte Liste durch: Jede Zeile zeigt die neue Position als #1, #2 und so weiter, gefolgt von der Nummer der Seite im Original; verschobene Zeilen sind als „moved\" gekennzeichnet.",
+    "Klicken Sie auf den Aufwärtspfeil einer Zeile, um diese Seite einen Platz nach oben zu schieben, oder auf den Abwärtspfeil, um sie abwärts zu setzen. Die erste und die letzte Zeile haben ihren äußeren Pfeil abgeblendet, weil es dort kein Weiter gibt.",
+    "Drücken Sie das Kreuz am rechten Rand einer Zeile, um diese Seite ganz aus dem Ergebnis zu entfernen. Das ist der schnellste Weg, Leerseiten, Deckblätter oder doppelt gescannte Seiten loszuwerden.",
+    "Wenn die Anordnung danebengeht, klicken Sie auf „Reihenfolge zurücksetzen\", um alle Seiten auf einmal auf ihre ursprüngliche Position zu bringen und die Abfolge dann in Ruhe neu aufzubauen.",
+    "Klicken Sie auf „Neues PDF speichern\". Das Werkzeug schreibt ein neues Dokument in Ihrer Reihenfolge und lädt es unter dem Originalnamen mit dem Zusatz „reordered\" herunter.",
+    "Lesen Sie die Statuszeile erneut: Sie nennt, wie viele Seiten das neue Dokument enthält und, falls Sie Seiten gelöscht haben, wie viele entfernt wurden."
+  ],
+  "faq": [
+    {
+      "q": "Kann das Umstellen der Seiten Layout, Schriften oder Bilder beschädigen?",
+      "a": "Nein. Seiten werden kopiert statt neu gezeichnet, jede kommt also mit unversehrtem Inhaltsstrom im neuen Dokument an, zusammen mit allen Ressourcen, auf die dieser Strom verweist: eingebettete Fontprogramme, Bild-XObjects, Farbraumdefinitionen und der Grafikzustand. Da weder gerastert noch neu umgebrochen noch neu kodiert wird, bleiben Glyphenpositionen, Laufweite, Vektorkurven, Auflösung und Farbe exakt so, wie sie waren, und eine Seite, die vorher korrekt dargestellt wurde, wird danach genauso dargestellt. Auch gemischte Seitenformate wie ein Hochformatdeckblatt gefolgt von Querformatseiten bleiben erhalten, da jede Seite ihre eigene MediaBox behält. Was Sie danach prüfen sollten, sind Dinge außerhalb der Seite selbst, etwa Lesezeichen, die zuvor auf bestimmte Seiten zeigten."
+    },
+    {
+      "q": "Warum zeigte mein PDF eine Seitenreihenfolge, die nicht der Reihenfolge in der Datei entsprach?",
+      "a": "Weil ein PDF einen Seitenbaum speichert, keine Druckfolge. Der Katalog zeigt auf einen Pages-Wurzelknoten, jeder Knoten trägt ein Kids-Array seiner Kinder und ein Count, und die Reihenfolge, die der Reader anzeigt, ist die Tiefensuche durch diesen Baum. Objektnummern werden in der Reihenfolge vergeben, in der Objekte entstehen, weshalb die zuletzt bearbeitete Seite durchaus das erste Objekt im Byte-Strom sein kann, und große Dokumente teilen den Baum in ausgeglichene Teilbäume, damit der Reader ohne vollständiges Parsen zu einer Seite springen kann. Die Querverweistabelle steht daneben als Zuordnung von Objektnummer zu Byte-Offset: Sie findet Objekte, sie ordnet sie nicht. Linearisierte PDFs gehen noch weiter und schreiben die Objekte absichtlich in einer groben Lesereihenfolge für das Web, weshalb die physische Reihenfolge in der Datei kaum etwas über die Seitenreihenfolge verrät."
+    },
+    {
+      "q": "Was übersteht nicht, wenn Seiten in ein neues Dokument kopiert werden?",
+      "a": "Alles, was zum Dokument statt zur Seite gehört, überlebt nicht. Die Gliederung, also der Lesezeichenbaum mit Titeln und Zielorten, hängt am Katalog und wird nicht übernommen, sodass ein Lesezeichen, das auf Seite vier zeigte, künftig auf die Seite an vierter Position zeigt. Formularfeldwerte liegen in einer dokumentweiten AcroForm-Struktur und überdauern den Vorgang möglicherweise nicht, sodass ein Formular mit weiterhin anklickbaren, aber leeren Feldern zurückbleibt. Eingebettetes JavaScript und interaktive Aktionen, Dateianhänge, das Dokumentinformationswörterbuch mit Autor und Titel, XMP-Metadaten, Seitenetiketten und die Historie inkrementeller Aktualisierungen fallen ebenfalls weg. Digitale Signaturen werden durch jede strukturelle Änderung ungültig, eine umsortierte Kopie ist also kein signiertes Dokument mehr. Seiteninhalt, Bilder, Schriften und die von der Seite selbst referenzierten Anmerkungen sind das, was zuverlässig mitwandert."
+    },
+    {
+      "q": "Kann ich damit Leerseiten aus einem Scan entfernen?",
+      "a": "Ja, und das ist einer der häufigsten Gründe, warum Leute hier landen. Laden Sie das Dokument und drücken Sie dann für jede Zeile, die weg soll, das Kreuz am rechten Rand: Deckblätter, leere Rückseiten, Trennblätter, die der Duplex-Einzug hinterlassen hat, oder eine doppelt gescannte erste Seite. Die Statuszeile unter dem Dateinamen verfolgt, wie viele Originalseiten übrig sind, und die Zusammenfassungszeile zeigt die laufende Gesamtzahl, sodass Sie bestätigen können, dass Sie drei und nicht vier entfernt haben. Nach dem Speichern bestätigt die Statuszeile das Ergebnis in Form der Seitenzahl des neuen Dokuments gefolgt von der Zahl der entfernten Seiten. Die von Ihnen aussortierten Seiten fehlen lediglich in der neuen Datei: Ihr Original auf der Festplatte wird nie verändert, und wenn Sie die falsche Zeile erwischt haben, laden Sie einfach das Original erneut."
+    },
+    {
+      "q": "Wie viele Seiten kann ich umstellen?",
+      "a": "Die praktische Grenze liegt im Arbeitsspeicher und nicht in einer festen Seitenzahl, denn das gesamte Dokument und die zusammengesetzte Ausgabe liegen gleichzeitig im Speicher des Browsers. Dokumente mit einigen hundert Seiten, darunter übliche Scans und Berichte, laufen auf einem normalen Laptop problemlos, und die Arbeit pro Seite besteht aus Wörterbuchoperationen statt aus einem Neuzeichnen, was auch bei großen Dateien schnell bleibt. Sehr große Scanarchive, besonders solche mit hunderten Megabyte Bilddaten, stoßen eher an eine Speichergrenze oder verursachen beim Schreiben der neuen Datei eine spürbare Pause. Falls das passiert, teilen Sie das Dokument in kleinere Teile, stellen Sie jedes einzeln um und fügen Sie sie danach zusammen, oder schließen Sie vor dem Start andere Tabs, um Speicher freizugeben."
+    },
+    {
+      "q": "Wird mein PDF beim Umstellen der Seiten auf einen Server hochgeladen?",
+      "a": "Mit diesem Werkzeug nicht. Die Datei wird über die Datei-API des Browsers selbst gelesen, im Tab als Dokumentmodell eingelesen und im selben Tab als Download wieder geschrieben; die Bytes gelangen nie zu einer entfernten Maschine und kein Dritter erhält das Dokument. Dieser Unterschied wiegt für genau die Dateien schwer, die am häufigsten umgestellt werden: unterschriebene Mietverträge und Verträge, medizinische und juristische Akten, Kontoauszüge, Steuererklärungen, Beweismittel in öffentlichen Akten, interne Berichte und alles, was unter einer Geheimhaltungsvereinbarung steht. Ein Upload-basierter Dienst würde all das dem Betreiber preisgeben, gleichgültig was seine Datenschutzseite über die spätere Löschung behauptet. Prüfen Sie bei jedem Werkzeug, ob es clientseitig verarbeitet, bevor Sie ihm ein Dokument geben, das Sie nicht weitergeben dürfen."
+    }
+  ],
+  "keywords": [
+    "pdf seiten umsortieren",
+    "pdf seitenfolge ändern",
+    "pdf seiten löschen",
+    "pdf seiten verschieben",
+    "seiten im pdf anordnen",
+    "pdf seiten sortieren",
+    "leere seiten entfernen",
+    "pdf seiten in richtiger reihenfolge",
+    "pdf umstellen online",
+    "scan reihenfolge korrigieren",
+    "pdf seiten online bearbeiten",
+    "pdf seiten entnehmen",
+    "pdf kostenlos umstellen",
+    "pdf reihenfolge richtig",
+    "seiten verschieben pdf",
+    "pdf sortierer",
+    "duplex scan pdf ordnen",
+    "pdf seiten wiederherstellen"
+  ],
+  "examples": [
+    {
+      "input": "Duplex-Scan eines 24-seitigen Berichts, ungerade und gerade Seiten in getrennten Blöcken",
+      "calculation": "Jede ungerade Zeile um einen Platz nach oben schieben, bis sich beide Blöcke treffen",
+      "result": "24 Seiten in Lesereihenfolge, gespeichert als bericht-reordered.pdf, Layout unverändert"
+    },
+    {
+      "input": "Stapel unterschriebener Formulare mit 3 Leerseiten und einem doppelten Deckblatt",
+      "calculation": "Kreuz in den Zeilen 1, 5 und 12 drücken und speichern",
+      "result": "Statuszeile meldet: Gespeichert, 9 Seiten in der neuen Reihenfolge, 4 entfernt; Original unverändert"
+    },
+    {
+      "input": "Drei separat exportierte Kapitel, in der Reihenfolge 3, 1 und 2 zusammengeführt",
+      "calculation": "Originalseite 13 über Seite 1 heben und Originalseite 25 ans Ende setzen",
+      "result": "Kapitel in numerischer Reihenfolge, jedes beginnt weiterhin auf seiner Originalseite"
+    },
+    {
+      "input": "Passwortgeschützter Vertriebsbericht im Kundenportal",
+      "calculation": "Datei laden, was bereits beim Parsen fehlschlägt",
+      "result": "Meldung, dass verschlüsselte Dateien nicht umgestellt werden können – zuerst das Passwort entfernen"
+    }
+  ]
+}

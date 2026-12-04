@@ -1,0 +1,69 @@
+{
+  "title": "BMI Calculator for Women",
+  "seoTitle": "BMI Calculator for Women",
+  "seoDescription": "Free BMI calculator for women with age-specific healthy weight ranges and hormonal considerations. Get personalized BMI results and wellness insights.",
+  "seoKeywords": "BMI calculator, body mass index, BMI checker, healthy weight range, BMI chart, calculate BMI online, BMI formula, overweight checker, obesity calculator, weight health tool, BMI for women, women's healthy weight, female BMI calculator, age-adjusted BMI, women's body composition, hormonal BMI",
+  "intro": "Women's bodies are beautifully complex — hormonal changes across the lifespan affect weight, fat distribution, and body composition in ways that a generic BMI calculator cannot capture. Our BMI calculator for women goes beyond the standard formula by factoring in age-related changes. A healthy BMI for a 25-year-old woman looks different from the healthy range for a woman in her post-menopausal 60s. Before menopause, estrogen encourages fat storage around the hips and thighs; after menopause, fat shifts toward the abdomen, which carries higher cardiovascular risk. This tool helps you understand not just your BMI number, but what it means for women's health specifically. Whether you are in your reproductive years, pregnant, perimenopausal, or post-menopausal, get BMI results contextualized for your life stage.",
+  "whatIs": "BMI for women follows the same mathematical formula as for men — weight divided by height squared — but healthy ranges and health implications differ significantly by sex and age. Women naturally carry more body fat than men at the same BMI. Research suggests the healthy BMI range for women may shift slightly upward with age, from about 19-24 in the 20s to about 20-26 after age 65. This reflects the protective role of slightly higher body fat in older women against bone loss and fracture risk during menopause when estrogen levels drop. However, the relationship between BMI and health risk is not linear in women. The obesity paradox shows that overweight women sometimes have lower mortality rates than those in the normal range after age 65. Pregnancy dramatically changes body composition, making BMI less meaningful during gestation. Women with conditions like PCOS may have higher BMIs driven by insulin resistance rather than lifestyle factors — requiring different clinical interpretation.",
+  "howToUse": [
+    "Enter your age — the calculator adjusts recommended ranges based on your age group.",
+    "Select your biological sex as female to get female-specific reference ranges.",
+    "Choose metric or imperial units and enter your height accurately.",
+    "Enter your weight — for non-pregnant results, use current weight.",
+    "Click Calculate to see your BMI along with women-specific healthy range context.",
+    "Review the age-adjusted recommendations and consider consulting your healthcare provider for personalized advice."
+  ],
+  "faq": [
+    {
+      "q": "How does BMI change as women age?",
+      "a": "Women typically gain 1-2 BMI points per decade from age 20 to 60, which is considered normal and healthy. After menopause, fat distribution shifts from hips and thighs to the abdominal area. A BMI of 27 at age 70 may be healthier than a BMI of 22 for the same woman — slightly higher body fat protects against osteoporosis-related fractures. The calculator adjusts its contextual recommendations based on your specific age group."
+    },
+    {
+      "q": "Can I use this BMI calculator during pregnancy?",
+      "a": "BMI is not a reliable indicator of health during pregnancy because weight gain is expected and necessary. The recommended weight gain during pregnancy depends on pre-pregnancy BMI: underweight women should gain 28-40 lbs, normal weight 25-35 lbs, overweight 15-25 lbs, and obese women 11-20 lbs. Use this tool to check your pre-pregnancy BMI as a baseline, but switch to prenatal weight gain tracking during pregnancy."
+    },
+    {
+      "q": "Why does the healthy range differ for women compared to men?",
+      "a": "Women naturally carry 8-10% more body fat than men at the same BMI due to reproductive biology — estrogen promotes fat storage for fertility and breastfeeding. Female athletes tend to have body fat percentages 6-10% higher than male athletes at similar fitness levels. This means a BMI of 24 in a woman might represent significantly lower health risk than the same BMI in a man. The calculator accounts for this through sex-specific reference data."
+    },
+    {
+      "q": "I have PCOS — how should I interpret my BMI?",
+      "a": "Polycystic Ovary Syndrome affects up to 10% of women of reproductive age and often leads to higher BMI due to insulin resistance and metabolic dysfunction rather than lifestyle alone. If your BMI falls in the overweight or obese range and you have PCOS, focus less on the number itself and more on metabolic markers: fasting insulin, glucose tolerance, and waist circumference. Many women with PCOS see dramatic improvements in symptoms through even modest 5-10% weight loss, which can restore ovulation and improve fertility."
+    }
+  ],
+  "disclaimer": "This BMI calculator is intended for general informational and educational purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment. BMI is a screening tool with known limitations — it does not directly measure body fat, account for muscle mass, bone density, or fat distribution. Always consult a qualified healthcare provider before making decisions about your weight, diet, or exercise routine. If your BMI falls outside the normal range, please seek personalized guidance from a doctor or registered dietitian.",
+  "keywords": [
+    "bmi calculator",
+    "body mass index",
+    "bmi checker",
+    "healthy weight",
+    "weight calculator",
+    "bmi chart",
+    "bmi formula",
+    "obesity check",
+    "underweight check",
+    "fitness tool",
+    "metabolic health",
+    "weight status",
+    "bmi categories",
+    "bmi ranges",
+    "body composition"
+  ],
+  "examples": [
+    {
+      "input": "Weight: 75 kg, Height: 175 cm",
+      "calculation": "BMI=75/(1.75)²=24.5",
+      "result": "BMI=24.5 → Normal"
+    },
+    {
+      "input": "Weight: 60 kg, Height: 162 cm",
+      "calculation": "BMI=60/(1.62)²=22.9",
+      "result": "BMI=22.9 → Normal"
+    },
+    {
+      "input": "Weight: 90 kg, Height: 170 cm",
+      "calculation": "BMI=90/(1.7)²=31.1",
+      "result": "BMI=31.1 → Obese"
+    }
+  ]
+}

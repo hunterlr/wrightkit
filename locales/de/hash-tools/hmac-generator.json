@@ -1,0 +1,54 @@
+{
+  "title": "HMAC-Generator",
+  "seoTitle": "HMAC-Generator",
+  "seoDescription": "Kostenloses Online-Entwicklertool für HMAC-Generatoren. Generieren Sie HMAC-SHA256-, HMAC-SHA1- und HMAC-MD5-Authentifizierungscodes.",
+  "seoKeywords": "HMAC-Generator, HMAC-SHA256, Nachrichtenauthentifizierung, MAC-Code, schlüsselgebundener Hash, API-Authentifizierung, Datenintegrität",
+  "intro": "Generieren Sie sofort HMAC-Werte (Hash-based Message Authentication Code) aus Texteingabe und einem geheimen Schlüssel. HMAC bietet sowohl Datenintegrität als auch Authentizitätsprüfung und ist daher für die API-Authentifizierung, Nachrichtensignierung und sichere Kommunikationsprotokolle unerlässlich. Unser kostenloses browserbasiertes Tool unterstützt HMAC mit den Hash-Funktionen MD5, SHA-1, SHA-256 und SHA-512 und berechnet alles lokal für vollständige Privatsphäre.",
+  "whatIs": "HMAC (Hash-based Message Authentication Code) ist ein kryptografischer Mechanismus, der einen geheimen Schlüssel mit einer Hash-Funktion kombiniert, um einen Nachrichtenauthentifizierungscode zu erzeugen, der sowohl Integrität als auch Authentizität gewährleistet. Im Gegensatz zu einem einfachen Hash erfordert HMAC, dass der Prüfer denselben geheimen Schlüssel besitzt, um die Nachricht zu validieren, und verhindert so Manipulationen durch Parteien ohne den Schlüssel. Definiert in RFC 2104, wird HMAC durch Hashen des Schlüssels (auf Blockgröße aufgefüllt) XOR-verknüpft mit inneren und äußeren Padding-Konstanten und dann mit der Nachricht verkettet. Diese Konstruktion stellt sicher, dass HMAC auch dann sicher bleibt, wenn die zugrunde liegende Hash-Funktion Schwächen aufweist (wie MD5 oder SHA-1). HMAC-SHA256 wird häufig in der API-Authentifizierung (AWS Signature, JWT), beim Signieren von Nachrichten, bei der CSRF-Token-Generierung und bei der Validierung sicherer Cookies eingesetzt. Unser Tool unterstützt HMAC mit allen gängigen Hash-Algorithmen, sodass Sie das für Ihren Anwendungsfall geeignete Sicherheitsniveau wählen können.",
+  "howToUse": [
+    "Öffnen Sie den HMAC Generator in Ihrem Browser—keine Installation oder Registrierung erforderlich.",
+    "Wählen Sie den gewünschten Hash-Algorithmus aus dem Dropdown-Menü aus (HMAC-SHA256 wird für die meisten Anwendungen empfohlen).",
+    "Geben Sie Ihren geheimen Schlüssel in das Schlüsselfeld ein — dieser Schlüssel wird sowohl für die Generierung als auch für die Verifizierung verwendet.",
+    "Geben Sie Ihre Nachricht, die Sie authentifizieren möchten, in den Eingabebereich ein oder fügen Sie sie ein.",
+    "Der HMAC wird sofort berechnet und als hexadezimale Zeichenfolge im Ausgabebereich angezeigt.",
+    "Kopieren Sie den HMAC-Wert, um ihn in API-Anfragen, Nachrichtenheadern oder Verifizierungsprozessen zu verwenden."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen HMAC und einem regulären Hash?",
+      "a": "Ein regulärer Hash (wie SHA-256) bietet nur Datenintegrität – jeder kann den Hash einer Nachricht berechnen. HMAC fügt dem Hashing-Prozess einen geheimen Schlüssel hinzu und bietet sowohl Integrität als auch Authentizität. Mit HMAC können nur Parteien, die den geheimen Schlüssel besitzen, den Authentifizierungscode generieren oder verifizieren. Das bedeutet, dass ein Angreifer die Nachricht nicht ändern und einen gültigen HMAC erzeugen kann, ohne den Schlüssel zu kennen, selbst wenn er den verwendeten Hash-Algorithmus kennt. Dies macht HMAC geeignet für die API-Authentifizierung, das Signieren von Nachrichten und jedes Szenario, in dem Sie überprüfen müssen, dass eine Nachricht von einer vertrauenswürdigen Quelle stammt und nicht manipuliert wurde."
+    },
+    {
+      "q": "Welchen Hash-Algorithmus sollte ich mit HMAC verwenden?",
+      "a": "HMAC-SHA256 ist die empfohlene Wahl für die meisten Anwendungen und bietet 256-Bit-Sicherheit sowie breite Kompatibilität. Es wird von AWS Signature Version 4, JSON Web Tokens (JWT) und den meisten modernen API-Authentifizierungssystemen verwendet. HMAC-SHA512 bietet eine höhere Sicherheitsmarge für den Langzeitschutz oder klassifizierte Daten. HMAC-SHA1 wird für HMAC-Zwecke immer noch als sicher angesehen (die HMAC-Sicherheit hängt nicht von der Kollisionsresistenz des Hashs ab), wird jedoch zugunsten von SHA-256 auslaufen. HMAC-MD5 sollte für neue Anwendungen vermieden werden, da die Verwendung einer veralteten Hash-Funktion das Vertrauen verringert und möglicherweise Compliance-Anforderungen nicht erfüllt, obwohl HMAC-MD5 theoretisch sicher ist."
+    },
+    {
+      "q": "Wie sollte ich HMAC-geheime Schlüssel verwalten?",
+      "a": "HMAC-geheime Schlüssel sollten mit einem kryptografisch sicheren Zufallszahlengenerator mit mindestens 256 Bit Entropie (32 Bytes) generiert werden. Speichern Sie Schlüssel sicher mithilfe von Umgebungsvariablen, Hardware-Sicherheitsmodulen (HSMs) oder dedizierten Geheimnisverwaltungsdiensten wie AWS Secrets Manager, HashiCorp Vault oder Azure Key Vault. Codieren Sie Schlüssel niemals fest im Quellcode und übergeben Sie sie nicht an die Versionskontrolle. Rotieren Sie Schlüssel regelmäßig und haben Sie eine Schlüsselrotationsstrategie, die reibungslose Übergänge ermöglicht. Der Schlüssel sollte sicher zwischen Parteien über verschlüsselte Kanäle geteilt werden, und der Zugriff auf den Schlüssel sollte protokolliert und überprüft werden."
+    },
+    {
+      "q": "Ist HMAC verschlüsselt? Kann es umgekehrt werden?",
+      "a": "HMAC ist keine Verschlüsselung – es ist ein Nachrichtenauthentifizierungscode. Es kann nicht umgekehrt werden, um die ursprüngliche Nachricht oder den geheimen Schlüssel aus der HMAC-Ausgabe wiederherzustellen. Der Zweck von HMAC besteht darin, zu überprüfen, ob eine Nachricht manipuliert wurde und von einer Partei stammt, die den geheimen Schlüssel besitzt. Um einen HMAC zu verifizieren, berechnen Sie ihn erneut mit der empfangenen Nachricht und Ihrer Kopie des geheimen Schlüssels und vergleichen dann das Ergebnis mit dem empfangenen HMAC. Wenn sie übereinstimmen, ist die Nachricht authentisch. Dies unterscheidet sich grundlegend von der Verschlüsselung, die darauf ausgelegt ist, umkehrbar (mit dem Schlüssel) zu sein, um die ursprünglichen Daten wiederherzustellen."
+    }
+  ],
+  "keywords": [
+    "HMAC",
+    "MODELL: HMAC-SHA256",
+    "Nachrichtenauthentifizierung",
+    "MAC-Code",
+    "schlüsselgebundener Hash",
+    "API-Authentifizierung"
+  ],
+  "examples": [
+    {
+      "input": "Nachricht: \"hello\", Schlüssel: \"secret\"",
+      "calculation": "HMAC-SHA256(\"hello\", \"secret\")",
+      "result": "88aab3ede8d3adf94d26ab90d3bafd4a2083070c3bcce9c014ee04a443847c0b"
+    },
+    {
+      "input": "Nachricht: \"world\", Schlüssel: \"key123\"",
+      "calculation": "HMAC-SHA1(\"world\", \"key123\")",
+      "result": "0aca9adecdb9e148c37510688729d52c95fe3455"
+    }
+  ]
+}

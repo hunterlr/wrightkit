@@ -1,0 +1,57 @@
+{
+  "title": "Creador de gráficos de burbujas",
+  "seoTitle": "Creador de gráficos de burbujas — Tamaños a partir de una lista",
+  "seoDescription": "Convierte una lista de valores en un gráfico de burbujas: cada fila es un círculo cuyo tamaño y opacidad crecen con el número. Gratis y sin registro.",
+  "seoKeywords": "creador de gráficos de burbujas, gráfico de burbujas online, comparar tamaños, gráfico de círculos, gráfico de burbujas gratis",
+  "quickAnswer": "Añade una etiqueta y un valor por fila y cada una se convierte en un círculo: el radio crece con el valor y la opacidad también, con la etiqueta bajo la burbuja. Las posiciones se reparten solas, no salen de coordenadas x/y. Un número por burbuja, redibujado con cada tecla.",
+  "intro": "Un gráfico de burbujas muestra la magnitud con área en lugar de altura, lo que facilita comparar muchos elementos a la vez sin un eje largo. Escribe una etiqueta y un valor por fila y tendrás un círculo por fila, dimensionado en proporción a su número. Se lee más rápido que un gráfico de barras cuando la lista es larga y las diferencias son grandes, y es honesto en una cosa: aquí la posición de cada burbuja no significa nada; solo el tamaño y la etiqueta informan.",
+  "whatIs": "Este creador toma un valor por fila y dibuja un círculo por fila. El radio es el valor dividido entre el mayor, escalado entre 6 y 25 píxeles, así que la burbuja mayor siempre mide lo mismo sea cual sea tu unidad; la opacidad sube de 0,4 a 0,9 con la misma proporción, lo que deja las burbujas pequeñas más claras y las grandes más sólidas. Los círculos se rellenan con una paleta fija de diez colores según el orden de las filas y cada etiqueta se imprime bajo su círculo. La limitación importante: las posiciones se generan con un patrón fijo —cada burbuja avanza un paso constante y se recorta dentro del área—, no a partir de los datos. Un gráfico de burbujas real representa tres variables (x, y y tamaño) y esta página solo tiene una columna numérica, así que no lee coordenadas x/y. Tómalo como una comparación de tamaños dibujada con círculos; si necesitas un gráfico real de dos variables, usa el generador de diagramas de dispersión. No hay leyenda, ni tooltip, ni etiquetas de eje, ni exportación a imagen: el gráfico es SVG en línea y se redibuja con cada tecla.",
+  "howToUse": [
+    "Escribe una etiqueta y un valor, y pulsa Añadir. La tabla empieza con A, B, C y D ya rellenas.",
+    "Repite para cada elemento que quieras comparar: cada fila añade un círculo y la disposición se recalcula con la lista completa.",
+    "Edita una etiqueta o un valor en la lista de abajo para ver crecer o encoger la burbuja, y usa la ✕ para quitar un elemento.",
+    "Lee los tamaños: el valor mayor se dibuja con el radio máximo y el resto, proporcionalmente más pequeño y más claro.",
+    "Para conservar la imagen, haz una captura de pantalla o usa el diálogo de impresión del navegador: no hay botón de descarga."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué significan las posiciones de las burbujas?",
+      "a": "Nada. Las posiciones vienen de un patrón de desplazamiento fijo para que las burbujas se repartan por el área en vez de apilarse unas sobre otras; no se derivan de tus datos. Solo el radio, la opacidad y la etiqueta llevan información. Esa es la diferencia entre esta página y un gráfico de burbujas real, que necesita un valor x y un valor y por punto además del tamaño."
+    },
+    {
+      "q": "¿Cómo se calcula el tamaño?",
+      "a": "Radio = valor ÷ el mayor de la lista, llevado a un rango de 6 a 25 píxeles, con opacidad de 0,4 a 0,9 usando la misma proporción. La escala es relativa, así que el gráfico se ve igual con valores 3, 5 y 9 que con 3.000, 5.000 y 9.000: lee los números, no el diámetro absoluto."
+    },
+    {
+      "q": "¿Puedo fijar coordenadas x e y?",
+      "a": "No, esta herramienta tiene un valor por fila. Para un gráfico real de dos variables, abre el generador de diagramas de dispersión, que toma pares de x e y. Para un gráfico donde la altura es el valor, usa el generador de gráficos de barras."
+    },
+    {
+      "q": "¿Por qué algunas burbujas se ven transparentes?",
+      "a": "La opacidad crece con el valor: la burbuja más pequeña se dibuja con 0,4 y la mayor con 0,9, de modo que las superposiciones dejan ver lo que hay debajo. Es una pista visual de magnitud, no un ajuste aparte: no hay control de opacidad."
+    },
+    {
+      "q": "¿Puedo cambiar los colores o exportar la imagen?",
+      "a": "Los colores siguen una paleta fija de diez tonos por orden de fila y en esta versión no se pueden editar. No hay exportación a PNG ni SVG: el gráfico es SVG en línea, así que una captura de pantalla o la impresión a PDF del navegador es la forma de guardar una copia."
+    }
+  ],
+  "examples": [
+    {
+      "input": "A 30, B 50, C 20, D 40 (las filas por defecto)",
+      "calculation": "El mayor es 50 y fija la escala, así que los radios son 30/50, 50/50, 20/50 y 40/50 del máximo",
+      "result": "B es la burbuja más grande y más sólida, C la más pequeña y tenue, y cada etiqueta se imprime bajo su círculo"
+    },
+    {
+      "input": "Cinco productos: 120, 95, 240, 60, 300",
+      "calculation": "El mayor es 300, así que el segundo producto, con 95, se dibuja al 32 % del radio máximo",
+      "result": "Cinco burbujas en azul, rojo, verde, ámbar y morado; la de 300 es la mayor y la de 60 la más pequeña"
+    }
+  ],
+  "keywords": [
+    "creador de gráficos de burbujas",
+    "gráfico de burbujas online",
+    "comparación de tamaños",
+    "gráfico de círculos",
+    "gráfico de burbujas gratis"
+  ]
+}

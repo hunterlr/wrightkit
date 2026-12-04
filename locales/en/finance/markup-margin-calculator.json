@@ -1,0 +1,82 @@
+{
+  "title": "Markup Margin Calculator",
+  "seoTitle": "Markup Margin Calculator",
+  "seoDescription": "Enter cost price and selling price to get the profit, the markup on cost and the margin on the selling price, two percentages often mixed up.",
+  "seoKeywords": [
+    "markup margin calculator",
+    "markup margin calculator online",
+    "markup margin calculator free",
+    "markup margin calculator calculator",
+    "markup margin calculator tool",
+    "free markup margin calculator",
+    "online markup margin calculator",
+    "markup calculator",
+    "margin calculator"
+  ],
+  "intro": "Setting the right price for your product or service is one of the most important decisions you'll make as a business owner, and understanding the difference between markup and margin is essential to making sure you're actually earning what you think you are. A markup margin calculator helps you convert between these two related but distinct concepts so you can set prices that truly cover your costs and deliver your target profit. Markup is the percentage you add on top of your cost to arrive at the selling price, while margin is the percentage of the selling price that is profit. They sound similar but give you very different numbers, and confusing the two is one of the most common pricing mistakes small businesses make. Using this calculator, you can enter any two values among cost, selling price, markup percentage, and margin percentage, and it will instantly compute the rest so you can price with confidence.",
+  "whatIs": "A markup margin calculator converts between markup percentage, margin percentage, cost price, and selling price so you can see how these four values relate and ensure your pricing strategy is profitable. Markup is calculated as the difference between selling price and cost, divided by the cost, then multiplied by 100. So if an item costs you $40 and you want a 60 percent markup, your selling price would be $40 times 1.60, which equals $64. The dollar profit is $24. However, your margin is different. Margin is the same $24 profit divided by the $64 selling price, which equals 37.5 percent. This means you keep 37.5 percent of every dollar that comes in, while the other 62.5 percent goes back to cover your cost of goods. The confusion between markup and margin causes real financial problems. If you tell your sales team to price at a 50 percent margin but they apply a 50 percent markup instead, you're leaving money on the table. A product costing $100 with a true 50 percent margin should sell for $200, but a 50 percent markup gives you only $150, and your margin on that is just 33.3 percent. The calculator lets you toggle between these metrics instantly, shows your dollar profit per unit, and can handle scenarios where you need to account for additional costs like shipping, handling, or sales commissions that eat into your effective margin.",
+  "howToUse": [
+    "Enter your product or service cost, which is what you pay to acquire or produce each unit before any overhead allocation.",
+    "Choose whether you want to calculate based on a target markup percentage or a target profit margin percentage.",
+    "Input your desired markup percentage if you're pricing by markup, or your desired margin percentage if you're pricing by margin.",
+    "Optionally add any additional costs per unit such as shipping, payment processing fees, packaging, or sales commissions that should be factored into the final price.",
+    "Review the calculated selling price, your dollar profit per unit, the effective markup and margin percentages, and whether the price achieves your target profitability."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between markup and margin in simple terms?",
+      "a": "Markup is the percentage increase over your cost price. If something costs $50 and you add 100 percent markup, you sell it for $100. Margin is the percentage of your selling price that is profit. If you sell that same item for $100 and your cost was $50, your margin is 50 percent. They both describe the same transaction but from different reference points. Markup uses cost as its denominator while margin uses selling price, which is why a 100 percent markup equals only a 50 percent margin."
+    },
+    {
+      "q": "Which should I use for pricing, markup or margin?",
+      "a": "Both have their uses, but margin is generally considered more accurate for financial planning and reporting because it directly shows how much of your revenue you keep as profit. However, markup is often simpler and more intuitive for setting prices when you know your cost and want to add a standard percentage. Many industries have conventional markup percentages, like retail clothing at 50 to 80 percent or restaurants on food at 200 to 300 percent, so markup is often used in day-to-day pricing decisions."
+    },
+    {
+      "q": "Why is my actual margin lower than my calculated margin?",
+      "a": "Your calculated margin assumes that your only cost is the unit cost you entered. In reality, you also have overhead costs like rent, utilities, salaries, marketing, and administrative expenses that need to be covered before you see any true profit. If your gross margin on a product is 40 percent but your overhead consumes 30 percent of revenue, your net margin is only 10 percent. Always track both your gross margin per product and your overall net margin across the entire business."
+    },
+    {
+      "q": "How does volume affect my markup and margin strategy?",
+      "a": "Higher volumes typically allow you to negotiate lower unit costs from suppliers, which means you can maintain the same selling price while improving your margin, or you can lower your price to be more competitive and still protect your margin. Many businesses use a strategy where high-volume, low-margin items drive traffic and lower-volume, high-margin items drive profit. The calculator helps you model different volume-cost scenarios to find the optimal balance."
+    },
+    {
+      "q": "Can I calculate markup and margin for services, not just physical products?",
+      "a": "Absolutely. For services, your cost is the fully loaded cost of delivering that service, which includes labor, materials, tools, travel time, and a proportional share of overhead. If a consulting project requires 40 hours of senior staff time billed internally at $80 per hour plus $500 in travel expenses, your total cost is $3,700. Applying a 50 percent markup gives you a selling price of $5,550 with a margin of 33.3 percent. The math is the same regardless of whether you're selling physical goods or intangible services."
+    }
+  ],
+  "keywords": [
+    "markup margin calculator",
+    "markup margin calculator online",
+    "markup margin calculator free",
+    "markup margin calculator calculator",
+    "markup margin calculator tool",
+    "free markup margin calculator",
+    "online markup margin calculator",
+    "markup calculator",
+    "margin calculator",
+    "markup percentage calculator online",
+    "cost markup pricing tool",
+    "margin calculation formula",
+    "profit margin selling price",
+    "gross margin price finder",
+    "free web tool"
+  ],
+  "disclaimer": "This calculator provides estimates for informational purposes only and should not be considered business, financial, or pricing advice. Actual pricing should consider market conditions, competition, customer willingness to pay, and your overall cost structure. Please consult qualified business or financial advisors for personalized guidance.",
+  "examples": [
+    {
+      "input": "18% of 1,50,000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% of 1,50,000=27000.00"
+    },
+    {
+      "input": "15% of 5,000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% of 5,000=750.00"
+    },
+    {
+      "input": "33.33% of 25,000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33.33% of 25,000=8332.50"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Probador de API",
+  "intro": "API Tester es una herramienta gratuita basada en navegador que le permite enviar solicitudes HTTP a cualquier punto final de API REST sin instalar ningún software. Ya sea que esté depurando un servicio back-end, verificando una API de terceros o creando prototipos de una integración de webhook, esta herramienta le brinda control total sobre la solicitud (URL, método, encabezados, parámetros de consulta, cuerpo de la solicitud y autenticación), todo desde una interfaz web limpia. La respuesta regresa con el código de estado HTTP completo, los encabezados de respuesta y el contenido del cuerpo mostrados en una vista formateada y fácil de leer. Admite todos los métodos HTTP comunes, incluidos GET, POST, PUT, PATCH, DELETE, HEAD y OPTIONS. Puede enviar datos como JSON, XML, datos de formulario o texto sin formato, e incluso alternar entre temas claros y oscuros para sesiones de depuración nocturnas. No se requiere una cuenta, no hay datos almacenados en nuestros servidores; todo se ejecuta en el lado del cliente en su navegador para mayor privacidad y velocidad.",
+  "whatIs": "API Tester es un cliente HTTP basado en la web que imita la funcionalidad principal de herramientas como Postman o Insomnia, pero se ejecuta completamente en su navegador. No es necesario descargar nada ni crear una cuenta.\n\nEn el desarrollo web moderno, probar API es una rutina diaria. Es posible que deba verificar que su punto final de autenticación devuelva el JSON correcto, verificar si la API de un socio responde o iterar rápidamente durante el desarrollo sin configurar un entorno de prueba local.\n\nEsta herramienta admite todos los métodos HTTP:\n- OBTENER: recuperar datos de un punto final\n- POST: envía datos para crear recursos\n- PUT: reemplazar los recursos existentes\n- PARCHE: actualiza parcialmente los recursos\n- ELIMINAR: eliminar recursos\n- HEAD: solo cabeceras de búsqueda\n- OPCIONES: descubrir métodos permitidos\n\nPuede personalizar encabezados( Content-Type, Authorization, custom headers), agregar parámetros de consulta, establecer tiempos de espera de solicitud y cambiar entre formatos de cuerpo de solicitud (JSON, XML, form-urlencoded, texto sin formato, binario sin formato). El panel respuesta le muestra el código de estado HTTP con codificación de colores( verde para 2xx, amarillo para 3xx, rojo para 4xx/5xx), tiempo de respuesta en milisegundos, tamaño de respuesta y encabezados completos.\n\nEjemplo de cuerpo de publicación JSON:\n{\n  \"nombre de usuario\": \"test@example.com\",\n  \"acción\": \"crear\",\n  \"carga útil\": {\"artículos\": [1, 2, 3] }\n}\n\nTodo el procesamiento se realiza localmente en su navegador: sus claves API y los datos solicitados nunca abandonan su máquina, lo que garantiza la seguridad y la privacidad.",
+  "howToUse": [
+    "Ingrese la URL completa de la API en la barra de direcciones (por ejemplo, https://api.example.com/v1/users). Asegúrese de incluir el protocolo (https://) y cualquier segmento de ruta o parámetro de consulta que necesite.",
+    "Seleccione el método HTTP en el menú desplegable en el lado izquierdo de la barra de URL. Elija entre las opciones GET, POST, PUT, PATCH, DELETE, HEAD o dependiendo de la acción que necesite realizar.",
+    "Navegue a la pestaña Encabezados y agregue los encabezados HTTP necesarios. Los ejemplos comunes incluyen 'Content-Type: application / json',' Authorization: Bearer YOUR_TOKEN 'o encabezados personalizados como' X-API-Key: your-key-here'.",
+    "Si su solicitud requiere un cuerpo (POST, PUT, PATCH), haga clic en la pestaña Cuerpo y cambie el tipo de formato. Ingrese la carga útil de su solicitud: pegue JSON para las API que esperan JSON, datos de formulario para puntos finales tradicionales o texto sin procesar para cualquier otro tipo de contenido.",
+    "Haga clic en el botón' Enviar ' para ejecutar la solicitud. Espere a que aparezca la respuesta en el panel inferior; verá el código de estado HTTP, el tiempo de respuesta, el tamaño de la respuesta, el cuerpo de la respuesta formateado y todos los encabezados de respuesta.",
+    "Inspeccione la respuesta, modifique los parámetros si es necesario y haga clic en los botones 'Copiar' o 'Descargar' para guardar los datos de la respuesta para consultarlos más tarde o compartirlos con su equipo."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué métodos HTTP admite este probador de API?",
+      "a": "La herramienta admite todos los métodos HTTP estándar, incluidos GET, POST, PUT, PATCH, DELETE, HEAD y OPTIONS. Puede seleccionar cualquiera de estos en el menú desplegable método junto a la entrada de URL. Esto cubre prácticamente todos los patrones de interacción de API que encontrará en API REST, puntos finales GraphQL (a través de POST) y escenarios de prueba de webhook."
+    },
+    {
+      "q": "¿Puedo enviar solicitudes autenticadas con tokens al portador o claves API?",
+      "a": "Sí, absolutamente. Puede agregar cualquier encabezado personalizado, incluido 'Autorización: Portador YOUR_TOKEN' o 'X-API-Key: YOUR_KEY'. El panel encabezados acepta cualquier par clave-valor, por lo que funciona con encabezados de autenticación básicos, esquemas de autenticación personalizados e incluso cookies. Solo asegúrese de que sus tokens se manejen con cuidado; dado que esto se ejecuta en el lado del cliente, permanecen en su máquina y nunca se transmiten a nuestros servidores."
+    },
+    {
+      "q": "¿Funciona con API que devuelven datos XML, CSV o binarios? ",
+      "a": "La herramienta detecta y formatea automáticamente las respuestas JSON muy bien con resaltado de sintaxis y secciones plegables. Para las respuestas XML, las muestra con formato básico. Las respuestas binarias, como imágenes o archivos PDF, se mostrarán como datos sin procesar o se pueden descargar directamente. Si necesita probar la carga de archivos, puede cambiar el tipo de cuerpo a datos de formulario y adjuntar archivos desde su sistema local."
+    },
+    {
+      "q": "¿Qué formatos de datos puedo enviar en el cuerpo de la solicitud?",
+      "a": "Puede enviar JSON (con resaltado de sintaxis), XML, datos de formulario codificados en URL, texto sin formato o datos binarios sin procesar. Cambie de formato con el selector de tipo de carrocería. Para las solicitudes POST a las API REST modernas, JSON es el formato más común. Para API más antiguas o envíos de formularios, use datos de formularios codificados en URL. Para cargar archivos, use la opción multiparte/form-data."
+    },
+    {
+      "q": "¿Están seguros mis datos y mi clave API al usar esta herramienta?",
+      "a": "Sí, completamente. Toda la herramienta se ejecuta en el lado del cliente en su navegador utilizando JavaScript. Nunca se envían datos de solicitud, encabezados, claves API o respuestas a nuestros servidores. Sus credenciales y datos de prueba permanecen completamente en su máquina local. No almacenamos registros, cookies ni datos de sesión. Es tan seguro como probar API desde su propio terminal, pero con una interfaz visual."
+    }
+  ],
+  "keywords": [
+    "probador de api",
+    "api rest",
+    "prueba http",
+    "prueba api"
+  ],
+  "seoTitle": "API Tester-Pruebe API REST en línea Gratis",
+  "seoDescription": "Prueba APIs REST directamente desde su navegador. Envía solicitudes GET, POST, PUT, DELETE con encabezados y cuerpo personalizados.",
+  "seoKeywords": "probador de API, prueba de API rest, prueba de API en línea, cliente http, alternativa de cartero, prueba de solicitud de api",
+  "examples": [
+    {
+      "input": "GET https://api.github.com/users/octocat",
+      "calculation": "Send HTTP GET → Parse JSON response → Display status, headers, body",
+      "result": "200 OK | Login: octocat | Name: The Octocat | Public repos: 8"
+    },
+    {
+      "input": "POST https://httpbin.org/post with JSON body {name:test}",
+      "calculation": "Set Content-Type: application/json → POST body → Parse response",
+      "result": "200 OK | Echoes back {name: test} with request metadata"
+    },
+    {
+      "input": "PUT https://httpbin.org/put with Authorization header",
+      "calculation": "Attach Bearer token → PUT request → Validate response",
+      "result": "200 OK | Confirms resource update with ETag"
+    }
+  ]
+}

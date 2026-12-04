@@ -1,0 +1,66 @@
+{
+  "title": "Word Cloud Generator",
+  "seoTitle": "Word Cloud Generator - Free Online Tool",
+  "seoDescription": "Create beautiful word clouds from your text. Customize colors, shapes, and fonts to visualize word frequency instantly.",
+  "seoKeywords": "word cloud generator, word cloud maker, text visualization, word frequency, tag cloud, word cloud creator, text cloud tool",
+  "intro": "Visualize the most important words in any text with this word cloud generator. Paste your text and it instantly creates a visual representation where the size of each word reflects how frequently it appears. The result is an at-a-glance view of what your text is really about -- the bigger the word, the more it matters in the content. Whether you are analyzing survey responses, visualizing keywords in an article, creating engaging visuals for presentations, or exploring themes in a book, word clouds reveal patterns that are hard to spot in raw text. You can customize colors, shapes, font styles, and exclude common stop words to get cleaner, more meaningful results.",
+  "whatIs": "A word cloud (also called a tag cloud) is a visual representation of text data where each word displayed is sized proportionally to its frequency in the source text. Words that appear more frequently are shown larger and bolder, while rare words appear smaller. This makes it easy to identify the most prominent themes, topics, or terms at a glance. The generator processes input text by splitting it into individual words, counting occurrences, filtering out common stop words (like the, is, at, which), and then rendering each word at a size scaled to its frequency. Advanced options include: custom color schemes, different layouts (spiral, horizontal, random), shape masks (render the cloud inside a custom shape), maximum word limits, and minimum frequency thresholds. Word clouds are used in content analysis, social media visualization, education, and presentation design.",
+  "howToUse": [
+    "Paste your text into the word cloud generator input area.",
+    "Customize your cloud: choose color scheme, layout style, and maximum number of words.",
+    "Toggle stop word removal on or off depending on whether you want common words filtered.",
+    "Click Generate to create your word cloud instantly.",
+    "Download the result as an image (PNG or SVG) for use in presentations, reports, or social media."
+  ],
+  "faq": [
+    {
+      "q": "What are stop words and should I remove them?",
+      "a": "Stop words are extremely common words that carry little meaningful content: the, is, at, which, and, or, but. These words appear in almost every English text and dominate your word cloud if included, pushing out more interesting terms. Removing them gives you a cleaner, more insightful visualization. The tool includes a standard stop word list but you can also add custom words to filter."
+    },
+    {
+      "q": "How many words should my cloud display?",
+      "a": "For most purposes, 50-100 words creates a readable, informative cloud. Too few words (under 20) may not capture enough variety. Too many words (over 200) creates a cluttered cloud where everything is small and hard to read. Start with 50 words and adjust up or down based on your text length and complexity."
+    },
+    {
+      "q": "Can I use word clouds for SEO analysis?",
+      "a": "Yes, word clouds are useful for quick visual analysis of keyword density. Paste a competitor article or your own content and see which terms appear most prominently. It is not a replacement for proper SEO tools, but it gives you an immediate visual sense of content focus and theme emphasis."
+    },
+    {
+      "q": "Do punctuation and capitalization affect the results?",
+      "a": "Yes. The tool normalizes text by default -- converting to lowercase and removing punctuation so that Word and word count as the same term. Be aware that this means acronyms and proper nouns may be lowercased. If case matters for your analysis, check whether the tool has a case-sensitive mode."
+    },
+    {
+      "q": "Can I create a word cloud inside a custom shape?",
+      "a": "Many word cloud tools support shape masks that render the words inside a silhouette -- a heart, a map, a logo outline. This creates visually striking images that combine data visualization with design. The shape determines where words are placed, with more words fitting in wider areas of the silhouette."
+    }
+  ],
+  "keywords": [
+    "word cloud generator",
+    "word cloud maker",
+    "text visualization tool",
+    "word frequency visualizer",
+    "tag cloud creator",
+    "word cloud online",
+    "text cloud generator",
+    "word map creator",
+    "visual word counter",
+    "keyword cloud",
+    "word frequency analysis",
+    "presentation visual",
+    "text analysis tool",
+    "word cloud design",
+    "word cloud download"
+  ],
+  "examples": [
+    {
+      "input": "Text: Data science data analysis data visualization science",
+      "calculation": "Count frequency then scale font size then position words",
+      "result": "data(3) largest, science(2) medium, analysis(1) small"
+    },
+    {
+      "input": "Custom shape: star with 50 words",
+      "calculation": "Detect boundaries then place words then clip overflow",
+      "result": "Star-shaped word cloud with top 50 frequent words"
+    }
+  ]
+}

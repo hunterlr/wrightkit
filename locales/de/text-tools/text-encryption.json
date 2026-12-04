@@ -1,0 +1,67 @@
+{
+  "title": "Textverschlüsselung und -entschlüsselung",
+  "seoTitle": "Textverschlüsselung und -entschlüsselung",
+  "seoDescription": "Kostenloses Online-Tool zur Textverschlüsselung und -entschlüsselung. Verschlüsseln Sie vertraulichen Text mit Passwortschutz mittels AES-256-Verschlüsselung.",
+  "seoKeywords": "Textverschlüsselung",
+  "intro": "Müssen Sie eine Nachricht verschlüsseln, damit nur der beabsichtigte Empfänger sie lesen kann? Mit diesem Textverschlüsselungstool können Sie Texte mit verschiedenen Chiffrierverfahren kodieren und dekodieren. Von klassischen Caesar-Chiffren bis zur modernen AES-Verschlüsselung können Sie lesbaren Text in Kauderwelsch verwandeln, der nur mit dem richtigen Schlüssel Sinn ergibt. Egal, ob Sie Grundlagen der Kryptographie vermitteln, Rätselspiele erstellen, sensible Notizen schützen oder einfach nur Spaß daran haben, geheime Nachrichten zu senden – dieses Tool macht Verschlüsselung ohne Programmierkenntnisse zugänglich. Geben Sie Ihren Text ein, wählen Sie eine Chiffre, geben Sie einen Schlüssel an und erhalten Sie sofort eine verschlüsselte Ausgabe. Die Entschlüsselung funktioniert auf die gleiche Weise in umgekehrter Reihenfolge – geben Sie den verschlüsselten Text mit demselben Schlüssel ein, um das Original wiederherzustellen.",
+  "whatIs": "Die Textverschlüsselung wandelt lesbaren Klartext mithilfe mathematischer Algorithmen und eines Schlüssels in unlesbaren Geheimtext um. Das Tool unterstützt mehrere Verschlüsselungsmethoden auf unterschiedlichen Sicherheitsstufen. Die Caesar-Chiffre verschiebt jeden Buchstaben um eine feste Anzahl von Positionen im Alphabet – einfach zu verstehen, aber trivial zu knacken. Die Vigenère-Chiffre verwendet ein Schlüsselwort, um unterschiedliche Verschiebungsbeträge anzuwenden, was sie schwerer zu knacken macht als Caesar. Die Base64-Kodierung ist keine echte Verschlüsselung, sondern wandelt Text in ein Format um, das ohne Dekodierung nicht lesbar ist. AES (Advanced Encryption Standard) ist ein moderner symmetrischer Verschlüsselungsalgorithmus, der weltweit zur Sicherung von Daten eingesetzt wird – er bietet echte Sicherheit bei Verwendung eines starken Schlüssels. Das Tool verarbeitet sowohl Verschlüsselung (Klartext in Geheimtext) als auch Entschlüsselung (Geheimtext zurück in Klartext). Für ernsthafte Sicherheitsanforderungen sollte immer AES mit einem starken, zufällig generierten Schlüssel verwendet werden. Die einfacheren Chiffren eignen sich hervorragend zum Lernen und für Rätsel, bieten jedoch keinen echten Schutz gegen entschlossene Angreifer.",
+  "howToUse": [
+    "Geben Sie den Text, den Sie verschlüsseln oder entschlüsseln möchten, in das Eingabefeld ein.",
+    "Wählen Sie Ihre Verschlüsselungsmethode: Caesar-Chiffre, Vigenere, Base64 oder AES.",
+    "Geben Sie Ihren Verschlüsselungsschlüssel oder den Schiebewert ein, abhängig von der gewählten Methode.",
+    "Klicken Sie auf 'Verschlüsseln', um den Text zu verschlüsseln, oder auf 'Entschlüsseln', um den Originaltext wiederherzustellen.",
+    "Kopieren Sie die Ausgabe und teilen Sie sie -- der Empfänger benötigt die gleiche Methode und den gleichen Schlüssel zum Entschlüsseln."
+  ],
+  "faq": [
+    {
+      "q": "Ist die von diesem Tool bereitgestellte Verschlüsselung sicher?",
+      "a": "Es kommt auf die von Ihnen gewählte Methode an. Die AES-Verschlüsselung mit einem starken Schlüssel ist wirklich sicher und wird von Regierungen und Banken verwendet. Caesar- und Vigenère-Chiffren sind nicht sicher -- sie können von jedem mit grundlegenden kryptografischen Kenntnissen in Sekunden geknackt werden. Verwenden Sie AES für alles Vertrauliche und betrachten Sie die klassischen Chiffren als Lernwerkzeuge oder für unterhaltsame Rätsel."
+    },
+    {
+      "q": "Was passiert, wenn ich meinen Verschlussschlüssel verliere?",
+      "a": "Bei AES-Verschlüsselung bedeutet der Verlust des Schlüssels, dass die Daten praktisch nicht wiederherstellbar sind. Es gibt keine Hintertür oder einen Master-Schlüssel. Das ist Absicht -- starke Verschlüsselung bedeutet, dass nur der Schlüsselinhaber entschlüsseln kann. Bei einfachen Chiffren wie Caesar können Sie alle möglichen Schlüssel (nur 25 Möglichkeiten bei Caesar) ausprobieren, um die Entschlüsselung mit Brute-Force zu erzwingen. Bewahren Sie Ihre Schlüssel stets sicher auf."
+    },
+    {
+      "q": "Kann ich Text in anderen Sprachen als Englisch verschlüsseln?",
+      "a": "Caesar- und Vigenère-Chiffren funktionieren am besten mit dem lateinischen Alphabet. Für andere Schriften verarbeiten Base64 und AES jeden Unicode-Text korrekt. Wenn Sie nicht-englischen Text verschlüsseln, verwenden Sie AES für beste Ergebnisse, da es auf Byte-Ebene und nicht auf bestimmten Zeichensätzen arbeitet."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Verschlüsselung und Verschlüsselung?",
+      "a": "Kodierung (wie Base64) wandelt Daten ohne geheimen Schlüssel in ein anderes Format um -- jeder kann sie dekodieren. Verschlüsselung erfordert einen Schlüssel, um die Transformation umzukehren und bietet echte Sicherheit. Bei der Kodierung geht es um Darstellung; bei der Verschlüsselung um Vertraulichkeit. Verlassen Sie sich nicht auf Base64, um vertrauliche Informationen zu schützen."
+    },
+    {
+      "q": "Kann ich dies zur Passwortspeicherung verwenden?",
+      "a": "Nein. Die Passwortspeicherung erfordert Einweg-Hash-Algorithmen (wie bcrypt oder Argon2), keine umkehrbare Verschlüsselung. Wenn Sie ein Passwort entschlüsseln können, kann das auch ein Angreifer, der Zugriff auf Ihr System erhält. Verwenden Sie für jede Anwendung, die Benutzeranmeldeinformationen speichert, eine ordnungsgemäße Passwort-Hashing."
+    }
+  ],
+  "keywords": [
+    "Textverschlüsselung",
+    "Textentschlüsselung",
+    "AES 256",
+    "Passwortverschlüsselung",
+    "geheimer Text",
+    "Chiffre",
+    "Datenschutz-Tool",
+    "sicherer Text",
+    "Nachricht verschlüsseln",
+    "Nachricht entschlüsseln",
+    "Krypto-Tool",
+    "private Verschlüsselung",
+    "Web-Krypto",
+    "Browser-Verschlüsselung",
+    "Textsicherheit"
+  ],
+  "disclaimer": "Verwenden Sie starke, eindeutige Passwörter für wichtige Daten. Wir können verlorene Passwörter oder verschlüsselten Text nicht wiederherstellen.",
+  "examples": [
+    {
+      "input": "Text: hello, Chiffre: Caesar-Verschiebung 3",
+      "calculation": "Verschiebe jeden Buchstaben um 3: h->k, e->h, l->o, o->r",
+      "result": "khoor"
+    },
+    {
+      "input": "Text: geheime Nachricht, Chiffre: Base64",
+      "calculation": "In Bytes umwandeln und dann Base64-kodieren",
+      "result": "c2VjcmV0IG1lc3NhZ2U="
+    }
+  ]
+}

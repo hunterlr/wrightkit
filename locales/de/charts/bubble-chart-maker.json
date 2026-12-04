@@ -1,0 +1,57 @@
+{
+  "title": "Blasendiagramm-Generator",
+  "seoTitle": "Blasendiagramm-Generator — Größen aus einer Werteliste",
+  "seoDescription": "Eine Werteliste wird zum Blasendiagramm: Jede Zeile wird ein Kreis, dessen Größe und Deckkraft mit der Zahl wachsen. Kostenlos, ohne Anmeldung.",
+  "seoKeywords": "Blasendiagramm Generator, Blasendiagramm online, Größen vergleichen, Kreisdiagramm Werte, Blasendiagramm kostenlos",
+  "quickAnswer": "Füge pro Zeile eine Beschriftung und einen Wert hinzu: Jede wird ein Kreis, der Radius wächst mit dem Wert und die Deckkraft ebenfalls, die Beschriftung steht unter der Blase. Die Positionen werden automatisch verteilt, sie kommen nicht aus x/y-Daten. Eine Zahl pro Blase, neu gezeichnet bei jedem Tastendruck.",
+  "intro": "Ein Blasendiagramm zeigt Größenordnungen über die Fläche statt über die Höhe, was viele Elemente auf einmal vergleichbar macht, ohne lange Achse. Tippe pro Zeile eine Beschriftung und einen Wert ein, und du bekommst einen Kreis pro Zeile, bemessen im Verhältnis zu seiner Zahl. Bei langen Listen und großen Unterschieden liest es sich schneller als ein Balkendiagramm, und es ist in einem Punkt ehrlich: Die Position jeder Blase bedeutet hier nichts, nur Größe und Beschriftung tragen Information.",
+  "whatIs": "Dieser Generator nimmt einen Wert pro Zeile und zeichnet einen Kreis pro Zeile. Der Radius ist der Wert geteilt durch den größten Wert, abgebildet auf 6 bis 25 Pixel, die größte Blase hat also immer dieselbe Größe, egal in welcher Einheit du rechnest; die Deckkraft steigt im selben Verhältnis von 0,4 auf 0,9, kleine Blasen sind dadurch heller, große kräftiger. Die Kreise werden aus einer festen Palette mit zehn Farben nach Zeilenreihenfolge gefüllt, jede Beschriftung steht unter ihrem Kreis. Die wichtige Einschränkung: Die Positionen entstehen aus einem festen Muster — jede Blase rückt um einen konstanten Schritt weiter und bleibt innerhalb der Fläche —, nicht aus den Daten. Ein echtes Blasendiagramm stellt drei Variablen dar (x, y und Größe), diese Seite hat aber nur eine Zahlenspalte und liest daher keine x/y-Koordinaten. Verstehe sie als Größenvergleich in Kreisen; brauchst du eine echte Darstellung mit zwei Variablen, nimm den Streudiagramm-Generator. Es gibt keine Legende, keinen Tooltip, keine Achsenbeschriftung und keinen Bildexport; das Diagramm ist eingebettetes SVG und wird bei jedem Tastendruck neu gezeichnet.",
+  "howToUse": [
+    "Trage eine Beschriftung und einen Wert ein und drücke Hinzufügen. Die Tabelle startet mit A, B, C und D.",
+    "Wiederhole das für jedes Element, das du vergleichen willst: Jede Zeile fügt einen Kreis hinzu, das Layout wird aus der ganzen Liste neu berechnet.",
+    "Ändere eine Beschriftung oder einen Wert in der Liste darunter, um die Blase wachsen oder schrumpfen zu sehen, und entferne ein Element mit ✕.",
+    "Lies die Größen ab: Der größte Wert wird mit dem maximalen Radius gezeichnet, alles andere proportional kleiner und heller.",
+    "Zum Aufbewahren mach einen Screenshot oder nutze den Druckdialog des Browsers — einen Download-Button gibt es nicht."
+  ],
+  "faq": [
+    {
+      "q": "Was bedeuten die Positionen der Blasen?",
+      "a": "Nichts. Die Positionen folgen einem festen Versatzmuster, damit sich die Blasen über die Fläche verteilen statt übereinanderzustapeln; aus deinen Daten stammen sie nicht. Nur Radius, Deckkraft und Beschriftung tragen Information. Darin liegt der Unterschied zu einem echten Blasendiagramm, das zusätzlich zur Größe einen x- und einen y-Wert pro Punkt braucht."
+    },
+    {
+      "q": "Wie wird die Größe berechnet?",
+      "a": "Radius = Wert ÷ größter Wert, abgebildet auf 6 bis 25 Pixel, mit Deckkraft von 0,4 bis 0,9 im selben Verhältnis. Der Maßstab ist relativ: Das Diagramm sieht mit 3, 5 und 9 gleich aus wie mit 3.000, 5.000 und 9.000. Lies die Zahlen, nicht den absoluten Durchmesser."
+    },
+    {
+      "q": "Kann ich x- und y-Koordinaten setzen?",
+      "a": "Nein, dieses Werkzeug hat einen Wert pro Zeile. Für eine echte Darstellung mit zwei Variablen öffne den Streudiagramm-Generator, der x/y-Paare verarbeitet. Für ein Diagramm, dessen Höhe der Wert ist, nimm den Balkendiagramm-Generator."
+    },
+    {
+      "q": "Warum wirken manche Blasen durchsichtig?",
+      "a": "Die Deckkraft wächst mit dem Wert: Die kleinste Blase wird mit 0,4 gezeichnet, die größte mit 0,9, sodass bei Überlappungen sichtbar bleibt, was darunter liegt. Das ist ein visueller Hinweis auf die Größenordnung, keine eigene Einstellung — einen Regler für Deckkraft gibt es nicht."
+    },
+    {
+      "q": "Kann ich Farben ändern oder das Bild exportieren?",
+      "a": "Die Farben folgen einer festen Palette mit zehn Tönen nach Zeilenreihenfolge und lassen sich in dieser Version nicht bearbeiten. Einen PNG- oder SVG-Export gibt es nicht; das Diagramm ist eingebettetes SVG, ein Screenshot oder das Drucken als PDF im Browser ist also der Weg zu einer Kopie."
+    }
+  ],
+  "examples": [
+    {
+      "input": "A 30, B 50, C 20, D 40 (die Standardzeilen)",
+      "calculation": "Der größte Wert 50 setzt den Maßstab, die Radien sind also 30/50, 50/50, 20/50 und 40/50 des Maximums",
+      "result": "B ist die größte und kräftigste Blase, C die kleinste und blasseste, jede Beschriftung steht unter ihrem Kreis"
+    },
+    {
+      "input": "Fünf Produkte: 120, 95, 240, 60, 300",
+      "calculation": "Größter Wert 300, das zweite Produkt mit 95 wird also bei 32 % des maximalen Radius gezeichnet",
+      "result": "Fünf Blasen in Blau, Rot, Grün, Bernstein und Violett; die 300er ist die größte, die 60er die kleinste"
+    }
+  ],
+  "keywords": [
+    "Blasendiagramm Generator",
+    "Blasendiagramm online",
+    "Größenvergleich",
+    "Kreisdiagramm Werte",
+    "Blasendiagramm kostenlos"
+  ]
+}

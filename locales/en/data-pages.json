@@ -1,0 +1,1697 @@
+{
+  "sip-vs-lumpsum-10-year-comparison": {
+    "title": "SIP vs Lumpsum: A 10-Year Comparison",
+    "seoTitle": "SIP vs Lumpsum: 10-Year Comparison Table",
+    "seoDescription": "A $500 monthly SIP and a $60,000 lump sum invest the same money over 10 years. Compare ending values at 6%, 8%, 10%, 12%, and 15% annual returns.",
+    "updated": "2026-10-28",
+    "intro": "Both strategies put $60,000 to work over ten years: a $500 monthly SIP contributes $60,000 across 120 months, while a lump sum invests $60,000 on day one. The table below shows what each is worth after ten years at five constant annual returns, rounded to the nearest dollar.",
+    "sections": [
+      {
+        "heading": "The two strategies at a glance",
+        "paragraphs": [
+          "The SIP invests $500 at the end of every month for 120 months. The lump sum invests the full $60,000 at the start.",
+          "Both examples use the same total contribution of $60,000. The only difference is when the money enters the market."
+        ]
+      },
+      {
+        "heading": "Results after 10 years",
+        "paragraphs": [
+          "Each column uses a constant annual return, compounded monthly for the SIP and annually for the lump sum. No fees, taxes, or withdrawals are included."
+        ],
+        "table": {
+          "caption": "Future value of $60,000 invested as a monthly SIP or as a lump sum",
+          "headers": [
+            "Annual return",
+            "SIP future value",
+            "Lump sum future value",
+            "Lump sum advantage"
+          ],
+          "rows": [
+            [
+              "6%",
+              "$81,940",
+              "$107,451",
+              "+$25,511"
+            ],
+            [
+              "8%",
+              "$91,473",
+              "$129,535",
+              "+$38,062"
+            ],
+            [
+              "10%",
+              "$102,422",
+              "$155,625",
+              "+$53,203"
+            ],
+            [
+              "12%",
+              "$115,019",
+              "$186,351",
+              "+$71,332"
+            ],
+            [
+              "15%",
+              "$137,609",
+              "$242,733",
+              "+$105,124"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why the lump sum leads in this table",
+        "paragraphs": [
+          "Every dollar of the lump sum is invested for the full ten years. The SIP's final contribution is invested for only one month, so on average its dollars spend less time compounding.",
+          "That advantage depends on the market rising steadily. If returns are negative early and strong later, regular contributions buy more units at lower prices, and the SIP can overtake the lump sum. A single constant return cannot model that path."
+        ]
+      },
+      {
+        "heading": "When a SIP still makes sense",
+        "paragraphs": [
+          "A SIP matches a monthly salary and does not require a large amount of cash up front. It also removes the need to time an entry point, which matters when the market is volatile.",
+          "A lump sum is only an option if the money already exists. Borrowing to invest a lump sum adds interest costs that are not included in this comparison."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "SIP contributions are made at the end of each month. Returns are constant for the whole period and compounded monthly. Figures are rounded to the nearest dollar and exclude fees, taxes, and inflation."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does a SIP always lose to a lump sum?",
+        "answer": "No. With a constant positive return, investing earlier wins. If the market falls during the contribution period, later SIP contributions buy more units and the SIP can overtake the lump sum."
+      },
+      {
+        "question": "What if the lump sum is invested later?",
+        "answer": "Delaying the lump sum reduces its time in the market. To model monthly contributions instead, use the SIP calculator."
+      },
+      {
+        "question": "Are these numbers guaranteed?",
+        "answer": "No. They are arithmetic results for a fixed return, not a forecast of any fund or market."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "sip-calculator",
+        "category": "finance",
+        "label": "SIP Calculator"
+      },
+      {
+        "slug": "lumpsum-calculator",
+        "category": "finance",
+        "label": "Lumpsum Calculator"
+      },
+      {
+        "slug": "mutual-fund-calculator",
+        "category": "finance",
+        "label": "Mutual Fund Calculator"
+      },
+      {
+        "slug": "cagr-calculator",
+        "category": "finance",
+        "label": "CAGR Calculator"
+      }
+    ],
+    "guide": {
+      "slug": "sip-vs-lumpsum",
+      "label": "SIP vs Lumpsum guide"
+    }
+  },
+  "loan-tenure-vs-total-interest": {
+    "title": "Loan Tenure vs Total Interest: $250,000 at 7%",
+    "seoTitle": "Loan Tenure vs Total Interest: $250,000 at 7%",
+    "seoDescription": "A 10-year and a 30-year term on a $250,000 loan at 7% differ by about $250,000 in interest. See the monthly payment and total cost for each tenure.",
+    "updated": "2026-10-28",
+    "intro": "Stretching a loan lowers the monthly payment but raises the total interest. The table shows a $250,000 loan at a fixed 7% annual rate over five common tenures, rounded to the nearest dollar.",
+    "sections": [
+      {
+        "heading": "How the payment is calculated",
+        "paragraphs": [
+          "The monthly payment uses the standard amortizing loan formula: EMI = P × r × (1 + r)^n / ((1 + r)^n − 1), where P is the loan amount, r is the monthly interest rate (0.07 / 12), and n is the number of monthly payments.",
+          "Each payment covers the interest due for that month and reduces the remaining balance by the rest, so the interest share falls over time."
+        ]
+      },
+      {
+        "heading": "Payment and total cost by tenure",
+        "paragraphs": [
+          "The loan amount and interest rate are identical in every row. Only the number of payments changes."
+        ],
+        "table": {
+          "caption": "$250,000 at 7% annual interest",
+          "headers": [
+            "Tenure",
+            "Monthly payment",
+            "Total paid",
+            "Total interest"
+          ],
+          "rows": [
+            [
+              "10 years",
+              "$2,903",
+              "$348,325",
+              "$98,325"
+            ],
+            [
+              "15 years",
+              "$2,247",
+              "$404,473",
+              "$154,473"
+            ],
+            [
+              "20 years",
+              "$1,938",
+              "$465,179",
+              "$215,179"
+            ],
+            [
+              "25 years",
+              "$1,767",
+              "$530,084",
+              "$280,084"
+            ],
+            [
+              "30 years",
+              "$1,663",
+              "$598,772",
+              "$348,772"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The trade-off",
+        "paragraphs": [
+          "Moving from a 30-year to a 10-year term raises the monthly payment from $1,663 to $2,903 — about $1,240 more each month — but cuts total interest from $348,772 to $98,325.",
+          "The shorter term saves roughly $250,000 in interest, but only if the higher payment fits comfortably in the budget. Missing payments costs far more than the interest saved."
+        ]
+      },
+      {
+        "heading": "Choosing a tenure",
+        "paragraphs": [
+          "Pick the shortest term whose payment you can cover in a bad month, not the best month. If income rises later, extra payments can shorten the loan without locking in a high required payment now.",
+          "The amortization schedule shows how each payment splits between interest and principal, which makes the cost of a longer term visible month by month."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "The rate stays fixed at 7% for the whole term. Payments are equal and made on time. Fees, insurance, taxes, and prepayments are excluded."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is a longer tenure always worse?",
+        "answer": "It costs more in total interest, but the required monthly payment is lower. A longer term can be safer if income is variable, and prepayments can reduce the interest later."
+      },
+      {
+        "question": "What happens if the rate is variable?",
+        "answer": "A variable rate changes the payment or the term when the benchmark moves. This table assumes a fixed rate for all five tenures."
+      },
+      {
+        "question": "How much does a 15-year term cost?",
+        "answer": "On this loan, $2,247 a month and $154,473 in total interest, which sits between the 10-year and 20-year results in the table."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "emi-calculator",
+        "category": "finance",
+        "label": "EMI Calculator"
+      },
+      {
+        "slug": "mortgage-calculator",
+        "category": "finance",
+        "label": "Mortgage Calculator"
+      },
+      {
+        "slug": "loan-amortization-calculator",
+        "category": "finance",
+        "label": "Amortization Schedule"
+      },
+      {
+        "slug": "home-loan-emi-calculator",
+        "category": "finance",
+        "label": "Home Loan EMI"
+      }
+    ],
+    "guide": {
+      "slug": "mortgage-payment-breakdown",
+      "label": "Mortgage payment breakdown guide"
+    }
+  },
+  "compound-interest-10000-over-30-years": {
+    "title": "Compound Interest: $10,000 Over 10, 20, and 30 Years",
+    "seoTitle": "Compound Interest Table: $10,000 at 5%, 7%, 10%",
+    "seoDescription": "$10,000 grows to $43,219 at 5% over 30 years, $76,123 at 7%, and $174,494 at 10%. See the full table for 10, 20, and 30 years.",
+    "updated": "2026-10-28",
+    "intro": "Compounding turns a modest starting balance into a much larger one, but the result depends heavily on time and rate. The table shows $10,000 left to compound annually at 5%, 7%, and 10% for 10, 20, and 30 years.",
+    "sections": [
+      {
+        "heading": "How the table is calculated",
+        "paragraphs": [
+          "Each figure is $10,000 × (1 + rate)^years, with interest added once a year and no additional contributions or withdrawals.",
+          "Monthly or daily compounding produces slightly higher balances at the same nominal rate, because interest starts earning interest sooner."
+        ],
+        "table": {
+          "caption": "$10,000 compounded annually, ending balance",
+          "headers": [
+            "Annual rate",
+            "10 years",
+            "20 years",
+            "30 years"
+          ],
+          "rows": [
+            [
+              "5%",
+              "$16,289",
+              "$26,533",
+              "$43,219"
+            ],
+            [
+              "7%",
+              "$19,672",
+              "$38,697",
+              "$76,123"
+            ],
+            [
+              "10%",
+              "$25,937",
+              "$67,275",
+              "$174,494"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Time and rate both matter",
+        "paragraphs": [
+          "At 5%, the balance grows by $26,930 between year 10 and year 30. At 10%, the same 20 extra years add $148,557.",
+          "Raising the rate from 5% to 7% adds $32,904 over 30 years. Raising it from 7% to 10% adds $98,371. Small rate differences become large ones when they compound for decades."
+        ]
+      },
+      {
+        "heading": "What the table does not include",
+        "paragraphs": [
+          "Taxes on interest, account fees, and inflation are excluded. Inflation reduces purchasing power, so a nominal balance of $43,219 in 30 years buys less than $43,219 today.",
+          "Regular contributions would change the result substantially. Use the compound interest calculator to add monthly or annual deposits."
+        ]
+      },
+      {
+        "heading": "Using these numbers",
+        "paragraphs": [
+          "Compare the rate on a savings account or bond with the table before assuming a balance will grow a certain way. A 5% return needs 30 years to roughly quadruple $10,000; a 10% return does it in about 15 years.",
+          "Past returns do not guarantee future ones, and a constant rate is a simplification. Treat the table as arithmetic, not a forecast."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How long does it take to double $10,000?",
+        "answer": "At 5% annual compounding it takes about 14.2 years, at 7% about 10.2 years, and at 10% about 7.3 years, following the rule of 72."
+      },
+      {
+        "question": "Does monthly compounding change the result much?",
+        "answer": "It raises the balance slightly at the same nominal rate, because interest is added twelve times a year instead of once."
+      },
+      {
+        "question": "Are the balances adjusted for inflation?",
+        "answer": "No. They are nominal balances. Inflation reduces what the money can buy in the future."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "compound-interest-calculator",
+        "category": "finance",
+        "label": "Compound Interest Calculator"
+      },
+      {
+        "slug": "cagr-calculator",
+        "category": "finance",
+        "label": "CAGR Calculator"
+      },
+      {
+        "slug": "savings-goal-calculator",
+        "category": "finance",
+        "label": "Savings Goal Calculator"
+      },
+      {
+        "slug": "inflation-calculator",
+        "category": "finance",
+        "label": "Inflation Calculator"
+      }
+    ],
+    "guide": {
+      "slug": "how-to-calculate-cagr",
+      "label": "CAGR guide"
+    }
+  },
+  "emi-rate-comparison-250000": {
+    "title": "EMI Rate Comparison: $250,000 Over 20 Years",
+    "seoTitle": "EMI Rate Comparison: $250,000 at 6% to 8%",
+    "seoDescription": "At 6% a $250,000 20-year loan costs $179,859 in interest; at 8% it costs $251,864. Compare monthly payments and total interest across five rates.",
+    "updated": "2026-10-28",
+    "intro": "A half-point change in the interest rate looks small on paper but compounds over 240 payments. The table compares a $250,000 loan over 20 years at five rates from 6% to 8%, rounded to the nearest dollar.",
+    "sections": [
+      {
+        "heading": "How the numbers are calculated",
+        "paragraphs": [
+          "The payment uses the amortizing loan formula: EMI = P × r × (1 + r)^n / ((1 + r)^n − 1), where P is $250,000, r is the annual rate divided by 12, and n is 240 monthly payments.",
+          "Each payment covers that month's interest and reduces the balance by the remainder, so the interest share falls over time."
+        ]
+      },
+      {
+        "heading": "Payment and total interest by rate",
+        "paragraphs": [
+          "Only the interest rate changes between rows."
+        ],
+        "table": {
+          "caption": "$250,000 over 20 years, fixed rate",
+          "headers": [
+            "Annual rate",
+            "Monthly payment",
+            "Total interest"
+          ],
+          "rows": [
+            [
+              "6%",
+              "$1,791",
+              "$179,859"
+            ],
+            [
+              "6.5%",
+              "$1,864",
+              "$197,344"
+            ],
+            [
+              "7%",
+              "$1,938",
+              "$215,179"
+            ],
+            [
+              "7.5%",
+              "$2,014",
+              "$233,356"
+            ],
+            [
+              "8%",
+              "$2,091",
+              "$251,864"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What a rate change costs",
+        "paragraphs": [
+          "Moving from 6% to 8% raises the monthly payment by $300 and adds $72,005 in total interest over the 20 years.",
+          "Each half-point step in this range adds roughly $17,500 to $18,500 in interest. That is why comparing offers by monthly payment alone hides the real cost."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "The rate stays fixed for the full term. Payments are equal and made on time. Fees, insurance, taxes, and prepayments are excluded."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does a 0.5% rate difference really matter?",
+        "answer": "On this loan it adds about $17,500 to $18,500 in total interest over 20 years, depending on where in the range the change happens."
+      },
+      {
+        "question": "Should I take a longer term to afford a higher rate?",
+        "answer": "A longer term lowers the monthly payment but adds interest. Compare the total cost of each option, not only the payment."
+      },
+      {
+        "question": "What if the rate is variable?",
+        "answer": "A variable rate changes the payment or the term when the benchmark moves. This table assumes a fixed rate for every row."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "emi-calculator",
+        "category": "finance",
+        "label": "EMI Calculator"
+      },
+      {
+        "slug": "mortgage-calculator",
+        "category": "finance",
+        "label": "Mortgage Calculator"
+      },
+      {
+        "slug": "loan-comparison-calculator",
+        "category": "finance",
+        "label": "Loan Comparison"
+      },
+      {
+        "slug": "loan-amortization-calculator",
+        "category": "finance",
+        "label": "Amortization Schedule"
+      }
+    ],
+    "guide": {
+      "slug": "mortgage-payment-breakdown",
+      "label": "Mortgage payment breakdown guide"
+    }
+  },
+  "sip-duration-comparison": {
+    "title": "SIP Duration: $500 a Month at 12% for 5 to 25 Years",
+    "seoTitle": "SIP Duration Comparison: 5 to 25 Years at 12%",
+    "seoDescription": "$500 a month at a constant 12% grows to $115,019 in 10 years and $494,628 in 20. See contributions, gains, and ending value from 5 to 25 years.",
+    "updated": "2026-10-28",
+    "intro": "A SIP's result depends heavily on how long it runs. The table keeps the monthly amount ($500) and the return (12% a year) fixed, and changes only the number of years.",
+    "sections": [
+      {
+        "heading": "How the table is calculated",
+        "paragraphs": [
+          "Each month's contribution compounds at 1% (12% a year divided by 12) until the end of the period. Contributions are made at the end of each month.",
+          "Future value = 500 × ((1 + 0.01)^n − 1) / 0.01, where n is the number of months."
+        ]
+      },
+      {
+        "heading": "Contributions, gains, and ending value",
+        "paragraphs": [
+          "The return is constant in every row; only the duration changes."
+        ],
+        "table": {
+          "caption": "$500 invested monthly at 12% a year",
+          "headers": [
+            "Years",
+            "Total invested",
+            "Future value",
+            "Gains"
+          ],
+          "rows": [
+            [
+              "5",
+              "$30,000",
+              "$40,835",
+              "$10,835"
+            ],
+            [
+              "10",
+              "$60,000",
+              "$115,019",
+              "$55,019"
+            ],
+            [
+              "15",
+              "$90,000",
+              "$249,790",
+              "$159,790"
+            ],
+            [
+              "20",
+              "$120,000",
+              "$494,628",
+              "$374,628"
+            ],
+            [
+              "25",
+              "$150,000",
+              "$939,423",
+              "$789,423"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why the last years matter most",
+        "paragraphs": [
+          "Going from 20 to 25 years adds $30,000 of contributions but $444,795 of ending value, because the existing balance keeps compounding.",
+          "Doubling the period from 10 to 20 years raises the ending value from $115,019 to $494,628 — about 4.3 times, while contributions only double."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "The return is a constant 12% a year, compounded monthly. Fees, taxes, and inflation are excluded. The monthly amount never changes."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is a 12% annual return realistic?",
+        "answer": "Equity returns vary widely by period and market. The table uses 12% as an arithmetic assumption, not a forecast."
+      },
+      {
+        "question": "How does a step-up SIP change the result?",
+        "answer": "Increasing the monthly amount over time raises both contributions and the ending value. This table keeps the contribution fixed."
+      },
+      {
+        "question": "What if I stop contributing?",
+        "answer": "The existing balance keeps compounding at the assumed rate, but no new money enters, so the result is lower than the table."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "sip-calculator",
+        "category": "finance",
+        "label": "SIP Calculator"
+      },
+      {
+        "slug": "step-up-sip-calculator",
+        "category": "finance",
+        "label": "Step-Up SIP"
+      },
+      {
+        "slug": "mutual-fund-calculator",
+        "category": "finance",
+        "label": "Mutual Fund Calculator"
+      },
+      {
+        "slug": "cagr-calculator",
+        "category": "finance",
+        "label": "CAGR Calculator"
+      }
+    ],
+    "guide": {
+      "slug": "sip-vs-lumpsum",
+      "label": "SIP vs Lumpsum guide"
+    }
+  },
+  "inflation-purchasing-power-10000": {
+    "title": "Inflation: What $10,000 Buys After 10, 20, and 30 Years",
+    "seoTitle": "Inflation Table: Purchasing Power of $10,000",
+    "seoDescription": "At 3% inflation, $10,000 buys what $7,441 buys today after 10 years, $5,537 after 20, and $4,120 after 30. Compare 2%, 3%, and 4%.",
+    "updated": "2026-10-28",
+    "intro": "Inflation reduces what a fixed amount of money can buy. The table shows the purchasing power of $10,000 after 10, 20, and 30 years at three inflation rates, expressed in today's dollars.",
+    "sections": [
+      {
+        "heading": "How purchasing power is calculated",
+        "paragraphs": [
+          "Purchasing power = 10,000 / (1 + i)^n, where i is the annual inflation rate and n is the number of years.",
+          "The result is what $10,000 would buy today, not the number of dollars in the account, which stays at $10,000."
+        ]
+      },
+      {
+        "heading": "Purchasing power over time",
+        "paragraphs": [
+          "A higher rate or a longer period reduces what the same amount buys."
+        ],
+        "table": {
+          "caption": "What $10,000 buys in today's dollars",
+          "headers": [
+            "Annual inflation",
+            "10 years",
+            "20 years",
+            "30 years"
+          ],
+          "rows": [
+            [
+              "2%",
+              "$8,203",
+              "$6,730",
+              "$5,521"
+            ],
+            [
+              "3%",
+              "$7,441",
+              "$5,537",
+              "$4,120"
+            ],
+            [
+              "4%",
+              "$6,756",
+              "$4,564",
+              "$3,083"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why one percentage point matters",
+        "paragraphs": [
+          "At 30 years, 2% inflation leaves $5,521 of purchasing power, 3% leaves $4,120, and 4% leaves $3,083. The gap between 2% and 4% is $2,438, or about a quarter of the original amount."
+        ]
+      },
+      {
+        "heading": "What this means for savings",
+        "paragraphs": [
+          "A savings rate below inflation loses purchasing power even when the balance grows. To increase real wealth, the after-tax return needs to exceed inflation.",
+          "This page is arithmetic, not financial advice; actual inflation varies by country and by what you buy."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "Inflation is constant for the whole period. Taxes, fees, and changes in spending patterns are excluded."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is 3% a realistic inflation rate?",
+        "answer": "Long-run averages differ by country and period. The table shows 2%, 3%, and 4% so you can compare rather than assume one number."
+      },
+      {
+        "question": "Does this include wage growth?",
+        "answer": "No. It models prices only, not income."
+      },
+      {
+        "question": "How can I protect purchasing power?",
+        "answer": "Assets or income that grow faster than inflation preserve purchasing power. The right choice depends on your situation and risk tolerance."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "inflation-calculator",
+        "category": "finance",
+        "label": "Inflation Calculator"
+      },
+      {
+        "slug": "compound-interest-calculator",
+        "category": "finance",
+        "label": "Compound Interest"
+      },
+      {
+        "slug": "savings-goal-calculator",
+        "category": "finance",
+        "label": "Savings Goal"
+      },
+      {
+        "slug": "retirement-calculator",
+        "category": "finance",
+        "label": "Retirement Calculator"
+      }
+    ]
+  },
+  "simple-vs-compound-interest-10000": {
+    "title": "Simple vs Compound Interest: $10,000 at 8%",
+    "seoTitle": "Simple vs Compound Interest: $10,000 at 8%",
+    "seoDescription": "Over 30 years, $10,000 at 8% grows to $34,000 with simple interest but $100,627 with annual compounding. See the 10, 20, and 30-year gap.",
+    "updated": "2026-10-28",
+    "intro": "Simple interest pays only on the original principal. Compound interest pays on principal plus previously earned interest, so the gap widens every year. The table compares both at 8% on $10,000.",
+    "sections": [
+      {
+        "heading": "The two formulas",
+        "paragraphs": [
+          "Simple interest: balance = P × (1 + r × t). Compound interest: balance = P × (1 + r)^t.",
+          "Here P is $10,000, r is 8% a year, and t is the number of years. Compounding happens once a year."
+        ]
+      },
+      {
+        "heading": "Results after 10, 20, and 30 years",
+        "paragraphs": [
+          "The difference is the value created by interest earning interest."
+        ],
+        "table": {
+          "caption": "$10,000 at 8% a year",
+          "headers": [
+            "Years",
+            "Simple interest",
+            "Compound interest",
+            "Difference"
+          ],
+          "rows": [
+            [
+              "10",
+              "$18,000",
+              "$21,589",
+              "$3,589"
+            ],
+            [
+              "20",
+              "$26,000",
+              "$46,610",
+              "$20,610"
+            ],
+            [
+              "30",
+              "$34,000",
+              "$100,627",
+              "$66,627"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why the gap grows",
+        "paragraphs": [
+          "Simple interest adds the same $800 every year. Compound interest adds 8% of a growing balance, so each year's interest is larger than the last.",
+          "After 30 years the compound balance is nearly three times the simple balance, even though the rate is identical."
+        ]
+      },
+      {
+        "heading": "Where each is used",
+        "paragraphs": [
+          "Some loans, bonds, and late-payment charges use simple interest. Savings accounts, reinvested dividends, and most long-term investments compound.",
+          "An amortizing loan uses a compounding formula even when its rate is quoted as an annual percentage rate."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "Compounding is annual, with no additional contributions or withdrawals. Taxes and fees are excluded."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which is better for savings?",
+        "answer": "Compound interest, all else equal, because earned interest also earns interest."
+      },
+      {
+        "question": "Do loans use simple or compound interest?",
+        "answer": "It depends on the product. Amortizing loans use a compounding formula, while some consumer and short-term loans quote simple interest."
+      },
+      {
+        "question": "What about monthly compounding?",
+        "answer": "Compounding more often than once a year produces a slightly higher balance at the same nominal rate."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "compound-interest-calculator",
+        "category": "finance",
+        "label": "Compound Interest"
+      },
+      {
+        "slug": "simple-interest-calculator",
+        "category": "finance",
+        "label": "Simple Interest"
+      },
+      {
+        "slug": "cagr-calculator",
+        "category": "finance",
+        "label": "CAGR Calculator"
+      },
+      {
+        "slug": "savings-goal-calculator",
+        "category": "finance",
+        "label": "Savings Goal"
+      }
+    ]
+  },
+  "mortgage-prepayment-savings-250000": {
+    "title": "Mortgage Prepayment: $200 Extra on a $250,000 Loan",
+    "seoTitle": "Mortgage Prepayment: $200 Extra on $250,000 at 7%",
+    "seoDescription": "Paying $200 extra each month on a $250,000 30-year mortgage at 7% clears it in 263 months and saves $109,800 in interest.",
+    "updated": "2026-10-28",
+    "intro": "Extra principal payments shorten a mortgage and cut the interest bill. The table compares the required payment on a $250,000 30-year loan at 7% with the same loan plus $200 a month, rounded to the nearest dollar.",
+    "sections": [
+      {
+        "heading": "How the comparison is calculated",
+        "paragraphs": [
+          "Each month, interest is charged on the remaining balance at 7% a year (0.5833% a month). The required payment is $1,663; the prepayment scenario pays $1,863.",
+          "The extra $200 goes entirely to principal, so the balance falls faster and the loan ends earlier."
+        ]
+      },
+      {
+        "heading": "Payoff time and total interest",
+        "paragraphs": [
+          "Both scenarios use the same rate and start date."
+        ],
+        "table": {
+          "caption": "$250,000 at 7% for 30 years",
+          "headers": [
+            "Scenario",
+            "Monthly payment",
+            "Payoff time",
+            "Total interest"
+          ],
+          "rows": [
+            [
+              "Required payment",
+              "$1,663",
+              "360 months (30 years)",
+              "$348,772"
+            ],
+            [
+              "+$200 a month",
+              "$1,863",
+              "263 months (21y 11m)",
+              "$238,973"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What the extra $200 buys",
+        "paragraphs": [
+          "The loan ends 97 months earlier and saves $109,800 in interest. The extra payments total $52,600 over the shortened term, so each extra dollar saves about two dollars of interest in this example.",
+          "The saving is largest in the early years, when most of each payment is interest."
+        ]
+      },
+      {
+        "heading": "Before you prepay",
+        "paragraphs": [
+          "Check whether the loan charges a prepayment penalty. Keep an emergency fund before sending extra money to the lender, and compare the 7% return from prepaying with the after-tax return of other uses for the cash.",
+          "Prepayment is not reversible; money paid into the loan cannot be taken back without refinancing or selling."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "The rate stays fixed at 7%. Extra payments start with the first payment, are made every month, and are applied to principal. Fees, insurance, and taxes are excluded."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How much interest does $200 extra save?",
+        "answer": "On this loan, $109,800 over the life of the mortgage, and the loan is paid off about eight years earlier."
+      },
+      {
+        "question": "Should I prepay or invest instead?",
+        "answer": "Prepaying earns a guaranteed return equal to the mortgage rate. Investing may earn more or less, and carries risk. Compare the after-tax numbers and keep an emergency fund first."
+      },
+      {
+        "question": "Do extra payments always go to principal?",
+        "answer": "Only if you instruct the lender. Otherwise the extra may be held as a future payment. Check your statement after the first extra payment."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "mortgage-calculator",
+        "category": "finance",
+        "label": "Mortgage Calculator"
+      },
+      {
+        "slug": "home-loan-prepayment-calculator",
+        "category": "finance",
+        "label": "Prepayment Calculator"
+      },
+      {
+        "slug": "emi-calculator",
+        "category": "finance",
+        "label": "EMI Calculator"
+      },
+      {
+        "slug": "loan-amortization-calculator",
+        "category": "finance",
+        "label": "Amortization Schedule"
+      }
+    ],
+    "guide": {
+      "slug": "mortgage-payment-breakdown",
+      "label": "Mortgage payment breakdown guide"
+    }
+  },
+  "down-payment-impact-400000": {
+    "title": "Down Payment Impact: $400,000 Home at 7%",
+    "seoTitle": "Down Payment Impact: $400,000 Home at 7%",
+    "seoDescription": "A 20% down payment on a $400,000 home cuts the loan to $320,000, lowers the payment by $266 a month versus 10% down, and saves $55,804 in interest.",
+    "updated": "2026-10-28",
+    "intro": "The down payment changes both the amount borrowed and the monthly payment. The table compares 5%, 10%, and 20% down on a $400,000 home at a fixed 7% rate over 30 years, rounded to the nearest dollar.",
+    "sections": [
+      {
+        "heading": "How the numbers are calculated",
+        "paragraphs": [
+          "The loan is the purchase price minus the down payment. The payment uses the standard formula with a monthly rate of 0.07 / 12 over 360 months.",
+          "The cash column is the down payment itself; closing costs are not included."
+        ]
+      },
+      {
+        "heading": "Cash, loan, payment, and interest",
+        "paragraphs": [
+          "The interest rate and term are identical in every row."
+        ],
+        "table": {
+          "caption": "$400,000 home at 7% for 30 years",
+          "headers": [
+            "Down payment",
+            "Cash needed",
+            "Loan amount",
+            "Monthly payment",
+            "Total interest"
+          ],
+          "rows": [
+            [
+              "5%",
+              "$20,000",
+              "$380,000",
+              "$2,528",
+              "$530,134"
+            ],
+            [
+              "10%",
+              "$40,000",
+              "$360,000",
+              "$2,395",
+              "$502,232"
+            ],
+            [
+              "20%",
+              "$80,000",
+              "$320,000",
+              "$2,129",
+              "$446,428"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What the extra cash buys",
+        "paragraphs": [
+          "Going from 10% to 20% down requires $40,000 more cash, lowers the monthly payment by $266, and saves $55,804 in interest over 30 years.",
+          "Going from 5% to 20% requires $60,000 more cash, lowers the payment by $399, and saves $83,706 in interest."
+        ]
+      },
+      {
+        "heading": "The PMI caveat",
+        "paragraphs": [
+          "Many lenders require private mortgage insurance when the down payment is below 20%. PMI is not included in this table and can add a significant monthly cost, which makes the lower down payment look better here than it is in practice.",
+          "Ask the lender for the PMI cost at each down payment level before comparing."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "Fixed 7% rate for 30 years, no PMI, no closing costs, and no prepayments. Property taxes and insurance are excluded."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is 20% down always better?",
+        "answer": "It avoids PMI and reduces interest, but it ties up cash. The right amount depends on the PMI cost, the rate, and how much emergency savings you keep."
+      },
+      {
+        "question": "How much does 10% versus 20% down save?",
+        "answer": "On this home, $266 a month and $55,804 in total interest, at the cost of $40,000 more cash up front."
+      },
+      {
+        "question": "Does a bigger down payment get a lower rate?",
+        "answer": "Sometimes. Lenders may price loans differently by loan-to-value ratio. This table assumes the same rate for every row."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "mortgage-calculator",
+        "category": "finance",
+        "label": "Mortgage Calculator"
+      },
+      {
+        "slug": "home-loan-affordability-calculator",
+        "category": "finance",
+        "label": "Affordability Calculator"
+      },
+      {
+        "slug": "property-purchase-cost-calculator",
+        "category": "finance",
+        "label": "Purchase Cost Calculator"
+      },
+      {
+        "slug": "emi-calculator",
+        "category": "finance",
+        "label": "EMI Calculator"
+      }
+    ],
+    "guide": {
+      "slug": "mortgage-payment-breakdown",
+      "label": "Mortgage payment breakdown guide"
+    }
+  },
+  "retirement-corpus-4-percent-rule": {
+    "title": "Retirement Corpus: The 4% Rule in Numbers",
+    "seoTitle": "Retirement Corpus: 4% Rule Table",
+    "seoDescription": "At a 4% withdrawal rate, $40,000 a year needs a $1,000,000 portfolio. See the corpus for $30,000–$60,000 and the monthly SIP needed to reach $1M.",
+    "updated": "2026-10-28",
+    "intro": "The 4% rule estimates a sustainable first-year withdrawal rate for a portfolio that must last about 30 years. The tables show the portfolio needed for different spending levels, and the monthly investment required to reach $1,000,000.",
+    "sections": [
+      {
+        "heading": "What the 4% rule says",
+        "paragraphs": [
+          "The rule comes from US historical returns: withdrawing 4% of the starting portfolio in year one, then adjusting the amount for inflation, lasted at least 30 years in most historical periods.",
+          "It is a planning shortcut, not a guarantee. Fees, taxes, a longer retirement, or a different asset mix change the result."
+        ]
+      },
+      {
+        "heading": "Portfolio needed by spending level",
+        "paragraphs": [
+          "The corpus is the annual spending divided by the withdrawal rate. A lower rate means a larger portfolio and more safety margin."
+        ],
+        "table": {
+          "caption": "Portfolio needed for a 30-year retirement",
+          "headers": [
+            "Annual spending",
+            "3.5% rate",
+            "4% rate",
+            "4.5% rate"
+          ],
+          "rows": [
+            [
+              "$30,000",
+              "$857,143",
+              "$750,000",
+              "$666,667"
+            ],
+            [
+              "$40,000",
+              "$1,142,857",
+              "$1,000,000",
+              "$888,889"
+            ],
+            [
+              "$50,000",
+              "$1,428,571",
+              "$1,250,000",
+              "$1,111,111"
+            ],
+            [
+              "$60,000",
+              "$1,714,286",
+              "$1,500,000",
+              "$1,333,333"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Monthly investment needed for $1,000,000",
+        "paragraphs": [
+          "The required monthly contribution falls sharply as the horizon lengthens, because each contribution has more time to compound."
+        ],
+        "table": {
+          "caption": "Monthly SIP needed to reach $1,000,000",
+          "headers": [
+            "Years",
+            "At 8% a year",
+            "At 10% a year"
+          ],
+          "rows": [
+            [
+              "20",
+              "$1,698",
+              "$1,317"
+            ],
+            [
+              "25",
+              "$1,051",
+              "$754"
+            ],
+            [
+              "30",
+              "$671",
+              "$442"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What the tables leave out",
+        "paragraphs": [
+          "Taxes on withdrawals, fund fees, and health costs are excluded. Inflation is assumed to be handled by the rule, not modeled separately.",
+          "Returns are constant in the SIP table; real markets deliver uneven returns, which is why the withdrawal rate matters more than the average return."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "Withdrawals are inflation-adjusted and must last 30 years. The SIP table assumes end-of-month contributions and constant returns with no fees or taxes."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is the 4% rule still safe?",
+        "answer": "It is a guideline based on US history, not a guarantee. Many planners now test 3.5%–4.5% depending on fees, horizon, and asset mix."
+      },
+      {
+        "question": "How much do I need for $40,000 a year?",
+        "answer": "About $1,000,000 at a 4% withdrawal rate, or $1,142,857 at 3.5%."
+      },
+      {
+        "question": "Does the rule include inflation?",
+        "answer": "Yes. The withdrawal amount is adjusted for inflation each year; the tables show the starting portfolio, not future withdrawals."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "retirement-calculator",
+        "category": "finance",
+        "label": "Retirement Calculator"
+      },
+      {
+        "slug": "sip-calculator",
+        "category": "finance",
+        "label": "SIP Calculator"
+      },
+      {
+        "slug": "swp-calculator",
+        "category": "finance",
+        "label": "SWP Calculator"
+      },
+      {
+        "slug": "compound-interest-calculator",
+        "category": "finance",
+        "label": "Compound Interest"
+      }
+    ]
+  },
+  "credit-card-emi-vs-personal-loan-100000": {
+    "title": "Credit Card EMI vs Personal Loan: ₹100,000 for 24 Months",
+    "seoTitle": "Credit Card EMI vs Personal Loan: ₹100,000 for 24 Months",
+    "seoDescription": "At 36% a year, a ₹100,000 credit card EMI costs ₹5,905 a month and ₹41,714 in interest. A 12% personal loan costs ₹4,707 and ₹12,976. Compare both.",
+    "updated": "2026-10-30",
+    "intro": "The same ₹100,000 repaid over 24 months can cost very different amounts depending on the interest rate. This comparison uses a 36% annual rate for the credit card EMI and 12% for the personal loan, with equal monthly payments and no fees.",
+    "sections": [
+      {
+        "heading": "How both EMIs are calculated",
+        "paragraphs": [
+          "Both products use the reducing-balance EMI formula: EMI = P × r × (1 + r)^n ÷ ((1 + r)^n − 1), where P is the amount borrowed, r is the monthly rate (annual rate ÷ 12 ÷ 100), and n is the number of months.",
+          "Each payment covers that month’s interest first; the rest reduces the balance. Because the credit card rate is three times higher, far more of each payment goes to interest."
+        ]
+      },
+      {
+        "heading": "Monthly payment and total cost",
+        "paragraphs": [
+          "Both loans are ₹100,000 over 24 months. Only the annual rate changes."
+        ],
+        "table": {
+          "caption": "₹100,000 over 24 months",
+          "headers": [
+            "Option",
+            "Annual rate",
+            "Monthly EMI",
+            "Total paid",
+            "Total interest"
+          ],
+          "rows": [
+            [
+              "Credit card EMI",
+              "36%",
+              "₹5,905",
+              "₹141,714",
+              "₹41,714"
+            ],
+            [
+              "Personal loan",
+              "12%",
+              "₹4,707",
+              "₹112,976",
+              "₹12,976"
+            ],
+            [
+              "Difference",
+              "—",
+              "₹1,197 more",
+              "₹28,737 more",
+              "₹28,737 more"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why the gap is so large",
+        "paragraphs": [
+          "Interest is charged on the outstanding balance every month. At 36% a year the monthly rate is 3%, so in the first month alone about ₹3,000 of the ₹5,905 payment is interest.",
+          "Doubling the rate does not double the interest cost over a fixed term — it raises it by more than three times here, because the balance stays higher for longer."
+        ]
+      },
+      {
+        "heading": "What to check before choosing",
+        "paragraphs": [
+          "Compare the annual percentage rate, not just the monthly EMI. Processing fees, GST on fees, late-payment charges, and prepayment penalties can change the real cost.",
+          "A credit card EMI usually keeps part of your credit limit blocked until the loan is repaid. A personal loan is a separate account, but applying creates a credit inquiry."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "Rates stay fixed for 24 months. Payments are equal and made on time. No processing fee, late fee, prepayment charge, or tax is included. Actual rates depend on the lender and the borrower’s credit profile."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is a credit card EMI always more expensive than a personal loan?",
+        "answer": "Not always. Promotional card EMIs can have low or zero interest, but they often carry a processing fee. Compare the total repayment and all fees, not only the headline rate."
+      },
+      {
+        "question": "Why does the example use 36% for the credit card?",
+        "answer": "It is an illustrative annual rate. Credit card interest commonly annualizes to a high figure when the monthly rate is multiplied by 12, but the actual rate depends on the card and the bank."
+      },
+      {
+        "question": "Can I prepay either loan?",
+        "answer": "It depends on the lender. Some personal loans allow prepayment after a lock-in period with a fee; card EMIs may convert the balance back to revolving credit. Check the terms before borrowing."
+      },
+      {
+        "question": "Does a personal loan affect my credit score?",
+        "answer": "Applying usually creates a hard inquiry, which can lower the score slightly. On-time payments then contribute positively. Missing payments on either product hurts the score."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "credit-card-emi-calculator",
+        "category": "finance",
+        "label": "Credit Card EMI Calculator"
+      },
+      {
+        "slug": "emi-calculator",
+        "category": "finance",
+        "label": "EMI Calculator"
+      },
+      {
+        "slug": "loan-comparison-calculator",
+        "category": "finance",
+        "label": "Loan Comparison Calculator"
+      }
+    ]
+  },
+  "car-loan-5-vs-7-years-25000": {
+    "title": "Car Loan: 5 vs 7 Years on $25,000 at 8%",
+    "seoTitle": "Car Loan: 5 vs 7 Years on $25,000 at 8%",
+    "seoDescription": "A 5-year car loan costs $507 a month and $5,415 in interest; a 7-year loan costs $390 a month but $7,731 in interest. Compare the monthly saving and the extra cost.",
+    "updated": "2026-10-30",
+    "intro": "A longer car loan lowers the monthly payment but keeps the balance above the car’s value for longer. This comparison uses $25,000 at a fixed 8% annual rate over 60 and 84 months.",
+    "sections": [
+      {
+        "heading": "How the payment is calculated",
+        "paragraphs": [
+          "The payment uses the standard amortizing formula: EMI = P × r × (1 + r)^n ÷ ((1 + r)^n − 1), with r = 0.08 ÷ 12 and n equal to 60 or 84 months.",
+          "The interest rate and amount are identical in both rows; only the number of payments changes."
+        ]
+      },
+      {
+        "heading": "Monthly payment and total cost",
+        "paragraphs": [
+          "A longer term spreads the same balance over more months."
+        ],
+        "table": {
+          "caption": "$25,000 at 8% annual interest",
+          "headers": [
+            "Term",
+            "Monthly payment",
+            "Total paid",
+            "Total interest"
+          ],
+          "rows": [
+            [
+              "5 years (60 months)",
+              "$507",
+              "$30,415",
+              "$5,415"
+            ],
+            [
+              "7 years (84 months)",
+              "$390",
+              "$32,731",
+              "$7,731"
+            ],
+            [
+              "Difference",
+              "$117 lower",
+              "$2,316 more",
+              "$2,316 more"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The equity problem",
+        "paragraphs": [
+          "Cars lose value quickly in the first years. With a 7-year loan, the remaining balance can stay above the resale value for longer, so selling or trading in early may leave a shortfall.",
+          "A larger down payment or a shorter term reduces that gap. Gap insurance covers the difference only in specific situations, such as a total loss."
+        ]
+      },
+      {
+        "heading": "When a longer term can make sense",
+        "paragraphs": [
+          "A lower required payment can protect a tight monthly budget, especially if income is variable. If cash flow improves, extra payments can shorten the loan without changing the contract.",
+          "Check whether the lender charges a prepayment penalty before relying on that option."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "Fixed 8% rate for the full term, equal monthly payments, no down payment, and no fees or insurance. Sales tax, registration, and trade-in value are excluded."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is a 7-year car loan always a bad idea?",
+        "answer": "It costs more in total interest and increases the risk of negative equity. It can still be reasonable if the lower payment is necessary and you plan to keep the car well beyond the loan term."
+      },
+      {
+        "question": "How much does the longer loan cost each month?",
+        "answer": "In this example the 7-year payment is about $117 lower, but total interest is about $2,316 higher over the life of the loan."
+      },
+      {
+        "question": "Should I choose a longer term and prepay?",
+        "answer": "It can work if the lender allows penalty-free prepayment. You keep the lower required payment as a safety margin and reduce interest when extra cash is available."
+      },
+      {
+        "question": "Does a larger down payment help?",
+        "answer": "Yes. It reduces the amount financed, the monthly payment, and the chance of owing more than the car is worth."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "car-loan-calculator",
+        "category": "finance",
+        "label": "Car Loan Calculator"
+      },
+      {
+        "slug": "vehicle-loan-calculator",
+        "category": "finance",
+        "label": "Vehicle Loan Calculator"
+      },
+      {
+        "slug": "loan-amortization-calculator",
+        "category": "finance",
+        "label": "Amortization Schedule"
+      }
+    ]
+  },
+  "emergency-fund-3-vs-6-months": {
+    "title": "Emergency Fund: 3 vs 6 Months of Expenses",
+    "seoTitle": "Emergency Fund: 3 vs 6 Months of Expenses",
+    "seoDescription": "An emergency fund of 3 months covers $9,000 of essential expenses at $3,000 a month; 6 months covers $18,000. See how to size and build the buffer.",
+    "updated": "2026-10-30",
+    "intro": "An emergency fund is measured in months of essential expenses, not months of income. At $3,000 a month of essentials, a 3-month fund is $9,000 and a 6-month fund is $18,000.",
+    "sections": [
+      {
+        "heading": "What counts as an essential expense",
+        "paragraphs": [
+          "Include rent or mortgage, utilities, groceries, insurance, minimum debt payments, transport, and necessary childcare. Exclude discretionary spending such as dining out, subscriptions, and travel.",
+          "Using essentials rather than full income keeps the target realistic without underfunding the months that matter."
+        ]
+      },
+      {
+        "heading": "Fund size by monthly essentials",
+        "paragraphs": [
+          "Multiply monthly essentials by the number of months you want to cover."
+        ],
+        "table": {
+          "caption": "Emergency fund target",
+          "headers": [
+            "Monthly essentials",
+            "3 months",
+            "6 months",
+            "12 months"
+          ],
+          "rows": [
+            [
+              "$2,000",
+              "$6,000",
+              "$12,000",
+              "$24,000"
+            ],
+            [
+              "$3,000",
+              "$9,000",
+              "$18,000",
+              "$36,000"
+            ],
+            [
+              "$4,000",
+              "$12,000",
+              "$24,000",
+              "$48,000"
+            ],
+            [
+              "$5,000",
+              "$15,000",
+              "$30,000",
+              "$60,000"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why 3 to 6 months is the common range",
+        "paragraphs": [
+          "Three months covers a short gap between jobs or a modest repair. Six months gives more room for a longer job search, a health event, or several costs arriving together.",
+          "Households with one income, variable freelance income, or dependants often aim for the higher end. Stable dual-income households may be comfortable with three months."
+        ]
+      },
+      {
+        "heading": "Where to keep the money",
+        "paragraphs": [
+          "The fund should be easy to reach within a day or two and should not be exposed to market swings. A savings account or a short-term deposit works for most people.",
+          "Keep it separate from everyday spending so a normal month does not quietly consume it."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "The figures are arithmetic targets based on essential monthly expenses. They do not account for taxes, existing debts, or the cost of specific events. Adjust the number of months to your household."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should I use income or expenses to size the fund?",
+        "answer": "Use essential expenses. If you lose income, you still need to cover the same core bills, and essentials are usually lower than take-home pay."
+      },
+      {
+        "question": "Is 3 months enough?",
+        "answer": "It covers a short interruption. If your income is variable, you support a household on one income, or your field takes time to re-enter, 6 months or more is safer."
+      },
+      {
+        "question": "Should I invest the emergency fund?",
+        "answer": "Only money you will not need in a downturn belongs in investments. The emergency fund should prioritize access and stability over return."
+      },
+      {
+        "question": "What if I cannot save six months right away?",
+        "answer": "Start with a small target such as one month of essentials, then add to it automatically each month. A partial fund is still useful."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "monthly-budget-planner",
+        "category": "finance",
+        "label": "Monthly Budget Planner"
+      },
+      {
+        "slug": "savings-goal-calculator",
+        "category": "finance",
+        "label": "Savings Goal Calculator"
+      },
+      {
+        "slug": "net-worth-calculator",
+        "category": "finance",
+        "label": "Net Worth Calculator"
+      }
+    ]
+  },
+  "salary-vs-inflation-50000": {
+    "title": "Salary vs Inflation: What $50,000 Buys After 5, 10, and 20 Years",
+    "seoTitle": "Salary vs Inflation: What $50,000 Buys After 5, 10, and 20 Years",
+    "seoDescription": "At 3% inflation, $50,000 buys $43,130 worth of goods after 5 years, $37,205 after 10, and $27,684 after 20. See the salary needed to keep pace.",
+    "updated": "2026-10-30",
+    "intro": "A salary that stays at $50,000 loses purchasing power every year prices rise. At 3% annual inflation, the same nominal salary buys about 45% less after 20 years.",
+    "sections": [
+      {
+        "heading": "How purchasing power is calculated",
+        "paragraphs": [
+          "Real value = nominal salary ÷ (1 + inflation)^years. A salary of $50,000 with 3% inflation is worth $50,000 ÷ 1.03^5 after five years, and so on.",
+          "The salary needed to keep pace compounds in the other direction: required salary = current salary × (1 + inflation)^years."
+        ]
+      },
+      {
+        "heading": "Purchasing power over time",
+        "paragraphs": [
+          "The nominal salary stays at $50,000 in this table; only its buying power changes."
+        ],
+        "table": {
+          "caption": "$50,000 salary at 3% annual inflation",
+          "headers": [
+            "Years",
+            "Real value in today’s money",
+            "Salary needed to keep pace"
+          ],
+          "rows": [
+            [
+              "0",
+              "$50,000",
+              "$50,000"
+            ],
+            [
+              "5",
+              "$43,130",
+              "$57,964"
+            ],
+            [
+              "10",
+              "$37,205",
+              "$67,196"
+            ],
+            [
+              "20",
+              "$27,684",
+              "$90,306"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why a 3% raise is not a real raise",
+        "paragraphs": [
+          "A 3% raise matches 3% inflation before tax. After tax, and after any increase in living costs, the gain can disappear.",
+          "To increase real purchasing power, the raise must exceed inflation. A 5% raise against 3% inflation leaves about 2% more buying power before tax."
+        ]
+      },
+      {
+        "heading": "What this means for planning",
+        "paragraphs": [
+          "Long-term budgets should assume prices rise. A fixed pension, a long-term fixed rent, or a salary that rarely changes all lose ground over decades.",
+          "Review the assumption when inflation moves. The gap between 2% and 4% inflation becomes large over 20 years."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "Inflation stays constant at 3% a year, the salary does not change, and taxes are excluded. Real inflation varies by country and by spending category."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is 3% a realistic inflation rate?",
+        "answer": "It is a common long-run planning assumption in many economies, but actual inflation varies. Try 2% and 4% as well to see the range."
+      },
+      {
+        "question": "Does this include taxes?",
+        "answer": "No. The table compares nominal salary with prices before tax. After-tax purchasing power depends on the tax system and deductions."
+      },
+      {
+        "question": "How can I protect my income?",
+        "answer": "Negotiate raises that at least match inflation, keep skills current, and avoid long commitments based on a salary that will not grow. Investments are not a guaranteed hedge."
+      },
+      {
+        "question": "Why does 20 years cut purchasing power by almost half?",
+        "answer": "Compounding works against cash. At 3%, prices rise by about 81% over 20 years, so $50,000 buys roughly 55% of what it did at the start."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "inflation-calculator",
+        "category": "finance",
+        "label": "Inflation Calculator"
+      },
+      {
+        "slug": "salary-calculator",
+        "category": "finance",
+        "label": "Salary Calculator"
+      },
+      {
+        "slug": "salary-hike-calculator",
+        "category": "finance",
+        "label": "Salary Hike Calculator"
+      }
+    ]
+  },
+  "fd-vs-sip-100000": {
+    "title": "FD vs SIP: ₹100,000 for 10 Years",
+    "seoTitle": "FD vs SIP: ₹100,000 for 10 Years",
+    "seoDescription": "₹100,000 in a 7% quarterly FD matures at about ₹200,160. The same amount as a ₹833 monthly SIP at 12% ends near ₹193,616 — without any return guarantee.",
+    "updated": "2026-10-30",
+    "intro": "A fixed deposit and a systematic investment plan both turn ₹100,000 into a larger sum, but they carry different risks. This comparison uses a 7% quarterly-compounded FD and a 12% assumed SIP return over 10 years.",
+    "sections": [
+      {
+        "heading": "How the two outcomes are calculated",
+        "paragraphs": [
+          "FD maturity = principal × (1 + rate ÷ 4)^(4 × years), because interest compounds quarterly.",
+          "SIP future value uses the annuity-due formula: FV = monthly amount × ((1 + i)^n − 1) ÷ i × (1 + i), where i is the monthly rate and n is the number of months. The ₹100,000 is spread as ₹833 a month for 120 months."
+        ]
+      },
+      {
+        "heading": "Maturity value after 10 years",
+        "paragraphs": [
+          "Both start with ₹100,000 in total. The SIP return is an assumption, not a promise."
+        ],
+        "table": {
+          "caption": "₹100,000 over 10 years",
+          "headers": [
+            "Option",
+            "Assumed return",
+            "Total invested",
+            "End value",
+            "Gain"
+          ],
+          "rows": [
+            [
+              "Fixed deposit",
+              "7% compounded quarterly",
+              "₹100,000",
+              "₹200,160",
+              "₹100,160"
+            ],
+            [
+              "SIP",
+              "12% assumed annual return",
+              "₹100,000",
+              "₹193,616",
+              "₹93,616"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why the higher rate does not win here",
+        "paragraphs": [
+          "The SIP money is invested gradually. Only the first instalments earn a full 10 years of return; later instalments earn less, so the average time in the market is about five years.",
+          "The FD earns on the full ₹100,000 from day one. That is why a 7% FD can finish slightly ahead of a 12% SIP assumption over this period."
+        ]
+      },
+      {
+        "heading": "Risk, liquidity, and tax",
+        "paragraphs": [
+          "FD returns are fixed if held to maturity, and bank deposits are subject to deposit-insurance limits. SIP returns depend on the market and can be negative over short periods.",
+          "FD interest is taxed as income as it accrues. SIP gains are taxed when units are redeemed, and the treatment depends on the fund and holding period."
+        ]
+      },
+      {
+        "heading": "Assumptions",
+        "paragraphs": [
+          "The FD rate stays at 7% for 10 years. The SIP earns a constant 12% every year, which no market guarantees. Fees, exit loads, and taxes are excluded from both end values."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is a SIP better than an FD?",
+        "answer": "Not automatically. An FD is predictable; a SIP has higher expected return but no guarantee. The right choice depends on when you need the money and how much volatility you can accept."
+      },
+      {
+        "question": "Why is the SIP end value lower despite a higher rate?",
+        "answer": "Because the money enters monthly rather than all at once. The average investment period is about half the total duration, which reduces compounding."
+      },
+      {
+        "question": "What if I invest the full ₹100,000 as a lump sum instead?",
+        "answer": "A lump-sum market investment at 12% would compound on the full amount for 10 years and would end higher than the SIP in this example — but with full market risk from day one."
+      },
+      {
+        "question": "Are FD rates fixed for 10 years?",
+        "answer": "Only if you book a 10-year FD at that rate. Renewal rates can be lower or higher, so the assumption matters."
+      }
+    ],
+    "relatedTools": [
+      {
+        "slug": "fd-rd-calculator",
+        "category": "finance",
+        "label": "FD / RD Calculator"
+      },
+      {
+        "slug": "sip-calculator",
+        "category": "finance",
+        "label": "SIP Calculator"
+      },
+      {
+        "slug": "lumpsum-calculator",
+        "category": "finance",
+        "label": "Lumpsum Calculator"
+      },
+      {
+        "slug": "compound-interest-calculator",
+        "category": "finance",
+        "label": "Compound Interest Calculator"
+      }
+    ],
+    "guide": {
+      "slug": "sip-vs-lumpsum",
+      "label": "SIP vs lumpsum guide"
+    }
+  }
+}

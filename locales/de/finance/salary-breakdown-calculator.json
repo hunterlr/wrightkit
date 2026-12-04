@@ -1,0 +1,79 @@
+{
+  "title": "Gehaltsaufschlüsselungsrechner",
+  "seoTitle": "Gehaltsaufschlüsselungsrechner — Monatsgehalt nach Prozentanteilen aufteilen",
+  "seoDescription": "Monatsgehalt brutto und vier Prozentsätze eingeben — Grundgehalt, Positionszulage, Leistungsanteil, Zulagen — und jeden Betrag samt Summe sehen.",
+  "seoKeywords": "Gehaltsaufteilung Rechner, Gehaltsstruktur, Grundgehalt Prozent, Positionszulage, Leistungszulage, Gehaltsbestandteile, Monatsgehalt aufteilen, Zulagenrechner",
+  "intro": "Geben Sie ein Monatsgehalt und vier Prozentsätze ein, und der Rechner zeigt, wie viel Geld hinter jedem Teil der Gehaltsstruktur steckt: Grundgehalt, Positionszulage, Leistungsanteil und Zulagen. Jeder Teil ist einfach Gehalt × Prozentsatz, und die untere Zeile addiert die vier Beträge wieder zusammen, damit Sie sehen, ob die Prozentsätze das Ganze abdecken. Es ist ein Aufteilungsrechner, kein Lohnprogramm: Es wird nichts abgezogen, keine Steuersätze angewendet und kein nationales Regelwerk unterstellt. Wenn Ihre Abrechnung auf einem festen Verhältnis zwischen Grundgehalt und dem Rest beruht, ist das der schnellste Weg, die Rechnung zu prüfen.",
+  "whatIs": "Ein Gehaltsaufteilung-Rechner zerlegt einen Gehaltsbetrag in benannte Teile. Die vier Felder sind die, die in prozentbasierten Gehaltsstrukturen am häufigsten vorkommen: Grundgehalt (der feste Sockel), Positionszulage (ein Zuschlag nach Grade oder Funktion), Leistungsanteil (der Teil, der mit Zielen schwankt) und Zulagen (feste Beträge etwa für Wohnen, Fahrt oder Verpflegung). Jeder Teil wird einzeln als Gehalt × Prozentsatz / 100 berechnet, und die Summenzeile addiert die vier Ergebnisse. Genau diese Zeile ist der Punkt: Die Prozentsätze geben Sie vor, deshalb ergeben sie oft nicht 100 — eine Gehaltsmischung, die nur für den variablen Teil genannt wurde, eine Zulage, die in manchen Monaten ausgesetzt ist, oder schlicht ein Tippfehler. Der Rechner normalisiert Ihre Zahlen nie, um sie passend zu machen: Summieren sich die Teile auf 95 % des Gehalts, zeigt die Summenzeile 95 %, und die Zeile über dem Knopf sagt es vorab. Was er nicht tut, ist ebenso wichtig: Er zieht keine Lohnsteuer, keine Sozialabgaben und keine Rentenbeiträge ab, kennt keine nationalen Abrechnungsregeln, rechnet keine Währungen um und weiß nicht, was Ihr Arbeitgeber unter „Positionszulage“ versteht. Die Bezeichnungen sind allgemeine Konventionen; wenn Ihr Vertrag sie anders definiert, tragen Sie die erhaltenen Prozentsätze ein und lesen Sie die Beträge, nicht die Wörter.",
+  "howToUse": [
+    "Monatsgehalt brutto in der Währung eingeben, die neben dem Feld steht",
+    "Für jeden Teil den Prozentsatz eintragen — die Voreinstellung 60 / 15 / 15 / 10 ist nur ein Beispiel, ersetzen Sie sie durch Ihre Struktur",
+    "Die Zeile unter den Feldern beachten: Ergeben die vier Prozentsätze nicht 100 %, wird die Summe vor der Berechnung angezeigt",
+    "Auf Aufteilung berechnen klicken — jeder Teil erscheint mit Betrag und dem eingegebenen Prozentsatz",
+    "Die Summenzeile prüfen und bei Bedarf mit Kopieren die ganze Aufteilung in eine Nachricht oder Tabelle übernehmen"
+  ],
+  "faq": [
+    {
+      "q": "Warum ergeben meine vier Teile nicht mein Gehalt?",
+      "a": "Weil die vier Prozentsätze nicht 100 ergeben. Jeder Teil wird als Gehalt × eigener Prozentsatz berechnet, und der Rechner skaliert Ihre Eingabe nie um, um eine Übereinstimmung zu erzwingen: Eine Mischung aus 60 / 15 / 15 / 5 lässt also 5 % des Gehalts unverteilt. Meist ist genau das die gesuchte Information — dasselbe Signal, das eine Abrechnung gibt, wenn ein Bestandteil fehlt."
+    },
+    {
+      "q": "Was bedeuten Grundgehalt, Position, Leistung und Zulage hier?",
+      "a": "Es sind allgemeine Bezeichnungen für die vier üblichen Teile einer prozentbasierten Gehaltsstruktur: ein fester Sockel, ein Zuschlag nach Funktion oder Grade, ein zielabhängiger variabler Teil und feste Zulagen. Die Definitionen unterscheiden sich je nach Arbeitgeber und Land, betrachten Sie die Namen also als Platzhalter. Die Rechnung bleibt gleich: Jeder Teil ist Ihr Gehalt mal dem eingegebenen Prozentsatz."
+    },
+    {
+      "q": "Werden Steuern, Rente oder Sozialversicherung abgezogen?",
+      "a": "Nein. Die Eingabe ist ausdrücklich brutto, und es wird kein Abzug vorgenommen: keine Lohnsteuer, keine Renten-, Kranken- oder Arbeitslosenversicherung. Für ein Netto teilen Sie das Gehalt hier auf und ziehen die Abgaben anschließend mit einem Lohn- oder Steuerrechner ab."
+    },
+    {
+      "q": "Kann ich statt eines Monatsgehalts ein Jahrespaket eingeben?",
+      "a": "Ja. Das Feld heißt monatlich, die Berechnung ist aber rein proportional: Mit einem Jahresbetrag erhalten Sie den Jahresbetrag jedes Teils. Beachten Sie nur, dass das Ergebnis das Währungssymbol ohne Einheit trägt — notieren Sie die verwendete Basis, bevor Sie es weitergeben."
+    },
+    {
+      "q": "Welche Gehaltsstrukturen sehen so aus?",
+      "a": "In Japan, Korea, Taiwan und Teilen Südostasiens ist die Angabe von Grundgehalt plus Positions- und Leistungszulagen üblich, und viele Industriebetriebe veröffentlichen eine feste Gehaltsmischung je Grade. Der Rechner unterstellt keine dieser Regeln: Er wendet nur Ihre Prozentsätze an und eignet sich damit für jeden Arbeitgeber, der Vergütung als Verhältnis ausdrückt."
+    }
+  ],
+  "disclaimer": "Dieser Rechner multipliziert ausschließlich das eingegebene Gehalt mit den eingegebenen Prozentsätzen. Er wendet keine Steuersätze, Sozialabgaben, Rentenbeiträge oder Abrechnungsregeln eines Landes an, und die Bezeichnungen der Bestandteile sind allgemein — maßgeblich sind die Definitionen in Ihrem Vertrag oder auf Ihrer Abrechnung.",
+  "keywords": [
+    "Gehaltsaufteilung Rechner",
+    "Gehaltsstruktur",
+    "Grundgehalt Prozent",
+    "Positionszulage",
+    "Leistungszulage",
+    "Gehaltsbestandteile",
+    "Monatsgehalt aufteilen",
+    "Zulagenrechner",
+    "Gehaltsmischung",
+    "Bruttogehalt Aufschlüsselung",
+    "Vergütungsstruktur",
+    "Gehaltsanteile berechnen"
+  ],
+  "quickAnswer": "Monatsgehalt brutto und den Prozentsatz jedes Teils eingeben — Grundgehalt, Position, Leistung, Zulage — und der Rechner zeigt jeden Betrag und die Summe. Er multipliziert und addiert nur: keine Steuern, keine Abzüge, und ergeben die vier Prozentsätze nicht 100 %, sagt er es vor der Berechnung.",
+  "examples": [
+    {
+      "input": "Gehalt 20.000 | Grund 60 % | Position 15 % | Leistung 15 % | Zulage 10 %",
+      "calculation": "20.000×0,60=12.000; ×0,15=3.000; ×0,15=3.000; ×0,10=2.000; Summe 20.000",
+      "result": "Grund 12.000 + Position 3.000 + Leistung 3.000 + Zulage 2.000 = 20.000 (100 %)"
+    },
+    {
+      "input": "Gehalt 20.000 | Grund 60 % | Position 15 % | Leistung 15 % | Zulage 5 %",
+      "calculation": "Prozentsätze ergeben 95 % → 12.000 + 3.000 + 3.000 + 1.000 = 19.000",
+      "result": "Summe 19.000: 1.000 des Gehalts ist keinem Teil zugeordnet"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/de/finance/salary-calculator/",
+      "label": "Gehaltsrechner"
+    },
+    {
+      "href": "/de/finance/income-tax-calculator/",
+      "label": "Einkommensteuerrechner"
+    },
+    {
+      "href": "/de/finance/emi-calculator/",
+      "label": "EMI-Rechner"
+    }
+  ]
+}

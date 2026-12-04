@@ -1,0 +1,72 @@
+{
+  "title": "Bullets to Paragraph Converter",
+  "seoTitle": "Bullets to Paragraph Converter — Turn a List into a Paragraph",
+  "seoDescription": "Paste one item per line and get a single paragraph back. Bullets and numbers are stripped, items are joined with spaces, commas, semicolons or full stops, and the result copies in one click.",
+  "seoKeywords": "bullets to paragraph, bullet converter, list to paragraph, bullet points to text, paragraph generator, list converter tool",
+  "intro": "Paste a list — one item per line — and get it back as one block of text. The converter removes the bullet and numbering markers and joins the items with whichever separator you pick: spaces for a continuous flow, commas or semicolons to keep the items countable, or full stops to make each point its own sentence. Nothing is rewritten. The words stay yours, which is what you want when the list is a summary you still have to stand behind — meeting notes, slide bullets, feature lists, outline points.",
+  "whatIs": "A bullets to paragraph converter does one narrow job: it takes a vertical list and returns the same text as horizontal prose. Each line loses its leading marker — dashes, asterisks, bullet characters, or numbers like 1. and 2) — and the remaining text is joined with the separator you selected. Space mode reads as a continuous sentence, comma and semicolon modes keep the items countable, and sentence mode puts a full stop between them and capitalises each one. What the tool does not do is invent transitions: it never inserts words like furthermore or in addition, never reorders your points, and never changes your wording, so the result is only as coherent as the list you pasted. In practice that is the useful behaviour — the paragraph keeps your meaning, and you add the connective tissue yourself where it is actually needed. Typical uses: turning slide bullets or outline notes into a first draft, flattening a checklist into an email paragraph, or stripping formatting you copied out of a document or spreadsheet.",
+  "howToUse": [
+    "Paste your list into the box, one item per line — text copied from a document, spreadsheet or slide deck works as it is",
+    "Bullet characters, dashes and numbers like 1. or 2) are removed automatically; blank lines are ignored",
+    "Pick a separator: Space, Comma, Semicolon, or Sentence for full stops between the items",
+    "The paragraph appears under the box and updates as you type — there is no Convert button",
+    "Click Copy to put the result on your clipboard"
+  ],
+  "faq": [
+    {
+      "q": "Does it add transition words like furthermore or in addition?",
+      "a": "No. The converter only removes list markers and joins the items; it does not generate, rewrite or reorder text. If you need connective phrases, add them after copying — that also keeps the tone under your control rather than the tool's."
+    },
+    {
+      "q": "Does it handle numbered lists?",
+      "a": "Yes. Markers such as 1., 2) and a) are stripped, as are dashes, asterisks and bullet characters. What remains is the text of each item, so a numbered procedure can be flattened into prose in one pass."
+    },
+    {
+      "q": "Which separator should I choose?",
+      "a": "Space when the items are short fragments that should read as one flowing sentence, comma or semicolon when you still want the items to stay distinguishable, and Sentence when every item is already a complete sentence and you want a normal paragraph with full stops."
+    },
+    {
+      "q": "Is my text uploaded anywhere?",
+      "a": "No. The conversion runs in your browser and nothing is sent to a server. That is also why there is no history or saved output — copy what you need before closing the tab."
+    },
+    {
+      "q": "Why does the output still need editing?",
+      "a": "Because joining sentences is not writing. Order, repetition and missing context are not fixed by punctuation. Treat the output as a draft: read it once for meaning, then add the transitions and the detail your reader needs."
+    }
+  ],
+  "keywords": [
+    "bullets to paragraph",
+    "bullet converter",
+    "list to paragraph",
+    "bullet points to prose",
+    "paragraph from bullets",
+    "list to text converter",
+    "bullet list converter",
+    "paragraph generator",
+    "text converter tool",
+    "notes to paragraph",
+    "bullet point remover",
+    "list transformation",
+    "structured to prose",
+    "content converter",
+    "writing format tool"
+  ],
+  "quickAnswer": "Paste one item per line, choose a separator — space, comma, semicolon or sentence — and the list becomes a single paragraph. Bullet and number markers are removed, the wording is never changed, and the result copies in one click.",
+  "formula": [
+    "item = line.trim(); strip leading [• * - –] and [1. 2) a)]; drop empty lines",
+    "space / comma / semicolon → items.join(separator), first letter capitalised",
+    "sentence → items.map(capitalise).join('. ') + '.'"
+  ],
+  "examples": [
+    {
+      "input": "• Faster checkout\n• Lower shipping cost\n• Better tracking",
+      "calculation": "Strip • from 3 lines → join with \", \"",
+      "result": "Faster checkout, lower shipping cost, better tracking"
+    },
+    {
+      "input": "1. Draft the agenda\n2. Send it to the team\n3. Collect questions",
+      "calculation": "Strip 1. 2. 3. → join with \". \" → capitalise each item",
+      "result": "Draft the agenda. Send it to the team. Collect questions."
+    }
+  ]
+}

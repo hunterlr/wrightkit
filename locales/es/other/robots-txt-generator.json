@@ -1,0 +1,67 @@
+{
+  "title": "Robots.generador de txt",
+  "seoTitle": "Robots.generador de txt",
+  "seoDescription": "Genere archivos robots.txt amigables para SEO para cualquier sitio web. Cree directivas adecuadas de robots.txt para controlar el comportamiento de rastreo",
+  "seoKeywords": "generador de robots.txt",
+  "intro": "El archivo robots.txt es una de las primeras cosas que los rastreadores de motores de búsqueda miran cuando visitan tu sitio web, y si lo configuras incorrectamente, puedes bloquear accidentalmente tus mejores páginas para que no aparezcan en los resultados de búsqueda. Nuestro generador de robots.txt te ayuda a crear un archivo correctamente formateado sin necesidad de memorizar la sintaxis ni preocuparte por errores tipográficos que lo arruinen todo. Solo selecciona qué motores de búsqueda permitir o bloquear, especifica qué carpetas excluir, señala tu sitemap y obtén un archivo robots.txt listo para subir en segundos. Sin necesidad de codificación, sin adivinar el formato.",
+  "whatIs": "Un generador de robots.txt es una herramienta que crea el archivo robots.txt — un archivo de texto simple colocado en el directorio raíz de su sitio web que indica a los rastreadores de motores de búsqueda a qué páginas pueden acceder y a cuáles no. El archivo sigue el Protocolo de Exclusión de Robots, un estándar ampliamente respetado utilizado por Google, Bing, Yahoo y prácticamente todos los demás motores de búsqueda. El archivo robots.txt funciona como un conjunto de instrucciones: puede indicar a todos los bots que no accedan a ciertos directorios, bloquear bots específicos de todo su sitio, o permitir todo excepto algunas carpetas privadas. El archivo utiliza una sintaxis sencilla con directivas como User-agent (a qué bot se está dirigiendo), Disallow (rutas a bloquear), Allow (rutas a permitir) y Sitemap (dónde se encuentra su mapa del sitio). Configurar este archivo correctamente es importante porque un error puede tener consecuencias graves. Un error tipográfico en una línea Disallow podría bloquear accidentalmente todo su sitio de Google. Por otro lado, un robots.txt bien configurado puede evitar que contenido delgado o duplicado sea indexado, reducir la carga del servidor por rastreo excesivo y mantener áreas privadas como paneles de administración fuera de los resultados de búsqueda.",
+  "howToUse": [
+    "Elige tu política de acceso predeterminada — si deseas permitir que todos los bots exploren tu sitio o comenzar con un enfoque más restrictivo.",
+    "Agregue reglas específicas para bots de motores de búsqueda individuales si desea diferentes niveles de acceso para Google, Bing u otros rastreadores.",
+    "Especifique qué directorios o tipos de archivos desea bloquear para que no sean rastreados, como carpetas de administración, áreas privadas o secciones de contenido duplicado.",
+    "Añade la URL de tu sitemap para ayudar a los motores de búsqueda a descubrir e indexar tus páginas importantes de manera más eficiente.",
+    "Copia el contenido generado de robots.txt y súbelo al directorio raíz de tu sitio web, luego pruébalo usando la herramienta de prueba de robots.txt de Google Search Console."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué sucede si no tengo un archivo robots.txt?",
+      "a": "Sin un archivo robots.txt, todos los rastreadores de motores de búsqueda asumen que pueden rastrear todo en tu sitio. Para la mayoría de los sitios web pequeños, esto está bien — solo significa que Google y Bing intentarán indexar todo lo que puedan encontrar. Sin embargo, si tienes áreas privadas, páginas duplicadas o URLs generadas dinámicamente que crean contenido de baja calidad, esos también se indexarán. Tener al menos un robots.txt básico que apunte a tu sitemap se considera una buena práctica."
+    },
+    {
+      "q": "¿Puede robots.txt evitar que las personas vean mis páginas?",
+      "a": "No — robots.txt solo instruye a los rastreadores de motores de búsqueda. No bloquea a los visitantes humanos ni impide que alguien acceda directamente a una URL. Si necesitas mantener las páginas verdaderamente privadas, utiliza protección con contraseña o autenticación. Cualquiera puede ver tu archivo robots.txt visitando yourdomain.com/robots.txt, así que no confíes en él para ocultar información sensible o URLs de páginas secretas."
+    },
+    {
+      "q": "¿Bloquear una página en robots.txt la eliminará de Google?",
+      "a": "Bloquear una página en robots.txt evita que Google la rastree, pero no garantiza su eliminación. Si Google ya ha indexado la página, la URL podría seguir apareciendo en los resultados de búsqueda sin descripción. Para eliminar una página de los resultados de búsqueda rápidamente, usa la herramienta de eliminación de Google Search Console o agrega una metaetiqueta noindex a la página. Para obtener el resultado más limpio, utiliza tanto noindex como una solicitud de eliminación juntos."
+    },
+    {
+      "q": "¿Cómo sé si mi robots.txt está funcionando?",
+      "a": "Usa la herramienta de prueba de robots.txt de Google Search Console — te muestra exactamente cómo Googlebot interpreta tu archivo y señala cualquier error de sintaxis o problemas. También puedes probar URLs específicas para ver si están bloqueadas o permitidas. Bing Webmaster Tools ofrece un probador similar. Revisar regularmente asegura que tus reglas funcionen como se espera y no se hayan roto por ediciones."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre robots.txt y una etiqueta noindex?",
+      "a": "Robots.txt indica a los rastreadores que no visiten una página en absoluto, mientras que una metaetiqueta noindex permite el rastreo pero indica a los motores de búsqueda que no incluyan la página en los resultados. La diferencia clave es que robots.txt bloquea el acceso al contenido de la página durante el rastreo, lo que significa que Google podría no ver una etiqueta noindex si robots.txt está bloqueando la página primero. Para una exclusión garantizada de los resultados de búsqueda, usa una etiqueta noindex en la página misma."
+    }
+  ],
+  "keywords": [
+    "generador de robots.txt",
+    "creador de archivos robots.txt",
+    "archivo robots.txt",
+    "reglas de rastreo de motores de búsqueda",
+    "reglas de desautorización de rastreadores",
+    "sitemap robots.txt",
+    "herramienta de presupuesto de rastreo",
+    "reglas de user-agent",
+    "exclusión de robots",
+    "bloquear rastreadores",
+    "archivo robots para SEO",
+    "directivas de rastreadores",
+    "robots y sitemap XML",
+    "reglas de rastreo del sitio",
+    "evitar la indexación en buscadores"
+  ],
+  "disclaimer": "Robots.txt es una solicitud a los rastreadores, no un mecanismo de seguridad. Los bots maliciosos pueden ignorar las directivas de robots.txt por completo. El contenido sensible debe protegerse con autenticación en lugar de robots.txt. Siempre verifique que su robots.txt funcione correctamente utilizando las herramientas de prueba de motores de búsqueda después de la implementación.",
+  "examples": [
+    {
+      "input": "Allow: all, Sitemap: yes",
+      "calculation": "Generar User-agent: *, luego sin Disallow, luego directiva Sitemap",
+      "result": "User-agent: *  Disallow:  Sitemap: https://example.com/sitemap.xml"
+    },
+    {
+      "input": "Desautorizar: /admin y /private",
+      "calculation": "Bloquear las rutas admin y private, luego permitir el resto",
+      "result": "User-agent: estrella  Desautorizar: /admin  Desautorizar: /private  Permitir: /"
+    }
+  ]
+}

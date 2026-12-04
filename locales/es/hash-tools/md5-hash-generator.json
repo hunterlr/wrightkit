@@ -1,0 +1,54 @@
+{
+  "title": "Generador de Hash MD5",
+  "seoTitle": "Generador de Hash MD5",
+  "seoDescription": "Herramienta de desarrollador gratuita de generación de hash MD5 en línea. Genere sumas de verificación MD5 de cualquier texto al instante.",
+  "seoKeywords": "Generador MD5, Hash MD5, Suma de verificación MD5, Resumen del mensaje, Hash de 128 bits, Integridad de archivos",
+  "intro": "Genere valores hash MD5 instantáneamente desde cualquier entrada de texto. El MD5 (Algoritmo de Resumen de Mensajes 5) produce un valor hash de 128 bits comúnmente utilizado para la verificación de integridad de datos y generación de sumas de verificación. Aunque MD5 ya no se considera seguro para fines criptográficos debido a vulnerabilidades de colisión conocidas, sigue siendo ampliamente utilizado en aplicaciones no críticas de seguridad, como verificaciones de integridad de archivos, claves de caché y huellas digitales rápidas de datos. Nuestra herramienta gratuita basada en navegador calcula hashes MD5 localmente—sus datos nunca abandonan su dispositivo, lo que garantiza total privacidad para entradas sensibles.",
+  "whatIs": "MD5 (Message Digest Algorithm 5) es una función hash criptográfica que produce un valor hash de 128 bits (16 bytes), generalmente representado como un número hexadecimal de 32 caracteres. Diseñado por Ronald Rivest en 1991, MD5 fue una de las funciones hash más utilizadas en los primeros protocolos de seguridad de Internet, sistemas de verificación de archivos y esquemas de firma digital. El algoritmo procesa los datos de entrada en bloques de 512 bits a través de cuatro rondas de funciones no lineales, cada una empleando una operación lógica diferente. En 2004, Xiaoyun Wang y sus colegas demostraron ataques de colisión prácticos contra MD5, rompiendo efectivamente sus garantías de seguridad para firmas digitales y validación de certificados. A pesar de estas vulnerabilidades, MD5 sigue siendo útil para tareas no criptográficas como verificar descargas de archivos, generar claves de caché de base de datos, detectar corrupción de datos y crear identificadores únicos para almacenamiento direccionable por contenido. Nuestra implementación utiliza la API SubtleCrypto del navegador para un cálculo eficiente.",
+  "howToUse": [
+    "Abra el Generador de Hash MD5 en su navegador: no requiere instalación, registro ni cuenta.",
+    "Escriba o pegue su texto en el área de entrada, o suba un archivo usando la zona de arrastrar y soltar o el botón de selección de archivos.",
+    "El hash MD5 se calcula instantáneamente mientras escribes y se muestra en el campo de salida en formato hexadecimal.",
+    "Alternar entre salida en mayúsculas y minúsculas usando el selector de mayúsculas/minúsculas para que coincida con su formato de destino.",
+    "Haga clic en el botón de copiar para copiar el valor hash MD5 generado a su portapapeles para uso inmediato.",
+    "Compare el hash de salida con un checksum MD5 conocido para verificar la integridad del archivo o la consistencia de los datos."
+  ],
+  "faq": [
+    {
+      "q": "¿Sigue siendo seguro usar MD5?",
+      "a": "MD5 ya no se considera criptográficamente seguro. Desde 2004, los investigadores han demostrado ataques de colisión prácticos que producen dos entradas diferentes con el mismo hash MD5, lo que lo hace inadecuado para firmas digitales, certificados SSL o almacenamiento de contraseñas. Sin embargo, MD5 sigue siendo aceptable para aplicaciones no relacionadas con la seguridad, como la verificación de integridad de archivos, la generación de claves de caché, la detección de corrupción accidental de datos y la creación de checksums para la validación de transferencia de datos donde la manipulación intencionada no es una preocupación."
+    },
+    {
+      "q": "¿Cuál es la longitud de un hash MD5?",
+      "a": "Un hash MD5 siempre tiene una longitud de 128 bits (16 bytes), independientemente del tamaño de la entrada. Normalmente se representa como una cadena hexadecimal de 32 caracteres (cada carácter hexadecimal representa 4 bits). Por ejemplo, el hash MD5 de una cadena vacía es d41d8cd98f00b204e9800998ecf8427e, que contiene exactamente 32 caracteres hexadecimales. La longitud fija de salida es una propiedad fundamental de las funciones hash y es lo que las hace útiles para la verificación de integridad de datos."
+    },
+    {
+      "q": "¿Dónde se sigue usando MD5 hoy en día?",
+      "a": "MD5 sigue utilizándose en varios contextos no criptográficos: Git, el sistema de control de versiones, usa MD5 (junto con SHA-1) para la identificación de objetos; muchas plataformas de intercambio de archivos proporcionan checksums MD5 para verificar la integridad de las descargas; las bases de datos usan MD5 para generar claves de caché; algunos sistemas de autenticación heredados dependen de hashes MD5 de contraseñas (aunque deberían migrarse); y los sistemas de almacenamiento direccionable por contenido usan MD5 para generar identificadores únicos de contenido. En todos los contextos sensibles a la seguridad, MD5 debe reemplazarse con SHA-256 o algoritmos más fuertes."
+    },
+    {
+      "q": "¿Puedo revertir un hash MD5 para obtener los datos originales?",
+      "a": "No, MD5 es una función unidireccional — no se puede revertir para recuperar la entrada original. Sin embargo, los atacantes pueden usar tablas rainbow (bases de datos de hash precomputados) y técnicas de fuerza bruta para encontrar entradas que produzcan un hash dado, especialmente para valores cortos o comunes. Esta es la razón por la que MD5 nunca debe usarse para almacenar contraseñas. Para fines de verificación, los hashes se comparan con valores recién calculados en lugar de descifrarse."
+    }
+  ],
+  "keywords": [
+    "MD5",
+    "resumen de mensaje",
+    "hash de 128 bits",
+    "suma de verificación",
+    "integridad de archivos",
+    "generador de hash"
+  ],
+  "examples": [
+    {
+      "input": "Texto: \"hello\"",
+      "calculation": "MD5(\"hello\")",
+      "result": "5d41402abc4b2a76b9719d911017c592"
+    },
+    {
+      "input": "Texto: \"WrightKit\"",
+      "calculation": "MD5(\"WrightKit\")",
+      "result": "4a9f6ba3b797c04007d80f8918c8ad82"
+    }
+  ]
+}

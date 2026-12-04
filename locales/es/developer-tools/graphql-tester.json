@@ -1,0 +1,60 @@
+{
+  "title": "Probador GraphQL",
+  "intro": "Pruebe y depure consultas GraphQL al instante con nuestro probador GraphQL en línea gratuito. Escriba, valide y ejecute consultas y mutaciones GraphQL en cualquier punto final GraphQL con una interfaz limpia y amigable para el desarrollador. Esta herramienta proporciona resaltado de sintaxis, autocompletado, introspección de esquemas, compatibilidad con variables de consulta e informes detallados de errores. Ya sea que esté aprendiendo GraphQL, desarrollando una API GraphQL o depurando problemas de producción, este probador agiliza su flujo de trabajo. Las características incluyen historial de consultas, encabezados personalizables, formato de respuesta y la capacidad de explorar el esquema de la API de forma interactiva. Perfecto para desarrolladores frontend que consumen API GraphQL, desarrolladores backend que crean resolutores e ingenieros de control de calidad que validan el comportamiento de la API.",
+  "whatIs": "GraphQL Tester es un IDE interactivo basado en la web para escribir, validar y ejecutar consultas y mutaciones GraphQL. Se conecta a cualquier punto final GraphQL a través de HTTP o WebSocket y proporciona un entorno de desarrollo integral similar a GraphiQL o Postman. Las características clave incluyen: resaltado de sintaxis en tiempo real con análisis compatible con GraphQL y detección de errores, autocompletado basado en el esquema introspectado del punto final, una vista de panel dividido con editor de consultas a la izquierda y respuesta JSON formateada a la derecha, compatibilidad con variables de consulta y nombres de operaciones, configuración de encabezados HTTP para autenticación y encabezados personalizados, explorador de documentación de esquemas que muestra todos los tipos, campos, consultas, mutaciones y suscripciones, historial de consultas con la capacidad de volver a ejecutar consultas recientes y formato de respuesta con vista de árbol JSON plegable. La herramienta realiza una introspección del esquema del punto final en la conexión para proporcionar información de tipo y validación precisas.",
+  "howToUse": [
+    "Abra el probador GraphQL en su navegador; no se requiere instalación ni cuenta.",
+    "Ingrese la URL del punto final GraphQL en la barra de direcciones en la parte superior de la interfaz.",
+    "Configure los encabezados HTTP necesarios, como tokens de autorización o Tipo de contenido,para su punto final.",
+    "Haga una introspección del esquema haciendo clic en la pestaña Documentos o Esquema para explorar los tipos, consultas y mutaciones disponibles.",
+    "Escriba su consulta GraphQL en el panel del editor: use la finalización automática y el resaltado de sintaxis para crear consultas precisas.",
+    "Agregue las variables de consulta necesarias en el panel variables, luego haga clic en el botón Ejecutar para enviar la solicitud y ver la respuesta formateada."
+  ],
+  "faq": [
+    {
+      "q": "¿Es gratuito el probador GraphQL?",
+      "a": "Sí, esta herramienta es de uso completamente gratuito con consultas ilimitadas, no se requiere una cuenta y no hay funciones premium. Puede realizar pruebas con cualquier punto final de GraphQL, examinar esquemas y utilizar todas las funciones de depuración sin restricciones de costo o uso."
+    },
+    {
+      "q": "¿Admite todas las funciones de GraphQL?",
+      "a": "Sí, el probador admite consultas, mutaciones, suscripciones, fragmentos, fragmentos en línea, directivas, variables, alias y toda la sintaxis estándar de GraphQL. También admite consultas de introspección de esquemas y exploración de documentación. Las conexiones WebSocket son compatibles con las pruebas de suscripción en tiempo real."
+    },
+    {
+      "q": "¿Qué métodos de autenticación son compatibles?",
+      "a": "Puede agregar cualquier encabezado HTTP necesario para la autenticación, incluidos tokens de portador, claves API en encabezados, cookies y esquemas de autorización personalizados. Los encabezados se almacenan localmente en su navegador y se envían con cada solicitud. Recomendamos utilizar puntos finales específicos del entorno y nunca comprometer credenciales al control de versiones."
+    },
+    {
+      "q": "¿Puedo realizar pruebas con puntos finales locales o privados?",
+      "a": "Sí, puede conectarse a puntos finales localhost (http://localhost:4000/graphql) y cualquier punto final accesible a la red. Para las API privadas detrás de VPN o firewalls, asegúrese de que la herramienta se esté ejecutando en una máquina con acceso de red al punto final. Algunos navegadores pueden bloquear contenido mixto (HTTP de páginas HTTPS)."
+    },
+    {
+      "q": "¿Cómo funciona el autocompletado?",
+      "a": "La finalización automática utiliza la consulta de introspección del punto final para obtener la definición completa del esquema. Comprende todos los tipos, campos, argumentos, enumeraciones y tipos de entrada definidos en el esquema. Las sugerencias de escritura anticipada aparecen a medida que escribe, mostrando los nombres de los campos con sus descripciones y los tipos de argumentos esperados."
+    },
+    {
+      "q": "¿Están seguros mis datos API al usar esta herramienta?",
+      "a": "Todas las consultas se envían directamente desde su navegador al punto final GraphQL; la herramienta actúa como un cliente y no actúa como proxy ni almacena sus datos. Ningún contenido de consulta, encabezados o respuestas se almacenan en ningún servidor. La herramienta puede almacenar la URL y los encabezados de su punto final localmente en su navegador para mayor comodidad, pero estos datos nunca abandonan su dispositivo."
+    }
+  ],
+  "keywords": [
+    "graphql",
+    "probador de consultas",
+    "cliente graphql",
+    "graphql"
+  ],
+  "seoTitle": "Probador GraphQL",
+  "seoDescription": "Pruebe consultas GraphQL y mutaciones en línea. Envíe solicitudes a cualquier punto final GraphQL con variables y encabezados.",
+  "seoKeywords": "probador graphql, cliente graphql, prueba graphql en línea, consulta graphql, alternativa graphql playground",
+  "examples": [
+    {
+      "input": "Query: { user(id:1) { name email posts { title } } }",
+      "calculation": "Parse query AST → Validate schema → Execute resolver → Return JSON",
+      "result": "{user:{name:John,email:john@x.com,posts:[{title:Hello}]}}"
+    },
+    {
+      "input": "Mutation: createUser(input:{name:Alice}) { id }",
+      "calculation": "Validate input → Run mutation resolver → Insert record → Return new ID",
+      "result": "{createUser:{id:42}}"
+    }
+  ]
+}

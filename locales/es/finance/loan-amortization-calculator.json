@@ -1,0 +1,60 @@
+{
+  "title": "Calculadora de Amortización de Préstamos",
+  "seoTitle": "Calculadora de Amortización de Préstamos",
+  "quickAnswer": "Introduce el importe del préstamo, el tipo y el plazo para ver cada pago mensual dividido entre capital e intereses, además del saldo pendiente tras cada pago.",
+  "seoDescription": "Vea el cronograma de amortización completo para cualquier préstamo. Realice un seguimiento de cómo cada pago se divide entre capital e intereses a lo largo",
+  "seoKeywords": "cronograma de amortización, amortización de préstamo, calendario de pagos, desglose del préstamo, capital vs intereses",
+  "intro": "¿Está solicitando una hipoteca, un préstamo para automóvil o un préstamo personal y quiere entender exactamente cómo se divide cada uno de sus pagos mensuales entre capital e intereses? Nuestra Calculadora de Amortización de Préstamos le ofrece un desglose completo pago por pago de todo el plazo de su préstamo, mostrándole con precisión cuánto de cada cuota se destina a reducir su saldo versus cuánto va al prestamista como interés. Esto es invaluable para cualquiera que quiera ver el costo real del préstamo a lo largo del tiempo, entender por qué los pagos iniciales parecen apenas tocar el capital, o planificar pagos anticipados estratégicos que pueden ahorrar miles en intereses totales. Ya sea que esté comparando ofertas de préstamos de diferentes bancos, considerando refinanciar su hipoteca existente, o simplemente quiera claridad sobre dónde va su dinero cada mes, esta herramienta le ofrece un calendario de amortización completo que puede revisar o exportar en solo unos segundos.",
+  "whatIs": "Un cronograma de amortización de préstamos es una tabla detallada que desglosa cada pago individual durante la vida del préstamo, mostrando exactamente qué parte de cada pago cubre los intereses y qué parte reduce el saldo de capital pendiente. En los primeros años de un préstamo típico, como una hipoteca a 30 años, la gran mayoría de cada pago mensual se destina a intereses en lugar de capital. Por ejemplo, en una hipoteca de 300,000 dólares al 6 por ciento de interés anual durante 30 años, el primer pago mensual de aproximadamente 1,799 dólares incluye cerca de 1,500 dólares en intereses y solo 299 dólares para el capital. A medida que el préstamo madura y el saldo de capital se reduce, la parte de intereses disminuye y la parte de capital crece, por lo que en los últimos años casi todo el pago se destina a reducir el saldo. Esto sucede porque los intereses se calculan sobre el capital restante cada mes, por lo que a medida que ese saldo baja, el cargo por intereses también baja. El interés total pagado durante todo el plazo de esa hipoteca de 300,000 dólares sería de aproximadamente 347,515 dólares, que es en realidad más que el monto original del préstamo. Comprender esta dinámica es crucial para tomar decisiones sobre pagos anticipados, refinanciamiento y selección del plazo del préstamo.",
+  "howToUse": [
+    "Ingrese el monto total del préstamo o el saldo principal que está pidiendo prestado, que es la cifra inicial a partir de la cual se derivarán todos los cálculos de amortización.",
+    "Ingrese la tasa de interés anual ofrecida por su prestamista, asegurándose de usar la tasa anual nominal en lugar de la TAE si ambas cifras se muestran por separado.",
+    "Especifique el plazo del préstamo en años o meses según lo que use su prestamista, ya que incluso pequeñas diferencias en la duración del plazo pueden afectar significativamente el interés total pagado.",
+    "Opcionalmente, agregue cualquier monto de pago mensual adicional que planee hacer por encima de la cuota requerida para ver cuánto más rápido pagaría el préstamo y cuánto interés ahorraría.",
+    "Revise el cronograma de amortización completo que muestra cada pago desglosado en sus componentes de capital e intereses, junto con el saldo restante después de cada cuota.",
+    "Observe los totales resumidos para todo el plazo del préstamo, incluido el capital total pagado, los intereses totales pagados y el costo real total del préstamo antes de comprometerse con el préstamo."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué gran parte de mi pago inicial se destina a intereses en lugar de capital?",
+      "a": "Esto se debe a que los intereses se cobran sobre su saldo pendiente, que es más alto al inicio del préstamo cuando apenas ha realizado pagos. En el primer mes de un préstamo de 200,000 dólares al 5 por ciento, solo el interés mensual es de aproximadamente 833 dólares, por lo que si su pago total es de 1,074 dólares, solo 241 dólares se destinan al capital. A medida que el saldo disminuye con el tiempo, la parte de los intereses se reduce y una mayor parte de cada pago se destina a reducir realmente lo que debe. Esta estructura de intereses anticipados es estándar para préstamos amortizables a tasa fija y es la principal razón por la que pagar el capital anticipadamente ahorra tanto dinero."
+    },
+    {
+      "q": "¿Cómo afectan los pagos adicionales a mi cronograma de amortización?",
+      "a": "Los pagos adicionales que se destinan directamente al capital reducen su saldo pendiente más rápido de lo programado, lo que significa que se acumulan menos intereses en cada pago restante durante el resto del plazo del préstamo. Incluso 100 dólares adicionales por mes en una hipoteca típica de 30 años pueden reducir varios años del préstamo y ahorrar decenas de miles en intereses totales. El impacto exacto depende de cuándo comience a realizar pagos adicionales, porque los pagos adicionales tempranos tienen un efecto compuesto mucho mayor que los que se inician una década después del préstamo."
+    },
+    {
+      "q": "¿Puedo comparar dos ofertas de préstamo diferentes usando esta calculadora?",
+      "a": "Por supuesto. Ejecute cada escenario de préstamo por separado y compare los costos totales de intereses, los cronogramas de amortización y los montos de pago mensual uno al lado del otro. Un préstamo con una tasa de interés ligeramente más baja pero con tarifas más altas podría costar más en general, y ver la amortización completa le ayuda a detectar estas diferencias. Preste especial atención a la rapidez con que cada préstamo reduce el capital en los primeros años, ya que esto importa mucho si planea vender o refinanciar dentro de los primeros cinco a siete años."
+    },
+    {
+      "q": "¿Qué sucede si tengo un período de solo intereses al inicio de mi préstamo?",
+      "a": "Durante un período de solo intereses, sus pagos mensuales cubren solo los cargos por intereses y nada del capital, por lo que su saldo se mantiene sin cambios. Después de que finaliza el período de solo intereses, sus pagos aumentan significativamente porque ahora deben cubrir tanto los intereses como el pago del capital durante el plazo restante más corto. Este aumento en los pagos toma por sorpresa a muchos prestatarios, así que use la calculadora para previsualizar cómo serán sus pagos después de que expire el período de solo intereses antes de comprometerse con dicha estructura de préstamo."
+    },
+    {
+      "q": "¿Cómo es diferente el cronograma de amortización para un préstamo de tasa variable?",
+      "a": "Con un préstamo de tasa variable, la tasa de interés puede cambiar en intervalos definidos según las condiciones del mercado, lo que significa que la división entre intereses y capital en cada pago se modifica cada vez que la tasa se ajusta. La mayoría de las calculadoras de amortización, incluida esta, suponen una tasa fija, por lo que para préstamos de tasa variable se obtiene una instantánea precisa basada en la tasa actual, pero el cronograma real diferirá si las tasas cambian. Puede volver a ejecutar la calculadora periódicamente con supuestos de tasa actualizados para obtener una nueva imagen de la situación de su préstamo."
+    }
+  ],
+  "disclaimer": "Esta calculadora de amortización de préstamos proporciona estimaciones basadas en los detalles del préstamo que ingresa y supone una tasa de interés fija durante todo el plazo del préstamo. Los términos reales del préstamo, las tasas de interés, las comisiones y las estructuras de pago pueden variar según su prestamista y el contrato de préstamo. Esta herramienta es solo para fines informativos y no debe considerarse asesoramiento financiero. Consulte a su prestamista o a un asesor financiero para conocer los detalles específicos de su producto de préstamo real.",
+  "keywords": [
+    "calculadora de tabla de amortización de préstamos",
+    "calculadora de tabla de amortización",
+    "amortización hipotecaria",
+    "calendario de pago del préstamo",
+    "desglose de capital e intereses",
+    "calculadora de amortización mensual",
+    "amortización de préstamo para automóvil",
+    "amortización de préstamo hipotecario",
+    "tabla de amortización",
+    "cronograma de amortización completo",
+    "amortización con pagos adicionales",
+    "amortización con pago global",
+    "amortización a 15 años",
+    "amortización a 30 años",
+    "calculadora de amortización gratis",
+    "cronograma de saldo del préstamo",
+    "calculadora de pago anticipado",
+    "amortización con pagos adicionales"
+  ]
+}

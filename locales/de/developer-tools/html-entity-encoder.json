@@ -1,0 +1,60 @@
+{
+  "title": "HTML-Entitätscodierer / -Dekodierer",
+  "intro": "Kodieren Sie beliebigen Text in HTML-Entitäten für eine sichere Webanzeige mit unserem kostenlosen Online-HTML-Entity-Encoder. Konvertieren Sie Sonderzeichen und Symbole in ihre HTML-Entitätsäquivalente, um Renderprobleme und Sicherheitslücken zu vermeiden. Dieses fokussierte Tool verarbeitet alle reservierten HTML-Zeichen, Unicode-Symbole, Emoji und mehrsprachige Textcodierung. Verwenden Sie es, um Benutzereingaben vor der Anzeige auf Webseiten zu bereinigen, Codeausschnitte für eine sichere Vorschau zu kodieren, mehrsprachige Inhalte für die HTML-Einbettung vorzubereiten oder die browserübergreifende Kompatibilität für Sonderzeichen sicherzustellen. Der Encoder unterstützt benannte Entitäten, numerische Dezimal- und hexadezimale Ausgabeformate.",
+  "whatIs": "Der HTML-Entitätscodierer ist ein spezielles Textcodierungswerkzeug, das Zeichen zur sicheren Verwendung in HTML-Dokumenten in HTML-Entitätsdarstellungen konvertiert. Im Gegensatz zu einem allgemeinen Entitätskonverter konzentriert sich dieses Tool auf die Codierungsrichtung — es wandelt jeden Eingabetext in seine entitätscodierte Form um. Es unterstützt die Codierung in drei Ausgabeformate unter Verwendung des vollständigen HTML5-Satzes benannter Entitäten mit über 2.000 Referenzen (z. B. &amp; für &, &lt; für <, &copy; für das Copyright-Symbol, &euro; für das Euro-Zeichen), im numerischen Dezimalformat (z. B. &# 169; für das Copyright, &# 8364; für das Euro-Zeichen) und im numerischen Hexadezimalformat (z. B. &#xA9; für das Copyright, &#x20AC; für das Euro-Zeichen). Benutzer können wählen, ob nur die minimal erforderlichen HTML-Zeichen (Verhinderung der Markup-Injektion) oder alle Nicht-ASCII-Zeichen codiert werden sollen. Das Tool verarbeitet Text vollständig im Browser ohne Serverinteraktion.",
+  "howToUse": [
+    "Öffnen Sie den HTML Entity Encoder in Ihrem Browser - keine Installation oder Registrierung erforderlich.",
+    "Geben Sie den zu codierenden Text in den Eingabebereich ein oder fügen Sie ihn ein.",
+    "Wählen Sie Ihr bevorzugtes Ausgabeformat: benannte Entitäten, dezimale numerische oder hexadezimale numerische.",
+    "Wählen Sie den Codierungsbereich: nur minimal erforderliche Zeichen, alle Nicht-ASCII-Zeichen oder alle Sonderzeichen.",
+    "Die codierte Ausgabe wird während der Eingabe sofort im Ausgabebereich angezeigt.",
+    "Kopieren Sie den codierten Text zur Verwendung in Ihren HTML-Dokumenten in Ihre Zwischenablage."
+  ],
+  "faq": [
+    {
+      "q": "Ist der HTML Entity Encoder kostenlos?",
+      "a": "Ja, dieses Tool ist völlig kostenlos mit unbegrenzten Codierungsvorgängen, ohne Konto und ohne Premium-Funktionen. Sie können jede Textmenge kodieren und die Ausgabe ohne Einschränkungen oder Kosten in persönlichen, kommerziellen und Unternehmensprojekten verwenden."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen diesem und HTML-Entitäten-Konverter?",
+      "a": "Dieses Tool konzentriert sich speziell auf die Codierung von Text in Entitäten (eine Richtung) und bietet mehr Codierungsoptionen und -bereiche. Der HTML-Entitäten-Konverter verarbeitet sowohl die Kodierung als auch die Dekodierung, jedoch mit weniger Kodierungskonfigurationsoptionen. Verwenden Sie den Encoder, wenn Sie genau steuern möchten, welche Zeichen in welchem Format codiert werden sollen."
+    },
+    {
+      "q": "Wann sollte ich HTML-Entitäten codieren?",
+      "a": "Kodieren Sie Entitäten beim Einfügen nicht vertrauenswürdiger Inhalte in HTML-Seiten, um XSS-Angriffe (Cross-Site Scripting) zu verhindern, beim Anzeigen von benutzergenerierten Inhalten, die HTML-Tags enthalten können, beim Einbetten von Codebeispielen in Dokumentationen, beim Sicherstellen der korrekten Anzeige von Sonderzeichen über verschiedene Kodierungen hinweg und beim Arbeiten mit CMS-Systemen, die entitätscodierte Inhalte erfordern."
+    },
+    {
+      "q": "Welche Zeichen soll ich kodieren?",
+      "a": "Codieren Sie mindestens immer diese fünf reservierten HTML-Zeichen: & (kaufmännisches Und), < (kleiner als), > (größer als), \" (doppeltes Anführungszeichen) und ' (einfaches Anführungszeichen / Apostroph). Diese verhindern Markup-Injection- und Rendering-Probleme. Für maximale Sicherheit kodieren Sie auch Nicht-ASCII-Zeichen, obwohl dies nicht erforderlich ist, wenn Ihr Dokument die UTF-8-Kodierung deklariert."
+    },
+    {
+      "q": "Named vs numeric entities — which is better?",
+      "a": "Benannte Entitäten sind besser lesbar und leichter zu verstehen (z. B. &copy; vs &#169; ). Numerische Entitäten sind mit älteren Parsern besser kompatibel und funktionieren auch dann, wenn für ein Zeichen keine benannte Entität vorhanden ist. Für die meisten modernen Webentwicklungen werden benannte Entitäten aus Gründen der Lesbarkeit bevorzugt, aber numerische Entitäten gewährleisten maximale Kompatibilität."
+    },
+    {
+      "q": "Kann ich Emoji- und Unicode-Symbole codieren?",
+      "a": "Ja, das Tool kann jedes Unicode-Zeichen codieren, einschließlich Emoji (😀, 👍, ❤), mathematische Symbole (∑, ∫, ∞), Währungssymbole (€, £, ¥) und Zeichen aus jedem Schriftsystem (Chinesisch, Arabisch, Kyrillisch usw.).). Jedes wird mit dem ausgewählten Ausgabeformat codiert."
+    }
+  ],
+  "keywords": [
+    "html-Entität",
+    "codieren",
+    "dekodierer",
+    "html-Konverter"
+  ],
+  "seoTitle": "HTML-Entitätscodierer / -Dekodierer",
+  "seoDescription": "HTML-Entitäten sofort kodieren und dekodieren. Konvertieren Sie Sonderzeichen in HTML-Entitäten und umgekehrt.",
+  "seoKeywords": "html-Entitätscodierer, HTML-Entitätsdecoder, HTML-Entitäten, Zeichenkodierung, Sonderzeichen html",
+  "examples": [
+    {
+      "input": "Encode: © 2026 €100 日本語",
+      "calculation": "Map ©→&copy; €→&euro; 日→&#26085; → Numeric entities for CJK",
+      "result": "&copy; 2026 &euro;100 &#26085;&#26412;&#35486;"
+    },
+    {
+      "input": "Decode: &amp;copy; = &#169;",
+      "calculation": "Recognize named entities → Convert to UTF-8 characters",
+      "result": "© = ©"
+    }
+  ]
+}

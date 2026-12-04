@@ -1,0 +1,58 @@
+{
+  "title": "Convertidor de JSON a TypeScript",
+  "intro": "Convierta datos JSON a interfaces y tipos TypeScript automáticamente con nuestro convertidor en línea gratuito. Pegue cualquier objeto JSON para generar definiciones de tipo TypeScript precisas con tipado adecuado para todas las propiedades. Ya sea que esté integrando APIs en proyectos TypeScript, creando modelos de datos con seguridad de tipos a partir de respuestas de API, desarrollando aplicaciones frontend que consumen datos JSON, configurando definiciones de tipo de entidades de base de datos, o asegurando la seguridad de tipos para objetos de configuración, este convertidor produce código TypeScript limpio y bien formateado que incluye interfaces, alias de tipo, enums para tipos de unión y manejo adecuado de campos opcionales y estructuras anidadas.",
+  "whatIs": "JSON to TypeScript Converter es una herramienta de desarrollo que genera automáticamente definiciones de tipos TypeScript a partir de muestras de datos JSON. TypeScript, un superconjunto tipado de JavaScript desarrollado por Microsoft, agrega definiciones de tipos estáticos a JavaScript, permitiendo la verificación de tipos en tiempo de compilación, autocompletado en IDE y soporte para refactorización. El convertidor analiza tu estructura JSON para determinar el tipo TypeScript apropiado para cada propiedad: las cadenas se convierten en tipo string, los números en tipo number, los booleanos en tipo boolean, null se convierte en tipo null o undefined, los arreglos se convierten en arreglos tipados (ArrayType[]), y los objetos se convierten en interfaces anidadas o alias de tipo. La herramienta también maneja propiedades opcionales (campos no presentes en todos los objetos), tipos unión (campos que contienen diferentes tipos entre muestras), candidatos a enum (campos de cadena con conjuntos de valores consistentes) y modificadores readonly (para estructuras de datos inmutables). El TypeScript generado sigue las mejores prácticas con interfaces exportadas para tipos de nivel superior, convenciones de nomenclatura PascalCase y comentarios JSDoc para descripciones de campos.",
+  "howToUse": [
+    "Pega tus datos de muestra JSON en el área de entrada o sube un archivo .json con datos de ejemplo que representen la estructura que deseas escribir en TypeScript.",
+    "Configurar opciones de salida: elegir entre estilo de interfaz o alias de tipo, establecer prefijo/sufijo del nombre de la interfaz, alternar modificadores de solo lectura y seleccionar cómo manejar los campos opcionales",
+    "Haga clic en el botón Generate TypeScript para analizar su estructura JSON y producir definiciones de tipos TypeScript equivalentes en el panel de salida.",
+    "Revise el código TypeScript generado que muestra interfaces correctamente tipadas con tipos TypeScript apropiados para cada propiedad, incluyendo interfaces anidadas para subobjetos.",
+    "Copia el código TypeScript generado en tu portapapeles o descárgalo como un archivo .ts para usarlo directamente en tu proyecto TypeScript."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tipos de TypeScript se generan a partir de diferentes tipos de valores JSON?",
+      "a": "El convertidor asigna tipos JSON a tipos TypeScript de la siguiente manera: las cadenas JSON se convierten en string; los números JSON se convierten en number (con una advertencia sobre la falta de tipos específicos para enteros en TypeScript); los booleanos JSON se convierten en boolean; el valor null JSON se convierte en null o undefined según tu configuración (donde null afirma que el valor puede ser nulo, lo que significa que el valor debe establecerse explícitamente, mientras que undefined indica que la propiedad puede estar ausente); los arreglos JSON se convierten en Array<T> o T[], donde T es el tipo de elemento deducido (los arreglos mixtos usan tipos unión); los objetos JSON se convierten en interfaces anidadas con nombres PascalCase derivados del contexto. El convertidor también detecta: candidatos a enumeración (campos de cadena que siempre tienen el mismo conjunto de valores se convierten en tipos unión de literales de cadena), candidatos de solo lectura (campos sin cambios entre muestras) y campos opcionales (propiedades presentes solo en algunos elementos del arreglo)."
+    },
+    {
+      "q": "¿Debería usar interfaz o alias de tipo para los tipos TypeScript generados?",
+      "a": "Tanto la interfaz como el alias de tipo tienen sus ventajas. La interfaz es preferida para tipos con forma de objeto porque: se puede extender (palabra clave extends para herencia), soporta la fusión de declaraciones (útil al aumentar tipos existentes), produce mensajes de error más claros en la mayoría de los compiladores, y es la elección convencional para formas de datos de API. El alias de tipo (type) es preferido cuando se necesita: tipos unión (A | B), tipos intersección (A & B), tipos mapeados, tipos condicionales, o para nombrar primitivos y tuplas. Para el modelado de datos de API (el caso de uso más común), la interfaz es generalmente la mejor opción porque las formas de respuesta de API son típicamente tipos de objeto que se benefician de las capacidades de extensión. Sin embargo, si planea combinar sus tipos generados con tipos unión o condicionales, el alias de tipo puede ser más flexible. El convertidor puede generar cualquiera de las formas según su preferencia."
+    },
+    {
+      "q": "¿Cómo maneja el convertidor los campos opcionales y los valores anulables en TypeScript?",
+      "a": "El convertidor utiliza una distinción entre opcional (puede estar ausente) y anulable (presente pero puede ser nulo) basándose en los datos de muestra JSON. Si una propiedad aparece en algunos objetos pero no en otros en tu arreglo de muestra, se marca como opcional con el modificador ? en TypeScript (address?: string). Si una propiedad a veces contiene null, el tipo se convierte en una unión con null (address: string | null). Si una propiedad está presente opcionalmente Y puede ser nula cuando está presente, se convierte en address?: string | null. Para proyectos que usan comprobaciones de nulidad estrictas en tsconfig.json (altamente recomendado), estas distinciones son cruciales: las propiedades opcionales deben verificarse con if (obj.address) o encadenamiento opcional (obj.address?.city), mientras que las propiedades no opcionales anulables deben verificarse incluso cuando la propiedad está definitivamente presente en el objeto."
+    },
+    {
+      "q": "¿Puedo generar tipos a partir de múltiples muestras JSON para cubrir más variaciones?",
+      "a": "Sí, puede pegar múltiples objetos JSON en un array para ayudar al convertidor a detectar variaciones. Cuando proporciona múltiples muestras: las propiedades presentes en todos los objetos se marcan como requeridas, las propiedades presentes solo en algunos objetos se marcan como opcionales con ?, las propiedades con diferentes tipos entre muestras se marcan con tipos unión, y los tipos de elementos del array se determinan a partir de todos los elementos de todas las muestras, no solo de una. Por ejemplo, con una muestra {name: string, age: number} obtiene todos los campos requeridos; con dos muestras donde una tiene {name: string, email: string} y la otra {name: string, phone: string}, el convertidor produce name: string (requerido), email?: string (opcional), phone?: string (opcional). Esto es particularmente útil para APIs donde diferentes endpoints o condiciones de respuesta devuelven diferentes subconjuntos de campos."
+    },
+    {
+      "q": "¿Cómo puedo usar los tipos TypeScript generados en mi proyecto con llamadas a la API?",
+      "a": "Los tipos generados se pueden usar con bibliotecas de cliente HTTP para llamadas a API con seguridad de tipos. Con fetch: define el tipo de respuesta y usa await response.json() como ApiResponseType. Con axios: usa genéricos como axios.get<ApiResponseType>(url). Con React Query o SWR: pasa el tipo al hook useQuery<ApiResponseType>(key, fetcher). Con GraphQL codegen: los tipos generados pueden servir como base para los tipos de tu esquema GraphQL. Después de copiar los tipos en tu proyecto, obtienes: errores en tiempo de compilación si accedes a propiedades inexistentes en las respuestas de la API, autocompletado del IDE para todos los campos de respuesta con documentación en línea, refactorización con seguridad de tipos (renombrar un campo una vez y todas las referencias se actualizan), y confianza de que coincide con la estructura real de la API. Recuerda actualizar tus tipos cuando la API cambie — el convertidor hace esto rápido con solo pegar la última muestra JSON."
+    }
+  ],
+  "keywords": [
+    "json a typescript",
+    "json a ts",
+    "interfaz TypeScript a partir de JSON",
+    "generar tipos desde JSON",
+    "tipos TypeScript de JSON",
+    "generador de tipos TypeScript",
+    "de esquema JSON a TypeScript"
+  ],
+  "seoTitle": "Convertidor de JSON a TypeScript",
+  "seoDescription": "Conversor gratuito en línea de JSON a TypeScript. Genere interfaces y tipos TypeScript a partir de objetos JSON al instante.",
+  "seoKeywords": "JSON a TypeScript, generador de TypeScript, interfaz JSON, generador de definiciones de tipos, tipos TypeScript, esquema JSON a TS",
+  "examples": [
+    {
+      "input": "JSON: {\"name\":\"John\",\"age\":30,\"active\":true}",
+      "calculation": "Inferir tipos TS → Generar interfaz → Agregar marcadores opcionales",
+      "result": "interface Root { name: string; age: number; active: boolean; }"
+    },
+    {
+      "input": "Anidado: {user:{address:{city:string}}}",
+      "calculation": "Crear interfaces anidadas → Nombre padre + hijo",
+      "result": "interface User { address: Address; } interface Address { city: string; }"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Calculateur d'Intérêts Simples et d'Intérêts Composés",
+  "seoTitle": "Calculateur d'Intérêts Simples et d'Intérêts Composés",
+  "seoDescription": "Comparez instantanément les intérêts simples et les intérêts composés sur votre épargne ou vos placements.",
+  "seoKeywords": "calculateur d'intérêts simple, calculateur d'intérêts composés, simple vs intérêt composé, outil de comparaison des intérêts, calculateur de croissance composé, formule d'intérêt simple, formule d'intérêt composé, calculateur de croissance des investissements, comparaison des intérêts d'épargne, composé vs simple, A = P(1+r/n)^nt, comparaison des taux d'intérêt, croissance du capital, fréquence de composition, calculateur APY",
+  "intro": "Vous essayez de comprendre la vraie différence entre les intérêts simples et les intérêts composés — et comment cela affecte votre épargne, vos investissements ou vos remboursements de prêt? Notre calculateur Simple d'intérêts et d'intérêts composés vous donne une comparaison instantanée côte à côte des deux méthodes afin que vous puissiez voir exactement combien plus (ou moins) vous gagneriez en fonction de la façon dont les intérêts sont calculés. Entrez simplement le montant de votre capital, le taux d'intérêt annuel et la période. L'outil vous montre immédiatement le montant final sous intérêt simple, le montant final sous intérêt composé (avec la fréquence de composition choisie), la différence entre les deux et une comparaison visuelle de la croissance. Que vous compariez des offres de dépôts fixes, évaluiez des produits de placement, enseigniez la littératie financière ou que vous soyez simplement curieux de savoir comment la composition fonctionne comme par magie au fil des décennies, cette calculatrice rend le concept limpide avec des chiffres réels sur lesquels vous pouvez agir.",
+  "whatIs": "L'intérêt simple et l'intérêt composé sont les deux méthodes fondamentales par lesquelles l'argent croît-ou comment le coût d'emprunt est calculé — et comprendre la différence entre eux est l'un des concepts les plus importants en finances personnelles. Les intérêts simples sont calculés uniquement sur le capital initial pendant toute la période. La formule est simple: SI = P x r x t, où P est le principal, r est le taux d'intérêt annuel (sous forme décimale) et t est le temps en années. Par exemple, 10 000 $ à 6% d'intérêt simple pendant 5 ans rapporte exactement 3 000 $ d'intérêts, ce qui vous donne 13 000 $ à la fin. Les intérêts composés, quant à eux, sont calculés à la fois sur le principal ET sur les intérêts accumulés des périodes précédentes. La formule est A = P(1 + r/n)^(nt), où n est le nombre de périodes de capitalisation par an. Ce même 10 000 $ à 6% composé annuellement pendant 5 ans passe à 13 382,26 — - un supplément de 382,26 $ juste de la composition. Et plus la période de temps est longue, plus cette différence devient dramatique. Sur 30 ans, le total des intérêts simples serait de 28 000 $, tandis que les intérêts composés atteindraient 57 434,91—, soit plus du double. C'est pourquoi Einstein aurait appelé l'intérêt composé la huitième merveille du monde. La fréquence de composition est également importante: la composition mensuelle rapporte un peu plus que la composition annuelle, et la composition continue rapporte encore plus. Notre calculatrice vous permet d'explorer tous ces scénarios de manière interactive afin que vous puissiez voir exactement comment la composition fonctionne pour vos nombres spécifiques.",
+  "howToUse": [
+    "Entrez votre capital de départ (par exemple, 10 000 $ en épargne ou 50 000 deposit en dépôt fixe)",
+    "Saisissez le taux d'intérêt annuel en pourcentage (par exemple, 6,5% - vérifiez l'exactitude du taux annoncé par votre banque)",
+    "Sélectionnez la période en années ou en mois (essayez 1, 5, 10 ou 30 ans pour voir comment la différence se développe au fil du temps)",
+    "Choisissez la fréquence de composition: annuelle, semestrielle, trimestrielle, mensuelle ou quotidienne-chaque option affiche un résultat d'intérêt composé différent",
+    "Cliquez sur Calculer pour voir la comparaison côte à côte: total des intérêts simples, total des intérêts composés, différence en dollars et avantage en pourcentage de la composition",
+    "Expérimentez avec différents taux et durées à la volée — les résultats sont mis à jour instantanément afin que vous puissiez explorer plusieurs scénarios et développer votre intuition sur la façon dont la capitalisation accélère la croissance"
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre les intérêts simples et les intérêts composés?",
+      "a": "Les intérêts simples sont calculés uniquement sur le principal initial pendant toute la période, avec la formule SI = P × r × t. Les intérêts composés sont calculés à la fois sur le principal et sur les intérêts accumulés des périodes précédentes, avec la formule A = P(1 + r/n)^(nt). La différence essentielle est que les intérêts composés produisent des « intérêts sur intérêts », ce qui fait croître votre argent de façon exponentielle plutôt que linéaire. Sur de courtes périodes ou de petits montants, l'écart est minime. Mais sur des durées plus longues ou avec des taux plus élevés, les intérêts composés dépassent largement les intérêts simples. Par exemple, 10 000 $ à 7 % pendant 20 ans rapportent 14 000 $ d'intérêts simples, contre 38 697 $ avec une capitalisation annuelle — une différence de près de 25 000 $."
+    },
+    {
+      "q": "Quel est le meilleur: intérêt simple ou intérêt composé pour les épargnants?",
+      "a": "Pour les épargnants et les investisseurs, les intérêts composés sont presque toujours meilleurs parce que votre argent croît plus rapidement. L'effet \"intérêt sur intérêt\" accélère l'accumulation de votre patrimoine, en particulier sur de longues périodes. Cependant, si vous êtes un emprunteur, les prêts à intérêt simple sont préférables car vous payez moins d'intérêts totaux. Certains produits financiers comme les certificats de dépôt (CD), les comptes d'épargne et les dépôts à terme utilisent les intérêts composés à votre avantage. Comprendre quelle méthode s'applique à votre produit financier vous aide à prendre de meilleures décisions quant à l'endroit où épargner et à la façon de gérer vos dettes."
+    },
+    {
+      "q": "Comment la fréquence de composition affecte-t-elle mes rendements?",
+      "a": "La fréquence de capitalisation détermine à quel rythme les intérêts sont calculés et ajoutés au capital. Une capitalisation plus fréquente signifie des rendements légèrement supérieurs, car les intérêts sont calculés plus souvent sur un solde croissant. Par exemple, 10 000 $ à 6 % sur un an donnent 10 600 $ avec une capitalisation annuelle, 10 613,64 $ avec une capitalisation semestrielle, 10 616,78 $ avec une capitalisation trimestrielle, 10 617,57 $ avec une capitalisation mensuelle et 10 618,31 $ avec une capitalisation quotidienne. Les écarts semblent minimes la première année, mais sur plusieurs décennies, une capitalisation plus fréquente peut ajouter des milliers de dollars au solde final. La plupart des comptes d'épargne capitalisent mensuellement ou quotidiennement, tandis que les obligations capitalisent souvent semestriellement."
+    },
+    {
+      "q": "Puis-je également utiliser cette calculatrice pour les intérêts sur les prêts?",
+      "a": "Oui, cette calculatrice fonctionne à la fois pour l'analyse de la croissance des investissements et l'estimation des intérêts sur les prêts. Si vous comparez des offres de prêt qui utilisent des intérêts simples (courants pour certains prêts personnels et prêts automobiles) par rapport à des produits à intérêts composés, cet outil vous aide à voir la véritable différence de coût. Sachez que la plupart des hypothèques, des cartes de crédit et des prêts étudiants utilisent des intérêts composés, tandis que de nombreux prêts personnels à court terme et certains prêts automobiles utilisent des intérêts simples. Vérifiez toujours si le taux indiqué par votre prêteur est un TAP (qui peut inclure des effets composés) ou un taux d'intérêt simple fixe — le coût total peut différer considérablement."
+    },
+    {
+      "q": "Pourquoi les intérêts composés augmentent-ils tellement plus rapidement sur de longues périodes?",
+      "a": "Les intérêts composés augmentent plus rapidement en raison de la croissance exponentielle — les intérêts de chaque période sont calculés sur une base toujours croissante. Pensez-y comme une boule de neige qui roule en descente: elle commence petit, mais à mesure qu'elle ramasse plus de neige, sa surface augmente, ce qui lui permet de ramasser encore plus de neige. Mathématiquement, l'intérêt composé suit une courbe exponentielle (A = P(1+r/n)^(nt)), tandis que l'intérêt simple suit une ligne droite (A = P(1 + rt)). Dans les premières années, les deux courbes sont rapprochées. Mais au fil du temps, la courbe exponentielle s'éloigne de façon spectaculaire. C'est pourquoi commencer à épargner tôt — même avec de petites sommes — est si puissant: vous donnez à la composition plus de temps pour faire fonctionner sa magie."
+    },
+    {
+      "q": "Qu'est-ce qu'un exemple concret d'intérêt simple vs intérêt composé?",
+      "a": "Prenons deux options de placement pour un capital de 20 000 $ sur 25 ans avec un rendement annuel de 7 %. L'option A verse des intérêts simples : après 25 ans, vous auriez 20 000 $ + (20 000 $ × 0,07 × 25) = 55 000 $. L'option B offre des intérêts composés (capitalisation annuelle) : après 25 ans, vous auriez 20 000 $ × (1,07)^25 = 108 347 $. C'est 53 347 $ de plus, soit près du double du résultat des intérêts simples. Cette différence spectaculaire illustre pourquoi la plupart des véhicules de placement à long terme (actions, fonds communs de placement, comptes de retraite) reposent sur une croissance composée, et pourquoi la compréhension de ce concept est essentielle pour la planification de la retraite et la constitution de patrimoine à long terme."
+    }
+  ],
+  "disclaimer": "Cette calculatrice fournit des comparaisons éducatives basées sur des formules mathématiques standard pour les intérêts simples et composés. Les rendements réels des placements peuvent varier en raison des frais, des taxes, de l'inflation, des conditions du marché et d'autres facteurs. Les résultats ne constituent pas des conseils financiers ou des recommandations d'investissement. Veuillez consulter un conseiller financier qualifié avant de prendre des décisions d'investissement.",
+  "keywords": [
+    "intérêt simple vs intérêt composé",
+    "calculateur d'intérêt simple",
+    "calculateur d'intérêts composés",
+    "comparaison des intérêts",
+    "croissance composée",
+    "formule d'intérêt simple",
+    "formule d'intérêt composé",
+    "A = P (1+r/n) pas",
+    "fréquence de composition",
+    "composition annuelle",
+    "composition mensuelle",
+    "composition quotidienne",
+    "comparaison de la croissance des investissements",
+    "intérêts d'épargne",
+    "taux de croissance principal",
+    "composé vs simple",
+    "intérêts sur intérêts",
+    "Comparaison des API"
+  ],
+  "examples": [
+    {
+      "input": "P = 10 000$ / r = 6% / t=5 ans | Annuel",
+      "calculation": "SI=P×r×t=$3,000. A=P(1+r)^t=$13,382",
+      "result": "Simple=13 000$ / Composé=13 382 | / +382$"
+    },
+    {
+      "input": "P = 25 000$ / r = 7% / t = 20 ans | mois",
+      "calculation": "SI=P×r×t=$35,000. A=P(1+r/12)^(12t)=$103,254",
+      "result": "Simple=60 000$ / Composé=103 254 | / +43 254$"
+    },
+    {
+      "input": "P = 5 000$ / r = 5% / t = 30 ans / Par jour",
+      "calculation": "SI=P×r×t=$7,500. A=P(1+r/365)^(365t)=$22,409",
+      "result": "Simple=12 500$ / Composé=22 409 | / +9 909$"
+    }
+  ]
+}

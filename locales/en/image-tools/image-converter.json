@@ -1,0 +1,50 @@
+{
+  "title": "Image Converter",
+  "seoTitle": "Image Converter",
+  "seoDescription": "Convert JPEG, PNG, WebP, and BMP images in your browser, batch-process several files at once, and download the results without uploading anything.",
+  "seoKeywords": "image converter, convert images, format conversion, JPEG to PNG, PNG to WebP, Canvas API",
+  "intro": "Convert images between JPEG, PNG, WebP, and BMP formats with our free online Image Converter. Batch convert multiple files and download instantly. All processing happens locally in your browser.",
+  "whatIs": "Image Converter changes images between JPEG, PNG, WebP, and BMP using the browser's Canvas API, so files never leave your device. JPEG and WebP let you adjust compression quality, and multiple images can be queued and converted in one pass before downloading.",
+  "howToUse": [
+    "Open the Image Converter in your browser.",
+    "Upload one or more images.",
+    "Select target output format (JPEG, PNG, WebP, BMP).",
+    "Adjust quality for JPEG/WebP.",
+    "Download converted images."
+  ],
+  "faq": [
+    {
+      "q": "Which format should I choose?",
+      "a": "JPEG for photos, PNG for transparency/graphics, WebP for web compression."
+    },
+    {
+      "q": "Will quality be reduced?",
+      "a": "PNG/BMP preserve quality. JPEG/WebP may reduce it depending on setting."
+    },
+    {
+      "q": "Batch conversion?",
+      "a": "Yes, upload multiple images at once."
+    }
+  ],
+  "keywords": [
+    "image converter",
+    "convert images",
+    "format conversion",
+    "JPEG to PNG",
+    "PNG to WebP",
+    "image format tool",
+    "online image tool"
+  ],
+  "examples": [
+    {
+      "input": "Image: logo.svg (vector)",
+      "calculation": "Convert SVG → PNG (1024px)",
+      "result": "logo.png (PNG, transparent background)"
+    },
+    {
+      "input": "Image: photo.heic (from iPhone)",
+      "calculation": "Convert HEIC → JPEG",
+      "result": "photo.jpg (JPEG, 85% quality)"
+    }
+  ]
+}

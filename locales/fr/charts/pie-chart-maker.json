@@ -1,0 +1,59 @@
+{
+  "title": "Créateur de graphique circulaire",
+  "seoTitle": "Créateur de graphique circulaire — Camembert en ligne",
+  "seoDescription": "Créez un camembert depuis vos étiquettes et valeurs : chaque part suit sa proportion, le pourcentage s’affiche dans le disque et la légende liste tout. Gratuit.",
+  "seoKeywords": "graphique circulaire, créateur de graphique circulaire, camembert, diagramme circulaire, graphique en secteurs, graphique de pourcentages, outil graphique",
+  "quickAnswer": "Saisissez un libellé et une valeur par ligne : le graphique se redessine aussitôt, le pourcentage s’affiche dans les parts de plus de 5 % et la légende donne chaque valeur avec sa part et le total. La pastille de chaque ligne change la couleur de sa part.",
+  "intro": "Transformez un tableau de libellés et de valeurs en graphique circulaire. Chaque ligne devient une part, dimensionnée selon sa proportion ; le pourcentage est imprimé dans les parts assez larges et repris dans la légende à côté du total. Utile pour une part de marché, des résultats d’enquête ou un partage de budget. Le graphique est dessiné en SVG dans la page : rien n’est téléversé et chaque valeur modifiée redessine immédiatement le disque.",
+  "whatIs": "Un créateur de graphique circulaire transforme une liste de catégories et de valeurs en un disque dont les angles sont proportionnels aux données. Ici le modèle reste volontairement simple : chaque ligne est une part, sa proportion vaut valeur ÷ total × 100 arrondi à une décimale, et le pourcentage n’est imprimé que dans les parts de plus de 5 % pour que les fines ne se chevauchent pas. La légende liste chaque catégorie avec sa valeur, sa proportion et le total. Chaque ligne reçoit une couleur d’une palette de dix, dans l’ordre, et la pastille de la ligne la remplace par celle que vous choisissez. Le graphique est un SVG en ligne : il reste net à tout niveau de zoom et s’imprime proprement. Cette version n’a ni bouton de téléchargement d’image ni mode anneau.",
+  "howToUse": [
+    "Saisissez un libellé dans le premier champ et un nombre dans le second, puis cliquez sur Ajouter : chaque ligne devient une part.",
+    "Modifiez un libellé ou une valeur dans la liste ; le graphique se recalcule à chaque frappe. La pastille à gauche de la ligne change la couleur de cette part.",
+    "Retirez une ligne avec le ✕ ; les parts restantes se répartissent à nouveau.",
+    "Lisez le pourcentage dans chaque part : celles à 5 % ou moins ne portent pas d’étiquette pour éviter le chevauchement, mais la légende donne leur part exacte.",
+    "Vérifiez la légende : chaque valeur avec son pourcentage, puis le total de toutes les lignes."
+  ],
+  "faq": [
+    {
+      "q": "Comment les pourcentages sont-ils calculés ?",
+      "a": "Chaque part vaut valeur ÷ somme de toutes les valeurs × 100, arrondie à une décimale. Comme chaque part est arrondie séparément, les pourcentages affichés peuvent totaliser 99,9 % ou 100,1 %, alors que les angles réels sont exacts."
+    },
+    {
+      "q": "Puis-je saisir des pourcentages au lieu de valeurs ?",
+      "a": "Oui. Saisissez 45, 30 et 25 et vous lirez 45 %, 30 % et 25 %, car chaque part est normalisée par rapport au total. La légende affiche le nombre saisi à côté de son pourcentage."
+    },
+    {
+      "q": "Puis-je changer les couleurs ou passer à un anneau ?",
+      "a": "Les couleurs oui : chaque ligne possède une pastille qui ouvre le sélecteur de couleurs du navigateur et la part prend cette couleur immédiatement. Le graphique reste toujours un disque plein, il n’y a pas de mode anneau. Changer l’ordre des lignes change l’ordre des parts, sans écraser la couleur choisie."
+    },
+    {
+      "q": "Peut-on télécharger ou exporter le graphique ?",
+      "a": "Cette version dessine le graphique en SVG dans la page et n’a pas de bouton de téléchargement. Vous pouvez le capturer avec un outil de capture ou imprimer la page quand vous avez besoin d’une copie pour un document."
+    },
+    {
+      "q": "Combien de parts un camembert doit-il avoir ?",
+      "a": "Il reste lisible jusqu’à six parts environ. Au-delà, les petites deviennent difficiles à comparer à l’œil : regroupez la queue dans une part « Autres » ou passez à un histogramme, plus clair pour de nombreuses catégories."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Valeurs 40, 30, 20, 10 — libellés A à D",
+      "calculation": "Total = 100, donc chaque part vaut valeur ÷ 100 × 100 ; les quatre dépassent 5 % et portent une étiquette",
+      "result": "A 40 %, B 30 %, C 20 %, D 10 % — la légende reprend chaque valeur avec sa part"
+    },
+    {
+      "input": "Valeurs 61, 24, 9, 4, 2 — cinq catégories",
+      "calculation": "Les parts de 4 % et 2 % passent sous le seuil de 5 % et n’apparaissent que dans la légende",
+      "result": "61 %, 24 % et 9 % dans le disque ; les cinq valeurs dans la légende avec le total"
+    }
+  ],
+  "keywords": [
+    "graphique circulaire",
+    "créateur de graphique circulaire",
+    "camembert",
+    "diagramme circulaire",
+    "graphique en secteurs",
+    "graphique de pourcentages",
+    "outil graphique"
+  ]
+}

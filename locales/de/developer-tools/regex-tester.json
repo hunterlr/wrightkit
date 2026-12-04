@@ -1,0 +1,66 @@
+{
+  "title": "Regex-Tester",
+  "seoTitle": "Regex-Tester",
+  "seoDescription": "Kostenloser Online-Regex-Tester - Entwicklertools-Tool. Testen und debuggen Sie reguläre Ausdrücke mit Live-Match-Hervorhebung.",
+  "seoKeywords": "regex-Tester, Tester für regelmäßige Ausdrücke, Regex-Debugger, Regex-Muster testen",
+  "intro": "Testen und debuggen Sie Ihre regulären Ausdrücke in Echtzeit mit unserem kostenlosen Online-Regex-Tester. Egal, ob Sie ein Entwickler sind, der Mustervergleichscode schreibt, ein Datenanalyst, der Informationen aus Text extrahiert, oder ein Systemadministrator, der Protokollfilter konfiguriert, dieses Tool bietet sofortiges Feedback zu Ihren regulären Ausdrucksmustern. Geben Sie einfach Ihren regulären Ausdruck ein, geben Sie eine Testzeichenfolge an und sehen Sie sofort alle Übereinstimmungen, die mit detaillierten Gruppenerfassungen hervorgehoben sind. Das Tool unterstützt alle Standard-Regex-Funktionen, einschließlich Zeichenklassen, Quantifizierern, Ankern, Lookaheads, Rückreferenzen und Flags. Erhalten Sie hilfreiche Fehlermeldungen, wenn Ihr Muster Syntaxfehler aufweist, und verwenden Sie das integrierte Regex-Referenzhandbuch für schnelle Syntaxsuchen. Kein Raten mehr, ob Ihr Muster funktioniert - sehen Sie die Ergebnisse sofort und iterieren Sie, bis Ihr regulärer Ausdruck perfekt ist.",
+  "whatIs": "Ein Regex-Tester ist ein Entwicklungstool, mit dem Sie reguläre Ausdrücke (Regex) in Echtzeit gegen Beispieltext schreiben, testen und debuggen können. Reguläre Ausdrücke sind leistungsstarke Mustervergleichssequenzen, die in praktisch jeder Programmiersprache für Aufgaben wie Eingabevalidierung, Textsuche und -ersetzung, Datenextraktion, Protokollanalyse und Zeichenfolgenmanipulation verwendet werden. Das Schreiben von Regex-Mustern kann selbst für erfahrene Entwickler eine Herausforderung darstellen, da die Syntax kompakt ist und ein einzelnes falsch platziertes Zeichen das Verhalten des Musters vollständig ändern kann. Ein guter Regex-Tester löst dies durch sofortiges visuelles Feedback: Er hebt alle Übereinstimmungen in Ihrem Testtext hervor, zeigt Inhalte der Erfassungsgruppe an, zeigt Übereinstimmungspositionen an und erklärt, was jeder Teil Ihres Musters übereinstimmt. Unser kostenloser Online-Regex-Tester geht mit Funktionen wie Syntaxfehlererkennung, einer integrierten Regex-Kurzreferenz, Unterstützung für mehrere Regex-Varianten und Flags (global, Groß- und Kleinschreibung, mehrzeilig und alle Punkte) und Echtzeit-Match-Hervorhebung während der Eingabe noch einen Schritt weiter. Es ist ein unverzichtbares Werkzeug für alle, die mit Textverarbeitung, Datenvalidierung oder Mustervergleich in ihrem Code arbeiten.",
+  "howToUse": [
+    "Geben Sie Ihr Muster für reguläre Ausdrücke in das Eingabefeld Regex ein. Fügen Sie das Muster zwischen Schrägstriche ein oder geben Sie es direkt ohne Trennzeichen ein.",
+    "Geben Sie Ihre Testzeichenfolge in den Textbereich ein, in dem Sie nach Musterübereinstimmungen suchen möchten, oder fügen Sie sie ein.",
+    "Setzen Sie die gewünschten Flags wie global (g), case-insensitive (i), multiline (m) oder dot-all (s), um zu steuern, wie das Muster angewendet wird.",
+    "Zeigen Sie die hervorgehobenen Übereinstimmungen in Ihrem Testtext an und überprüfen Sie die detaillierten Übereinstimmungsinformationen, einschließlich Erfassungsgruppen und Positionen.",
+    "Lesen Sie alle Fehlermeldungen, wenn Ihr regulärer Ausdruck Syntaxfehler aufweist, passen Sie dann Ihr Muster an und testen Sie es erneut, bis Sie die gewünschten Ergebnisse erhalten."
+  ],
+  "faq": [
+    {
+      "q": "Was ist ein regulärer Ausdruck?",
+      "a": "Ein regulärer Ausdruck (regex oder regexp) ist eine Folge von Zeichen, die ein Suchmuster definiert. Diese Muster werden für Zeichenfolgenabgleich, Validierung, Such- und Ersetzungsvorgänge und Datenextraktion verwendet. Reguläre Ausdrücke werden von praktisch allen Programmiersprachen unterstützt, einschließlich JavaScript, Python, Java, PHP, Ruby, C # und vielen anderen. Sie bieten eine prägnante und flexible Möglichkeit, Textmuster anzupassen, die von einfachen Zeichenfolgen bis hin zu komplexen mehrzeiligen Formaten reichen."
+    },
+    {
+      "q": "Welche Regex-Varianten unterstützt dieses Tool?",
+      "a": "Dieser Regex-Tester unterstützt hauptsächlich die JavaScript-Regex-Engine (ECMAScript-Standard), die eine der am häufigsten verwendeten Regex-Varianten ist. Dies beinhaltet die Unterstützung für Zeichenklassen, Quantifizierer (gierig und faul), Anker, Gruppen, Rückreferenzen, Lookaheads, Lookbehinds und benannte Erfassungsgruppen. Wenn Sie Regex für andere Sprachen wie Python, PHP oder Java testen müssen, ist die JavaScript-Variante für die meisten gängigen Muster sehr ähnlich, obwohl es bei den erweiterten Funktionen geringfügige Unterschiede geben kann."
+    },
+    {
+      "q": "Wie passe ich Sonderzeichen in Regex an?",
+      "a": "Um spezielle Regex-Zeichen buchstäblich zuzuordnen, müssen Sie sie mit einem Backslash maskieren. Die Zeichen, die maskiert werden müssen, sind: . ^ $ * + ? { } [ ] \\ | ( ). Um beispielsweise einen literalen Zeitraum abzugleichen, würden Sie \\ . nach deinem Muster. Um einen literalen umgekehrten Schrägstrich zu finden, verwenden Sie \\\\ . Die meisten Regex-Tester, einschließlich unserer, zeigen Ihnen einen Fehler an, wenn Sie vergessen, ein Zeichen zu maskieren, das sonst als Metazeichen interpretiert würde."
+    },
+    {
+      "q": "Was bedeuten die Regex-Flags?",
+      "a": "Regex-Flags ändern, wie sich der Mustervergleich verhält. Das globale Flag (g) bewirkt, dass der reguläre Ausdruck alle Übereinstimmungen findet, anstatt beim ersten anzuhalten. Das Flag ohne Berücksichtigung der Groß- und Kleinschreibung (i) sorgt dafür, dass das Muster unabhängig von der Groß- und Kleinschreibung übereinstimmt. Das mehrzeilige Flag (m) ändert ^ und $ so, dass es mit dem Anfang und dem Ende jeder Zeile und nicht mit der gesamten Zeichenfolge übereinstimmt. Die Punkt-Alle-Flagge (n) macht den Punkt (.) passen Sie auch Zeilenumbrüche an. Sie können mehrere Flags wie /pattern / gims kombinieren, um sie zusammen zu verwenden."
+    },
+    {
+      "q": "Warum stimmt mein regulärer Ausdruck mit nichts überein?",
+      "a": "Häufige Gründe dafür, dass Regex nicht übereinstimmt, sind: Tippfehler oder Syntaxfehler im Muster, Vergessen, Sonderzeichen zu maskieren, Groß- und Kleinschreibung, wenn Sie die Groß- und Kleinschreibung nicht beachten wollten (fügen Sie das i Flag hinzu), Anker (^ oder $), die nicht übereinstimmen die erwartete Position oder gierige Quantifizierer, die mehr Text verbrauchen als beabsichtigt. Verwenden Sie die Fehlermeldungen und Übereinstimmungshervorhebungen in diesem Tester, um das Problem zu diagnostizieren. Beginnen Sie mit einem einfachen Muster und fügen Sie nach und nach Komplexität hinzu, während Sie die Ergebnisse bei jedem Schritt überprüfen."
+    }
+  ],
+  "keywords": [
+    "regex-Tester online",
+    "tester für reguläre Ausdrücke",
+    "regex-Debugger",
+    "regex-Muster testen",
+    "hervorhebung von regulären Ausdrücken",
+    "regex-Erklärung",
+    "Mustervergleichswerkzeug",
+    "regex-Validator",
+    "kostenloses Regex-Tool",
+    "kostenloses Online-Tool",
+    "Rechner",
+    "Converter",
+    "javascript regex",
+    "mustertestwerkzeug",
+    "regex-Spickzettel"
+  ],
+  "examples": [
+    {
+      "input": "Pattern: ^\\d{3}-\\d{4}$, Input: 555-1234",
+      "calculation": "Match start anchor → 3 digits → hyphen → 4 digits → end anchor",
+      "result": "✓ Match: 555-1234 (full match)"
+    },
+    {
+      "input": "Pattern: (\\w+)@(\\w+\\.\\w+), Input: test@email.com (with groups)",
+      "calculation": "Capture group 1 (\\w+) → @ → Group 2 (\\w+\\.\\w+)",
+      "result": "✓ Match, Group1: test, Group2: email.com"
+    }
+  ]
+}

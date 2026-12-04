@@ -1,0 +1,60 @@
+{
+  "title": "Convertidor de YAML a JSON",
+  "seoTitle": "Convertidor de YAML a JSON",
+  "seoDescription": "Convertidor gratuito en línea de yaml a json.  yaml, json, convertir, transformar.",
+  "seoKeywords": "transformación de conversión json yaml",
+  "intro": "¿Trabaja con archivos de configuración YAML, canalizaciones de CI/CD o manifiestos de Kubernetes que necesitan salida JSON? Nuestro convertidor YAML a JSON transforma cualquier documento YAML 1.1 o 1.2 válido en JSON limpio y estructurado, de forma instantánea y completa en su navegador. Ya sea que esté convirtiendo un archivo Docker Compose para el consumo de API, transformando un libro de jugadas Ansible en un formato compatible con REST, analizando definiciones Swagger / OpenAPI o simplemente depurando configuraciones anidadas complejas, nuestra herramienta maneja anclajes,alias, secuencias de varios documentos y todos los tipos de colecciones YAML con precisión. La conversión ocurre al 100% en el lado del cliente sin solicitudes de red, lo que la convierte en la opción más segura para archivos de configuración confidenciales que contienen credenciales, cadenas de conexión o definiciones de infraestructura propietarias. A diferencia de los convertidores en línea que cargan sus datos en servidores remotos, esta herramienta procesa todo localmente utilizando un analizador acelerado por WebAssembly, lo que garantiza que sus datos nunca salgan de su máquina.",
+  "whatIs": "YAML to JSON Converter es una herramienta gratuita para desarrolladores basada en navegador que convierte documentos YAML (YAML Ain't Markup Language) en representaciones JSON equivalentes. YAML es un lenguaje de serialización de datos legible por humanos que utiliza una estructura basada en sangría, admite comentarios y proporciona funciones avanzadas como anclajes, alias y cadenas multilínea, lo que lo convierte en el formato dominante para los archivos de configuración en los flujos de trabajo de desarrollo modernos. Es la columna vertebral de Docker Compose, Kubernetes, GitHub Actions, CircleCI, Travis CI, AWS CloudFormation, Ansible, Helm charts e innumerables otros marcos de infraestructura como código.\n\nJSON (notación de objetos JavaScript) es el formato universal de intercambio de datos para API REST, servicios web y aplicaciones modernas. Al convertir YAML a JSON, se cierra la brecha entre la configuración amigable para los humanos y los datos amigables para las máquinas, lo que permite que los scripts de automatización, las aplicaciones JavaScript y los consumidores de API consuman configuraciones definidas por YAML directamente.\n\nNuestro convertidor maneja la especificación YAML completa: asignaciones y secuencias anidadas, estilos de flujo y bloque, escalares entrecomillados y sin entrecomillar, escalares de bloques multilínea (literal | y plegado >), claves de combinación (<<), separadores de documentos (- - - ) y anclajes/alias YAML. La salida siempre es JSON válida que cumple con RFC 8259, formateada con sangría para facilitar la lectura o compacta para uso en producción. La herramienta también valida la entrada antes de la conversión, proporcionando mensajes de error claros con números de línea cuando se detecta YAML con formato incorrecto, lo que le ahorra tiempo buscando errores sutiles de sangría.",
+  "howToUse": [
+    "Abra el convertidor YAML a JSON en su navegador. Ubique el área de entrada grande en la parte superior de la página, que acepta cualquier documento YAML 1.1 o 1.2 válido, incluidas las secuencias de varios documentos.",
+    "Pegue su contenido YAML en el área de entrada. Los formatos admitidos incluyen: archivos de configuración (Docker Compose, manifiestos de Kubernetes, canalizaciones de CI/CD), definiciones de API (Swagger/OpenAPI, AsyncAPI), plantillas de infraestructura (Ansible, variables Terraform) y cualquier otro documento YAML con la estructura de sangría adecuada.",
+    "Configure las opciones de conversión según sea necesario: elija entre salida JSON formateada (con sangría) o compacta, decida si expandir los anclajes y alias YAML o mantenerlos como referencias, y establezca el estilo de manejo para secuencias de varios documentos.",
+    "Haga clic en el botón convertir para iniciar la transformación. El analizador sintáctico local del navegador procesa su YAML en tiempo real, mostrando el progreso de los documentos grandes. Cualquier error de sintaxis se resalta con números exactos de línea y columna para una corrección rápida.",
+    "Revise la salida JSON generada en el panel de resultados. El resaltado de sintaxis facilita la verificación de estructuras anidadas, matrices y claves de objeto. Utilice el conmutador de vista de árbol para una visualización jerárquica de resultados complejos.",
+    "Copie el resultado JSON en su portapapeles con un solo clic o descárguelo como archivo .archivo json listo para usar en su aplicación, integración de API o flujo de trabajo de administración de configuración."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué sucede con los anclajes y alias YAML durante la conversión?",
+      "a": "Los anclajes YAML (&name) y alias (*name) son un poderoso mecanismo DRY que le permite definir un valor una vez y hacer referencia a él varias veces. Durante la conversión a JSON, nuestra herramienta expande automáticamente todos los anclajes y alias; cada alias se reemplaza con el valor de referencia completo. Esto es necesario porque JSON no tiene una construcción equivalente. Por ejemplo, si define defaults: & defaults con adapter: postgres y port: 5432, luego use <<: *defaults, el JSON resultante contendrá los valores expandidos del adaptador y el puerto directamente. Si necesita conservar la información de anclaje con fines de documentación, considere agregar comentarios en el JSON de salida."
+    },
+    {
+      "q": "¿Cómo maneja el convertidor los comentarios YAML?",
+      "a": "Los comentarios YAML (líneas que comienzan con#) se eliminan durante la conversión porque JSON no admite comentarios de forma nativa. Esto es por diseño: JSON es un formato de datos, no un formato de documentación. Si necesita conservar las anotaciones descriptivas, le recomendamos uno de estos tres enfoques: (1) antes de la conversión, convierta los comentarios críticos en campos con nombre utilizando herramientas especializadas, (2) después de la conversión, use analizadores JSON5 o JSONC que admitan comentarios en herramientas posteriores, o (3) mantenga el YAML original como fuente de documentación y trate JSON como el derivado legible por máquina. Para los archivos Docker Compose en los que los comentarios documentan el servicio, considere agregar campos de etiqueta o descripción explícitos en su lugar."
+    },
+    {
+      "q": "¿Puedo convertir secuencias YAML de varios documentos a JSON?",
+      "a": "Sí. Las secuencias YAML de varios documentos (separadas por - - -) son totalmente compatibles. Nuestro convertidor ofrece dos modos de manejo: (1) El modo matriz envuelve todos los documentos como elementos de una matriz JSON de nivel superior, preservando el orden y los límites entre los documentos. Esto es ideal para archivos de múltiples recursos de Kubernetes o definiciones de canalización de CI con múltiples etapas. (2) El modo secuencial procesa cada documento de uno en uno, lo que le permite inspeccionar y copiar cada salida JSON individualmente. Para flujos de varios documentos muy grandes, la herramienta cambia automáticamente al modo de transmisión para manejar la memoria de manera eficiente sin bloquear la interfaz del navegador."
+    },
+    {
+      "q": "¿Se envían mis datos a algún servidor durante la conversión?",
+      "a": "Absolutamente no. El analizador YAML se ejecuta completamente en su navegador utilizando código compilado por WebAssembly. No salen datos, solicitudes de red ni telemetría de su dispositivo. Puede convertir de forma segura archivos que contengan credenciales de bases de datos, claves API, definiciones de infraestructura privada o cualquier dato de configuración confidencial. La herramienta funciona completamente sin conexión una vez que se ha cargado la página; puede desconectarse de Internet y continuar con la conversión. Esta arquitectura local es la ventaja de seguridad fundamental sobre los servicios de conversión basados en la nube que cargan sus archivos en servidores remotos para su procesamiento."
+    },
+    {
+      "q": "¿Cuáles son las diferencias entre YAML 1.1 y 1.2 en la conversión?",
+      "a": "Nuestro convertidor admite las especificaciones YAML 1.1 y 1.2. La versión 1.2 es el estándar actual (lanzado en 2009) y resuelve varias ambigüedades de la 1.1. Las diferencias clave incluyen: valores booleanos (1.1 aceptado sí/ no / activado / desactivado como valores booleanos; 1.2 requiere verdadero / falso solamente), números octales (1.1 usó cero inicial; 1.2 usa prefijo 0o) y comportamiento de combinación de claves. De forma predeterminada, la herramienta analiza la entrada como YAML 1.2, pero detecta y adapta automáticamente cuando se encuentran construcciones 1.1, emitiendo una advertencia sin bloqueo. Si está convirtiendo archivos heredados de Ansible o Puppet que dependen de la semántica 1.1, la herramienta maneja la conversión correctamente mientras marca construcciones potencialmente ambiguas."
+    }
+  ],
+  "keywords": [
+    "yaml",
+    "json",
+    "convertir",
+    "transformar",
+    "convertidor de yaml a json",
+    "gratis en línea",
+    "herramienta de navegador",
+    "sin registro"
+  ],
+  "examples": [
+    {
+      "input": "YAML: name: John\\nage: 30\\nactive: true",
+      "calculation": "Parse YAML → Convert types: true→boolean → JSON.stringify",
+      "result": "{\"name\":\"John\",\"age\":30,\"active\":true}"
+    },
+    {
+      "input": "YAML list:\\n- apple\\n- banana",
+      "calculation": "Parse sequence → Convert to JSON array",
+      "result": "[\"apple\", \"banana\"]"
+    }
+  ]
+}

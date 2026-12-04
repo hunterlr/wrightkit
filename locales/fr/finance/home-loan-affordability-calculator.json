@@ -1,0 +1,66 @@
+{
+  "title": "Calculateur D'Abordabilité Du Prêt Immobilier",
+  "seoTitle": "Calculateur D'Abordabilité Du Prêt Immobilier",
+  "seoDescription": "Saisissez revenu et dépenses mensuels, taux et durée pour connaître la mensualité maximale et le prêt maximal que vous pouvez assumer. Gratuit et immédiat.",
+  "seoKeywords": [
+    "home loan affordability calculator",
+    "home loan affordability calculator online",
+    "home loan affordability calculator free",
+    "home loan affordability calculator",
+    "home loan affordability calculator tool",
+    "free home loan affordability calculator",
+    "online home loan affordability calculator",
+    "home calculator",
+    "loan calculator"
+  ],
+  "intro": "Les prêteurs jugent la capacité d'emprunt à la mensualité que vous pouvez supporter, pas au prix du bien. Ce calculateur part de votre revenu mensuel et de vos dépenses mensuelles actuelles, détermine la mensualité maximale que vous pouvez assumer confortablement, puis la convertit en capital maximal selon le taux et la durée indiqués. Quatre données suffisent - revenu mensuel, dépenses mensuelles, taux annuel et durée en mois - pour obtenir la mensualité maximale, le prêt maximal correspondant et les intérêts totaux sur toute la durée.",
+  "whatIs": "Le calculateur part de l'écart entre votre revenu mensuel et vos dépenses mensuelles et suppose que vous pouvez consacrer la moitié de cet excédent à la mensualité du logement. La mensualité est aussi plafonnée à 40 % du revenu mensuel brut : c'est la plus petite des deux valeurs qui est retenue. Le prêt maximal est la valeur actuelle de cette mensualité sur la durée : prêt = mensualité x (1 - (1 + r)^-n) / r, où r est le taux mensuel (taux annuel / 12 / 100) et n le nombre de mois. Les intérêts totaux correspondent à la mensualité multipliée par le nombre de mois, moins le capital. Exemple : 3 000 EUR de revenu, 1 000 EUR de dépenses, 7,5 % et 240 mois. L'excédent est de 2 000 EUR, sa moitié de 1 000 EUR, et 40 % du revenu de 1 200 EUR : la mensualité maximale est donc de 1 000 EUR, soit un prêt d'environ 124 100 EUR et environ 115 900 EUR d'intérêts.",
+  "howToUse": [
+    "Saisissez votre revenu mensuel total, celui sur lequel vous voulez bâtir le budget.",
+    "Indiquez vos dépenses mensuelles actuelles hors nouveau crédit : loyer, autres mensualités, charges et vie courante.",
+    "Entrez le taux annuel proposé par la banque, par exemple 7,5.",
+    "Entrez la durée en mois : 240 correspond à 20 ans.",
+    "Cliquez sur Calculer pour afficher la mensualité maximale, le montant maximal du prêt et les intérêts totaux.",
+    "Si les dépenses atteignent ou dépassent le revenu, l'outil affiche un message à la place du résultat : baissez les dépenses ou augmentez le revenu."
+  ],
+  "faq": [
+    {
+      "q": "Comment la mensualité maximale est-elle calculée ?",
+      "a": "L'outil prend la moitié de l'excédent (revenu moins dépenses) et 40 % du revenu brut, puis retient la valeur la plus basse. Avec 3 000 EUR de revenu et 1 000 EUR de dépenses, la moitié de l'excédent vaut 1 000 EUR et 40 % du revenu vaut 1 200 EUR : la mensualité maximale est donc 1 000 EUR."
+    },
+    {
+      "q": "Pourquoi la durée est-elle demandée en mois ?",
+      "a": "Parce que les échéanciers se calculent mois par mois. Multipliez les années par 12 : 15 ans font 180 mois et 30 ans font 360 mois."
+    },
+    {
+      "q": "L'apport et le prix du bien sont-ils pris en compte ?",
+      "a": "Non. Le résultat est uniquement le montant du prêt. Pour comparer avec un bien précis, retirez l'apport que vous comptez verser : si le prêt maximal est de 124 100 EUR et que vous apportez 30 000 EUR, le prix maximal approché est de 154 100 EUR avant frais et taxes."
+    },
+    {
+      "q": "Quel taux dois-je saisir ?",
+      "a": "Le taux annuel qui vous a été proposé. L'outil le divise par 12 pour obtenir le taux mensuel ; les frais de dossier et les assurances ne sont pas inclus."
+    },
+    {
+      "q": "Les taxes, l'assurance et l'entretien sont-ils compris ?",
+      "a": "Non. La mensualité calculée ne contient que le capital et les intérêts. Votre banque y ajoutera taxes, assurance et autres frais : gardez une marge dans votre budget."
+    }
+  ],
+  "keywords": [
+    "calculateur d'abordabilité du prêt immobilier",
+    "calculateur d'abordabilité du prêt immobilier en ligne",
+    "calculateur d'abordabilité du prêt immobilier gratuit",
+    "calculatrice d'abordabilité du prêt immobilier calculatrice",
+    "outil de calcul de l'abordabilité du prêt immobilier",
+    "calculateur d'accessibilité au prêt immobilier gratuit",
+    "calculateur d'accessibilité au prêt immobilier en ligne",
+    "calculatrice maison",
+    "calculateur de prêt",
+    "calculateur d'accessibilité à la maison en ligne",
+    "outil de Planification du budget de la maison",
+    "planificateur de Qualification HYPOTHÉCAIRE",
+    "Calculateur Du Pouvoir D'Achat d'une Maison",
+    "Outil De Paiement à Domicile Abordable",
+    "outil web gratuit"
+  ],
+  "disclaimer": "Ce calculateur fournit des estimations fondées sur une règle budgétaire simple et sur les données saisies. Le montant réel accordé par une banque dépend de votre historique de crédit, de vos dettes, de la stabilité de vos revenus et de sa politique interne. Taxes, assurances, frais de dossier et entretien ne sont pas inclus. Usage informatif et prévisionnel uniquement."
+}

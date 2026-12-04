@@ -1,0 +1,76 @@
+{
+  "title": "Zodiac Sign Checker",
+  "seoTitle": "Zodiac Sign Checker",
+  "seoDescription": "Pick a month and a day to get the western zodiac sign, its symbol and the date range it covers. This is a plain sign lookup.",
+  "seoKeywords": [
+    "zodiac sign checker",
+    "zodiac sign checker online",
+    "zodiac sign checker free",
+    "zodiac sign checker calculator",
+    "zodiac sign checker tool",
+    "free zodiac sign checker",
+    "online zodiac sign checker",
+    "zodiac calculator",
+    "sign calculator"
+  ],
+  "intro": "Ever wondered what your zodiac sign says about you? Or maybe you just met someone born on March 15th and want to know if they're a Pisces or Aries — without awkwardly asking. The Zodiac Sign Checker lets you punch in any birth date and instantly get the corresponding Western zodiac sign, complete with dates, personality traits, element, modality, ruling planet, and compatibility insights. Whether you're checking your own sign, your partner's, your kids', or just looking up a celebrity's chart on a slow Tuesday, this tool makes it dead simple. No astrology degree required. Just pick a date and let the stars do the talking.",
+  "whatIs": "A zodiac sign is a twelve-part division of the ecliptic — the path the Sun appears to trace across the sky over the course of a year. Western astrology assigns each roughly 30-day slice of that path a constellation-based label: Aries, Taurus, Gemini, Cancer, Leo, Virgo, Libra, Scorpio, Sagittarius, Capricorn, Aquarius, and Pisces. Your “sun sign” — what most people mean when they say “I'm a Leo” — is determined by where the Sun was positioned on the day you were born. Each sign carries a set of associated traits. Fire signs (Aries, Leo, Sagittarius) tend to be energetic and impulsive. Earth signs (Taurus, Virgo, Capricorn) are practical and grounded. Air signs (Gemini, Libra, Aquarius) are social and intellectual. Water signs (Cancer, Scorpio, Pisces) are emotional and intuitive. Beyond element, each sign has a modality (cardinal, fixed, mutable) and a ruling planet that influences its flavor — for example, Mars governs Aries with drive and aggression, while Venus rules Libra with a focus on harmony and beauty. People use zodiac signs for all sorts of reasons: reading daily horoscopes, checking romantic compatibility, understanding personality tendencies, planning life decisions by the stars, or just for fun at parties. The Zodiac Sign Checker strips away the complexity and gives you the sign info you need in seconds, no ephemeris lookup or astrologer consultation required.",
+  "howToUse": [
+    "Open the Zodiac Sign Checker tool on the WrightKit website.",
+    "Select your birth date (or any date you're curious about) using the date picker — you can type it manually in MM/DD/YYYY format or click to choose from the calendar dropdown.",
+    "Click the “Check Sign” button to instantly calculate the zodiac sign for that date.",
+    "Read your results: the tool displays the sign name, date range, element (fire/earth/air/water), modality, ruling planet, key personality traits, and best compatibility matches.",
+    "Optionally explore additional details like the symbol glyph, lucky numbers, and a brief compatibility summary for friendship, love, and work relationships."
+  ],
+  "faq": [
+    {
+      "q": "What happens if my birthday falls on a cusp?",
+      "a": "If your birthday falls within a day or two of the boundary between two signs — say, August 22nd which sits on the Leo-Virgo cusp — the tool will assign you the sign that the Sun was actually in on that day based on astronomical position. But here's the thing: cusps are a debated topic in astrology. Some astrologers say you feel the influence of both signs, while others insist you're strictly one or the other. If you're on a cusp and feel torn between two sets of traits, it might be worth looking up your full birth chart (which includes your moon and rising signs using your exact birth time and location) for a more complete picture."
+    },
+    {
+      "q": "Are zodiac sign dates the same every year?",
+      "a": "Mostly, yes — but not exactly. The dates listed for each sign (like Aries: March 21-April 19) are approximate ranges. The exact moment the Sun enters a new sign shifts slightly each year, typically by about a day, because the calendar year doesn't perfectly match the tropical year. For example, the Sun might enter Aries at 10:03 AM UTC on March 20th one year and at 4:12 AM UTC on March 21st the next. If your birthday falls near the edges of a sign's date range, it's worth double-checking the specific year rather than relying on the generic dates alone."
+    },
+    {
+      "q": "What's the difference between Western and Vedic zodiac signs?",
+      "a": "Western astrology uses the tropical zodiac, which is based on the seasons and anchored to the equinoxes and solstices. Vedic (Indian) astrology uses the sidereal zodiac, which accounts for the precession of the equinoxes — a slow wobble in Earth's axis that causes a gradual shift in the apparent positions of the constellations over centuries. Because of this difference, your Western zodiac sign might not match your Vedic sign. The sidereal system is currently about 23 to 24 days behind the tropical system. So if you're a Taurus in Western astrology, you might actually be an Aries in Vedic astrology. Both systems have devoted followings, so it depends on which tradition you want to explore."
+    },
+    {
+      "q": "Can I use this tool to check compatibility between two people?",
+      "a": "The tool gives you the zodiac sign and its general compatibility information for a single date, but you can absolutely run it twice — once for each person — and compare the results. In astrology, some signs are considered more naturally compatible than others. Elements tend to pair well with their own: fire with fire and air, earth with earth and water. Cardinal signs (Aries, Cancer, Libra, Capricorn) can spark with each other but also clash. Of course, real relationship compatibility involves far more than sun signs, but it's a fun starting point for conversation, and the tool gives you the essential info to make that initial comparison."
+    },
+    {
+      "q": "Is astrology scientifically proven?",
+      "a": "No — astrology is not considered a science, and there's no peer-reviewed evidence that zodiac signs causally influence personality or life events. Most scientific studies that have tested astrological predictions have found results no better than chance. That said, astrology has thousands of years of cultural history and many people find personal meaning, comfort, or entertainment in it. Carl Jung and other psychologists have explored it as a tool for self-reflection and archetypal thinking rather than literal prediction. The Zodiac Sign Checker is designed to give you accurate astrological information based on traditional systems, whether you're using it for fun, curiosity, or deeper study — just don't make major life decisions based solely on your horoscope!"
+    }
+  ],
+  "keywords": [
+    "zodiac sign checker",
+    "zodiac sign checker online",
+    "zodiac sign checker free",
+    "zodiac sign checker calculator",
+    "zodiac sign checker tool",
+    "free zodiac sign checker",
+    "online zodiac sign checker",
+    "zodiac calculator",
+    "sign calculator",
+    "zodiac sign calculator by birth date",
+    "astrological sign finder",
+    "horoscope sign by birthday",
+    "western zodiac dates",
+    "star sign compatibility checker",
+    "free web tool"
+  ],
+  "examples": [
+    {
+      "input": "Birth date: 1995-04-12",
+      "calculation": "April 12 → Aries (Mar 21 - Apr 19)",
+      "result": "Aries: ♈ — Element: Fire, Ruler: Mars"
+    },
+    {
+      "input": "Birth date: 1990-11-25",
+      "calculation": "November 25 → Sagittarius (Nov 22 - Dec 21)",
+      "result": "Sagittarius: ♐ — Element: Fire, Ruler: Jupiter"
+    }
+  ]
+}

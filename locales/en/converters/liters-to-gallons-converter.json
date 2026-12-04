@@ -1,0 +1,55 @@
+{
+  "title": "Liters to Gallons Converter",
+  "seoTitle": "Liters to Gallons Converter — Free Online",
+  "seoDescription": "Convert litres to US gallons and back. One US gallon is 3.785411784 L, so 10 L is 2.64 gal and 50 L is 13.21 gal. Works offline, in your browser.",
+  "seoKeywords": "liters to gallons, convert liters to gallons, litres to US gallons, fuel volume converter",
+  "intro": "Fuel, paint, aquariums and tank sizes are quoted in litres in most of the world and in gallons in the United States. Enter a litre value and the US gallon equivalent appears as you type. Use ⇄ Swap to convert a US gallon figure back into litres.",
+  "whatIs": "This page uses the US liquid gallon, which is exactly 3.785411784 litres; one litre is therefore 0.264172 US gallons. The UK imperial gallon is a different unit — 4.54609 litres, about 20 per cent larger — and the converter does not use it, so treat any gallon figure from a British source with care. Results are shown to two decimals above 1 (10 L is 2.64 gal) and with three significant digits below it (1 L is 0.264 gal).",
+  "howToUse": [
+    "Enter the number of litres. The default is 1.",
+    "The US gallon result updates as you type, with no submit step.",
+    "Press ⇄ Swap to treat the input as gallons and get litres back.",
+    "Copy copies the result to the clipboard with its unit.",
+    "Reset restores litres → gallons and the value 1."
+  ],
+  "faq": [
+    {
+      "q": "How many gallons is 1 litre?",
+      "a": "0.264 US gallons, shown to three significant digits. The exact figure is 1 ÷ 3.785411784."
+    },
+    {
+      "q": "Is this the US or the UK gallon?",
+      "a": "US only. The imperial gallon is 4.54609 L, so 1 imperial gallon is 1.2 US gallons. If a figure comes from the UK, Ireland or Canada before 1970, it probably means the imperial gallon."
+    },
+    {
+      "q": "How many litres is a US gallon?",
+      "a": "3.785411784 L exactly. Press ⇄ Swap and enter 1 in the gallon field to see it rounded to two decimals, 3.79."
+    },
+    {
+      "q": "Can I use this for fuel economy?",
+      "a": "Only as a volume step. Miles per gallon needs the distance as well: divide miles by the gallon figure. Litres per 100 km is the reciprocal of that, scaled by 100."
+    },
+    {
+      "q": "Why does a 50 litre tank show 13.21 gallons and not 13.2?",
+      "a": "Above 1 the result is shown to two decimals, and 50 ÷ 3.785411784 is 13.2086, which rounds to 13.21."
+    }
+  ],
+  "keywords": [
+    "liters to gallons",
+    "litres to gallons",
+    "convert liters to gallons",
+    "US gallon volume"
+  ],
+  "examples": [
+    {
+      "input": "10 L",
+      "calculation": "10 × 0.264172",
+      "result": "2.64 gal"
+    },
+    {
+      "input": "50 L",
+      "calculation": "50 × 0.264172",
+      "result": "13.21 gal"
+    }
+  ]
+}

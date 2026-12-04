@@ -1,0 +1,94 @@
+{
+  "title": "Compteur de Mots",
+  "seoTitle": "Nombre de mots — compteur de mots et de caractères",
+  "quickAnswer": "Collez votre texte : le nombre de mots, les caractères avec et sans espaces, les phrases, les paragraphes, la moyenne des mots par phrase et le temps de lecture s'affichent aussitôt. Le décompte se met à jour à chaque frappe, sans bouton. Tout est calculé dans le navigateur.",
+  "seoDescription": "Comptez les mots, les caractères avec et sans espaces, les phrases, les paragraphes et le temps de lecture. Gratuit, instantané, sans inscription.",
+  "seoKeywords": "compteur de mots, nombre de mots, compter les mots, compteur de caractères, nombre de signes, temps de lecture, compteur de phrases",
+  "intro": "Un nombre de mots exact, sans ouvrir de traitement de texte. Collez votre texte et le décompte se met à jour à chaque frappe : mots, caractères avec et sans espaces, phrases, paragraphes, lignes, moyenne des mots par phrase et temps de lecture estimé. Rien n'est envoyé à un serveur, il n'y a ni compte ni fichier à téléverser — utile pour tenir une limite de mots, chiffrer une traduction ou calibrer un article.",
+  "whatIs": "Le compteur découpe le texte en mots sur les espaces et sur la ponctuation — . , ! ? ; : ( ) [ ] { } ' \" / \\ - – — — puis ne garde que les fragments contenant au moins une lettre latine. D'où deux conséquences directes : « bien-connu » compte pour deux mots, et « aujourd'hui » aussi, parce que le trait d'union et l'apostrophe séparent. Un nombre compte comme un mot, un symbole seul ne compte pas. Les caractères sont la longueur exacte du texte ; la version sans espaces retire tous les blancs, retours à la ligne compris. Les phrases se découpent sur . ! ? et sur les signes pleine chasse 。！？, les paragraphes sur une ligne vide : un simple retour à la ligne n'ouvre pas de paragraphe, il n'incrémente que le compteur de lignes. Le temps de lecture se calcule à 200 mots par minute, arrondi à la minute supérieure. Pour un texte en chinois, en japonais ou en coréen, chaque caractère compte pour un mot, car ces écritures ne séparent pas les mots : le « nombre de mots » y est en réalité un nombre de caractères. Enfin, l'outil ne lit que du texte collé — un PDF, un .docx ou une image doit d'abord être copié, ou passé à l'OCR.",
+  "howToUse": [
+    "Collez ou tapez votre texte dans la zone de saisie : chaque chiffre se met à jour à la frappe, il n'y a pas de bouton à cliquer.",
+    "Lisez d'abord le nombre de mots et les deux compteurs de caractères (avec et sans espaces), puis les phrases et les paragraphes.",
+    "Regardez la moyenne des mots par phrase et le temps de lecture : ce sont les deux chiffres qui disent si le texte est lisible, pas seulement long.",
+    "Le compteur de lignes suit les retours à la ligne ; pour un décompte de paragraphes correct, séparez les blocs par une ligne vide.",
+    "Pour un autre texte, sélectionnez tout et collez par-dessus — il n'y a ni bouton d'effacement ni historique des textes précédents."
+  ],
+  "faq": [
+    {
+      "q": "Comment les traits d'union et les apostrophes sont-ils comptés ?",
+      "a": "Ils séparent les mots. Le découpage se fait sur les espaces et sur toute la ponctuation, trait d'union et apostrophe compris : « bien-connu » compte pour deux mots, « aujourd'hui » également. Le choix est assumé, mais il faut le savoir avant de soumettre un texte à une limite stricte."
+    },
+    {
+      "q": "Pourquoi le décompte diffère-t-il de celui de Word ou de Google Docs ?",
+      "a": "Parce que chaque outil découpe différemment. Word et Google Docs comptent « bien-connu » et « aujourd'hui » pour un mot chacun, et traitent la ponctuation autrement. L'écart reste de quelques pour cent, mais il suffit à faire basculer un texte juste à la limite. Pour une soumission, utilisez le compteur qu'impose le destinataire."
+    },
+    {
+      "q": "Pourquoi les paragraphes ne sont-ils pas comptés comme je l'attendais ?",
+      "a": "Un paragraphe est un bloc séparé par une ligne vide, comme en Markdown. Un simple retour à la ligne ajoute une ligne mais reste dans le même paragraphe — c'est la convention de la plupart des éditeurs. Si vos paragraphes se suivent sans ligne vide, ajoutez-en une entre eux."
+    },
+    {
+      "q": "L'outil compte-t-il le chinois ou le japonais ?",
+      "a": "Oui, mais à sa manière : chaque caractère chinois, japonais ou coréen compte pour un mot, puisque ces écritures ne séparent pas les mots par des espaces. Sur un texte en chinois, le nombre affiché correspond donc au nombre de caractères — la mesure pertinente pour une limite de page ou de sous-titres."
+    },
+    {
+      "q": "Puis-je compter les mots d'un PDF ou d'une image ?",
+      "a": "Pas directement : l'outil ne lit que du texte collé. Ouvrez le PDF, sélectionnez le texte et copiez-le ; un PDF scanné doit d'abord passer par une reconnaissance optique de caractères. Pour une image, même chose avec un OCR, puis collez le résultat ici."
+    },
+    {
+      "q": "Le temps de lecture est-il fiable ?",
+      "a": "C'est une estimation à 200 mots par minute, arrondie à la minute supérieure : 150 mots affichent donc 1 min. La vitesse réelle va de 150 à 300 mots par minute selon le texte et le lecteur, un rapport technique se lisant plus lentement qu'un récit. Pour calculer sur une autre vitesse, passez au calculateur de temps de lecture."
+    },
+    {
+      "q": "Combien de mots dans un paragraphe ?",
+      "a": "Il n'y a pas de règle fixe : la plupart des guides de style situent un paragraphe courant entre 100 et 200 mots, soit trois à cinq phrases, mais les textes scolaires, de presse et du web dépassent souvent cette fourchette. Collez votre texte dans l'outil pour obtenir le nombre exact plutôt que de l'estimer."
+    }
+  ],
+  "keywords": [
+    "compteur de mots",
+    "nombre de mots",
+    "compter les mots",
+    "compteur de caractères",
+    "nombre de signes",
+    "compteur de phrases",
+    "compteur de paragraphes",
+    "temps de lecture",
+    "compteur de mots en ligne"
+  ],
+  "examples": [
+    {
+      "input": "Le renard brun rapide saute par-dessus le chien paresseux",
+      "calculation": "Découpage sur les espaces et sur le trait d'union : 10 fragments, tous contenant des lettres",
+      "result": "10 mots, 49 caractères sans espaces, 57 avec espaces, 1 phrase, moyenne 10 mots par phrase"
+    },
+    {
+      "input": "Un paragraphe courant fait cent à deux cents mots, soit trois à cinq phrases. Au-delà, le lecteur perd le fil et relit la première ligne. La bonne longueur dépend du support, pas d'une règle absolue unique.",
+      "calculation": "36 mots répartis sur 3 phrases, puis 36 ÷ 200 mots par minute arrondi à la minute supérieure",
+      "result": "36 mots, 171 caractères sans espaces, 3 phrases, 1 paragraphe, moyenne 12 mots par phrase, ~1 min de lecture"
+    },
+    {
+      "input": "Un paragraphe.\n\nUn autre paragraphe, séparé par une ligne vide.",
+      "calculation": "Deux blocs séparés par une ligne vide ; un simple retour à la ligne n'aurait compté qu'un seul paragraphe",
+      "result": "10 mots, 53 caractères sans espaces, 2 phrases, 2 paragraphes, moyenne 5 mots par phrase"
+    }
+  ],
+  "formula": [
+    "Nombre de mots = fragments non vides obtenus en découpant le texte sur les espaces et sur . , ! ? ; : ( ) [ ] { } ' \" / \\ - – — , en ne gardant que ceux qui contiennent des lettres latines, plus un par caractère CJK.",
+    "Caractères = longueur exacte du texte, espaces compris. Sans les espaces = la même longueur après suppression de tous les blancs.",
+    "Phrases = fragments non vides après découpage sur . ! ? ainsi que sur 。！？ . Paragraphes = fragments non vides après découpage sur une ligne vide.",
+    "Temps de lecture = mots ÷ 200, arrondi à la minute supérieure. Seul le temps de lecture est affiché, pas le temps de parole."
+  ],
+  "seeAlso": [
+    {
+      "href": "/fr/text-tools/reading-time-calculator/",
+      "label": "Calculateur de temps de lecture"
+    },
+    {
+      "href": "/fr/text-tools/essay-counter-readability-analyzer/",
+      "label": "Analyseur de lisibilité des essais"
+    },
+    {
+      "href": "/fr/text-tools/readability-score-checker/",
+      "label": "Vérificateur de score de lisibilité"
+    }
+  ]
+}

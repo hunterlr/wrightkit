@@ -1,0 +1,59 @@
+{
+  "title": "Kreisdiagramm erstellen",
+  "seoTitle": "Kreisdiagramm erstellen — Tortendiagramm online",
+  "seoDescription": "Kreisdiagramm aus Bezeichnungen und Werten: Jedes Segment folgt seinem Anteil, der Prozentsatz steht im Kreis, die Legende listet alle Werte. Kostenlos.",
+  "seoKeywords": "kreisdiagramm, kreisdiagramm erstellen, tortendiagramm, kuchendiagramm, prozentdiagramm, diagramm generator, tortendiagramm online",
+  "quickAnswer": "Bezeichnung und Wert pro Zeile eingeben: Das Diagramm zeichnet sich sofort neu, der Prozentsatz erscheint in Segmenten über 5 %, und die Legende zeigt jeden Wert mit Anteil und Gesamtsumme. Das Farbfeld jeder Zeile ändert die Farbe ihres Segments.",
+  "intro": "Machen Sie aus einer Tabelle mit Bezeichnungen und Werten ein Kreisdiagramm. Jede Zeile wird ein Segment, dessen Größe seinem Anteil entspricht; der Prozentsatz steht in Segmenten, die groß genug sind, und wiederholt sich in der Legende neben der Gesamtsumme. Geeignet für Marktanteile, Umfrageergebnisse oder Budgetaufteilungen. Das Diagramm wird als SVG in der Seite gezeichnet: Nichts wird hochgeladen, und jede Änderung zeichnet sofort neu.",
+  "whatIs": "Ein Kreisdiagramm-Generator macht aus einer Liste von Kategorien und Werten einen Kreis, dessen Winkel proportional zu den Daten sind. Hier bleibt das Modell bewusst einfach: Jede Zeile ist ein Segment, sein Anteil ist Wert ÷ Summe × 100 auf eine Nachkommastelle, und der Prozentsatz steht nur in Segmenten über 5 %, damit schmale Segmente nicht überlappen. Die Legende listet jede Kategorie mit Wert, Anteil und der Gesamtsumme. Jede Zeile bekommt der Reihe nach eine Farbe aus einer Palette mit zehn Tönen; das Farbfeld der Zeile ersetzt sie durch eine eigene Wahl. Das Diagramm ist Inline-SVG, bleibt bei jedem Zoom scharf und druckt sauber. Diese Version hat weder einen Bild-Download noch einen Ringmodus.",
+  "howToUse": [
+    "Bezeichnung ins erste Feld, Zahl ins zweite tippen und auf Hinzufügen klicken — jede Zeile wird ein Segment.",
+    "Bezeichnung oder Wert in der Liste bearbeiten; das Diagramm rechnet bei jedem Tastendruck neu. Das Farbfeld links in der Zeile ändert die Farbe dieses Segments.",
+    "Eine Zeile mit dem ✕ entfernen; die übrigen Segmente teilen sich neu auf.",
+    "Den Prozentsatz im Segment ablesen: Segmente mit 5 % oder weniger bleiben ohne Beschriftung, damit nichts überlappt — die Legende nennt ihren genauen Anteil.",
+    "Die Legende prüfen: jeder Wert mit Prozentangabe, darunter die Gesamtsumme aller Zeilen."
+  ],
+  "faq": [
+    {
+      "q": "Wie werden die Prozentsätze berechnet?",
+      "a": "Jedes Segment ist Wert ÷ Summe aller Werte × 100, gerundet auf eine Nachkommastelle. Da jedes Segment einzeln gerundet wird, können die angezeigten Prozentsätze 99,9 % oder 100,1 % ergeben, während die tatsächlichen Winkel exakt sind."
+    },
+    {
+      "q": "Kann ich Prozentwerte statt Zahlen eingeben?",
+      "a": "Ja. 45, 30 und 25 ergeben 45 %, 30 % und 25 %, weil jedes Segment am Gesamtwert normalisiert wird. Die Legende zeigt die eingegebene Zahl neben ihrem Prozentsatz."
+    },
+    {
+      "q": "Kann ich die Farben ändern oder ein Ringdiagramm nutzen?",
+      "a": "Farben ja: Jede Zeile hat ein Farbfeld, das den Farbwähler des Browsers öffnet, und das Segment übernimmt die Farbe sofort. Das Diagramm bleibt immer ein voller Kreis, einen Ringmodus gibt es nicht. Eine andere Zeilenreihenfolge ändert nur die Reihenfolge der Segmente, nicht die gewählte Farbe."
+    },
+    {
+      "q": "Lässt sich das Diagramm herunterladen oder exportieren?",
+      "a": "Diese Version zeichnet das Diagramm als Inline-SVG und hat keinen Download-Button. Ein Screenshot-Werkzeug oder der Druckdialog des Browsers liefert eine Kopie für ein Dokument."
+    },
+    {
+      "q": "Wie viele Segmente sollte ein Kreisdiagramm haben?",
+      "a": "Gut lesbar bleibt es bei etwa sechs Segmenten oder weniger. Darüber lassen sich kleine Anteile schwer vergleichen: Fasse den Rest zu „Sonstige\" zusammen oder nimm ein Balkendiagramm, das viele Kategorien klarer zeigt."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Werte 40, 30, 20, 10 — Bezeichnungen A bis D",
+      "calculation": "Summe = 100, also ist jedes Segment Wert ÷ 100 × 100; alle vier liegen über 5 % und bekommen eine Beschriftung",
+      "result": "A 40 %, B 30 %, C 20 %, D 10 % — die Legende wiederholt jeden Wert mit seinem Anteil"
+    },
+    {
+      "input": "Werte 61, 24, 9, 4, 2 — fünf Kategorien",
+      "calculation": "Die Segmente mit 4 % und 2 % liegen unter der 5-%-Schwelle und erscheinen nur in der Legende",
+      "result": "61 %, 24 % und 9 % im Kreis; alle fünf Werte mit Gesamtsumme in der Legende"
+    }
+  ],
+  "keywords": [
+    "kreisdiagramm",
+    "kreisdiagramm erstellen",
+    "tortendiagramm",
+    "kuchendiagramm",
+    "prozentdiagramm",
+    "diagramm generator",
+    "tortendiagramm online"
+  ]
+}

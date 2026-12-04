@@ -1,0 +1,73 @@
+{
+  "title": "Line Chart Creator",
+  "seoTitle": "Line Chart Creator — Free Online Line Graph Maker",
+  "quickAnswer": "Enter a label and a value for each point. The line joins every point, with a dot and a label under each one, and redraws on every keystroke. One series at a time, nothing is uploaded.",
+  "seoDescription": "Plot a line chart online: type a label and a value for each point, and the line redraws instantly with a dot on every point. Free line graph maker, no signup.",
+  "seoKeywords": "line chart creator, line graph generator, create line chart online, line chart maker, trend chart",
+  "intro": "Plot a series of values and see the trend as a line. Each row is one point: the label sits under the x-axis and the value sets its height, so a week of traffic or ten years of prices becomes a readable line in seconds. The scale is recalculated from the largest value you enter, and every edit redraws the chart immediately. Everything runs in the page, so nothing is uploaded and there is no sign-up.",
+  "whatIs": "A line chart plots points against two axes and joins them with straight segments, which makes direction and slope the thing you notice first. This tool is intentionally minimal: it holds one series, drawn as a single blue line with a dot on each point, the x-axis labelled with your text and the y-axis scaled to the highest value in the data. Because the vertical scale always starts at zero and ends at the maximum, comparing two datasets means reading the numbers rather than eyeballing two charts side by side. For several series, a legend, or shaded areas, use the area chart or bar graph instead — this page deliberately does one job.",
+  "howToUse": [
+    "Type a label in the first field — a weekday, a date or any category name — and the matching number in the second, then press Add.",
+    "Repeat for each point; the line redraws after every change, so you can build the series up one value at a time.",
+    "Edit any label or value in the list below, or delete a row with the ✕ button, and the chart follows immediately.",
+    "Read the trend: each point's height is its value divided by the largest value entered, and the labels sit under the axis at every point.",
+    "Take a screenshot or print the page if you need the chart in a document — this version has no image export button."
+  ],
+  "faq": [
+    {
+      "q": "How is the vertical scale decided?",
+      "a": "The height of each point is its value divided by the largest value in the data, so the tallest point always touches the top of the plot. The vertical axis has no numeric tick labels: heights are relative, which is enough for reading direction and slope but not for reading exact values off the picture — the numbers stay in the table above the chart."
+    },
+    {
+      "q": "Can I plot more than one series on the same chart?",
+      "a": "Not here — this tool draws a single line. To compare two datasets, either plot them one after the other and note the scale, or use the area chart builder, which shades individual series so they can be told apart."
+    },
+    {
+      "q": "Can I switch to a smooth curve or add markers?",
+      "a": "No. The line is always made of straight segments between your points, with a dot on each one. Straight segments keep the exact values visible; a spline would imply data between the points that you never entered."
+    },
+    {
+      "q": "Can I export the chart as an image?",
+      "a": "This version renders the chart inline as SVG and has no image download button. You can screenshot it or use the browser's print dialog when you need it in a report. If you want the whole interactive tool on your own site, the Embed this tool block at the bottom of the page gives you an iframe snippet."
+    },
+    {
+      "q": "What happens with negative values?",
+      "a": "The scale is computed from zero to the maximum, so negative values fall below the axis and are effectively cut off. Convert the data to absolute values, or shift the baseline, before entering negative numbers."
+    }
+  ],
+  "keywords": [
+    "line chart",
+    "line graph",
+    "line chart maker",
+    "trend chart",
+    "time series chart",
+    "data visualization",
+    "line graph maker"
+  ],
+  "examples": [
+    {
+      "input": "Labels Mon to Fri, values 3, 7, 5, 12, 9",
+      "calculation": "Maximum is 12, so Friday's 9 sits at three quarters of the chart height and Thursday's 12 touches the top",
+      "result": "A single line rising from 3 to 12 and dropping back to 9, with a dot and a weekday label at each point"
+    },
+    {
+      "input": "Labels 2020 to 2024, values 120, 150, 110, 180, 160",
+      "calculation": "Maximum is 180, so 2022's dip to 110 is drawn at 61% of the height and 2023's 180 at the top",
+      "result": "The 2022 dip and the 2023 peak are the two steepest segments in the chart"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/charts/bar-graph-generator/",
+      "label": "Bar Graph Generator"
+    },
+    {
+      "href": "/charts/area-chart-builder/",
+      "label": "Area Chart Builder"
+    },
+    {
+      "href": "/charts/pie-chart-maker/",
+      "label": "Pie Chart Maker"
+    }
+  ]
+}

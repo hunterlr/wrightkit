@@ -1,0 +1,67 @@
+{
+  "title": "Convertidor de notación científica",
+  "seoTitle": "Convertidor de notación científica",
+  "seoDescription": "Convierte números entre notación científica, decimal y formatos E al instante. Transforma números grandes y pequeños para ingeniería, física",
+  "seoKeywords": "convertidor de anotación científica, anotación e, conversión decimal, convertidor de formato numérico, anotación de ingeniería, calculadora científica, convertidor de exponentes, potencia de diez",
+  "intro": "Tu profesor de física dice que la masa de un electrón es 9.109×10⁻³¹ kg. Tu hoja de cálculo financiera muestra los ingresos de una empresa como 2.4E+12. Tu tarea de química involucra el número de Avogadro: 6.022×10²³. Estos números son increíblemente pequeños o increíblemente grandes para escribirlos completos, que es exactamente por lo que existe la notación científica. El Convertidor de Notación Científica traduce números entre su forma decimal completa, notación científica (como 3.45 × 10⁸), notación de ingeniería y notación E (como 3.45E+08). Ya seas un estudiante en un campo STEM, un científico trabajando con valores extremos, un programador lidiando con visualizaciones de punto flotante, o un ingeniero convirtiendo entre estándares de notación, esta herramienta elimina la confusión al trabajar con números muy grandes y muy pequeños.",
+  "whatIs": "Un convertidor de notación científica transforma números entre la notación decimal estándar y varias representaciones compactas utilizadas para cantidades muy grandes o muy pequeñas. La notación científica expresa números como un coeficiente (entre 1 y 10) multiplicado por 10 elevado a una potencia: 3.45 × 10⁸ significa 345,000,000. La notación de ingeniería es similar pero usa exponentes que son múltiplos de 3 (345 × 10⁶), lo que la alinea con los prefijos SI estándar como kilo, mega, giga, milli, micro, nano. La notación E (usada en programación y calculadoras) reemplaza el ×10 con una E: 3.45E+08. La notación decimal es el número completo escrito: 345,000,000. El convertidor maneja las cuatro formas y entiende tanto exponentes positivos (para números grandes) como exponentes negativos (para números pequeños). Esto es esencial en las disciplinas STEM: la física trata con lo extremadamente grande (velocidad de la luz, distancias astronómicas) y lo extremadamente pequeño (constante de Planck, masa del electrón); la química usa el número de Avogadro y pesos moleculares; la biología trabaja con recuentos celulares y mediciones microscópicas; la ingeniería abarca escalas desde nanómetros hasta kilómetros; y las finanzas ocasionalmente encuentran cifras muy grandes en deuda nacional o capitalización de mercado.",
+  "howToUse": [
+    "Ingrese su número en cualquier formato admitido: un número decimal regular (como 345000000), notación científica (como 3.45 × 10⁸), notación E (como 3.45E+08) o notación de ingeniería.",
+    "El convertidor detecta automáticamente el formato de su entrada y muestra el número en todos los demás formatos soportados simultáneamente.",
+    "Lea los resultados convertidos: forma decimal estándar para claridad, notación científica para representación compacta, notación de ingeniería para alineación de prefijos SI y notación E para uso en programación.",
+    "Use el control de precisión (si está disponible) para establecer cuántos dígitos significativos necesita. La notación científica facilita ver y controlar la precisión.",
+    "Copia el formato que necesites para tu trabajo, tarea, código o publicación. La herramienta garantiza precisión en todas las conversiones, incluido el manejo adecuado de exponentes negativos para números muy pequeños."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre notación científica y notación E?",
+      "a": "Representan lo mismo pero se escriben de manera diferente. La notación científica escribe los números como un coeficiente multiplicado por 10 elevado a una potencia: 3.45 × 10⁸. La notación E reemplaza la parte ×10^ por una E: 3.45E+08 o 3.45e8. La notación E se utiliza principalmente en lenguajes de programación, hojas de cálculo y calculadoras porque es más fácil de escribir y mostrar en pantallas sin formato de superíndice. Cuando una calculadora muestra 2.5E-7, significa 2.5 × 10⁻⁷. Ambas formas son matemáticamente idénticas — es solo una cuestión de convención de visualización y contexto."
+    },
+    {
+      "q": "¿Cuándo debería usar notación de ingeniería en lugar de notación científica?",
+      "a": "La notación de ingeniería usa exponentes que son múltiplos de 3 (como 10³, 10⁶, 10⁹, 10⁻³, 10⁻⁶), que se alinean con los prefijos del SI: kilo (10³), mega (10⁶), giga (10⁹), mili (10⁻³), micro (10⁻⁶), nano (10⁻⁹). Esto hace que sea inmediatamente obvio que 3.5 × 10⁻⁶ es 3.5 microsegundos, 2.2 × 10³ es 2.2 kilovatios, etc. Los ingenieros prefieren esto porque pueden relacionar rápidamente números con valores y unidades estándar de componentes. Los científicos tienden a usar la notación científica estándar donde el coeficiente determina el exponente, no la alineación con el prefijo. Use la notación de ingeniería cuando trabaje con mediciones físicas y unidades SI estándar, y la notación científica cuando la precisión y las cifras significativas sean la prioridad."
+    },
+    {
+      "q": "¿Cómo expreso números muy pequeños en notación científica?",
+      "a": "Los números muy pequeños usan exponentes negativos. El número 0.000000025 en notación científica es 2.5 × 10⁻⁸. Para convertir: cuenta cuántos lugares mueves el punto decimal hacia la derecha para obtener un número entre 1 y 10 — ese número se convierte en tu exponente negativo. Para 0.000000025, mueves el decimal 8 lugares para obtener 2.5, por lo que el exponente es -8. Cuantos más lugares decimales, más negativo es el exponente. La constante de Planck (0.000000000000000000000000006626) es 6.626 × 10⁻³⁴. El conversor maneja esto automática y correctamente, incluyendo el manejo adecuado de ceros a la izquierda y cifras significativas."
+    },
+    {
+      "q": "¿Qué son las cifras significativas y por qué son importantes en la notación científica?",
+      "a": "Las cifras significativas son los dígitos de un número que transmiten información relevante sobre su precisión. En notación científica, el coeficiente muestra explícitamente tus cifras significativas: 3.45 × 10⁸ tiene tres cifras significativas, lo que significa que la medición es precisa hasta aproximadamente ±0.01 × 10⁸ (cerca de ±1 millón). Escribir 3.450 × 10⁸ indica cuatro cifras significativas — una medición más precisa. Escribir 3.5 × 10⁸ indica solo dos — una estimación más aproximada. La notación científica hace que las cifras significativas no sean ambiguas, a diferencia de la notación decimal estándar donde los ceros finales son ambiguos (¿tiene 345,000,000 tres, seis o nueve cifras significativas?). En ciencia e ingeniería, mantener las cifras significativas correctas a través de los cálculos es esencial para reportar honestamente la precisión de las mediciones."
+    },
+    {
+      "q": "¿Puede esta herramienta manejar números extremadamente grandes como el número de Graham?",
+      "a": "Ninguna herramienta práctica puede manejar números como el número de Graham (el número más grande jamás utilizado en una demostración matemática) — es tan astronómicamente grande que incluso la notación científica falla porque el exponente mismo sería demasiado grande para escribirlo. El conversor de notación científica maneja números dentro del rango soportado por la computación estándar, típicamente hasta aproximadamente 10³⁰⁸ (el límite de punto flotante de doble precisión). Esto cubre prácticamente todas las aplicaciones científicas y de ingeniería: el universo observable tiene aproximadamente 8.8 × 10²⁶ metros de diámetro, y el número de átomos en el universo se estima en 10⁸⁰. Para la ciencia, la ingeniería y las finanzas cotidianas, el rango de la herramienta es más que adecuado. Para curiosidades matemáticas como el número de Graham, se requieren sistemas de notación especializados como la notación de flecha hacia arriba de Knuth."
+    }
+  ],
+  "keywords": [
+    "conversor de notación científica",
+    "conversor de notación e",
+    "de notación científica a decimal",
+    "de decimal a notación científica",
+    "notación de ingeniería",
+    "conversor de exponentes",
+    "calculadora de potencias de diez",
+    "conversión de formato de número",
+    "herramienta de números científicos",
+    "calculadora de números grandes",
+    "notación de números pequeños",
+    "convertidor de cifras significativas",
+    "notación en base diez",
+    "herramienta matemática científica",
+    "convertidor de precisión numérica"
+  ],
+  "disclaimer": "Los resultados de conversión son matemáticamente precisos, pero verifique los cálculos de forma independiente para aplicaciones críticas de ingeniería o científicas. La representación de punto flotante en las computadoras puede introducir errores de redondeo en niveles extremos de precisión.",
+  "examples": [
+    {
+      "input": "Convertir: 3.14159 × 10 to a decimal",
+      "calculation": "3.14159 × 1000000 = 3141590",
+      "result": "3,141,590"
+    },
+    {
+      "input": "Convertir: 0.000045 en notación científica",
+      "calculation": "0.000045 = 4.5 × 10⁻⁵",
+      "result": "4.5 × 10⁻⁵"
+    }
+  ]
+}

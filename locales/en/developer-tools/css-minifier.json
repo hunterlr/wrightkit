@@ -1,0 +1,72 @@
+{
+  "title": "CSS Minifier",
+  "seoTitle": "CSS Minifier",
+  "seoDescription": "Free online CSS minifier to compress and optimize stylesheets. Reduce file size by removing whitespace, comments, and redundant code.",
+  "seoKeywords": "CSS minifier, CSS compressor, minify CSS, CSS optimizer, stylesheet compression, CSS file reduce",
+  "intro": "Optimize your website performance with our free online CSS Minifier tool. Remove unnecessary whitespace, comments, and redundant code from your stylesheets to reduce file size and improve page load times. This essential tool for web developers compresses CSS files without breaking functionality, making your website faster and more efficient. Whether you are preparing code for production deployment, optimizing legacy stylesheets, or reducing bandwidth costs, our CSS Minifier delivers reliable results every time. The tool handles all CSS syntax including media queries, keyframe animations, custom properties (CSS variables), and nested rules. All processing happens locally in your browser.",
+  "whatIs": "A CSS Minifier is a tool that compresses Cascading Style Sheets code by removing all unnecessary characters including spaces, line breaks, tabs, and comments without changing the functionality. The minified output is significantly smaller in file size, which directly translates to faster page load times, reduced bandwidth consumption, and improved overall website performance. Our CSS Minifier goes beyond simple whitespace removal by applying advanced optimization techniques such as merging duplicate selectors, shortening hex color codes, removing unnecessary semicolons and units from zero values, and collapsing margin and padding shorthand properties. It safely handles complex CSS3 features including media queries, keyframe animations, CSS custom properties, calc expressions, and CSS Grid and Flexbox layouts.",
+  "howToUse": [
+    "Open the CSS Minifier tool in your browser — no installation or registration needed.",
+    "Paste your CSS code into the input editor area, or upload a CSS file using the file upload button.",
+    "Configure minification options if available, such as whether to preserve important comments.",
+    "Click the Minify button to process your CSS code — the tool will instantly compress and optimize your stylesheet.",
+    "Review the output statistics showing original size, minified size, and compression percentage.",
+    "Copy the minified CSS to your clipboard or download it as a CSS file for use in your project."
+  ],
+  "faq": [
+    {
+      "q": "Is the CSS Minifier tool free to use?",
+      "a": "Yes, our CSS Minifier is completely free with no usage limits, no account required, and no premium tier. You can minify unlimited CSS files of any size without any restrictions or hidden costs."
+    },
+    {
+      "q": "Will minification break my CSS code?",
+      "a": "No, our CSS Minifier performs lossless compression that preserves all styling functionality. The minified CSS will render identically to the original in all browsers. We recommend keeping an unminified version for development and only deploying the minified version to production."
+    },
+    {
+      "q": "What is the typical compression ratio?",
+      "a": "Typical CSS minification achieves 20-40% file size reduction depending on the original code structure. Files with many comments and whitespace will see higher compression ratios. Advanced optimizations like color shortening can push savings even further."
+    },
+    {
+      "q": "Can I minify CSS from preprocessors like Sass or Less?",
+      "a": "Yes, you can minify the compiled CSS output from any preprocessor including Sass, Less, Stylus, and PostCSS. The minifier works on standard CSS syntax, so as long as your preprocessor has compiled to valid CSS, our tool will handle it correctly."
+    },
+    {
+      "q": "Is my CSS code safe and private?",
+      "a": "Absolutely. All minification processing happens locally in your browser using JavaScript. Your CSS code is never uploaded to any server, ensuring complete privacy and security. This is especially important for proprietary stylesheets or code containing sensitive information."
+    },
+    {
+      "q": "What is the difference between minification and compression?",
+      "a": "Minification removes unnecessary characters from code without changing how it is encoded. Compression like Gzip applies algorithms to further reduce file size during transfer. For best results, use both: minify your CSS first, then enable Gzip or Brotli compression on your web server."
+    }
+  ],
+  "keywords": [
+    "CSS minifier",
+    "CSS compressor",
+    "minify CSS",
+    "CSS optimization",
+    "stylesheet compression",
+    "CSS file size",
+    "page speed",
+    "CSS performance",
+    "web optimization",
+    "frontend performance",
+    "compression tool",
+    "minification",
+    "build tool",
+    "production CSS",
+    "CSS reduce"
+  ],
+  "disclaimer": "Always test minified CSS before deploying to production to ensure no styles are affected.",
+  "examples": [
+    {
+      "input": "CSS: body { margin: 0; padding: 0; font-size: 16px; }",
+      "calculation": "Remove whitespace → Remove comments → Remove last semicolons → Shorten",
+      "result": "body{margin:0;padding:0;font-size:16px} (~40% size reduction)"
+    },
+    {
+      "input": "CSS: .container { display: flex; flex-direction: row; gap: 1rem; }",
+      "calculation": "Strip newlines → Collapse spaces → Optimize values",
+      "result": ".container{display:flex;flex-direction:row;gap:1rem}"
+    }
+  ]
+}

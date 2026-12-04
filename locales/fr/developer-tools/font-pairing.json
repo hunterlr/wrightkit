@@ -1,0 +1,63 @@
+{
+  "title": "Appariement des polices",
+  "seoTitle": "Appariement des polices",
+  "seoDescription": "Appariement de polices en ligne gratuit.  police, appariement, typographie.",
+  "seoKeywords": "typographie d'apparence des polices",
+  "intro": "Découvrez les combinaisons de polices parfaites pour vos projets de conception avec notre outil gratuit d'appariement de polices en ligne. Parcourez des collections organisées d'appariements de typographie qui fonctionnent à merveille ensemble, y compris des combinaisons de polices Google pour les en-têtes, le corps du texte, les accents, etc. Que vous conceviez un site Web, créiez du matériel de marque ou travailliez sur une présentation, choisir les bonnes paires de polices est crucial pour la hiérarchie visuelle et la lisibilité. Cet outil présente des combinaisons éprouvées utilisées par des designers professionnels, avec des aperçus en direct montrant exactement à quoi ressemble chaque paire. Filtrez par catégories de style comme empattement et sans empattement, moderne et classique, ou ludique et professionnel pour trouver la correspondance parfaite pour votre projet.",
+  "whatIs": "L'outil d'appariement des polices est une vitrine organisée de combinaisons de polices qui démontrent une harmonie typographique efficace pour les projets de conception Web et d'impression. Chaque association affiche une police d'en-tête, une police de corps et une police d'accent facultative affichées avec un exemple de texte dans un aperçu de mise en page réaliste. L'outil catégorise les associations par style de conception: Empattement avec Sans empattement (contraste traditionnel), Sans empattement avec Sans empattement (minimalisme moderne), Empattement avec Empattement (cohérence élégante), Affichage avec Netteté (titres en gras avec un corps lisible) et Script avec Sans empattement (en-têtes décoratifs avec texte neutre). Toutes les polices présentées proviennent de Google Fonts, ce qui garantit qu'elles sont gratuites pour un usage commercial et faciles à mettre en œuvre. Chaque association comprend des instructions d'implémentation avec le code d'intégration exact de Google Fonts et les déclarations de famille de polices CSS.",
+  "howToUse": [
+    "Ouvrez l'outil d'appariement des polices dans votre navigateur-aucune installation ni inscription requise.",
+    "Parcourez la galerie de paires de polices organisées affichées avec des aperçus de texte en direct.",
+    "Filtrez les associations par catégorie de style pour correspondre à l'esthétique de votre projet.",
+    "Cliquez sur n'importe quelle association pour afficher des informations détaillées, y compris les noms de police, les poids et l'utilisation recommandée.",
+    "Copiez le code d'intégration des polices Google et les déclarations de famille de polices CSS fournies pour chaque association.",
+    "Collez le code dans votre tête HTML et appliquez le CSS de la famille de polices aux éléments appropriés."
+  ],
+  "faq": [
+    {
+      "q": "L'outil d'appariement des polices est-il gratuit?",
+      "a": "Oui, cet outil et toutes les polices présentées sont entièrement gratuits. Toutes les polices proviennent de Google Fonts, qui sont open source et gratuites pour un usage personnel et commercial. Il n'y a pas de coûts cachés, de niveaux premium ou d'exigences de compte pour accéder à toute association ou combinaison de polices affichée sur cet outil."
+    },
+    {
+      "q": "Puis-je utiliser ces politiques dans des projets commerciaux?",
+      "a": "Oui, toutes les polices présentées dans cet outil proviennent de Google Fonts et sont sous licence SIL Open Font License, qui permet une utilisation gratuite dans des projets personnels, commerciaux et d'entreprise. Vous pouvez utiliser ces polices dans des logos, des sites Web, des supports marketing, des produits imprimés et tout autre projet sans frais de licence."
+    },
+    {
+      "q": "Comment puis-je implémenter un appariement de polices choisi?",
+      "a": "Chaque association comprend une balise de lien Google Fonts à ajouter dans votre section d'en-tête HTML, ainsi que les déclarations CSS de famille de polices pour appliquer des polices aux en-têtes, au corps du texte et à d'autres éléments. Copiez simplement les extraits de code fournis — aucun fichier de polices ou téléchargement supplémentaire n'est nécessaire, car les polices se chargent automatiquement à partir du CDN de Google."
+    },
+    {
+      "q": "Comment ces accords ont-ils été choisis?",
+      "a": "Les appariements sont organisés par des concepteurs typographiques expérimentés basés sur des principes de conception établis: contraste et complémentarité entre les polices, hauteurs X similaires pour une harmonie visuelle, répartition équilibrée des poids pour une hiérarchie claire et utilisation éprouvée dans les projets de conception professionnels. Chaque appariement a été testé pour la lisibilité à différentes tailles."
+    },
+    {
+      "q": "Puis-je demander des paires de polices spécifiques?",
+      "a": "Bien que cet outil présente actuellement une collection organisée, nous le mettons régulièrement à jour avec de nouvelles associations en fonction des tendances de conception actuelles et des demandes des utilisateurs. Nous apprécions les suggestions de polices ou de styles que vous aimeriez voir en vedette. La galerie couvre les combinaisons de polices Google les plus populaires et les plus polyvalentes."
+    },
+    {
+      "q": "Les polices se chargent-elles rapidement à partir de Google Fonts?",
+      "a": "Oui, les polices Google sont servies à partir du CDN mondial de Google avec une livraison optimisée. Les fichiers de polices sont compressés, mis en cache par les navigateurs et chargés de manière asynchrone pour éviter le blocage du rendu. L'utilisation des options préconnect et display = swap fournies dans le code d'intégration garantit un chargement rapide et un rendu de texte fluide."
+    }
+  ],
+  "keywords": [
+    "police",
+    "appariement",
+    "typographie",
+    "appariement des polices",
+    "gratuit en ligne",
+    "outil de navigation",
+    "pas d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "En-tête: Affichage Playfair (empattement) + Corps: Source Sans 3 (sans empattement)",
+      "calculation": "Match contrast ratio → Check x-height compatibility → Verify weight range",
+      "result": "Appariement à contraste élevé: en-tête serif élégant + corps épuré sans empattement"
+    },
+    {
+      "input": "En-tête: Montserrat Bold + Corps: Merriweather Regular",
+      "calculation": "Geometric sans + Humanist serif → Similar x-height → Optimized readability",
+      "result": "Association professionnelle adaptée aux blogs et magazines"
+    }
+  ]
+}

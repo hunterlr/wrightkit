@@ -1,0 +1,76 @@
+{
+  "title": "Calculadora TDEE y Macro",
+  "seoTitle": "Calculadora TDEE y Macro-Calorías diarias",
+  "seoDescription": "Calcule su TDEE (Gasto Energético Diario Total) y desglose macro en función de su nivel de actividad y sus objetivos.",
+  "seoKeywords": "Calcule su TDEE (Gasto Energético Diario Total) y desglose macro en función de su nivel de actividad y sus objetivos.",
+  "intro": "Nuestra calculadora de TDEE y macronutrientes te proporciona un objetivo diario de calorías personalizado y una distribución de macronutrientes basada en tus estadísticas corporales y nivel de actividad. El Gasto Energético Total Diario (TDEE) es el número total de calorías que quemas en un día, y comprender este número es la base de cualquier plan nutricional efectivo. Sin conocer tu TDEE, adivinar la ingesta calórica es como conducir sin velocímetro: podrías ir demasiado rápido o demasiado lento para tus objetivos. Esta calculadora utiliza ecuaciones validadas científicamente para estimar primero tu tasa metabólica basal (TMB), luego la multiplica por un factor de actividad para obtener tu TDEE. A partir de ahí, distribuye tus calorías entre proteínas, carbohidratos y grasas según pautas nutricionales ampliamente aceptadas. Ya sea que quieras perder grasa, aumentar músculo o mantener tu peso actual, tener un objetivo preciso de calorías y macronutrientes elimina las conjeturas y te ayuda a seguir el progreso con números reales. Ingresas tu edad, sexo, peso, altura y nivel de actividad, y en segundos obtienes un plan nutricional completo adaptado específicamente a tu cuerpo y objetivos.",
+  "whatIs": "Una calculadora de TDEE (Gasto Energético Total Diario) y macronutrientes es una herramienta nutricional integral que estima cuántas calorías quemas por día y cómo deben dividirse esas calorías entre los tres macronutrientes: proteínas, carbohidratos y grasas. Tu TDEE se compone de varios componentes que trabajan juntos. La pieza más grande es tu Tasa Metabólica Basal (TMB), que representa aproximadamente del 60 al 75 por ciento de tu gasto energético total diario. La TMB representa las calorías que tu cuerpo quema solo para mantener las funciones vitales básicas: respirar, circular la sangre, regular la temperatura y mantener tus órganos funcionando en reposo completo. Las ecuaciones más precisas para estimar la TMB son la fórmula de Mifflin-St Jeor, que calcula la TMB de manera diferente para hombres y mujeres. Para hombres: TMB = 10 x peso(kg) + 6.25 x altura(cm) - 5 x edad(a) + 5. Para mujeres: TMB = 10 x peso(kg) + 6.25 x altura(cm) - 5 x edad(a) - 161. Además de la TMB, quemas calorías adicionales a través de las actividades diarias. La Termogénesis por Actividad No Ejercicio (NEAT) cubre movimientos como caminar, moverse inquieto y estar de pie, representando del 15 al 35 por ciento del TDEE. El Efecto Térmico de los Alimentos (TEF) utiliza aproximadamente el 10 por ciento de tu ingesta calórica solo para digerir y procesar lo que comes. Finalmente, el ejercicio deliberado agrega otro 5 al 25 por ciento dependiendo de tu nivel de actividad. La calculadora combina todos estos factores multiplicando tu TMB por un multiplicador de actividad: sedentario (x1.2), ligeramente activo (x1.375), moderadamente activo (x1.55), muy activo (x1.725) o extra activo (x1.9). Una vez calculado tu TDEE, la distribución de macronutrientes reparte esas calorías entre proteínas (recomendadas de 0.7 a 1.0 gramos por libra de peso corporal para individuos activos), grasas (20 a 35 por ciento del total de calorías) y carbohidratos (las calorías restantes). Las proteínas y los carbohidratos aportan 4 calorías por gramo cada uno, mientras que las grasas aportan 9 calorías por gramo. Esta distribución de macronutrientes favorece el mantenimiento muscular, la producción hormonal, el combustible cerebral y la energía sostenida durante todo el día.",
+  "howToUse": [
+    "Selecciona tu sexo e ingresa tu edad actual en años, peso corporal (en kilogramos o libras) y altura (en centímetros o pies y pulgadas). Las mediciones precisas producen los resultados más confiables.",
+    "Elija su nivel de actividad diaria típico entre las cinco opciones proporcionadas, que van desde sedentario (trabajo de oficina, poco ejercicio) hasta muy activo (trabajo físico más entrenamiento intenso diario).",
+    "Ingrese su objetivo principal: perder peso (déficit calórico), mantener su peso actual (comer en TDEE) o ganar músculo (superávit calórico). La calculadora ajustará sus objetivos diarios en consecuencia.",
+    "Revisa tu TDEE calculado y el desglose de macronutrientes recomendado que muestra los gramos de proteína, carbohidratos y grasa junto con su porcentaje de las calorías diarias totales.",
+    "Usa estos objetivos como tus puntos de referencia diarios de nutrición. Registra tu ingesta de alimentos con cualquier aplicación de nutrición y procura acercarte a 50 calorías de tu objetivo para obtener resultados consistentes a lo largo del tiempo.",
+    "Vuelve a calcular cada cuatro a seis semanas o cuando tu peso cambie más de 2 a 3 kilogramos, ya que tu TDEE disminuye con la pérdida de peso y aumenta con la ganancia muscular."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre TDEE y BMR?",
+      "a": "Tu BMR (Tasa Metabólica Basal) es el número mínimo de calorías que tu cuerpo necesita para mantener las funciones vitales básicas en reposo completo — piensa en ello como la velocidad de ralentí de tu cuerpo. La BMR representa aproximadamente del 60 al 75 por ciento de tu gasto energético total diario. Tu TDEE (Gasto Energético Total Diario) incluye tu BMR más todas las calorías adicionales quemadas a través del movimiento diario, el ejercicio, la digestión e incluso los movimientos nerviosos. Dos personas con BMR idénticas pueden tener TDEE muy diferentes si una tiene un trabajo de escritorio sedentario y la otra es un obrero de la construcción. Para fines de pérdida de peso, trabajas con tu TDEE — comer de 300 a 500 calorías por debajo de tu TDEE generalmente produce una pérdida de grasa segura y sostenible de aproximadamente 0.5 a 1 libra por semana."
+    },
+    {
+      "q": "¿Qué tan preciso es el cálculo del TDEE?",
+      "a": "La ecuación de Mifflin-St Jeor utilizada aquí predice la BMR con un margen de aproximadamente el 10% para la mayoría de las personas, pero existe variación individual. Factores como condiciones hormonales, genética, composición corporal y ciertos medicamentos pueden hacer que tu tasa metabólica real difiera del cálculo. El multiplicador de actividad también es una categorización amplia — dos personas que ambos seleccionan 'moderadamente activo' pueden tener gastos energéticos reales diferentes. Trata tu TDEE calculado como un punto de partida, no como una prescripción precisa. Monitorea tu peso durante dos a tres semanas y ajusta tu ingesta hacia arriba o abajo en 100 a 200 calorías según si tu peso está tendiendo en la dirección deseada. Este ciclo de retroalimentación del mundo real es más preciso que cualquier ecuación por sí sola."
+    },
+    {
+      "q": "¿Debo reponer las calorías quemadas durante el ejercicio?",
+      "a": "Esto depende de cómo tu calculadora contabiliza la actividad. Si ya seleccionaste un nivel de actividad que incluye tu rutina de ejercicio, entonces tu TDEE ya tiene en cuenta esas calorías de entrenamiento y no debes reponerlas. Si elegiste intencionalmente una base sedentaria o ligeramente activa y haces ejercicio adicional, puedes reponer una parte de las calorías del ejercicio para evitar un déficit demasiado grande que cause fatiga y pérdida muscular. Una regla general es reponer entre el 50 y el 75 por ciento de las calorías de ejercicio estimadas, ya que la mayoría de los rastreadores de fitness y máquinas sobreestiman la quema de calorías en un 15 a 30 por ciento. Concéntrate más en tu ingesta calórica semanal promedio en lugar de obsesionarte con la precisión diaria."
+    },
+    {
+      "q": "¿Cuál es la mejor proporción de macronutrientes para la pérdida de grasa?",
+      "a": "No existe una única mejor proporción de macronutrientes que funcione para todos, pero la investigación proporciona pautas sólidas. La proteína debe ser tu prioridad — apunta a 0.7 a 1.0 gramos por libra de peso corporal al día para preservar la masa muscular durante un déficit calórico y promover la saciedad. La grasa debe mantenerse por encima de 0.3 gramos por libra de peso corporal para mantener la producción hormonal y la absorción de nutrientes. Completa las calorías restantes con carbohidratos para alimentar tus entrenamientos y actividades diarias. Una división inicial común es 30% proteína, 35% carbohidratos y 35% grasa, luego ajusta según tus niveles de energía y resultados. Los atletas de resistencia generalmente necesitan más carbohidratos, mientras que las personas enfocadas en la fuerza pueden beneficiarse de más proteína y grasa moderada."
+    },
+    {
+      "q": "¿Con qué frecuencia debo recalcular mi TDEE?",
+      "a": "Debes recalcular tu TDEE cada cuatro a seis semanas durante una fase activa de pérdida de peso o ganancia muscular, o cada vez que tu peso cambie en más de 2 a 3 kilogramos (aproximadamente 5 a 7 libras). A medida que pierdes peso, tu TDEE disminuye porque un cuerpo más pequeño requiere menos calorías para mantenerse; esta es la razón por la que ocurren los estancamientos en la pérdida de peso y por qué es esencial un recálculo periódico. Por el contrario, si estás ganando masa muscular, tu TDEE aumentará gradualmente. Si estás en modo de mantenimiento de peso, recalcula cada dos o tres meses o cuando tu nivel de actividad cambie significativamente. Usar objetivos de calorías desactualizados es una de las razones más comunes por las que las personas dejan de ver progreso en sus metas nutricionales."
+    }
+  ],
+  "disclaimer": "Esta calculadora de TDEE y macronutrientes proporciona estimaciones basadas en ecuaciones promedio de la población y tiene únicamente fines informativos y educativos. No constituye consejo médico o nutricional, y debes consultar a un profesional de la salud calificado, dietista registrado o nutricionista licenciado antes de realizar cambios significativos en tu dieta o rutina de ejercicio, especialmente si tienes alguna condición médica, estás embarazada o amamantando, o estás tomando medicamentos que afectan el metabolismo. Las necesidades calóricas individuales varían, y la calculadora debe usarse como una guía inicial que requiere ajustes en el mundo real basados en tus resultados reales.",
+  "keywords": [
+    "calculadora de TDEE en línea",
+    "gasto energético total diario",
+    "calculadora de macronutrientes",
+    "calculadora de calorías de mantenimiento",
+    "calculadora de proteínas, grasas y carbohidratos",
+    "calorías de mantenimiento de peso",
+    "calculadora de BMR y TDEE",
+    "necesidades calóricas diarias",
+    "calculadora de macros para pérdida de peso",
+    "calculadora de macros para ganancia muscular",
+    "calculadora de macros keto",
+    "distribución personalizada de macros",
+    "tasa metabólica activa",
+    "TDEE para pérdida de peso",
+    "TDEE para volumen",
+    "calculadora de macronutrientes",
+    "calculadora de objetivo calórico",
+    "calculadora de macros fitness"
+  ],
+  "examples": [
+    {
+      "input": "Hombre: 75kg, 175cm, 30 años",
+      "calculation": "BMR=1699 kcal/día",
+      "result": "BMR=1699 kcal/día (metabolismo en reposo)"
+    },
+    {
+      "input": "Mujer: 60kg, 162cm, 25 años",
+      "calculation": "BMR=1327 kcal/día",
+      "result": "BMR=1327 kcal/día (metabolismo en reposo)"
+    },
+    {
+      "input": "Hombre: 85kg, 180cm, 45 años",
+      "calculation": "BMR=1755 kcal/día",
+      "result": "BMR=1755 kcal/día (metabolismo en reposo)"
+    }
+  ]
+}

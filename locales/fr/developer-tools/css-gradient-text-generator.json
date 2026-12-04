@@ -1,0 +1,72 @@
+{
+  "title": "Générateur de Texte Dégradé CSS",
+  "seoTitle": "Générateur de Texte Dégradé CSS",
+  "seoDescription": "Générateur de texte dégradé CSS en ligne gratuit. Créez de superbes effets de texte dégradés avec des couleurs personnalisées, des directions et un aperçu",
+  "seoKeywords": "Texte dégradé CSS, générateur de texte dégradé, effet de dégradé de texte, dégradé de couleur de texte CSS, effet de police dégradé, style de texte Web",
+  "intro": "Créez de superbes effets de texte dégradé pour vos projets Web avec notre générateur de texte dégradé CSS en ligne gratuit. Cet outil puissant vous permet de générer de superbes couleurs dégradées personnalisables appliquées au texte à l'aide de CSS pur. Que vous conceviez des titres accrocheurs, des boutons d'appel à l'action ou une typographie créative pour votre site Web, ce générateur facilite incroyablement l'obtention de résultats professionnels sans écrire de code manuellement. Choisissez simplement vos couleurs, ajustez la direction et la propagation, et obtenez instantanément une sortie CSS prête pour la production. L'outil prend en charge les dégradés linéaires, les dégradés radiaux et les dégradés coniques avec un contrôle total sur les arrêts de couleur, les angles et l'opacité. Parfait pour les concepteurs, les développeurs et les spécialistes du marketing qui souhaitent ajouter une touche visuelle à leur contenu Web.",
+  "whatIs": "Le générateur de texte Dégradé CSS est un outil Web spécialisé qui crée du code CSS pour appliquer des couleurs dégradées aux éléments de texte. Contrairement au texte de couleur unie, le texte dégradé effectue des transitions en douceur entre deux couleurs ou plus, créant des effets visuellement saisissants qui peuvent élever n'importe quel design. L'outil génère du CSS à l'aide de la technique background-clip: text combinée à color: transparent, qui est la méthode standard inter-navigateurs pour obtenir des effets de texte en dégradé. Il prend en charge plusieurs types de dégradés, y compris des dégradés linéaires avec des angles personnalisables de 0 à 360 degrés, des dégradés radiaux avec des options pour les formes de cercle et d'ellipse, et des dégradés coniques pour des distributions de couleurs de type camembert. Les utilisateurs peuvent ajouter des arrêts de couleur illimités, ajuster leurs positions et contrôler la répartition globale du dégradé. Le CSS généré inclut des préfixes de fournisseur pour une compatibilité maximale avec les navigateurs, prenant en charge Chrome, Firefox, Safari, Edge et Opera.",
+  "howToUse": [
+    "Ouvrez l'outil Générateur de texte Dégradé CSS dans votre navigateur Web - aucune installation ni compte requis.",
+    "Choisissez votre type de dégradé: sélectionnez Linéaire, Radial ou Conique dans le sélecteur de type de dégradé.",
+    "Choisissez vos couleurs de dégradé à l'aide du sélecteur de couleurs — ajoutez plusieurs arrêts de couleur en cliquant sur le bouton Ajouter et ajustez chaque position d'arrêt.",
+    "Personnalisez la direction du dégradé en faisant glisser le curseur d'angle ou en entrant une valeur de degré spécifique (0-360 degrés) pour un contrôle précis.",
+    "Ajustez des paramètres supplémentaires tels que la forme, la taille et la position du dégradé pour les dégradés radiaux et coniques.",
+    "Copiez le code CSS généré à l'aide du bouton Copier en un clic et collez-le dans votre feuille de style."
+  ],
+  "faq": [
+    {
+      "q": "Le générateur de texte Dégradé CSS est - il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit, sans frais cachés, abonnements ou limites d'utilisation. Vous pouvez générer autant d'effets de texte de dégradé que nécessaire sans aucune restriction. Aucune création de compte n'est requise et toutes les fonctionnalités sont disponibles dès l'ouverture de l'outil dans votre navigateur."
+    },
+    {
+      "q": "Quels navigateurs prennent en charge les effets de texte en dégradé CSS?",
+      "a": "Les effets de texte de dégradé CSS sont pris en charge dans tous les navigateurs modernes, y compris Chrome 4+, Firefox 3.6+, Safari 4+, Edge 12+, Opera 12+ et iOS Safari 3.2+. Le CSS généré inclut les préfixes de fournisseur appropriés pour assurer une compatibilité maximale. Pour les navigateurs plus anciens, le texte reviendra gracieusement à une couleur unie sans casser le design."
+    },
+    {
+      "q": "Puis-je utiliser le CSS généré dans des projets commerciaux?",
+      "a": "Absolument. Tout le code CSS généré par cet outil est libre d'utilisation dans des projets personnels, commerciaux et d'entreprise sans aucune exigence d'attribution. Il n'y a aucune restriction de licence — vous pouvez utiliser la sortie dans des projets clients, des applications SaaS et toute autre entreprise commerciale."
+    },
+    {
+      "q": "Comment rendre mon texte dégradé accessible?",
+      "a": "Pour garantir l'accessibilité, vérifiez toujours que votre texte dégradé conserve un contraste suffisant par rapport à son arrière-plan. Utilisez un outil de vérification du contraste pour vérifier que la partie la plus claire de votre dégradé est conforme aux normes WCAG 2.1 AA (rapport 4,5:1 pour le texte normal, 3:1 pour le texte volumineux). Évitez d'utiliser des couleurs trop similaires en luminance."
+    },
+    {
+      "q": "Quelle est la différence entre les gradients linéaires, radiaux et coniques?",
+      "a": "Les dégradés linéaires font passer les couleurs le long d'une ligne droite à un angle spécifié. Les gradients radiaux rayonnent vers l'extérieur à partir d'un point central selon un motif circulaire ou elliptique. Les dégradés coniques font pivoter les couleurs autour d'un point central, comme une roue chromatique ou un camembert. Chaque type crée un effet visuel distinct à des fins de conception différentes."
+    },
+    {
+      "q": "Cet outil traite-t-il les données sur un serveur?",
+      "a": "Non, tout le traitement se fait entièrement dans votre navigateur en utilisant JavaScript. Aucun choix de couleur, aucune configuration de dégradé ou aucune autre donnée n'est transmis à un serveur. Cela garantit une confidentialité totale et signifie que l'outil fonctionne même lorsque vous êtes hors ligne."
+    }
+  ],
+  "keywords": [
+    "Texte dégradé CSS",
+    "générateur de texte dégradé",
+    "effet de dégradé de texte",
+    "Couleur du texte CSS",
+    "police dégradée",
+    "style de texte web",
+    "texte dégradé de couleur",
+    "Arrière-plan CSS-clip",
+    "en-tête dégradé",
+    "effet de texte CSS",
+    "dégradé multicolore",
+    "texte dégradé radial",
+    "texte dégradé linéaire",
+    "Conception de texte CSS",
+    "typographie en dégradé"
+  ],
+  "disclaimer": "Le code CSS généré est fourni tel quel. Toujours tester dans les navigateurs cibles avant utilisation en production.",
+  "examples": [
+    {
+      "input": "Linear 135deg: #667eea → #764ba2",
+      "calculation": "Define angle 135° → Interpolate between 2 colors → Apply to text",
+      "result": "arrière-plan: dégradé linéaire(135 degrés,#667eea,#764ba2);-kit web-arrière-plan-clip: texte; couleur: transparent"
+    },
+    {
+      "input": "Cercle radial: # f093fb 0%, #f5576c 100%",
+      "calculation": "Radial gradient from center → Color stops at 0% and 100% → Mask to text",
+      "result": "arrière-plan: dégradé radial(cercle,#f093fb 0%, # f5576c 100%); arrière-plan-clip: texte; - kit web-remplissage de texte-couleur: transparent"
+    }
+  ]
+}

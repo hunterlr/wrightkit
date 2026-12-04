@@ -1,0 +1,60 @@
+{
+  "title": "HTML Entity Encoder/Decoder",
+  "intro": "Encode any text into HTML entities for safe web display with our free online HTML Entity Encoder. Convert special characters and symbols into their HTML entity equivalents to prevent rendering issues and security vulnerabilities. This focused tool handles all reserved HTML characters, Unicode symbols, emoji, and multilingual text encoding. Use it to sanitize user input before displaying in web pages, encode code snippets for safe preview, prepare multilingual content for HTML embedding, or ensure cross-browser compatibility for special characters. The encoder supports named entities, numeric decimal, and hexadecimal output formats.",
+  "whatIs": "The HTML Entity Encoder is a specialized text encoding tool that converts characters into HTML entity representations for safe use in HTML documents. Unlike a general entities converter, this tool focuses on the encoding direction — transforming any input text into its entity-encoded form. It supports encoding to three output formats using the full HTML5 named entity set of over 2,000 references (such as &amp; for &, &lt; for <, &copy; for the copyright symbol, &euro; for the euro sign), using numeric decimal format (such as &#169; for copyright, &#8364; for the euro sign), and using numeric hexadecimal format (such as &#xA9; for copyright, &#x20AC; for the euro sign). Users can choose to encode only the minimum required HTML characters (preventing markup injection) or all non-ASCII characters. The tool processes text entirely in the browser with no server interaction.",
+  "howToUse": [
+    "Open the HTML Entity Encoder in your browser — no installation or registration needed.",
+    "Enter or paste the text you want to encode in the input area.",
+    "Select your preferred output format: named entities, decimal numeric, or hexadecimal numeric.",
+    "Choose the encoding scope: minimum required characters only, all non-ASCII, or all special characters.",
+    "The encoded output appears instantly in the output area as you type.",
+    "Copy the encoded text to your clipboard for use in your HTML documents."
+  ],
+  "faq": [
+    {
+      "q": "Is the HTML Entity Encoder free?",
+      "a": "Yes, this tool is completely free to use with unlimited encoding operations, no account required, and no premium features. You can encode any amount of text and use the output in personal, commercial, and enterprise projects without any restrictions or costs."
+    },
+    {
+      "q": "What is the difference between this and HTML Entities Converter?",
+      "a": "This tool focuses specifically on encoding text into entities (one direction), offering more encoding options and scopes. The HTML Entities Converter handles both encoding and decoding but with fewer encoding configuration options. Use the Encoder when you need fine-grained control over which characters to encode and in what format."
+    },
+    {
+      "q": "When should I encode HTML entities?",
+      "a": "Encode entities when inserting untrusted content into HTML pages to prevent XSS (Cross-Site Scripting) attacks, when displaying user-generated content that may contain HTML tags, when embedding code examples in documentation, when ensuring special characters display correctly across different encodings, and when working with CMS systems that require entity-encoded content."
+    },
+    {
+      "q": "Which characters should I encode?",
+      "a": "At minimum, always encode these five reserved HTML characters: & (ampersand), < (less-than), > (greater-than), \" (double quote), and ' (single quote/apostrophe). These prevent markup injection and rendering issues. For maximum safety, also encode non-ASCII characters, though this is unnecessary if your document declares UTF-8 encoding."
+    },
+    {
+      "q": "Named vs numeric entities — which is better?",
+      "a": "Named entities are more human-readable and easier to understand (e.g., &copy; vs &#169;). Numeric entities have wider compatibility with older parsers and work even when a named entity does not exist for a character. For most modern web development, named entities are preferred for readability, but numeric entities ensure maximum compatibility."
+    },
+    {
+      "q": "Can I encode emoji and Unicode symbols?",
+      "a": "Yes, the tool can encode any Unicode character including emoji (😀, 👍, ❤), mathematical symbols (∑, ∫, ∞), currency symbols (€, £, ¥), and characters from any writing system (Chinese, Arabic, Cyrillic, etc.). Each will be encoded using the selected output format."
+    }
+  ],
+  "keywords": [
+    "html entity",
+    "encode",
+    "decoder",
+    "html converter"
+  ],
+  "seoTitle": "HTML Entity Encoder/Decoder",
+  "seoDescription": "Encode text into HTML entities or decode entities back to plain text, so quotes, angle brackets, and accents render correctly.",
+  "seoKeywords": "html entity encoder, html entity decoder, html entities, character encoding, special characters html",
+  "examples": [
+    {
+      "input": "Encode: © 2026 €100 日本語",
+      "calculation": "Map ©→&copy; €→&euro; 日→&#26085; → Numeric entities for CJK",
+      "result": "&copy; 2026 &euro;100 &#26085;&#26412;&#35486;"
+    },
+    {
+      "input": "Decode: &amp;copy; = &#169;",
+      "calculation": "Recognize named entities → Convert to UTF-8 characters",
+      "result": "© = ©"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "CSV Viewer",
+  "seoTitle": "CSV Viewer",
+  "seoDescription": "Open CSV data as a formatted table: paste or upload a file, set the delimiter and encoding, and inspect rows without sending the file to a server.",
+  "seoKeywords": "csv viewer table parser",
+  "intro": "View, analyze, and explore CSV data online with our free CSV Viewer tool. Simply paste or upload your CSV file to instantly visualize it as a formatted, interactive data table. This tool handles large CSV files efficiently, supports custom delimiters, auto-detects column types, and provides sorting, filtering, and search capabilities. Perfect for developers analyzing API responses, data scientists exploring datasets, business analysts reviewing reports, and anyone who needs to quickly inspect CSV data without installing spreadsheet software. The tool also supports exporting data in multiple formats including filtered subsets.",
+  "whatIs": "The CSV Viewer is an online tool that parses and displays comma-separated values (CSV) files in a clean, interactive table format. It goes beyond simple text display by automatically detecting column data types (numbers, dates, text), enabling column sorting with a click, providing text search and filtering, and supporting pagination for large files. The tool handles common CSV variations including different delimiters (comma, semicolon, tab, pipe), various quoting styles, and different line ending formats. It supports character encoding detection and conversion for international data. The viewer displays data in a responsive HTML table with options to show/hide columns, adjust column widths, and export filtered results. For large files, it implements virtual scrolling to maintain smooth performance even with thousands of rows.",
+  "howToUse": [
+    "Open the CSV Viewer tool in your web browser — no installation or account needed.",
+    "Upload your CSV file using the file picker or paste CSV data directly into the text area.",
+    "Configure parser options if needed — select delimiter character, encoding, and whether the first row contains headers.",
+    "The tool will automatically parse and display your data in an interactive table format.",
+    "Use column headers to sort data, and the search box to filter rows matching specific text.",
+    "Export or copy the displayed data in your desired format."
+  ],
+  "faq": [
+    {
+      "q": "Is the CSV Viewer free to use?",
+      "a": "Yes, the CSV Viewer is completely free to use with no file size limits, no account required, and no premium features. You can view unlimited CSV files, and all processing happens locally in your browser ensuring your data never leaves your device."
+    },
+    {
+      "q": "What is the maximum file size?",
+      "a": "Since processing happens in your browser, the limit depends on your device's available memory. Most modern computers can handle CSV files up to several hundred megabytes. For extremely large files (over 1GB), consider splitting them into smaller chunks or using a dedicated desktop application."
+    },
+    {
+      "q": "Is my data kept private?",
+      "a": "Absolutely. All CSV parsing and visualization happens locally in your browser using JavaScript. No data is uploaded to any server, making this tool safe for confidential data, financial records, personal information, and any sensitive information that must not leave your device."
+    },
+    {
+      "q": "What CSV formats are supported?",
+      "a": "The tool supports standard comma-separated values as well as TSV (tab-separated), semicolon-separated, and pipe-separated formats. It handles quoted fields, escaped quotes, multi-line fields, and different character encodings including UTF-8, UTF-16, and various regional encodings."
+    },
+    {
+      "q": "Can I export the viewed data?",
+      "a": "Yes, you can export the currently displayed data including any applied filters and sorting. Export formats include CSV, TSV, and JSON. You can also copy selected data directly to your clipboard for pasting into other applications."
+    },
+    {
+      "q": "Does it handle non-English characters?",
+      "a": "Yes, the tool supports international character sets including Chinese, Japanese, Korean, Arabic, Cyrillic, and other Unicode characters. It auto-detects common encodings and allows manual encoding selection if auto-detection fails."
+    }
+  ],
+  "keywords": [
+    "csv",
+    "viewer",
+    "table",
+    "parser",
+    "csv viewer",
+    "free online",
+    "browser tool",
+    "no signup"
+  ],
+  "examples": [
+    {
+      "input": "CSV: name,age,city\nAlice,30,NYC\nBob,25,LA",
+      "calculation": "Parse rows by newline → Split by comma → Render as HTML table → Auto-detect headers",
+      "result": "Table with 3 columns (name, age, city) and 2 data rows"
+    },
+    {
+      "input": "TSV with tab delimiter: col1\\tcol2\\tcol3",
+      "calculation": "Detect tab delimiter → Parse columns → Format with proper spacing",
+      "result": "Correctly parsed 3-column table from TSV input"
+    }
+  ]
+}

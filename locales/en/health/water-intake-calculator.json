@@ -1,0 +1,82 @@
+{
+  "title": "Daily Water Intake Calculator",
+  "seoTitle": "Daily Water Intake Calculator",
+  "quickAnswer": "Estimate daily water intake from body weight and exercise minutes, with results in liters and cups. The base is 0.033 L per kilogram plus 0.35 L for every 30 minutes of activity.",
+  "seeAlso": [
+    {
+      "href": "/health/calorie-calculator/",
+      "label": "Calorie calculator"
+    },
+    {
+      "href": "/health/bmi-calculator/",
+      "label": "BMI calculator"
+    }
+  ],
+  "seoDescription": "Calculate your daily water needs based on weight, activity level, and climate. Stay hydrated with personalized water goals.",
+  "seoKeywords": "Calculate your daily water needs based on weight, activity level, and climate. Stay hydrated with personalized water goals.",
+  "intro": "Our water intake calculator estimates how much water you should drink each day based on your body weight, activity level, and climate. Proper hydration is one of the simplest yet most overlooked aspects of daily health. Your body relies on water for virtually every function -- regulating temperature, transporting nutrients to cells, flushing out waste through the kidneys, lubricating joints, and cushioning sensitive tissues like the spinal cord and brain. Even mild dehydration of just 1 to 2 percent of your body weight can impair cognitive performance, reduce physical endurance, cause headaches, and leave you feeling fatigued. Many people do not realize they are under-hydrated until they already feel the effects, because thirst is actually a late-stage signal rather than an early warning. Instead of waiting to feel thirsty, having a science-based daily water target helps you stay consistently hydrated. This calculator does not just give you a flat number for everyone -- it personalizes your recommendation based on factors that actually influence how much water your body needs each day, so you can set a realistic and effective hydration goal.",
+  "whatIs": "A water intake calculator is a hydration estimation tool that calculates how many liters or milliliters of fluid you need daily to maintain optimal bodily function. The commonly cited advice of eight glasses per day is a rough starting point that works for some people but ignores individual variables that dramatically change hydration needs. The more personalized approach used by this calculator starts with a baseline of roughly 30 to 35 milliliters of water per kilogram of body weight per day. This means a 70 kg person needs about 2.1 to 2.5 liters daily under normal sedentary conditions at moderate temperature. However, this baseline shifts significantly based on several important factors. Physical activity is one of the biggest variables -- during exercise you can lose anywhere from 0.5 to 2.0 liters of water per hour through sweat depending on intensity, duration, and temperature. For every hour of moderate exercise, the calculator adds an extra 500 to 750 milliliters to your baseline. Climate and environmental conditions also matter enormously. Hot and humid weather increases sweat loss even without exercise, while high altitudes above 2,500 meters cause faster water loss through increased respiration. Pregnant women need an additional 300 milliliters per day, and breastfeeding women need an extra 700 to 1,000 milliliters to compensate for fluid lost through milk production. Your diet also plays a role -- about 20 percent of your daily water intake typically comes from food, especially fruits and vegetables like watermelon, cucumbers, and oranges which are over 85 percent water. Caffeinated beverages do contribute to hydration despite caffeine's mild diuretic effect, though water remains the optimal source. The calculator synthesizes all these factors into a single practical target that accounts for your unique situation rather than applying a one-size-fits-all rule.",
+  "formula": [
+    "Base = weight (kg) × 0.033 L",
+    "Exercise = (minutes ÷ 30) × 0.35 L",
+    "Total = base + exercise"
+  ],
+  "howToUse": [
+    "Enter your current body weight in kilograms or pounds. This is the primary factor that determines your baseline hydration need, as larger bodies require more water to maintain proper cellular and organ function.",
+    "Select your typical daily activity level, ranging from sedentary (mostly sitting) to extremely active (intense physical labor or training for several hours each day).",
+    "Choose your current climate or environment: cool and dry, moderate temperature, hot and humid, or high altitude (above 2,500 meters). This adjusts for increased water loss through sweat and respiration.",
+    "If applicable, check any special conditions that apply to you: pregnancy adds about 300 milliliters, and breastfeeding adds 700 to 1,000 milliliters to your daily requirement.",
+    "Click calculate to receive your personalized daily water intake target in both liters and milliliters, along with practical tips for distributing your intake throughout the day.",
+    "Divide your total daily target across the day into manageable portions -- for example, drinking 250 milliliters every two hours during waking hours helps you hit your goal without feeling overloaded at any single time."
+  ],
+  "faq": [
+    {
+      "q": "Does coffee and tea count toward my water intake?",
+      "a": "Yes, despite the common myth that caffeine dehydrates you, moderate consumption of coffee and tea does contribute to your daily fluid intake. Caffeine has a mild diuretic effect, meaning it can increase urination slightly, but the water in your coffee or tea more than compensates for this small loss. Research shows that consuming up to 400 milligrams of caffeine per day (roughly 3 to 4 cups of coffee) does not cause net dehydration in regular coffee drinkers who have developed tolerance to caffeine. That said, water is still the purest and most effective source of hydration because it contains no calories, no caffeine, and no additives. If you rely heavily on caffeinated beverages, try alternating each cup of coffee with a glass of plain water to balance your intake and avoid potential side effects like jitters or disrupted sleep from excessive caffeine."
+    },
+    {
+      "q": "Can drinking too much water be dangerous?",
+      "a": "Yes, though it is rare, drinking an excessive amount of water in a short period can lead to a dangerous condition called hyponatremia, also known as water intoxication. This occurs when your kidneys cannot excrete water fast enough to keep up with your intake, causing sodium levels in your blood to drop dangerously low. Symptoms include nausea, headache, confusion, and in severe cases seizures or coma. Healthy kidneys can process about 0.8 to 1.0 liter of water per hour, so drinking far beyond this rate is risky. Endurance athletes who drink large volumes of plain water without replacing electrolytes are the most commonly affected group. To stay safe, spread your water intake across the entire day rather than chugging several liters at once, and if you are exercising intensely for over an hour, consider a sports drink that contains electrolytes to maintain proper sodium balance."
+    },
+    {
+      "q": "How do I know if I am drinking enough water?",
+      "a": "The most reliable and practical indicator of hydration status is the color of your urine. Pale straw-colored or light yellow urine generally indicates good hydration. Dark yellow or amber-colored urine suggests you need to increase your fluid intake. Completely clear urine may actually indicate over-hydration. Other signs of adequate hydration include urinating 6 to 8 times per day, having regular bowel movements, and not frequently feeling thirsty. Signs of dehydration include dry mouth, fatigue, headache, dizziness, and decreased urine output. Keep in mind that certain foods, supplements (especially B vitamins), and medications can alter urine color, so use this as one indicator among several rather than the sole measure of your hydration status."
+    },
+    {
+      "q": "Do I need more water when I am sick?",
+      "a": "Yes, your body's water needs increase significantly during illness, especially when you have a fever, vomiting, or diarrhea. Fever increases your metabolic rate and causes additional water loss through increased sweating and faster breathing. For every degree Celsius that your body temperature rises above normal, your daily water requirement increases by roughly 10 to 15 percent. Vomiting and diarrhea cause direct fluid loss that needs to be replaced promptly to prevent dehydration from worsening. When you are sick, aim to drink small amounts of fluid frequently rather than large amounts at once, as this is easier on your stomach. Water, clear broths, oral rehydration solutions, and herbal teas are all good choices. If you cannot keep fluids down for more than 24 hours or show signs of severe dehydration like very dark urine, extreme dizziness, or rapid heartbeat, seek medical attention promptly."
+    },
+    {
+      "q": "Is it better to drink water all at once or spread it throughout the day?",
+      "a": "Spreading your water intake throughout the day is far more effective and comfortable than drinking large amounts in one sitting. Your body can only absorb and use a limited amount of water at a time -- roughly 200 to 300 milliliters every 20 minutes. Drinking much more than this at once simply passes through your kidneys and is excreted as urine without providing additional hydration benefits. A practical strategy is to drink a glass of water upon waking (to rehydrate after sleep), a glass with each meal, and a glass between meals every couple of hours. Carrying a reusable water bottle with you throughout the day makes it easy to sip consistently. If you tend to forget to drink water, set hourly reminders on your phone or use a marked bottle that shows your progress toward your daily target."
+    }
+  ],
+  "disclaimer": "This water intake calculator provides general hydration guidelines based on population-average research and is not a substitute for professional medical advice. Individual water needs vary based on health conditions, medications, kidney function, and other factors not captured by this calculator. If you have kidney disease, heart failure, or any condition that requires fluid restriction, consult your healthcare provider before following any general hydration recommendation. Excessive water intake can be dangerous. Always listen to your body and seek medical advice if you have concerns about your hydration status.",
+  "keywords": [
+    "water intake calculator online",
+    "daily water needs calculator",
+    "how much water should i drink",
+    "hydration calculator",
+    "water consumption calculator",
+    "water per day by weight",
+    "drink water reminder calculator",
+    "daily hydration goal",
+    "water intake for exercise",
+    "water intake for pregnancy",
+    "water intake for weight loss",
+    "ounce water calculator",
+    "liter water calculator",
+    "hydration tracker",
+    "body water needs",
+    "stay hydrated calculator",
+    "water formula weight",
+    "daily fluid intake"
+  ],
+  "examples": [
+    {
+      "input": "Weight: 70 kg, daily exercise: 30 minutes",
+      "calculation": "Base = 70×0.033 = 2.31 L; exercise = (30÷30)×0.35 = 0.35 L",
+      "result": "Total ≈ 2.66 L/day (≈ 11.1 cups)"
+    }
+  ]
+}

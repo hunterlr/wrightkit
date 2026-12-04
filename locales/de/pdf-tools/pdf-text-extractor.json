@@ -1,0 +1,59 @@
+{
+  "title": "PDF-Textextraktor",
+  "seoTitle": "PDF-Textextraktor",
+  "seoDescription": "Kostenloser Online-PDF-Textextraktor. Extrahieren Sie Textinhalte sofort aus PDF-Dateien. Extrahierten Text ohne Software kopieren oder herunterladen.",
+  "seoKeywords": "PDF-Textextraktor, Text aus PDF extrahieren, PDF im Text, PDF-Textextraktion, Text aus PDF abrufen, Online-PDF-Extraktor",
+  "intro": "Extrahieren Sie sofort Text aus PDF-Dateien mit unserem kostenlosen Online-PDF-Textextraktor. Ziehen Sie den gesamten Textinhalt aus Ihren PDF—Dokumenten zur Bearbeitung, Analyse oder Wiederverwendung heraus - alles lokal in Ihrem Browser verarbeitet, um absolute Privatsphäre zu gewährleisten.",
+  "whatIs": "Der PDF-Textextraktor ist ein Online-Tool, das alle Textinhalte aus PDF-Dokumenten liest und extrahiert. Es verarbeitet textbasierte PDFs (keine gescannten Bilder) und gibt sauberen, lesbaren Text aus. Das Tool unterstützt die Extraktion aus allen Seiten oder bestimmten Seitenbereichen mit Optionen zum Beibehalten der Originalformatierung oder zum Ausgeben von Klartext. Es verarbeitet mehrere Sprachen, Sonderzeichen und verschiedene Schriftcodierungen. Die gesamte Extraktion erfolgt lokal in Ihrem Browser, um sicherzustellen, dass Ihr Dokumentinhalt privat und sicher bleibt.",
+  "howToUse": [
+    "Öffnen Sie den PDF-Textextraktor in Ihrem Browser.",
+    "Laden Sie Ihre PDF-Datei hoch, indem Sie sie ziehen und ablegen oder auf den Upload-Bereich klicken.",
+    "Wählen Sie die Extraktionsoptionen: alle Seiten oder benutzerdefinierter Seitenbereich.",
+    "Wählen Sie das Ausgabeformat: Nur-Text oder beibehaltene Formatierung.",
+    "Klicken Sie auf 'Text extrahieren', um mit der Verarbeitung zu beginnen.",
+    "Kopieren Sie den extrahierten Text in Ihre Zwischenablage oder laden Sie ihn als herunter.txt-Datei."
+  ],
+  "faq": [
+    {
+      "q": "Kann ich Text aus gescannten PDFs extrahieren?",
+      "a": "Nein, dieses Tool extrahiert nur Text aus textbasierten PDFs. Gescannte PDFs enthalten Bilder von Text und erfordern OCR-Technologie (optische Zeichenerkennung), um Textinhalte zu extrahieren."
+    },
+    {
+      "q": "Behält es Formatierung und Layout bei?",
+      "a": "Das Tool bietet zwei Modi: Nur-Text (entfernt alle Formatierungen) und beibehaltene Formatierung (behält Absatzstruktur und Grundlayout bei). Komplexe Layouts wie mehrspaltiger Text werden möglicherweise nicht perfekt extrahiert."
+    },
+    {
+      "q": "Welche Sprachen werden unterstützt?",
+      "a": "Das Tool unterstützt die Textextraktion in allen Sprachen, einschließlich Englisch, Chinesisch, Japanisch, Koreanisch, Arabisch und anderen Unicode-kompatiblen Sprachen."
+    },
+    {
+      "q": "Gibt es eine Dateigrößenbeschränkung?",
+      "a": "Das Tool kann PDF-Dateien jeder Größe verarbeiten, die durch den verfügbaren Speicher Ihres Browsers begrenzt ist. Bei sehr großen Dokumenten (über 100 Seiten) kann die Verarbeitung länger dauern."
+    },
+    {
+      "q": "Kann ich nur Text von bestimmten Seiten extrahieren?",
+      "a": "Ja, Sie können Seitenbereiche angeben (z. B. '1-5, 10, 15-20'), um Text nur von diesen Seiten zu extrahieren. Dies ist nützlich für große Dokumente, in denen Sie bestimmte Abschnitte benötigen."
+    }
+  ],
+  "keywords": [
+    "text aus PDF extrahieren",
+    "PDF zu Text",
+    "PDF-Textextraktion",
+    "PDF-Text abrufen",
+    "PDF-Textabzieher",
+    "online-PDF-Textextraktor",
+    "text aus PDF kopieren"
+  ],
+  "examples": [
+    {
+      "input": "Datei: contract.pdf (12 Seiten)",
+      "calculation": "Extrahieren Sie alle Textebenen",
+      "result": "contract.txt (vollständiger Text, 3.420 Wörter)"
+    },
+    {
+      "input": "Datei: form.pdf (1 Seite)",
+      "calculation": "Formularfeldwerte extrahieren",
+      "result": "form.txt (alle Feldnamen + Werte)"
+    }
+  ]
+}

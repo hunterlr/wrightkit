@@ -1,0 +1,57 @@
+{
+  "title": "Generador de Citas",
+  "intro": "Citation Generator es una herramienta en línea gratuita que crea citas académicas y bibliografías correctamente formateadas en múltiples estilos de citación. Ya sea que estés escribiendo un trabajo de investigación, una tesis o un artículo de revista, esta herramienta genera citas precisas en formatos APA, MLA, Chicago, Harvard, Vancouver e IEEE. Ingresa los detalles de la fuente—nombres de autores, título, fecha de publicación, editorial, URL y DOI—y la herramienta construye la cadena de cita completa siguiendo las reglas exactas de formato de cada estilo. Perfecto para estudiantes, investigadores, académicos y cualquier persona que necesite referenciar fuentes de manera rápida y precisa sin memorizar pautas de formato complejas.",
+  "whatIs": "Una cita es una referencia a una fuente utilizada en la escritura académica, que otorga el crédito adecuado a los autores originales y permite a los lectores localizar el material. Diferentes disciplinas académicas siguen diferentes estilos de citación, cada uno con reglas de formato únicas para puntuación, mayúsculas, lista de autores y orden de la información.\n\nEstilos de citación compatibles:\n- APA (Asociación Estadounidense de Psicología): Utilizado en psicología, educación y ciencias sociales. Formato autor-fecha: Smith, J. (2024). Título. Revista, 12(3), 45-67.\n- MLA (Asociación de Lenguas Modernas): Utilizado en humanidades y literatura. Formato autor-página: Smith, John. \"Título del artículo.\" Nombre de la revista, vol. 12, n.º 3, 2024, pp. 45-67.\n- Chicago/Turabian: Utilizado en historia y algunas humanidades. Ofrece sistemas de autor-fecha y de notas-bibliografía.\n- Harvard: Común en universidades del Reino Unido y Australia. Similar a APA, pero con ligeras diferencias en los detalles de formato.\n- Vancouver: Utilizado en revistas médicas y científicas. Citas numeradas entre corchetes.\n- IEEE: Utilizado en ingeniería y ciencias de la computación. Referencias numeradas entre corchetes [1].\n\nTipos de fuentes compatibles:\n- Artículos de revistas (con volumen, número, páginas, DOI)\n- Libros (con edición, editorial, ISBN)\n- Capítulos de libros (con editores, título del libro, rango de páginas)\n- Artículos de conferencias (con nombre de la conferencia, ubicación, fechas)\n- Sitios web y recursos en línea (con URL, fecha de acceso)\n- Informes y tesis (con institución, número de informe)\n\nGenerar citas precisas manualmente es propenso a errores y consume mucho tiempo. Esta herramienta automatiza el proceso aplicando las reglas de formato correctas para cada estilo, asegurando que tus citas cumplan con los estándares académicos.",
+  "howToUse": [
+    "Seleccione el estilo de citación deseado del menú desplegable (APA 7.ª ed., MLA 9.ª ed., Chicago 17.ª ed., Harvard, Vancouver, IEEE). Elija el estilo requerido por su institución o publicación.",
+    "Seleccione el tipo de fuente: Artículo de revista, Libro, Capítulo de libro, Ponencia de conferencia, Sitio web, Informe o Tesis. Diferentes tipos de fuente requieren diferentes campos para mostrar.",
+    "Complete los detalles de la fuente en los campos del formulario. Ingrese los nombres de los autores (formato Apellido, Nombre), título, año de publicación y DOI o URL. Los campos obligatorios están marcados con un asterisco.",
+    "Para artículos de revista, ingrese el nombre de la revista, el número de volumen, el número de edición y el rango de páginas. Para libros, ingrese la editorial y opcionalmente la edición y el ISBN.",
+    "Haga clic en 'Generar cita' para crear la cadena de cita formateada. La herramienta aplica las reglas exactas de puntuación, capitalización y orden del estilo seleccionado.",
+    "Copie la cita generada en su portapapeles y péguela en su lista de referencias o bibliografía. Use el botón 'Agregar a la bibliografía' para guardar múltiples citas y exportarlas como una lista de referencias formateada.",
+    "Para citas en el texto, consulte la sección de vista previa que muestra cómo citar dentro del texto de su trabajo (por ejemplo, (Smith, 2024) para APA o [1] para IEEE). Use el botón 'Descargar' para exportar toda su bibliografía como un archivo .txt o .docx."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre APA 6.ª y 7.ª edición?",
+      "a": "La 7.ª edición de APA (publicada en octubre de 2019) introdujo varios cambios clave: 1) La ubicación del editor ya no es necesaria para los libros. 2) Se listan hasta 20 nombres de autores en las referencias (frente a 7 en la 6.ª). 3) Los números de edición siempre se incluyen para artículos de revistas, incluso si la paginación es continua. 4) Las URL y DOI se presentan como enlaces activos sin el prefijo 'Recuperado de' (a menos que se necesite una fecha de recuperación). 5) Los títulos de libros ya no incluyen el formato (p. ej., [Libro electrónico]). Para la mayoría de los trabajos estudiantiles, APA 7.ª es ahora el requisito estándar."
+    },
+    {
+      "q": "¿Puedo generar citas a partir de un DOI o ISBN?",
+      "a": "Sí. Si ingresas un DOI (Identificador de Objeto Digital) o ISBN en el campo correspondiente, la herramienta puede autocompletar muchos campos de metadatos consultando bases de datos de citas abiertas. Esto ahorra tiempo y reduce errores en nombres de autores, títulos y detalles de publicación. Sin embargo, siempre verifica que la información autocompletada sea correcta; las bases de datos de metadatos ocasionalmente contienen errores o registros incompletos."
+    },
+    {
+      "q": "¿Cómo cito una fuente con múltiples autores?",
+      "a": "Diferentes estilos manejan múltiples autores de distintas maneras. APA 7.ª: Lista hasta 20 autores con ampersand (&) antes del último autor. MLA: Primer autor invertido (Apellido, Nombre), autores siguientes en orden normal. Chicago: Similar a APA. Vancouver: Lista hasta 6 autores, luego usa 'et al.' IEEE: Lista hasta 6 autores, luego 'et al.' La herramienta formatea automáticamente las listas de autores según las reglas del estilo seleccionado cuando ingresas todos los nombres de los autores."
+    },
+    {
+      "q": "¿Es esta herramienta adecuada para crear una bibliografía completa?",
+      "a": "Sí. El modo de bibliografía te permite agregar múltiples fuentes y las organiza alfabéticamente (para APA, MLA, Chicago) o por número de cita (para Vancouver, IEEE). Puedes reordenar entradas, editar citas individuales y exportar la bibliografía formateada completa como un archivo de texto. Esto es mucho más rápido que formatear cada cita manualmente y garantiza un formato consistente en toda tu lista de referencias."
+    },
+    {
+      "q": "¿La herramienta almacena mis datos de citas?",
+      "a": "No. Todo el procesamiento de datos ocurre en tu navegador (lado del cliente). Tu información de fuentes y las citas generadas nunca se envían a nuestros servidores. Solo existen en la memoria de tu navegador y desaparecen cuando cierras la pestaña. Esto garantiza la privacidad y seguridad de tus materiales de investigación. Para guardar el progreso, exporta tu bibliografía como un archivo que puedas importar más tarde."
+    }
+  ],
+  "keywords": [
+    "generador de citas",
+    "cita APA",
+    "cita MLA",
+    "bibliografía"
+  ],
+  "seoTitle": "Generador de Citas",
+  "seoDescription": "Crea citas académicas correctamente formateadas de forma gratuita. Compatible con los estilos APA, MLA, Chicago, Harvard, Vancouver e IEEE.",
+  "seoKeywords": "generador de citas, cita APA, cita MLA, cita Chicago, cita Harvard, creador de bibliografías, citas académicas, generador de referencias",
+  "examples": [
+    {
+      "input": "Libro: The Great Gatsby, Autor: F. Scott Fitzgerald, Año: 1925 (APA)",
+      "calculation": "Apellido del autor, Iniciales. (Año). Título. Editorial.",
+      "result": "Fitzgerald, F.S. (1925). The Great Gatsby. Scribner."
+    },
+    {
+      "input": "Sitio web: example.com, Autor: John Doe, Año: 2024 (MLA)",
+      "calculation": "Autor. Título. Sitio web, Editorial, Fecha, URL.",
+      "result": "Doe, John. Título de ejemplo. Example.com, 2024, example.com."
+    }
+  ]
+}

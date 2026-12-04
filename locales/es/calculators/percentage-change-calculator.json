@@ -1,0 +1,68 @@
+{
+  "title": "Calculadora de Cambio Porcentual",
+  "seoTitle": "Calculadora de Cambio Porcentual",
+  "seoDescription": "Calcula el cambio porcentual entre dos valores. Encuentra el aumento o disminución como un porcentaje del valor original.",
+  "seoKeywords": "calculadora de cambio porcentual, cambio porcentual, porcentaje de aumento y disminución, tasa de crecimiento",
+  "intro": "Las acciones pasaron de $50 a $75 — ¿eso es bueno? El tráfico de tu sitio web cayó de 10,000 a 8,000 visitantes — ¿qué tan preocupado deberías estar? Los números están por todas partes, pero las cifras brutas no cuentan la historia completa. Nuestra Calculadora de Cambio Porcentual te muestra instantáneamente el aumento o disminución relativa entre dos valores cualesquiera, expresado como un porcentaje claro. No más errores de cálculo mental o entrecerrar los ojos mirando hojas de cálculo. Ya sea que estés siguiendo rendimientos de inversiones, midiendo el crecimiento de un negocio, comparando puntuaciones de exámenes o analizando cualquier escenario de antes y después, esta herramienta te da el cambio porcentual con un solo clic.",
+  "whatIs": "Una Calculadora de Cambio Porcentual calcula la diferencia relativa entre un valor original y un valor nuevo, expresada como un porcentaje. La fórmula es directa: ((Valor nuevo - Valor antiguo) / Valor antiguo) * 100. Un resultado positivo indica un aumento, mientras que un resultado negativo indica una disminución. Esta medida es fundamental en finanzas (cambios en el precio de las acciones, crecimiento de ingresos), ciencia (resultados experimentales vs. control), economía (tasas de inflación, cambios en el desempleo) y la vida cotidiana (cambios de precio, progreso en la pérdida de peso). A diferencia de la diferencia absoluta, el cambio porcentual proporciona contexto — un aumento de $10 en un artículo de $20 es un cambio del 50%, mientras que un aumento de $10 en un artículo de $1000 es solo del 1%. Este contexto hace que el cambio porcentual sea una de las métricas más útiles para la comparación. Al analizar datos a lo largo del tiempo, el cambio porcentual es preferido sobre el cambio absoluto porque normaliza las diferencias de escala, permitiendo comparaciones justas entre conjuntos de datos de magnitudes muy diferentes.",
+  "howToUse": [
+    "Introduzca el valor original (inicial) en el primer campo de entrada",
+    "Introduzca el nuevo valor (final) en el segundo campo de entrada",
+    "Haga clic en el botón Calcular o deje que la herramienta procese automáticamente",
+    "Lea el resultado del cambio porcentual — positivo significa aumento, negativo significa disminución",
+    "Use el botón de reinicio para borrar ambos campos y comenzar un nuevo cálculo",
+    "Para comparaciones múltiples, registre cada resultado y compare los cambios porcentuales entre diferentes conjuntos de datos"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre cambio porcentual y diferencia porcentual?",
+      "a": "El cambio porcentual mide la diferencia relativa al valor original e implica dirección (aumento o disminución desde un punto de partida). La diferencia porcentual trata ambos valores de manera simétrica: divide la diferencia absoluta por el promedio de los dos valores, dando un resultado que no depende de cuál valor es el 'original'. Use el cambio porcentual cuando tenga un escenario claro de antes y después, y la diferencia porcentual cuando compare dos valores de igual importancia."
+    },
+    {
+      "q": "¿Puede el resultado ser más del 100%?",
+      "a": "Absolutamente. Un cambio porcentual superior al 100% significa que el nuevo valor es más del doble del original. Por ejemplo, si su salario pasa de $40,000 a $100,000, eso es un aumento del 150%. De manera similar, un cambio del -100% significa que el valor cayó a cero (una pérdida total), y cualquier valor por debajo del -100% significaría que el valor se volvió negativo, lo cual es posible en contextos como ganancias/pérdidas o cambios de temperatura."
+    },
+    {
+      "q": "¿Qué sucede si mi valor original es cero?",
+      "a": "El cambio porcentual no está definido matemáticamente cuando el valor original es cero, porque se estaría dividiendo por cero. En este caso, la calculadora indicará que el cálculo no es posible. Si necesita expresar un crecimiento desde cero, considere usar el cambio absoluto en su lugar, o establezca un valor de referencia pequeño. En contextos comerciales, el crecimiento desde ingresos cero a menudo se describe cualitativamente ('de cero a X') en lugar de como un porcentaje."
+    },
+    {
+      "q": "¿Cómo calculo el cambio porcentual en múltiples períodos?",
+      "a": "Para múltiples períodos, tiene dos opciones. El cambio porcentual total simple compara el valor final con el valor inicial a lo largo de todo el período. La tasa de crecimiento compuesta (CAGR) calcula la tasa de crecimiento anual promedio que lo llevaría del valor inicial al final. Por ejemplo, si una acción pasa de $100 a $200 en 5 años, el cambio total es del 100%, pero la CAGR es aproximadamente del 14.9% anual. La Calculadora de Cambio Porcentual maneja el cambio total simple; para la CAGR, necesitaría una calculadora de crecimiento compuesto."
+    },
+    {
+      "q": "¿Es una disminución del 50% seguida de un aumento del 50% un punto de equilibrio?",
+      "a": "No, este es un error común. Una disminución del 50% seguida de un aumento del 50% en realidad resulta en una pérdida neta. He aquí por qué: si comienzas con $100, una disminución del 50% te lleva a $50. Luego, un aumento del 50% sobre $50 es solo $25, lo que te lleva a $75 — una pérdida neta del 25%. Esta asimetría ocurre porque el porcentaje se aplica a diferentes valores base cada vez. Para revertir una disminución del 50%, en realidad necesitas un aumento del 100%."
+    }
+  ],
+  "disclaimer": "Esta calculadora proporciona resultados matemáticos con fines informativos. Verifique los cálculos críticos de forma independiente.",
+  "keywords": [
+    "calculadora de cambio porcentual",
+    "cambio porcentual",
+    "porcentaje de aumento y disminución",
+    "cambio relativo",
+    "calculadora de tasa de crecimiento",
+    "porcentaje de cambio de precio",
+    "aumento porcentual",
+    "disminución porcentual",
+    "herramienta gratuita en línea",
+    "calculadora",
+    "convertidor",
+    "utilidad",
+    "tasa de cambio de valor",
+    "porcentaje de ganancias y pérdidas",
+    "herramienta de crecimiento comparativo"
+  ],
+  "examples": [
+    {
+      "input": "Valor antiguo: 50, Valor nuevo: 75",
+      "calculation": "(75 − 50) ÷ 50 × 100 = 25 ÷ 50 × 100 = 50%",
+      "result": "50% aumento"
+    },
+    {
+      "input": "Valor antiguo: 200, Valor nuevo: 150",
+      "calculation": "(150 − 200) ÷ 200 × 100 = −50 ÷ 200 × 100 = −25%",
+      "result": "25% disminución"
+    }
+  ]
+}

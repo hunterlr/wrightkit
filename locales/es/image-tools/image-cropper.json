@@ -1,0 +1,85 @@
+{
+  "title": "Recortador de imágenes",
+  "seoTitle": "Recortador de imágenes",
+  "seoDescription": "Recorta una imagen a un rectángulo exacto en píxeles: escribe X, Y, ancho y alto, revisa la vista previa y descarga un PNG, sin subir el archivo.",
+  "seoKeywords": "recortador de imágenes, recortar imagen, recorte de foto, recortador de fotos, API de Canvas",
+  "intro": "Este recortador va por otro camino: en lugar de arrastrar un marco de selección, escribes cuatro números —la X y la Y de la esquina superior izquierda, más el ancho y el alto, todo en píxeles—. Viene bien cuando ya sabes qué trozo quieres: convertir una captura de 1920×1080 en un cuadrado de 1080×1080, o sacar una tabla de una página escaneada. La imagen se procesa en el navegador y no se sube a ningún sitio.",
+  "whatIs": "Por dentro es la llamada clásica a drawImage con nueve argumentos: drawImage(imagen, sx, sy, sw, sh, 0, 0, sw, sh). Los cuatro primeros valores describen el rectángulo de origen y los cuatro últimos el lienzo de destino; al coincidir, no hay escalado: un píxel de origen es un píxel de salida. El origen está en la esquina superior izquierda, la X crece hacia la derecha y la Y hacia abajo, y la unidad es el píxel de la imagen original. Al cargar el archivo, los cuatro campos se rellenan solos con X=0, Y=0 y el ancho y alto completos, así que descargar sin tocar nada devuelve un PNG del mismo tamaño que el original. Los dos botones no hacen lo mismo: Preview solo pinta el resultado en la página para que lo mires; Download es el que genera el archivo, con el nombre cropped_tuarchivo.png. La vista previa nunca sobrescribe el original ni cambia los números escritos. Lo que no tiene: ni marco de selección arrastrable, ni tiradores en las esquinas; ni bloqueo de proporción, así que para un cuadrado hay que escribir el mismo número en ancho y alto; ni rotación; ni botón de deshacer —para volver a la imagen completa, sube el archivo otra vez o escribe las dimensiones originales—. Los valores no se recortan al tamaño de la imagen: si la X o la Y quedan fuera, o el ancho y el alto son mayores que el original, el lienzo se crea igualmente con el tamaño pedido y la parte que sobra queda transparente. Mira la vista previa antes de descargar, en lugar de descubrir una franja transparente después. La salida es siempre PNG, de modo que recortar un trozo pequeño de un JPEG puede dar un archivo mayor que el original; si importa el peso, pasa el resultado por el compresor de imágenes.",
+  "howToUse": [
+    "Sube una imagen: los cuatro campos se rellenan con X=0, Y=0 y el ancho y alto originales.",
+    "Decide qué trozo quieres conservar y escribe su esquina superior izquierda en X e Y, contando desde la esquina superior izquierda de la imagen.",
+    "Escribe el ancho y el alto de ese trozo en Width y Height, en píxeles.",
+    "Pulsa Preview para ver el resultado en la página; si no es lo que buscabas, cambia los números y vuelve a pulsar.",
+    "Pulsa Download para guardar cropped_tuarchivo.png.",
+    "Para empezar de nuevo desde la imagen completa, sube el archivo otra vez: se recuperan los valores por defecto."
+  ],
+  "seeAlso": [
+    { "href": "/es/image-tools/image-watermark/", "label": "Añadir una marca de agua" },
+    { "href": "/es/image-tools/image-resizer/", "label": "Cambiar el tamaño de una imagen" },
+    { "href": "/es/image-tools/image-converter/", "label": "Convertir el formato" },
+    { "href": "/es/image-tools/image-flip-rotate/", "label": "Voltear o girar una imagen" }
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo arrastrar un marco para elegir el recorte?",
+      "a": "No. Esta versión tiene cuatro campos numéricos y no tiene marco de selección ni tiradores en las esquinas. Escribir coordenadas es más rápido cuando ya las conoces y bastante incómodo cuando no."
+    },
+    {
+      "q": "¿Se puede bloquear una proporción 1:1 o 16:9?",
+      "a": "No hay bloqueo de proporción. Para un cuadrado, escribe el mismo número en ancho y alto; para 16:9, calcula los valores tú mismo."
+    },
+    {
+      "q": "¿Por qué la salida es siempre PNG?",
+      "a": "Porque la descarga pasa por el codificador PNG del lienzo. Recortar un trozo de un JPEG puede dar un PNG más grande que el original; si pasa, pásalo por el compresor después."
+    },
+    {
+      "q": "¿Qué ocurre si los números se salen de la imagen?",
+      "a": "El lienzo se crea igualmente con el tamaño indicado y todo lo que cae fuera del original queda transparente. No se rechaza ni se corrige nada, así que revisa la vista previa antes de descargar."
+    },
+    {
+      "q": "¿Hay deshacer?",
+      "a": "No hay botón de deshacer. Puedes reescribir los números cuando quieras, y volver a subir el archivo restaura los valores de imagen completa."
+    },
+    {
+      "q": "¿Desde dónde cuentan X e Y?",
+      "a": "Desde la esquina superior izquierda de la imagen, X hacia la derecha e Y hacia abajo, en píxeles de la resolución original."
+    },
+    {
+      "q": "¿El recorte cambia la resolución?",
+      "a": "No. Un píxel de origen corresponde a un píxel de salida, sin escalado. Si además quieres cambiar el tamaño, usa el redimensionador."
+    },
+    {
+      "q": "¿Se pueden recortar varias imágenes a la vez?",
+      "a": "No, de una en una. No hay cola por lotes."
+    },
+    {
+      "q": "¿Se modifica el archivo original?",
+      "a": "No. El archivo que subes queda intacto; la descarga es un archivo nuevo."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Captura de 1920×1080, quieres un cuadrado de 1080×1080",
+      "calculation": "X=420, Y=0, ancho=1080, alto=1080",
+      "result": "cropped_captura.png, 1080×1080"
+    },
+    {
+      "input": "Imagen de 800×600, quieres el trozo superior izquierdo de 400×300",
+      "calculation": "X=0, Y=0, ancho=400, alto=300",
+      "result": "cropped_foto.png, 400×300"
+    },
+    {
+      "input": "Imagen de 300×200, ancho escrito como 500 por error",
+      "calculation": "X=0, Y=0, ancho=500, alto=200",
+      "result": "salida de 500×200 con una franja transparente a la derecha"
+    }
+  ],
+  "keywords": [
+    "recortador de imágenes",
+    "recortar imagen",
+    "recorte de foto",
+    "recortar fotos online",
+    "herramienta de imagen",
+    "herramienta online"
+  ]
+}

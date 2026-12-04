@@ -1,0 +1,52 @@
+{
+  "title": "Vérificateur SSL",
+  "intro": "Saisissez un domaine et ce vérificateur cherche dans les journaux publics Certificate Transparency les certificats émis pour lui. Vous obtenez l'émetteur, les dates de validité, le nombre de jours restants et si le certificat a été révoqué — lu dans les journaux, pas depuis une connexion au serveur.",
+  "whatIs": "Certificate Transparency (CT) est un registre public en ajout seul : chaque certificat émis par une AC de confiance publique est soumis à des serveurs de journaux, que n'importe qui peut interroger. Cet outil demande à Cert Spotter les entrées de votre domaine, ne garde que celles dont les noms couvrent réellement l'hôte (correspondance exacte, ou joker couvrant exactement une étiquette, selon la RFC 6125) et les trie de la plus récente à la plus ancienne. Vous voyez l'historique d'émission : émetteur, valide depuis, valide jusqu'au, jours restants, marque de révocation et tous les noms du certificat. Vous ne voyez pas le serveur en production : la chaîne qu'il envoie, les versions de TLS et les suites qu'il négocie, l'agrafage OCSP ou HSTS. Un certificat peut être enregistré et malgré tout mal déployé : considérez ceci comme la vue historique. Pour la poignée de main réelle, ouvrez le visualiseur de certificats de votre navigateur ; pour un rapport noté sur la chaîne, les protocoles et les suites, utilisez SSL Labs sur ssllabs.com/ssltest.",
+  "howToUse": [
+    "Saisissez un domaine comme example.com. Le schéma, le chemin et le port sont retirés automatiquement.",
+    "Appuyez sur Vérifier le certificat. L'interrogation porte sur les journaux CT publics et répond généralement en une ou deux secondes.",
+    "Lisez l'entrée la plus récente : émetteur, valide depuis et jusqu'au, jours restants, et si elle a été révoquée.",
+    "Ouvrez Certificats trouvés dans le journal pour voir les émissions antérieures, par exemple avant un renouvellement ou un changement d'AC.",
+    "Si le certificat le plus récent est expiré ou révoqué, renouvelez-le auprès de votre AC. Pour vérifier aussi la chaîne réelle et les protocoles, passez le même hôte sur ssllabs.com/ssltest."
+  ],
+  "faq": [
+    {
+      "q": "Est-ce que cela se connecte à mon serveur ?",
+      "a": "Non. L'outil lit uniquement les journaux CT publics. Un certificat intermédiaire manquant, un serveur limité à TLS 1.0 ou un SNI mal configuré paraîtraient corrects ici : utilisez SSL Labs ou votre navigateur pour la poignée de main réelle."
+    },
+    {
+      "q": "Pourquoi y a-t-il autant de certificats pour mon domaine ?",
+      "a": "Chaque renouvellement et chaque sous-domaine ajoutent des entrées, et un certificat joker apparaît une fois avec le nom *.example.com. Les certificats émis avant mi-2018 peuvent manquer, car l'enregistrement CT n'est devenu obligatoire qu'à ce moment-là."
+    },
+    {
+      "q": "Que signifie « révoqué » ici ?",
+      "a": "Que l'AC a enregistré une révocation de ce certificat dans le journal. Les navigateurs vérifient la révocation séparément via OCSP ou une CRL, et un certificat révoqué peut encore être servi jusqu'à son remplacement : une marque de révocation sur l'entrée la plus récente justifie une réémission immédiate."
+    },
+    {
+      "q": "L'entrée la plus récente est expirée. Mon site est-il cassé ?",
+      "a": "Pas forcément. Les entrées sont triées par date d'émission : un certificat expiré plus bas n'est que de l'historique. Seule l'entrée la plus récente, ou une entrée expirée sans rien de plus récent au-dessus, indique ce qui est probablement servi."
+    }
+  ],
+  "keywords": [
+    "vérifier ssl",
+    "certificat ssl",
+    "certificat tls",
+    "certificate transparency",
+    "expiration du certificat"
+  ],
+  "seoTitle": "Vérificateur de certificat SSL : émetteur, expiration et révocation",
+  "seoDescription": "Saisissez un domaine pour voir les certificats enregistrés dans les journaux publics Certificate Transparency : émetteur, dates de validité, jours restants et statut de révocation.",
+  "seoKeywords": "vérifier ssl, certificate transparency, expiration ssl, vérificateur certificat tls, émetteur du certificat, cert spotter",
+  "examples": [
+    {
+      "input": "Domaine : example.com",
+      "calculation": "Interroger les journaux CT → garder les noms couvrant l'hôte → trier par date d'émission",
+      "result": "Plus récent : Let's Encrypt R11, valide du 2026-11-10 au 2027-02-08, 77 jours restants, non révoqué"
+    },
+    {
+      "input": "Domaine : expired.badssl.com",
+      "calculation": "Chercher toutes les entrées de l'hôte dans les journaux",
+      "result": "Le certificat enregistré le plus récent a expiré en 2015 : l'hôte sert bien un certificat expiré"
+    }
+  ]
+}

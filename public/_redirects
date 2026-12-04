@@ -1,0 +1,50 @@
+# Cloudflare Pages redirects
+
+# Legacy URLs that repeated the locale prefix before a /zh path
+/zh/zh/*    /zh/:splat  301
+/es/zh/*    /zh/:splat  301
+/fr/zh/*    /zh/:splat  301
+/de/zh/*    /zh/:splat  301
+/hi/zh/*    /zh/:splat  301
+
+# Tools that moved to another category
+/bmi-calculator/                          /health/bmi-calculator/             301
+/calculators/percentage-calculator/       /finance/percentage-calculator/     301
+/fr/calculators/percentage-calculator/    /fr/finance/percentage-calculator/  301
+/zh/converters/currency-converter/        /zh/finance/currency-converter/     301
+/zh/converters/currency-converter         /zh/finance/currency-converter/     301
+/developer-tools/random-number-generator/ /other/random-generator/            301
+/developer-tools/random-number-generator  /other/random-generator/            301
+/zh/developer-tools/random-choice-generator/ /zh/other/random-generator/      301
+/zh/developer-tools/random-choice-generator  /zh/other/random-generator/      301
+/fr/developer-tools/random-choice-generator/ /fr/other/random-generator/      301
+/fr/developer-tools/random-choice-generator  /fr/other/random-generator/      301
+/lorem-ipsum/                             /text-tools/lorem-ipsum-generator/  301
+/lorem-ipsum                              /text-tools/lorem-ipsum-generator/  301
+
+# Root-level tool URLs from before tools were grouped into categories. These
+# were still being crawled as 404s long after the move, so they point at the
+# live page instead. Both slash forms are listed because Cloudflare matches
+# one path at a time.
+/age-calculator/                          /calculators/age-calculator/          301
+/age-calculator                           /calculators/age-calculator/          301
+/hash-generator/                          /developer-tools/hash-generator/      301
+/hash-generator                           /developer-tools/hash-generator/      301
+/json-formatter/                          /developer-tools/json-formatter/      301
+/json-formatter                           /developer-tools/json-formatter/      301
+/timestamp-converter/                     /converters/timestamp-converter/      301
+/timestamp-converter                      /converters/timestamp-converter/      301
+/timezone-converter/                      /converters/timezone-checker/         301
+/timezone-converter                       /converters/timezone-checker/         301
+/color-converter/                         /developer-tools/color-code-converter/ 301
+/color-converter                          /developer-tools/color-code-converter/ 301
+/regex-tester/                            /developer-tools/regex-tester/        301
+/regex-tester                             /developer-tools/regex-tester/        301
+/compound-interest-calculator/            /finance/compound-interest-calculator/ 301
+/compound-interest-calculator             /finance/compound-interest-calculator/ 301
+/other/scientific-calculator/             /calculators/scientific-calculator/   301
+/other/scientific-calculator              /calculators/scientific-calculator/   301
+
+# English paths are served at the root
+/en/*      /:splat   301
+/en        /         301

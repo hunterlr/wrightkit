@@ -1,0 +1,76 @@
+{
+  "title": "Hash Generator",
+  "seoTitle": "Hash Generator",
+  "seoDescription": "Generate MD5, SHA-1, SHA-256, SHA-384, and SHA-512 hashes from text or a file to verify integrity and create checksums, all in your browser.",
+  "seoKeywords": "hash generator, SHA-1, SHA-256, SHA-384, cryptographic hash, SubtleCrypto API",
+  "intro": "Generate cryptographic hashes instantly with our free online Hash Generator. Compute MD5, SHA-1, SHA-256, SHA-384, SHA-512, and other hash values from text or file input. This essential tool for developers, security professionals, and data integrity verification supports multiple hash algorithms with instant results. Use it to verify file integrity, generate checksums, hash passwords for testing, create unique identifiers, or learn about cryptographic hashing. The tool processes everything locally in your browser — your sensitive data never leaves your device, ensuring complete security and privacy for confidential inputs.",
+  "whatIs": "The Hash Generator is a cryptographic tool that computes hash digests from input text or files using various hashing algorithms. Supported algorithms include MD5 (128-bit, legacy), SHA-1 (160-bit, legacy), SHA-2 family: SHA-224, SHA-256, SHA-384, SHA-512 (current standard), SHA-3 family: SHA3-224, SHA3-256, SHA3-384, SHA3-512 (latest standard), and RIPEMD-160. The tool accepts text input directly in the editor or file uploads via drag-and-drop or file picker. For files, it uses the FileReader API to read and hash the content without uploading to any server. Output is displayed in hexadecimal format with options for uppercase, lowercase, and byte array representations. The tool also supports HMAC (Hash-based Message Authentication Code) generation when a secret key is provided. The tool is continuously updated to support the latest standards and specifications, ensuring compatibility with modern web development workflows and best practices across the industry.",
+  "howToUse": [
+    "Open the Hash Generator in your browser — no installation or registration needed.",
+    "Select your desired hash algorithm from the dropdown menu (SHA-256 recommended for most use cases).",
+    "Enter your text in the input area or upload a file using the file picker or drag-and-drop.",
+    "If using HMAC mode, enter your secret key in the key field.",
+    "The hash is computed instantly as you type — no need to click a button for text input.",
+    "Copy the generated hash value to your clipboard using the copy button."
+  ],
+  "faq": [
+    {
+      "q": "Is the Hash Generator free to use?",
+      "a": "Yes, this tool is completely free with no usage limits, no account required, and no premium features. You can generate unlimited hashes using any supported algorithm. All processing happens locally in your browser, making it suitable for sensitive data hashing without privacy concerns."
+    },
+    {
+      "q": "Which hash algorithm should I use?",
+      "a": "For security-sensitive applications like password hashing, use SHA-256 or SHA-512. For file integrity verification, SHA-256 is the current industry standard. MD5 and SHA-1 are provided for legacy compatibility but should not be used for security purposes as they have known collision vulnerabilities. SHA-3 is the newest standard and offers the highest security margin."
+    },
+    {
+      "q": "Is my data kept private?",
+      "a": "Absolutely. All hashing is performed locally in your browser using JavaScript. No text or file data is transmitted to any server. This makes the tool safe for hashing sensitive information like passwords, personal data, or proprietary content. The tool works offline after the initial page load."
+    },
+    {
+      "q": "Can I hash large files?",
+      "a": "Yes, the tool can hash files of any size limited only by your browser's available memory. For very large files (over 100MB), processing may take a few seconds. The file is read using the FileReader API and processed in chunks to avoid freezing the browser interface."
+    },
+    {
+      "q": "What is HMAC and when should I use it?",
+      "a": "HMAC (Hash-based Message Authentication Code) combines a hash function with a secret key to provide both data integrity and authentication. Use HMAC when you need to verify that a message was not modified AND that it came from someone who knows the secret key. Common use cases include API request signing, JWT token generation, and message authentication protocols."
+    },
+    {
+      "q": "Can I verify a file checksum with this tool?",
+      "a": "Yes, simply upload the file, select the same algorithm used to generate the original checksum, and compare the output hash with the provided checksum. If they match, the file has not been modified. This is commonly used to verify downloaded software packages, ISO images, and other distributed files."
+    }
+  ],
+  "keywords": [
+    "hash generator online",
+    "SHA-1 generator",
+    "SHA-256 generator",
+    "SHA-384 generator",
+    "cryptographic hash",
+    "SubtleCrypto API",
+    "hash calculator",
+    "checksum generator",
+    "password hash",
+    "data integrity",
+    "free online tool",
+    "calculator",
+    "SHA hash online",
+    "file fingerprint",
+    "secure hash tool"
+  ],
+  "examples": [
+    {
+      "input": "Text: hello, Algorithm: SHA-256",
+      "calculation": "UTF-8 encode → SHA-256 compression function → 256-bit digest → Hex",
+      "result": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    },
+    {
+      "input": "Text: hello, Algorithm: MD5",
+      "calculation": "Pad to 512-bit blocks → MD5 rounds → 128-bit digest",
+      "result": "5d41402abc4b2a76b9719d911017c592"
+    },
+    {
+      "input": "File: [binary data 1KB], Algorithm: SHA-1",
+      "calculation": "Stream file chunks → SHA-1 compression → 160-bit digest",
+      "result": "aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d"
+    }
+  ]
+}

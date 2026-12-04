@@ -1,0 +1,58 @@
+{
+  "title": "Income Tax Calculator",
+  "seoTitle": "Income Tax Calculator",
+  "seoDescription": "Calculate your income tax liability instantly. Free online income tax calculator for salaried individuals, freelancers, and businesses.",
+  "seoKeywords": "Calculate your income tax liability instantly. Free online income tax calculator for salaried individuals, freelancers, and businesses.",
+  "intro": "Tax season brings enough stress without the added confusion of figuring out exactly how much you owe or what you will get back. Our Income Tax Calculator simplifies the entire process by helping you estimate your tax liability for the current financial year based on your income, deductions, and filing status. Whether you are a salaried employee trying to optimize your tax-saving investments before year-end, a freelancer calculating advance tax, or a senior citizen comparing the old and new tax regimes, this tool gives you a clear, accurate picture of your tax situation so you can plan accordingly and avoid unpleasant surprises.",
+  "whatIs": "An Income Tax Calculator is a tool that estimates your total tax liability for a financial year based on your taxable income after accounting for all applicable deductions, exemptions, and rebates under the Income Tax Act. In India, income tax follows a progressive slab system where higher income levels are taxed at higher rates. For FY 2024-25, the new tax regime offers slabs of zero tax up to Rs 3 lakh, 5 percent from Rs 3 to 7 lakh, 10 percent from Rs 7 to 10 lakh, 15 percent from Rs 10 to 12 lakh, 20 percent from Rs 12 to 15 lakh, and 30 percent above Rs 15 lakh. The old regime offers lower slab rates but allows deductions under sections like 80C, 80D, HRA, and LTA. For example, someone earning Rs 12 lakh under the new regime would pay approximately Rs 82,500 in tax before cess, while under the old regime with Rs 2 lakh in deductions they might pay only Rs 75,400. Choosing between regimes depends entirely on your available deductions and cannot be decided in isolation.",
+  "howToUse": [
+    "Select the financial year for which you want to calculate your tax liability, as slabs and regimes may change annually",
+    "Enter your gross annual income including salary, business income, capital gains, rental income, and any other sources of earnings",
+    "Input your eligible deductions under various sections like Section 80C for PPF and ELSS, Section 80D for health insurance, HRA exemption, and home loan interest",
+    "Choose between the old tax regime with deductions and the new tax regime with lower slab rates but no deductions",
+    "The calculator applies the appropriate tax slabs and computes your total liability including the 4 percent health and education cess",
+    "View your effective tax rate, monthly TDS requirement, and whether you need to pay additional tax or are eligible for a refund"
+  ],
+  "faq": [
+    {
+      "q": "Which tax regime should I choose, old or new?",
+      "a": "The new regime is generally better if your total deductions under the old regime are less than Rs 2 to 2.5 lakh. If you have significant investments in PPF, ELSS, home loan interest, HRA, and health insurance totaling above Rs 3 lakh, the old regime likely saves you more tax. For someone earning Rs 15 lakh with no deductions, the new regime saves about Rs 46,000 in tax. But the same person with Rs 3.5 lakh in deductions saves about Rs 28,600 more under the old regime. The break-even point shifts every year with slab changes, so calculate both options annually rather than assuming last year choice still applies. Salaried employees can choose differently each year, but business income taxpayers can switch back to the old regime only once."
+    },
+    {
+      "q": "What deductions can I still claim under the new tax regime?",
+      "a": "The new tax regime introduced in FY 2023-24 includes a standard deduction of Rs 75,000 for salaried employees and pensioners, making the effective zero-tax limit Rs 7.5 lakh instead of Rs 7 lakh. Contributions to NPS under Section 80CCD(1B) up to Rs 50,000 are also allowed. Employer contributions to NPS under 80CCD(2) are deductible up to 14 percent of basic salary for central government employees and 10 percent for others. Family pension deduction of Rs 25,000 and Agniveer Corpus Fund contributions are also permitted. However, the popular deductions like 80C, 80D, HRA, home loan interest, and LTA are not available under the new regime."
+    },
+    {
+      "q": "How is TDS calculated on salary and can I reduce it?",
+      "a": "Your employer calculates TDS based on your estimated annual income minus declared deductions and exemptions. They apply the appropriate slab rate and deduct tax equally over the remaining months of the financial year. If you declare your deductions and investments on time, your employer adjusts the TDS accordingly, reducing your monthly tax deduction. If you fail to declare investments by the employer deadline, you can still claim the refund when filing your ITR. You can also request your employer to use the new regime if it benefits you, or opt for the old regime if you have substantial deductions. Any under-deducted TDS results in a tax demand you must pay before filing returns."
+    },
+    {
+      "q": "What happens if I do not pay advance tax on time?",
+      "a": "If your total tax liability exceeds Rs 10,000 in a financial year, you are required to pay advance tax in quarterly installments. The due dates are 15 percent by June 15, 45 percent by September 15, 75 percent by December 15, and 100 percent by March 15. Failure to pay advance tax on time attracts interest under Sections 234B and 234C of the Income Tax Act, calculated at 1 percent per month on the shortfall. For example, if you should have paid Rs 50,000 by September but paid only Rs 20,000, you would owe interest on the Rs 30,000 shortfall. Salaried employees usually do not need to worry about advance tax because employer TDS covers the liability, but those with significant non-salarry income like rental or capital gains must manage advance tax themselves."
+    },
+    {
+      "q": "When is the deadline to file income tax returns and what are the penalties?",
+      "a": "For individual taxpayers, the ITR filing deadline is typically July 31 following the end of the financial year, extended to October 31 for taxpayers requiring audit, and November 31 for transfer pricing cases. Filing after the deadline but before December 31 incurs a late fee of up to Rs 5,000 under Section 234F, reduced to Rs 1,000 if total income is below Rs 5 lakh. Belated returns filed after December 31 but before the end of the assessment year incur higher fees and lose certain benefits like the ability to carry forward business losses. Filing on time also ensures faster processing of any refund you may be eligible for."
+    }
+  ],
+  "disclaimer": "This income tax calculator provides estimates based on the tax slabs and rates applicable for the selected financial year. Tax laws, slabs, and deduction limits are subject to change through annual Finance Acts and government notifications. Actual tax liability depends on your specific income sources, investments, and applicable provisions. This tool does not account for all possible exemptions, surcharges for high-income earners, or state-specific taxes. Please consult a chartered accountant or tax professional for accurate tax planning and filing.",
+  "keywords": [
+    "income tax calculator",
+    "tax estimator",
+    "tax liability calculator",
+    "federal income tax",
+    "tax bracket calculator",
+    "salary tax calculator",
+    "tax refund estimator",
+    "effective tax rate",
+    "tax deduction calculator",
+    "tax credit calculator",
+    "annual tax calculator",
+    "tax filing tool",
+    "tax computation",
+    "online tax calculator",
+    "free tax calculator",
+    "tax return calculator",
+    "tax planning tool"
+  ]
+}

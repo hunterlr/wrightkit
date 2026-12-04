@@ -1,0 +1,69 @@
+{
+  "title": "Aire de jeux CSS Tailwind",
+  "seoTitle": "Aire de jeux CSS Tailwind",
+  "seoDescription": "Expérimentez avec les classes CSS Tailwind en temps réel. Créez et prévisualisez les composants de l'interface utilisateur avec un retour visuel instantané",
+  "seoKeywords": "aire de jeux tailwind, éditeur css tailwind, tailwind en ligne, test des classes tailwind, constructeur tailwind, aperçu css tailwind",
+  "intro": "Expérimentez avec les classes d'utilitaires CSS Tailwind en temps réel avec notre aire de jeux en ligne gratuite Tailwind. Que vous soyez un débutant apprenant Tailwind pour la première fois, un développeur expérimenté prototypant un nouveau composant ou un concepteur explorant les options de conception réactive, cet éditeur interactif vous permet d'écrire du HTML avec des classes Tailwind et de voir les résultats instantanément. Aucun processus de construction, aucun fichier de configuration — aucune installation requise-commencez simplement à coder et regardez vos conceptions prendre vie. Le terrain de jeu inclut toutes les classes d'utilitaires CSS Tailwind, prend en charge la configuration personnalisée, l'aperçu réactif des points d'arrêt et le basculement en mode sombre. Exportez votre code HTML et Tailwind fini pour l'utiliser dans vos projets, ou partagez vos créations avec d'autres via une URL unique.",
+  "whatIs": "Un terrain de jeu Tailwind est un environnement de développement interactif dans lequel vous pouvez écrire et prévisualiser le balisage HTML stylisé avec les classes utilitaires CSS Tailwind en temps réel. Tailwind CSS est un framework CSS axé sur les utilitaires qui fournit des milliers de classes utilitaires à usage unique pour la mise en page, l'espacement, la typographie, les couleurs, les bordures, les ombres, etc. Au lieu d'écrire du CSS personnalisé, vous composez des conceptions en appliquant des classes utilitaires directement aux éléments HTML. Cette approche accélère le développement, applique la cohérence de la conception et élimine le ballonnement CSS. Notre aire de jeux en ligne gratuite Tailwind fournit une interface à volet partagé avec un éditeur de code d'un côté et un aperçu en direct de l'autre. Lorsque vous tapez des classes HTML et Tailwind, l'aperçu se met à jour instantanément sans aucune étape de compilation. Les principales fonctionnalités incluent la prise en charge de toutes les classes d'utilitaires CSS Tailwind (flexbox, grid, spacing, couleurs, typographie, animations, etc.), des indicateurs de point d'arrêt réactifs (sm, md, lg, xl, 2xl), une bascule en mode sombre pour tester les deux thèmes, un guide de référence de classe intégré dans la barre latérale et des options d'exportation pour une sortie HTML propre. L'outil est parfait pour apprendre Tailwind, prototyper des composants, tester des mises en page réactives et partager des exemples de code.",
+  "howToUse": [
+    "Commencez à taper le balisage HTML dans le panneau Éditeur de code. Le terrain de jeu prend en charge les éléments et attributs HTML standard.",
+    "Ajoutez des classes d'utilitaires CSS Tailwind à vos éléments HTML pour les styliser. Les classes courantes incluent flex, grid, p-4, m-2, text-center, rounded-lg et bg-blue-500.",
+    "Regardez la mise à jour de l'aperçu en direct instantanément lorsque vous modifiez les classes HTML et Tailwind. Aucune compilation ou actualisation nécessaire.",
+    "Utilisez les contrôles d'aperçu réactifs pour tester votre conception à différents points d'arrêt (mobile, tablette, ordinateur de bureau et écrans extra-larges).",
+    "Activez le mode sombre pour vérifier que votre conception fonctionne bien dans les thèmes clairs et sombres, puis exportez ou partagez votre code fini."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que Tailwind CSS?",
+      "a": "Tailwind CSS est un framework CSS utilitaire créé par Adam Wathan et publié pour la première fois en 2017. Contrairement aux frameworks CSS traditionnels comme Bootstrap qui fournissent des composants prédéfinis, Tailwind fournit des milliers de classes utilitaires de bas niveau que vous composez pour créer des conceptions personnalisées directement dans votre code HTML. Cette approche axée sur les utilitaires vous donne un contrôle total sur votre conception sans écrire de CSS personnalisé, tout en maintenant la cohérence grâce à un système de conception configuré. Tailwind est devenu l'un des frameworks CSS les plus populaires de la communauté du développement Web."
+    },
+    {
+      "q": "Dois-je installer quelque chose pour utiliser l'aire de jeux?",
+      "a": "Non, absolument pas. Notre aire de jeux Tailwind est entièrement basée sur un navigateur et ne nécessite aucune installation, aucun outil de construction ou configuration. Le moteur CSS Tailwind s'exécute directement dans votre navigateur en utilisant JavaScript, de sorte que tout le style est appliqué instantanément sans aucune étape de compilation. Ouvrez simplement l'outil dans votre navigateur et commencez à coder. Cette approche de configuration zéro le rend parfait pour des expériences rapides, des exercices d'apprentissage et des idées de prototypage sans s'engager dans une configuration de projet complète."
+    },
+    {
+      "q": "Puis-je utiliser des configurations de vent arrière personnalisées?",
+      "a": "Oui, le terrain de jeu vous permet de personnaliser la configuration du vent arrière pour étendre le thème par défaut. Vous pouvez ajouter des couleurs personnalisées, des valeurs d'espacement, des polices, des points d'arrêt et d'autres jetons de conception pour correspondre au système de conception de votre projet. Les configurations personnalisées vous permettent de tester l'aspect pratique des couleurs, des échelles d'espacement ou des paramètres de typographie de votre marque avant de les implémenter dans votre projet réel. La configuration personnalisée est stockée dans votre navigateur, elle persiste donc d'une session à l'autre sans affecter les autres utilisateurs."
+    },
+    {
+      "q": "Comment fonctionnent les points d'arrêt réactifs dans Tailwind?",
+      "a": "Tailwind utilise un système de conception réactif axé sur le mobile avec cinq points d'arrêt par défaut: sm (640 pixels), md (768 pixels), lg (1024 pixels), xl (1280 pixels) et 2xl (1536 pixels). Pour appliquer des styles à des points d'arrêt spécifiques, vous préfixez la classe utilitaire avec le nom du point d'arrêt suivi de deux points. Par exemple, md: text-center applique le centrage du texte au point d'arrêt moyen et au-dessus, tandis que lg:p-8 applique un remplissage plus important au point d'arrêt grand et au-dessus. Les classes sans préfixe s'appliquent à tous les points d'arrêt à partir de mobile."
+    },
+    {
+      "q": "Puis - je exporter mon code depuis le terrain de jeu?",
+      "a": "Oui, vous pouvez exporter votre code de plusieurs manières. Vous pouvez copier le code HTML complet avec des classes Tailwind pour le coller dans votre projet,télécharger le code sous forme de fichier HTML ou générer une URL partageable unique qui préserve votre code actuel pour le partager avec des collègues ou sur les réseaux sociaux. Le code exporté inclut tous les noms de balisage HTML et de classe Tailwind nécessaires pour recréer votre conception. Notez que pour utiliser le code exporté dans un projet de production, vous devez configurer Tailwind CSS dans votre processus de construction pour générer les styles correspondants."
+    }
+  ],
+  "keywords": [
+    "aire de jeux tailwind",
+    "éditeur CSS tailwind",
+    "vent arrière en ligne",
+    "vent arrière d'essai",
+    "générateur de vent arrière",
+    "aperçu du vent arrière",
+    "css de vent arrière en ligne",
+    "bac à sable tailwind",
+    "prototypage par vent arrière",
+    "terrain de jeu du framework css",
+    "classes d'utilité de vent arrière",
+    "développement de vent arrière",
+    "éditeur de code tailwind",
+    "générateur de composants tailwind",
+    "vent arrière en ligne",
+    "test de vent arrière",
+    "terrain de jeu de développement web",
+    "outils frontaux"
+  ],
+  "examples": [
+    {
+      "input": "Classes : bg-blue-500 text-white p-4 rounded-lg shadow-xl",
+      "calculation": "Parse Tailwind utilities → Map to CSS → Live render",
+      "result": "Fond bleu, texte blanc, rembourrage 16px, rayon 8px, grande ombre"
+    },
+    {
+      "input": "Réactif: md: flex md: éléments-centre md: justifier-entre",
+      "calculation": "Apply @media(min-width:768px) → Flex layout at medium+",
+      "result": "Empilé sur mobile, flex horizontal sur tablette+"
+    }
+  ]
+}

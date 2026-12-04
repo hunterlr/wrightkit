@@ -1,0 +1,52 @@
+{
+  "title": "Port-Prüfung",
+  "intro": "Gib einen Hostnamen oder eine IP-Adresse ein: Die Seite löst ihn auf und fragt dann Shodan InternetDB, welche Ports weltweite Scans auf dieser Adresse als offen gesehen haben. Sie listet außerdem die auf derselben Adresse gesehenen Hostnamen und bekannte CVEs für die gefundenen Dienste. Darunter steht eine durchsuchbare Referenztabelle der Ports, die Entwickler am häufigsten antreffen.",
+  "whatIs": "Auf dieser Seite stehen zwei Dinge. Die obere Hälfte ist eine Abfrage: Dein Browser löst den Hostnamen über einen öffentlichen DNS-over-HTTPS-Resolver auf, nimmt die erste IPv4-Adresse und fragt Shodan InternetDB, einen kostenlosen Index aus Shodans weltweiten Scans. Dieser Index liefert die Ports, die diese Scans als offen sahen, die der Adresse zugeordneten Hostnamen und CPEs sowie CVE-Kennungen für bekannte verwundbare Dienste. Die untere Hälfte ist eine statische Referenztabelle der gängigen Ports mit dem ihnen konventionell zugewiesenen Dienst, die beim Tippen filtert. Keine der beiden Hälften sondiert deinen Server. Ein Browser kann keine rohen TCP-Verbindungen öffnen, und fremde Systeme ohne Erlaubnis zu scannen ist technisch wie rechtlich keine gute Idee. Der Index ist außerdem historisch: Ein seit dem letzten Scan geschlossener Port kann noch gelistet sein, und ein nie gescannter Host liefert nichts. Um zu sehen, was auf einer Maschine, die du kontrollierst, wirklich lauscht, führe dort ss -tulpn (Linux), netstat -an (Windows) oder lsof -i -P -n (macOS) aus. Für einen autorisierten externen Test starte nmap von einem Host, den du administrierst, gegen ein Ziel, das dir gehört oder für das du eine schriftliche Erlaubnis hast.",
+  "howToUse": [
+    "Gib einen Hostnamen (example.com) oder eine IPv4-Adresse in das Feld ein und drücke Ports prüfen.",
+    "Lies zuerst die aufgelöste IP – das ist die Adresse, deren Scan-Eintrag gezeigt wird, was bei Shared Hosting wichtig ist.",
+    "Die Chips listen die Ports, die diese Scans als offen sahen, jeweils mit dem konventionell zugewiesenen Dienst. Hostnamen und CVE-Kennungen erscheinen darunter, wenn der Index sie hat.",
+    "Nutze das Suchfeld unter Referenz gängiger Ports, um eine beliebige Portnummer oder einen Dienstnamen nachzuschlagen.",
+    "Für eine echte Prüfung auf deiner eigenen Maschine führe einen der lokalen Befehle oben aus; diese Seite verbindet sich nie mit dem eingegebenen Host."
+  ],
+  "faq": [
+    {
+      "q": "Scannt das wirklich meinen Server?",
+      "a": "Nein. Es liest Shodan InternetDB, eine Aufzeichnung vergangener weltweiter Scans. Weder dein Browser noch diese Seite sendet ein Paket an den eingegebenen Host, ein vor fünf Minuten geöffneter Port erscheint also nicht."
+    },
+    {
+      "q": "Warum erscheint ein Port als offen, obwohl er jetzt geschlossen ist?",
+      "a": "Der Index ist eine Momentaufnahme dessen, was Shodans Crawler sahen, aktualisiert nach ihrem Zeitplan. Firewall-Änderungen und Dienstneustarts nach diesem Scan erscheinen erst, wenn die Adresse erneut gescannt wird."
+    },
+    {
+      "q": "Was sind die CVE-Kennungen?",
+      "a": "Bekannte Schwachstellen, die Shodan den auf dieser Adresse erkannten Softwareversionen zuordnet. Eine CVE zu sehen beweist nicht, dass der Host ausnutzbar ist, ist aber ein deutlicher Hinweis, Versionen zu prüfen und zu patchen."
+    },
+    {
+      "q": "Warum kommt für meine Adresse nichts zurück?",
+      "a": "Die Adresse hat keinen Scan-Eintrag – häufig bei Shared Hosting, ganz neuen IPs und Adressen hinter einem CDN. Probiere die Adresse des Ursprungsservers, oder scanne den Host selbst mit nmap, wenn er dir gehört."
+    }
+  ],
+  "keywords": [
+    "offene ports prüfen",
+    "portscanner",
+    "shodan",
+    "port nachschlagen",
+    "gängige ports"
+  ],
+  "seoTitle": "Offene Ports prüfen – was Shodan auf einem Host gesehen hat",
+  "seoDescription": "Hostname auflösen und sehen, welche Ports Shodans weltweite Scans als offen erfasst haben, dazu Hostnamen und bekannte CVEs. Kein Live-Scan aus deinem Browser.",
+  "seoKeywords": "offene ports prüfen, portscanner online, shodan internetdb, offene ports, liste gängiger ports, port zu dienst suchen",
+  "examples": [
+    {
+      "input": "Host: example.com",
+      "calculation": "A-Record auflösen → internetdb.shodan.io abfragen → offene Ports auflisten",
+      "result": "93.184.216.34 – 80/tcp HTTP, 443/tcp HTTPS; keine CVEs gelistet"
+    },
+    {
+      "input": "IP: 192.0.2.10",
+      "calculation": "Index für die Adresse abfragen",
+      "result": "Kein Eintrag – auf dieser Adresse wurde nie ein offener Port beobachtet"
+    }
+  ]
+}

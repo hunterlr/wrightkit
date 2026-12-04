@@ -1,0 +1,60 @@
+{
+  "title": "Minificateur JavaScript",
+  "intro": "Compressez et optimisez instantanément le code JavaScript avec notre minificateur en ligne gratuit. Supprimez les espaces inutiles, les commentaires, les sauts de ligne et raccourcissez éventuellement les noms de variables et de fonctions pour produire la plus petite taille de fichier possible pour le déploiement en production. Que vous optimisiez un site Web pour accélérer le chargement des pages, réduisiez les coûts de bande passante pour les applications à fort trafic, prépariez le code pour la distribution CDN ou appreniez simplement comment fonctionne la minification JavaScript, cet outil fournit une compression de qualité professionnelle avec des aperçus en temps réel. Notre minifier préserve toutes les fonctionnalités tout en réduisant considérablement la taille du fichier, atteignant généralement des taux de compression de 40 à 70%.",
+  "whatIs": "JavaScript Minifier est un outil de développement qui transforme le code source JavaScript lisible par l'homme en une version compressée et optimisée qui est fonctionnellement identique mais dont la taille de fichier est nettement plus petite. La minification est une technique standard d'optimisation des performances Web qui supprime tous les caractères inutiles du code source sans modifier ses fonctionnalités. Cela inclut la suppression des espaces (espaces, tabulations, retours à la ligne), la suppression des commentaires (à la fois sur une seule ligne et sur plusieurs lignes), la suppression des points-virgules lorsque cela est sûr, le raccourcissement des noms de variables et de fonctions (mutilation) et l'application de diverses optimisations de code telles que pliage constant et élimination du code mort lorsque cela est sûr de le faire. Notre outil prend en charge plusieurs niveaux de compression: Basique (suppression des espaces et des commentaires uniquement, option la plus sûre), Standard (basique plus des optimisations mineures comme la suppression des parenthèses et accolades inutiles) et Avancé (mutilation complète avec renommage des variables et des fonctions pour une compression maximale). L'outil prend également en charge la génération de cartes sources pour le débogage du code minifié en production, la préservation des commentaires de licence et la gestion de la syntaxe ES6+. Contrairement aux outils de ligne de commande qui nécessitent une intégration de pipeline de génération, notre minificateur basé sur un navigateur est parfait pour les tâches de compression ponctuelles rapides, à des fins éducatives ou dans les situations où vous devez compresser du code sans configurer un environnement de génération.",
+  "howToUse": [
+    "Collez votre code JavaScript dans la zone de l'éditeur de saisie ou téléchargez un .fichier js à partir de votre ordinateur en utilisant le bouton de téléchargement de fichier",
+    "Choisissez le niveau de minification souhaité: Basique pour une suppression sûre des espaces, Standard pour une compression modérée ou Avancé pour une compression maximale avec changement de nom variable",
+    "Activez ou désactivez éventuellement des options spécifiques telles que la préservation des commentaires de licence, la génération de mappages sources ou la gestion de la syntaxe des modules ES",
+    "Cliquez sur le bouton Réduire pour traiter votre code et afficher la sortie compressée à côté de l'original dans une vue de comparaison côte à côte",
+    "Examinez les statistiques de compression indiquant la taille d'origine, la taille réduite et le taux de compression, puis copiez ou téléchargez le code JavaScript réduit"
+  ],
+  "faq": [
+    {
+      "q": "La minification interrompt-elle la fonctionnalité de mon code JavaScript?",
+      "a": "Une minification sécurisée aux niveaux de base et Standard ne cassera jamais la fonctionnalité de votre code car elle ne supprime que les caractères qui n'affectent pas l'exécution (espaces, commentaires, syntaxe redondante). La mutilation avancée qui renomme les variables locales et les noms de fonctions internes est également sûre car elle fonctionne dans la portée du code. Cependant, si votre code s'appuie sur eval () avec des références de chaîne aux noms de variables, un accès dynamique aux propriétés à l'aide de littéraux de chaîne ou des noms de variables globaux qui doivent rester inchangés, la mutilation avancée peut entraîner des problèmes. Dans de tels cas, utilisez le niveau de base ou Standard, ou utilisez notre fonctionnalité de liste d'exclusion pour empêcher le renommage de noms de variables spécifiques. L'outil préserve les littéraux de chaîne, les mots réservés et les noms d'API publics par défaut."
+    },
+    {
+      "q": "Comment déboguer efficacement du code JavaScript minifié?",
+      "a": "Le moyen le plus efficace de déboguer du code minifié consiste à utiliser des cartes sources. Une carte source est un fichier qui mappe chaque position dans le code minifié vers les emplacements source d'origine. Lorsque vous activez la génération de mappage source avec votre code minifié, les outils de développement du navigateur peuvent vous montrer le code original non minifié lors de l'exécution de la version minifiée. Pour utiliser les cartes sources, téléchargez les deux minifiées .fichier js et l'accompagnement .mappez le fichier, hébergez-les ensemble et accédez à la page via un navigateur avec les outils de développement ouverts. Les outils de développement Chrome, les outils de développement Firefox et les outils de développement Edge prennent tous en charge les cartes sources de manière native. Pour le débogage de production sans cartes sources, des outils comme la jolie fonction d'impression de Chrome peuvent reformater le code minifié pour plus de lisibilité, bien que les noms de variables restaurés soient toujours minifiés."
+    },
+    {
+      "q": "Quelle réduction de taille de fichier puis-je attendre de la minification JavaScript?",
+      "a": "La minification JavaScript typique permet une réduction de la taille du fichier de 30 à 60%. Le niveau de base (suppression des espaces et des commentaires) permet généralement une réduction de 20 à 40% en fonction de la densité de formatage de votre code d'origine. Le niveau standard ajoute des optimisations mineures qui apportent des économies supplémentaires de 5 à 15%. Le niveau avancé avec réécriture variable peut atteindre une réduction de 40 à 60% pour la plupart des bases de code. Avec une compression GZIP supplémentaire appliquée par votre serveur Web, les économies totales par rapport à la source non réduite d'origine peuvent atteindre 70 à 80%. Le ratio exact dépend de votre code source: les fichiers avec de nombreux commentaires et un formatage détaillé bénéficient des plus grands gains de la minification de base, tandis que les fichiers avec de nombreuses références de variables locales bénéficient le plus de la mutilation des variables. Les très petits fichiers peuvent voir des économies en pourcentage moins spectaculaires en termes absolus."
+    },
+    {
+      "q": "Quand devrais-je utiliser la minification et est-ce toujours nécessaire avec HTTP moderne?",
+      "a": "La minification reste nécessaire et bénéfique même avec le multiplexage HTTP / 2 et les algorithmes de compression modernes comme Brotli et GZIP. Alors que GZIP supprime déjà de nombreux motifs supprimés par la minification, les deux sont complémentaires: la minification réduit d'abord la surcharge structurelle (noms de variables répétés, blocs de commentaires, motifs d'espaces blancs), puis l'encodage entropique comme GZIP compresse ce qui reste plus efficacement. De nombreuses plateformes de CDN et d'hébergement appliquent automatiquement GZIP / Brotli mais ne réduisent pas votre code. La meilleure pratique consiste à minimiser pendant votre processus de construction et à laisser le serveur gérer la compression. Pour les déploiements de production, réduisez toujours la taille. Pour le développement, ne réduisez jamais la taille afin de conserver un code lisible et déboguable. Si vos outils de génération existants se réduisent déjà (Webpack, Vite, Rollup, esbuild), vous n'avez généralement pas besoin d'une minification autonome, sauf si vous traitez du code en dehors de votre pipeline de génération normal."
+    },
+    {
+      "q": "Quelle est la différence entre la minification, l'uglification et le regroupement?",
+      "a": "La minification est le processus consistant à supprimer les caractères inutiles (espaces, commentaires, nouvelles lignes) du code sans modifier les fonctionnalités. Uglification combine la minification avec des optimisations supplémentaires: renommage des variables et des fonctions en noms plus courts, suppression du code mort, inlining constant et agrégation des instructions. Notre niveau avancé effectue une uglification. Le regroupement est le processus distinct consistant à combiner plusieurs fichiers JavaScript en un seul fichier pour réduire les requêtes HTTP. Les outils de regroupement tels que Webpack, Rollup et Parcel incluent généralement la minification/uglification dans le cadre de leur pipeline. Vous n'avez pas besoin d'un minificateur autonome si votre bundler le gère déjà, mais les minificateurs autonomes sont utiles pour des tâches rapides, à des fins éducatives ou lorsque vous travaillez avec des fichiers individuels qui ne font pas partie d'une application groupée. Certains projets utilisent une bibliothèque hébergée sur CDN qui est déjà minifiée, ce qui rend la minification autonome non pertinente pour ces fichiers."
+    }
+  ],
+  "keywords": [
+    "minificateur javascript",
+    "minificateur js",
+    "réduire javascript",
+    "compresseur js",
+    "optimiseur javascript",
+    "compression de script",
+    "outil de réduction js",
+    "uglify js",
+    "optimisation js"
+  ],
+  "seoTitle": "Minificateur JavaScript",
+  "seoDescription": "Minificateur JavaScript en ligne gratuit pour compresser et optimiser le code JS. Réduisez la taille des fichiers pour des temps de chargement plus rapides.",
+  "seoKeywords": "Minifier JavaScript, minifier JS, réduire JS, compresseur JS, optimiser JavaScript, compression de script",
+  "examples": [
+    {
+      "input": "JS: fonction ajouter (a,b){renvoie a + b;}",
+      "calculation": "Remove whitespace + comments → Rename local vars → Mangle",
+      "result": "fonction ajouter (a,b){renvoie a + b} (31% plus petit)"
+    },
+    {
+      "input": "JS: const greeting = 'Bonjour le monde'; console.journal(salutation);",
+      "calculation": "Remove newlines → Remove console.log (optional) → Compress",
+      "result": "const greeting= 'Bonjour le monde'; console.journal(salutation)"
+    }
+  ]
+}

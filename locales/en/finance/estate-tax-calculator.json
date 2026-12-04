@@ -1,0 +1,80 @@
+{
+  "title": "Estate Tax Calculator",
+  "seoTitle": "Estate Tax Calculator",
+  "seoDescription": "Estimate estate tax liability on inherited assets and plan your estate distribution. Calculate federal estate tax, inheritance tax, and gift tax...",
+  "seoKeywords": "estate tax calculator, inheritance tax, federal estate tax, estate planning, gift tax calculator, estate tax exemption, estate tax rate, inheritance planning, wealth transfer tax, estate duty, probate fees, estate tax threshold, lifetime exemption, marital deduction, charitable deduction estate",
+  "intro": "Planning how to pass on your wealth to the next generation — and wondering how much of it might go to taxes? Our Estate Tax Calculator helps you estimate the potential tax liability on an estate so you can plan your wealth transfer strategy with clarity. Enter the total value of the estate, and the calculator applies the current federal estate tax exemption threshold and progressive tax rates to show you the estimated tax liability. Whether you're an executor settling a deceased person's estate, a family member planning for inheritance, or someone proactively structuring your own estate plan, this tool gives you a clear picture of the tax implications. It factors in the basic exclusion amount, applicable credits, and shows you how much of the estate passes tax-free versus how much is subject to taxation.",
+  "whatIs": "Estate tax — sometimes called the 'death tax' — is a tax imposed on the transfer of a deceased person's estate. It applies to the total value of everything the person owned or had interests in at the time of death: real estate, bank accounts, investments, business interests, life insurance proceeds (in some cases), personal property, and other assets, minus allowable deductions like debts, funeral expenses, and charitable bequests. In the United States, the federal estate tax exemption for 2024 is $13.61 million per individual ($27.22 million for married couples), meaning estates below this threshold owe zero federal estate tax. The tax rate on amounts above the exemption ranges from 18% to 40%, with the top rate applying to taxable estates over $1 million above the exemption. Twelve states and DC also impose their own estate taxes with lower exemption thresholds (some as low as $1 million), while six states impose inheritance tax — which is paid by the recipient rather than the estate. The key difference: estate tax is calculated on the total estate value and paid by the estate before distribution, while inheritance tax is calculated on each beneficiary's share and paid by the recipient. Some states have both. Gift tax is related — it applies to transfers made during your lifetime above the annual exclusion ($18,000 per recipient in 2024). Lifetime gifts above the annual exclusion count against your lifetime estate and gift tax exemption. Understanding these rules is essential for effective estate planning, which may include strategies like establishing trusts, making annual exclusion gifts, using the marital deduction, and charitable giving to reduce the taxable estate.",
+  "howToUse": [
+    "Enter the total gross estate value: include all assets — real estate, bank accounts, investment portfolios, business ownership interests, life insurance proceeds where applicable, vehicles, jewelry, and other personal property",
+    "Subtract allowable deductions: outstanding debts (mortgages, loans, credit cards), funeral and administrative expenses, and charitable bequests to arrive at the adjusted gross estate",
+    "Select your filing status: single individual or married couple (married couples can combine exemptions for a total of $27.22 million in 2024 through portability)",
+    "Choose your state of residence if applicable — some states have their own estate or inheritance tax with different exemption thresholds and rates",
+    "Review the calculation: the calculator shows your taxable estate (gross estate minus exemption), the applicable tax rate bracket, estimated tax liability, and the net amount passing to beneficiaries",
+    "Explore planning scenarios: try different asset values, see how charitable donations reduce the taxable estate, or model the impact of lifetime gifting strategies on the final estate tax bill"
+  ],
+  "faq": [
+    {
+      "q": "What is the current federal estate tax exemption?",
+      "a": "For 2024, the federal estate tax exemption is $13.61 million per individual, meaning you can pass up to this amount to your heirs completely free of federal estate tax. For married couples, with proper planning (portability election), the combined exemption is $27.22 million. These amounts are adjusted annually for inflation. The exemption was significantly increased by the Tax Cuts and Jobs Act of 2017 and is scheduled to revert to approximately half this amount after 2025 unless Congress extends the current provisions. This means that currently, fewer than 1% of estates in the US are subject to federal estate tax, but the scheduled reduction in 2026 could bring many more estates into the taxable range, making advance planning important."
+    },
+    {
+      "q": "What is the difference between estate tax and inheritance tax?",
+      "a": "Estate tax is levied on the entire estate before it's distributed to beneficiaries — the estate itself pays the tax. Inheritance tax is levied on each individual beneficiary based on what they receive — the recipient pays the tax. The US federal government imposes an estate tax, not an inheritance tax. However, six states (Iowa, Kentucky, Maryland, Nebraska, New Jersey, and Pennsylvania) impose inheritance tax, and some of these have different rates based on the relationship to the deceased (spouses and direct descendants often pay lower rates or are exempt, while distant relatives and non-relatives pay higher rates). Maryland is unique in having both an estate tax and an inheritance tax. Understanding which tax applies in your state is crucial for estate planning."
+    },
+    {
+      "q": "How can I reduce my estate tax liability?",
+      "a": "Several legitimate strategies can reduce or eliminate estate tax: (1) Annual gifting — give up to $18,000 per recipient per year (2024) without using any of your lifetime exemption; (2) Lifetime exemption gifts — use your $13.61 million lifetime exemption to make tax-free gifts above the annual exclusion; (3) Irrevocable trusts — transfer assets out of your estate into an irrevocable trust, removing them from your taxable estate; (4) Marital deduction — leave assets to your spouse tax-free (unlimited marital deduction); (5) Charitable giving — donate to qualified charities to reduce your taxable estate; (6) Family Limited Partnerships — transfer business interests at a discounted value; (7) Life insurance trusts — keep life insurance proceeds out of your taxable estate. Consult an estate planning attorney to implement these strategies effectively."
+    },
+    {
+      "q": "Do beneficiaries pay tax on inherited assets?",
+      "a": "In most cases, beneficiaries do not pay federal tax on inherited assets — the estate pays any estate tax before distribution. However, there are important exceptions: (1) Inherited retirement accounts (IRAs, 401(k)s) are subject to income tax when withdrawn by the beneficiary; (2) In states with inheritance tax, beneficiaries pay tax on their share; (3) Capital gains tax applies if the beneficiary later sells inherited assets — but they benefit from a 'stepped-up basis,' meaning the cost basis is reset to the fair market value at the date of death, eliminating unrealized gains accrued during the deceased's lifetime. This stepped-up basis provision is one of the most valuable tax benefits of inheriting assets and can save beneficiaries significant capital gains tax."
+    },
+    {
+      "q": "What happens if I don't do any estate planning?",
+      "a": "Without a proper estate plan, your assets will be distributed according to your state's intestacy laws — which may not align with your wishes. If you die without a will (intestate), the court appoints an administrator, determines heirs based on state law, and distributes assets accordingly. This process is public, time-consuming, and expensive. For blended families, unmarried partners, or those with specific wishes, intestacy can produce deeply unfair results. Additionally, without planning, you may miss opportunities to minimize estate taxes, protect assets from creditors, provide for minor children through guardianship designations, and ensure business continuity. Even a basic will, combined with beneficiary designations on retirement accounts and life insurance, provides significantly more control than no plan at all."
+    },
+    {
+      "q": "When is estate tax due and how is it paid?",
+      "a": "Federal estate tax returns (Form 706) are due within 9 months of the date of death, with a possible 6-month extension. The tax must be paid by the executor or personal representative from the estate's assets before distribution to beneficiaries. If the estate includes illiquid assets like real estate or a family business, the IRS offers special payment terms: Section 6166 allows installment payment of estate tax attributable to closely held businesses over up to 14 years, and Section 6161 provides for extension of time to pay in cases of reasonable cause. State estate and inheritance tax returns have their own deadlines, typically also within 9 months. Proper liquidity planning — ensuring the estate has sufficient cash or liquid assets to pay the tax — is an important part of estate planning to avoid forced asset sales."
+    }
+  ],
+  "disclaimer": "This estate tax calculator provides general estimates based on federal estate tax provisions and may not reflect state-specific rules or the latest legislative changes. Estate tax laws are complex and vary significantly by jurisdiction. This tool does not constitute legal or tax advice. Please consult with a qualified estate planning attorney or tax professional for advice tailored to your specific situation.",
+  "keywords": [
+    "estate tax calculator",
+    "inheritance tax",
+    "federal estate tax",
+    "estate planning",
+    "gift tax",
+    "estate tax exemption",
+    "estate tax rate",
+    "inheritance planning",
+    "wealth transfer",
+    "estate duty",
+    "probate",
+    "estate tax threshold",
+    "lifetime exemption",
+    "marital deduction",
+    "charitable deduction",
+    "irrevocable trust",
+    "stepped up basis",
+    "intestacy"
+  ],
+  "examples": [
+    {
+      "input": "Estate: $8 million | Single | No state estate tax",
+      "calculation": "Exemption=$13.61M. Taxable=8M-13.61M<0",
+      "result": "Federal estate tax=$0 (below exemption)"
+    },
+    {
+      "input": "Estate: $20 million | Married | Portability",
+      "calculation": "Combined exemption=$27.22M. Taxable=20M-27.22M<0",
+      "result": "Federal estate tax=$0 (below combined exemption)"
+    },
+    {
+      "input": "Estate: $16 million | Single | No deductions",
+      "calculation": "Taxable=16M-13.61M=2.39M. Tax=40% bracket",
+      "result": "Federal estate tax≈$956,000 (approximate)"
+    }
+  ]
+}

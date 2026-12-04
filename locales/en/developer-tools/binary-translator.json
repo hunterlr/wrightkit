@@ -1,0 +1,61 @@
+{
+  "title": "Binary Translator",
+  "intro": "Binary Translator is a free online tool that converts text to binary code and binary code back to text instantly. Every character you type is translated into its 8-bit binary representation using the ASCII/UTF-8 encoding standard. This tool is invaluable for developers, computer science students, and anyone learning how digital systems represent human-readable text as sequences of 0s and 1s. You can convert sentences, paragraphs, special characters, and even emojis into their binary equivalents. The reverse operation decodes binary strings back into readable text. Everything runs in your browser — no data is transmitted externally, making it safe for sensitive text conversion needs.",
+  "whatIs": "Binary Translator converts between human-readable text and binary code—the fundamental language of computers that uses only two symbols: 0 and 1. In digital systems, every piece of information is ultimately stored and processed as binary digits (bits).\n\nHow text to binary conversion works:\nEach character is assigned a numeric code in the ASCII (American Standard Code for Information Interchange) or Unicode/UTF-8 encoding table. For example:\n- The letter 'A' has ASCII code 65, which is 01000001 in binary\n- The letter 'a' has ASCII code 97, which is 01100001 in binary\n- The digit '0' has ASCII code 48, which is 00110000 in binary\n- A space has ASCII code 32, which is 00100000 in binary\n\nThe conversion process:\n1. Take each character in your input text\n2. Look up its numeric code in the encoding table (ASCII for basic Latin, UTF-8 for international characters)\n3. Convert that number to an 8-bit binary string\n4. Optionally combine all bits into a continuous string or keep them space-separated for readability\n\nPractical uses:\n- Learning computer science fundamentals and data representation\n- Debugging low-level data transmission issues\n- Understanding how encryption and compression algorithms work\n- Creating binary art, puzzles, or CTF (Capture The Flag) challenges\n- Educational demonstrations in programming classes\n- Working with embedded systems and hardware programming (Arduino, Raspberry Pi)\n\nUTF-8 support means the tool can handle:\n- English and Western European characters (1 byte each)\n- Chinese, Japanese, Korean characters (3 bytes each in UTF-8)\n- Emoji characters (4 bytes each in UTF-8)\n- Mathematical symbols and special characters",
+  "howToUse": [
+    "Choose your translation direction: select 'Text to Binary' to convert readable text into binary code (sequences of 0s and 1s), or 'Binary to Text' to decode a binary string back into readable text.",
+    "For text-to-binary: type or paste your text into the input field. You can enter single words, sentences, paragraphs, or any text content. The tool supports all Unicode characters including emojis, accented letters, Chinese characters, and mathematical symbols.",
+    "For binary-to-text: enter a binary string consisting of 0s and 1s. You can input bits as continuous strings (e.g., '0100100001101001') or as space-separated bytes (e.g., '01001000 01101001') — the tool automatically detects the format.",
+    "Configure output preferences: choose whether to display binary output with spaces between each 8-bit byte for readability, or as a continuous bit stream. You can also choose to hide or show the leading zeros in each byte.",
+    "Click the 'Translate' button or let the tool auto-translate as you type. The output appears instantly in the result area. For text-to-binary, each character is converted and displayed in real-time.",
+    "Copy the translated result to your clipboard with one click, or download it as a text file. Use the 'Clear' button to reset the input and start a new conversion."
+  ],
+  "faq": [
+    {
+      "q": "What character encoding does the tool use?",
+      "a": "The tool uses UTF-8 encoding by default, which is the standard for modern text representation. UTF-8 is backward-compatible with ASCII — all standard ASCII characters (codes 0-127) produce the same binary output in both encodings. For characters beyond ASCII (Chinese, emoji, accented characters), UTF-8 uses 2-4 bytes per character automatically."
+    },
+    {
+      "q": "Can I convert entire paragraphs or long documents?",
+      "a": "Yes. The tool handles text of any practical length. You can paste entire paragraphs, code snippets, or short documents for binary conversion. For very long texts (over 10,000 characters), the conversion is still near-instant but the output might be large. You can download the result as a text file for easier handling."
+    },
+    {
+      "q": "How does the tool handle spaces and line breaks?",
+      "a": "Spaces are converted like any other character — a standard space (ASCII 32) becomes 00100000. Line breaks (newline characters) are also converted: \\n (line feed, ASCII 10) becomes 00001010, and \\r (carriage return, ASCII 13) becomes 00001101. When converting back from binary, these control characters are faithfully reproduced in the output text."
+    },
+    {
+      "q": "Can I use this to decode binary messages or puzzles?",
+      "a": "Absolutely! The tool is perfect for decoding binary puzzles, escape room challenges, CTF (Capture The Flag) competition challenges, or messages encoded in binary. Just paste the binary string and it will be converted back to text. If the encoded text uses a non-standard character set or custom encoding scheme, you may need additional decoding steps, but standard UTF-8 binary is fully supported."
+    },
+    {
+      "q": "What is the difference between ASCII and UTF-8 in this tool?",
+      "a": "ASCII covers 128 characters (codes 0-127) and uses exactly 1 byte per character. UTF-8 is a superset of ASCII that supports over 1 million Unicode characters. For ASCII characters, both encodings produce identical binary output. The difference appears only for characters above code 127 (accented letters, Chinese characters, emoji, etc.), where UTF-8 uses multi-byte sequences. The tool always uses UTF-8 because it handles all characters universally."
+    }
+  ],
+  "keywords": [
+    "binary translator",
+    "text to binary",
+    "binary to text",
+    "binary converter"
+  ],
+  "seoTitle": "Binary Translator",
+  "seoDescription": "Convert text to binary and binary to text instantly. Free online binary translator supporting UTF-8, emojis, and all Unicode characters.",
+  "seoKeywords": "binary translator, text to binary, binary to text, binary converter, binary encoder, ascii to binary, binary decoder",
+  "examples": [
+    {
+      "input": "Text: ABC",
+      "calculation": "A=65=01000001, B=66=01000010, C=67=01000011",
+      "result": "01000001 01000010 01000011"
+    },
+    {
+      "input": "Binary: 01001000 01001001",
+      "calculation": "01001000=72=H, 01001001=73=I",
+      "result": "HI"
+    },
+    {
+      "input": "Text: 42",
+      "calculation": "4=52=00110100, 2=50=00110010",
+      "result": "00110100 00110010"
+    }
+  ]
+}

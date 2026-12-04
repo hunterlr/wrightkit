@@ -1,0 +1,61 @@
+{
+  "title": "Codificación y decodificación Base64",
+  "intro": "Codificación y decodificación Base64 es una herramienta gratuita e instantánea en línea para convertir texto y datos binarios a y desde formato Base64. Base64 es un esquema de codificación binario-a-texto que representa datos binarios usando 64 caracteres ASCII, haciéndolo seguro para transmitir a través de protocolos basados en texto como correo electrónico (MIME), JSON, XML y URLs. Esta herramienta maneja tanto la codificación (convirtiendo sus datos a Base64) como la decodificación (convirtiendo Base64 de nuevo a texto o binario original). Admite texto UTF-8, maneja entradas grandes eficientemente y funciona completamente en su navegador sin enviar datos a ningún servidor. Perfecto para desarrolladores que trabajan con encabezados de autenticación API, URIs de datos, tokens JWT o cualquier escenario que requiera conversión Base64.",
+  "whatIs": "Base64 es un esquema de codificación que convierte datos binarios en una cadena de texto utilizando un conjunto de 64 caracteres ASCII imprimibles (A-Z, a-z, 0-9, +, /). El signo igual (=) se utiliza como relleno al final para garantizar que la longitud de salida sea múltiplo de 4.\n\nPor qué existe Base64:\nMuchos sistemas y protocolos fueron diseñados para manejar solo datos de texto. Cuando necesitas enviar datos binarios (imágenes, archivos, contenido cifrado) a través de estos canales de solo texto, Base64 proporciona una representación segura que no será corrompida por problemas de codificación de caracteres, caracteres especiales o mecanismos de transporte.\n\nCasos de uso comunes:\n- Archivos adjuntos de correo electrónico (MIME): Los archivos binarios se codifican en Base64 para su transmisión por correo electrónico\n- URI de datos: Incrustar imágenes directamente en HTML/CSS usando data:image/png;base64,...\n- Autenticación básica HTTP: Las credenciales se codifican como Base64 en el encabezado Authorization\n- Tokens web JSON (JWT): La cabecera y el payload se codifican en Base64\n- Cargas útiles de API: Los datos binarios en APIs JSON a menudo se codifican en Base64\n- Parámetros de URL: Los datos binarios se pueden pasar de forma segura en URLs usando la variante Base64URL\n- Codificación de certificados: Los archivos PEM utilizan Base64 para codificar certificados X.509\n\nCómo funciona Base64:\n1. Los datos de entrada se dividen en grupos de 3 bytes (24 bits)\n2. Cada grupo de 24 bits se divide en cuatro segmentos de 6 bits\n3. Cada valor de 6 bits se asigna a un carácter del alfabeto Base64\n4. Si la entrada no es divisible por 3, se añaden caracteres de relleno (=)\n\nLa salida codificada es aproximadamente un 33% más grande que los datos binarios originales. Para entrada de texto, el aumento de tamaño depende de la codificación de caracteres utilizada.",
+  "howToUse": [
+    "Selecciona tu modo de operación: elige 'Codificar' para convertir texto o datos binarios a Base64, o 'Decodificar' para convertir una cadena Base64 de vuelta a su forma original. La herramienta detecta automáticamente el modo según tu entrada en muchos casos.",
+    "Para codificar: pegue o escriba su texto en el área de entrada. Puede ser texto plano, JSON, HTML o cualquier contenido de cadena. Para datos binarios, use el botón de carga de archivos para seleccionar un archivo de su dispositivo — la herramienta lo leerá y codificará automáticamente.",
+    "Para decodificar: pegue una cadena codificada en Base64 en el área de entrada. La herramienta maneja variantes estándar de Base64 (con + y /) así como Base64URL (con - y _). También maneja cadenas con o sin caracteres de relleno (=).",
+    "Seleccione sus opciones de codificación. Para la codificación de texto, elija la codificación de caracteres de su entrada (UTF-8 es la predeterminada y recomendada). Para la decodificación, elija si desea generar como texto (UTF-8) o como un archivo binario descargable.",
+    "Haga clic en el botón 'Codificar' o 'Decodificar' para realizar la conversión. El resultado aparece instantáneamente en el área de salida. Para archivos grandes, un indicador de progreso muestra el estado de codificación/descodificación.",
+    "Copie el resultado en su portapapeles con el botón 'Copiar', o descárguelo como archivo. Para datos binarios decodificados, el botón de descarga guarda el archivo original con su tipo MIME y extensión correctos."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre Base64 y Base64URL?",
+      "a": "Base64URL es una variante de Base64 diseñada para su uso en URLs y nombres de archivo. Reemplaza el carácter '+' por '-' y '/' por '_', y generalmente omite los caracteres de relleno '='. Esto hace que la salida sea segura para incluir en parámetros de URL sin necesidad de codificación adicional por porcentaje. La herramienta admite tanto los formatos estándar Base64 como Base64URL tanto para codificar como para decodificar."
+    },
+    {
+      "q": "¿Puedo codificar archivos e imágenes con esta herramienta?",
+      "a": "Sí. Use el botón de carga de archivos para seleccionar cualquier archivo de su dispositivo — imágenes, PDFs, documentos o cualquier archivo binario. La herramienta lee el archivo usando la API FileReader y lo codifica a Base64. La cadena Base64 resultante se puede usar en URIs de datos, incrustarse en cargas útiles JSON o almacenarse en bases de datos. Para archivos grandes (más de 10MB), la codificación puede tardar unos segundos dependiendo del rendimiento de su dispositivo."
+    },
+    {
+      "q": "¿Es la codificación Base64 lo mismo que el cifrado?",
+      "a": "No, absolutamente no. Base64 es un esquema de codificación, no un cifrado. Cualquiera puede decodificar datos Base64 a su forma original — no hay ninguna clave secreta o contraseña involucrada. Base64 nunca debe usarse para proteger datos sensibles. Si necesita cifrar datos, use algoritmos de cifrado adecuados como AES-256. Base64 solo es útil para representar de manera segura datos binarios en formatos de texto, no para seguridad."
+    },
+    {
+      "q": "¿Por qué mi cadena Base64 termina con uno o dos signos igual?",
+      "a": "Los signos igual (=) son caracteres de relleno. Base64 codifica datos en grupos de 3 bytes, produciendo 4 caracteres de salida. Si la longitud de entrada no es múltiplo de 3, se agrega relleno para hacer que la longitud de salida sea múltiplo de 4. Un byte restante produce 2 caracteres + 2 signos de relleno (==), dos bytes restantes producen 3 caracteres + 1 signo de relleno (=). El relleno es necesario para una decodificación correcta en la mayoría de las implementaciones."
+    },
+    {
+      "q": "¿Cómo manejo Base64 en diferentes lenguajes de programación?",
+      "a": "La mayoría de los lenguajes tienen soporte integrado para Base64. En JavaScript: btoa() para codificar, atob() para decodificar (para datos binarios, use FileReader o Buffer). En Python: base64.b64encode() y base64.b64decode(). En Java: java.util.Base64.getEncoder() y getDecoder(). En C#: Convert.ToBase64String() y Convert.FromBase64String(). En PHP: base64_encode() y base64_decode(). Todos estos manejan el alfabeto Base64 estándar con relleno."
+    }
+  ],
+  "keywords": [
+    "codificar base64",
+    "decodificar base64",
+    "convertidor base64",
+    "base64 en línea"
+  ],
+  "seoTitle": "Codificación y decodificación Base64",
+  "seoDescription": "Codifica y decodifica Base64 en línea gratis. Convierte texto, archivos e imágenes a Base64 y viceversa. Compatible con UTF-8, carga de archivos y Base64URL.",
+  "seoKeywords": "codificar base64, decodificar base64, convertidor base64, base64 en línea, codificador base64, decodificador base64, base64url",
+  "examples": [
+    {
+      "input": "Codificar: Hello World",
+      "calculation": "ASCII → Binario → grupos de 6 bits → alfabeto Base64",
+      "result": "SGVsbG8gV29ybGQ="
+    },
+    {
+      "input": "Decodificar: SGVsbG8gV29ybGQ=",
+      "calculation": "Alfabeto Base64 → grupos de 6 bits → Binario → ASCII",
+      "result": "Hola Mundo"
+    },
+    {
+      "input": "Codificar: user:pass (Autenticación básica)",
+      "calculation": "Bytes UTF-8 → Base64",
+      "result": "dXNlcjpwYXNz"
+    }
+  ]
+}

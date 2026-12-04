@@ -1,0 +1,55 @@
+{
+  "title": "Image Compressor",
+  "seoTitle": "Image Compressor",
+  "seoDescription": "Free online image compressor - reduce JPEG, PNG, WebP file sizes instantly. Adjustable quality, 100% browser-side.",
+  "seoKeywords": "image compressor, compress image, reduce image size, JPEG compressor, PNG compressor, WebP, Canvas API",
+  "intro": "Compress images instantly with our free online Image Compressor. Reduce file size while maintaining quality using adjustable compression levels. Supports JPEG, PNG, and WebP formats. Perfect for web optimization, email attachments, and social media uploads. All processing happens locally in your browser.",
+  "whatIs": "Image Compressor is a browser-based tool that reduces image file size by adjusting the compression quality parameter. It uses the Canvas API to decode images and re-encode them at lower quality settings, producing significantly smaller files. Higher compression rates yield smaller files but may introduce visible artifacts. The tool supports JPEG, PNG, and WebP output formats.",
+  "howToUse": [
+    "Open the Image Compressor in your browser.",
+    "Upload your image by clicking the upload area or dragging and dropping a file.",
+    "Adjust the compression quality slider (0-100%) to balance quality and file size.",
+    "Preview the compressed result and compare the file size reduction.",
+    "Download the compressed image in your preferred format (JPEG, PNG, or WebP)."
+  ],
+  "faq": [
+    {
+      "q": "Is the Image Compressor free?",
+      "a": "Yes, completely free with no limits. All processing happens locally."
+    },
+    {
+      "q": "What formats are supported?",
+      "a": "JPEG, PNG, and WebP for both input and output."
+    },
+    {
+      "q": "Will compression reduce quality?",
+      "a": "At moderate levels (70-85%), quality difference is often imperceptible while achieving 50-80% size reduction."
+    },
+    {
+      "q": "Is my data private?",
+      "a": "Absolutely. All processing is local in your browser."
+    }
+  ],
+  "keywords": [
+    "image compressor",
+    "compress images",
+    "reduce image size",
+    "optimize images",
+    "image compression",
+    "shrink photos",
+    "photo compressor",
+    "online image tool"
+  ],
+  "examples": [
+    {
+      "input": "Image: photo.jpg (4.5 MB → 80% quality)",
+      "calculation": "Compress with quality 80%",
+      "result": "photo-compressed.jpg (1.2 MB, -73%)"
+    },
+    {
+      "input": "Image: banner.png (2.0 MB → 60% quality)",
+      "calculation": "Compress with quality 60%",
+      "result": "banner-compressed.png (640 KB, -68%)"
+    }
+  ]
+}

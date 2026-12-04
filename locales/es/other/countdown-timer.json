@@ -1,0 +1,78 @@
+{
+  "title": "Temporizador y cuenta atrás",
+  "seoTitle": "Temporizador online y cuenta atrás — gratis",
+  "seoDescription": "Temporizador de 1 a 999 minutos o cuenta atrás hasta una fecha: ambos muestran el tiempo restante al segundo, con pausa. Gratis y sin subir nada.",
+  "seoKeywords": "temporizador online, cuenta atrás, temporizador 5 minutos, temporizador 25 minutos, cuenta regresiva, cronómetro online, cuenta atrás hasta una fecha",
+  "quickAnswer": "Dos modos: minutos y segundos para un temporizador normal (1, 3, 5, 10, 25 y 60 se eligen con un clic), o una fecha y hora para contar hasta un momento concreto. Los dos muestran la hora actual, se pueden pausar y no suenan al llegar a cero.",
+  "intro": "Esta página cubre los dos usos de «temporizador online»: la cuenta atrás hasta un momento —medianoche, un lanzamiento, una entrega— y el temporizador de una duración, como 25 minutos de trabajo o 10 minutos de pasta. Elige el modo, ajusta el valor y pulsa Iniciar. El tiempo restante se recalcula varias veces por segundo, así que la cifra sigue siendo correcta aunque el navegador frene la pestaña. Sin cuenta, sin instalar y sin guardar nada entre visitas.",
+  "whatIs": "La cuenta atrás hasta una fecha responde «cuánto falta para X»: resta la hora actual al objetivo y reparte el resultado en días, horas, minutos y segundos. El temporizador responde «cuánto falta desde ahora»: resta el tiempo transcurrido a una duración que fijas tú. Los dos conviven aquí porque comparten reloj: la cabecera muestra siempre la hora actual al segundo, así que puedes comprobar la hora mientras corre la cuenta. Ninguno suena al llegar a cero; la pantalla se detiene y avisa de que el tiempo terminó. Es deliberado: una alarma que salta desde una pestaña en segundo plano molesta más de lo que ayuda, y los navegadores bloquean el audio que no viene de un clic. Si quieres ciclos de trabajo y descanso con aviso sonoro, usa el temporizador Pomodoro.",
+  "howToUse": [
+    "Elige el modo: Temporizador para una duración, Hasta una fecha para un momento futuro.",
+    "En Temporizador pulsa un ajuste rápido —1, 3, 5, 10, 25 o 60 minutos— o escribe tus propios minutos y segundos. El máximo son 999 minutos.",
+    "En Hasta una fecha elige el día y la hora. Los segundos no se pueden fijar: la cuenta empieza en el minuto exacto que elijas.",
+    "Pulsa Iniciar. Pausa congela el tiempo restante, Iniciar reanuda desde ahí y Restablecer limpia el panel.",
+    "Puedes cambiar de pestaña: cada actualización recalcula desde la hora límite, así que al volver la cifra es correcta."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué diferencia hay entre el temporizador y la cuenta atrás hasta una fecha?",
+      "a": "El temporizador cuenta una duración que eliges: 25 minutos son 25 minutos desde que pulsas Iniciar. El modo fecha cuenta hasta un punto fijo del calendario, así que la cifra depende de cuándo abras la página. Los dos muestran los mismos días, horas, minutos y segundos y usan el mismo reloj."
+    },
+    {
+      "q": "¿Suena al llegar a cero?",
+      "a": "No. La pantalla se detiene en cero y avisa de que el tiempo terminó; no hay sonido ni nada que cerrar. Los navegadores bloquean el audio que no procede de un clic, por eso el temporizador Pomodoro de este sitio sí pita al acabar cada intervalo: suena a partir de un botón."
+    },
+    {
+      "q": "¿Puedo pausar y continuar más tarde?",
+      "a": "Sí, dentro de la misma visita: Pausa detiene la cuenta y Iniciar la reanuda desde el tiempo restante, no desde el principio. No se guarda nada, así que recargar la página o cerrar la pestaña pierde la cuenta."
+    },
+    {
+      "q": "¿Sigue contando si cambio de pestaña?",
+      "a": "La cifra se recalcula siempre desde la hora límite, no restando un segundo cada vez, así que es correcta al volver. El navegador puede ralentizar los temporizadores en segundo plano o al dormir el dispositivo: la pantalla se pone al día en lugar de desviarse."
+    },
+    {
+      "q": "¿Puedo compartir la cuenta atrás con un enlace?",
+      "a": "No. La fecha objetivo no se guarda en ningún sitio, así que no hay URL que enviar. Manda la fecha y la hora, y la otra persona las introduce en esta misma página."
+    },
+    {
+      "q": "¿Cuánto tiempo admite cada modo?",
+      "a": "El temporizador llega a 999 minutos, algo más de 16 horas. El modo fecha no tiene límite: mañana a las 9:00 y el 31 de diciembre de 2035 funcionan igual."
+    }
+  ],
+  "disclaimer": "El temporizador sirve para medir tiempos generales. No lo uses para tareas críticas que dependan del segundo exacto.",
+  "keywords": [
+    "temporizador online",
+    "cuenta atrás",
+    "temporizador 5 minutos",
+    "temporizador 25 minutos",
+    "cuenta regresiva",
+    "cronómetro online",
+    "cuenta atrás hasta una fecha"
+  ],
+  "examples": [
+    {
+      "input": "Modo Temporizador: pulsa el ajuste de 25 y luego Iniciar",
+      "calculation": "La pantalla arranca en 25:00 y resta el tiempo real transcurrido varias veces por segundo",
+      "result": "25:00 → 24:59 → … → 00:00, y aviso de que el tiempo terminó"
+    },
+    {
+      "input": "Hasta una fecha: 31 de diciembre de 2026, 23:59",
+      "calculation": "Restante = objetivo − ahora, repartido en días, horas, minutos y segundos",
+      "result": "p. ej. 44 días 6 horas 12 minutos 09 segundos, actualizado cada segundo"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/es/other/stopwatch/",
+      "label": "Cronómetro online"
+    },
+    {
+      "href": "/es/other/pomodoro-timer/",
+      "label": "Temporizador Pomodoro"
+    },
+    {
+      "href": "/es/calculators/date-calculator/",
+      "label": "Calculadora de fechas"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "title": "Date Calculator",
+  "seoTitle": "Date Calculator",
+  "quickAnswer": "Calculate the number of days between two dates, or add and subtract days from a date. Differences are also broken into years, months, and days using 365-day years and 30-day months.",
+  "seeAlso": [
+    {
+      "href": "/converters/date-converter/",
+      "label": "Date converter"
+    },
+    {
+      "href": "/converters/timestamp-converter/",
+      "label": "Timestamp converter"
+    },
+    {
+      "href": "/calculators/age-calculator/",
+      "label": "Age calculator"
+    }
+  ],
+  "seoDescription": "Calculate the difference between two dates or add/subtract days from a date. Free online date calculator for planning and scheduling.",
+  "seoKeywords": "Calculate the difference between two dates or add/subtract days from a date. Free online date calculator for planning and scheduling.",
+  "intro": "Planning an event 90 days from now? Need to figure out exactly how many weeks until your due date? Trying to calculate the number of business days between today and a deadline? Our Date Calculator takes the guesswork out of date math. Add or subtract days, weeks, months, or years from any date, or calculate the exact duration between two dates in days, weeks, months, or years. It handles leap years automatically, can exclude weekends for business day calculations, and gives you results that are dead simple to read. No more counting calendar squares on your fingers.",
+  "whatIs": "A Date Calculator is a tool that performs arithmetic operations on dates. It has two primary functions: date addition/subtraction (finding a date that is X days, weeks, months, or years before or after a given date) and date difference (calculating the exact time span between two dates). The tool accounts for real-world calendar complexities — months of varying lengths, leap years, and the irregular distribution of days across months. Business date calculators can exclude weekends and optionally holidays to give you accurate working day counts. This is essential for project planning, legal deadlines, pregnancy tracking, financial settlements, and any situation where precise date math matters. Advanced date calculators also support timezone conversions, business-day-only calculations, week-number identification, and recurring-date scheduling. Many users rely on date calculators for visa and immigration deadlines, subscription renewal tracking, tax filing windows, and retirement planning. By removing the mental overhead of counting days on a calendar, these tools eliminate errors and save significant time in both professional and personal scheduling.",
+  "formula": [
+    "Days = floor(|end − start| ÷ 86,400,000 ms)",
+    "Years = floor(days ÷ 365); months = floor((days mod 365) ÷ 30); days = days mod 30",
+    "New date = start date ± n days"
+  ],
+  "howToUse": [
+    "Choose your calculation type: add/subtract days from a date, or find the difference between two dates",
+    "For add/subtract mode, enter your starting date using the date picker",
+    "Specify the number of days, weeks, months, or years you want to add or subtract",
+    "For difference mode, enter both the start date and end date",
+    "Click Calculate to see your result displayed in a clear, easy-to-read format",
+    "If calculating business days, toggle the 'Exclude weekends' option before calculating"
+  ],
+  "faq": [
+    {
+      "q": "How does the calculator handle leap years?",
+      "a": "The date calculator automatically accounts for leap years when performing any date arithmetic. When adding or subtracting years across a leap year boundary, February 29 is properly considered. For example, adding exactly one year to February 29, 2024 gives you February 28, 2025 (since 2025 is not a leap year). When calculating date differences, leap years add an extra day to the total count, so the gap between March 1, 2023 and March 1, 2024 is 366 days, not 365."
+    },
+    {
+      "q": "Can I calculate business days only?",
+      "a": "Yes, the Date Calculator has an option to exclude weekends (Saturdays and Sundays) from the calculation. This is particularly useful for project management, legal deadlines, and workplace planning where only working days count. Some versions also allow you to exclude custom holidays for even more precise business day calculations. The standard Monday-through-Friday work week is used by default."
+    },
+    {
+      "q": "What's the difference between calendar months and 30-day periods?",
+      "a": "When you add one calendar month to January 31, you get February 28 (or 29 in a leap year), because February simply doesn't have a 31st day. But if you add exactly 30 days to January 31, you get March 2. The Date Calendar uses true calendar month arithmetic, meaning it moves to the same day number in the next month when possible, adjusting for months with fewer days. This is usually what people mean when they say 'one month from now.'"
+    },
+    {
+      "q": "Can I calculate the duration between dates in weeks and months?",
+      "a": "Yes, the calculator can express the duration between any two dates in multiple formats. You'll see the total number of days, the equivalent in complete weeks (plus remaining days), and the equivalent in complete months (plus remaining days). This multi-format output is helpful because different contexts call for different units — a project timeline might be measured in weeks, a rental agreement in months, and a fitness challenge in days."
+    },
+    {
+      "q": "Is there a limit on how far into the future or past I can calculate?",
+      "a": "The calculator handles dates across a very wide range, typically from year 1 to year 9999, which covers essentially any realistic use case. You can calculate the date 100 years in the past for genealogy research or 50 years into the future for long-term planning. The main practical limitation is that historical calendar changes (like the switch from Julian to Gregorian calendar in 1752) are not accounted for in the calculation."
+    }
+  ],
+  "disclaimer": "This date calculator provides accurate calculations based on the Gregorian calendar. Verify important dates with official sources.",
+  "keywords": [
+    "date calculator",
+    "days between dates",
+    "date difference calculator",
+    "add days to date",
+    "date subtractor",
+    "date duration calculator",
+    "online date calculator",
+    "days between dates calculator",
+    "calendar calculator",
+    "business days calculator",
+    "workdays calculator",
+    "time between dates",
+    "date math",
+    "date planner",
+    "age between dates",
+    "days from today",
+    "weeks between dates",
+    "months between dates"
+  ],
+  "examples": [
+    {
+      "input": "Start: 2026-01-15; end: 2026-08-31",
+      "calculation": "Days between = 228; 228 ÷ 365 = 0 years; 228 ÷ 30 = 7 months, remainder 18 days",
+      "result": "228 days = 0 years, 7 months, 18 days"
+    },
+    {
+      "input": "Start: 2026-01-01; add 30 days",
+      "calculation": "2026-01-01 + 30 calendar days",
+      "result": "2026-01-31"
+    }
+  ]
+}

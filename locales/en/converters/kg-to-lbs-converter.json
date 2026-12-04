@@ -1,0 +1,55 @@
+{
+  "title": "Kg to Lbs Converter",
+  "seoTitle": "Kg to Lbs Converter — Free Online",
+  "seoDescription": "Convert kilograms to pounds and back. One pound is exactly 0.45359237 kg, so 70 kg is 154.32 lb and 150 lb is 68.04 kg. Instant, in your browser.",
+  "seoKeywords": "kg to lbs, kilograms to pounds, convert kg to pounds, weight converter",
+  "intro": "Body weight, luggage limits, gym plates and shipping labels still mix kilograms and pounds. Enter a kilogram value and the pound equivalent appears as you type. Press ⇄ Swap to convert pounds into kilograms with the same page — useful when a US label gives pounds and the scale in front of you reads kilograms.",
+  "whatIs": "The avoirdupois pound, the one used for body weight and goods, is defined as exactly 0.45359237 kilograms. Converting kilograms to pounds therefore means dividing by that number, or multiplying by 2.20462. The result is shown to two decimals, so 70 kg reads 154.32 lb. Strictly the pound is a unit of mass, not of weight; the difference only matters in physics or at high altitude, where the force measured by a scale changes but the mass does not.",
+  "howToUse": [
+    "Type the number of kilograms. The field is pre-filled with 1.",
+    "The pounds field recalculates on every keystroke.",
+    "Press ⇄ Swap to convert pounds into kilograms instead.",
+    "Copy copies the shown result and its unit to the clipboard.",
+    "Reset brings back kilograms → pounds with a value of 1."
+  ],
+  "faq": [
+    {
+      "q": "How many pounds is 1 kg?",
+      "a": "2.2 lb at the two decimals shown here; the exact factor is 2.20462262. Enter 1 and check the result field to see the rounded figure."
+    },
+    {
+      "q": "Is a pound the same as a pound-force?",
+      "a": "No. The pound (lb) here is a unit of mass, 0.45359237 kg. Pound-force is a unit of force and only comes up in engineering, where the local gravity matters."
+    },
+    {
+      "q": "How do I convert stones?",
+      "a": "One stone is 14 pounds. Convert kilograms to pounds here and divide by 14: 70 kg is 154.32 lb, which is 11 st 0.3 lb."
+    },
+    {
+      "q": "Why does the airline say 23 kg but the tag says 50 lb?",
+      "a": "23 kg is 50.71 lb, so a 50 lb tag is slightly under the metric limit. The difference is about 320 g — small, but worth knowing if you are packing to the last gram."
+    },
+    {
+      "q": "Does the tool handle decimals and large values?",
+      "a": "Yes. It accepts decimals, negative numbers and values in the millions, and returns the same precision each time."
+    }
+  ],
+  "keywords": [
+    "kg to lbs",
+    "kilograms to pounds",
+    "convert kg to pounds",
+    "weight conversion"
+  ],
+  "examples": [
+    {
+      "input": "1 kg",
+      "calculation": "1 × 2.20462",
+      "result": "2.2 lb"
+    },
+    {
+      "input": "70 kg",
+      "calculation": "70 × 2.20462",
+      "result": "154.32 lb"
+    }
+  ]
+}

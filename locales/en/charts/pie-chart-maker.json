@@ -1,0 +1,78 @@
+{
+  "title": "Pie Chart Maker",
+  "seoTitle": "Pie Chart Maker — Free Online Pie Chart Creator",
+  "quickAnswer": "Enter a label and a value for each slice. The chart redraws as you edit, percentages appear inside slices above 5%, and the legend lists every value with its share plus the total. Each row has a colour swatch for its slice.",
+  "seoDescription": "Build a pie chart from labels and values: slices are sized by their share of the total, percentages print inside the pie, and a legend lists each value. Free.",
+  "seoKeywords": "pie chart maker, pie chart creator, pie graph maker, pie diagram maker, create pie chart online",
+  "intro": "Turn a simple label-and-value table into a pie chart. Each row becomes a slice, sized in proportion to its value; the percentage is printed inside slices large enough to hold it, and repeated in the legend next to the running total. Use it for market share, survey results, budget splits or any part-to-whole comparison. The chart is drawn as SVG inside the page, so nothing is uploaded and every number you change redraws instantly.",
+  "whatIs": "A pie chart maker turns a list of categories and values into a circle whose slice angles are proportional to the data. This one keeps the model deliberately small: every row you add becomes a slice, each slice's share is computed as value ÷ total × 100 and rounded to one decimal. Percentages are printed inside slices larger than 5%, so thin slices stay readable instead of overlapping, and the legend lists every category with its raw value and share, followed by the total. Colours come from a ten-colour palette in row order, so neighbouring slices stay distinct without any configuration, and the swatch on each row replaces that slice’s colour with any you pick. Because the chart is inline SVG it stays sharp at any zoom level and prints cleanly; this version has no image download button.",
+  "howToUse": [
+    "Type a label in the first field and a number in the second, then press Add — each row becomes one slice.",
+    "Edit any label or value in the list below; the chart recalculates on every keystroke. The swatch on the left of a row sets that slice’s colour.",
+    "Remove a row with the ✕ button when a category is no longer needed.",
+    "Read the percentage inside each slice — slices at 5% or below are left unlabelled to avoid overlap, but the legend still shows their exact share.",
+    "Check the legend on the right: it lists each value, its percentage, and the total of all rows."
+  ],
+  "faq": [
+    {
+      "q": "How are the percentages calculated?",
+      "a": "Each slice is value ÷ sum of all values × 100, rounded to one decimal place. Because every slice is rounded on its own, the printed percentages can add up to 99.9% or 100.1%, while the underlying angles are exact."
+    },
+    {
+      "q": "Can I enter percentages instead of raw values?",
+      "a": "Yes. Type 45, 30 and 25 and the shares come out as 45%, 30% and 25%, because every slice is normalised against the total. The legend shows the number you typed alongside its percentage."
+    },
+    {
+      "q": "Can I pick the colours or switch to a donut chart?",
+      "a": "Colours, yes: every row in the editor has a swatch that opens your browser’s colour picker, and the slice takes that colour immediately. There is no donut mode in this version — the chart is always a full pie. Changing the row order changes the slice order but never overwrites a colour you picked."
+    },
+    {
+      "q": "Can I download or export the chart?",
+      "a": "This version draws the chart inline as SVG and has no download button. You can capture it with a screenshot tool or print the page when you need a copy for a document."
+    },
+    {
+      "q": "How many slices should a pie chart have?",
+      "a": "A pie chart stays readable at roughly six slices or fewer. Beyond that the small slices become hard to compare by eye, so group the tail into an Other slice or switch to a bar chart, which shows many categories more clearly."
+    }
+  ],
+  "keywords": [
+    "pie chart",
+    "pie chart maker",
+    "pie chart creator",
+    "pie graph maker",
+    "proportional data",
+    "chart generator",
+    "SVG chart"
+  ],
+  "examples": [
+    {
+      "input": "Values 40, 30, 20, 10 — labels A to D",
+      "calculation": "Total = 100, so each slice is value ÷ 100 × 100; all four are above 5% and get a label inside the pie",
+      "result": "A 40%, B 30%, C 20%, D 10% — the legend repeats each value with the same share"
+    },
+    {
+      "input": "Values 61, 24, 9, 4, 2 — five categories",
+      "calculation": "The 4% and 2% slices fall below the 5% label threshold and are printed only in the legend",
+      "result": "61%, 24% and 9% shown inside the slices; all five values listed in the legend with the total"
+    }
+  ],
+  "formula": [
+    "Slice percentage = value ÷ sum of all values × 100",
+    "Slice angle = percentage × 3.6°, because a full circle is 360°",
+    "The percentage is printed inside the pie only when it is above 5%"
+  ],
+  "seeAlso": [
+    {
+      "href": "/charts/bar-graph-generator/",
+      "label": "Bar Graph Generator"
+    },
+    {
+      "href": "/charts/histogram-generator/",
+      "label": "Histogram Generator"
+    },
+    {
+      "href": "/charts/line-chart-creator/",
+      "label": "Line Chart Creator"
+    }
+  ]
+}

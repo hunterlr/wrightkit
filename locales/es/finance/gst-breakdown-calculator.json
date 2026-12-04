@@ -1,0 +1,82 @@
+{
+  "title": "Calculadora de Desglose de GST",
+  "seoTitle": "Calculadora de Desglose de GST",
+  "seoDescription": "Desglosa el GST: indica si el importe ya incluye impuesto o no, fija la tasa y obtén la base, el impuesto y el total. Sirve para cualquier tramo de GST.",
+  "seoKeywords": [
+    "calculadora de desglose de GST",
+    "calculadora de desglose de GST en línea",
+    "calculadora de desglose de IVA gratis",
+    "calculadora de desglose de GST calculadora",
+    "calculadora de desglose del GST",
+    "calculadora gratuita de desglose de GST",
+    "calculadora de desglose de GST en línea",
+    "calculadora de desglose"
+  ],
+  "intro": "Si alguna vez has mirado una factura o recibo y te has preguntado por qué el total parece incluir múltiples componentes impositivos, probablemente estés viendo un desglose del Impuesto sobre Bienes y Servicios (GST). Las calculadoras de desglose del GST toman el monto total que pagaste y lo separan en el precio base y las partes del impuesto, lo cual es esencial para las empresas que necesitan presentar declaraciones precisas y reclamar créditos fiscales por insumos. Ya seas un pequeño empresario que intenta conciliar sus cuentas mensuales, un trabajador independiente que envía facturas a clientes, o simplemente un consumidor que quiere entender exactamente adónde fue tu dinero, esta herramienta elimina las conjeturas. En lugar de calcular manualmente los componentes del impuesto y arriesgarte a errores que podrían llevar a problemas de cumplimiento, simplemente ingresas el monto total y la tasa GST aplicable, y la calculadora te muestra al instante el precio base y el monto del impuesto. Soporta varias tasas GST utilizadas en diferentes países, incluyendo tasas comunes como 5%, 12%, 18% y 28% en India, u otras tasas estándar utilizadas globalmente.",
+  "whatIs": "Una calculadora de desglose del GST es una herramienta financiera especializada diseñada para calcular inversamente los componentes de un precio que incluye impuestos. Cuando conoces el precio final que incluye GST y la tasa impositiva aplicable, esta calculadora determina qué parte de ese precio es el valor real de los bienes o servicios y cuánto es el impuesto en sí. El principio matemático detrás de esto es sencillo pero importante para una correcta información financiera. Si el monto total que incluye GST se representa como el precio base multiplicado por (1 más la tasa impositiva), entonces para extraer el precio base del total, se divide el total entre (1 más la tasa impositiva). Por ejemplo, si pagaste $236 bajo un régimen de GST del 18%, el precio base sería 236 dividido entre 1.18, lo que equivale a $200, y el monto del GST es $36. Este cálculo inverso es particularmente útil para empresas que reciben facturas con impuestos incluidos de proveedores y necesitan registrar el costo real de los bienes por separado del impuesto pagado. Es igualmente valioso para profesionales que cobran GST a sus clientes y necesitan remitir solo la parte del impuesto al gobierno mientras mantienen el monto base como su ingreso. La calculadora maneja múltiples escenarios de tramos impositivos y puede dividir tasas compuestas en sus componentes individuales, como CGST y SGST en el sistema impositivo indio.",
+  "howToUse": [
+    "Ingrese el monto total de la factura que incluye GST (por ejemplo, $1,180 por bienes cargados al 18% GST)",
+    "Seleccione la tasa GST aplicable del menú desplegable o ingrese una tasa personalizada si su jurisdicción utiliza tasas no estándar",
+    "Haga clic en el botón Calcular para ver instantáneamente el precio base (monto antes de impuestos) y la porción de impuesto GST mostrada por separado",
+    "Si su país divide el GST en múltiples componentes como CGST y SGST, la herramienta mostrará cada componente individualmente",
+    "Utilice los resultados para sus registros contables, presentación de declaraciones GST, o para verificar que los proveedores están cobrando el monto de impuesto correcto",
+    "Restablezca y pruebe diferentes tasas para comparar cómo varios tramos de GST afectan el precio base y los componentes del impuesto"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre montos con GST incluido y montos sin GST?",
+      "a": "Un monto inclusivo de GST es el precio total que ya contiene el impuesto, que es lo que normalmente ves en un recibo minorista o factura de consumo. Un monto exclusivo de GST es el precio de bienes o servicios antes de agregar el impuesto. Las empresas necesitan entender ambos porque al reclamar créditos fiscales de entrada, trabajan con el precio exclusivo de GST, pero al pagar a proveedores, a menudo tratan con facturas inclusivas de GST. La conversión entre ambos es simple: para pasar de exclusivo a inclusivo, multiplica por (1 más la tasa impositiva), y para pasar de inclusivo a exclusivo, divide por (1 más la tasa impositiva)."
+    },
+    {
+      "q": "¿Puedo usar esta calculadora para múltiples tasas de GST a la vez?",
+      "a": "Esta calculadora en particular maneja una tasa de GST a la vez, que es el caso de uso más común para una sola transacción o línea de factura. Si su negocio maneja múltiples tramos impositivos en diferentes productos en una sola factura, debe realizar el cálculo por separado para cada línea usando su tasa específica. Algunos software de contabilidad avanzados hacen desgloses por lotes, pero esta herramienta está diseñada para cálculos individuales rápidos y precisos."
+    },
+    {
+      "q": "¿Qué tan precisa es esta calculadora en comparación con los cálculos manuales?",
+      "a": "La calculadora utiliza aritmética de coma flotante estándar y redondea a dos decimales para la moneda, que es idéntico a lo que harías manualmente. La precisión es efectivamente perfecta para fines prácticos. El único escenario donde podrían aparecer diferencias menores es al manejar volúmenes muy grandes de transacciones y redondear cada línea individualmente frente a redondear el total, pero para desgloses de transacciones individuales, los resultados siempre son correctos."
+    },
+    {
+      "q": "¿Necesito saber la tasa impositiva antes de usar la calculadora?",
+      "a": "Sí, necesitas conocer la tasa de GST aplicable para los bienes o servicios específicos en cuestión. Diferentes categorías de productos a menudo tienen diferentes tasas, por lo que cobrar la tasa incorrecta te dará desgloses incorrectos. Consulta el calendario oficial de tasas de GST de tu país o consulta con tu contador para confirmar la tasa correcta para tu transacción. En India, por ejemplo, las tasas son 5%, 12%, 18% y 28% dependiendo de la categoría del producto."
+    },
+    {
+      "q": "¿Es útil esta calculadora para presentar declaraciones de GST?",
+      "a": "Absolutamente. Al presentar declaraciones de GST, debes reportar el valor total imponible y el monto del impuesto por separado. Esta calculadora te ayuda a extraer esas cifras de los totales inclusivos de impuestos, haciendo que la preparación de tu declaración sea más rápida y precisa. Es especialmente útil al conciliar registros de compras donde tienes facturas inclusivas de impuestos de múltiples proveedores."
+    }
+  ],
+  "keywords": [
+    "calculadora de desglose de GST",
+    "calculadora de desglose de GST en línea",
+    "calculadora de desglose de GST gratuita",
+    "calculadora de desglose de GST calculadora",
+    "herramienta de calculadora de desglose de GST",
+    "calculadora de desglose de GST gratuita",
+    "calculadora de desglose de GST en línea",
+    "calculadora de desglose",
+    "divisor de importe de GST",
+    "desglose de precio con GST incluido",
+    "calculadora de componente GST",
+    "Calculadora de desglose de impuestos",
+    "herramienta de GST detallada",
+    "herramienta web gratuita",
+    "herramienta de utilidad en línea"
+  ],
+  "disclaimer": "Esta calculadora proporciona estimaciones basadas en principios estándar de cálculo de GST y tiene fines informativos únicamente. Las leyes fiscales varían según la jurisdicción y están sujetas a cambios. Siempre consulte con un profesional fiscal calificado o contador para obtener asesoramiento específico sobre el cumplimiento y la presentación de GST. Los resultados no deben utilizarse como la única base para decisiones fiscales.",
+  "examples": [
+    {
+      "input": "18% de 1,50,000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% de 1,50,000=27000.00"
+    },
+    {
+      "input": "15% de 5,000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% de 5,000=750.00"
+    },
+    {
+      "input": "33.33% de 25,000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33.33% de 25,000=8332.50"
+    }
+  ]
+}

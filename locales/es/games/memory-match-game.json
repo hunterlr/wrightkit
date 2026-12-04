@@ -1,0 +1,88 @@
+{
+  "title": "Juego de Memoria Online - Empareja Cartas Gratis",
+  "seoTitle": "Juego de Memoria - Concentración",
+  "seoDescription": "Juega gratis al juego de memoria online. Empareja 8, 12 o 18 cartas, sigue tus movimientos, precisión y tiempo, y supera tu mejor marca.",
+  "seoKeywords": "juego de memoria,juego de parejas online,juego de concentration,test de memoria visual,entrenar la memoria,probar mi memoria,juego de cartas parejas,ejercicio de memoria,juego de memoria gratis,juego de parejas gratis",
+  "intro": "El juego de memoria de WrightKit se ejecuta por completo dentro de la pestaña de tu navegador. No hay nada que instalar, ninguna cuenta que crear y ningún dato que salga de tu equipo: la baraja se baraja con el algoritmo de Fisher-Yates y se reparte boca abajo en cuanto carga la página. Tu objetivo es voltear dos cartas a la vez y encontrar las parejas iguales mientras retienes en la cabeza la mayor parte del tablero posible. Una franja de estadísticas sobre la cuadrícula lleva la cuenta de los movimientos realizados, las parejas encontradas frente al total del nivel, el tiempo transcurrido en mm:ss y un porcentaje de precisión calculado respecto al mínimo teórico de un movimiento por pareja. El desplegable de dificultad ofrece tres ajustes: fácil reparte 8 parejas en cuatro columnas, medio reparte 12 parejas en cuatro columnas y difícil reparte 18 parejas en seis columnas, lo que dispersa 36 cartas por un campo visual mucho más amplio y lleva la memoria de trabajo muy por encima del límite que la mayoría soporta. Como una carta oculta solo se vuelve memorable después de haberla visto al menos una vez, el juego evalúa el recuerdo y no la comparación visual. Al completar el tablero obtienes un resumen claro de tus movimientos y tu tiempo, y tu mejor marca para esa dificultad se conserva para que el siguiente intento tenga una cifra concreta que superar.",
+  "whatIs": "La memoria de concentración, que en el mercado se vende como Pairs, Memory o Pelmanism, es en realidad una tarea de reconocimiento disfrazada de juego de cartas. Las reglas son deliberadamente mínimas: una cuadrícula boca abajo, dos voltes por turno y la obligación de que una pareja acertada permanezca visible mientras que una pareja fallada vuelve a ocultarse. Lo interesante psicológicamente es lo que mide en silencio. Como nunca se pueden comparar dos cartas ocultas, no hay forma de resolver el tablero emparejando formas: hay que codificar cada símbolo revelado junto con su posición en la cuadrícula y conservar ese vínculo hasta volver a necesitarlo. Esa asociación entre contenido y lugar es precisamente la tarea del componente de memoria de trabajo conocido como plantilla visuoespacial del modelo de Baddeley. La capacidad humana para esos bloques espaciales es celebradamente pequeña: la revisión de Nelson Cowan la sitúa cerca de cuatro elementos, y muchos adultos rinden bastante peor bajo presión temporal. El tablero de 8 parejas queda cerca de ese techo y a menudo se completa sin ninguna estrategia real, mientras que el de 18 parejas exige recordar 36 posiciones, muy por encima de la capacidad de un solo bloque, lo que obliga a usar estrategias de agrupación, a organizarse por filas o a recurrir a la sobreaprendización. Dos efectos más influyen en el rendimiento. El primero es la curva de posición serial: las cartas del principio de la sesión se recuerdan mejor que las del final, porque reciben más repaso y siguen presentes cuando comienza la tarea de recuerdo. El segundo es la interferencia proactiva y retroactiva, donde cada nueva pareja revelada desplaza a una anterior en la misma zona de la cuadrícula. Por eso la precisión que se muestra aquí se define como un movimiento por pareja. Cada pareja acertada consume al menos un movimiento, y cada fallo consume exactamente un movimiento adicional que no enseñó nada nuevo. Dividir el número de parejas entre los movimientos produce por tanto una sola cifra que expresa qué parte del tablero resolviste sin exposición desperdiciada. Leer bien el juego significa leer la precisión y el tiempo juntos: una precisión baja con tiempo rápido sugiere escaneo y codificación superficiales, mientras que una precisión alta con tiempo lento sugiere un escaneo cuidadoso y sobreaprendido que un tablero más pequeño premiaría mucho más.",
+  "howToUse": [
+    "Abre el desplegable de dificultad en la parte superior derecha de la tarjeta y elige fácil (8 parejas), medio (12 parejas) o difícil (18 parejas); el tablero se rebaraja y se reparte al instante.",
+    "Lee la franja de estadísticas sobre la cuadrícula: muestra Movimientos, Parejas frente al total del nivel, Tiempo en mm:ss y Precisión como porcentaje, además de tu Mejor en este nivel cuando completas un tablero.",
+    "Haz clic en una carta boca abajo para revelarla y luego en una segunda carta. Esos dos clics cuentan como un movimiento acierte o falle la pareja.",
+    "Una pareja coincidente permanece visible y se atenúa para indicar que está eliminada; una pareja distinta se vuelve a tapar automáticamente tras unos tres cuartos de segundo.",
+    "Vigila la cifra de precisión mientras juegas. El juego perfecto necesita exactamente un movimiento por pareja, así que 8 movimientos en fácil es 100% y cada fallo arrastra el porcentaje hacia abajo.",
+    "Pulsa el botón Nueva partida cuando quieras un tablero nuevo en la dificultad actual; el cronómetro vuelve a 00:00 y el contador de movimientos se reinicia.",
+    "Empareja todas las cartas para activar el resumen final con tu recuento de movimientos y tu tiempo. Tu mejor tiempo en esa dificultad se mantiene en pantalla durante el resto de la visita.",
+    "En el tablero difícil de 18 parejas, recorre filas completas de forma sistemática en vez de saltar al azar, porque un orden estable es lo que hace que la posición serial juegue a tu favor."
+  ],
+  "faq": [
+    {
+      "q": "¿El juego de memoria mide la memoria de verdad o es solo entretenimiento?",
+      "a": "Es una tarea de recuerdo real envuelta en la apariencia de un juego. Nunca puedes colocar dos cartas ocultas una junto a otra, así que la única forma de prosperar es codificar cada símbolo revelado junto con su posición en la cuadrícula y recuperar esa asociación cuando la necesites. Esa unión entre contenido y lugar es una operación de memoria de trabajo, y por eso el juego responde con tanta fuerza al entrenamiento y por qué las puntuaciones suelen mejorar de forma notable incluso dentro de una sola sesión."
+    },
+    {
+      "q": "¿Qué mide exactamente el porcentaje de precisión?",
+      "a": "La precisión es el número de parejas dividido entre los movimientos realizados, con un tope del 100%. El juego perfecto necesita exactamente un movimiento por pareja, así que acertar todas a la primera da 100%. En la práctica cada fallo gasta un movimiento que no te enseñó nada, y por eso la cifra cae deprisa: 12 parejas en 15 movimientos equivalen a 80%, y 18 parejas en 25 movimientos equivalen a 72%. Es un indicador de cuánto resolviste sin exposición desperdiciada."
+    },
+    {
+      "q": "Si el nivel difícil solo tiene el doble de cartas, ¿por qué es mucho más difícil?",
+      "a": "El nivel fácil reparte 8 parejas, o sea 16 posiciones, cerca de los pocos bloques espaciales que un adulto puede sostener a la vez. El difícil reparte 18 parejas, o 36 posiciones, sobre una cuadrícula de seis columnas. Eso es varias veces la capacidad fiable de la plantilla visuoespacial, así que el juego deja de consistir en memorizar el tablero entero y empieza a exigir agrupación, un orden de escaneo fijo y aceptar que algunas cartas iniciales se pierden por interferencia."
+    },
+    {
+      "q": "¿Hay estrategias que realmente mejoren la puntuación?",
+      "a": "Sí, y la más fiable es un escaneo sistemático: termina una fila antes de pasar a la siguiente y reparte el tablero siguiendo un patrón fijo en lugar de saltar al azar. En segundo lugar, sobreaprende la posición de una carta recién revelada releyéndola una vez a propósito. En tercer lugar, evita fotografiar mentalmente el tablero completo, porque una imagen plana no te da ninguna pista de recuperación; un conjunto explícito de notas posición-símbolo funciona mucho mejor."
+    },
+    {
+      "q": "¿El juego necesita conexión a internet, cuenta o aplicación?",
+      "a": "Ninguna de las tres cosas. La página se genera de forma estática y la lógica del juego se ejecuta en el navegador, así que el barajado, el cronómetro, la animación de volteo y la puntuación ocurren en tu propio equipo. No hay inicio de sesión, no hay instalación y no se sube nada. Una vez cargada la página incluso puedes jugar sin conexión, y recargarla te da un reparto completamente nuevo."
+    },
+    {
+      "q": "¿Cuál es un buen tiempo para cada dificultad?",
+      "a": "No existe un único número correcto porque las personas varían mucho, así que la referencia real es tu mejor marca personal, que el juego guarda por dificultad. Como orientación aproximada, un jugador competente suele terminar el tablero de 8 parejas en menos de un minuto, el de 12 parejas en uno o dos minutos, y el de 18 parejas en varios minutos. Compara tus propias partidas con las anteriores y mira siempre la precisión junto al reloj."
+    }
+  ],
+  "keywords": [
+    "juego de memoria",
+    "juego de parejas",
+    "juego de concentration",
+    "memoria visual",
+    "entrenar la memoria",
+    "test de memoria",
+    "ejercicio de memoria",
+    "memoria a corto plazo",
+    "estimular la memoria",
+    "juego de cartas",
+    "retos de memoria",
+    "juego gratis",
+    "estimulación cerebral",
+    "memoria y concentración",
+    "juego de acertijos",
+    "juego mental",
+    "juego online",
+    "sin descarga",
+    "prueba de memoria",
+    "juego de parejas gratis"
+  ],
+  "examples": [
+    {
+      "input": "Tablero fácil (8 parejas), cada pareja encontrada a la primera o a la segunda carta",
+      "calculation": "El juego perfecto necesita exactamente un movimiento por pareja: 8 parejas / 8 movimientos",
+      "result": "Resuelto en 8 movimientos, precisión 100%, tiempo 00:22, mejor marca guardada en fácil"
+    },
+    {
+      "input": "Tablero medio (12 parejas) con tres intentos fallidos",
+      "calculation": "12 movimientos aciertos más 3 desperdiciados son 15 movimientos; precisión = redondeo(12 / 15 × 100)",
+      "result": "Resuelto en 15 movimientos, precisión 80%, tiempo 01:47"
+    },
+    {
+      "input": "Tablero difícil (18 parejas) completado en 25 movimientos",
+      "calculation": "precisión = redondeo(18 / 25 × 100) = 72, con tope en 100 para no superarlo nunca",
+      "result": "Resuelto en 25 movimientos, precisión 72%, 36 cartas en una cuadrícula de 6 columnas"
+    },
+    {
+      "input": "Tablero difícil (18 parejas) abandonado tras 7 parejas en 90 segundos",
+      "calculation": "Parejas 7/18, movimientos 11 por ahora; precisión = redondeo(7 / 11 × 100)",
+      "result": "Partida incompleta: 64% de precisión hasta el momento, el tablero solo se rebaraja con Nueva partida"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Filigrane d'Image",
+  "seoTitle": "Filigrane d'Image",
+  "seoDescription": "Ajoutez un filigrane de texte sur une photo dans le navigateur : neuf positions fixes, police 12-80 px, opacité 5-100 %, couleur et rotation ±90°, sortie PNG.",
+  "seoKeywords": "filigrane d'image, outil de filigrane, filigrane photo, ajouter un filigrane, filigrane de texte, API Canvas",
+  "intro": "Inutile d'envoyer une photo sur le serveur de quelqu'un d'autre pour y apposer votre nom. Cet outil dessine une ligne de texte sur l'image directement dans le navigateur : neuf positions (quatre coins, quatre milieux de bord et le centre), une taille de police de 12 à 80 pixels, une opacité de 5 % à 100 %, une couleur libre et une rotation jusqu'à ±90° dans les deux sens. Chaque modification redessine l'aperçu immédiatement, et l'image ne quitte jamais votre appareil.",
+  "whatIs": "La mise en œuvre est directe : l'image est dessinée sur un canevas à sa taille d'origine, fillText peint le texte par-dessus avec un mélange alpha, puis le canevas est exporté en fichier. Comme le texte est fondu et non collé comme un bloc, un filigrane semi-transparent laisse voir le motif en dessous. Les neuf positions sont fixes et la marge vaut toujours 30 pixels. Le texte est centré sur son point d'ancrage : choisir « en bas à droite » laisse donc 30 pixels jusqu'aux bords droit et inférieur, et une chaîne longue s'étend vers la gauche au lieu d'être coupée. La taille de police s'applique aux pixels de l'image d'origine, pas à ceux de l'écran — c'est le piège classique : à 32 px sur une photo de 4000 pixels de large, le texte couvre moins de 1 % de la largeur et devient presque invisible dans la vignette. Sur une grande image, commencez à 60 ou 80 et regardez à nouveau. La rotation va de −90° à 90° autour de l'ancrage du texte, pas autour du centre de l'image. Ce que l'outil ne fait pas : texte uniquement, donc pas de logo ni de filigrane image ; pas de mosaïque, seulement les neuf positions ; pas de déplacement du filigrane à un endroit quelconque ; pas de traitement par lots ; et la police est la sans-serif système, sans choix de famille ni de graisse. La sortie est toujours un PNG à la résolution d'origine, nommé watermarked_votrefichier.png. Le PNG étant sans perte, un JPEG bien compressé peut ressortir plusieurs fois plus lourd : c'est le prix d'un texte sans artefacts de compression sur les bords. Le réencodage supprime aussi les EXIF : la date de prise de vue, le modèle d'appareil et les coordonnées GPS ne suivent pas les pixels dans le nouveau fichier.",
+  "howToUse": [
+    "Chargez une image en cliquant sur la zone d'envoi ou en y déposant un fichier. L'original n'est jamais modifié.",
+    "Saisissez le texte voulu dans le champ Watermark Text ; les alphabets non latins fonctionnent aussi.",
+    "Faites glisser le curseur Font Size (12-80 px). Sur une grande photo, essayez d'abord 60 ou plus.",
+    "Réglez Opacity (5-100 %) et choisissez une couleur : un texte sombre se lit mieux sur une photo claire, et inversement.",
+    "Choisissez l'une des neuf positions et, pour un texte incliné, utilisez Rotation (−90° à 90°).",
+    "L'aperçu suit chaque changement ; cliquez sur Download Watermarked pour enregistrer le PNG."
+  ],
+  "seeAlso": [
+    { "href": "/fr/image-tools/image-cropper/", "label": "Recadrer une image" },
+    { "href": "/fr/image-tools/image-resizer/", "label": "Redimensionner une image" },
+    { "href": "/fr/image-tools/image-converter/", "label": "Convertir le format" },
+    { "href": "/fr/image-tools/image-compressor/", "label": "Compresser une image" }
+  ],
+  "faq": [
+    {
+      "q": "Peut-on utiliser un logo ou une image comme filigrane ?",
+      "a": "Non. L'outil ne dessine que du texte ; il n'y a ni superposition d'image ni mode mosaïque."
+    },
+    {
+      "q": "Pourquoi le filigrane est-il presque invisible ?",
+      "a": "Parce que la taille de police s'applique aux pixels d'origine, pas à la vignette affichée. À 32 px sur une photo de 4000 pixels de large, le texte couvre 0,8 % de la largeur. Montez à 60-80 et regardez à nouveau."
+    },
+    {
+      "q": "Peut-on répéter le filigrane sur toute l'image ?",
+      "a": "Non. Il y a neuf positions fixes avec une marge fixe de 30 pixels, sans répétition et sans possibilité de le glisser à des coordonnées arbitraires."
+    },
+    {
+      "q": "Dans quel format le fichier est-il téléchargé ?",
+      "a": "Toujours en PNG à la résolution d'origine, nommé watermarked_votrefichier.png. L'image n'est pas réduite."
+    },
+    {
+      "q": "Pourquoi le fichier est-il plus lourd après l'ajout ?",
+      "a": "Parce que la sortie est un PNG sans perte. Un JPEG de haute qualité grossit souvent plusieurs fois au réencodage ; c'est ce qui garde les bords du texte nets. Si le poids compte, repassez ensuite par le compresseur."
+    },
+    {
+      "q": "Peut-on retirer le filigrane ensuite ?",
+      "a": "Non. Le texte est peint dans les pixels, il ne reste pas un calque désactivable : conservez le fichier d'origine."
+    },
+    {
+      "q": "Les données EXIF ou GPS sont-elles conservées ?",
+      "a": "Non. Après réencodage en PNG, seuls les pixels subsistent ; la date de prise de vue, le modèle d'appareil et la position ne sont pas écrits dans le nouveau fichier."
+    },
+    {
+      "q": "Peut-on traiter plusieurs images à la fois ?",
+      "a": "Non, une seule à la fois. Il n'y a pas de file par lots."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Photo de 2400×1600, texte « © wrightkit.com »",
+      "calculation": "position en bas à droite, 64 px, opacité 60 %, blanc",
+      "result": "watermarked_photo.png, 2400×1600, texte à 30 px des bords droit et inférieur"
+    },
+    {
+      "input": "Carte de partage de 1200×628, texte « EXEMPLE »",
+      "calculation": "position au centre, 48 px, opacité 35 %, rotation −20°",
+      "result": "watermarked_banner.png avec un texte incliné semi-transparent au milieu"
+    }
+  ],
+  "keywords": [
+    "filigrane d'image",
+    "outil de filigrane",
+    "filigrane photo",
+    "ajouter un filigrane",
+    "filigrane de texte",
+    "mention de copyright",
+    "outil d'image en ligne"
+  ]
+}

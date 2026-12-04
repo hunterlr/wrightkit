@@ -1,0 +1,64 @@
+{
+  "title": "Convertisseur d'Entités HTML",
+  "seoTitle": "Convertisseur d'Entités HTML",
+  "seoDescription": "Convertisseur d'entités html en ligne gratuit.  html, entité, encoder, échapper.",
+  "seoKeywords": "echappement de codage d'identité html",
+  "intro": "Convertissez des caractères spéciaux vers et depuis des entités HTML avec notre convertisseur d'entités HTML en ligne gratuit. Encodez facilement du texte contenant des caractères spéciaux tels que des esperluettes, des guillemets, des crochets angulaires et des caractères accentués dans leurs équivalents d'entité HTML pour une inclusion sécurisée dans les pages Web. Ou décodez les entités HTML à leurs caractères d'origine pour plus de lisibilité. Cet outil gère toutes les entités HTML5, y compris les entités nommées, les références de caractères numériques et les références hexadécimales. Parfait pour les développeurs travaillant avec du contenu multilingue, nettoyant le texte copié, préparant le contenu pour l'entrée CMS ou déboguant les problèmes d'encodage.",
+  "whatIs": "Le Convertisseur d'entités HTML est un outil bidirectionnel qui transforme le texte entre les caractères simples et la notation d'entité HTML. Il prend en charge trois formats d'encodage d'entités: entités nommées (en utilisant l'ensemble complet d'entités HTML5 de plus de 2 000 références nommées telles que &amp; &lt; &gt; &quot; &copy; etc.), des entités numériques (format décimal comme &#169;) et des entités hexadécimales (format hexadécimal comme &#xA9;). Le convertisseur peut encoder tous les caractères non ASCII, tous les caractères HTML spéciaux/réservés ou uniquement les caractères minimum requis (esperluette, inférieur à, supérieur à, guillemets). Il peut également décoder n'importe lequel de ces formats à leurs caractères Unicode d'origine. L'outil gère la liste complète des entités HTML5 maintenue par le WHATWG, garantissant une conversion précise pour toutes les entités nommées. L'outil est continuellement mis à jour pour prendre en charge les dernières normes et spécifications, garantissant la compatibilité avec les flux de travail de développement Web modernes et les meilleures pratiques de l'industrie.",
+  "howToUse": [
+    "Ouvrez le Convertisseur d'entités HTML dans votre navigateur-aucune installation ni inscription n'est nécessaire.",
+    "Entrez ou collez votre texte dans la zone de saisie — soit du texte brut à encoder, soit des entités HTML à décoder.",
+    "Sélectionnez le sens de conversion: encoder (en entités) ou décoder (à partir d'entités).",
+    "Choisissez le format d'encodage pour l'encodage: entités nommées, numérique décimal ou numérique hexadécimal.",
+    "Définissez des options supplémentaires telles que l'encodage uniquement des caractères spéciaux ou tous les caractères non ASCII.",
+    "Affichez la sortie convertie et copiez - la dans votre presse-papiers."
+  ],
+  "faq": [
+    {
+      "q": "Le convertisseur d'entités HTML est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit à utiliser avec des conversions illimitées, aucun compte requis et aucune fonctionnalité premium. Convertissez n'importe quelle quantité de texte entre des entités et des caractères simples sans aucune restriction ni coût."
+    },
+    {
+      "q": "Que sont les entités HTML?",
+      "a": "Les entités HTML sont des codes utilisés pour représenter des caractères spéciaux dans le balisage HTML. Ils commencent par & et se terminent par;, et sont utilisés pour les caractères qui ont une signification particulière en HTML (comme< > &), les caractères non disponibles sur le clavier et les caractères qui pourraient être mal interprétés par les navigateurs. Les exemples incluent &lt; pour moins que, & amp; pour l'esperluette, et & copie; pour le symbole de copyright."
+    },
+    {
+      "q": "Quand dois-je encoder des entités?",
+      "a": "Encodez des entités lors de l'insertion de contenu généré par l'utilisateur dans HTML pour empêcher les attaques XSS, lors de l'affichage d'exemples de code sur des pages Web, lorsque votre contenu contient des caractères en conflit avec la syntaxe HTML ou lorsque vous vous assurez que les caractères spéciaux s'affichent correctement dans tous les navigateurs et encodages de caractères."
+    },
+    {
+      "q": "Dois-je encoder tous les caractères non-ASCII?",
+      "a": "Non, encodez uniquement les caractères nécessaires. Si votre document utilise l'encodage UTF-8 (qui est standard pour les pages Web modernes), la plupart des caractères Unicode peuvent être utilisés directement sans encodage. Il vous suffit d'encoder des entités pour les cinq caractères HTML réservés (& < > ' \") et éventuellement des espaces insécables."
+    },
+    {
+      "q": "Quel format d'encodage est le meilleur?",
+      "a": "Les entités nommées sont les plus lisibles et recommandées pour les symboles courants. Les entités numériques sont plus universellement prises en charge et fonctionnent même lorsque le nom de l'entité est inconnu. Pour la plupart des cas d'utilisation, encoder uniquement le minimum de caractères requis (& < > \") est suffisant et maintient la sortie propre."
+    },
+    {
+      "q": "Puis-je convertir en masse?",
+      "a": "Oui, l'outil accepte de gros blocs de texte et convertit tous les caractères spéciaux à la fois. Il n'y a aucune limite pratique à la quantité de texte que vous pouvez traiter en une seule conversion. La conversion se produit instantanément dans votre navigateur, quelle que soit la taille d'entrée."
+    }
+  ],
+  "keywords": [
+    "en html",
+    "entité",
+    "encoder",
+    "évasion",
+    "convertisseur d'entités html",
+    "gratuit en ligne",
+    "outil de navigation",
+    "pas d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "Encoder: < script>alerte ('xss')< / script>",
+      "calculation": "Replace < with &lt; > with &gt; ' with &#039; → Entity map",
+      "result": "&lt; script & gt;alerte (&#039; xss&#039;)&lt; / script&gt;"
+    },
+    {
+      "input": "Décoder: & lt; bonjour & gt;",
+      "calculation": "Match HTML entity table → Replace &amp;lt; with < → Unescape",
+      "result": "< bonjour >"
+    }
+  ]
+}

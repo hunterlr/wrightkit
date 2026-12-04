@@ -1,0 +1,55 @@
+{
+  "title": "Age Difference Calculator",
+  "seoTitle": "Age Difference Calculator — Years, Months & Days",
+  "quickAnswer": "Enter two birthdays to see the exact difference in years, months, weeks, and days, plus a relationship label. Free and private — nothing is uploaded.",
+  "seoDescription": "Calculate the age gap between two people in years, months, weeks, days. Free online tool with relationship context labels.",
+  "seoKeywords": "age difference calculator, age gap, years between, sibling gap, relationship age difference",
+  "intro": "Ever wonder exactly how many years, months, and days separate two birthdays? Our Age Difference Calculator makes it effortless. Enter two birthdates and instantly see the precise time difference in years, months, weeks, days, hours, and even minutes. Whether you are checking the age gap between you and your partner, figuring out exactly how much older your sibling is, comparing generational gaps between family members, or satisfying pure curiosity, this tool gives you the full breakdown. Context labels make it fun too. All calculations run in your browser for complete privacy.",
+  "whatIs": "An Age Difference Calculator computes the exact time elapsed between two birthdates, broken down into years, months, weeks, days, hours, and minutes. Unlike simply subtracting years, a precise calculator accounts for varying month lengths, leap years, and exact day counts. The result can be expressed as total days and remaining gap in months and days beyond full years. This tool is useful in family genealogy research, checking age eligibility, relationship curiosity, and academic or HR contexts requiring validated age differences.",
+  "howToUse": [
+    "Enter the first persons date of birth using the date picker or type it in DD/MM/YYYY format.",
+    "Enter the second persons date of birth. The order does not matter.",
+    "Optionally enter custom comparison dates if you want the gap at a specific past or future point.",
+    "Click Calculate. The result panel displays the gap broken down into years months weeks days hours and minutes.",
+    "View the contextual label that categorizes the gap from close-in-age to generation skip and beyond.",
+    "Use the share or copy button to send the result to someone else."
+  ],
+  "faq": [
+    {
+      "q": "Can I calculate the age gap between more than two people?",
+      "a": "This calculator handles two birthdates per calculation. To compare three or more people run pairwise calculations. For genealogy projects a simple spreadsheet with dates of birth and pairwise formulas can visualize the full age structure at once. Run as many pairwise calculations as you need. Each takes under ten seconds and works offline once the page has loaded."
+    },
+    {
+      "q": "How are leap years handled in the calculation?",
+      "a": "The Age Difference Calculator fully accounts for leap years when computing the precise gap. If the span between two birthdates includes February 29 the extra day is included in the total count. The tool uses the Gregorian calendar algorithm which correctly applies the four-year rule the 100-year exception and the 400-year exception for leap year determination. Results are accurate to the day."
+    },
+    {
+      "q": "Why does the calculator show months and days in addition to years?",
+      "a": "Expressing age difference in years alone loses precision and can be misleading. Consider two people born on March 15 1990 and September 20 1992. Simple subtraction gives 2 years but the actual gap is 2 years 6 months and 5 days. In family research legal age verification and medical studies this level of precision matters. The full breakdown into months and day counts also reveals interesting patterns. The week count is useful for infant care planning."
+    },
+    {
+      "q": "What does the contextual label mean?",
+      "a": "Contextual labels are lighthearted categorizations based on demographic research not judgments. Under 2 years apart is peas in pod. 2 to 5 years is classic sibling range reflecting the most common spacing in two-child families. 5 to 15 years is mentor meets mentee where the older often takes on guidance. 15 to 25 years is large family gap where children span into the parents later parenting years. 25 to 35 years is generation gap comparable to parent-child spacing. 35+ years is bonus generation seen in grandparent relationships. These labels are conversation starters."
+    }
+  ],
+  "disclaimer": "This calculator provides mathematical results only and is not intended for legal documentation or official age verification.",
+  "keywords": [
+    "age difference",
+    "age gap calculator",
+    "how many years",
+    "years between",
+    "sibling gap"
+  ],
+  "examples": [
+    {
+      "input": "Person A March 15 1990 and Person B September 20 1992",
+      "calculation": "2 years 6 months 5 days",
+      "result": "Gap 2 years 6 months 5 days"
+    },
+    {
+      "input": "Person A January 1 1975 and Person B January 1 2020",
+      "calculation": "45 years",
+      "result": "Gap 45 years"
+    }
+  ]
+}

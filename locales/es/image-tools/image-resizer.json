@@ -1,0 +1,50 @@
+{
+  "title": "Redimensionador de imágenes",
+  "seoTitle": "Redimensionador de imágenes",
+  "seoDescription": "Redimensionador de imágenes en línea gratuito - escalar imágenes a dimensiones exactas o porcentaje. Mantener la relación de aspecto, alta calidad.",
+  "seoKeywords": "dimensionador de imágenes, dimensionar imagen, escalar imagen, dimensionador de fotos, relación de aspecto, API de Canvas",
+  "intro": "Redimensiona imágenes a dimensiones exactas con nuestro redimensionador de imágenes online gratuito. Escala imágenes por dimensiones en píxeles o porcentaje, manteniendo opcionalmente la relación de aspecto. Perfecto para crear miniaturas, redimensionar para redes sociales o preparar imágenes para uso web.",
+  "whatIs": "Image Resizer es una herramienta basada en navegador que cambia las dimensiones de las imágenes utilizando la API Canvas. Admite redimensionamiento por ancho/alto exacto en píxeles, escalado por porcentaje y modo de relación de aspecto bloqueada. La herramienta utiliza suavizado de imagen de alta calidad para producir resultados nítidos en cualquier tamaño.",
+  "howToUse": [
+    "Abre el Redimensionador de imágenes en tu navegador.",
+    "Sube tu imagen haciendo clic o arrastrándola.",
+    "Ingrese el ancho/alto deseado en píxeles o use el control deslizante de porcentaje.",
+    "Alternar mantener la relación de aspecto para calcular automáticamente la otra dimensión.",
+    "Vista previa y descarga en tu formato preferido."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo cambiar el tamaño sin perder calidad?",
+      "a": "La reducción de escala conserva bien la calidad. La ampliación utiliza interpolación bicúbica para obtener los mejores resultados, pero no puede agregar detalle original."
+    },
+    {
+      "q": "¿Tamaño máximo de imagen?",
+      "a": "Cualquier dimensión funciona, pero las imágenes muy grandes (más de 10000px) pueden necesitar más memoria."
+    },
+    {
+      "q": "¿Mantener la relación de aspecto?",
+      "a": "Sí, la opción calcula automáticamente la segunda dimensión."
+    }
+  ],
+  "keywords": [
+    "redimensionador de imágenes",
+    "cambiar tamaño de imágenes",
+    "escalar imágenes",
+    "dimensiones de imagen",
+    "redimensionador de fotos",
+    "redimensionar imagen",
+    "herramienta de imágenes en línea"
+  ],
+  "examples": [
+    {
+      "input": "Imagen: 4000×3000 → ancho 800",
+      "calculation": "Cambiar el tamaño por ancho, mantener la relación de aspecto",
+      "result": "resized.jpg (800×600, -97% tamaño del archivo)"
+    },
+    {
+      "input": "Imagen: 1920×1080 → 50%",
+      "calculation": "Cambiar el tamaño por porcentaje 50%",
+      "result": "resized.jpg (960×540)"
+    }
+  ]
+}

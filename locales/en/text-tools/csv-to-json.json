@@ -1,0 +1,66 @@
+{
+  "title": "CSV to JSON",
+  "seoTitle": "CSV to JSON — Free Online Text Tool",
+  "seoDescription": "Turn CSV into JSON in your browser: paste or upload a file, use the first row as keys, and output an array of objects or a keyed object. Handles quoted fields.",
+  "seoKeywords": "csv to json converter, csv json online, convert csv to json, csv parser",
+  "intro": "Converting CSV to JSON doesn't have to be a headache. Whether you're working with exported spreadsheet data, prepping a config file for an app, or just trying to make sense of a messy data dump, this tool takes your comma-separated values and turns them into clean, structured JSON in seconds. No coding required, no complex software to install — just paste your CSV, hit convert, and you're done. It handles the tricky stuff automatically: quoted fields, commas inside values, different line endings, and even headers that don't quite line up. If you've ever tried to manually reformat a CSV file into JSON, you know how many little things can go wrong. This tool saves you from that frustration and gives you properly formatted JSON every single time.",
+  "whatIs": "CSV (Comma-Separated Values) is one of the most common formats for storing tabular data. It's what you get when you export from Excel, Google Sheets, or most databases. Each row is a line, and each column is separated by a comma. Simple enough — until you need to use that data in a web application, an API, or a NoSQL database. That's where JSON comes in. JSON (JavaScript Object Notation) is the language of the web. It's what APIs expect, what JavaScript apps consume, and what modern databases store natively. Converting between these two formats is one of the most common data transformation tasks in programming. The conversion process reads the first row as headers (keys), then maps each subsequent row's values to those keys, creating an array of objects. Our tool handles edge cases that break simple converters: fields containing commas wrapped in quotes, multi-line values, empty cells, and inconsistent column counts. It also lets you choose whether you want a flat array of objects or a nested structure, depending on what your downstream application needs.",
+  "howToUse": [
+    "Paste your CSV data into the input box, or upload a .csv file directly from your computer.",
+    "Check that the first row contains your column headers — these will become the JSON keys.",
+    "Choose your output format: array of objects (most common) or keyed object.",
+    "Click the Convert button and watch the JSON appear instantly in the output area.",
+    "Copy the result to your clipboard or download it as a .json file for use in your project."
+  ],
+  "faq": [
+    {
+      "q": "Can I convert JSON back to CSV with this tool?",
+      "a": "This specific tool is designed for CSV-to-JSON conversion only. However, many developers use it alongside a JSON-to-CSV converter when they need to move data in both directions. The two formats serve different purposes: CSV is great for spreadsheets and human-readable tables, while JSON is better for APIs and programmatic data access."
+    },
+    {
+      "q": "What happens if my CSV has commas inside a field value?",
+      "a": "No problem. The tool properly handles quoted fields — if a value is wrapped in double quotes in your CSV, any commas inside those quotes are treated as part of the value, not as separators. This is standard CSV behavior (RFC 4180), and our parser follows it correctly so your data stays intact."
+    },
+    {
+      "q": "Is there a file size limit for conversion?",
+      "a": "The tool handles most typical CSV files without issue, but extremely large files (tens of thousands of rows) may slow down your browser since the conversion happens client-side. For very large datasets, consider splitting the file into smaller chunks or using a command-line tool, though for the vast majority of use cases this tool works perfectly."
+    },
+    {
+      "q": "Do I need to install anything to use this tool?",
+      "a": "Not at all. Everything runs in your browser — no software to install, no account to create, and no data sent to any server. Your CSV data stays on your device the entire time, which makes it safe for sensitive or proprietary information you don't want uploading anywhere."
+    },
+    {
+      "q": "Can I use the converted JSON directly in my JavaScript code?",
+      "a": "Absolutely. The output is valid JSON that you can paste directly into a JavaScript file, send in an API request body, or store in a database. Just make sure to validate it first if your CSV had unusual formatting — the tool handles most cases, but a quick sanity check never hurts when you're shipping to production."
+    }
+  ],
+  "keywords": [
+    "csv to json converter",
+    "csv json online",
+    "convert csv to json",
+    "csv parser",
+    "json from csv",
+    "csv to json tool",
+    "data conversion",
+    "csv delimiter",
+    "free csv converter",
+    "free online tool",
+    "calculator",
+    "converter",
+    "json converter tool",
+    "data transform online",
+    "csv file processing"
+  ],
+  "examples": [
+    {
+      "input": "CSV: name,age Alice,30 Bob,25",
+      "calculation": "Parse headers → Map each row to key-value → Wrap in array",
+      "result": "[{name:Alice,age:30},{name:Bob,age:25}]"
+    },
+    {
+      "input": "CSV with quoted commas: 'Smith, Jr.',42",
+      "calculation": "Handle quoted fields → Do not split inside quotes → Parse correctly",
+      "result": "[{name:Smith, Jr.,age:42}]"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Cron Expression Generator",
+  "intro": "Cron Expression Generator is a free online tool that helps you create and validate cron expressions through an intuitive visual interface. Instead of memorizing the cryptic five-field (or six/seven-field) cron syntax, you can use dropdown menus, checkboxes, and sliders to build your schedule. The tool generates the cron expression in real-time and provides a plain English description of what it means. It supports standard Unix cron, Quartz (Java/Spring), AWS CloudWatch, and other cron variants. Perfect for developers, system administrators, and DevOps engineers who need to schedule jobs, automate tasks, or configure scheduled triggers.",
+  "whatIs": "A cron expression is a string representing a schedule for executing recurring tasks. It's used by Unix/Linux cron daemons, Java's Quartz scheduler, AWS CloudWatch Events, Kubernetes CronJobs, GitHub Actions scheduled workflows, and many other scheduling systems.\n\nStandard cron format (5 fields):\n- Minute (0-59)\n- Hour (0-23)\n- Day of Month (1-31)\n- Month (1-12 or JAN-DEC)\n- Day of Week (0-7 or SUN-SAT, where 0 and 7 = Sunday)\n\nExtended formats:\n- 6-field (Quartz): adds Seconds (0-59) at the beginning\n- 7-field: adds Year at the end\n\nSpecial characters:\n- * (asterisk): All values (every minute, every hour, etc.)\n- , (comma): Multiple values (1,3,5 = first, third, and fifth)\n- - (hyphen): Range of values (1-5 = first through fifth)\n- / (slash): Step values (*/15 = every 15 units)\n- ? (question mark): No specific value (used for day-of-month or day-of-week)\n- L: Last (last day of month, last Friday, etc.)\n- W: Weekday (nearest weekday to given date)\n- #: Nth occurrence (2#3 = third Monday)\n\nCommon examples:\n- 0 0 * * *: Every day at midnight\n- */15 * * * *: Every 15 minutes\n- 0 9 * * 1-5: Every weekday at 9 AM\n- 0 0 1 * *: First day of every month at midnight\n- 0 */6 * * *: Every 6 hours\n\nThe tool supports multiple cron dialects and provides human-readable descriptions for each expression.",
+  "howToUse": [
+    "Select your cron dialect: standard Unix cron (5 fields), Quartz/Spring (6 fields with seconds), AWS CloudWatch, or other variants. The interface adapts to show the appropriate fields.",
+    "Configure each field using the visual controls. For minutes and hours, use checkboxes to select specific values or enter step expressions (e.g., */5 for every 5 minutes). For day of month, select specific dates or use special options like 'last day'.",
+    "Set the month field by checking the months you want the job to run. Use 'Every month' for * or select specific months. The tool shows month names alongside numbers for clarity.",
+    "Configure the day of week field similarly. Select specific days (Mon-Fri for business days) or use expressions like 'every 2nd day'. Note: day of month and day of week interact in some cron implementations.",
+    "View the generated cron expression in the output field. It updates in real-time as you adjust any setting. The plain English description below explains exactly when the job will run.",
+    "Test your expression using the 'Next Run Times' feature, which calculates and displays the next 5-10 execution times based on the current date. This helps verify the expression does what you expect.",
+    "Copy the cron expression to your clipboard and paste it into your crontab, CI/CD pipeline config, Kubernetes CronJob YAML, or any scheduling system. Use the 'Validate' button to check syntax correctness."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between standard cron and Quartz cron?",
+      "a": "Standard Unix cron has 5 fields (minute, hour, day of month, month, day of week). Quartz cron (used in Java/Spring applications) adds a seconds field at the beginning, making it 6 fields. Quartz also supports additional special characters like L (last), W (weekday), and # (nth occurrence) that standard cron doesn't have. When generating expressions for Spring's @Scheduled annotation or Quartz triggers, use the 6-field Quartz format."
+    },
+    {
+      "q": "How do I run a cron job every 15 minutes?",
+      "a": "Use the expression */15 * * * *. The */15 in the minute field means 'every 15 minutes starting from minute 0'. This will run at :00, :15, :30, and :45 of every hour. If you want it to run at :05, :20, :35, :50 instead, use 5/15 * * * * (starting at minute 5, then every 15 minutes)."
+    },
+    {
+      "q": "Can I schedule a job for weekdays only at 9 AM?",
+      "a": "Yes. Use 0 9 * * 1-5. The 0 means minute 0 (top of the hour), 9 means 9 AM, and 1-5 means Monday through Friday (where 0/7 = Sunday, 1 = Monday, 5 = Friday). This will run at 9:00 AM every Monday, Tuesday, Wednesday, Thursday, and Friday."
+    },
+    {
+      "q": "What does the '?' character mean in cron expressions?",
+      "a": "The question mark (?) means 'no specific value' and is used in Quartz cron when you need to specify either the day-of-month or day-of-week field but not both. In standard cron, if both day fields are specified, the job runs when either condition is true (OR logic). In Quartz, you must use ? in one of the two day fields to indicate 'don't care' for that field."
+    },
+    {
+      "q": "How do I test if my cron expression is correct?",
+      "a": "The tool's 'Next Run Times' feature shows the next 5-10 execution times calculated from the current date. If these match your expectations, the expression is correct. You can also use the 'Validate' button for syntax checking. For production deployments, always test in a staging environment first. Common mistakes include: mixing up day-of-month and day-of-week, forgetting that hours are 24-hour format, and misunderstanding step values."
+    }
+  ],
+  "keywords": [
+    "cron expression generator",
+    "cron job scheduler",
+    "cron builder",
+    "cron expression"
+  ],
+  "seoTitle": "Cron Expression Generator",
+  "seoDescription": "Create cron expressions visually with our free generator. Supports Unix cron, Quartz, AWS CloudWatch. Get plain English descriptions and next run times.",
+  "seoKeywords": "cron expression generator, cron job scheduler, cron builder, cron expression, quartz cron, unix cron, cron expression online, cron maker",
+  "examples": [
+    {
+      "input": "Every day at 3:30 AM",
+      "calculation": "Minutes=30, Hours=3, Day=*, Month=*, Weekday=*",
+      "result": "30 3 * * *"
+    },
+    {
+      "input": "Every Monday at 9:00 AM",
+      "calculation": "Minutes=0, Hours=9, Weekday=1",
+      "result": "0 9 * * 1"
+    },
+    {
+      "input": "Every 15 minutes",
+      "calculation": "Minutes=*/15, Hours=*",
+      "result": "*/15 * * * *"
+    }
+  ]
+}

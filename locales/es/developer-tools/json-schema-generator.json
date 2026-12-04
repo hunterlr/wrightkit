@@ -1,0 +1,59 @@
+{
+  "title": "Generador de Esquemas JSON",
+  "intro": "Genere definiciones de esquema JSON automáticamente a partir de cualquier instancia de datos JSON. Esta herramienta analiza la estructura, los tipos de datos y las propiedades de su documento JSON para producir un esquema JSON válido (Borrador 2020-12) que describe y valida el formato de los datos. Ya sea que esté creando API que necesiten validación de esquemas, creando documentación para contratos de datos, generando interfaces TypeScript, configurando validación de formularios o estandarizando formatos de datos en todos los servicios, este generador produce esquemas precisos con anotaciones de tipo apropiadas, detección de campos obligatorios, restricciones de patrones y definiciones de objetos anidados. Simplemente pegue su JSON y obtenga un esquema listo para producción al instante.",
+  "whatIs": "JSON Schema Generator es una potente herramienta de desarrollo que crea automáticamente definiciones de esquemas JSON a partir de instancias de datos JSON de muestra. JSON Schema es un lenguaje declarativo para anotar y validar documentos JSON, estandarizado por el IETF (actualmente en borrador 2020-12). El generador analiza JSON de entrada para determinar todos los nombres de propiedades y sus tipos (cadena, número, entero, booleano, nulo, matriz, objeto), identificar qué propiedades son obligatorias (aparecen en todos los objetos de muestra) versus opcionales (aparecen en algunos, pero no en todos), detectar patrones en valores de cadena (formatos de correo electrónico, fecha, URI, UUID), determinar rangos numéricos y restricciones, inferir tipos de elementos de matriz y recuentos mínimo/máximo, y generar subesquemas recursivamente para objetos anidados y matrices. La salida sigue el estándar JSON Schema con definiciones de tipo adecuadas, sugerencias de título y descripción basadas en nombres de propiedades, valores predeterminados, restricciones de enumeración para campos con conjuntos de valores consistentes y valores de ejemplo extraídos de los datos de entrada. El esquema generado sirve como un plan para validar JSON futuros que se ajusten a la misma estructura, lo que permite pruebas automatizadas, validación de solicitudes/respuestas de API, generación de documentación y validación de formularios del lado del cliente.",
+  "howToUse": [
+    "Pegue una muestra JSON representativa en el área de entrada o cargue una .archivo json que contiene datos de ejemplo que reflejan la estructura que desea describir",
+    "Configure las opciones de generación: elija la versión borrador del esquema JSON (se recomienda 2020-12), cambie si desea marcar todos los campos como necesarios o detectarlos a partir de los datos, y habilite la inferencia de formato",
+    "Haga clic en el botón Generar esquema para analizar su estructura JSON y generar una definición de esquema JSON correspondiente en el panel salida",
+    "Revise el esquema generado que muestra las definiciones de tipo para cada propiedad, matriz de campos obligatorios, esquemas de objetos anidados y cualquier patrón de formato detectado",
+    "Copie el esquema generado para usarlo en bibliotecas de validación de API, herramientas de generación de tipos TypeScript o documentación, o descárguelo como independiente .archivo de esquema json"
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el esquema JSON y cuáles son sus principales casos de uso?",
+      "a": "JSON Schema es un vocabulario que le permite anotar y validar documentos JSON. Define la estructura, los tipos de datos, las restricciones y la documentación de los datos JSON en un formato legible por máquina. Los principales casos de uso incluyen: validación de solicitudes y respuestas de API (rechazar entradas con formato incorrecto antes de procesarlas), generación de documentación (herramientas como Swagger/OpenAPI usan el esquema JSON para describir modelos de datos de API), generación de formularios (compile automáticamente formularios HTML a partir de esquemas con reglas de validación), pruebas de contratos( verifique que los servicios produzcan estructuras de datos válidas), validación de serialización de datos (asegúrese de que los datos persistentes mantengan el esquema esperado) y validación de archivos de configuración (valide los archivos de configuración al inicio para detectar errores temprano). El esquema JSON es independiente del lenguaje y es compatible con bibliotecas de validación en prácticamente todos los lenguajes de programación."
+    },
+    {
+      "q": "¿Cómo infiere el generador los tipos y los campos obligatorios de las muestras JSON?",
+      "a": "El generador realiza un análisis estructural de sus muestras JSON. Para inferencia de tipos: verifica el tipo de tiempo de ejecución de JavaScript de cada valor de propiedad (cadena, número, entero vs flotante, booleano, nulo, matriz, objeto), busca patrones consistentes en cadenas (formato de fecha y hora, patrón de correo electrónico, formato URI), detecta matrices con tipos de elementos homogéneos y examina estructuras de objetos anidados de forma recursiva. Para la detección de campos obligatorios: si proporciona varios objetos de muestra, el generador compara la presencia de cada propiedad en todas las muestras; las propiedades presentes en todas las muestras se marcan como obligatorias, las presentes solo en algunas se marcan como opcionales. Si proporciona solo una muestra, el comportamiento predeterminado marca todos los campos como obligatorios (ya que el generador no puede determinar la opcionalidad a partir de un ejemplo) a menos que habilite el modo 'detectar opcionalidad' con varias muestras."
+    },
+    {
+      "q": "¿Qué borradores de esquema JSON son compatibles y cuáles debo usar?",
+      "a": "Nuestro generador admite el Borrador 4, el Borrador 6, el Borrador 7, el Borrador 2019-09 y el Borrador 2020-12. Draft 2020-12 es la última versión estable y se recomienda para proyectos nuevos, ya que incluye vocabularios mejorados para validación, anotación e hipermedia. Diferencias clave: El borrador 2019-09 introdujo la validación dependiente de anotaciones ($referencia de datos) y mejoró el comportamiento de las afirmaciones de formato; el borrador 2020-12 refinó aún más los vocabularios, agregó anclaje dinámico e hizo que las afirmaciones de formato fueran predeterminadas solo a anotaciones (no validación). Draft 7 sigue siendo el más compatible con las bibliotecas de validación; si se necesita la máxima compatibilidad de bibliotecas, elija Draft 7. El borrador 2020-12 es la mejor opción para nuevos proyectos, ya que representa el estándar actual y todas las principales bibliotecas de validación lo han agregado o lo están agregando."
+    },
+    {
+      "q": "¿Puede el generador producir esquemas para estructuras JSON anidadas complejas?",
+      "a": "Sí, el generador maneja estructuras JSON anidadas arbitrariamente, incluidos objetos profundamente anidados, matrices de objetos, matrices de matrices y matrices de tipo mixto. Para los objetos anidados, crea definiciones de esquema separadas siguiendo las mismas reglas de inferencia de tipo de forma recursiva. Para matrices, analiza todos los elementos para determinar un tipo de elemento común (o usa 'anyOf' si los elementos tienen tipos diferentes). Para estructuras polimórficas en las que la misma propiedad puede contener diferentes tipos según el contexto (como un campo de estado que a veces es una cadena y, a veces, un objeto), el generador usa 'oneOf' o 'anyOf' para expresar el tipo de unión. Para estructuras extremadamente complejas con referencias circulares o esquemas altamente variables, el generador produce un esquema base que cubre la estructura común con propiedades adicionales establecidas en true para permitir flexibilidad para partes variables."
+    },
+    {
+      "q": "¿Cuáles son las limitaciones de la generación automática de esquemas a partir de muestras JSON?",
+      "a": "La generación automática de esquemas tiene limitaciones inherentes, ya que infiere el esquema a partir de instancias de datos en lugar del diseño previsto. Las limitaciones clave incluyen: el esquema generado es solo tan completo como los datos de muestra: se omitirán los campos opcionales que no estén presentes en la muestra, las restricciones de mayúsculas y minúsculas (como la longitud mínima de la contraseña o los formatos personalizados) no se pueden inferir solo a partir de los valores, las reglas de validación de la lógica empresarial (como las dependencias de campos condicionales) requieren adición manual, los valores de enumeración solo se detectan si aparecen en la muestra y el significado semántico de los campos (como 'correo electrónico ' frente a' nombre de usuario', que pueden ser cadenas) no se determina automáticamente. El esquema generado debe tratarse como un punto de partida que puede refinar manualmente en función de sus requisitos de datos y reglas comerciales reales."
+    }
+  ],
+  "keywords": [
+    "generador de esquemas json",
+    "generar esquema json",
+    "esquema json desde json",
+    "inferencia de esquema json",
+    "validación de esquemas",
+    "esquema de validación json",
+    "borrador json 2020",
+    "esquema de api"
+  ],
+  "seoTitle": "Generador de Esquemas JSON",
+  "seoDescription": "Generador de esquemas json en línea gratuito.  json, esquema, generar, validar.",
+  "seoKeywords": "generar validación de esquema json",
+  "examples": [
+    {
+      "input": "JSON: {\"id\":1,\"name\":\"Alice\",\"active\":true}",
+      "calculation": "Infer types: id→integer name→string active→boolean → Generate schema",
+      "result": "{type:object,properties:{id:{type:integer},name:{type:string},active:{type:boolean}}}"
+    },
+    {
+      "input": "Array: [{\"x\":1},{\"x\":2}]",
+      "calculation": "Detect array type → Infer items schema → Generate arrayOf",
+      "result": "{type:array,items:{type:object,properties:{x:{type:integer}}}}"
+    }
+  ]
+}

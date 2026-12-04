@@ -1,0 +1,52 @@
+{
+  "title": "Roast My Website",
+  "seoTitle": "Roast My Website — A Blunt but Real Page Audit",
+  "seoDescription": "Enter a URL and get a scored audit of the real page: status code, title and description length, OG tags, security headers, DNS and certificate expiry. Rude, but honest.",
+  "seoKeywords": "roast my website, website audit, website review, security headers check, page title length, website critique tool",
+  "quickAnswer": "It fetches the page, reads its meta tags and response headers, resolves its DNS and looks up its certificate, then scores what it found. The jokes are in the framing; every line in the report is computed from a real answer.",
+  "intro": "Type a URL and this page actually audits it: it fetches the page, reads the title, description and social tags, inspects the response headers, resolves DNS and checks when the certificate expires. Then it scores the result out of 100 and lists what passed, what is shaky and what is broken. The tone is rude; the findings are not made up.",
+  "whatIs": "Four sources feed one report. Microlink loads the page and returns the HTTP status, title, meta description, og:title, og:description, og:image, canonical link, html lang and viewport tag. HackerTarget echoes the response headers, which is where Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options and Referrer-Policy are checked. A public DNS-over-HTTPS resolver confirms the host has an A record, and Cert Spotter reports when the newest logged certificate expires. Each check is scored pass, warn or fail; the score is (passes + half the warnings) ÷ total checks × 100. So it measures hygiene, not design: it cannot see your layout, your images, your copy or your Core Web Vitals, and it cannot rank you in Google. The thresholds are rules of thumb — 15–60 characters for a title, 50–160 for a description — not ranking factors. For performance use Lighthouse or PageSpeed Insights, for accessibility axe or WAVE, and watch a few real users try to complete a task; this page covers none of those.",
+  "howToUse": [
+    "Paste the full URL of a public page — https:// is added if you leave it off — and press Run the audit.",
+    "Wait for the report. The page is fetched, its headers are read, DNS is resolved and the certificate log is queried, so slower pages take a few seconds.",
+    "Read the score, then the list: green items passed, amber items are worth fixing, red items are missing basics.",
+    "Fix the red and amber items and run the audit again. If a header or certificate check was skipped, the reason is printed under the list."
+  ],
+  "faq": [
+    {
+      "q": "Does it look at how my site looks?",
+      "a": "No. It takes no screenshot and uses no vision model: it checks the status code, meta tags, security headers, DNS and certificate expiry. Design, copy and speed are outside its scope."
+    },
+    {
+      "q": "Is the score a Google ranking factor?",
+      "a": "No. It is a hygiene score with arbitrary weights: passes count 1, warnings 0.5, failures 0. Google does not use it, and 100 here does not mean you rank."
+    },
+    {
+      "q": "Why were some checks skipped?",
+      "a": "The header service and the certificate log are free public APIs with rate limits. When one refuses, the audit says so and scores only the checks that ran instead of inventing an answer."
+    },
+    {
+      "q": "Can I audit a local or private site?",
+      "a": "No. The page has to be reachable from the public internet, because Microlink, HackerTarget and the CT logs fetch it from outside your network."
+    }
+  ],
+  "keywords": [
+    "roast my website",
+    "website audit",
+    "security headers",
+    "page title length",
+    "website review"
+  ],
+  "examples": [
+    {
+      "input": "URL: https://example.com",
+      "calculation": "Fetch page → read tags → read headers → resolve DNS → check certificate",
+      "result": "Score 71 — title and description fine; HSTS and CSP missing; certificate valid for 68 more days"
+    },
+    {
+      "input": "URL: http://example.com",
+      "calculation": "Same checks, entered as plain http",
+      "result": "Score 46 — served over http, no viewport tag, no canonical link, HSTS absent"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "title": "Salary Breakdown Calculator",
+  "seoTitle": "Salary Breakdown Calculator — Split a Monthly Salary into Its Parts",
+  "seoDescription": "Enter a monthly pre-tax salary and four percentages — basic, position, performance, allowance — and see the amount behind each part plus a total check.",
+  "seoKeywords": "salary breakdown calculator, salary structure calculator, basic salary ratio, position allowance, performance pay, pay mix calculator, monthly salary split, salary components",
+  "intro": "Enter a monthly salary and four percentages and this calculator shows how much money sits behind each part of the pay structure: basic salary, position pay, performance pay and allowances. Every part is simply salary × its percentage, and the bottom row adds the four back together so you can see whether the percentages actually account for the whole amount. It is a split calculator, not a payroll tool: nothing is deducted, no tax bands are applied and no country's rules are assumed. If your payslip is built from a fixed ratio between basic pay and the rest, this is the fastest way to check the arithmetic.",
+  "whatIs": "A salary breakdown calculator divides one salary figure into named parts. The four fields here are the ones that appear most often in pay structures built on ratios: basic salary (the fixed base), position pay (a supplement tied to grade or role), performance pay (the part that moves with targets) and allowances (fixed stipends such as housing, transport or meals). Each part is calculated independently as salary × percentage / 100, and the total row adds the four results back together. That last row is the useful part: percentages are user input, so they frequently do not sum to 100 — a pay mix quoted only for the variable portion, an allowance that is withheld in some months, or simply a typo. Nothing here renormalises your numbers to fit, so if the parts add up to 95% of the salary the total row will show 95% and the line above the button will say so. What the calculator does not do is equally important: it does not apply income tax, social insurance, pension contributions or any national payroll rule, it does not convert between currencies and it does not know what your employer means by \"position pay\". The labels are generic conventions; if your contract defines them differently, type the percentages you were given and read the amounts, not the words.",
+  "howToUse": [
+    "Enter your pre-tax monthly salary in the currency shown next to the field",
+    "Fill in the ratio for each part — the default 60 / 15 / 15 / 10 is only an example, replace it with your own structure",
+    "Read the line under the inputs: if the four ratios do not total 100%, it tells you their sum before you calculate",
+    "Click Calculate Breakdown — each part is shown with its amount and the ratio you typed",
+    "Check the total row, then use Copy if you need the whole breakdown in a message or spreadsheet"
+  ],
+  "faq": [
+    {
+      "q": "Why don't my four parts add up to my salary?",
+      "a": "Because the four percentages do not total 100. Each part is calculated as salary × its own ratio, and the tool never rescales your input to force a match, so a ratio mix of 60 / 15 / 15 / 5 leaves 5% of the salary unassigned. That is usually what you want to see — it is the same signal a payslip gives you when one component is missing."
+    },
+    {
+      "q": "What do basic, position, performance and allowance mean here?",
+      "a": "They are generic labels for the four parts a ratio-based pay structure most often has: a fixed base, a role or grade supplement, a target-linked variable part and fixed stipends. Definitions differ by employer and by country, so treat the names as slots. The arithmetic is the same regardless: each part is your salary multiplied by the percentage you enter."
+    },
+    {
+      "q": "Does it deduct tax, pension or social insurance?",
+      "a": "No. The input is explicitly pre-tax and no deduction of any kind is applied — no income tax, no pension, no health insurance, no employment insurance. If you need net pay, use a payroll or income-tax calculator and apply the deductions after splitting the salary here."
+    },
+    {
+      "q": "Can I use it for an annual package instead of a monthly salary?",
+      "a": "Yes. The field is labelled monthly, but the calculation is purely proportional, so entering an annual figure gives you the annual amount of each part. Just remember that the result then also carries the currency symbol without any unit label, so note which basis you used before sharing it."
+    },
+    {
+      "q": "Which pay structures look like this?",
+      "a": "Japan, Korea, Taiwan and parts of Southeast Asia commonly quote a base salary plus position and performance allowances, and many manufacturers publish a fixed pay mix for each grade. The calculator assumes none of those rules — it only applies the percentages you type, which makes it usable for any employer that expresses pay as a ratio."
+    }
+  ],
+  "disclaimer": "This calculator only multiplies the salary you enter by the percentages you enter. It does not apply tax rates, social insurance, pension contributions or any country's payroll rules, and the component names are generic — check your contract or payslip for the definitions your employer uses.",
+  "keywords": [
+    "salary breakdown calculator",
+    "salary structure calculator",
+    "basic salary ratio",
+    "position allowance",
+    "performance pay",
+    "pay mix calculator",
+    "monthly salary split",
+    "salary components calculator",
+    "compensation structure",
+    "salary breakup",
+    "allowance calculator",
+    "pay structure analyzer",
+    "gross salary breakdown",
+    "salary percentage split"
+  ],
+  "quickAnswer": "Enter a monthly pre-tax salary and the percentage for each part — basic, position, performance, allowance — and the calculator shows the amount behind each one plus their total. It only multiplies and adds: no tax and no deductions, and if the four ratios do not total 100% it tells you so before you calculate.",
+  "examples": [
+    {
+      "input": "Salary 20,000 | Basic 60% | Position 15% | Performance 15% | Allowance 10%",
+      "calculation": "20,000×0.60=12,000; ×0.15=3,000; ×0.15=3,000; ×0.10=2,000; total 20,000",
+      "result": "Basic 12,000 + Position 3,000 + Performance 3,000 + Allowance 2,000 = 20,000 (100%)"
+    },
+    {
+      "input": "Salary 20,000 | Basic 60% | Position 15% | Performance 15% | Allowance 5%",
+      "calculation": "Ratios total 95% → 12,000 + 3,000 + 3,000 + 1,000 = 19,000",
+      "result": "Total = 19,000: 1,000 of the salary is not assigned to any part"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/finance/salary-calculator/",
+      "label": "Salary calculator"
+    },
+    {
+      "href": "/finance/income-tax-calculator/",
+      "label": "Income tax calculator"
+    },
+    {
+      "href": "/finance/emi-calculator/",
+      "label": "EMI calculator"
+    }
+  ]
+}

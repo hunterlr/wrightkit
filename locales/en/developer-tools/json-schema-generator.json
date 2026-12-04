@@ -1,0 +1,59 @@
+{
+  "title": "JSON Schema Generator",
+  "intro": "Generate JSON Schema definitions automatically from any JSON data instance. This tool analyzes the structure, data types, and properties of your JSON document to produce a valid JSON Schema (Draft 2020-12) that describes and validates the data format. Whether you are building APIs that need schema validation, creating documentation for data contracts, generating TypeScript interfaces, setting up form validation, or standardizing data formats across services, this generator produces accurate schemas with appropriate type annotations, required field detection, pattern constraints, and nested object definitions. Simply paste your JSON and get a production-ready schema instantly.",
+  "whatIs": "JSON Schema Generator is a powerful development tool that automatically creates JSON Schema definitions from sample JSON data instances. JSON Schema is a declarative language for annotating and validating JSON documents, standardized by the IETF (currently at Draft 2020-12). The generator analyzes input JSON to determine all property names and their types (string, number, integer, boolean, null, array, object), identify which properties are required (appear in all sample objects) versus optional (appear in some but not all), detect patterns in string values (email, date, URI, UUID formats), determine numeric ranges and constraints, infer array item types and minimum/maximum counts, and recursively generate sub-schemas for nested objects and arrays. The output follows the JSON Schema standard with proper type definitions, title and description suggestions based on property names, default values, enum constraints for fields with consistent value sets, and example values drawn from the input data. The generated schema serves as a blueprint for validating future JSON conforming to the same structure, enabling automated testing, API request/response validation, documentation generation, and client-side form validation.",
+  "howToUse": [
+    "Paste a representative JSON sample into the input area, or upload a .json file containing example data that reflects the structure you want to describe",
+    "Configure generation options: choose JSON Schema draft version (2020-12 recommended), toggle whether to mark all fields as required or detect from data, and enable format inference",
+    "Click the Generate Schema button to analyze your JSON structure and produce a corresponding JSON Schema definition in the output panel",
+    "Review the generated schema showing type definitions for each property, required fields array, nested object schemas, and any detected format patterns",
+    "Copy the generated schema for use in API validation libraries, TypeScript type generation tools, or documentation, or download it as a standalone .json schema file"
+  ],
+  "faq": [
+    {
+      "q": "What is JSON Schema and what are its main use cases?",
+      "a": "JSON Schema is a vocabulary that allows you to annotate and validate JSON documents. It defines the structure, data types, constraints, and documentation for JSON data in a machine-readable format. Main use cases include: API request and response validation (reject malformed input before processing), documentation generation (tools like Swagger/OpenAPI use JSON Schema to describe API data models), form generation (automatically build HTML forms from schemas with validation rules), contract testing (verify that services produce valid data structures), data serialization validation (ensure persisted data maintains expected schema), and configuration file validation (validate configuration files at startup to catch errors early). JSON Schema is language-agnostic and supported by validation libraries in virtually every programming language."
+    },
+    {
+      "q": "How does the generator infer types and required fields from JSON samples?",
+      "a": "The generator performs a structural analysis of your JSON sample(s). For type inference: it checks the JavaScript runtime type of each property value (string, number, integer vs float, boolean, null, array, object), looks for consistent patterns in strings (date-time format, email pattern, URI format), detects arrays with homogeneous item types, and examines nested object structures recursively. For required field detection: if you provide multiple sample objects, the generator compares each property's presence across all samples — properties present in all samples are marked as required, those present in only some are marked as optional. If you provide only a single sample, the default behavior marks all fields as required (since the generator cannot determine optionality from one example) unless you enable the 'detect optionality' mode with multiple samples."
+    },
+    {
+      "q": "What JSON Schema drafts are supported and which should I use?",
+      "a": "Our generator supports Draft 4, Draft 6, Draft 7, Draft 2019-09, and Draft 2020-12. Draft 2020-12 is the latest stable release and is recommended for new projects as it includes improved vocabularies for validation, annotation, and hypermedia. Key differences: Draft 2019-09 introduced annotation-dependent validation ($data reference) and improved format assertion behavior; Draft 2020-12 refined vocabularies further, added dynamic anchoring, and made format assertions default to annotations only (not validation). Draft 7 is still the most widely supported by validation libraries; if maximum library compatibility is needed, choose Draft 7. Draft 2020-12 is the best choice for new projects as it represents the current standard and all major validation libraries have added or are adding support for it."
+    },
+    {
+      "q": "Can the generator produce schemas for complex nested JSON structures?",
+      "a": "Yes, the generator handles arbitrarily nested JSON structures including deeply nested objects, arrays of objects, arrays of arrays, and mixed-type arrays. For nested objects, it creates separate schema definitions following the same type inference rules recursively. For arrays, it analyzes all items to determine a common item type (or uses 'anyOf' if items have different types). For polymorphic structures where the same property may contain different types depending on context (such as a status field that is sometimes a string and sometimes an object), the generator uses 'oneOf' or 'anyOf' to express the union type. For extremely complex structures with circular references or highly variable schemas, the generator produces a base schema that covers the common structure with additionalProperties set to true to allow flexibility for variable parts."
+    },
+    {
+      "q": "What are the limitations of automatic schema generation from JSON samples?",
+      "a": "Automatic schema generation has inherent limitations since it infers the schema from data instances rather than from the intended design. Key limitations include: the generated schema is only as complete as your sample data — optional fields not present in the sample will be missed, edge case constraints (like minimum password length or custom formats) cannot be inferred from values alone, business logic validation rules (such as conditional field dependencies) require manual addition, enum values are only detected if they appear in the sample, and semantic meaning of fields (like 'email' vs 'username' which may both be strings) is not automatically determined. The generated schema should be treated as a starting point that you refine manually based on your actual data requirements and business rules."
+    }
+  ],
+  "keywords": [
+    "json schema generator",
+    "generate json schema",
+    "json schema from json",
+    "json schema inference",
+    "schema validation",
+    "json validation schema",
+    "json draft 2020",
+    "api schema"
+  ],
+  "seoTitle": "JSON Schema Generator",
+  "seoDescription": "Paste a sample JSON document to generate a Draft 2020-12 JSON Schema describing its structure and types, with options for required fields.",
+  "seoKeywords": "json schema generate validate",
+  "examples": [
+    {
+      "input": "JSON: {\"id\":1,\"name\":\"Alice\",\"active\":true}",
+      "calculation": "Infer types: id→integer name→string active→boolean → Generate schema",
+      "result": "{type:object,properties:{id:{type:integer},name:{type:string},active:{type:boolean}}}"
+    },
+    {
+      "input": "Array: [{\"x\":1},{\"x\":2}]",
+      "calculation": "Detect array type → Infer items schema → Generate arrayOf",
+      "result": "{type:array,items:{type:object,properties:{x:{type:integer}}}}"
+    }
+  ]
+}

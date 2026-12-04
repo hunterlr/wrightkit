@@ -1,0 +1,102 @@
+{
+  "title": "Nombres en mots",
+  "seoTitle": "Nombres en mots — et mots en chiffres",
+  "quickAnswer": "Saisissez un nombre ou un montant : vous obtenez sa lecture en mots anglais et une ligne de chèque du type One Thousand Two Hundred Forty-Seven and 50/100. Collez plutôt des mots anglais, comme three million and forty, et le même champ renvoie 3,000,040. Chaque ligne se copie en un clic.",
+  "seoDescription": "Convertissez 1.247,50 en mots et en ligne de chèque, ou collez three million and forty pour obtenir 3,000,040. Les deux sens, copie en un clic.",
+  "seoKeywords": "Convertissez des nombres en mots anglais et des mots en chiffres. Convertisseur gratuit de nombres en mots en ligne pour chèques, factures et documents.",
+  "intro": "Pour un chèque de 1 247,50, il faut écrire « One Thousand Two Hundred Forty-Seven and 50/100 » sur la ligne du montant. Ce convertisseur produit les deux versions à partir d'une seule saisie : le nombre en mots anglais et la ligne de chèque avec les centimes en fraction de 100. Il accepte les chiffres, les montants collés avec séparateurs de milliers ou symbole monétaire, et les valeurs négatives ; le résultat s'affiche pendant la frappe, sans bouton convertir. 1,247.50 comme 1.247,50 sont compris. Les décimales sont arrondies à deux chiffres avant l'écriture : 1 247,555 devient 1 247,56. Les composés gardent leur trait d'union (Forty-Seven, Ninety-Nine) et chaque mot commence par une majuscule, comme sur les chèques et les modèles de facture. La sortie est toujours en anglais et n'ajoute ni « dollars » ni « cents » : le même texte convient à des euros ou des livres, la devise reste à votre charge. Le même champ fonctionne dans l'autre sens : collez des mots numériques anglais et il renvoie les chiffres — « three million and forty » donne 3,000,040 et « one hundred twenty-three point five » donne 123.5. Il comprend « and », les traits d'union, « minus » ou « negative », « point » et les virgules de 1,000 ; un mot qui ne fait pas partie d'un nombre affiche un message au lieu d'une valeur inventée.",
+  "whatIs": "Un convertisseur de nombres en mots est un outil qui traduit les chiffres numériques en leurs équivalents écrits en anglais (ou dans d'autres langues). À première vue, cela semble simple — il suffit d'épeler les nombres — mais le système de dénomination numérique anglais a sa propre complexité. Les nombres de 0 à 19 ont des noms uniques (zéro, un, deux... dix-neuf). Des dizaines de 20 à 90 ont leurs propres noms (vingt, trente, quarante... quatre-vingt-dix). Les nombres composés 21-99 sont séparés par un trait d'union (vingt et un, trente-cinq). Les centaines sont exprimées en \"X cent\" avec le reste (cent vingt-trois). Des milliers, des millions, des milliards et des billions suivent le même schéma de \"X mille / million/ milliard\" plus le reste. Le convertisseur gère également les décimales en les exprimant comme \"point X\" pour les nombres généraux ou \"et X / 100\" pour la devise, et les nombres négatifs en ajoutant \"négatif\" ou \"moins\" avant le montant écrit. Cet outil est particulièrement utile pour rédiger des chèques où des montants numériques et écrits sont requis, programmer des assistants vocaux qui doivent lire les nombres naturellement, créer du matériel pédagogique pour enseigner les noms de nombres, générer des documents juridiques qui précisent les quantités et toute application où les nombres doivent être affichés sous forme de mots pour plus de clarté ou de formalité. Le mode inverse applique la même grammaire à l'envers : le mot d'échelle multiplie le groupe qui le précède, donc « three million and forty » vaut 3,000,000 + 40 = 3,000,040, tandis que « forty million three » vaut 40,000,003. Il ignore « and », sépare les composés avec trait d'union et refuse tout mot qui ne fait pas partie d'un nombre.",
+  "howToUse": [
+    "Saisissez ou collez le montant. Les séparateurs de milliers, virgule ou point, et le symbole monétaire sont acceptés : 1,247.50, 1.247,50, $1,247.50 et -42,5 fonctionnent.",
+    "La première ligne donne le nombre en mots : One Thousand Two Hundred Forty-Seven Point Five.",
+    "La seconde ligne donne la ligne de chèque : One Thousand Two Hundred Forty-Seven and 50/100. Un montant rond finit par and 00/100.",
+    "Cliquez sur Copier sous l'une des lignes pour copier ce texte exact ; les deux lignes se copient séparément.",
+    "Pour l'autre sens, videz le champ et collez des mots numériques anglais, par exemple three million and forty. La ligne unique s'intitule Montant en chiffres et affiche 3,000,040.",
+    "La limite est 999 999 999 999. Au-delà, le champ affiche un message au lieu d'un résultat, car les noms d'échelle s'arrêtent à Billion."
+  ],
+  "faq": [
+    {
+      "q": "Comment écrire 50 centimes sur un chèque ?",
+      "a": "Saisissez 0.50 : la ligne de chèque affiche « Zero and 50/100 ». Pour cinquante unités, saisissez 50 et vous obtenez « Fifty and 00/100 ». Les mots n'incluent jamais « dollars » ni « cents », la devise étant déjà imprimée sur le chèque : les centimes n'apparaissent que comme fraction après « and »."
+    },
+    {
+      "q": "Comment sont écrites les décimales ?",
+      "a": "La valeur est d'abord arrondie à deux décimales. Sur la ligne de mots, chaque chiffre décimal se lit séparément après « Point » : 1,247.50 donne « One Thousand Two Hundred Forty-Seven Point Five », 0,05 donne « Zero Point Zero Five ». Sur la ligne de chèque, ces centimes passent sur 100 : « ... and 50/100 »."
+    },
+    {
+      "q": "Pourquoi la ligne de chèque finit-elle par 00/100 ?",
+      "a": "Le montant d'un chèque s'écrit en mots suivi d'une fraction de 100, même sans centimes : « and 00/100 » montre que le champ n'est pas resté vide. L'outil génère donc toujours cette ligne."
+    },
+    {
+      "q": "Jusqu'où va la conversion ?",
+      "a": "Jusqu'à 999 999 999 999, juste sous un billion, car les noms d'échelle s'arrêtent à Billion. Au-delà, un message s'affiche au lieu d'une écriture fausse ; Trillion et Quadrillion sont hors de portée."
+    },
+    {
+      "q": "Peut-on convertir des mots en chiffres ?",
+      "a": "Oui. En collant des mots numériques anglais, le champ passe en mode inverse : « three million and forty » renvoie 3,000,040 et « one hundred twenty-three point five » renvoie 123.5. Il ignore « and » et les traits d'union, accepte « minus » ou « negative » et lit « point » comme séparateur décimal. Un mot qui ne fait pas partie d'un nombre, comme un nom de devise, affiche un message au lieu d'une valeur inventée."
+    },
+    {
+      "q": "Met-il « and » entre les centaines et les dizaines ?",
+      "a": "Non. Les groupes se lisent sans « and » à l'intérieur : 123 donne « One Hundred Twenty-Three ». Le seul « and » est sur la ligne de chèque, entre le montant entier et la fraction."
+    }
+  ],
+  "disclaimer": "Ce convertisseur de nombres en mots fournit une conversion standard en anglais. Vérifiez avec les directives officielles pour les documents juridiques.",
+  "keywords": [
+    "nombre de mots",
+    "convertisseur de nombres en mots",
+    "nombre au texte",
+    "convertir un nombre en mots",
+    "écrivez des nombres avec des mots",
+    "numéro vers l'anglais",
+    "numéro de sort",
+    "orthographe des nombres",
+    "vérifiez le convertisseur de montant",
+    "montant en mots",
+    "convertisseur de devises en mots",
+    "nombre en mots en ligne",
+    "convertisseur de nombre en mot",
+    "des chiffres aux lettres",
+    "traducteur de nombres",
+    "orthographe numérique",
+    "lecture des nombres",
+    "numéro de sort en ligne",
+    "mots en chiffres",
+    "three million and forty en chiffres"
+  ],
+  "examples": [
+    {
+      "input": "1.247,50",
+      "calculation": "1.247,50 → mots et ligne de chèque",
+      "result": "One Thousand Two Hundred Forty-Seven and 50/100"
+    },
+    {
+      "input": "-42,5",
+      "calculation": "Le signe est prononcé ; 0,5 devient 50/100",
+      "result": "Negative Forty-Two and 50/100"
+    },
+    {
+      "input": "50",
+      "calculation": "Un montant rond porte quand même 00/100",
+      "result": "Fifty and 00/100"
+    },
+    {
+      "input": "three million and forty",
+      "calculation": "Mode inverse : 3,000,000 + 40",
+      "result": "3,000,040"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/fr/converters/roman-numeral-converter/",
+      "label": "Convertisseur De Chiffres Romains"
+    },
+    {
+      "href": "/fr/converters/scientific-notation-converter/",
+      "label": "Convertisseur de Notation Scientifique"
+    },
+    {
+      "href": "/fr/text-tools/word-counter/",
+      "label": "Compteur de Mots"
+    }
+  ]
+}

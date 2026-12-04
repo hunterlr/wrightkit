@@ -1,0 +1,85 @@
+{
+  "title": "CAGR Calculator",
+  "seoTitle": "CAGR Calculator – Compound Annual Growth Rate",
+  "quickAnswer": "Calculate compound annual growth rate from a starting value, ending value, and number of years. See the yearly growth rate that turns the start into the end, useful for investments and revenue.",
+  "seeAlso": [
+    {
+      "href": "/finance/roi-calculator/",
+      "label": "ROI calculator"
+    },
+    {
+      "href": "/guides/how-to-calculate-cagr/",
+      "label": "How to calculate CAGR"
+    },
+    {
+      "href": "/finance/inflation-calculator/",
+      "label": "Inflation calculator"
+    }
+  ],
+  "seoDescription": "Free CAGR calculator for stocks, mutual funds and investments. Enter start value, end value and years to get the compound annual growth rate instantly.",
+  "seoKeywords": "CAGR calculator, compound annual growth rate, investment return, annualized return, growth rate calculator, investment performance",
+  "intro": "When you invest in stocks, mutual funds, or any market-linked asset, one number tells you the real story of how your investment performed: the Compound Annual Growth Rate. Our CAGR Calculator cuts through the noise of yearly ups and downs and gives you a single, smoothed-out annual return figure that reveals the true performance of your portfolio over any time period. Whether you want to compare the performance of two mutual funds you held for different durations, evaluate how a stock you bought five years ago actually fared, or set realistic return expectations for your financial goals, CAGR is the metric that makes fair comparisons possible.",
+  "whatIs": "Compound Annual Growth Rate or CAGR represents the mean annual growth rate of an investment over a specified period longer than one year, assuming the investment grows at a steady rate each year. It smooths out the volatility of year-by-year returns to give you a single, comparable growth rate. The formula is CAGR = (Ending Value / Beginning Value)^(1/n) - 1, where n is the number of years. For example, if you invested $10,000 in a mutual fund and it grew to $18,000 over 5 years, the CAGR is (18,000/10,000)^(1/5) - 1 = 12.47 percent. This does not mean your investment grew exactly 12.47 percent each year, it likely fluctuated wildly with some years up 30 percent and others down 15 percent. CAGR gives you the equivalent constant rate that would take you from start to finish. This makes it invaluable for comparing investments held for different periods. An investment that doubled in 5 years has a CAGR of about 14.87 percent, while one that took 7 years to double has only 10.41 percent CAGR. It is the most honest single number for describing historical investment performance.",
+  "formula": [
+    "CAGR = (End ÷ Start)^(1 ÷ Years) − 1",
+    "CAGR % = CAGR × 100"
+  ],
+  "howToUse": [
+    "Enter the initial value or amount you originally invested at the start of the period you want to analyze",
+    "Input the final or current value of your investment, including any dividends or distributions that have been reinvested",
+    "Specify the total time period in years between your initial investment and the current value. For periods less than one year, you can use decimal years",
+    "The calculator will instantly compute the CAGR as a percentage, showing you the smoothed annual growth rate of your investment",
+    "Use the result to compare different investments, assess whether your portfolio is meeting your target returns, or evaluate fund manager performance",
+    "Try different scenarios by adjusting the final value to see what CAGR you would need to achieve specific financial goals within your time horizon"
+  ],
+  "faq": [
+    {
+      "q": "How is CAGR different from average annual return?",
+      "a": "Average annual return simply adds up each year's percentage return and divides by the number of years, which can be extremely misleading. If an investment gains 50 percent in year one and loses 50 percent in year two, the average return is 0 percent, but your actual investment is down 25 percent because you lost 50 percent of a larger amount in year two. CAGR correctly accounts for this compounding effect and gives you the true growth rate. In this example, the CAGR would be negative 13.4 percent, accurately reflecting that you lost money. Always use CAGR rather than average return when evaluating investment performance over multiple years."
+    },
+    {
+      "q": "What is a good CAGR for mutual funds?",
+      "a": "For Indian equity mutual funds, a CAGR of 12 to 15 percent over 5 to 10 years is considered good and roughly matches long-term historical averages. Large-cap funds typically deliver 10 to 13 percent, mid-cap funds 12 to 16 percent, and small-cap funds can deliver 15 to 20 percent but with significantly higher volatility. Debt mutual funds generally return 6 to 9 percent CAGR depending on the interest rate environment. Anything consistently above 15 percent CAGR over a decade in equity funds indicates exceptional fund management, but be cautious of funds showing unusually high short-term CAGRs as they may be taking excessive risk. Always compare a fund CAGR to its benchmark index over the same period."
+    },
+    {
+      "q": "Can CAGR be used to predict future returns?",
+      "a": "CAGR describes historical performance and should not be blindly extrapolated into the future. Markets are cyclical, and a fund that delivered 18 percent CAGR over the last 5 years may deliver very different returns over the next 5 years due to changing market conditions, fund size, or strategy drift. However, CAGR is useful for setting realistic expectations. If the Indian stock market has delivered approximately 14 percent CAGR over the last 20 years, using 12 to 15 percent for long-term financial planning is reasonable. For conservative planning, use the lower end of historical ranges. The key insight is that CAGR helps you understand what has been achievable historically, which informs but does not guarantee future outcomes."
+    },
+    {
+      "q": "How do I calculate CAGR for investments with multiple cash flows?",
+      "a": "The standard CAGR formula only works for a single initial investment with no additional contributions or withdrawals. If you have been investing regularly through SIPs or made partial withdrawals, you need to use XIRR instead of CAGR. XIRR or Extended Internal Rate of Return accounts for the timing and size of each cash flow, giving you a more accurate return figure for irregular investments. Most spreadsheet software including Excel and Google Sheets has a built-in XIRR function. For a single lump sum investment held for several years with no intermediate cash flows, CAGR remains the simplest and most appropriate measure."
+    },
+    {
+      "q": "What are the limitations of using CAGR?",
+      "a": "CAGR has several important limitations to keep in mind. First, it ignores volatility entirely, so two investments with the same CAGR can have very different risk profiles. Second, it assumes smooth growth which never happens in reality, so it can create a false sense of predictability. Third, CAGR is sensitive to the start and end dates you choose, so someone can cherry-pick periods to make performance look better or worse. Fourth, it does not account for taxes, fees, or inflation, all of which reduce your actual purchasing power. Finally, CAGR says nothing about the path your investment took, and the sequence of returns matters enormously for investors who are adding or withdrawing money regularly."
+    }
+  ],
+  "disclaimer": "This CAGR calculator provides calculations based on the standard compound annual growth rate formula for educational and planning purposes only. CAGR is a historical measure that smooths past returns and does not predict or guarantee future performance. Actual investment returns are subject to market risks, volatility, and various external factors. This tool does not account for taxes, fees, inflation, or intermediate cash flows. Please consult a qualified financial advisor for personalized investment analysis and advice.",
+  "keywords": [
+    "cagr calculator online",
+    "compound annual growth rate",
+    "investment growth rate calculator",
+    "cagr formula",
+    "calculate annualized return",
+    "cagr vs absolute return",
+    "cagr for stocks",
+    "cagr for mutual funds",
+    "5 year cagr calculator",
+    "business growth rate calculator",
+    "cagr investment tool",
+    "annual return calculator",
+    "cagr in excel",
+    "cagr meaning",
+    "investment CAGR calculator",
+    "revenue growth calculator",
+    "cagr percentage",
+    "average annual return calculator"
+  ],
+  "examples": [
+    {
+      "input": "Initial value: 10,000; final value: 20,000; years: 5",
+      "calculation": "(20,000 ÷ 10,000)^(1÷5) − 1 = 1.1487 − 1",
+      "result": "CAGR ≈ 14.87% per year"
+    }
+  ]
+}

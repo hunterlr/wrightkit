@@ -1,0 +1,71 @@
+{
+  "title": "Scientific Calculator",
+  "seoTitle": "Scientific Calculator",
+  "seoDescription": "Solve trigonometry, logarithms, roots, powers, and parenthesized expressions with a full scientific calculator that works by mouse or keyboard. No install.",
+  "seoKeywords": "Perform advanced mathematical calculations with our free online scientific calculator. Trigonometry, logarithms, exponentials, and more.",
+  "intro": "Sometimes a basic four-function calculator just won't cut it. When you need to solve complex equations, work with trigonometric functions, calculate logarithms, or handle exponents and roots, you need a Scientific Calculator that can keep up. Our full-featured online scientific calculator gives you everything from basic arithmetic to advanced mathematical operations — all in your browser, with no app to download. It supports trigonometric functions (sin, cos, tan), inverse trig, logarithms (natural and base-10), exponentials, factorials, powers, roots, and constants like pi and e. Whether you're a high school student tackling algebra, an engineering student working through calculus, or a professional who needs quick computations on the job, this tool has you covered.",
+  "whatIs": "A Scientific Calculator is an advanced calculating tool that goes beyond basic arithmetic to support mathematical functions commonly used in science, engineering, and mathematics. Unlike a standard calculator that handles only addition, subtraction, multiplication, and division, a scientific calculator includes trigonometric functions (sine, cosine, tangent and their inverses), logarithmic functions (natural log and base-10 log), exponential functions, factorials, powers and roots, and mathematical constants. Scientific calculators follow the standard order of operations (PEMDAS/BODMAS) and typically support both degree and radian modes for angle measurements. They may also include memory functions, parentheses for complex expressions, and the ability to work with very large or very small numbers using scientific notation.",
+  "howToUse": [
+    "Open the Scientific Calculator in your browser — no installation or download required",
+    "Use the number pad or your keyboard's number keys to enter values",
+    "Click function buttons (sin, cos, tan, log, ln, x2, x3, sqrt, etc.) before or after entering your number",
+    "Switch between Degree and Radian mode using the toggle button, depending on your angle measurement needs",
+    "Use parentheses buttons to build complex expressions with proper order of operations",
+    "Access memory functions (M+, M-, MR, MC) to store and recall values during multi-step calculations"
+  ],
+  "faq": [
+    {
+      "q": "What's the difference between a scientific calculator and a graphing calculator?",
+      "a": "A scientific calculator handles advanced mathematical functions (trig, logs, exponents) but doesn't display graphs. A graphing calculator can plot functions, solve equations visually, and often includes programming capabilities. Graphing calculators are bulkier, more expensive, and sometimes restricted in exam settings. For most high school and early college math, a scientific calculator is sufficient. Our online scientific calculator covers the core functions most students and professionals need without the complexity or cost of a graphing calculator."
+    },
+    {
+      "q": "Should I use Degree or Radian mode?",
+      "a": "It depends on the context of your problem. Use Degree mode when angles are measured in degrees (common in everyday applications, navigation, and introductory courses). Use Radian mode when working with calculus, physics problems, or any context where angles are expressed in radians. A full circle is 360 degrees or 2*pi radians. If you're unsure, check whether your problem specifies the angle unit — if it says 'pi/4' it's radians, if it says '45 degrees' it's degrees. Using the wrong mode will give you incorrect results for trig functions."
+    },
+    {
+      "q": "Can this calculator handle complex numbers?",
+      "a": "Standard scientific calculators typically don't support complex number arithmetic (involving the imaginary unit i). Our online scientific calculator focuses on real-number operations including all standard functions. For complex number calculations, you would need a specialized tool or a graphing calculator with complex number support. However, for the vast majority of high school and college math problems involving real numbers, this calculator provides everything you need."
+    },
+    {
+      "q": "How do I calculate factorials and permutations?",
+      "a": "The factorial button (n!) calculates the product of all positive integers up to n. For example, 5! = 5x4x3x2x1 = 120. For permutations (nPr) and combinations (nCr), use the dedicated buttons if available, or calculate manually using the formulas: nPr = n!/(n-r)! and nCr = n!/[r!(n-r)!]. These functions are essential in probability and statistics for counting arrangements and selections."
+    },
+    {
+      "q": "Is this calculator allowed in exams?",
+      "a": "Since this is a web-based tool running in your browser, it's not a physical device that could be brought into an exam. For actual exam settings, you'll need a physical non-graphing scientific calculator that your school or testing organization approves. Common approved models include the Texas Instruments TI-30X IIS and the Casio fx-991EX. Always check your exam's calculator policy beforehand, as rules vary between institutions and testing programs."
+    }
+  ],
+  "disclaimer": "This scientific calculator is for general mathematical use. For critical applications, verify results independently.",
+  "keywords": [
+    "scientific calculator",
+    "online calculator",
+    "math calculator",
+    "trigonometry calculator",
+    "algebra calculator",
+    "scientific calculator online",
+    "free scientific calculator",
+    "advanced calculator",
+    "graphing calculator alternative",
+    "scientific computation",
+    "math tool",
+    "online math",
+    "sin cos tan calculator",
+    "log calculator",
+    "exponential calculator",
+    "engineering calculator",
+    "student math tool",
+    "calculator online free"
+  ],
+  "examples": [
+    {
+      "input": "Expression: 3.14159 × 10^5",
+      "calculation": "3.14159 × 100000 = 314159",
+      "result": "314159"
+    },
+    {
+      "input": "Expression: sin(45°) + √(144)",
+      "calculation": "sin(45°) = 0.7071; √144 = 12; 0.7071 + 12 = 12.7071",
+      "result": "12.7071"
+    }
+  ]
+}

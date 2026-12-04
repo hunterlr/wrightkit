@@ -1,0 +1,82 @@
+{
+  "title": "GST Breakdown Calculator",
+  "seoTitle": "GST Breakdown Calculator",
+  "seoDescription": "Split a GST amount apart: choose whether the figure already includes tax or not, set the rate, and see the base amount, the tax itself and the total.",
+  "seoKeywords": [
+    "gst breakdown calculator",
+    "gst breakdown calculator online",
+    "gst breakdown calculator free",
+    "gst breakdown calculator calculator",
+    "gst breakdown calculator tool",
+    "free gst breakdown calculator",
+    "online gst breakdown calculator",
+    "breakdown calculator"
+  ],
+  "intro": "If you have ever looked at an invoice or receipt and wondered why the total seems to include multiple tax components, you are probably seeing a breakdown of Goods and Services Tax. GST breakdown calculators take the total amount you paid and separate it into the base price and the tax portions, which is essential for businesses that need to file accurate returns and claim input tax credits. Whether you are a small business owner trying to reconcile your monthly accounts, a freelancer sending invoices to clients, or simply a consumer who wants to understand exactly where your money went, this tool removes the guesswork. Instead of manually calculating tax components and risking errors that could lead to compliance issues, you simply enter the total amount and the applicable GST rate, and the calculator shows you the base price and tax amount instantly. It supports various GST rates used across different countries, including common rates like 5%, 12%, 18%, and 28% in India, or other standard rates used globally.",
+  "whatIs": "A GST breakdown calculator is a specialized financial tool designed to reverse-calculate the components of a tax-inclusive price. When you know the final price that includes GST and the applicable tax rate, this calculator determines what portion of that price is the actual value of goods or services and how much is the tax itself. The mathematical principle behind it is straightforward but important for accurate financial reporting. If the total amount including GST is represented as the base price multiplied by (1 plus the tax rate), then to extract the base price from the total, you divide the total by (1 plus the tax rate). For example, if you paid $236 under an 18% GST regime, the base price would be 236 divided by 1.18, which equals $200, and the GST amount is $36. This reverse calculation is particularly useful for businesses that receive tax-inclusive invoices from suppliers and need to record the actual cost of goods separately from the tax paid. It is equally valuable for professionals who charge GST to their clients and need to remit only the tax portion to the government while keeping the base amount as their revenue. The calculator handles multiple tax slab scenarios and can split composite rates into their individual components such as CGST and SGST in the Indian tax system.",
+  "howToUse": [
+    "Enter the total invoice amount that includes GST (for example, $1,180 for goods charged at 18% GST)",
+    "Select the applicable GST rate from the dropdown menu or enter a custom rate if your jurisdiction uses non-standard rates",
+    "Click the Calculate button to instantly see the base price (pre-tax amount) and the GST tax portion displayed separately",
+    "If your country splits GST into multiple components like CGST and SGST, the tool will show each component individually",
+    "Use the results for your accounting records, GST return filing, or to verify that suppliers are charging the correct tax amount",
+    "Reset and try different rates to compare how various GST slabs affect the base price and tax components"
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between GST inclusive and GST exclusive amounts?",
+      "a": "A GST inclusive amount is the total price that already contains the tax, which is what you typically see on a retail receipt or consumer invoice. A GST exclusive amount is the price of goods or services before tax is added. Businesses need to understand both because when claiming input tax credits, they work with the GST exclusive price, but when paying suppliers, they often deal with GST inclusive invoices. The conversion between the two is simple: to go from exclusive to inclusive, multiply by (1 plus the tax rate), and to go from inclusive to exclusive, divide by (1 plus the tax rate)."
+    },
+    {
+      "q": "Can I use this calculator for multiple GST rates at once?",
+      "a": "This particular calculator handles one GST rate at a time, which is the most common use case for a single transaction or invoice line item. If your business deals with multiple tax slabs on different products in a single invoice, you would run the calculation separately for each line item using its specific rate. Some advanced accounting software does batch breakdowns, but this tool is designed for quick, accurate individual calculations."
+    },
+    {
+      "q": "How accurate is this calculator compared to manual calculations?",
+      "a": "The calculator uses standard floating-point arithmetic and rounds to two decimal places for currency, which is identical to what you would do manually. The accuracy is effectively perfect for practical purposes. The only scenario where minor differences might appear is when dealing with very large volumes of transactions and rounding each line item individually versus rounding the total, but for single transaction breakdowns, the results are always correct."
+    },
+    {
+      "q": "Do I need to know the tax rate before using the calculator?",
+      "a": "Yes, you need to know the applicable GST rate for the specific goods or services in question. Different product categories often have different rates, so charging the wrong rate will give you incorrect breakdowns. Check your country's official GST rate schedule or consult with your accountant to confirm the correct rate for your transaction. In India, for example, the rates are 5%, 12%, 18%, and 28% depending on the product category."
+    },
+    {
+      "q": "Is this calculator useful for filing GST returns?",
+      "a": "Absolutely. When filing GST returns, you need to report the total taxable value and the tax amount separately. This calculator helps you extract those figures from tax-inclusive totals, making your return preparation faster and more accurate. It is especially helpful when reconciling purchase registers where you have tax-inclusive invoices from multiple suppliers."
+    }
+  ],
+  "keywords": [
+    "gst breakdown calculator",
+    "gst breakdown calculator online",
+    "gst breakdown calculator free",
+    "gst breakdown calculator calculator",
+    "gst breakdown calculator tool",
+    "free gst breakdown calculator",
+    "online gst breakdown calculator",
+    "breakdown calculator",
+    "gst amount splitter",
+    "gst inclusive price breakdown",
+    "gst component calculator",
+    "tax Breakup Calculator",
+    "itemized gst tool",
+    "free web tool",
+    "online utility tool"
+  ],
+  "disclaimer": "This calculator provides estimates based on standard GST calculation principles and is intended for informational purposes only. Tax laws vary by jurisdiction and are subject to change. Always consult with a qualified tax professional or accountant for specific advice on GST compliance and filing. The results should not be used as the sole basis for tax decisions.",
+  "examples": [
+    {
+      "input": "18% of 1,50,000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% of 1,50,000=27000.00"
+    },
+    {
+      "input": "15% of 5,000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% of 5,000=750.00"
+    },
+    {
+      "input": "33.33% of 25,000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33.33% of 25,000=8332.50"
+    }
+  ]
+}

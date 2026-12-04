@@ -1,0 +1,72 @@
+{
+  "title": "HTML à Démarque",
+  "seoTitle": "Convertisseur HTML en Démarque",
+  "seoDescription": "Convertisseur HTML en démarque en ligne gratuit. Transformez instantanément le code HTML en texte Markdown propre et formaté.",
+  "seoKeywords": "HTML à démarrer, convertisseur HTML, Convertisseur de démarrage, outil de démarrage HTML, web à démarrer, HTML à MD",
+  "intro": "Convertissez instantanément du HTML en Markdown propre avec notre convertisseur HTML en Markdown en ligne gratuit. Collez du code HTML ou téléchargez un fichier HTML pour obtenir une sortie Markdown bien formatée adaptée à la documentation, aux fichiers LISEZ-MOI, aux blogs et aux systèmes de gestion de contenu. Ce convertisseur bidirectionnel prend également en charge la conversion Markdown en HTML. Il gère le HTML complexe, y compris les tableaux, les listes imbriquées, les blocs de code, les images, les liens, les en-têtes, l'emphase et les guillemets. Parfait pour migrer du contenu entre plates-formes, convertir des données grattées sur le Web en démarques ou préparer de la documentation technique. La mise en forme intelligente préserve intelligemment la structure sémantique.",
+  "whatIs": "Le convertisseur HTML en démarque transforme le balisage HTML en syntaxe de démarque propre et lisible. Il prend en charge la conversion complète de tous les principaux éléments HTML: en-têtes (h1-h6), paragraphes, guillemets, listes ordonnées et non ordonnées (imbriquées), code en ligne et blocs de code clôturés avec détection de langue, tableaux (avec alignement des colonnes), images et liens (styles en ligne et de référence), formatage du texte (gras, italique, barré, souligné), règles horizontales et entités HTML. Le convertisseur utilise des heuristiques intelligentes pour choisir la meilleure représentation de démarque pour chaque élément HTML, notamment en choisissant entre des liens en ligne et de style référence en fonction de la complexité, en détectant le style de bloc de code approprié et en gérant les cas extrêmes tels que les balises à fermeture automatique et les éléments vides. Il effectue également la conversion inverse de Markdown en HTML, prenant en charge les extensions GitHub Flavored Markdown (GFM).",
+  "howToUse": [
+    "Ouvrez le convertisseur HTML en démarque dans votre navigateur — aucune installation ni inscription n'est nécessaire.",
+    "Sélectionnez le sens de conversion: HTML en démarque ou Démarque en HTML.",
+    "Collez votre contenu HTML ou Markdown dans la zone de saisie.",
+    "Pour l'entrée HTML, le convertisseur détecte et transforme automatiquement les éléments en syntaxe Markdown.",
+    "Vérifiez la sortie formatée dans le volet d'aperçu pour vous assurer que la conversion est correcte.",
+    "Copiez la démarque convertie ou le code HTML dans votre presse-papiers pour l'utiliser dans votre projet."
+  ],
+  "faq": [
+    {
+      "q": "Le convertisseur HTML en démarque est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit à utiliser avec des conversions illimitées dans les deux sens. Pas d'enregistrement de compte, pas de fonctionnalités premium et pas de limites d'utilisation. Convertissez autant de contenu que nécessaire à des fins personnelles, commerciales ou éducatives."
+    },
+    {
+      "q": "Prend - il en charge le démarquage aromatisé GitHub?",
+      "a": "Oui, le convertisseur prend en charge les extensions GitHub Flavored Markdown (GFM), y compris les tableaux, les listes de tâches, le texte barré, les blocs de code clôturés avec spécification de langage et les liaisons automatiques. Lors de la conversion à partir de HTML, la sortie utilise la syntaxe GFM pour une meilleure compatibilité avec GitHub, GitLab et d'autres plates-formes prenant en charge la spécification extended Markdown."
+    },
+    {
+      "q": "Peut-il gérer du HTML complexe avec des éléments imbriqués?",
+      "a": "Oui, le convertisseur gère les listes imbriquées, les guillemets imbriqués, les tableaux dans les guillemets, les liens dans les accents et d'autres scénarios d'imbrication complexes. L'algorithme de conversion traite récursivement l'arborescence DOM HTML pour préserver la structure de démarque correcte à tous les niveaux d'imbrication."
+    },
+    {
+      "q": "Qu'en est-il des styles CSS et JavaScript?",
+      "a": "Les attributs de style CSS et les gestionnaires d'événements JavaScript ne sont pas représentés dans Markdown (car Markdown n'a pas d'équivalent). Le convertisseur supprime les attributs de style et les gestionnaires d'événements en ligne lors de la conversion, ne préservant que le contenu sémantique. le contenu des balises de style et de script est également exclu de la sortie car il n'a pas d'équivalent Markdown."
+    },
+    {
+      "q": "Puis-je reconvertir Markdown en HTML?",
+      "a": "Oui, l'outil prend en charge la conversion bidirectionnelle. Sélectionnez la direction Markdown vers HTML et collez votre contenu Markdown pour obtenir une sortie HTML. Ceci est utile pour prévisualiser le contenu Markdown ou convertir des fichiers Markdown existants en HTML pour la publication Web."
+    },
+    {
+      "q": "Y a-t - il une limite de taille de fichier?",
+      "a": "Étant donné que la conversion se produit dans votre navigateur, la limite dépend de la mémoire de votre appareil. La plupart des navigateurs modernes peuvent gérer des documents avec des milliers de lignes sans problèmes. Pour les documents extrêmement volumineux (plus de 100 000 lignes), envisagez de les diviser en sections plus petites. La conversion est généralement quasi instantanée, même pour les documents volumineux."
+    }
+  ],
+  "keywords": [
+    "HTML à Démarque",
+    "Convertisseur HTML",
+    "Outil de démarque",
+    "HTML à MD",
+    "du web à la démarque",
+    "Analyseur HTML",
+    "Générateur de démarques",
+    "outil de documentation",
+    "LISEZ-MOI convertisseur",
+    "migration des blogs",
+    "conversion de contenu",
+    "site statique",
+    "Exportation de CMS",
+    "Transformateur HTML",
+    "conversion de texte"
+  ],
+  "disclaimer": "Vérifiez toujours la précision de la démarque convertie, en particulier avec les tables complexes et les structures imbriquées.",
+  "examples": [
+    {
+      "input": "HTML:<h1>Titre</h1> < p > Paragraphe avec < strong>gras< / strong > < / p>",
+      "calculation": "Parse HTML → h1→# p→text strong→** → Strip tags, add markdown syntax",
+      "result": "# Titre \\ n \\ nparagraphe avec * * gras**"
+    },
+    {
+      "input": "Liste HTML:<ul> < li>Élément 1< / li> < li>Élément 2< / li > < / ul>",
+      "calculation": "Convert ul→bullet prefix - → Each li→list item",
+      "result": "- Élément 1\\n - Élément 2"
+    }
+  ]
+}

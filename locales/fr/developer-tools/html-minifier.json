@@ -1,0 +1,63 @@
+{
+  "title": "Minificateur HTML",
+  "seoTitle": "Minificateur HTML",
+  "seoDescription": "Le minificateur HTML est un outil de compression de code qui réduit la taille du fichier des documents HTML en supprimant les caractères et attributs inutiles sans affecter…",
+  "seoKeywords": "compression de données html",
+  "intro": "Compressez et optimisez votre code HTML avec notre minificateur HTML en ligne gratuit. Supprimez les espaces inutiles, les commentaires, les attributs redondants et les balises facultatives pour réduire la taille du fichier tout en préservant le comportement de rendu. Cet outil d'optimisation essentiel aide les développeurs Web à améliorer les temps de chargement des pages,à réduire l'utilisation de la bande passante et à améliorer les performances de référencement. Que vous prépariez des versions de production, nettoyiez le code HTML exporté des éditeurs ou optimisiez les modèles pour une livraison plus rapide, ce minificateur offre une compression fiable. L'outil gère HTML5, CSS/JS en ligne, les commentaires conditionnels et diverses bizarreries HTML avec plusieurs niveaux d'optimisation.",
+  "whatIs": "Le minificateur HTML est un outil de compression de code qui réduit la taille du fichier des documents HTML en supprimant les caractères et attributs inutiles sans affecter la façon dont les navigateurs affichent le contenu. Il applique plusieurs techniques d'optimisation, notamment: suppression de tous les espaces et sauts de ligne inutiles tout en préservant le contenu pré/code/zone de texte, suppression des commentaires HTML (en conservant éventuellement les commentaires conditionnels pour IE), suppression des balises de fermeture facultatives selon les spécifications HTML5, suppression des attributs redondants (par exemple, type=texte des éléments d'entrée), réduire les CSS et JavaScript en ligne à l'aide de minificateurs intégrés, réduire les attributs booléens, supprimer les attributs vides là où ils sont sûrs, raccourcir les valeurs de couleur hexadécimales et supprimer les guillemets facultatifs autour des valeurs d'attribut sûres. Le minifier offre plusieurs niveaux d'optimisation — sûrs (modifications conservatrices uniquement), modérés (optimisations standard) et agressifs (compression maximale avec modifications potentiellement cassantes) — pour s'adapter à différentes tolérances au risque.",
+  "howToUse": [
+    "Ouvrez le minificateur HTML dans votre navigateur - aucune installation ni compte requis.",
+    "Collez votre code HTML dans la zone de saisie ou téléchargez un fichier HTML.",
+    "Sélectionnez le niveau d'optimisation: Sûr pour les modifications conservatrices, Modéré pour la compression standard ou Agressif pour une réduction maximale.",
+    "Configurez des options supplémentaires telles que la préservation des commentaires, la réduction des espaces et la réduction des CSS/JS en ligne.",
+    "Cliquez sur le bouton Réduire — le code HTML compressé apparaît instantanément dans la zone de sortie.",
+    "Copiez le code HTML minifié ou téléchargez - le, et vérifiez la réduction de la taille du fichier dans le panneau Statistiques."
+  ],
+  "faq": [
+    {
+      "q": "Le minificateur HTML est-il gratuit à utiliser?",
+      "a": "Oui, cet outil est entièrement gratuit, sans limite d'utilisation, sans compte requis et sans niveau premium. Vous pouvez réduire un nombre illimité de fichiers HTML de n'importe quelle taille. Tout le traitement se fait localement dans votre navigateur, garantissant que votre code reste privé et sécurisé."
+    },
+    {
+      "q": "La minification cassera-t-elle mon code HTML?",
+      "a": "À des niveaux sûrs et modérés, la minification ne devrait pas casser votre rendu. L'outil supprime uniquement les caractères et attributs inutiles conformément à la spécification HTML5. Le mode agressif peut supprimer des éléments sur lesquels certains navigateurs s'appuient — testez toujours votre sortie minifiée avant de la déployer en production. Nous vous recommandons de conserver le code HTML non minifié d'origine pour le développement et le contrôle de version."
+    },
+    {
+      "q": "À quelle réduction de taille puis-je m'attendre?",
+      "a": "La minification HTML typique permet une réduction de la taille du fichier de 10 à 30%. Les documents avec de nombreux commentaires, des espaces étendus ou des attributs redondants verront des économies plus importantes. Combiné à la compression Gzip sur votre serveur, les économies totales de bande passante peuvent atteindre 50 à 70% de la taille du fichier d'origine."
+    },
+    {
+      "q": "Peut-il réduire le CSS et le JavaScript en ligne?",
+      "a": "Oui, lorsque l'option est activée, le minificateur traite le CSS dans les balises de style et le JavaScript dans les balises de script à l'aide de minificateurs dédiés. Cela permet une optimisation complète des documents en un seul passage. Vous pouvez désactiver cette option si votre code en ligne est déjà minifié ou si vous préférez gérer CSS / JS séparément."
+    },
+    {
+      "q": "Le code HTML minifié est-il toujours valide?",
+      "a": "Oui, à des niveaux sûrs et modérés, la sortie minifiée est du HTML5 valide qui s'affiche de manière identique à l'original. L'outil suit la spécification HTML5 pour les balises et attributs facultatifs qu'il peut supprimer en toute sécurité. La sortie peut sembler différente dans un éditeur de texte mais s'affichera de la même manière dans les navigateurs."
+    },
+    {
+      "q": "En quoi cela diffère-t-il d'un compresseur HTML?",
+      "a": "La minification fait référence à la suppression des caractères inutiles (espaces, commentaires, syntaxe facultative) sans modifier l'encodage. La compression (Gzip, Brotli) utilise des algorithmes pour réduire davantage la taille de transfert. Utilisez les deux pour de meilleurs résultats: réduisez d'abord pour supprimer le gonflement, puis activez la compression côté serveur pour des économies de bande passante supplémentaires pendant le transfert."
+    }
+  ],
+  "keywords": [
+    "en html",
+    "minificateur",
+    "compresser",
+    "minificateur html",
+    "gratuit en ligne",
+    "outil de navigation",
+    "pas d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "HTML: <div> <p> Bonjour à tous < / p > < / div>",
+      "calculation": "Remove whitespace between tags → Strip comments → Collapse spaces",
+      "result": "<div><p>Bonjour à tous < / p > < / div>"
+    },
+    {
+      "input": "HTML avec commentaires:<!--navigation--><navigation><a href='/'>Accueil</a></navigation><!-- /navigation> > ",
+      "calculation": "Strip HTML comments → Remove optional tags → Minify attributes",
+      "result": "<nav><a href='/' > Page d'accueil < / a > < / nav>"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "CSS Text Effects Generator",
+  "seoTitle": "CSS Text Effects Generator",
+  "seoDescription": "Preview glow, gradient, neon, outline, and retro text effects, then copy the CSS for the style you pick.",
+  "seoKeywords": "css text effect generator",
+  "intro": "Enhance your typography with our free online CSS Text Effects Generator. Create a wide variety of eye-catching text styling effects including shadows, outlines, glows, neon, 3D, emboss, engrave, blur, and much more. This versatile tool is perfect for web designers, developers, and content creators who want to make their headlines and text elements stand out. Simply select your desired effect, customize the parameters, and get instant CSS code ready to copy and paste into your project. The tool provides real-time preview so you can experiment with different combinations and see the results immediately. All effects are achieved using pure CSS with no JavaScript or external dependencies required.",
+  "whatIs": "The CSS Text Effects Generator is a comprehensive tool that produces CSS code for applying various decorative effects to HTML text elements. It supports an extensive library of effects including text shadows (single and multiple layered shadows), text outlines using -webkit-text-stroke, neon and glow effects using layered blur shadows, 3D text using multiple offset shadows, emboss and engrave effects using contrasting light and dark shadows, blur text using text-shadow with transparent color, gradient text using background-clip, and animated effects using CSS keyframes. Each effect comes with adjustable parameters such as color, offset distance, blur intensity, and opacity. The generated CSS is cross-browser compatible and uses progressive enhancement to ensure text remains readable even when effects are not fully supported.",
+  "howToUse": [
+    "Open the CSS Text Effects Generator in your browser — no installation or registration required.",
+    "Browse and select from the available text effect categories including shadow, glow, neon, 3D, and more.",
+    "Customize the effect parameters using the provided controls — adjust colors, distances, blur values, and opacity.",
+    "Use the real-time preview to see how your text effect looks as you adjust settings.",
+    "Fine-tune the effect until you are satisfied with the visual result.",
+    "Copy the generated CSS code to your clipboard and apply it to your text elements in your stylesheet."
+  ],
+  "faq": [
+    {
+      "q": "Is the CSS Text Effects Generator free?",
+      "a": "Yes, this tool is entirely free to use with no account required, no usage limits, and no premium tier. All text effects are available immediately, and you can generate unlimited variations for any project — personal, commercial, or enterprise."
+    },
+    {
+      "q": "What text effects can I create?",
+      "a": "You can create numerous effects including standard text shadows, multi-layered shadows for depth, neon glow effects, 3D extrusion text, emboss and engrave effects, outline/stroke text, blur effects, gradient fills, vibrating/shaking animations, flickering neon animations, and retro/vintage text styles. Each effect is fully customizable."
+    },
+    {
+      "q": "Do these effects work in all browsers?",
+      "a": "Most effects work in all modern browsers (Chrome, Firefox, Safari, Edge). Some effects like -webkit-text-stroke and background-clip: text may require vendor prefixes for full compatibility. The generated CSS includes appropriate prefixes and degrades gracefully in older browsers."
+    },
+    {
+      "q": "Can I combine multiple text effects?",
+      "a": "Yes, many effects can be combined by manually editing the generated CSS. For example, you can add a subtle shadow along with a glow effect, or combine gradient text with a thin outline. The tool provides each effect individually, giving you the building blocks to create custom combinations."
+    },
+    {
+      "q": "How do I ensure text effects are accessible?",
+      "a": "Always maintain sufficient color contrast between your text and background. Effects like heavy blur or very subtle shadows can reduce readability. Test your text with screen readers to ensure it remains accessible. WCAG guidelines recommend a minimum contrast ratio of 4.5:1 for normal text and 3:1 for large text."
+    },
+    {
+      "q": "Is any data sent to servers?",
+      "a": "No, all processing happens entirely in your browser. No text input, color selections, or effect configurations are transmitted to any server. The tool works offline after the initial page load, ensuring complete privacy."
+    }
+  ],
+  "keywords": [
+    "css",
+    "text",
+    "effect",
+    "generator",
+    "css text effects generator",
+    "free online",
+    "browser tool",
+    "no signup"
+  ],
+  "examples": [
+    {
+      "input": "Glow: text-shadow with 0 0 10px #00f, 0 0 20px #00f, 0 0 30px #00f",
+      "calculation": "Layer 3 shadows → Increasing blur 10/20/30px → Same color → Glow effect",
+      "result": "text-shadow:0 0 10px #00f, 0 0 20px #00f, 0 0 30px #00f"
+    },
+    {
+      "input": "Retro: 4 shadows at offsets 1-4px in darkening colors",
+      "calculation": "Offset each shadow 1px more → Darken color progressively → 3D letterpress",
+      "result": "text-shadow:1px 1px 0 #555, 2px 2px 0 #444, 3px 3px 0 #333, 4px 4px 0 #222"
+    }
+  ]
+}

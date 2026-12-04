@@ -1,0 +1,77 @@
+{
+  "title": "Text Compare Tool",
+  "seoTitle": "Text Compare Tool",
+  "seoDescription": "Compare two texts line by line. Lines that appear only in the second box are marked added, lines only in the first are marked removed.",
+  "seoKeywords": [
+    "text compare tool",
+    "text compare tool online",
+    "text compare tool free",
+    "text compare tool calculator",
+    "text compare tool tool",
+    "free text compare tool",
+    "online text compare tool",
+    "text calculator",
+    "compare calculator",
+    "tool calculator"
+  ],
+  "intro": "Need to spot the differences between two pieces of text? This comparison tool puts two texts side by side and highlights exactly what changed -- added words, removed words, and modified phrases. It is like having a personal proofreader who never misses a change. Whether you are comparing document versions, checking edits between drafts, verifying contract changes, or just curious how two similar texts differ, this tool makes differences jump out visually. No more squinting at two documents trying to spot what is different. The tool handles everything from single sentences to full paragraphs, showing you additions in one color and deletions in another for instant clarity.",
+  "whatIs": "Text comparison, also known as diff (difference) analysis, is a computational technique that identifies the exact differences between two text strings. The algorithm works by finding the longest common subsequence -- the longest sequence of characters that appears in both texts in the same order -- and then marking everything else as an addition or deletion. This is the same fundamental approach used by version control systems like Git to show code changes. The result is a visual representation where unchanged text appears normally, deleted text is highlighted in red, and added text is highlighted in green. Some tools also support word-level and line-level comparison modes. Word-level comparison shows changes at the individual word granularity, which is more readable for prose. Line-level comparison treats each line as a unit, which is better for code or structured text. This tool supports both modes so you can choose the granularity that fits your comparison task.",
+  "howToUse": [
+    "Paste your original text into the first input box and the modified text into the second.",
+    "Choose comparison mode: character-level for precise diff or word-level for readable changes.",
+    "Click Compare to generate the side-by-side difference view.",
+    "Review highlighted differences: red for deletions, green for additions, unchanged text in normal style.",
+    "Use the summary stats to see total additions, deletions, and similarity percentage at a glance."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between character-level and word-level comparison?",
+      "a": "Character-level comparison shows changes at the individual character level -- if you change cat to cats, it highlights just the added s. Word-level comparison treats each word as a unit -- the same change would highlight the entire word. Character-level is more precise but can be harder to read for large changes. Word-level is more intuitive for comparing prose and documents."
+    },
+    {
+      "q": "Can I compare more than two texts at once?",
+      "a": "This tool compares two texts at a time. If you have multiple versions to compare, compare them in pairs: first vs second, then second vs third, and so on. Some advanced diff tools support three-way comparison (useful for merge conflicts), but for most use cases, pairwise comparison is sufficient."
+    },
+    {
+      "q": "Does the tool work with long documents?",
+      "a": "Yes, the tool handles documents of reasonable length well. Very long documents (tens of thousands of words) may take a moment to process and the visual diff may be harder to navigate. For extremely long documents, consider breaking them into sections and comparing section by section."
+    },
+    {
+      "q": "Can I use this to compare code files?",
+      "a": "Absolutely. Code comparison is one of the most common uses. Use line-level mode for code, as it treats each line as a unit which matches how developers think about code changes. The tool highlights added lines, removed lines, and modified lines, making it easy to review code changes."
+    },
+    {
+      "q": "Is there a way to export or save the comparison results?",
+      "a": "You can copy the compared text with highlights or take a screenshot for documentation. Some tools offer export to HTML or formatted text. If you need to track document changes over time, consider using version control software like Git, which maintains a full history of changes."
+    }
+  ],
+  "keywords": [
+    "text compare tool",
+    "text compare tool online",
+    "text compare tool free",
+    "text compare tool calculator",
+    "text compare tool tool",
+    "free text compare tool",
+    "online text compare tool",
+    "text calculator",
+    "compare calculator",
+    "tool calculator",
+    "compare two texts online",
+    "find text differences tool",
+    "online diff checker",
+    "string comparison tool free",
+    "document difference finder"
+  ],
+  "examples": [
+    {
+      "input": "Text A: The quick brown fox, Text B: The fast brown fox",
+      "calculation": "Diff algorithm then mark character-level differences",
+      "result": "The quick brown fox vs The fast brown fox (quick != fast)"
+    },
+    {
+      "input": "Line-by-line: two code snippets",
+      "calculation": "Split to lines then compare each then highlight changes",
+      "result": "Line 3 changed, Lines 5-7 added, total 4 differences"
+    }
+  ]
+}

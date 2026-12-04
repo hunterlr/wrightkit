@@ -1,0 +1,70 @@
+{
+  "title": "Lorem Ipsum Generator",
+  "seoTitle": "Lorem Ipsum Generator",
+  "seoDescription": "Generate lorem ipsum placeholder text for your designs, mockups, and layouts. Free online dummy text generator with multiple options.",
+  "seoKeywords": "Generate lorem ipsum placeholder text for your designs, mockups, and layouts. Free online dummy text generator with multiple options.",
+  "intro": "Need placeholder text for your design mockup, website wireframe, or print layout? This Lorem Ipsum generator produces realistic-looking filler text that distracts attention from the layout itself -- which is exactly what good placeholder text should do. Unlike random gibberish, Lorem Ipsum has roots in classical Latin literature, giving it a natural distribution of letter lengths and word patterns that mimics real readable text. You can generate any amount: single sentences, paragraphs, or full pages. Choose between classic Lorem Ipsum, modern alternatives, or tech-industry variants. It is the web design industry standard for a proven reason -- it lets stakeholders focus on visual design rather than getting distracted by readable content.",
+  "whatIs": "Lorem Ipsum is dummy text used in the printing and typesetting industry since the 1500s. It is derived from a passage of Cicero's De Finibus Bonorum et Malorum (On the Ends of Good and Evil), written in 45 BC. The original Latin passage was scrambled and modified over centuries to create the nonsensical but visually natural text we use today. A good Lorem Ipsum generator does not just output the standard passage on repeat -- it has a vocabulary bank of Latin-derived words and generates varied combinations that look like real paragraphs. This matters because the whole point of placeholder text is to evaluate how real content will look in a layout. If the placeholder is repetitive, the design review process suffers because everyone notices the pattern instead of focusing on typography, spacing, and visual hierarchy. Modern generators offer variants: classic Latin, corporate-style placeholder, hacker-themed, and even humorous versions.",
+  "howToUse": [
+    "Select how much text you need: by number of paragraphs, words, or characters.",
+    "Choose your preferred style: classic Lorem Ipsum, modern placeholder, or themed variant.",
+    "Click Generate to produce your placeholder text instantly.",
+    "Copy the generated text and paste it into your design or development project.",
+    "Regenerate with different settings if you need more or fewer paragraphs."
+  ],
+  "faq": [
+    {
+      "q": "Why not just use random letters as placeholder text?",
+      "a": "Random letters do not look like real text. They create unnatural letter distributions and word lengths that give a false impression of how real content will appear in your design. Lorem Ipsum mimics the natural variation in word length, sentence rhythm, and paragraph density that real writing has, making it a much better tool for evaluating layouts."
+    },
+    {
+      "q": "Is Lorem Ipsum actual Latin and does it mean something?",
+      "a": "The original source passage is real Latin from Cicero, but the Lorem Ipsum used today has been scrambled, truncated, and altered so much that it no longer carries coherent meaning. Any translation you find online is fabricated. The modern version is deliberately nonsensical so that viewers focus on design rather than content."
+    },
+    {
+      "q": "Can I use Lorem Ipsum in a final published website?",
+      "a": "Never. Lorem Ipsum is strictly for design and development mockups. Publishing a site with placeholder text is an embarrassing mistake that has happened to many organizations -- usually during rushed launches. Always do a final pass to replace every bit of Lorem Ipsum with real content before going live."
+    },
+    {
+      "q": "What type of projects benefit most from Lorem Ipsum?",
+      "a": "Web design mockups, print layouts, typography samples, wireframes, and UI prototyping all benefit from realistic placeholder text. Any time you need to show how real content will look without the distraction of readable words, Lorem Ipsum is the go-to solution."
+    },
+    {
+      "q": "Are there alternatives to classic Lorem Ipsum?",
+      "a": "Yes, many. Some designers prefer Hipster Ipsum for a modern vibe, Bacon Ipsum for humor, or Corporate Ipsum for business-style filler. These alternatives serve the same visual purpose but with different thematic vocabulary. Classic Lorem Ipsum remains the standard for professional work because its neutrality keeps the focus on design."
+    }
+  ],
+  "disclaimer": "This lorem ipsum text is placeholder content only and should not be considered meaningful or accurate.",
+  "keywords": [
+    "lorem ipsum generator",
+    "dummy text generator",
+    "placeholder text generator",
+    "lorem ipsum text",
+    "fake text generator",
+    "greeking text",
+    "copy dummy text",
+    "web design placeholder",
+    "Lorem Ipsum",
+    "random text generator",
+    "mockup text generator",
+    "design text filler",
+    "HTML placeholder text",
+    "paragraph generator",
+    "lorem generator online",
+    "text filler tool",
+    "layout placeholder",
+    "sample text generator"
+  ],
+  "examples": [
+    {
+      "input": "Count: 3 paragraphs, Length: medium",
+      "calculation": "Select from Latin corpus then random start point then generate 3 distinct paragraphs",
+      "result": "Lorem ipsum dolor sit amet... 3 paragraphs, approximately 150 words"
+    },
+    {
+      "input": "Words: 50, HTML wrap: true",
+      "calculation": "Generate 50 words then wrap in paragraph tags then add formatting",
+      "result": "Lorem ipsum dolor sit amet... 50 words wrapped in HTML"
+    }
+  ]
+}

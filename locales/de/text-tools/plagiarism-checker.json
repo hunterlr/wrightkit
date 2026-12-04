@@ -1,0 +1,63 @@
+{
+  "title": "Plagiatsprüfung",
+  "seoTitle": "Textähnlichkeits-Check – Zwei Texte online vergleichen",
+  "seoDescription": "Kostenloser Ähnlichkeitsvergleich für zwei Texte: Original und Prüftext einfügen, Kosinus-Ähnlichkeit in Prozent und hervorgehobene gemeinsame Wörter erhalten. Keine Websuche.",
+  "seoKeywords": "plagiatsprüfung, doppelte Inhalte, Plagiatserkennung, Originalitätsprüfung, Inhaltsprüfung, Kopiererkennung, akademische Integrität",
+  "intro": "Vergleichen Sie zwei Texte, die Sie selbst einfügen: Das Tool berechnet die Kosinus-Ähnlichkeit über Worthäufigkeitsvektoren, zeigt einen Prozentwert und hebt den gemeinsamen Wortschatz hervor. Die Berechnung läuft sofort in Ihrem Browser – ohne Suche im Web oder in Datenbanken. Gemessen wird nur, wie stark sich die beiden eingefügten Texte überschneiden.",
+  "whatIs": "Die Kosinus-Ähnlichkeit betrachtet jeden Text als Vektor von Worthäufigkeiten: Sie misst gemeinsamen Wortschatz und dessen Anteile, nicht kopierte Passagen, Satzreihenfolgen oder Bedeutung. Eine Paraphrase mit demselben Wortschatz kann hoch ausfallen, während eine wörtliche Kopie in einem Text mit sonst stark abweichendem Wortschatz niedriger bewertet wird. Sinnvolle Einsätze: zwei Entwurfsfassungen vergleichen, die Überschneidung zweier Dokumente prüfen, eine Überarbeitung mit ihrer Quelle abgleichen. Ein hoher Wert ist kein Beleg für ein Plagiat, ein niedriger kein Beleg für Originalität – die Zahl beschreibt nur die beiden eingefügten Texte.",
+  "howToUse": [
+    "Fügen Sie den Originaltext (Referenz) in das linke Feld ein.",
+    "Fügen Sie den zu prüfenden Text in das rechte Feld ein.",
+    "Klicken Sie auf „Ähnlichkeit prüfen“ – das Ergebnis erscheint sofort, die Berechnung läuft vollständig in Ihrem Browser.",
+    "Lesen Sie den Prozentwert und die Anzahl gemeinsamer Wörter; gemeinsame Wörter werden im geprüften Text hervorgehoben.",
+    "Deuten Sie das Ergebnis als Wortschatz-Überschneidung dieser beiden Texte, nicht als Plagiatsurteil."
+  ],
+  "faq": [
+    {
+      "q": "Prüft dieses Tool meinen Text gegen das Internet?",
+      "a": "Nein. Es durchsucht keine Webseiten, akademischen Datenbanken oder andere externe Korpora und liefert keine Quellenlinks. Es vergleicht ausschließlich die beiden eingefügten Texte und kann daher nicht feststellen, ob etwas aus dem Internet kopiert wurde."
+    },
+    {
+      "q": "Was misst der Prozentwert genau?",
+      "a": "Die Kosinus-Ähnlichkeit zwischen Worthäufigkeitsvektoren: welchen Wortschatz die beiden Texte teilen und in welchen Anteilen. Wortreihenfolge und Satzbau bleiben unberücksichtigt; eine Paraphrase mit denselben Wörtern kann daher hoch abschneiden, eine kopierte Passage in einem sonst sehr anderen Text niedriger."
+    },
+    {
+      "q": "Beweist ein hoher Wert ein Plagiat?",
+      "a": "Nein. Zwei unabhängige Texte zum selben Thema teilen natürlich Wortschatz und können hohe Werte erreichen; ein niedriger Wert beweist ebenso wenig Originalität. Für akademische oder rechtliche Zwecke nutzen Sie einen professionellen Plagiatserkennungsdienst, der echte Web- und akademische Korpora durchsucht."
+    },
+    {
+      "q": "Wird mein Text hochgeladen oder gespeichert?",
+      "a": "Nein. Der Vergleich läuft vollständig in Ihrem Browser; es wird nichts an einen Server gesendet – deshalb ist das Ergebnis auch sofort da."
+    }
+  ],
+  "keywords": [
+    "plagiatsprüfung",
+    "plagiatserkennung",
+    "Detektor für doppelten Inhalt",
+    "echtheitsprüfung",
+    "originalität des Inhalts",
+    "plagiatstool",
+    "akademische Ehrlichkeit",
+    "kopierprüfer",
+    "inhaltsvergleich",
+    "originalität des Textes",
+    "plagiatsscan",
+    "Aufsatzprüfer",
+    "artikelprüfer",
+    "dokumentenscan",
+    "freies Plagiat"
+  ],
+  "disclaimer": "Dieses Tool durchsucht weder das Web noch akademische Datenbanken oder andere externe Korpora. Es vergleicht nur die beiden eingefügten Texte und kann Kopien aus nicht bereitgestellten Quellen nicht erkennen. Ein hoher Wert beweist kein Plagiat, ein niedriger keine Originalität. Für akademische oder rechtliche Zwecke nutzen Sie bitte einen professionellen Plagiatserkennungsdienst.",
+  "examples": [
+    {
+      "input": "Text: 200-word article excerpt",
+      "calculation": "Tokenize then search web index then compare n-gram matches then calculate similarity",
+      "result": "Originality: 78%, Found 2 partial matches from public sources"
+    },
+    {
+      "input": "Text: copied paragraph from Wikipedia",
+      "calculation": "Vergleichen Sie mit bekannten Quellen und markieren Sie dann identische Passagen",
+      "result": "Originality: 12%, Direct match found on Wikipedia.org"
+    }
+  ]
+}

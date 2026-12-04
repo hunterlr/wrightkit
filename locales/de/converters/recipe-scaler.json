@@ -1,0 +1,67 @@
+{
+  "title": "Rezept-Scaler & Konverter",
+  "seoTitle": "Rezept-Scaler & Konverter",
+  "seoDescription": "Rezepte vergrößern oder verkleinern und Kochmaße sofort umrechnen. Passen Sie die Zutatenmengen für jede beliebige Anzahl von Portionen mit automatischer",
+  "seoKeywords": "Rezeptskalierer",
+  "intro": "Du hast ein fantastisches Keksrezept gefunden, das 24 Kekse ergibt, aber du brauchst 60 für den Schulbasar. Oder vielleicht hast du ein perfektes Risottorezept für zwei Personen und kochst das Abendessen für sechs. Rezepte nach oben oder unten zu skalieren klingt einfach — einfach multiplizieren oder dividieren, oder? Aber mit ungeraden Zahlen wird es knifflig. Was sind zwei Drittel von 375°F? Wie misst man 0,375 Teelöffel Salz? Und manche Rezepte skalieren überhaupt nicht linear — Garzeiten, Pfannengrößen und Triebmittel erfordern oft nicht offensichtliche Anpassungen. Der Recipe Scaler nimmt dir die Mathematik und das Rätselraten beim Anpassen von Rezepten ab. Gib die ursprünglichen Rezeptmengen ein, lege deine gewünschte Portionsgröße oder den Skalierungsfaktor fest, und erhalte sofort angepasste Zutatenmengen mit intelligentem Runden auf praktische Maße.",
+  "whatIs": "Ein Rezept-Skalierer ist ein spezielles Berechnungswerkzeug, das die Zutatenmengen anpasst, wenn Sie mehr oder weniger Portionen zubereiten möchten, als ein Rezept ursprünglich ergibt. Im Gegensatz zur einfachen Multiplikation versteht ein guter Rezept-Skalierer, dass Kochmaße nicht immer perfekt linear sind. Wenn Sie von 4 auf 10 Portionen skalieren, multiplizieren Sie jede Zutat mit 2,5. Der Skalierer berücksichtigt jedoch auch praktische Rundungen: Anstatt Ihnen zu sagen, dass Sie 0,375 Teelöffel von etwas verwenden sollen, schlägt er möglicherweise 3/8 Teelöffel vor oder rundet auf ein praktischeres Maß auf. Das Tool unterstützt verschiedene Einheitensysteme (US-übliche Tassen/Löffel, metrische Gramm/ml) und kann beim Skalieren zwischen diesen umrechnen. Es funktioniert sowohl beim Hochskalieren (um größere Mengen für eine Party oder Veranstaltung zuzubereiten) als auch beim Herunterskalieren (um ein großes Rezept für den persönlichen Gebrauch zu reduzieren). Rezept-Skalierung ist unerlässlich für Hobbyköche, die familienfreundliche Rezepte anpassen möchten, für Caterer, die Rezepte für große Veranstaltungen vervielfachen müssen, für Bäcker, die präzise Verhältnisse einhalten müssen, für Meal-Prepper, die effizient in größeren Mengen kochen möchten, und für jeden, der schon einmal ein Gericht ruiniert hat, indem er die Mathematik der Zutatenanpassung nach Augenmaß durchgeführt hat.",
+  "howToUse": [
+    "Finden Sie ein Rezept, das Sie skalieren möchten, und identifizieren Sie die ursprüngliche Ausbeute (Anzahl der Portionen, Stücke oder Gesamtmenge) und Ihre gewünschte Ausbeute.",
+    "Geben Sie die Menge jeder Zutat und ihre Einheit in den Rezept-Scaler ein. Zum Beispiel: 2 Tassen Mehl, 1 Teelöffel Salz, 3 Eier.",
+    "Stellen Sie Ihren Skalierungsfaktor ein. Sie können entweder die gewünschte Anzahl an Portionen angeben (z. B. von 4 auf 10 Portionen skalieren) oder einen direkten Multiplikator (z. B. 2.5x).",
+    "Das Tool zeigt die skalierten Mengen für jede Zutat an. Die Werte werden nach Möglichkeit auf praktische Kochmaße gerundet.",
+    "Überprüfen Sie das skalierte Rezept und kochen Sie mit Vertrauen. Denken Sie daran, dass Garzeiten und Temperaturen möglicherweise separat angepasst werden müssen (im Allgemeinen benötigen größere Portionen etwas längeres Garen bei derselben Temperatur oder dieselbe Zeit bei einer etwas niedrigeren Temperatur)."
+  ],
+  "faq": [
+    {
+      "q": "Kann ich Backrezepte auf die gleiche Weise skalieren wie normale Kochrezepte?",
+      "a": "Backrezepte reagieren empfindlicher auf Skalierung als herkömmliches Kochen, da sie auf präzisen chemischen Verhältnissen zwischen den Zutaten beruhen. Beim Skalieren von Backrezepten sollten Sie besonders auf die Triebmittel (Backpulver, Natron) achten – diese skalieren nicht immer linear. Wenn Sie beispielsweise ein Rezept verdoppeln, benötigen Sie möglicherweise etwas weniger als die doppelte Menge an Triebmittel. Ebenso müssen Salz und Gewürze möglicherweise nicht im vollen Verhältnis skaliert werden. Für die genauesten Ergebnisse verwenden Sie beim Skalieren von Backrezepten eine Küchenwaage, um die Zutaten abzuwiegen, insbesondere bei Mehl und Zucker."
+    },
+    {
+      "q": "Wie passe ich die Garzeit an, wenn ich ein Rezept skaliere?",
+      "a": "Die Kochzeit hängt vom Verhältnis von Volumen zu Oberfläche ab, das sich beim Skalieren ändert. Bei den meisten Gerichten verdoppelt sich die Kochzeit nicht, wenn man ein Rezept verdoppelt – stattdessen benötigt man möglicherweise 25–50 % mehr Zeit. Die genaue Anpassung hängt davon ab, was man kocht. Aufläufe und Backwaren benötigen bei Verdopplung in der Regel etwa 25 % mehr Zeit. Bei Änderung der Pfannengröße (z. B. Verwendung einer größeren Backform) gart die dünnere Schicht schneller, sodass man tatsächlich weniger Zeit benötigen könnte. Der beste Ansatz ist, die Zeit des skalierten Rezepts als Ausgangspunkt zu verwenden und den Garzustand mit visuellen Hinweisen, Temperatursonden oder Zahnstochertests zu überprüfen."
+    },
+    {
+      "q": "Was ist mit Zutaten, die in Eiern gemessen werden? Wie skaliere ich 1,5 Eier?",
+      "a": "Eier sind eine der kniffligsten Zutaten zum Skalieren, da man nicht einfach Bruchteile eines Eies in der Schale verwenden kann. Bei einer Skalierung, die zu Bruchteilen von Eiern führt (z. B. 1,5 Eier), haben Sie einige Möglichkeiten: ein Ei verquirlen und etwa die Hälfte verwenden oder auf die nächste ganze Eizahl anpassen und die Flüssigkeit im Rezept leicht anpassen, um dies auszugleichen. Für das Backen in kleinen Mengen können Sie das Ei trennen und abwiegen, was Sie benötigen (ein großes Ei wiegt etwa 50 g insgesamt, davon etwa 30 g Eiweiß und 20 g Eigelb). Wenn es auf Präzision ankommt, liefert das Abwiegen von Eiern die genauesten Ergebnisse. Der Rezept-Skalierer schlägt möglicherweise die nächstgelegene praktische Eimenge vor, zusammen mit einem Hinweis zur Anpassung der Flüssigkeiten."
+    },
+    {
+      "q": "Sollte ich beim Skalieren von Rezepten auf metrische Einheiten umrechnen?",
+      "a": "Die Verwendung von metrischen Einheiten (Gramm und Milliliter) zum Skalieren ist genauer als die Verwendung von Tassen und Esslöffeln, da Gewichtsangaben nicht davon beeinflusst werden, wie fest man eine Zutat packt, von der Luftfeuchtigkeit oder der Methode des Schöpfens. Eine Tasse Mehl kann je nach Technik um 30 % oder mehr variieren. Wenn Sie erheblich skalieren (3x oder mehr), liefert die Umrechnung in Gewichtsangaben mit einer Küchenwaage viel konsistentere Ergebnisse. Der Rezept-Skalierer kann Ihnen sowohl Volumen- als auch Gewichtsangaben anzeigen, sodass Sie Ihre bevorzugte Methode wählen oder das Gewicht für Präzision und das Volumen für Bequemlichkeit verwenden können."
+    },
+    {
+      "q": "Kann ich den Rezeptskalierer für nicht-lebensmittelbezogene Rezepte verwenden?",
+      "a": "Absolut. Dieselben Skalierungsprinzipien gelten für jede rezeptähnliche Mischung, bei der Sie Mengen proportional anpassen müssen. Dazu gehören das Mischen von Farben, das Zubereiten von Cocktails, das Herstellen von Reinigungslösungen, das Mischen von Gartenerde oder Dünger, das Verdünnen von Konzentraten und sogar das Hochskalieren von Bastelrezepten wie Seifenherstellung, Kerzenherstellung oder Schleim. Immer wenn Sie eine Reihe von Proportionen haben, die beibehalten werden müssen, während die Gesamtmenge geändert wird, erledigt der Rezeptskalierer die Mathematik für Sie."
+    }
+  ],
+  "keywords": [
+    "Rezeptskalierer",
+    "Rezeptumrechner",
+    "Zutaten-Skalierer",
+    "Rezeptrechner",
+    "Rezept skalieren",
+    "Kochmaßumrechner",
+    "Rezeptmultiplikator",
+    "Portionsgrößenumrechner",
+    "Metrisch in Imperial für Kochrezepte",
+    "Rezeptanpassung",
+    "Küchenrechner",
+    "Rezeptmesswerkzeug",
+    "Rezeptskalierer",
+    "Doppelrezeptrechner",
+    "Rezept-Halbierungswerkzeug"
+  ],
+  "disclaimer": "Skalierungsberechnungen sind mathematische Schätzungen und berücksichtigen nicht alle Kochvariablen wie Pfannengröße, Hitzeverteilung und Verdunstungsraten. Würzanpassungen sind Vorschläge – immer abschmecken und nach eigenem Geschmack anpassen.",
+  "examples": [
+    {
+      "input": "Original: 4 Portionen, Ziel: 2 Portionen, Rezept: 200 g Mehl, 2 Eier, 100 ml Milch",
+      "calculation": "Verhältnis: 2/4 = 0,5. Mehl: 200×0.5=100 g, Eier: 2×0.5=1, Milch: 100×0.5= 50 ml",
+      "result": "100 g Mehl, 1 Ei, 50 ml Milch"
+    },
+    {
+      "input": "Original: 6 Portionen, Ziel: 12 Portionen, Rezept: 300 g Nudeln, 400 g Tomaten",
+      "calculation": "Verhältnis: 12/6 = 2. Nudeln: 300×2=600 g, Tomaten: 400×2=800 g",
+      "result": "600 g Nudeln, 800 g Tomaten"
+    }
+  ]
+}

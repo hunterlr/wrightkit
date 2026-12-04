@@ -1,0 +1,61 @@
+{
+  "title": "API-Tester",
+  "intro": "API Tester ist ein kostenloses, browserbasiertes Tool, mit dem Sie HTTP-Anfragen an jeden REST-API-Endpunkt senden können, ohne Software zu installieren. Unabhängig davon, ob Sie einen Backend-Service debuggen, eine Drittanbieter—API überprüfen oder ein Prototyping für eine Webhook—Integration erstellen, mit diesem Tool haben Sie die volle Kontrolle über die Anforderungs-URL, die Methode, die Header, die Abfrageparameter, den Anforderungstext und die Authentifizierung - alles über eine saubere Weboberfläche. Die Antwort wird mit dem vollständigen HTTP-Statuscode, den Antwortheadern und dem Textkörperinhalt in einer formatierten, übersichtlichen Ansicht zurückgegeben. Es unterstützt alle gängigen HTTP-Methoden, einschließlich GET, POST, PUT, PATCH, DELETE, HEAD und OPTIONS. Sie können Daten als JSON-, XML-, Formulardaten oder Rohtext senden und sogar für nächtliche Debugging-Sitzungen zwischen hellen und dunklen Themen wechseln. Kein Konto erforderlich, keine Daten auf unseren Servern gespeichert — alles läuft clientseitig in Ihrem Browser, um Datenschutz und Geschwindigkeit zu gewährleisten.",
+  "whatIs": "API Tester ist ein webbasierter HTTP-Client, der die Kernfunktionalität von Tools wie Postman oder Insomnia nachahmt, aber vollständig in Ihrem Browser läuft. Sie müssen nichts herunterladen oder ein Konto erstellen.\n\nIn der modernen Webentwicklung ist das Testen von APIs eine tägliche Routine. Möglicherweise müssen Sie überprüfen, ob Ihr Authentifizierungs-Endpunkt das korrekte JSON zurückgibt, ob die API eines Partners antwortet, oder während der Entwicklung schnell iterieren, ohne eine lokale Testumgebung einzurichten.\n\nDieses Tool unterstützt alle HTTP-Methoden:\n- GET: Daten von einem Endpunkt abrufen\n- POST: Daten senden, um Ressourcen zu erstellen\n- PUT: vorhandene Ressourcen ersetzen\n- PATCH: Ressourcen teilweise aktualisieren\n- DELETE: Ressourcen entfernen\n- HEAD: nur Header abrufen\n- OPTIONS: erlaubte Methoden ermitteln\n\nSie können Header anpassen (Content-Type, Authorization, benutzerdefinierte Header), Abfrageparameter hinzufügen, Zeitüberschreitungen für Anfragen festlegen und zwischen den Formaten für den Anforderungstext wechseln (JSON, XML, form-urlencoded, Klartext, Rohbinärdaten). Das Antwortfeld zeigt Ihnen den HTTP-Statuscode mit Farbcodierung (grün für 2xx, gelb für 3xx, rot für 4xx/5xx), die Antwortzeit in Millisekunden, die Antwortgröße und die vollständigen Header.\n\nBeispiel JSON-POST-Body:\n{\n  \"username\": \"test@example.com\",\n  \"action\": \"create\",\n  \"payload\": { \"items\": [1, 2, 3] }\n}\n\nDie gesamte Verarbeitung erfolgt lokal in Ihrem Browser — Ihre API-Schlüssel und Anfragedaten verlassen niemals Ihren Rechner, was Sicherheit und Datenschutz gewährleistet.",
+  "howToUse": [
+    "Geben Sie die vollständige API-URL in die Adressleiste ein (z.B. https://api.example.com/v1/users). Stellen Sie sicher, dass Sie das Protokoll (https://) sowie alle Pfadsegmente oder Abfrageparameter angeben, die Sie benötigen.",
+    "Wählen Sie die HTTP-Methode aus dem Dropdown-Menü auf der linken Seite der URL-Leiste. Wählen Sie je nach der auszuführenden Aktion zwischen GET, POST, PUT, PATCH, DELETE, HEAD oder OPTIONS.",
+    "Navigieren Sie zum Reiter 'Headers' und fügen Sie alle erforderlichen HTTP-Header hinzu. Häufige Beispiele sind 'Content-Type: application/json', 'Authorization: Bearer YOUR_TOKEN' oder benutzerdefinierte Header wie 'X-API-Key: your-key-here'.",
+    "Wenn Ihre Anfrage einen Body erfordert (POST, PUT, PATCH), klicken Sie auf den Tab 'Body' und wechseln Sie den Formattyp. Geben Sie Ihre Anfrage-Payload ein — fügen Sie JSON für APIs ein, die JSON erwarten, Formulardaten für traditionelle Endpunkte oder Rohtext für jeden anderen Inhaltstyp.",
+    "Klicken Sie auf die Schaltfläche 'Senden', um die Anfrage auszuführen. Warten Sie, bis die Antwort im unteren Bereich erscheint – Sie sehen den HTTP-Statuscode, die Antwortzeit, die Antwortgröße, den formatierten Antworttext und alle Antwortheader.",
+    "Überprüfen Sie die Antwort, ändern Sie bei Bedarf Parameter, und klicken Sie auf die Schaltflächen 'Kopieren' oder 'Herunterladen', um die Antwortdaten zur späteren Referenz oder zum Teilen mit Ihrem Team zu speichern."
+  ],
+  "faq": [
+    {
+      "q": "Welche HTTP-Methoden werden von diesem API-Tester unterstützt?",
+      "a": "Das Tool unterstützt alle standardmäßigen HTTP-Methoden, darunter GET, POST, PUT, PATCH, DELETE, HEAD und OPTIONS. Sie können jede davon aus dem Methoden-Dropdown neben der URL-Eingabe auswählen. Dies deckt praktisch alle API-Interaktionsmuster ab, die Ihnen bei REST-APIs, GraphQL-Endpunkten (über POST) und Webhook-Testszenarien begegnen."
+    },
+    {
+      "q": "Kann ich authentifizierte Anfragen mit Bearer-Tokens oder API-Schlüsseln senden?",
+      "a": "Ja, absolut. Sie können jeden benutzerdefinierten Header hinzufügen, einschließlich 'Authorization: Bearer YOUR_TOKEN' oder 'X-API-Key: YOUR_KEY'. Das Header-Panel akzeptiert jedes Schlüssel-Wert-Paar und funktioniert daher mit Basic-Auth-Headern, benutzerdefinierten Authentifizierungsschemata und sogar Cookies. Stellen Sie nur sicher, dass Sie Ihre Tokens sorgfältig behandeln – da dies clientseitig ausgeführt wird, verbleiben sie auf Ihrem Rechner und werden niemals an unsere Server übertragen."
+    },
+    {
+      "q": "Funktioniert es mit APIs, die XML, CSV oder Binärdaten zurückgeben?",
+      "a": "Das Tool erkennt und formatiert JSON-Antworten automatisch und übersichtlich mit Syntax-Hervorhebung und einklappbaren Abschnitten. Bei XML-Antworten wird eine grundlegende Formatierung angezeigt. Binäre Antworten wie Bilder oder PDFs werden als Rohdaten angezeigt oder können direkt heruntergeladen werden. Wenn Sie Datei-Uploads testen müssen, können Sie den Body-Typ auf Form-Daten umstellen und Dateien von Ihrem lokalen System anhängen."
+    },
+    {
+      "q": "Welche Datenformate kann ich im Anforderungstext (Body) senden?",
+      "a": "Sie können JSON (mit Syntax-Hervorhebung), XML, URL-kodierte Formulardaten, Klartext oder rohe Binärdaten senden. Wechseln Sie zwischen den Formaten über den Body-Typ-Auswahl. Für POST-Anfragen an moderne REST-APIs ist JSON das gängigste Format. Für ältere APIs oder Formularübermittlungen verwenden Sie URL-kodierte Formulardaten. Für Datei-Uploads nutzen Sie die Option multipart/form-data."
+    },
+    {
+      "q": "Sind meine Daten und mein API-Schlüssel bei Verwendung dieses Tools sicher?",
+      "a": "Ja, vollkommen. Das gesamte Tool läuft clientseitig in Ihrem Browser mit JavaScript. Es werden niemals Anfragedaten, Header, API-Schlüssel oder Antworten an unsere Server gesendet. Ihre Anmeldeinformationen und Testdaten verbleiben vollständig auf Ihrem lokalen Rechner. Wir speichern keine Protokolle, Cookies oder Sitzungsdaten. Es ist genauso sicher wie das Testen von APIs von Ihrem eigenen Terminal aus, jedoch mit einer visuellen Oberfläche."
+    }
+  ],
+  "keywords": [
+    "API-Tester",
+    "REST-API",
+    "HTTP-Test",
+    "API-Test"
+  ],
+  "seoTitle": "API-Tester — Testen Sie REST-APIs kostenlos online",
+  "seoDescription": "Testen Sie REST-APIs direkt von Ihrem Browser aus. Senden Sie GET-, POST-, PUT- und DELETE-Anforderungen mit benutzerdefinierten Headern und Textteilen.",
+  "seoKeywords": "API-Tester, REST-API-Test, API-Testen online, HTTP-Client, Postboten-Alternative, API-Anfrage-Test",
+  "examples": [
+    {
+      "input": "GET https://api.github.com/users/octocat",
+      "calculation": "HTTP-GET senden → JSON-Antwort parsen → Status, Header, Body anzeigen",
+      "result": "200 OK | Login: octocat | Name: The Octocat | Öffentliche Repos: 8"
+    },
+    {
+      "input": "POST https://httpbin.org/post mit JSON-Body {name:test}",
+      "calculation": "Content-Type: application/json setzen → POST-Body → Antwort parsen",
+      "result": "200 OK | Gibt {name: test} mit Anfragemetadaten zurück"
+    },
+    {
+      "input": "PUT https://httpbin.org/put mit Authorization-Header",
+      "calculation": "Bearer-Token anhängen → PUT-Anfrage → Antwort validieren",
+      "result": "200 OK | Bestätigt Ressourcenaktualisierung mit ETag"
+    }
+  ]
+}

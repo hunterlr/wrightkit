@@ -1,0 +1,64 @@
+{
+  "title": "EMV-Rechner",
+  "seoTitle": "EMV-Rechner",
+  "quickAnswer": "Kreditsumme, Jahreszins und Laufzeit eingeben und monatliche Rate (EMI), Gesamtzinsen und den vollständigen Tilgungsplan sehen. Für Immobilien-, Auto- und Privatkredite.",
+  "seoDescription": "Berechnen Sie sofort Ihren monatlichen EMI für Wohnungsbaudarlehen, Autokredite und Privatdarlehen.",
+  "seoKeywords": "EMI-Rechner, Darlehens-EMI-Rechner, Wohnungsbaudarlehen EMI, Autokredit EMI, persönliches Darlehen EMI, monatlicher Zahlungsrechner, EMI-Formel, Darlehensrückzahlungsplan, Tilgungsrechner, Zinsrechner, Darlehenslaufzeit, EMI-Trennung, Wohnungsbaudarlehensrechner, Fahrzeugdarlehen EMI, Bildungsdarlehen EMI, Kreditinseln vergleichen",
+  "intro": "Planen Sie einen Wohnungsbaudarlehen, Autokredit oder Privatkredit aufzunehmen und fragen Sie sich, wie Ihre monatliche Zahlung aussehen wird? Unser EMI-Rechner gibt Ihnen eine sofortige, genaue Aufschlüsselung Ihrer gleichgesetzten monatlichen Rate - keine Tabellenkalkulationen, keine manuelle Berechnung. Geben Sie einfach drei einfache Zahlen ein: Ihren Kreditbetrag, den Zinssatz und die Laufzeit. Innerhalb von Sekunden sehen Sie genau, wie viel Sie jeden Monat zahlen werden, wie viel Gesamtzins Sie über die Laufzeit des Darlehens berappen werden, und einen vollständigen Tilgungsplan, der zeigt, wie jede Zahlung Ihren Auftraggeber belastet. Egal, ob Sie Angebote verschiedener Kreditgeber vergleichen, Ihr monatliches Budget planen oder einfach nur neugierig auf das neue Auto sind, das Sie im Auge behalten haben, dieses Tool hilft Ihnen dabei, intelligentere Kreditentscheidungen mit reellen Zahlen zu treffen — nicht mit Vermutungen.",
+  "whatIs": "EMI steht für Equated Monthly Rate — der feste Betrag, den Sie Ihrem Kreditgeber jeden Monat zahlen, bis Ihr Kredit vollständig zurückgezahlt ist. Jede EMI-Zahlung besteht aus zwei Teilen: dem Kapital (dem ursprünglichen Betrag, den Sie geliehen haben) und den Zinsen (den Kreditkosten). Was EMI interessant macht, ist, wie sich diese Proportionen im Laufe der Zeit verändern. In den ersten Monaten geht ein größerer Teil Ihrer Zahlung in Richtung Zinsen; Wenn der Kapitalbetrag schrumpft, verringert mehr von jeder Zahlung den tatsächlichen Saldo. Dieses Muster wird als Amortisation bezeichnet, und wenn Sie es verstehen, können Sie durch strategische Vorauszahlungen erheblich Geld sparen.\n\nDie Standard-EMI-Formel, die jede Bank und jeder Kreditgeber verwendet, lautet:\n\nEMS = PXRX (1 + r) ^ n/((1 + r) ^ n - 1)\n\nWobei P = Hauptdarlehensbetrag, r = monatlicher Zinssatz (Jahreszins / 12/100), n = Darlehenslaufzeit in Monaten. Zum Beispiel ergibt ein Wohnungsbaudarlehen in Höhe von 200.000 USD zu 7,5% Jahreszins für 20 Jahre (240 Monate) r = 0,00625 und führt zu einem EMI von ungefähr 1.611 USD. Die Gesamtrückzahlung würde 386.640 USD betragen - was bedeutet, dass Sie über zwei Jahrzehnte 186.640 USD an reinen Zinsen zahlen würden. Aus diesem Grund können Sie bereits durch eine geringfügige Senkung des Zinssatzes oder eine geringfügige Erhöhung des EMI über die Laufzeit des Darlehens Zehntausende einsparen.",
+  "howToUse": [
+    "Geben Sie den Gesamtkreditbetrag ein, den Sie ausleihen möchten (z. B. 250.000 USD für ein Eigenheim oder 15.000 USD für ein Auto)",
+    "Geben Sie den von Ihrem Kreditgeber angebotenen jährlichen Zinssatz ein (z. B. 7,5% - überprüfen Sie den genauen Zinssatz in Ihrem Kreditangebotsschreiben)",
+    "Wählen Sie die Darlehenslaufzeit in Monaten oder Jahren (gängige Optionen: 5, 10, 15, 20 oder 25 Jahre für Häuser; 1-5 Jahre für Fahrzeuge)",
+    "Klicken Sie auf Berechnen, um Ihren genauen monatlichen EMI, die gesamten aufgelaufenen Zinsen und den fälligen Gesamtbetrag zu sehen",
+    "Überprüfen Sie den detaillierten Tilgungsplan — er zeigt Monat für Monat, wie viel von jeder Zahlung an Kapital vs. Zinsen fließt",
+    "Probieren Sie verschiedene Szenarien aus: Erhöhen Sie die Laufzeit, um einen niedrigeren EMI zu sehen (aber mehr Gesamtzinsen), oder fügen Sie einen Vorauszahlungsbetrag hinzu, um zu sehen, wie viele Monate Sie sparen"
+  ],
+  "faq": [
+    {
+      "q": "Wie wird EMI berechnet? Was ist die genaue Formel, die Banken verwenden?",
+      "a": "Banken verwenden die Standardamortisationsformel: EMI = P x r x (1 + r) ^ n / ((1 + r) ^ n - 1), wobei P der Kapitalbetrag ist, r der monatliche Zinssatz ist (Jahreszins geteilt durch 12 und dann durch 100, um eine Dezimalstelle zu erhalten) und n die Gesamtzahl der monatlichen Zahlungen ist. Zum Beispiel ergibt ein Darlehen von 100.000 USD zu 8% Jahreszins für 5 Jahre (60 Monate) r = 0,00667, was zu einem EMI von etwa 2.028 USD führt. Die Gesamtrückzahlung würde 121.680 USD betragen, was bedeutet, dass 21.680 USD für Zinsen verwendet werden. Online-Rechner und die PMT-Funktion von Excel verwenden dieselbe Formel."
+    },
+    {
+      "q": "Kann ich mein Darlehen im Voraus bezahlen? Spart mir die Vorauszahlung tatsächlich Geld?",
+      "a": "Ja, die meisten Kreditgeber erlauben Vorauszahlung, und es kann Ihnen eine erhebliche Menge an Zinsen sparen. Wenn Sie eine Vorauszahlung leisten, fließt der Betrag direkt in die Reduzierung Ihres Kapitalbetrags. Da die Zinsen auf den verbleibenden Kapitalbetrag berechnet werden, bedeutet ein niedrigerer Saldo, dass jeden Monat weniger Zinsen anfallen. Bei einem Darlehen von 200.000 USD zu 7,5% über 20 Jahre könnte beispielsweise eine einmalige Vorauszahlung von 20.000 USD zu Beginn der Darlehenslaufzeit etwa 35.000 bis 40.000 USD an Gesamtzinsen einsparen und Ihre Amtszeit um 2-3 Jahre verkürzen. Einige Kreditgeber berechnen jedoch eine Vorfälligkeitsentschädigung (in der Regel 1-3% des vorausbezahlten Betrags). Überprüfen Sie daher immer Ihren Kreditvertrag, bevor Sie zusätzliche Zahlungen leisten."
+    },
+    {
+      "q": "Welche drei Faktoren beeinflussen mein EMI am meisten?",
+      "a": "Ihr EMI wird durch drei Variablen bestimmt: den Darlehensbetrag (Kapitalbetrag), den Zinssatz und die Laufzeit. Der Kreditbetrag hat einen direkten proportionalen Effekt - leihen Sie sich 20% mehr, zahlen Sie jeden Monat ungefähr 20% mehr. Der Zinssatz hat einen Zinseszinseffekt: Eine scheinbar kleine Differenz von 0,5% bei einem 20-jährigen Wohnungsbaudarlehen kann sich auf Zehntausende zusätzliche Zinsen summieren. Die Amtszeit hat eine umgekehrte Beziehung: Längere Amtszeit bedeutet niedrigere monatliche Emissionen, aber dramatisch mehr Gesamtzins. Zum Beispiel kostet ein Darlehen von 100.000 USD zu 8% etwa 2.028 USD / Monat für 5 Jahre (Gesamtzins 21.680 USD) gegenüber 955 USD / Monat für 10 Jahre (Gesamtzins 46.600 USD). Eine Verdoppelung der Amtszeit halbiert die Gesamtzinsen nicht — sie verdoppelt sie mehr als."
+    },
+    {
+      "q": "Soll ich eine kürzere oder längere Darlehenslaufzeit wählen?",
+      "a": "Dies hängt von Ihrem monatlichen Budget und Ihren finanziellen Zielen ab. Eine kürzere Amtszeit bedeutet höhere monatliche Emissionen, aber Sie zahlen insgesamt weitaus weniger Zinsen und besitzen Ihr Vermögen früher. Eine längere Amtszeit hält die monatlichen Zahlungen überschaubar, aber Sie zahlen über die Laufzeit des Darlehens deutlich mehr. Eine gute Faustregel: Halten Sie Ihre gesamten EMIs (alle Kredite zusammen) unter 40-50% Ihres monatlichen Einkommens zum Mitnehmen. Wenn Sie sich bequem höhere Zahlungen leisten können, wählen Sie die kürzeste Amtszeit, die Sie verwalten können — die Zinsersparnisse sind erheblich. Wenn der Cashflow knapp ist, entscheiden Sie sich für eine längere Amtszeit und leisten Sie regelmäßige Vorauszahlungen, wenn Sie über zusätzliche Mittel verfügen."
+    },
+    {
+      "q": "Wie genau ist dieser EMI-Rechner im Vergleich zu den Zahlen meiner Bank?",
+      "a": "Dieser Rechner verwendet genau die gleiche mathematische Formel, die Banken verwenden, sodass die EMI-Kernzahl genau übereinstimmen sollte. Kleine Unterschiede können sich daraus ergeben, wie einzelne Kreditgeber mit Bearbeitungsgebühren umgehen, Rundungskonventionen oder ob sie ein 360-Tage-vs. 365-Tage-Jahr für die tägliche Zinsberechnung verwenden. Einige Banken fügen dem EWI auch Versicherungsprämien oder Verwaltungsgebühren hinzu. Für die genaueste Zahl, überprüfen Sie den Tilgungsplan Ihres Darlehensvertrags, aber dieser Rechner gibt Ihnen eine zuverlässige Schätzung innerhalb von $ 1- $ 5 der Banknummer für typische Kreditprodukte."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen festverzinslichen und variabel verzinslichen EMI?",
+      "a": "Bei einem festverzinslichen Darlehen bleibt Ihr Zinssatz während der gesamten Amtszeit gleich, sodass sich Ihr EMI nie ändert — dies macht die Budgetierung vorhersehbar, aber Sie könnten es verpassen, wenn die Marktzinsen sinken. Bei einem variabel verzinslichen Darlehen (auch variabler oder variabler Zinssatz genannt) kann die Bank den Zinssatz je nach Marktbedingungen ändern, was bedeutet, dass sich Ihr EMI oder Ihre Amtszeit während des Darlehens erhöhen oder verringern kann. In einem Umfeld steigender Zinsen könnten variabel verzinsliche Kreditnehmer einen Anstieg ihres EMI um 10-25% erleben. Die meisten Wohnungsbaudarlehen sind heute variabel verzinslich. Verwenden Sie diesen Rechner mit der aktuellen Rate, aber bauen Sie einen Puffer von 1-2 Prozentpunkten ein, um Ihr Worst-Case-EMI-Szenario zu sehen."
+    }
+  ],
+  "disclaimer": "Dieser EMI-Rechner liefert Schätzungen basierend auf Standard-Amortisationsformeln. Die tatsächlichen EMI-Beträge können je nach den spezifischen Bedingungen, Bearbeitungsgebühren, Versicherungsanforderungen, Versicherungsprämien und Rundungskonventionen Ihres Kreditgebers variieren. Die angegebenen Zahlen stellen keine Finanzberatung oder ein Kreditangebot dar. Bitte konsultieren Sie einen qualifizierten Finanzberater und Ihr Kreditinstitut für genaue Berechnungen, bevor Sie Kreditentscheidungen treffen.",
+  "keywords": [
+    "EMV-Rechner",
+    "darlehen EWI",
+    "rechner für Wohnungsbaudarlehen",
+    "autokredit EMI",
+    "persönliches Darlehen EMI",
+    "Verzinsung",
+    "darlehensrückzahlung",
+    "Abschreibung",
+    "EMI-Formel",
+    "EMI-Trennung",
+    "monatlicher Zahlungsrechner",
+    "laufzeit des Darlehens",
+    "Zinssatz",
+    "finance calculator",
+    "kreditplanung",
+    "vorauszahlungsrechner",
+    "fester vs. variabler Zinssatz",
+    "Kreditvergleich"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Aktienbonus- und Rechtekalkulator",
+  "seoTitle": "Aktienbonus- und Rechtekalkulator",
+  "seoDescription": "Berechnen Sie sofort die Auswirkungen von Gratisaktien, Bezugsrechtsemissionen und den Ex-Bezugsrechtskurs. Kostenloser Aktienverteilungsrechner für Anleger.",
+  "intro": "Wenn Ihr Unternehmen Aktienboni, Restricted Stock Units oder aktienbasierte Vergütung als Teil Ihres Pakets anbietet, haben Sie es mit einer Form der Bezahlung zu tun, die unglaublich wertvoll sein kann, aber auch mit Sperrfristen, steuerlichen Auswirkungen und Marktrisiken verbunden ist, die Ihr reguläres Gehalt nicht hat. Ein Aktienbonusrechner hilft Ihnen zu verstehen, was Ihre Aktienzuwendungen heute wert sind, wie viel sie bei verschiedenen zukünftigen Kursen wert sein könnten und was Sie nach Steuern tatsächlich erhalten, wenn sie übertragen werden oder Sie sie ausüben. Ganz gleich, ob Sie eine Aktienzuwendung für Neueinstellungen bewerten, entscheiden, ob Sie Aktien nach der Übertragung halten oder verkaufen, oder Ihre Steuerstrategie für ein großes Übertragungsereignis planen – dieses Tool liefert konkrete Zahlen für das, was sonst verwirrend wirken kann. Es behandelt RSUs, Aktienoptionen, Mitarbeiteraktienkaufpläne und Performance-Aktien und zeigt den Wert vor und nach Steuern, sodass Sie fundierte Entscheidungen über Ihre aktienbasierte Vergütung treffen können.",
+  "whatIs": "Ein Aktienbonus-Rechner schätzt den aktuellen und zukünftigen Wert von Aktienvergütungen, darunter Restricted Stock Units, Incentive Stock Options, Non-Qualified Stock Options und Aktien aus Mitarbeiteraktienkaufplänen. Bei RSUs ist der Wert einfach: Wenn die Aktien unverfallbar werden, werden sie als normales Einkommen auf Basis des fairen Marktwerts der Aktie zum Zeitpunkt der Unverfallbarkeit besteuert. Wenn Sie 100 RSUs erhalten und der Aktienkurs bei Unverfallbarkeit bei 50 $ pro Aktie liegt, haben Sie ein steuerpflichtiges Einkommen von 5.000 $, das möglicherweise mit Ihrem marginalen Bundessteuersatz von 22 bis 32 Prozent zuzüglich staatlicher Steuern und Lohnsteuern besteuert wird. Nach Steuern könnte Ihr Nettowert je nach Ihrer Steuersituation bei etwa 3.200 bis 3.500 $ liegen. Bei Aktienoptionen ist die Berechnung anders. Incentive Stock Options bieten potenziell eine günstige steuerliche Behandlung, wenn Sie sie für den erforderlichen Zeitraum halten, während Non-Qualified Stock Options bei Ausübung mit den normalen Einkommensteuersätzen besteuert werden. Die Differenz zwischen dem Ausübungspreis und dem Marktpreis bei Ausübung ist Ihr steuerpflichtiger Gewinn. Der Rechner berücksichtigt den Ausübungspreis, den aktuellen Marktpreis, die Anzahl der Aktien, den Unverfallbarkeitsplan, das erwartete Aktienkurswachstum, die Steuersätze und ob es sich um ISOs oder NSOs handelt. Er zeigt Ihnen den Break-Even-Aktienkurs, bei dem die Ausübung rentabel wird, den Gewinn nach Steuern bei verschiedenen Kursniveaus und die Auswirkungen unterschiedlicher Verkaufsstrategien. Für jemanden mit 1.000 Optionen zu einem Ausübungspreis von 20 $ und einem aktuellen Aktienkurs von 45 $ beträgt die Vorsteuerdifferenz 25 $ pro Aktie oder insgesamt 25.000 $. Nach Steuern bei einem kombinierten Satz von 40 Prozent lägen die Nettoerlöse bei sofortiger Ausübung und Verkauf bei etwa 15.000 $.",
+  "howToUse": [
+    "Wählen Sie die Art der Aktienvergütung, die Sie haben, wie z. B. RSUs, Incentive Stock Options, Non-Qualified Stock Options oder ESPP-Aktien.",
+    "Geben Sie die Anzahl der gewährten Aktien oder Einheiten, den Gewährungspreis oder Ausübungspreis und den aktuellen Marktpreis der Aktie ein.",
+    "Geben Sie Ihren Vesting-Zeitplan ein, einschließlich der gesamten Vesting-Dauer, wie viel bereits unverfallbar geworden ist, und etwaige Sperrfristen vor Beginn des Vestings.",
+    "Geben Sie Ihre geschätzten Steuersätze an, einschließlich der Bundeseinkommensteuer, der staatlichen Einkommensteuer und der Lohnsteuer, die bei der Ausübung von Aktien oder Optionen anfallen.",
+    "Überprüfen Sie den aktuellen Wert zum heutigen Preis, den prognostizierten Wert bei verschiedenen zukünftigen Aktienkursen, Steuerschätzungen und den Nettoertrag nach Steuern."
+  ],
+  "faq": [
+    {
+      "q": "Wie werden RSUs kontrolliert, wenn sie unverfallbar werden?",
+      "a": "RSUs werden im Jahr der Unverfallbarkeit als normales Einkommen besteuert, basierend auf dem fairen Marktwert der Aktien zum Zeitpunkt der Unverfallbarkeit. Ihr Arbeitgeber ist verpflichtet, Steuern einzubehalten, oft indem er einen Teil der Aktien verkauft, um die Steuerpflicht zu decken – dies wird als Sell-to-Cover bezeichnet. Der einbehaltene Betrag deckt in der Regel den ergänzenden Bundessteuereinbehalt von 22 Prozent, die Sozialversicherung (Social Security) bis zur Beitragsbemessungsgrenze, Medicare sowie anwendbare staatliche Steuern ab. Liegt Ihr tatsächlicher Steuersatz über dem ergänzenden Einbehaltssatz, kann es sein, dass Sie bei Abgabe Ihrer Steuererklärung zusätzliche Steuern nachzahlen müssen."
+    },
+    {
+      "q": "Was passiert mit meinen Aktienoptionen, wenn ich das Unternehmen verlasse?",
+      "a": "Wenn Sie ein Unternehmen verlassen, verfallen Ihre nicht unverfallbaren Optionen in der Regel sofort. Ihre unverfallbaren Optionen haben normalerweise ein begrenztes Ausübungsfenster, oft 90 Tage ab Ihrem Austrittsdatum, nach dem sie wertlos verfallen. Daher ist es wichtig, Ihren Vesting-Zeitplan zu verstehen und entsprechend zu planen. Wenn Sie eine beträchtliche Anzahl unverfallbarer Optionen mit innerem Wert besitzen, müssen Sie entscheiden, ob Sie sie vor Ablauf des Fensters ausüben möchten, was Bargeld erfordert, um den Ausübungspreis und möglicherweise eine hohe Steuerrechnung zu bezahlen."
+    },
+    {
+      "q": "Sollte ich meine RSUs verkaufen, sobald sie unverfallbar werden, oder sie behalten?",
+      "a": "Dies hängt von Ihrer finanziellen Situation, Ihrer Einschätzung der Unternehmensaktie und Ihrer Risikotoleranz ab. Ein sofortiger Verkauf nach dem Unverfallbarkeitsstichtag wandelt die Aktien in Bargeld um und eliminiert das Risiko eines Kursrückgangs. Wenn Sie jedoch glauben, dass die Aktie deutlich an Wert gewinnen wird, könnte das Halten zu höheren Gewinnen führen. Das Risiko besteht darin, dass die Aktie eines einzelnen Unternehmens volatil sein kann, und wenn zu viel Ihres Nettovermögens in Arbeitgeberaktien konzentriert ist, leiden sowohl Ihr Arbeitsplatz als auch Ihre Investitionen, wenn das Unternehmen in Schwierigkeiten gerät. Viele Finanzberater empfehlen, durch den Verkauf von RSUs zum Zeitpunkt des Unverfallbarkeitsstichtags zu diversifizieren."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen ISOs und NSOs?",
+      "a": "Anreizaktienoptionen können für eine steuerliche Vorzugsbehandlung in Frage kommen, bei der der Spread bei Ausübung nicht als normales Einkommen besteuert wird, sondern stattdessen der Kapitalertragssteuer unterliegt, wenn Sie die Aktien schließlich verkaufen, vorausgesetzt, Sie halten eine Haltefrist von mindestens einem Jahr ab Ausübung und zwei Jahren ab Gewährung ein. Nicht qualifizierte Aktienoptionen sind für diese Behandlung nicht geeignet, und der Spread bei Ausübung wird im Ausübungsjahr als normales Einkommen sowie Lohnsteuern besteuert. ISOs können auch die alternative Mindeststeuer auslösen, was die Steuerplanung erschwert. Daher ist es ratsam, Ihre spezifische Situation mit einem Steuerberater zu modellieren."
+    },
+    {
+      "q": "Wie funktionieren Mitarbeiteraktienkaufpläne und welchen Wert haben sie?",
+      "a": "ESPPs ermöglichen es Ihnen, Unternehmensaktien mit einem Rabatt zu erwerben, der in der Regel 5 bis 15 Prozent unter dem Marktpreis liegt, durch Gehaltsabzüge über einen Angebotszeitraum. Der Wert ergibt sich aus dem sofortigen Rabatt, und je nach Planstruktur kann es eine Rückblickfunktion geben, die Ihren Kauf auf Basis des niedrigeren der Start- oder Schlussaktienkurse während des Angebotszeitraums bewertet. Der Rabattanteil wird in der Regel als normales Einkommen besteuert, während jeder zusätzliche Gewinn über den Rabatt hinaus beim Verkauf als Kapitalertrag besteuert wird. ESPPs stellen oft eine der renditestärksten und risikoärmsten Komponenten der Aktienvergütung dar."
+    }
+  ],
+  "disclaimer": "Dieser Rechner liefert Schätzungen nur zu Informationszwecken und sollte nicht als Finanz-, Steuer- oder Anlageberatung betrachtet werden. Tatsächliche Werte der Aktienvergütung, steuerliche Auswirkungen und Marktergebnisse variieren erheblich. Aktienkurse schwanken und vergangene Wertentwicklungen sind keine Garantie für zukünftige Ergebnisse. Bitte konsultieren Sie qualifizierte Finanzberater und Steuerfachleute für eine persönliche Beratung.",
+  "keywords": [
+    "Aktienbonusrechner",
+    "Bezugsrechtsrechner",
+    "Gratisaktienrechner",
+    "Ex-Bezugsrechts-Preisrechner",
+    "Aktienverteilungsrechner",
+    "Eigenkapitalverwässerungsrechner",
+    "Scrip-Dividenden-Rechner",
+    "Aktiensplit-Auswirkungsrechner",
+    "Aktionärsbonusrechner",
+    "Kapitalisierungsemissions-Rechner",
+    "Bezugsrechtsrechner",
+    "Bonusaktienverhältnis-Rechner",
+    "Aktienkurs nach der Emission",
+    "Aktiendividenden-Rechner",
+    "Marktwert ex Bezugsrecht",
+    "Auswirkungen der Bonusaktienemission",
+    "Anlageportfolio-Rechner",
+    "Eigenkapitalrestrukturierungstool"
+  ]
+}

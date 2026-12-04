@@ -1,0 +1,49 @@
+{
+  "title": "Image Color Palette",
+  "seoTitle": "Image Color Palette",
+  "seoDescription": "Free online image color palette tool - extract dominant colors from any image. Click-to-pick, HEX/RGB/HSL values.",
+  "seoKeywords": "image color palette, color picker from image, extract colors, dominant colors, Canvas API",
+  "intro": "Extract dominant colors from images with our free online Image Color Palette tool. Click on any part of an image to get instant color values in HEX, RGB, and HSL formats. Generate a complete palette of dominant colors.",
+  "whatIs": "Image Color Palette analyzes images to extract dominant colors and individual pixel colors. Using click-to-pick, you get precise color values from any point. Auto-generates a palette of the most frequent colors.",
+  "howToUse": [
+    "Open the Image Color Palette tool in your browser.",
+    "Upload your image.",
+    "Click anywhere on the image to pick a color.",
+    "View picked color in HEX, RGB, and HSL.",
+    "Generate an auto palette of dominant colors."
+  ],
+  "faq": [
+    {
+      "q": "How does color extraction work?",
+      "a": "Uses Canvas API to read pixel data and convert RGBA to HEX/RGB/HSL."
+    },
+    {
+      "q": "How many colors in the palette?",
+      "a": "Default 8 dominant colors, adjustable from 4 to 16."
+    },
+    {
+      "q": "Can I copy color values?",
+      "a": "Yes, click any swatch to copy HEX to clipboard."
+    }
+  ],
+  "keywords": [
+    "image color palette",
+    "color picker from image",
+    "extract colors from photo",
+    "dominant colors",
+    "color palette generator",
+    "online image tool"
+  ],
+  "examples": [
+    {
+      "input": "Image: sunset.png (1920×1080)",
+      "calculation": "Extract dominant colors (k-means clustering)",
+      "result": "#FF6B35, #2E4057, #F7C331, #8FB8DE, #4C5C68"
+    },
+    {
+      "input": "Image: logo.png (512×512)",
+      "calculation": "Extract dominant colors (k-means clustering)",
+      "result": "#3366CC, #99CCFF, #0D47A1, #B3D4FF"
+    }
+  ]
+}

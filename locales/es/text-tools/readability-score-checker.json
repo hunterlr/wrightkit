@@ -1,0 +1,66 @@
+{
+  "title": "Verificador de puntuación de legibilidad",
+  "seoTitle": "Verificador de puntuación de legibilidad",
+  "seoDescription": "Verifique su puntaje de legibilidad del texto usando Flesch-Kincaid, Gunning Fog y otras fórmulas. Mejore su claridad de escritura al instante.",
+  "seoKeywords": "puntuación de legibilidad, flesch kincaid, niebla de artillería, comprobador de legibilidad, claridad de escritura, herramienta de nivel de lectura, legibilidad del texto",
+  "intro": "¿Qué tan fácil es leer y comprender realmente su escritura? La mayoría de las personas escriben a un nivel que es demasiado complejo para su audiencia o demasiado simple para su propósito. Este comprobador de puntuación de legibilidad analiza su texto y le dice exactamente qué nivel de lectura requiere. Calcula múltiples fórmulas establecidas (Facilidad de Lectura de Flesch, Nivel de grado de Flesch-Kincaid, Índice de SMOG e Índice de Legibilidad Automatizada ) para que obtenga una visión completa de la accesibilidad de su texto. Ya sea que esté escribiendo para una audiencia general, lectores académicos, niños o hablantes no nativos, conocer sus puntajes de legibilidad lo ayuda a ajustar su escritura para que coincida. Es uno de esos factores invisibles que separa la escritura que las personas realmente terminan de escribir de la escritura que abandonan a la mitad.",
+  "whatIs": "La puntuación de legibilidad utiliza fórmulas matemáticas para estimar qué tan difícil es entender un texto. Cada fórmula aborda el problema de manera diferente. La facilidad de lectura de Flesch usa una escala del 0 al 100 basada en la longitud promedio de las oraciones y las sílabas por palabra; las puntuaciones más altas significan una lectura más fácil. El nivel de grado de Flesch-Kincaid convierte esto en un grado escolar de los EE. UU., diciéndole qué nivel de educación necesita un lector. El Índice de SMOG se enfoca en palabras polisilábicas (tres o más sílabas) y se considera especialmente preciso para la escritura técnica y de salud. El Índice de legibilidad automatizado utiliza caracteres por palabra en lugar de sílabas, lo que lo hace más confiable para el análisis por computadora. Estas fórmulas se desarrollaron a través de la investigación sobre qué hace que el texto sea difícil o fácil de leer, validado en pruebas de comprensión. No miden la calidad de la escritura (un texto con una puntuación baja aún puede ser una excelente prosa académica), miden la accesibilidad. Usar los puntajes de legibilidad uno al lado del otro le brinda la imagen más clara: si todas las fórmulas coinciden en que su texto está en el nivel de octavo grado, puede confiar en esa evaluación.",
+  "howToUse": [
+    "Pegue el texto que desea analizar en el cuadro de entrada del comprobador de legibilidad.",
+    "Haga clic en el botón Analizar para calcular las puntuaciones de legibilidad en todas las fórmulas admitidas.",
+    "Revise sus puntajes en cada escala: Facilidad de lectura de Flesch, Nivel de grado de Flesch-Kincaid, SMOG y ARI.",
+    "Compare sus puntajes con su público objetivo: el contenido general generalmente apunta al nivel de octavo a noveno grado.",
+    "Identifique y simplifique oraciones complejas o palabras difíciles, luego vuelva a verificar para ver cómo mejoran sus puntajes."
+  ],
+  "faq": [
+    {
+      "q": "¿A qué fórmula de legibilidad debo prestar más atención?",
+      "a": "Depende de tu contexto. Para contenido web general, la facilidad de lectura de Flesch es la más ampliamente referenciada y tiene una escala simple del 0 al 100. Para material académico y educativo, el nivel de grado de Flesch-Kincaid se asigna a las calificaciones escolares, lo cual es intuitivo para los maestros. Para los materiales de salud, los defensores del SMOG recomiendan el lenguaje sencillo. La mejor práctica es mirar todas las partituras disponibles en lugar de fijarte en una, ya que cada una te dice algo ligeramente diferente sobre tu texto."
+    },
+    {
+      "q": "¿Qué es una buena puntuación de Facilidad de lectura de Flesch?",
+      "a": "Las puntuaciones entre 60 y 70 se consideran fáciles de entender para un adulto medio y son ideales para contenido general. Las de 70 a 80 son bastante sencillas y aptas para públicos amplios. Las inferiores a 50 indican una lectura bastante difícil, propia de material universitario. Las inferiores a 30 son muy difíciles y solo sirven para públicos académicos o especializados. Procura apuntar a 60-70 para la mayoría del contenido web, marketing y comunicaciones."
+    },
+    {
+      "q": "¿Una puntuación baja en legibilidad significa que mi escritura es mala?",
+      "a": "En absoluto. Las puntuaciones de legibilidad miden la accesibilidad, no la calidad. Un artículo de filosofía denso debería tener una puntuación baja: su audiencia espera un lenguaje complejo. Un libro para niños debe tener una puntuación alta; los lectores jóvenes necesitan palabras simples. El objetivo es hacer coincidir su puntaje con su audiencia y propósito. Una puntuación baja solo es un problema si su público objetivo no puede entender fácilmente su mensaje."
+    },
+    {
+      "q": "¿Puedo mejorar mi puntuación de legibilidad sin embrutecer mi contenido?",
+      "a": "Absolutamente. La mayoría de las mejoras en la legibilidad provienen de dividir oraciones largas en oraciones más cortas, eliminar la jerga innecesaria y usar la voz activa en lugar de la pasiva. Estos cambios hacen que su escritura sea más clara y directa sin reducir el contenido intelectual. La legibilidad se trata de eliminar las barreras para la comprensión, no de reducir la sofisticación de sus ideas."
+    },
+    {
+      "q": "¿Funcionan estas fórmulas para texto que no está en inglés?",
+      "a": "Las fórmulas estándar están calibradas para inglés y se basan en patrones de sílabas en inglés. Algunos se han adaptado para otros idiomas, pero es posible que los resultados no sean precisos para el texto en otros idiomas.  Las funciones básicas de conteo (longitud de la oración, recuento de palabras) son independientes del idioma, pero las puntuaciones interpretativas (niveles de grado, facilidad de lectura) deben usarse con precaución en textos que no estén en inglés."
+    }
+  ],
+  "keywords": [
+    "puntuación de legibilidad",
+    "flesch kincaid",
+    "índice de niebla de artillería",
+    "comprobador de nivel de lectura",
+    "herramienta claridad de escritura",
+    "legibilidad del texto",
+    "legibilidad del contenido",
+    "puntuación de facilidad de lectura",
+    "verificador de nivel de grado",
+    "análisis de escritura",
+    "fórmula de legibilidad",
+    "complejidad del texto",
+    "legibilidad de la audiencia",
+    "optimización de contenido",
+    "mejora de la escritura"
+  ],
+  "examples": [
+    {
+      "input": "Text: 500 words, avg sentence 22 words, avg syllable 1.8",
+      "calculation": "Flesch Reading Ease formula applied",
+      "result": "Score: 38/100 - College level, fairly difficult to read"
+    },
+    {
+      "input": "Text: 500 words, avg sentence 10 words, avg syllable 1.2",
+      "calculation": "Short sentences plus simple words equals high readability",
+      "result": "Score: 82/100 - 6th grade level, very easy to read"
+    }
+  ]
+}

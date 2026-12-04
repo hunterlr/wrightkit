@@ -1,0 +1,67 @@
+{
+  "title": "Cryptage et Décryptage de texte",
+  "seoTitle": "Cryptage et Décryptage de texte",
+  "seoDescription": "Outil gratuit de cryptage et de décryptage de texte en ligne. Cryptez du texte sensible avec une protection par mot de passe à l'aide du cryptage AES-256.",
+  "seoKeywords": "chiffrement de texte, déchiffrement de texte, chiffrement AES, texte protégé par mot de passe, message secret, chiffrement de texte en ligne, chiffrage de texte",
+  "intro": "Besoin de brouiller un message pour que seul le destinataire prévu puisse le lire? Cet outil de cryptage de texte vous permet d'encoder et de décoder du texte à l'aide de diverses méthodes de chiffrement. Des chiffrements César classiques au cryptage AES moderne, vous pouvez transformer un texte lisible en charabia qui n'a de sens qu'avec la bonne clé. Que vous enseigniez les bases de la cryptographie, créiez des jeux de réflexion, protégiez des notes sensibles ou que vous vous amusiez simplement à envoyer des messages secrets, cet outil rend le cryptage accessible sans aucune programmation. Entrez votre texte, choisissez un chiffre, fournissez une clé et obtenez une sortie chiffrée instantanée. Le décryptage fonctionne de la même manière en sens inverse-entrez le texte crypté avec la même clé pour récupérer l'original.",
+  "whatIs": "Le chiffrement de texte transforme le texte en clair lisible en texte chiffré illisible à l'aide d'algorithmes mathématiques et d'une clé. L'outil prend en charge plusieurs méthodes de cryptage à différents niveaux de sécurité. Le chiffre de César décale chaque lettre d'un nombre fixe de positions dans l'alphabet-simple à comprendre mais trivialement cassable. Le chiffrement de Vigenere utilise un mot-clé pour appliquer différentes quantités de décalage, ce qui le rend plus difficile à déchiffrer que César. L'encodage Base64 n'est pas un véritable cryptage, mais convertit le texte dans un format qui n'est pas lisible par l'homme sans décodage. AES (Advanced Encryption Standard) est un algorithme de chiffrement symétrique moderne utilisé dans le monde entier pour sécuriser les données -- il offre une réelle sécurité lorsqu'il est utilisé avec une clé forte. L'outil gère à la fois le cryptage (texte en clair en texte chiffré) et le décryptage (texte chiffré en texte clair). Pour des besoins de sécurité sérieux, utilisez toujours AES avec une clé forte générée aléatoirement. Les chiffrements plus simples sont parfaits pour l'apprentissage et les énigmes, mais n'offrent aucune protection réelle contre les attaquants déterminés.",
+  "howToUse": [
+    "Saisissez le texte que vous souhaitez chiffrer ou déchiffrer dans le champ de saisie.",
+    "Sélectionnez votre méthode de cryptage: chiffrement César, Vigenere, Base64 ou AES.",
+    "Entrez votre clé de chiffrement ou votre valeur de décalage en fonction de la méthode choisie.",
+    "Cliquez sur Chiffrer pour brouiller le texte ou Déchiffrer pour récupérer l'original.",
+    "Copiez la sortie et partagez-la - le destinataire a besoin de la même méthode et de la même clé pour déchiffrer."
+  ],
+  "faq": [
+    {
+      "q": "Le cryptage fourni par cet outil est-il sécurisé?",
+      "a": "Cela dépend de la méthode que vous choisissez. Le cryptage AES avec une clé forte est véritablement sécurisé et utilisé par les gouvernements et les banques. Les chiffrements César et Vigenere ne sont pas sécurisés - ils peuvent être cassés en quelques secondes par toute personne ayant des connaissances de base en cryptographie. Utilisez AES pour tout ce qui est sensible et traitez les chiffres classiques comme des outils éducatifs ou pour des énigmes amusantes."
+    },
+    {
+      "q": "Que se passe-t-il si je perds ma clé de chiffrement?",
+      "a": "Pour le chiffrement AES, la perte de la clé signifie que les données sont effectivement irrécupérables. Il n'y a pas de porte dérobée ou de clé principale. C'est par conception-un cryptage fort signifie que seul le détenteur de la clé peut déchiffrer. Pour des chiffrements simples comme César, vous pouvez essayer toutes les clés possibles (seulement 25 possibilités pour César) pour forcer brutalement le déchiffrement. Rangez toujours vos clés en toute sécurité."
+    },
+    {
+      "q": "Puis-je chiffrer du texte dans des langues autres que l'anglais?",
+      "a": "Les chiffres de César et de Vigenere fonctionnent mieux avec l'alphabet latin. Pour les autres scripts, Base64 et AES gèrent correctement tout texte Unicode. Si vous chiffrez du texte non anglais, utilisez AES pour de meilleurs résultats, car il fonctionne sur des octets plutôt que sur des jeux de caractères spécifiques."
+    },
+    {
+      "q": "Quelle est la différence entre l'encodage et le cryptage?",
+      "a": "L'encodage (comme Base64) transforme les données dans un format différent sans clé secrète - tout le monde peut les décoder. Le chiffrement nécessite une clé pour inverser la transformation, offrant une sécurité réelle. L'encodage est une question de représentation; le cryptage est une question de confidentialité. Ne comptez pas sur Base64 pour protéger les informations sensibles."
+    },
+    {
+      "q": "Puis - je l'utiliser pour le stockage des mots de passe?",
+      "a": "Non. Le stockage des mots de passe nécessite des algorithmes de hachage unidirectionnels( comme bcrypt ou Argon2), et non un cryptage réversible. Si vous pouvez déchiffrer un mot de passe, il en va de même pour un attaquant qui accède à votre système. Utilisez un hachage de mot de passe approprié pour toute application qui stocke les informations d'identification de l'utilisateur."
+    }
+  ],
+  "keywords": [
+    "chiffrement de texte",
+    "décrypter le texte",
+    "CE 256",
+    "cryptage des mots de passe",
+    "texte secret",
+    "chiffre",
+    "outil de confidentialité",
+    "texte sécurisé",
+    "chiffrer le message",
+    "déchiffrer le message",
+    "outil de cryptographie",
+    "chiffrement privé",
+    "crypto sur le web",
+    "cryptage du navigateur",
+    "sécurité du texte"
+  ],
+  "disclaimer": "Utilisez des mots de passe uniques et forts pour les données importantes. Nous ne pouvons pas récupérer les mots de passe perdus ou le texte crypté.",
+  "examples": [
+    {
+      "input": "Texte: bonjour, Chiffre: Caesar shift 3",
+      "calculation": "Décale chaque lettre de 3: h- > k, e - > h, l- > o, o- > r",
+      "result": "khôr"
+    },
+    {
+      "input": "Texte: message secret, Chiffre: Base64",
+      "calculation": "Convertir en octets puis encoder en Base64",
+      "result": "c2VjcmV0IG1lc3NhZ2U="
+    }
+  ]
+}

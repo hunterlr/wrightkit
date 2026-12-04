@@ -1,0 +1,61 @@
+{
+  "title": "Traductor Binario",
+  "intro": "Binary Translator es una herramienta gratuita en línea que convierte texto a código binario y código binario de nuevo a texto al instante. Cada carácter que escriba se traduce en su representación binaria de 8 bits utilizando el estándar de codificación ASCII/UTF-8. Esta herramienta es invaluable para desarrolladores, estudiantes de informática y cualquier persona que esté aprendiendo cómo los sistemas digitales representan texto legible por humanos como secuencias de 0 y 1. Puede convertir oraciones, párrafos, caracteres especiales e incluso emojis en sus equivalentes binarios. La operación inversa decodifica cadenas binarias de nuevo en texto legible. Todo se ejecuta en su navegador; no se transmiten datos externamente, lo que lo hace seguro para las necesidades de conversión de texto confidencial.",
+  "whatIs": "El traductor binario convierte entre texto legible por humanos y código binario, el lenguaje fundamental de las computadoras que usa solo dos símbolos: 0 y 1. En los sistemas digitales, cada pieza de información se almacena y procesa en última instancia como dígitos binarios (bits).\n\nCómo funciona la conversión de texto a binario:\nA cada carácter se le asigna un código numérico en la tabla de codificación ASCII (American Standard Code for Information Interchange) o Unicode/UTF-8. Por ejemplo:\n- La letra ' A ' tiene el código ASCII 65, que es 01000001 en binario\n- La letra ' a ' tiene el código ASCII 97, que es 01100001 en binario\n- El dígito ' 0 ' tiene el código ASCII 48, que es 00110000 en binario\n- Un espacio tiene el código ASCII 32, que es 00100000 en binario\n\nEl proceso de conversión:\n1. Tome cada carácter en su texto de entrada\n2. Busque su código numérico en la tabla de codificación (ASCII para latín básico, UTF - 8 para caracteres internacionales) \n3. Convierta ese número en una cadena binaria de 8 bits\n4. Opcionalmente, combine todos los bits en una cadena continua o manténgalos separados por espacios para facilitar la lectura\n\nUsos prácticos:\n- Aprender los fundamentos de la informática y la representación de datos.\n- Depuración de problemas de transmisión de datos de bajo nivel\n- Comprender cómo funcionan los algoritmos de cifrado y compresión\n- Creación de arte binario, rompecabezas o desafíos CTF (Capture The Flag) \n- Demostraciones educativas en clases de programación. \n- Trabajar con sistemas embebidos y programación de hardware (Arduino, Raspberry Pi)\n\nSoporte UTF - 8 significa que la herramienta puede manejar:\n- Caracteres ingleses y de Europa occidental (1 byte cada uno)\n- Caracteres chinos, japoneses, coreanos (3 bytes cada uno en UTF-8)\n- Caracteres Emoji (4 bytes cada uno en UTF-8)\n- Símbolos matemáticos y caracteres especiales",
+  "howToUse": [
+    "Elija la dirección de traducción: seleccione 'Texto a binario' para convertir texto legible en código binario( secuencias de 0 y 1), o 'Binario a texto' para decodificar una cadena binaria de nuevo en texto legible.",
+    "Para texto a binario: escriba o pegue su texto en el campo de entrada. Puede ingresar palabras sueltas, oraciones, párrafos o cualquier contenido de texto. La herramienta admite todos los caracteres Unicode, incluidos emojis, letras acentuadas, caracteres chinos y símbolos matemáticos.",
+    "Para binario a texto: ingrese una cadena binaria que conste de 0 y 1. Puede ingresar bits como cadenas continuas (por ejemplo, '0100100001101001') o como bytes separados por espacios (por ejemplo, '01001000 01101001'); la herramienta detecta automáticamente el formato.",
+    "Configure las preferencias de salida: elija si desea mostrar la salida binaria con espacios entre cada byte de 8 bits para facilitar la lectura o como un flujo de bits continuo. También puede optar por ocultar o mostrar los ceros iniciales en cada byte.",
+    "Haga clic en el botón' Traducir ' o deje que la herramienta se traduzca automáticamente a medida que escribe. La salida aparece instantáneamente en el área de resultados. Para texto a binario, cada carácter se convierte y se muestra en tiempo real.",
+    "Copie el resultado traducido a su portapapeles con un solo clic, o descárguelo como un archivo de texto. Use el botón 'Borrar' para restablecer la entrada e iniciar una nueva conversión."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué codificación de caracteres utiliza la herramienta?",
+      "a": "La herramienta utiliza codificación UTF - 8 de forma predeterminada, que es el estándar para la representación moderna de texto. UTF - 8 es compatible con versiones anteriores de ASCII: todos los caracteres ASCII estándar (códigos 0-127) producen la misma salida binaria en ambas codificaciones. Para caracteres más allá de ASCII (chino, emoji, caracteres acentuados), UTF - 8 usa de 2 a 4 bytes por carácter automáticamente."
+    },
+    {
+      "q": "¿Puedo convertir párrafos enteros o documentos largos?",
+      "a": "Sí. La herramienta maneja texto de cualquier longitud práctica. Puede pegar párrafos completos, fragmentos de código o documentos cortos para la conversión binaria. Para textos muy largos (más de 10.000 caracteres), la conversión sigue siendo casi instantánea, pero el resultado puede ser grande. Puede descargar el resultado como un archivo de texto para facilitar su manejo."
+    },
+    {
+      "q": "¿Cómo maneja la herramienta los espacios y los saltos de línea?",
+      "a": "Los espacios se convierten como cualquier otro carácter: un espacio estándar (ASCII 32) se convierte en 00100000. Los saltos de línea (caracteres de nueva línea) también se convierten: \\n (avance de línea, ASCII 10) se convierte en 00001010, y \\r (retorno de carro, ASCII 13) se convierte en 00001101. Al volver a convertir de binario, estos caracteres de control se reproducen fielmente en el texto de salida."
+    },
+    {
+      "q": "¿Puedo usar esto para decodificar mensajes binarios o rompecabezas?",
+      "a": "¡Por supuesto! La herramienta es perfecta para decodificar acertijos binarios, desafíos de salas de escape, desafíos de competencia CTF (Capture The Flag) o mensajes codificados en binario. Simplemente pegue la cadena binaria y se volverá a convertir en texto. Si el texto codificado utiliza un conjunto de caracteres no estándar o un esquema de codificación personalizado, es posible que necesite pasos de decodificación adicionales, pero el binario UTF-8 estándar es totalmente compatible."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre ASCII y UTF-8 en esta herramienta?",
+      "a": "ASCII cubre 128 caracteres (códigos 0-127) y usa exactamente 1 byte por carácter. UTF - 8 es un superconjunto de ASCII que admite más de 1 millón de caracteres Unicode. Para caracteres ASCII, ambas codificaciones producen una salida binaria idéntica. La diferencia aparece solo para los caracteres por encima del código 127 (letras acentuadas, caracteres chinos, emoji, etc.), donde UTF - 8 usa secuencias de varios bytes. La herramienta siempre usa UTF - 8 porque maneja todos los caracteres universalmente."
+    }
+  ],
+  "keywords": [
+    "traductor binario",
+    "texto a binario",
+    "binario a texto",
+    "conversor binario"
+  ],
+  "seoTitle": "Traductor Binario",
+  "seoDescription": "Convierte texto a binario y binario a texto al instante. Traductor binario gratuito en línea que admite UTF-8, emojis y todos los caracteres Unicode.",
+  "seoKeywords": "traductor binario, texto a binario, binario a texto, convertidor binario, codificador binario, ascii a binario, decodificador binario",
+  "examples": [
+    {
+      "input": "Text: ABC",
+      "calculation": "A=65=01000001, B=66=01000010, C=67=01000011",
+      "result": "01000001 01000010 01000011"
+    },
+    {
+      "input": "Binary: 01001000 01001001",
+      "calculation": "01001000=72=H, 01001001=73=I",
+      "result": "HI"
+    },
+    {
+      "input": "Text: 42",
+      "calculation": "4=52=00110100, 2=50=00110010",
+      "result": "00110100 00110010"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Calculadora de Impuestos sobre Ganancias de Capital",
+  "seoTitle": "Calculadora de Impuestos sobre Ganancias de Capital",
+  "seoDescription": "Calcule su obligación tributaria sobre ganancias de capital para acciones, fondos mutuos, bienes raíces y otros activos.",
+  "seoKeywords": "calculadora de impuesto sobre ganancias de capital",
+  "intro": "¿Vendiste acciones, fondos mutuos, propiedades u otros activos y te preguntas cuánto impuesto debes por la ganancia? Nuestra Calculadora de Impuesto a las Ganancias de Capital te proporciona un cálculo rápido y preciso de tu obligación tributaria por ganancias de capital—ya sea que se trate de ganancias a corto o largo plazo. Simplemente ingresa el producto de la venta, el costo de compra, el período de tenencia y el tipo de activo. La calculadora determina automáticamente si tu ganancia es a corto o largo plazo según la clase de activo, aplica la tasa impositiva correcta y te muestra el total de impuesto a pagar. Ya seas un inversionista en acciones que obtiene ganancias, un propietario que vende una propiedad o un inversionista de fondos mutuos que rescata unidades, esta herramienta te ayuda a planificar tu obligación tributaria antes de presentar la declaración. También resalta las exenciones disponibles bajo las Secciones 54, 54EC y 54F que podrían reducir significativamente o incluso eliminar tu carga tributaria.",
+  "whatIs": "El impuesto a las ganancias de capital es el impuesto que usted paga sobre la ganancia obtenida al vender un activo de capital — como acciones, fondos mutuos, bienes raíces, oro o bonos. La ganancia se calcula como la diferencia entre el precio de venta y el precio de compra (ajustado por costos de mejora y gastos de adquisición). Las ganancias de capital se clasifican en dos categorías según el período de tenencia: Ganancias de Capital a Corto Plazo (STCG) y Ganancias de Capital a Largo Plazo (LTCG). El umbral del período de tenencia varía según el tipo de activo: para acciones cotizadas en bolsa y fondos mutuos de renta variable, es de 12 meses (las ganancias mantenidas por más tiempo son LTCG); para fondos mutuos de deuda y bonos, es de 24 a 36 meses según el activo específico; para bienes raíces y acciones no cotizadas, es de 24 meses (ampliado de 36 meses en presupuestos recientes); para oro y otros activos, es de 36 meses. Las STCG sobre renta variable cotizada se gravan al 20% (Sección 111A), mientras que las LTCG sobre renta variable superiores a Rs 1,25 lakh al año se gravan al 12,5% (Sección 112A) sin indexación. Para activos no de renta variable, las STCG se suman a su ingreso y se gravan según su tasa de tramo, mientras que las LTCG se gravan al 12,5% sin indexación (para la mayoría de los activos después del FY 2024-25). La indexación — que ajusta su costo de compra por inflación utilizando el Índice de Inflación de Costos (CII) — estaba disponible para LTCG sobre activos no de renta variable hasta el FY 2023-24, pero se ha eliminado para la mayoría de los activos a partir del FY 2024-25, reemplazada por una tasa fija del 12,5%. Existen exenciones: la Sección 54 (reinvertir las ganancias de una propiedad residencial en otra propiedad residencial), la Sección 54EC (invertir en bonos específicos hasta Rs 50 lakh), la Sección 54F (reinvertir el producto de la venta de activos no inmobiliarios en una propiedad residencial) y el límite básico de exención de Rs 1,25 lakh al año sobre LTCG de renta variable. Comprender estas reglas le ayuda a programar sus ventas estratégicamente y minimizar su obligación tributaria.",
+  "howToUse": [
+    "Seleccione el tipo de activo que vendió: acciones de capital cotizadas, fondos mutuos de capital, fondos mutuos de deuda, bienes raíces, oro, bonos u otros activos de capital.",
+    "Ingrese el producto de la venta (monto total recibido de la venta, neto de cualquier cargo de corretaje o transacción)",
+    "Ingrese el costo de compra (costo de adquisición original que incluye corretaje, impuesto de timbre y cualquier costo de mejora incurrido durante la propiedad)",
+    "Ingrese la fecha de compra y la fecha de venta — la calculadora determina automáticamente si su ganancia es a corto o largo plazo según las reglas del período de tenencia de la clase de activo",
+    "Si corresponde, ingrese los montos de exención que planea reclamar: Sección 54 (reinversión en propiedad), Sección 54EC (inversión en bonos) o Sección 54F (reinversión en activos no inmobiliarios)",
+    "Revise el desglose completo: el monto de su ganancia de capital, la tasa impositiva aplicable, la obligación tributaria antes de exenciones, la exención reclamada y el impuesto final a pagar, todo mostrado claramente para su referencia al presentar la declaración"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre ganancias de capital a corto plazo y a largo plazo?",
+      "a": "La distinción se basa en cuánto tiempo mantuvo el activo antes de venderlo. Para acciones cotizadas en bolsa y fondos mutuos orientados a acciones, las ganancias sobre activos mantenidos por más de 12 meses son a largo plazo; 12 meses o menos son a corto plazo. Para bienes raíces y acciones no cotizadas, el umbral es de 24 meses. Para oro, fondos mutuos de deuda y otros activos, es de 36 meses. Las ganancias a corto plazo generalmente se gravan a tasas más altas (20% para ganancias de capital a corto plazo (STCG) de acciones según la Sección 111A, o su tasa del tramo del impuesto sobre la renta para STCG no accionarias), mientras que las ganancias a largo plazo se benefician de tasas más bajas (12.5% para la mayoría de las ganancias de capital a largo plazo (LTCG) después del año fiscal 2024-25). El período de tenencia se calcula desde la fecha de compra hasta la fecha de venta, y se aplican reglas diferentes para acciones de bonificación, emisiones de derechos y propiedades heredadas."
+    },
+    {
+      "q": "¿Cómo se calcula el impuesto sobre las ganancias de capital en la venta de una propiedad?",
+      "a": "Cuando vende una propiedad residencial o comercial mantenida por más de 24 meses, la ganancia es a largo plazo y se grava al 12.5% (sin indexación a partir del año fiscal 2024-25). La ganancia se calcula como: Contraprestación de venta menos (Costo de adquisición indexado + Costo de mejora + Gastos de transferencia). Anteriormente, la indexación utilizando el Índice de Inflación de Costos (CII) reducía significativamente las ganancias gravables al inflar el costo de compra a los valores actuales. A partir del año fiscal 2024-25, el beneficio de indexación se elimina para la mayoría de los activos, reemplazado por una tasa fija del 12.5%. Puede reclamar exención según la Sección 54 reinvirtiendo las ganancias de capital en hasta dos propiedades residenciales (sujeto a condiciones), o según la Sección 54EC invirtiendo hasta Rs 50 lakh en bonos de REC o NHAI dentro de los 6 meses posteriores a la venta."
+    },
+    {
+      "q": "¿Existe alguna exención sobre las ganancias de capital a largo plazo?",
+      "a": "Sí, hay varias exenciones disponibles. Según la Sección 112A, las ganancias de capital a largo plazo (LTCG) sobre acciones cotizadas y fondos mutuos de acciones de hasta Rs 1.25 lakh por año fiscal están completamente libres de impuestos. Las ganancias por encima de este umbral se gravan al 12.5%. Para ventas de propiedades, la Sección 54 exime las LTCG si reinvierte la ganancia en una o dos casas residenciales en India (con condiciones sobre el momento y el monto de la compra). La Sección 54EC permite una exención de hasta Rs 50 lakh invirtiendo en bonos especificados dentro de 6 meses. La Sección 54F otorga una exención total en la venta de activos no inmobiliarios si la totalidad de la contraprestación de la venta (no solo la ganancia) se reinvierte en una propiedad residencial. Además, se aplica el límite de exención básica (Rs 2.5 lakh bajo el régimen anterior, Rs 3 lakh bajo el nuevo régimen): si su ingreso total incluyendo LTCG está por debajo de este límite, no se paga impuesto."
+    },
+    {
+      "q": "¿Cómo se gravan las ganancias de capital en los fondos mutuos?",
+      "a": "La tributación de los fondos mutuos depende del tipo de fondo. Fondos orientados a acciones (con asignación de acciones ≥65%): las ganancias a corto plazo (STCG) (mantenidos ≤12 meses) se gravan al 20%, las ganancias a largo plazo (LTCG) (mantenidos >12 meses) se gravan al 12.5% por encima de Rs 1.25 lakh/año. Fondos orientados a deuda: a partir del año fiscal 2024-25, todas las ganancias se gravan según su tasa del tramo del impuesto sobre la renta, independientemente del período de tenencia (la distinción anterior entre corto y largo plazo con indexación se ha eliminado para la mayoría de los fondos de deuda). Los fondos híbridos se clasifican según su porcentaje de asignación en acciones. Este cambio hace que los fondos de acciones sean más atractivos para los inversores a largo plazo desde una perspectiva fiscal, mientras que los fondos de deuda se han vuelto menos eficientes fiscalmente para los contribuyentes en tramos más altos."
+    },
+    {
+      "q": "¿Puedo compensar las pérdidas de capital con las ganancias de capital?",
+      "a": "Sí, la Ley del Impuesto sobre la Renta permite la compensación y el arrastre de pérdidas de capital. Las pérdidas de capital a corto plazo (STCL) pueden compensarse tanto con ganancias de capital a corto plazo como a largo plazo. Las pérdidas de capital a largo plazo (LTCL) solo pueden compensarse con ganancias de capital a largo plazo. Cualquier pérdida no absorbida puede arrastrarse durante los siguientes 8 años de evaluación. Sin embargo, para arrastrar pérdidas, debe presentar su declaración de impuestos antes de la fecha límite. Las pérdidas de una clase de activos generalmente no pueden compensarse con ganancias de una clase diferente (por ejemplo, pérdida de propiedad contra ganancia de acciones), aunque las reglas específicas varían. Una planificación adecuada de la compensación de pérdidas puede reducir significativamente su obligación tributaria total a lo largo de varios años."
+    },
+    {
+      "q": "¿Qué registros debo mantener para el cálculo de las ganancias de capital?",
+      "a": "Mantenga registros detallados de todas las transacciones de compra y venta: notas de contrato de su corredor que muestren fecha, cantidad, precio y corretaje; documentos de registro de propiedad con impuesto de timbre y cargos de registro; costos de mejoras con recibos (para propiedades); registros de acciones corporativas (bonos gratuitos, divisiones, fusiones) que afecten su base de costo; y comprobante de cualquier exención reclamada (certificados de bonos para la Sección 54EC, documentos de compra de nueva propiedad para la Sección 54). Para acciones mantenidas en demat, su estado de cuenta demat y las notas de contrato del corredor sirven como registros primarios. Conserve estos documentos durante al menos 6 años desde el final del año de evaluación correspondiente, ya que el departamento de impuestos puede solicitar verificación durante evaluaciones o auditorías."
+    }
+  ],
+  "disclaimer": "Esta calculadora de impuestos sobre ganancias de capital proporciona estimaciones basadas en las disposiciones fiscales actuales y puede no reflejar las últimas enmiendas o notificaciones. El tratamiento fiscal varía según el tipo de activo, el período de tenencia y las circunstancias individuales. Esta herramienta no constituye asesoramiento fiscal o de inversión. Consulte a un Contador Público Colegiado o profesional fiscal calificado para el cálculo preciso de las ganancias de capital y la planificación fiscal.",
+  "keywords": [
+    "calculadora de impuestos sobre ganancias de capital",
+    "ganancias de capital a corto plazo",
+    "ganancias de capital a largo plazo",
+    "impuesto LTCG",
+    "impuesto STCG",
+    "exención de ganancias de capital",
+    "Sección 54",
+    "Sección 54EC",
+    "Sección 54F",
+    "beneficio de indexación",
+    "índice de inflación de costos",
+    "ganancias de capital a largo plazo en acciones",
+    "impuesto a los fondos mutuos de deuda",
+    "ganancias de capital por propiedad inmobiliaria",
+    "ganancias de capital en acciones",
+    "tributación de fondos mutuos",
+    "compensación de pérdidas de capital",
+    "Sección 112A"
+  ],
+  "examples": [
+    {
+      "input": "Renta variable: Compra Rs 2L, Venta Rs 3.5L, Mantenido 18 meses",
+      "calculation": "GCLP=3.5L-2L=1.5L. Exento=1.25L. Gravado=25K. Impuesto=12.5%×25K",
+      "result": "Impuesto=Rs 3,125"
+    },
+    {
+      "input": "Propiedad: Compra Rs 40L, Venta Rs 75L, Mantenido 5 años",
+      "calculation": "GCLP=75L-40L=35L. Sin indexación. Impuesto=12.5%×35L",
+      "result": "Impuesto=Rs 4,37,500 (antes de exenciones)"
+    },
+    {
+      "input": "Fondo de deuda: Compra Rs 5L, Venta Rs 5.8L, Mantenido 2 años",
+      "calculation": "Ganancia=80K. Gravado a la tasa del tramo (asuma 30%)=24K+recargo",
+      "result": "Impuesto=Rs 24,960 (al 30% del tramo)"
+    }
+  ]
+}

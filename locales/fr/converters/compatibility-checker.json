@@ -1,0 +1,52 @@
+{
+  "title": "Test de compatibilité du navigateur",
+  "seoTitle": "Test de compatibilité : ce que votre navigateur prend en charge",
+  "seoDescription": "Lancez plus de 50 tests de fonctionnalités dans votre propre navigateur : API JavaScript, mise en page CSS, graphiques, médias et API d'appareil, plus écran, mémoire et réglages de confidentialité.",
+  "seoKeywords": "test de compatibilité navigateur, détection de fonctionnalités, can i use, test de support navigateur, support css, support javascript api",
+  "intro": "Cette page exécute une série de tests de fonctionnalités dans le navigateur que vous utilisez à l'instant — API JavaScript, fonctionnalités de mise en page CSS, support graphique et média, API d'appareil — et liste ce qui fonctionne. Elle indique aussi ce qu'elle peut voir de votre appareil : taille d'écran et de viewport, ratio de pixels, cœurs logiques, mémoire, langue, type de connexion et réglages de confidentialité. Rien n'est envoyé, aucune page n'est récupérée, et les tests prennent moins d'une seconde.",
+  "whatIs": "La détection de fonctionnalités interroge directement le navigateur au lieu de deviner à partir de la chaîne user-agent. Les tests JavaScript vérifient l'existence d'un global ou d'une méthode (Promise.any, structuredClone, Object.groupBy, Intl.Segmenter). Les tests CSS utilisent CSS.supports(), le même mécanisme qu'une feuille de style pour @supports, et couvrent Grid, subgrid, container queries, :has(), color-mix(), les unités dvh et d'autres. Les tests graphiques créent un canvas et demandent un contexte WebGL 2 ou WebGPU, ou encodent une image WebP ou AVIF ; les tests d'API cherchent Service Worker, IndexedDB, WebRTC, WebAuthn, Web Bluetooth, etc. Le panneau appareil lit les dimensions d'écran et de viewport, devicePixelRatio, hardwareConcurrency, deviceMemory, la langue, le type de connexion effective, l'état des cookies et de Do Not Track, ainsi que les media queries prefers-color-scheme et prefers-reduced-motion. Un résultat négatif a plusieurs causes possibles : le navigateur peut ne pas implémenter la fonctionnalité, la désactiver par politique ou en navigation privée, ou l'appareil peut manquer du matériel. Voyez-y une carte de ce que ce navigateur précis sait faire aujourd'hui — pas un classement des navigateurs, ni une preuve qu'une fonctionnalité marchera pour vos visiteurs.",
+  "howToUse": [
+    "Appuyez sur Lancer le test de compatibilité. Tous les tests s'exécutent localement dans cet onglet et rien n'est envoyé nulle part.",
+    "Lisez le pourcentage et les quatre groupes : JavaScript, mise en page CSS, graphiques et médias, API du navigateur.",
+    "Ouvrez le panneau appareil pour voir l'écran, la mémoire, la langue, la connexion et les valeurs de confidentialité que ce navigateur expose.",
+    "Appuyez sur Copier le rapport pour copier tout le résultat en texte brut, par exemple dans un rapport de bug, et sur Relancer le test après avoir changé un réglage du navigateur."
+  ],
+  "faq": [
+    {
+      "q": "Cela me dit-il si mon site fonctionne dans d'autres navigateurs ?",
+      "a": "Non. Le test porte sur le navigateur dans lequel vous l'exécutez. Pour vérifier d'autres navigateurs, ouvrez la même page dans chacun ou utilisez un service comme BrowserStack ; pour les tables de support par fonctionnalité, utilisez caniuse.com ou MDN."
+    },
+    {
+      "q": "Pourquoi une fonctionnalité que j'utilise tous les jours est-elle signalée comme non prise en charge ?",
+      "a": "Le test cherche le nom exact de l'API. Un navigateur peut prendre en charge le comportement sous un préfixe, ne l'exposer qu'en contexte sécurisé, ou le conditionner à une permission ou à un flag. Les fenêtres privées et les politiques d'entreprise désactivent aussi des API."
+    },
+    {
+      "q": "Mes données sont-elles envoyées quelque part ?",
+      "a": "Non. Chaque test s'exécute en JavaScript dans cet onglet. Le rapport est assemblé localement et ne quitte votre appareil que si vous appuyez sur Copier le rapport et le collez vous-même ailleurs."
+    },
+    {
+      "q": "Quel navigateur obtient la meilleure note ?",
+      "a": "La note reflète le nombre de ces tests précis qui passent, et la liste penche vers les API modernes. Un navigateur qui omet volontairement Bluetooth ou USB peut rester le meilleur choix pour la confidentialité : lisez les lignes individuelles plutôt que le pourcentage."
+    }
+  ],
+  "disclaimer": "Le rapport décrit ce navigateur sur cet appareil à cet instant. Les extensions, la politique d'entreprise, les fenêtres privées, les permissions et le matériel changent la réponse, et le pourcentage n'est pas un classement des navigateurs.",
+  "keywords": [
+    "compatibilité des navigateurs",
+    "détection de fonctionnalités",
+    "support css",
+    "support javascript",
+    "fonctionnalités du navigateur"
+  ],
+  "examples": [
+    {
+      "input": "Navigateur : Chrome actuel sur ordinateur",
+      "calculation": "Exécuter les tests de fonctionnalités et lire les API d'appareil",
+      "result": "La plupart des tests passent ; Web Bluetooth et File System Access dépendent des permissions et des flags"
+    },
+    {
+      "input": "Navigateur : Safari sur iPhone",
+      "calculation": "Les mêmes tests sur un appareil mobile",
+      "result": "Pas de Web Bluetooth, Web USB ni File System Access — normal sur iOS ; les tests CSS et médias passent"
+    }
+  ]
+}

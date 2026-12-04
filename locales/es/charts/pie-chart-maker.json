@@ -1,0 +1,59 @@
+{
+  "title": "Creador de gráficos circulares",
+  "seoTitle": "Creador de gráficos circulares — Haz tu gráfico online",
+  "seoDescription": "Crea un gráfico circular con etiquetas y valores: cada sector sigue su proporción, el porcentaje se imprime dentro y la leyenda lista cada valor. Gratis.",
+  "seoKeywords": "gráfico circular, creador de gráficos circulares, gráfico de pastel, gráfico de sectores, diagrama circular, gráfico de porcentajes, herramienta de gráficos",
+  "quickAnswer": "Escribe una etiqueta y un valor por fila: el gráfico se redibuja al instante, el porcentaje aparece dentro de los sectores de más del 5 % y la leyenda muestra cada valor con su proporción y el total. Puedes cambiar el color de cada sector con la muestra de su fila.",
+  "intro": "Convierte una tabla de etiquetas y valores en un gráfico circular. Cada fila es un sector, dimensionado según su proporción; el porcentaje se imprime dentro de los sectores con espacio suficiente y se repite en la leyenda junto al total. Sirve para cuota de mercado, resultados de encuestas o reparto de presupuesto. El gráfico se dibuja como SVG dentro de la página: nada se sube y cada número que cambias se redibuja al momento.",
+  "whatIs": "Un creador de gráficos circulares convierte una lista de categorías y valores en un círculo cuyos ángulos son proporcionales a los datos. Aquí el modelo es deliberadamente simple: cada fila es un sector, su proporción se calcula como valor ÷ total × 100 con un decimal, y el porcentaje solo se imprime dentro de los sectores de más del 5 % para que los finos no se solapen. La leyenda lista cada categoría con su valor, su proporción y el total. Cada fila recibe un color de una paleta de diez por orden, y la muestra de esa fila lo sustituye por el que elijas. El gráfico es SVG en línea, así que se ve nítido a cualquier zoom y se imprime bien; esta versión no tiene botón de descarga de imagen ni modo de anillo.",
+  "howToUse": [
+    "Escribe una etiqueta en el primer campo y un número en el segundo, y pulsa Añadir: cada fila es un sector.",
+    "Edita cualquier etiqueta o valor de la lista; el gráfico se recalcula con cada tecla. La muestra a la izquierda de la fila cambia el color de ese sector.",
+    "Quita una fila con la ✕; los sectores restantes se recalculan solos.",
+    "Lee el porcentaje dentro de cada sector: los de 5 % o menos no llevan etiqueta para no solaparse, pero la leyenda muestra su proporción exacta.",
+    "Comprueba la leyenda: cada valor con su porcentaje y, al final, el total de todas las filas."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calculan los porcentajes?",
+      "a": "Cada sector es valor ÷ suma de todos los valores × 100, redondeado a un decimal. Como cada sector se redondea por separado, los porcentajes impresos pueden sumar 99,9 % o 100,1 %, mientras que los ángulos reales son exactos."
+    },
+    {
+      "q": "¿Puedo introducir porcentajes en vez de valores?",
+      "a": "Sí. Escribe 45, 30 y 25 y verás 45 %, 30 % y 25 %, porque cada sector se normaliza contra el total. La leyenda muestra el número que escribiste junto a su porcentaje."
+    },
+    {
+      "q": "¿Puedo cambiar los colores o usar un gráfico de anillo?",
+      "a": "Los colores sí: cada fila tiene una muestra que abre el selector de color del navegador y el sector toma ese color al instante. El gráfico es siempre un círculo completo, no hay modo de anillo. Cambiar el orden de las filas cambia el orden de los sectores, pero no sobrescribe el color que hayas elegido."
+    },
+    {
+      "q": "¿Se puede descargar o exportar el gráfico?",
+      "a": "Esta versión dibuja el gráfico como SVG dentro de la página y no tiene botón de descarga. Puedes capturarlo con una herramienta de captura o imprimir la página cuando necesites una copia para un documento."
+    },
+    {
+      "q": "¿Cuántos sectores debe tener un gráfico circular?",
+      "a": "Se lee bien con unos seis sectores o menos. Con más, los pequeños cuesta compararlos a ojo: agrupa la cola en un sector «Otros» o cambia a un gráfico de barras, que muestra mejor muchas categorías."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Valores 40, 30, 20, 10 — etiquetas A a D",
+      "calculation": "Total = 100, así que cada sector es valor ÷ 100 × 100; los cuatro superan el 5 % y llevan etiqueta dentro",
+      "result": "A 40 %, B 30 %, C 20 %, D 10 % — la leyenda repite cada valor con su proporción"
+    },
+    {
+      "input": "Valores 61, 24, 9, 4, 2 — cinco categorías",
+      "calculation": "Los sectores del 4 % y el 2 % quedan por debajo del umbral del 5 % y solo aparecen en la leyenda",
+      "result": "61 %, 24 % y 9 % dentro de los sectores; los cinco valores en la leyenda con el total"
+    }
+  ],
+  "keywords": [
+    "gráfico circular",
+    "creador de gráficos circulares",
+    "gráfico de pastel",
+    "gráfico de sectores",
+    "diagrama circular",
+    "gráfico de porcentajes",
+    "herramienta de gráficos"
+  ]
+}

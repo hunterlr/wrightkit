@@ -1,0 +1,69 @@
+{
+  "title": "Formateur SQL",
+  "seoTitle": "Formateur SQL",
+  "seoDescription": "Formatez et embellissez instantanément les requêtes SQL. Prise en charge de MySQL, PostgreSQL, SQL Server, etc. Formateur SQL en ligne gratuit.",
+  "seoKeywords": "formateur sql, embellisseur sql, former la requête sql, sql pretifier, retire sql, sql ordonné, formateur de code sql",
+  "intro": "Transformez des requêtes SQL désordonnées et illisibles en code propre et bien formaté avec notre formateur SQL en ligne gratuit. Que vous déboguiez une requête complexe, partagiez SQL avec votre équipe, nettoyiez les scripts de base de données hérités ou prépariez des requêtes pour la documentation, le formatage instantané facilite la lecture et la maintenance de votre code. L'outil prend en charge tous les principaux dialectes SQL, y compris MySQL, PostgreSQL, SQLite, SQL Server, Oracle et SQL standard. Personnalisez l'indentation, la casse des mots-clés et des identifiants, les sauts de ligne et d'autres options de formatage pour correspondre aux normes de codage de votre équipe. Collez votre SQL non formaté et obtenez une sortie parfaitement formatée en quelques secondes. Le formateur gère les sous-requêtes imbriquées, les jointures complexes, les instructions CASE, les fonctions de fenêtre et toutes les constructions SQL courantes.",
+  "whatIs": "Un formateur SQL est un outil de développement qui prend du code SQL brut et non formaté et le transforme en un format propre, lisible et de style cohérent. Les requêtes SQL deviennent souvent difficiles à lire lorsqu'elles sont écrites rapidement ou lorsqu'elles sont modifiées par plusieurs développeurs avec des habitudes de formatage différentes. Un bon formateur SQL applique des règles cohérentes pour l'indentation et les sauts de ligne, la capitalisation des mots-clés SQL par rapport aux identifiants, l'espacement autour des opérateurs et des virgules, l'alignement des clauses JOIN et WHERE et l'imbrication correcte des sous-requêtes et des parenthèses. Notre formateur SQL en ligne gratuit va au-delà du formatage de base en prenant en charge plusieurs dialectes SQL (MySQL, PostgreSQL, SQLite, SQL Server, Oracle et ANSI SQL), offrant des options de personnalisation pour la taille de retrait, la casse des mots-clés et la casse des identifiants. Il gère les requêtes complexes avec des sous-requêtes imbriquées, des expressions de table communes (CTE), des fonctions de fenêtre, des expressions de CASSE et des concaténations de chaînes. L'outil s'exécute entièrement dans votre navigateur, de sorte que votre code SQL n'est jamais envoyé à aucun serveur — idéal pour formater des requêtes contenant des données sensibles ou des informations de schéma propriétaires.",
+  "howToUse": [
+    "Collez votre requête SQL non formatée dans la zone de saisie. Le formateur gère SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, DROP et toutes les instructions SQL courantes.",
+    "Sélectionnez votre dialecte SQL parmi les options disponibles, notamment MySQL, PostgreSQL, SQLite, SQL Server, Oracle ou SQL ANSI standard.",
+    "Personnalisez les options de formatage telles que la taille de l'indentation, les mots-clés SQL en majuscules et la gestion de la casse de l'identifiant.",
+    "Cliquez sur le bouton Format pour transformer instantanément votre code SQL en un code propre, au style cohérent et avec une indentation appropriée.",
+    "Copiez la sortie SQL formatée à l'aide du bouton Copier ou téléchargez-la en tant que .fichier sql à utiliser dans vos outils de gestion de base de données."
+  ],
+  "faq": [
+    {
+      "q": "Quels dialectes SQL sont pris en charge?",
+      "a": "Notre formateur SQL prend en charge tous les principaux dialectes de base de données, y compris MySQL, PostgreSQL, SQLite, Microsoft SQL Server, Oracle Database et ANSI SQL standard. Chaque dialecte a ses propres variations de syntaxe et mots-clés uniques, et le formateur s'ajuste en conséquence. Si vous ne savez pas quel dialecte choisir, l'option SQL ANSI standard fonctionne bien pour la plupart des requêtes car elle suit la norme SQL universelle que toutes les bases de données prennent en charge au minimum."
+    },
+    {
+      "q": "Le formateur valide-t-il ma syntaxe SQL?",
+      "a": "L'objectif principal de cet outil est la mise en forme et non la validation. Cependant, il détecte de nombreux problèmes de syntaxe courants et vous avertira s'il rencontre des problèmes lors du formatage. Pour une validation complète de la syntaxe, utilisez l'analyseur intégré de votre base de données ou un linter SQL dédié. Cela dit, la détection des erreurs du formateur peut vous aider à repérer les mots clés manquants, les parenthèses non appariées et d'autres problèmes structurels dans vos requêtes."
+    },
+    {
+      "q": "Puis-je formater des requêtes SQL très longues?",
+      "a": "Oui, le formateur peut gérer des requêtes SQL de pratiquement n'importe quelle longueur, des simples instructions sur une seule ligne aux scripts complexes de plusieurs pages avec des centaines de lignes. L'outil est optimisé pour les performances et peut formater même de longues requêtes en une fraction de seconde car tout le traitement se fait localement dans votre navigateur. Il n'y a pas de limite de traitement côté serveur, donc la seule contrainte pratique est la mémoire disponible de votre navigateur pour les fichiers extrêmement volumineux."
+    },
+    {
+      "q": "Mon code SQL reste-t-il privé?",
+      "a": "Oui, absolument. Tout le formatage est effectué localement dans votre navigateur à l'aide de JavaScript. Votre code SQL n'est jamais transmis à un serveur, stocké dans une base de données ou connecté de quelque manière que ce soit. Vous pouvez le vérifier en vérifiant l'activité réseau de votre navigateur lors de l'utilisation de l'outil — aucune donnée ne quitte votre appareil. Cela le rend totalement sûr à utiliser pour le formatage des requêtes contenant des structures de table sensibles, une logique métier ou des données personnelles."
+    },
+    {
+      "q": "Puis-je personnaliser le style de formatage?",
+      "a": "Oui, le formateur offre plusieurs options de personnalisation pour correspondre à votre style de codage préféré. Vous pouvez ajuster la taille du retrait (nombre d'espaces ou de tabulations), choisir si les mots-clés SQL apparaissent en majuscules ou en minuscules, contrôler la manière dont les identifiants (noms de table et de colonne) sont mis en casse et configurer d'autres préférences de formatage. Ces paramètres sont enregistrés localement, vous n'avez donc pas besoin de les reconfigurer à chaque fois que vous utilisez l'outil. Le formateur mémorise vos préférences pour une expérience cohérente entre les sessions."
+    }
+  ],
+  "keywords": [
+    "formateur sql",
+    "embellisseur sql",
+    "formater le sql",
+    "sql pretifier",
+    "formateur de requêtes sql",
+    "retrait sql",
+    "sql ordonné",
+    "formateur mysql",
+    "formateur postgresql",
+    "formateur sql server",
+    "format sql d'oracle",
+    "code sql embellir",
+    "outil de formatage sql",
+    "formater sql en ligne",
+    "embellisseur de requêtes sql",
+    "format de requête de base de données",
+    "outils de développement sql",
+    "outils sql en ligne"
+  ],
+  "examples": [
+    {
+      "input": "SQL: SÉLECTIONNEZ id, nom DES utilisateurs OÙ actif = 1 TRIER PAR nom",
+      "calculation": "Tokenize keywords → Capitalize → Indent clauses → Align",
+      "result": "SÉLECTIONNEZ id, nom \\ NDES utilisateurs \\ NOÙ actif = 1 \\ nORDER PAR nom"
+    },
+    {
+      "input": "Sous-requête: SÉLECTIONNEZ * DANS (SÉLECTIONNEZ L'ID DANS t) sous",
+      "calculation": "Identify nesting → Increase indent → Format inner query",
+      "result": "SÉLECTIONNEZ * \\ nde (\\n SÉLECTIONNEZ L'ID\\n DANS t\\ n) sous"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Zitationsgenerator",
+  "intro": "Der Zitiergenerator ist ein kostenloses Online-Tool, das korrekt formatierte akademische Zitate und Bibliografien in mehreren Zitierstilen erstellt. Ob Sie eine Forschungsarbeit, Thesis oder einen Fachartikel schreiben – dieses Tool generiert genaue Zitate in den Formaten APA, MLA, Chicago, Harvard, Vancouver und IEEE. Geben Sie die Quellendetails ein – Autorennamen, Titel, Veröffentlichungsdatum, Verlag, URL und DOI – und das Tool erstellt die vollständige Zitierzeichenfolge gemäß den genauen Formatierungsregeln jedes Stils. Perfekt für Studenten, Forscher, Akademiker und alle, die Quellen schnell und genau referenzieren müssen, ohne sich komplizierte Formatierungsrichtlinien merken zu müssen.",
+  "whatIs": "Ein Zitat ist ein Verweis auf eine Quelle, die in wissenschaftlichen Arbeiten verwendet wird. Es gibt den ursprünglichen Autoren die gebührende Anerkennung und ermöglicht es den Lesern, das Material zu finden. Verschiedene akademische Disziplinen folgen unterschiedlichen Zitierstilen, die jeweils einzigartige Formatierungsregeln für Satzzeichen, Groß- und Kleinschreibung, Autorenlistung und Reihenfolge der Informationen aufweisen.\n\nUnterstützte Zitierstile:\n- APA (American Psychological Association): Verwendet in Psychologie, Bildung und Sozialwissenschaften. Autor-Datum-Format: Smith, J. (2024). Titel. Journal, 12(3), 45-67.\n- MLA (Modern Language Association): Verwendet in Geisteswissenschaften und Literatur. Autor-Seite-Format: Smith, John. „Artikel Titel.“ Journal Name, vol. 12, no. 3, 2024, S. 45-67.\n- Chicago/Turabian: Verwendet in Geschichte und einigen Geisteswissenschaften. Bietet sowohl Autor-Datum- als auch Anmerkungs-Bibliographie-Systeme.\n- Harvard: Verbreitet an britischen und australischen Universitäten. Ähnlich wie APA, jedoch mit leichten Unterschieden in den Formatierungsdetails.\n- Vancouver: Verwendet in medizinischen und wissenschaftlichen Zeitschriften. Nummerierte Zitate in eckigen Klammern.\n- IEEE: Verwendet in Ingenieurwissenschaften und Informatik. Nummerierte Referenzen in Klammern [1].\n\nUnterstützte Quellentypen:\n- Zeitschriftenartikel (mit Band, Ausgabe, Seiten, DOI)\n- Bücher (mit Auflage, Verlag, ISBN)\n- Buchkapitel (mit Herausgebern, Buchtitel, Seitenbereich)\n- Konferenzbeiträge (mit Konferenzname, Ort, Daten)\n- Websites und Online-Ressourcen (mit URL, Zugriffsdatum)\n- Berichte und Abschlussarbeiten (mit Institution, Berichtsnummer)\n\nDas manuelle Erstellen genauer Zitate ist fehleranfällig und zeitaufwändig. Dieses Tool automatisiert den Prozess, indem es die korrekten Formatierungsregeln für jeden Stil anwendet und sicherstellt, dass Ihre Zitate den akademischen Standards entsprechen.",
+  "howToUse": [
+    "Wählen Sie den gewünschten Zitierstil aus dem Dropdown-Menü (APA 7th, MLA 9th, Chicago 17th, Harvard, Vancouver, IEEE). Wählen Sie den Stil, der von Ihrer Einrichtung oder Publikation gefordert wird.",
+    "Wählen Sie den Quellentyp: Zeitschriftenartikel, Buch, Buchkapitel, Konferenzbeitrag, Website, Bericht oder Dissertation. Verschiedene Quellentypen erfordern unterschiedliche Felder zur Anzeige.",
+    "Füllen Sie die Quellenangaben in die Formularfelder ein. Geben Sie Autorennamen (Nachname, Vorname Format), Titel, Erscheinungsjahr und DOI oder URL ein. Pflichtfelder sind mit einem Sternchen gekennzeichnet.",
+    "Bei Zeitschriftenartikeln geben Sie den Zeitschriftennamen, die Bandnummer, die Heftnummer und den Seitenbereich ein. Bei Büchern geben Sie den Verlag und optional die Auflage und die ISBN ein.",
+    "Klicken Sie auf 'Zitat generieren', um die formatierte Zitatzeichenfolge zu erstellen. Das Tool wendet die genauen Regeln für Zeichensetzung, Groß- und Kleinschreibung und Reihenfolge des ausgewählten Stils an.",
+    "Kopieren Sie die generierte Zitation in Ihre Zwischenablage und fügen Sie sie in Ihre Referenzliste oder Ihr Literaturverzeichnis ein. Verwenden Sie die Schaltfläche 'Zur Bibliografie hinzufügen', um mehrere Zitationen zu speichern und als formatierte Referenzliste zu exportieren.",
+    "Für In-Text-Zitate überprüfen Sie den Vorschaubereich, der zeigt, wie Sie innerhalb Ihres Textes zitieren (z. B. (Smith, 2024) für APA oder [1] für IEEE). Verwenden Sie die Schaltfläche 'Download', um Ihre gesamte Bibliographie als .txt- oder .docx-Datei zu exportieren."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen APA 6. und 7. Auflage?",
+      "a": "Die APA 7. Auflage (veröffentlicht im Oktober 2019) führte mehrere wichtige Änderungen ein: 1) Der Verlagsort wird für Bücher nicht mehr benötigt. 2) Bis zu 20 Autorennamen werden in den Referenzen aufgeführt (vs. 7 in der 6. Auflage). 3) Heftnummern werden immer bei Zeitschriftenartikeln angegeben, auch wenn die Seitennummerierung durchgehend ist. 4) URLs und DOIs werden als Live-Links ohne das Präfix 'Abgerufen von' dargestellt (es sei denn, ein Abrufdatum ist erforderlich). 5) Buchtitel enthalten nicht mehr das Format (z. B. [E-Book]). Für die meisten studentischen Arbeiten ist APA 7. Auflage jetzt der Standard."
+    },
+    {
+      "q": "Kann ich Zitate aus einer DOI oder ISBN generieren?",
+      "a": "Ja. Wenn Sie eine DOI (Digital Object Identifier) oder ISBN in das entsprechende Feld eingeben, kann das Tool viele Metadatenfelder automatisch ausfüllen, indem es offene Zitationsdatenbanken abfragt. Das spart Zeit und reduziert Fehler bei Autorennamen, Titeln und Veröffentlichungsdetails. Überprüfen Sie jedoch immer, ob die automatisch ausgefüllten Informationen korrekt sind—Metadatenbanken enthalten gelegentlich Fehler oder unvollständige Datensätze."
+    },
+    {
+      "q": "Wie zitiere ich eine Quelle mit mehreren Autoren?",
+      "a": "Verschiedene Stile behandeln mehrere Autoren unterschiedlich. APA 7. Auflage: Bis zu 20 Autoren mit einem kaufmännischen Und (&) vor dem letzten Autor auflisten. MLA: Erster Autor invertiert (Nachname, Vorname), nachfolgende Autoren in normaler Reihenfolge. Chicago: Ähnlich wie APA. Vancouver: Listet bis zu 6 Autoren auf, dann wird 'et al.' verwendet. IEEE: Listet bis zu 6 Autoren auf, dann 'et al.' Das Tool formatiert Autorenlisten automatisch gemäß den Regeln des ausgewählten Stils, wenn Sie alle Autorennamen eingeben."
+    },
+    {
+      "q": "Ist dieses Tool geeignet, um eine vollständige Bibliographie zu erstellen?",
+      "a": "Ja. Der Bibliographiemodus ermöglicht das Hinzufügen mehrerer Quellen und ordnet sie alphabetisch (für APA, MLA, Chicago) oder nach Zitationsnummer (für Vancouver, IEEE) an. Sie können Einträge neu anordnen, einzelne Zitationen bearbeiten und die vollständig formatierte Bibliographie als Textdatei exportieren. Das ist viel schneller als jede Zitation manuell zu formatieren und sorgt für eine einheitliche Formatierung in Ihrer gesamten Referenzliste."
+    },
+    {
+      "q": "Speichert das Tool meine Zitationsdaten?",
+      "a": "Nein. Die gesamte Datenverarbeitung erfolgt in Ihrem Browser (clientseitig). Ihre Quelleninformationen und generierten Zitationen werden niemals an unsere Server gesendet. Sie existieren nur im Speicher Ihres Browsers und verschwinden, wenn Sie den Tab schließen. Dies gewährleistet die Privatsphäre und Sicherheit Ihrer Forschungsmaterialien. Um den Fortschritt zu speichern, exportieren Sie Ihre Bibliographie als Datei, die Sie später importieren können."
+    }
+  ],
+  "keywords": [
+    "Zitiergenerator",
+    "APA-Zitat",
+    "MLA-Zitat",
+    "Bibliografie"
+  ],
+  "seoTitle": "Zitationsgenerator",
+  "seoDescription": "Erstellen Sie kostenlos korrekt formatierte akademische Zitate. Unterstützt APA, MLA, Chicago, Harvard, Vancouver und IEEE-Stile.",
+  "seoKeywords": "Zitiergenerator, APA-Zitat, MLA-Zitat, Chicago-Zitat, Harvard-Zitat, Bibliografie-Ersteller, akademische Zitate, Referenzgenerator",
+  "examples": [
+    {
+      "input": "Buch: Der große Gatsby, Autor: F. Scott Fitzgerald, Jahr: 1925 (APA)",
+      "calculation": "Autor Nachname, Initialen. (Jahr). Titel. Verlag.",
+      "result": "Fitzgerald, F.S. (1925). Der große Gatsby. Scribner."
+    },
+    {
+      "input": "Website: example.com, Author: John Doe, Year: 2024 (MLA)",
+      "calculation": "Author. Title. Website, Publisher, Date, URL.",
+      "result": "Doe, John. Example Title. Example.com, 2024, example.com."
+    }
+  ]
+}

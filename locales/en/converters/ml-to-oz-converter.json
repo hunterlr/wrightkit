@@ -1,0 +1,55 @@
+{
+  "title": "Ml to Oz Converter",
+  "seoTitle": "Ml to Oz Converter — US Fluid Ounces",
+  "seoDescription": "Convert millilitres to US fluid ounces and back. One US fl oz is 29.5735 mL, so 250 mL is 8.5 fl oz and 500 mL is 16.9 fl oz. Instant results.",
+  "seoKeywords": "ml to oz, milliliters to fluid ounces, convert ml to oz, volume converter",
+  "intro": "Bottles, cans, perfume and recipe cards mix millilitres with fluid ounces, and the numbers rarely line up neatly. Enter a millilitre value and the US fluid ounce equivalent appears as you type. Press ⇄ Swap to go from fluid ounces to millilitres, which is the direction a US label usually needs.",
+  "whatIs": "This page converts to the US fluid ounce, which is exactly 29.5735295625 millilitres; one millilitre is therefore 0.033814 fl oz. It is a unit of volume, not of mass — the ounce of weight (28.3495 g) is a different unit that happens to share the name. The UK imperial fluid ounce is 28.413 mL, slightly smaller than the US one, so figures differ by about 4 per cent depending on where the bottle was labelled. Results below 1 are shown with three significant digits: 1 mL is 0.0338 fl oz.",
+  "howToUse": [
+    "Type the number of millilitres. The field starts at 1.",
+    "The fluid ounce result updates with each keystroke.",
+    "Press ⇄ Swap to convert fluid ounces into millilitres.",
+    "Copy copies the result and its unit to the clipboard.",
+    "Reset restores millilitres → fluid ounces with a value of 1."
+  ],
+  "faq": [
+    {
+      "q": "How many ounces is 1 ml?",
+      "a": "0.0338 US fluid ounces, shown to three significant digits. That is 1 ÷ 29.5735295625."
+    },
+    {
+      "q": "Is a fluid ounce the same as an ounce of weight?",
+      "a": "No. A US fluid ounce measures volume, 29.57 mL. An ounce (oz) measures mass, 28.3495 g. Water is the only common case where the two happen to be close, because 1 mL of water weighs about 1 g."
+    },
+    {
+      "q": "Why does a 500 ml bottle say 16.9 fl oz?",
+      "a": "Because 500 ÷ 29.5735 is 16.907, rounded to 16.9. The pair 500 mL / 16.9 fl oz is the standard double labelling on bottled water and soft drinks."
+    },
+    {
+      "q": "Is this US or imperial fluid ounces?",
+      "a": "US. The imperial fluid ounce is 28.413 mL, so 500 mL is 17.6 imperial fl oz. If the label comes from the UK, the imperial figure is the one printed."
+    },
+    {
+      "q": "Does it work for cooking measures?",
+      "a": "It converts the volume correctly, but US recipes also use cups (236.6 mL) and tablespoons (14.8 mL), which this page does not convert. The universal unit converter handles those in the Volume category."
+    }
+  ],
+  "keywords": [
+    "ml to oz",
+    "milliliters to fluid ounces",
+    "convert ml to oz",
+    "bottle volume conversion"
+  ],
+  "examples": [
+    {
+      "input": "250 mL",
+      "calculation": "250 × 0.0338141",
+      "result": "8.5 fl oz"
+    },
+    {
+      "input": "500 mL",
+      "calculation": "500 × 0.0338141",
+      "result": "16.9 fl oz"
+    }
+  ]
+}

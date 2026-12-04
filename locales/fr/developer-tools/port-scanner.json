@@ -1,0 +1,52 @@
+{
+  "title": "Vérification des ports",
+  "intro": "Saisissez un nom d'hôte ou une adresse IP : la page le résout, puis interroge Shodan InternetDB pour savoir quels ports les scans à l'échelle d'Internet ont vus ouverts sur cette adresse. Elle liste aussi les noms d'hôte vus sur la même adresse et les CVE connues des services trouvés. En dessous se trouve un tableau de référence filtrable des ports que les développeurs rencontrent le plus souvent.",
+  "whatIs": "Cette page contient deux choses. La moitié haute est une recherche : votre navigateur résout le nom d'hôte via un résolveur DNS-over-HTTPS public, prend la première adresse IPv4 et interroge Shodan InternetDB, un index gratuit construit à partir des scans à l'échelle d'Internet de Shodan. Cet index renvoie les ports que ces scans ont vus ouverts, les noms d'hôte et CPE associés à l'adresse, et les identifiants CVE des services vulnérables connus. La moitié basse est un tableau de référence statique des ports courants avec le service qui leur est conventionnellement attribué, filtré au fil de la saisie. Aucune des deux moitiés ne sonde votre serveur. Un navigateur ne peut pas ouvrir de connexions TCP brutes, et scanner des systèmes tiers sans autorisation est une mauvaise idée techniquement comme juridiquement. L'index est aussi historique : un port fermé depuis le dernier scan peut encore figurer dans la liste, et un hôte jamais scanné ne renvoie rien. Pour voir ce qui écoute réellement sur une machine que vous contrôlez, lancez ss -tulpn (Linux), netstat -an (Windows) ou lsof -i -P -n (macOS) sur cette machine. Pour un test externe autorisé, lancez nmap depuis un hôte que vous administrez contre une cible qui vous appartient ou pour laquelle vous avez une autorisation écrite.",
+  "howToUse": [
+    "Saisissez un nom d'hôte (example.com) ou une adresse IPv4 dans le champ et appuyez sur Vérifier les ports.",
+    "Lisez d'abord l'IP résolue : c'est l'adresse dont l'enregistrement de scan est affiché, ce qui compte en hébergement mutualisé.",
+    "Les étiquettes listent les ports que ces scans ont vus ouverts, chacun avec le service qui lui est conventionnellement attribué. Les noms d'hôte et les identifiants CVE apparaissent en dessous quand l'index les possède.",
+    "Utilisez le champ de recherche sous Référence des ports courants pour consulter n'importe quel numéro de port ou nom de service.",
+    "Pour une vraie vérification sur votre propre machine, exécutez l'une des commandes locales ci-dessus ; cette page ne se connecte jamais à l'hôte que vous saisissez."
+  ],
+  "faq": [
+    {
+      "q": "Est-ce que cela scanne vraiment mon serveur ?",
+      "a": "Non. L'outil lit Shodan InternetDB, un enregistrement de scans passés à l'échelle d'Internet. Aucun paquet n'est envoyé depuis votre navigateur ni depuis ce site vers l'hôte saisi : un port ouvert il y a cinq minutes n'apparaîtra pas."
+    },
+    {
+      "q": "Pourquoi un port apparaît-il ouvert alors qu'il est fermé maintenant ?",
+      "a": "L'index est un instantané de ce que les crawlers de Shodan ont vu, rafraîchi selon leur calendrier. Les changements de pare-feu et les redémarrages de service postérieurs à ce scan ne sont pas reflétés avant un nouveau scan de l'adresse."
+    },
+    {
+      "q": "Que sont les identifiants CVE ?",
+      "a": "Des vulnérabilités connues que Shodan associe aux versions logicielles qu'il a identifiées sur cette adresse. L'apparition d'une CVE ne prouve pas que l'hôte soit exploitable, mais c'est un signal fort pour vérifier les versions et corriger."
+    },
+    {
+      "q": "Pourquoi rien ne revient pour mon adresse ?",
+      "a": "L'adresse n'a aucun enregistrement de scan : fréquent en hébergement mutualisé, pour les IP toutes neuves et les adresses derrière un CDN. Essayez l'adresse du serveur d'origine, ou scannez l'hôte vous-même avec nmap s'il vous appartient."
+    }
+  ],
+  "keywords": [
+    "vérifier les ports",
+    "scanner de ports",
+    "shodan",
+    "recherche de port",
+    "ports courants"
+  ],
+  "seoTitle": "Vérificateur de ports ouverts : ce que Shodan a vu sur un hôte",
+  "seoDescription": "Résolvez un nom d'hôte et consultez les ports que les scans de Shodan ont relevés comme ouverts, ainsi que les noms d'hôte et CVE connus. Ce n'est pas un scan en direct depuis votre navigateur.",
+  "seoKeywords": "vérifier ports ouverts, scanner de ports en ligne, shodan internetdb, ports ouverts, liste des ports courants, rechercher un service par port",
+  "examples": [
+    {
+      "input": "Hôte : example.com",
+      "calculation": "Résoudre l'enregistrement A → interroger internetdb.shodan.io → lister les ports ouverts",
+      "result": "93.184.216.34 — 80/tcp HTTP, 443/tcp HTTPS ; aucune CVE listée"
+    },
+    {
+      "input": "IP : 192.0.2.10",
+      "calculation": "Interroger l'index pour l'adresse",
+      "result": "Aucun enregistrement : aucun port ouvert n'a jamais été observé sur cette adresse"
+    }
+  ]
+}

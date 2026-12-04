@@ -1,0 +1,55 @@
+{
+  "title": "Mph to Kph Converter",
+  "seoTitle": "Mph to Kph Converter — Free Online",
+  "seoDescription": "Convert miles per hour to kilometres per hour and back. One mile is 1.609344 km, so 60 mph is 96.6 km/h and 100 mph is 160.9 km/h.",
+  "seoKeywords": "mph to kph, miles per hour to km/h, convert mph to kmh, speed converter",
+  "intro": "Speed limits are in miles per hour in the United States and the United Kingdom and in kilometres per hour almost everywhere else, which makes rental cars and road-trip planning awkward. Enter a mph figure and the km/h equivalent appears as you type. Press ⇄ Swap to work the other way, from a European limit back to mph.",
+  "whatIs": "The international mile is exactly 1.609344 kilometres, so multiplying miles per hour by 1.60934 gives kilometres per hour. The factor is exact, not a rounded rule of thumb: 60 mph is 96.56064 km/h, shown here as 96.6. A common mental shortcut is to multiply by 1.6 and add a little, but it drifts — 100 mph is 160.9 km/h, not 160. Results above 1 are shown to one decimal, and results below 1 with three significant digits.",
+  "howToUse": [
+    "Enter the speed in miles per hour. The field is pre-filled with 1.",
+    "The kilometres per hour field updates with every keystroke.",
+    "Press ⇄ Swap to convert km/h into mph instead.",
+    "Copy copies the result to the clipboard with its unit.",
+    "Reset restores mph → km/h and the value 1."
+  ],
+  "faq": [
+    {
+      "q": "How fast is 1 mph in km/h?",
+      "a": "1.60934 km/h. The page shows 1.6 because above 1 the result is rounded to one decimal; enter 100 to see 160.9, where the rounding is less visible."
+    },
+    {
+      "q": "What is 100 km/h in mph?",
+      "a": "62.1 mph. Press ⇄ Swap, enter 100 and the mph field shows it. 100 km/h is the standard limit on European motorways and the usual currency in speed-trap discussions."
+    },
+    {
+      "q": "Is a mile here the same as a nautical mile?",
+      "a": "No. This is the statute mile of 1,609.344 m. A nautical mile is 1,852 m, so a knot is 1.852 km/h — about 15 per cent faster than 1 mph."
+    },
+    {
+      "q": "Why do US and UK gallons differ if the mile is the same?",
+      "a": "The mile was harmonised in 1959; the gallon never was. The US gallon is 3.785 L and the imperial gallon 4.546 L, so the same mpg figure means different fuel consumption on each side of the Atlantic."
+    },
+    {
+      "q": "Can I enter a decimal speed?",
+      "a": "Yes, and negative values too. The result keeps the same format: one decimal above 1, three significant digits below."
+    }
+  ],
+  "keywords": [
+    "mph to kph",
+    "miles per hour to km h",
+    "convert mph to kmh",
+    "speed limit conversion"
+  ],
+  "examples": [
+    {
+      "input": "60 mph",
+      "calculation": "60 × 1.60934",
+      "result": "96.6 km/h"
+    },
+    {
+      "input": "100 mph",
+      "calculation": "100 × 1.60934",
+      "result": "160.9 km/h"
+    }
+  ]
+}

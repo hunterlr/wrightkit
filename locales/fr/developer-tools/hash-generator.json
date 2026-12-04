@@ -1,0 +1,76 @@
+{
+  "title": "Générateur de Hachage",
+  "seoTitle": "Générateur de Hachage",
+  "seoDescription": "Générateur de hachage en ligne gratuit-outil d'outils de développement. Générez des hachages SHA-1, SHA-256, SHA-384 à partir de n'importe quel texte.",
+  "seoKeywords": "générateur de hachage, SHA-1, SHA-256, SHA-384, hachage cryptographique, API SubtleCrypto",
+  "intro": "Générez instantanément des hachages cryptographiques avec notre générateur de hachage en ligne gratuit. Calculez MD5, SHA-1, SHA-256, SHA-384, SHA-512 et d'autres valeurs de hachage à partir d'une entrée de texte ou de fichier. Cet outil essentiel pour les développeurs, les professionnels de la sécurité et la vérification de l'intégrité des données prend en charge plusieurs algorithmes de hachage avec des résultats instantanés. Utilisez-le pour vérifier l'intégrité des fichiers, générer des sommes de contrôle, hacher les mots de passe pour les tests, créer des identifiants uniques ou en apprendre davantage sur le hachage cryptographique. L'outil traite tout localement dans votre navigateur — vos données sensibles ne quittent jamais votre appareil, garantissant une sécurité et une confidentialité complètes pour les entrées confidentielles.",
+  "whatIs": "Le générateur de hachage est un outil cryptographique qui calcule des résumés de hachage à partir de texte ou de fichiers d'entrée à l'aide de divers algorithmes de hachage. Les algorithmes pris en charge incluent MD5 (128 bits, hérité), SHA-1 (160 bits, hérité), famille SHA-2: SHA-224, SHA-256, SHA-384, SHA-512 (norme actuelle), famille SHA-3: SHA3-224, SHA3-256, SHA3-384, SHA3-512 (dernière norme) et RIPEMD-160. L'outil accepte la saisie de texte directement dans l'éditeur ou le téléchargement de fichiers par glisser-déposer ou sélecteur de fichiers. Pour les fichiers, il utilise l'API FileReader pour lire et hacher le contenu sans le télécharger sur un serveur. La sortie est affichée au format hexadécimal avec des options pour les représentations en majuscules, en minuscules et en tableaux d'octets. L'outil prend également en charge la génération de HMAC (Code d'authentification de message basé sur le hachage) lorsqu'une clé secrète est fournie. L'outil est continuellement mis à jour pour prendre en charge les dernières normes et spécifications, garantissant la compatibilité avec les flux de travail de développement Web modernes et les meilleures pratiques de l'industrie.",
+  "howToUse": [
+    "Ouvrez le générateur de hachage dans votre navigateur-aucune installation ni inscription n'est nécessaire.",
+    "Sélectionnez l'algorithme de hachage souhaité dans le menu déroulant (SHA-256 recommandé pour la plupart des cas d'utilisation).",
+    "Saisissez votre texte dans la zone de saisie ou téléchargez un fichier à l'aide du sélecteur de fichiers ou du glisser-déposer.",
+    "Si vous utilisez le mode HMAC, entrez votre clé secrète dans le champ clé.",
+    "Le hachage est calculé instantanément au fur et à mesure que vous tapez — pas besoin de cliquer sur un bouton pour saisir du texte.",
+    "Copiez la valeur de hachage générée dans votre presse-papiers à l'aide du bouton copier."
+  ],
+  "faq": [
+    {
+      "q": "Le générateur de hachage est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit, sans limite d'utilisation, sans compte requis et sans fonctionnalités premium. Vous pouvez générer des hachages illimités en utilisant n'importe quel algorithme pris en charge. Tout le traitement se fait localement dans votre navigateur, ce qui le rend approprié pour le hachage de données sensibles sans problèmes de confidentialité."
+    },
+    {
+      "q": "Quel algorithme de hachage dois-je utiliser?",
+      "a": "Pour les applications sensibles à la sécurité comme le hachage de mots de passe, utilisez SHA-256 ou SHA-512. Pour la vérification de l'intégrité des fichiers, SHA-256 est la norme actuelle de l'industrie. MD5 et SHA-1 sont fournis pour la compatibilité héritée mais ne doivent pas être utilisés à des fins de sécurité car ils présentent des vulnérabilités de collision connues. SHA-3 est la norme la plus récente et offre la marge de sécurité la plus élevée."
+    },
+    {
+      "q": "Mes données sont-elles confidentielles?",
+      "a": "Absolument. Tout le hachage est effectué localement dans votre navigateur à l'aide de JavaScript. Aucune donnée de texte ou de fichier n'est transmise à un serveur. Cela rend l'outil sûr pour le hachage d'informations sensibles telles que les mots de passe, les données personnelles ou le contenu propriétaire. L'outil fonctionne hors ligne après le chargement initial de la page."
+    },
+    {
+      "q": "Puis-je hacher des fichiers volumineux?",
+      "a": "Oui, l'outil peut hacher des fichiers de n'importe quelle taille limités uniquement par la mémoire disponible de votre navigateur. Pour les fichiers très volumineux (plus de 100 Mo), le traitement peut prendre quelques secondes. Le fichier est lu à l'aide de l'API FileReader et traité en morceaux pour éviter de geler l'interface du navigateur."
+    },
+    {
+      "q": "Qu'est-ce que le HMAC et quand dois-je l'utiliser?",
+      "a": "HMAC (Code d'authentification de message basé sur le hachage) combine une fonction de hachage avec une clé secrète pour assurer à la fois l'intégrité des données et l'authentification. Utilisez HMAC lorsque vous devez vérifier qu'un message n'a pas été modifié ET qu'il provient de quelqu'un qui connaît la clé secrète. Les cas d'utilisation courants incluent la signature de demande d'API, la génération de jetons JWT et les protocoles d'authentification de message."
+    },
+    {
+      "q": "Puis-je vérifier une somme de contrôle de fichier avec cet outil?",
+      "a": "Oui, téléchargez simplement le fichier, sélectionnez le même algorithme que celui utilisé pour générer la somme de contrôle d'origine et comparez le hachage de sortie avec la somme de contrôle fournie. S'ils correspondent, le fichier n'a pas été modifié. Ceci est couramment utilisé pour vérifier les progiciels téléchargés, les images ISO et d'autres fichiers distribués."
+    }
+  ],
+  "keywords": [
+    "générateur de hachage en ligne",
+    "Générateur SHA-1",
+    "Générateur SHA-256",
+    "Générateur SHA-384",
+    "hachage cryptographique",
+    "API sous-cryptographique",
+    "calculateur de hachage",
+    "générateur de somme de contrôle",
+    "hachage du mot de passe",
+    "intégrité des données",
+    "outil en ligne gratuit",
+    "calculatrice",
+    "Hachage SHA en ligne",
+    "empreinte de fichier",
+    "outil de hachage sécurisé"
+  ],
+  "examples": [
+    {
+      "input": "Texte: bonjour, Algorithme: SHA-256",
+      "calculation": "UTF-8 encode → SHA-256 compression function → 256-bit digest → Hex",
+      "result": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824 numéro de pièce"
+    },
+    {
+      "input": "Texte: bonjour, Algorithme: MD5",
+      "calculation": "Pad to 512-bit blocks → MD5 rounds → 128-bit digest",
+      "result": "5d41402abc4b2a76b9719d911017c592 numéro de pièce"
+    },
+    {
+      "input": "Fichier: [données binaires 1 Ko], Algorithme: SHA-1",
+      "calculation": "Stream file chunks → SHA-1 compression → 160-bit digest",
+      "result": "numéro de pièce aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d"
+    }
+  ]
+}

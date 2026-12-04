@@ -1,0 +1,61 @@
+{
+  "title": "Détecteur de Contenu AI",
+  "seoTitle": "Détecteur de Contenu AI — Contrôle Heuristique de Style",
+  "seoDescription": "Heuristique de style déterministe, exécutée dans votre navigateur : note les connecteurs, la variation de longueur des phrases, la diversité lexicale et les marques orales. Ce n'est pas un détecteur d'IA vérifié.",
+  "seoKeywords": "le contenu de l'IA détecte le tpg généré",
+  "intro": "Un auto-contrôle approximatif du style de vos propres textes. Il s'exécute entièrement dans votre navigateur, sans modèle, sans API et sans aucun hasard : le même texte obtient donc toujours le même score. Il combine quatre signaux de surface — densité des connecteurs, variation de la longueur des phrases, diversité lexicale (ratio type-token) et marques orales — en un score heuristique. Ce n'est pas une preuve qu'un texte a été généré par une IA et il ne doit jamais servir à accuser qui que ce soit.",
+  "whatIs": "Les détecteurs de contenu IA tentent de deviner si un texte a été écrit par une personne ou généré par un modèle. Les détecteurs sérieux s'appuient généralement sur un modèle de langage entraîné et sur des mesures statistiques comme la perplexité ; même ceux-là produisent des faux positifs et des faux négatifs, et aucun n'est assez fiable pour prouver la paternité d'un texte. Cet outil est différent : c'est une heuristique déterministe de style de surface, sans modèle, sans données d'entraînement et sans appel réseau. Il ne compte que quatre signaux observables — les connecteurs (furthermore, moreover, in conclusion, delve, leverage, etc.), l'uniformité de la longueur des phrases, la diversité lexicale (mots uniques divisés par le total) et les marques orales (contractions, tics de langage, points d'exclamation et d'interrogation). Les listes de connecteurs et de contractions sont en anglais ; dans les autres langues, ce sont donc surtout les signaux de longueur de phrase et de vocabulaire qui pèsent. L'écriture humaine formelle — universitaire ou professionnelle — emploie précisément ces connecteurs et ces phrases uniformes, elle peut donc obtenir un score élevé, tandis qu'un texte d'IA familier ou remanié peut obtenir un score bas. Les faux positifs et faux négatifs sont courants et aucune conclusion fiable sur l'auteur d'un texte ne peut être tirée de ce score.",
+  "howToUse": [
+    "Collez au moins 10 mots de votre propre texte dans la zone de saisie : dissertation, article, e-mail ou tout brouillon à auto-contrôler.",
+    "Cliquez sur le bouton de détection. Tout est calculé localement dans votre navigateur ; rien n'est envoyé.",
+    "Lisez le score heuristique (2–98) et son verdict : 70 et plus « Probablement généré par IA », de 40 à 69 « Incertain », sous 40 « Probablement écrit par un humain ». C'est un signal de style, pas une probabilité.",
+    "Ouvrez le Détail des signaux pour voir chacun des quatre signaux, sa mesure et les points +/- qu'il a ajoutés au score de base de 40.",
+    "Consultez la liste des Phrases signalées (jusqu'à 8). Une phrase est signalée uniquement parce qu'elle contient un connecteur ou que sa longueur est proche de la moyenne ; elles ne sont pas classées par probabilité d'avoir été générées par IA."
+  ],
+  "faq": [
+    {
+      "q": "Puis-je m'en servir pour prouver qu'un texte a été généré par une IA ?",
+      "a": "Non. C'est une heuristique déterministe de style de surface, pas un détecteur vérifié. Il n'a ni modèle ni données d'entraînement, et les faux positifs comme les faux négatifs sont courants. Un score élevé n'est pas une preuve de paternité IA et ne doit jamais servir à accuser un élève, un auteur ou qui que ce soit. Considérez-le seulement comme un auto-contrôle approximatif de vos propres textes."
+    },
+    {
+      "q": "Pourquoi le même texte donne-t-il désormais toujours le même score ?",
+      "a": "Parce qu'il n'y a aucun hasard, aucun appel réseau et aucun modèle. Le score est calculé à partir de quatre règles fixes — densité des connecteurs, variation de la longueur des phrases (coefficient de variation), diversité lexicale (ratio type-token) et marques orales — en partant d'une base de 40. Une entrée identique produit toujours une sortie identique."
+    },
+    {
+      "q": "Pourquoi l'écriture humaine formelle peut-elle obtenir un score élevé ?",
+      "a": "Les signaux récompensent précisément les habitudes de la prose formelle : des connecteurs comme « furthermore », « moreover » et « in conclusion », ainsi que des phrases de longueur uniforme et un vocabulaire répété. L'écriture humaine universitaire et professionnelle réunit souvent tout cela, elle peut donc tomber dans la plage « Probablement généré par IA » même si une personne l'a rédigée. C'est un faux positif connu, pas une preuve."
+    },
+    {
+      "q": "Que signifient les verdicts et le score ?",
+      "a": "Le score va de 2 à 98. 70 et plus est étiqueté « Probablement généré par IA », de 40 à 69 « Incertain », et sous 40 « Probablement écrit par un humain ». Ce sont des plages de style heuristiques, pas des probabilités ni une précision calibrée. Le Détail des signaux montre lequel des quatre signaux a fait monter ou descendre le score."
+    },
+    {
+      "q": "Mon texte est-il conservé ou envoyé quelque part ?",
+      "a": "Non. L'analyse s'exécute entièrement dans votre navigateur, sans API, sans envoi et sans base de données. Votre texte n'est collecté, conservé ou consulté par personne."
+    }
+  ],
+  "disclaimer": "Estimation heuristique fondée uniquement sur des signaux de style de surface. Ce n'est pas une détection d'IA vérifiée et elle ne doit pas servir à accuser quiconque d'avoir utilisé une IA.",
+  "keywords": [
+    "ai",
+    "contenu",
+    "détecter",
+    "tpg",
+    "généré",
+    "détecteur de contenu ai",
+    "gratuit en ligne",
+    "outil de navigation",
+    "pas d'inscription"
+  ],
+  "examples": [
+    {
+      "input": "Texte :\" Le renard brun rapide saute par-dessus le chien paresseux à plusieurs reprises et montre son agilité avec une constance remarquable pendant toute la durée de la démonstration.'",
+      "calculation": "Analyze perplexity + burstiness + pattern regularity → Compare human vs AI distributions",
+      "result": "Probabilité d'IA: 87% (faible perplexité, longueur de phrase uniforme)"
+    },
+    {
+      "input": "Texto: \"Alors j'ai appelé mon ami comme, mec, ce film était fou! Honnêtement cependant, la fin n'avait aucun sens...'",
+      "calculation": "Détecter les irrégularités + contractions + argot + variance émotionnelle",
+      "result": "Probabilité humaine: 92% (burstiness élevé, modèles familiers)"
+    }
+  ]
+}

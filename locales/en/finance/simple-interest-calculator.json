@@ -1,0 +1,81 @@
+{
+  "title": "Simple Interest Calculator",
+  "seoTitle": "Simple Interest Calculator",
+  "quickAnswer": "Calculate simple interest and the total amount from principal, annual rate, and time in years. Interest is charged only on the original principal, not on accumulated interest.",
+  "seeAlso": [
+    {
+      "href": "/finance/compound-interest-calculator/",
+      "label": "Compound interest calculator"
+    },
+    {
+      "href": "/data/simple-vs-compound-interest-10000/",
+      "label": "Simple vs compound interest"
+    }
+  ],
+  "seoDescription": "Calculate simple interest easily. Enter principal, rate, and time to see total interest earned and final amount.",
+  "seoKeywords": "simple interest calculator, interest calculation, simple interest formula, principal, interest rate, loan interest, savings interest",
+  "intro": "Simple interest is the most straightforward way to calculate the cost of a loan or the return on an investment, and our Simple Interest Calculator makes it effortless to figure out exactly how much you'll earn or owe over any time period. Unlike compound interest that grows exponentially, simple interest follows a flat linear calculation based solely on the original principal amount, which makes it easy to understand and verify by hand. This calculator is perfect for evaluating short-term loans, fixed deposits, bonds, car loans, and personal loans where institutions often use simple interest formulas to determine your repayment obligations.",
+  "whatIs": "Simple interest is a method of calculating interest charged or earned on a loan or investment based exclusively on the original principal amount, without compounding on previously accumulated interest. The formula is remarkably straightforward: Simple Interest = P x R x T, where P is the principal amount, R is the annual interest rate expressed as a decimal, and T is the time period in years. The total amount at the end is simply A = P + (P x R x T), or more concisely A = P(1 + RT). For example, if you take a personal loan of $15,000 at 10 percent annual interest for 3 years, the simple interest is $15,000 x 0.10 x 3 = $4,500, making your total repayment $19,500. The key insight is that you pay the same amount of interest each period because the calculation never changes based on accumulated interest. This contrasts sharply with compound interest where your interest bill grows over time. Simple interest is commonly used for auto loans, short-term personal loans, some certificates of deposit, treasury bills, and municipal bonds. It benefits borrowers since the total interest cost is lower than what compounding would produce.",
+  "formula": [
+    "Interest = principal × rate × time ÷ 100",
+    "Total amount = principal + interest"
+  ],
+  "howToUse": [
+    "Enter the principal amount, which is either the original sum you borrowed or the initial money you plan to invest or deposit",
+    "Input the annual interest rate as a percentage. For loans this is the borrowing cost, for investments this is your expected return rate",
+    "Specify the time period for the loan or investment. This can be in years, months, or days depending on your calculation needs",
+    "Choose your preferred output currency and time unit to see results in the format most relevant to your situation",
+    "Click calculate to instantly see the simple interest amount, the total accumulated amount including principal, and the monthly or annual breakdown",
+    "Compare different scenarios by adjusting the interest rate or time period to understand how changes affect your total interest burden or return"
+  ],
+  "faq": [
+    {
+      "q": "When do banks and lenders use simple interest versus compound interest?",
+      "a": "Most auto loans use simple interest calculated daily on the outstanding balance, meaning paying early or making extra payments directly reduces your total interest cost. Many short-term personal loans under 12 months also use simple interest. Certificates of deposit and savings accounts typically use compound interest, usually compounded monthly or daily. Credit cards use compound interest calculated daily on your average daily balance, which is why credit card debt grows so rapidly. Mortgages in the US use a form of compound interest through amortization, though the monthly calculation resembles simple interest on the remaining balance."
+    },
+    {
+      "q": "How do I calculate simple interest for periods less than a year?",
+      "a": "For periods less than a year, you adjust the time variable T in the formula. For months, divide by 12. For a $10,000 loan at 12 percent annual interest for 6 months, T = 6/12 = 0.5, so interest = $10,000 x 0.12 x 0.5 = $600. For days, you can use either a 365-day or 360-day year depending on the lender convention. Many financial institutions use a 360-day year for simplicity, so a 90-day loan would use T = 90/360 = 0.25. The 360-day method slightly favors the lender since you are paying for 360 days of interest while the actual period is 365 days."
+    },
+    {
+      "q": "Is simple interest better for borrowers or lenders?",
+      "a": "Simple interest is generally better for borrowers because the total interest paid is lower than what compound interest would produce over the same period. On a $20,000 loan at 8 percent for 5 years, simple interest costs $8,000 total while annual compounding would cost $9,332, a difference of $1,332. For lenders, compound interest generates more revenue, which is why banks prefer it for savings accounts and credit cards. However, simple interest loans can still be profitable for lenders on large volumes and short terms. The simplicity and transparency of simple interest also makes it attractive for both parties since calculations are easy to verify."
+    },
+    {
+      "q": "Can I use simple interest to compare different loan offers?",
+      "a": "Simple interest calculations are excellent for comparing loan offers, especially when the terms are similar. If Lender A offers $25,000 at 7 percent for 4 years and Lender B offers the same at 6.5 percent for 5 years, the simple interest comparison shows A costs $7,000 in interest while B costs $8,125, making A the cheaper option despite the shorter term. However, be cautious when comparing loans with different compounding methods. A loan advertised at 8 percent simple interest is not directly comparable to one at 8 percent compound interest. Always convert to the same basis or use the APR for accurate comparisons."
+    },
+    {
+      "q": "What is the difference between simple interest and flat interest rate?",
+      "a": "This is a crucial distinction that many borrowers miss. Simple interest is calculated on the outstanding balance, so as you pay down principal, your interest decreases. Flat interest rate, common in some personal and business loans, calculates interest on the original principal for the entire loan term regardless of how much you have already repaid. On a $10,000 loan at 10 percent for 3 years, flat interest charges $3,000 total interest even after you have paid back half the principal. The effective interest rate on a flat-rate loan is nearly double the stated rate. Always ask your lender whether the quoted rate is simple or flat."
+    }
+  ],
+  "disclaimer": "This simple interest calculator provides estimates based on the standard simple interest formula for educational and planning purposes only. Actual loan terms, interest calculations, and repayment schedules may vary depending on the lender specific policies, day-count conventions, and fee structures. Some financial products advertised as simple interest may use different calculation methods. Please verify the exact interest calculation method with your lender and consult a financial advisor for personalized borrowing or investment advice.",
+  "keywords": [
+    "simple interest calculator online",
+    "calculate simple interest",
+    "simple interest formula",
+    "simple interest loan calculator",
+    "principal interest calculator",
+    "simple vs compound interest",
+    "simple interest rate calculator",
+    "time and interest calculator",
+    "simple interest for savings",
+    "monthly simple interest",
+    "annual simple interest",
+    "loan interest calculator simple",
+    "simple interest tool",
+    "quick interest calculator",
+    "interest amount calculator",
+    "simple interest investment",
+    "borrowing cost calculator",
+    "simple interest maturity"
+  ],
+  "examples": [
+    {
+      "input": "Principal: 50,000; rate: 6%; time: 3 years",
+      "calculation": "50,000×6×3÷100 = 9,000",
+      "result": "Interest 9,000; total amount 59,000"
+    }
+  ]
+}

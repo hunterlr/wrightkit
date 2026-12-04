@@ -1,0 +1,77 @@
+{
+  "title": "Image Watermark",
+  "seoTitle": "Image Watermark",
+  "seoDescription": "Add a text watermark to a photo in the browser: nine fixed positions, 12-80px text, 5-100% opacity, colour and ±90° rotation, output as PNG. Nothing uploaded.",
+  "seoKeywords": "image watermark, watermark tool, photo watermark, add watermark, text watermark, Canvas API",
+  "intro": "You do not have to upload a photo to someone else's server to stamp your name on it. This tool draws a line of text onto the image inside your browser: nine positions (four corners, four edge midpoints, centre), a font size from 12 to 80 pixels, opacity from 5% to 100%, any colour, and a rotation of up to ±90° in either direction. Every change redraws the preview immediately, and the image stays on your device the whole time.",
+  "whatIs": "The implementation is direct: the image is drawn onto a canvas at its original size, fillText paints the watermark over it with alpha blending, and the canvas is exported as a file. Because the text is blended rather than pasted as a block, a semi-transparent watermark shows the picture underneath. The nine positions are fixed and the margin is fixed at 30 pixels. Text is centred on its anchor, so choosing bottom-right leaves 30 pixels to the right and below the text, and a long string extends to the left rather than being clipped. Font size is in source-image pixels, not display pixels, which is the trap worth knowing about: at 32px on a 4000-pixel-wide photo the text covers under 1% of the width and is nearly invisible in the preview thumbnail. For large images, start at 60 to 80 and look again. Rotation runs from -90° to 90° around the text anchor, not around the centre of the image. What it does not do: text only, so no logo or image watermark; no tiling, only the nine single positions; no dragging the watermark to an arbitrary spot; no batch processing; and the font is the system sans-serif with no family or weight choice. Output is always PNG at the original resolution, named watermarked_yourfile.png. PNG is lossless, so a well-compressed JPEG can come out several times larger — that is the price of text edges without JPEG ringing around them. Re-encoding also drops the original EXIF, so capture time, camera model and GPS coordinates do not follow the pixels into the new file.",
+  "howToUse": [
+    "Upload an image by clicking the upload area or dropping a file on it. The original is never modified.",
+    "Type the text you want in the Watermark Text field. Non-Latin scripts work too.",
+    "Drag the Font Size slider (12-80px). On a large photo, try 60 or above first.",
+    "Set Opacity (5-100%) and pick a colour; dark text reads better on a light photo and vice versa.",
+    "Choose one of the nine positions, and use the Rotation slider (-90° to 90°) if you want the text on a slant.",
+    "The preview redraws as you change anything; press Download Watermarked to save the PNG."
+  ],
+  "seeAlso": [
+    { "href": "/image-tools/image-cropper/", "label": "Crop an image" },
+    { "href": "/image-tools/image-resizer/", "label": "Resize an image" },
+    { "href": "/image-tools/image-converter/", "label": "Convert image format" },
+    { "href": "/image-tools/image-compressor/", "label": "Compress an image" }
+  ],
+  "faq": [
+    {
+      "q": "Can I use a logo or an image as the watermark?",
+      "a": "No. This tool only draws text; there is no image overlay and no repeat/tile mode."
+    },
+    {
+      "q": "Why is the watermark almost invisible?",
+      "a": "Because the font size is applied to the original pixels, not to the displayed thumbnail. At 32px on a 4000-pixel-wide photo the text covers 0.8% of the width. Raise it to 60-80 and look again."
+    },
+    {
+      "q": "Can I tile the watermark across the whole image?",
+      "a": "No. There are nine fixed positions with a fixed 30-pixel margin, no repetition, and no way to drag it to arbitrary coordinates."
+    },
+    {
+      "q": "What format is the download?",
+      "a": "Always PNG at the original resolution, named watermarked_yourfile.png. The image is not downscaled."
+    },
+    {
+      "q": "Why did the file get bigger after adding a watermark?",
+      "a": "Because the output is lossless PNG. A high-quality JPEG often grows several times over when re-encoded as PNG; that is what keeps the text edges clean. Run the compressor afterwards if size matters."
+    },
+    {
+      "q": "Can the watermark be removed again?",
+      "a": "No. The text is painted into the pixels rather than kept as a layer you can turn off, so keep the original file."
+    },
+    {
+      "q": "Does it keep the photo's EXIF or GPS data?",
+      "a": "No. Re-encoding to PNG keeps only the pixels; capture time, camera model and location are not written into the new file."
+    },
+    {
+      "q": "Can I process several images at once?",
+      "a": "No, one at a time. There is no batch queue."
+    }
+  ],
+  "examples": [
+    {
+      "input": "2400x1600 photo, text \u00a9 wrightkit.com",
+      "calculation": "bottom-right position, 64px, 60% opacity, white",
+      "result": "watermarked_photo.png, 2400x1600, text 30px from the right and bottom edges"
+    },
+    {
+      "input": "1200x628 share card, text SAMPLE",
+      "calculation": "centre position, 48px, 35% opacity, rotated -20°",
+      "result": "watermarked_banner.png with slanted semi-transparent text across the middle"
+    }
+  ],
+  "keywords": [
+    "image watermark",
+    "watermark tool",
+    "photo watermark",
+    "add watermark",
+    "text watermark",
+    "copyright watermark",
+    "online image tool"
+  ]
+}

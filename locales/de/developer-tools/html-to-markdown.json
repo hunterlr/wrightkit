@@ -1,0 +1,72 @@
+{
+  "title": "HTML zu Markdown",
+  "seoTitle": "HTML zu Markdown Konverter",
+  "seoDescription": "Kostenloser Online-HTML-zu-Markdown-Konverter. Verwandeln Sie HTML-Code sofort in sauberen, formatierten Markdown-Text.",
+  "seoKeywords": "HTML zu Markdown, HTML-Konverter, Markdown-Konverter, HTML-Markdown-Tool, Web zu Markdown, HTML zu SD, HTML zu SD, HTML zu SD, HTML zu SD, HTML zu SD, HTML zu SD, HTML zu SD, HTML zu SD, HTML zu SD, HTML zu SD, HTML zu SD",
+  "intro": "Konvertieren Sie HTML sofort in sauberes Markdown mit unserem kostenlosen Online-HTML-zu-Markdown-Konverter. Fügen Sie HTML-Code ein oder laden Sie eine HTML-Datei hoch, um gut formatiertes Markdown zu erhalten, das sich für Dokumentationen, README-Dateien, Blogs und Content-Management-Systeme eignet. Dieser bidirektionale Konverter unterstützt auch die Konvertierung von Markdown in HTML. Er verarbeitet komplexes HTML einschließlich Tabellen, verschachtelter Listen, Codeblöcke, Bilder, Links, Überschriften, Hervorhebungen und Blockzitate. Perfekt zum Migrieren von Inhalten zwischen Plattformen, zum Konvertieren von Web-Scraping-Daten in Markdown oder zur Erstellung technischer Dokumentationen. Intelligente Formatierung bewahrt die semantische Struktur intelligent.",
+  "whatIs": "Der HTML-zu-Markdown-Konverter wandelt HTML-Markup in saubere, lesbare Markdown-Syntax um. Er unterstützt eine umfassende Konvertierung aller wichtigen HTML-Elemente: Überschriften (h1-h6), Absätze, Blockzitate, geordnete und ungeordnete Listen (verschachtelt), Inline-Code und abgegrenzte Codeblöcke mit Spracherkennung, Tabellen (mit Spaltenausrichtung), Bilder und Links (Inline- und Referenzstil), Textformatierung (fett, kursiv, durchgestrichen, unterstrichen), horizontale Linien und HTML-Entitäten. Der Konverter verwendet intelligente Heuristiken, um für jedes HTML-Element die beste Markdown-Darstellung zu wählen, einschließlich der Entscheidung zwischen Inline- und Referenzstil-Links basierend auf der Komplexität, der Erkennung des geeigneten Codeblock-Stils und der Behandlung von Randfällen wie selbstschließenden Tags und Void-Elementen. Er führt auch die umgekehrte Konvertierung von Markdown zu HTML durch und unterstützt dabei GitHub Flavored Markdown (GFM)-Erweiterungen.",
+  "howToUse": [
+    "Öffnen Sie den HTML-zu-Markdown-Konverter in Ihrem Browser — keine Installation oder Registrierung erforderlich.",
+    "Wählen Sie die Konvertierungsrichtung: HTML nach Markdown oder Markdown nach HTML.",
+    "Fügen Sie Ihren HTML- oder Markdown-Inhalt in den Eingabebereich ein.",
+    "Bei HTML-Eingabe erkennt der Konverter automatisch Elemente und wandelt sie in die Markdown-Syntax um.",
+    "Überprüfen Sie die formatierte Ausgabe im Vorschaufenster, um sicherzustellen, dass die Konvertierung korrekt aussieht.",
+    "Kopieren Sie das konvertierte Markdown oder HTML in Ihre Zwischenablage zur Verwendung in Ihrem Projekt."
+  ],
+  "faq": [
+    {
+      "q": "Ist der HTML-zu-Markdown-Konverter kostenlos?",
+      "a": "Ja, dieses Tool ist völlig kostenlos nutzbar mit unbegrenzten Konvertierungen in beide Richtungen. Keine Registrierung, keine Premium-Funktionen und keine Nutzungsbeschränkungen. Konvertieren Sie so viel Inhalt wie nötig für persönliche, kommerzielle oder Bildungszwecke."
+    },
+    {
+      "q": "Unterstützt es GitHub Flavored Markdown?",
+      "a": "Ja, der Konverter unterstützt GitHub Flavored Markdown (GFM)-Erweiterungen, darunter Tabellen, Aufgabenlisten, durchgestrichener Text, eingerahmte Codeblöcke mit Sprachangabe und Autolinks. Bei der Konvertierung von HTML verwendet die Ausgabe die GFM-Syntax für eine bessere Kompatibilität mit GitHub, GitLab und anderen Plattformen, die die erweiterte Markdown-Spezifikation unterstützen."
+    },
+    {
+      "q": "Kann es komplexes HTML mit verschachtelten Elementen verarbeiten?",
+      "a": "Ja, der Konverter verarbeitet verschachtelte Listen, verschachtelte Blockzitate, Tabellen innerhalb von Blockzitaten, Links innerhalb von Hervorhebungen und andere komplexe Verschachtelungsszenarien. Der Konvertierungsalgorithmus verarbeitet den HTML-DOM-Baum rekursiv, um die korrekte Markdown-Struktur auf allen Verschachtelungsebenen zu erhalten."
+    },
+    {
+      "q": "Was ist mit CSS-Stilen und JavaScript?",
+      "a": "CSS-Stilattribute und JavaScript-Ereignishandler werden in Markdown nicht dargestellt (da Markdown kein Äquivalent hat). Der Konverter entfernt Stilattribute und Inline-Ereignishandler während der Konvertierung und bewahrt nur den semantischen Inhalt. style- und script-Tag-Inhalte werden ebenfalls aus der Ausgabe ausgeschlossen, da sie kein Markdown-Äquivalent haben."
+    },
+    {
+      "q": "Kann ich Markdown zurück in HTML konvertieren?",
+      "a": "Ja, das Tool unterstützt bidirektionale Konvertierung. Wählen Sie die Richtung Markdown zu HTML und fügen Sie Ihren Markdown-Inhalt ein, um HTML-Ausgabe zu erhalten. Dies ist nützlich, um Markdown-Inhalte in der Vorschau anzusehen oder vorhandene Markdown-Dateien für die Webveröffentlichung in HTML zu konvertieren."
+    },
+    {
+      "q": "Gibt es eine Dateigrößenbeschränkung?",
+      "a": "Da die Konvertierung in Ihrem Browser stattfindet, hängt die Grenze vom Speicher Ihres Geräts ab. Die meisten modernen Browser können Dokumente mit Tausenden von Zeilen problemlos verarbeiten. Bei extrem großen Dokumenten (100.000+ Zeilen) sollten Sie erwägen, diese in kleinere Abschnitte aufzuteilen. Die Konvertierung erfolgt in der Regel selbst bei großen Dokumenten nahezu sofort."
+    }
+  ],
+  "keywords": [
+    "HTML zu Markdown",
+    "HTML-Konverter",
+    "Markdown-Tool",
+    "HTML zu MD",
+    "Web zu Markdown",
+    "HTML-Parser",
+    "Markdown-Generator",
+    "Dokumentationswerkzeug",
+    "README-Konverter",
+    "Blog-Migration",
+    "Inhaltskonvertierung",
+    "Statische Website",
+    "CMS-Export",
+    "HTML-Transformator",
+    "Textkonvertierung"
+  ],
+  "disclaimer": "Überprüfen Sie immer das konvertierte Markdown auf Richtigkeit, insbesondere bei komplexen Tabellen und verschachtelten Strukturen.",
+  "examples": [
+    {
+      "input": "HTML: <h1>Titel</h1><p>Absatz mit <strong>fett</strong></p>",
+      "calculation": "HTML parsen → h1→# p→text strong→** → Tags entfernen, Markdown-Syntax hinzufügen",
+      "result": "# Titel\\\\n\\\\nAbsatz mit **fett**"
+    },
+    {
+      "input": "HTML-Liste: <ul><li>Item1</li><li>Item2</li></ul>",
+      "calculation": "Konvertiere ul→Aufzählungszeichen-Präfix - → Jedes li→Listenelement",
+      "result": "- Item1\\\\n- Item2"
+    }
+  ]
+}

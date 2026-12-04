@@ -1,0 +1,83 @@
+{
+  "title": "PDF Metadata Remover - Strip Author, Title & Properties",
+  "seoTitle": "PDF Metadata Remover",
+  "seoDescription": "Free PDF metadata remover. Delete author, title, subject, keywords and producer data from a PDF online, and share it without leaking personal details.",
+  "seoKeywords": "pdf metadata remover, remove pdf metadata online, strip pdf author and title, delete pdf properties, pdf privacy cleaner, remove pdf creator producer, clean pdf metadata free, sanitize pdf before sharing, pdf exif remover, remove personal information from pdf, pdf document properties remover, scrub pdf metadata, remove pdf keywords subject, pdf info remover tool, anonymise pdf metadata, remove pdf creation date, pdf privacy scrubber, bulk pdf metadata cleaner, remove producer pdf, pdf hidden data remover, anonymize pdf online",
+  "intro": "A PDF you have never opened in a text editor is carrying a surprising amount of information about you. Every document records an author, a title, a subject, keywords, the application that created it, the date it was produced, and often a full revision history, the company it came from and the software versions involved. That information is visible to anyone who receives the file, survives every attempt you make to delete the page content, and is exactly what leaks your identity when you share a document publicly. The metadata is also the reason a document you thought you had sanitised can still identify your machine. This free PDF metadata remover clears those properties for you in one step: it reads the document structure, rewrites it without the identifying fields, and hands back a file that is identical in appearance but silent about its origin. It is the tool to reach for before emailing a contract to a counterparty, publishing a report, uploading evidence to a public case file, attaching a finished deliverable to a client ticket, or posting an internal document to a forum. The whole operation happens inside your browser, which means confidential drafts are never transmitted to a third party at all.",
+  "whatIs": "PDF metadata is the document information dictionary, formally the Info object defined in the PDF specification, plus a set of related structures that travel with the file. The standard Info dictionary holds Title, Author, Subject, Keywords, Creator, Producer, CreationDate and ModDate, and most desktop and web tools populate them automatically without asking. Beyond those fields, a PDF can also carry an XMP metadata packet, a document outline with authored bookmark titles, embedded JavaScript, attached files, optional content groups used for redaction, incremental update history that preserves earlier revisions of the page content, and thumbnails or form field values that retain historical text. The practical consequence is that deleting what appears on the page does not remove any of it, because none of this information is page content. Simply editing a PDF in a normal editor and saving it almost always re-stamps the metadata with your own username and the current timestamp, which is why the correct approach is to strip the fields rather than to try to clean them by hand. Removal here works by loading the document, clearing the identifying properties on the document info dictionary, dropping the XMP packet that mirrors them, and writing a fresh copy that contains a single clean revision. The visual content, page count and file structure are preserved, so the result opens and prints exactly as the original. The tool also reports what it found and removed, which is valuable: seeing that a document named an internal project and listed three colleagues tells you it was the wrong file to send in the first place.",
+  "howToUse": [
+    "Open the PDF Metadata Remover in your browser. It processes documents locally, so nothing is uploaded and no file leaves your device.",
+    "Choose the PDF you want to clean, either by clicking to browse or by dragging the file onto the drop area.",
+    "Review the detected metadata list, which shows the author, title, subject, keywords, creator, producer and dates found in the document before anything is removed.",
+    "Select which categories to strip. Removing all identifying fields is the sensible default when you plan to share the file publicly.",
+    "Click Remove Metadata to process the document. The tool rewrites the file without the identifying fields and preserves the page content.",
+    "Download the cleaned PDF and confirm the size is reasonable, then open it once to check that pages and images still render correctly.",
+    "Adopt the habit of running every outward-facing PDF through this before sending it, since most desktop editors add your own metadata again the moment the file is re-saved."
+  ],
+  "faq": [
+    {
+      "q": "What information does a PDF file store about me?",
+      "a": "The standard document information dictionary typically records the Title, Author, Subject, Keywords, Creator application, Producer application, and the creation and modification dates. Depending on how the file was produced it may also carry a full name or username in the author field, the name of your company, the internal project or client the document belongs to, an editing history of earlier revisions, bookmark and outline titles, form field contents, embedded JavaScript, attached files and an XMP packet that duplicates the same details in a machine readable form. Because none of this is page content, selecting all the text and deleting it removes none of it. Any of these fields can identify you, your employer or your client to a stranger who receives the document."
+    },
+    {
+      "q": "Why does the metadata come back after I edit the PDF?",
+      "a": "Because most editors do not preserve the metadata you removed, they replace it. Word, Google Docs, LibreOffice and similar applications re-stamp the author with the current user name and the producer with their own application string every time they save, and doing so also writes a new modification timestamp. Even an edit that changes nothing meaningful will refresh those fields, so a document you carefully cleaned becomes identifiable again after a single round trip through an editor. This is why the correct order of operations is to do all your editing first and strip the metadata last, immediately before sharing. If you must edit after cleaning, strip again rather than assuming the previous clean state survived."
+    },
+    {
+      "q": "Does removing metadata change how the PDF looks or prints?",
+      "a": "No. The document information dictionary and the XMP packet are stored separately from the page content stream, so removing them leaves every glyph, image, vector drawing, table and layout exactly where it was. Page count, page size and rotation are preserved, and the file opens and prints identically in any conforming reader. What you are giving up is only the descriptive information about the file itself, such as its title in the reader properties panel and its author listing. If a document relies on an embedded JavaScript action or an attached file to function, removing that is a deliberate content change rather than a metadata change, so treat those categories separately and be aware that the affected interactive behaviour will no longer run."
+    },
+    {
+      "q": "Is my PDF uploaded to a server when I remove metadata?",
+      "a": "Not with this tool. The document is read using the browser's own file APIs and rewritten by client-side JavaScript, so the bytes travel from your disk into the page and back into a download without passing through any remote server. That distinction is important for confidential material: contracts, medical records, legal discovery, unreleased financial reporting and anything under an NDA would be exposed to a third party by an upload-based service, regardless of whether that service claims to delete the file afterwards. Verify that any tool you use performs processing client-side, and treat the absence of any upload as a requirement rather than a nice-to-have when handling sensitive documents."
+    },
+    {
+      "q": "Should I remove metadata from every PDF I share?",
+      "a": "For anything leaving your organisation, yes, and there is very little downside. The only reason to keep metadata is if the descriptive fields serve a purpose your readers depend on, such as a meaningful title and author on a published white paper where the authorship is meant to be public, or an internal document library that indexes files by their title property. For contracts, invoices, medical and legal records, evidence submitted to a public docket, resumes, academic submissions with blind review, bug reports and internal drafts, removing the fields is the correct default. Set aside twenty seconds before you attach the file, because the cost of discovering a leak after the document has been shared is far higher than the cost of cleaning it beforehand."
+    },
+    {
+      "q": "Does removing metadata make a PDF anonymous or untraceable?",
+      "a": "No, and it is worth being precise about this. Metadata removal strips the identifying fields that most casual sharing exposes, but a PDF can still contain identifying material that has nothing to do with the Info dictionary, including text or images of your face inside the page content, a signature image, metadata that survived in an incremental update section, identifying information in embedded fonts or colour profiles, and traces of the original file in its internal structure. For most everyday sharing, clearing the metadata removes the realistic risk. For genuinely sensitive material, combine this step with a visual review of every page, and check whether the document contains handwritten annotations or scanned pages that reveal more than the fields ever did."
+    }
+  ],
+  "keywords": [
+    "pdf metadata remover",
+    "remove pdf metadata",
+    "strip pdf author",
+    "delete pdf properties",
+    "pdf title remover",
+    "pdf creator producer",
+    "pdf privacy cleaner",
+    "sanitize pdf sharing",
+    "pdf keywords remover",
+    "pdf subject remover",
+    "remove pdf creation date",
+    "anonymise pdf",
+    "scrub pdf properties",
+    "pdf info remover",
+    "pdf hidden data",
+    "pdf xmp metadata",
+    "remove author from pdf",
+    "pdf document properties",
+    "clean pdf before sending",
+    "pdf metadata online free",
+    "strip personal information pdf"
+  ],
+  "examples": [
+    {
+      "input": "Contract_Draft_v4.pdf — Author: J. Smith, Creator: Microsoft Word 2019",
+      "calculation": "Clear Info dictionary fields, drop XMP packet",
+      "result": "Cleaned PDF — no author, creator, producer or timestamps, page content untouched"
+    },
+    {
+      "input": "invoice-8842.pdf — Title: Project Falcon Budget Q3, Producer: wkhtmltopdf",
+      "calculation": "Remove Title, Producer, CreationDate; keep no revision history",
+      "result": "Cleaned PDF — internal project name no longer visible to the recipient"
+    },
+    {
+      "input": "evidence-upload.pdf — Keywords: pending-litigation, Author: j.smith@firm.com",
+      "calculation": "Strip Author and Keywords before public filing",
+      "result": "Cleaned PDF — safe for public case file, no internal keywords exposed"
+    }
+  ]
+}

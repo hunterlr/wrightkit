@@ -1,0 +1,76 @@
+{
+  "title": "Calculadora de Interés Simple",
+  "seoTitle": "Calculadora de Interés Simple",
+  "seoDescription": "Calcule el interés simple fácilmente. Ingrese el capital, la tasa y el tiempo para ver el interés total ganado y el monto final.",
+  "seoKeywords": "calculadora de intereses simple",
+  "intro": "El interés simple es la forma más directa de calcular el costo de un préstamo o el rendimiento de una inversión, y nuestro Calculador de Interés Simple facilita averiguar exactamente cuánto ganará o deberá durante cualquier período de tiempo. A diferencia del interés compuesto que crece exponencialmente, el interés simple sigue un cálculo lineal plano basado únicamente en el monto del capital original, lo que hace que sea fácil de entender y verificar a mano. Esta calculadora es perfecta para evaluar préstamos a corto plazo, depósitos fijos, bonos, préstamos para automóviles y préstamos personales donde las instituciones a menudo utilizan fórmulas de interés simple para determinar sus obligaciones de pago.",
+  "whatIs": "El interés simple es un método de cálculo de intereses cobrados o ganados sobre un préstamo o inversión basado exclusivamente en el monto principal original, sin capitalización sobre los intereses acumulados previamente. La fórmula es notablemente sencilla: Interés simple = P x R x T, donde P es el monto principal, R es la tasa de interés anual expresada como decimal, y T es el período de tiempo en años. El monto total al final es simplemente A = P + (P x R x T), o más conciso A = P(1 + RT). Por ejemplo, si tomas un préstamo personal de $15,000 al 10 por ciento de interés anual durante 3 años, el interés simple es $15,000 x 0.10 x 3 = $4,500, lo que hace que tu reembolso total sea $19,500. La clave es que pagas la misma cantidad de interés cada período porque el cálculo nunca cambia según los intereses acumulados. Esto contrasta fuertemente con el interés compuesto, donde tu factura de intereses crece con el tiempo. El interés simple se usa comúnmente para préstamos de automóviles, préstamos personales a corto plazo, algunos certificados de depósito, letras del Tesoro y bonos municipales. Beneficia a los prestatarios ya que el costo total de intereses es menor que el que produciría la capitalización.",
+  "howToUse": [
+    "Ingrese el monto principal, que es la suma original que pidió prestada o el dinero inicial que planea invertir o depositar",
+    "Ingrese la tasa de interés anual como un porcentaje. Para préstamos, este es el costo de endeudamiento; para inversiones, esta es su tasa de rendimiento esperada.",
+    "Especifique el período de tiempo para el préstamo o inversión. Puede ser en años, meses o días según sus necesidades de cálculo.",
+    "Elige tu moneda de salida y unidad de tiempo preferidas para ver los resultados en el formato más relevante para tu situación",
+    "Haga clic en calcular para ver instantáneamente el monto del interés simple, el monto total acumulado incluyendo el capital, y el desglose mensual o anual",
+    "Compare diferentes escenarios ajustando la tasa de interés o el período de tiempo para entender cómo los cambios afectan su carga total de intereses o rendimiento"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuándo usan los bancos y prestamistas el interés simple versus el interés compuesto?",
+      "a": "La mayoría de los préstamos para automóviles usan interés simple calculado diariamente sobre el saldo pendiente, lo que significa que pagar anticipadamente o hacer pagos adicionales reduce directamente su costo total de intereses. Muchos préstamos personales a corto plazo de menos de 12 meses también usan interés simple. Los certificados de depósito y las cuentas de ahorro generalmente usan interés compuesto, usualmente compuesto mensual o diariamente. Las tarjetas de crédito usan interés compuesto calculado diariamente sobre su saldo diario promedio, por lo que la deuda de tarjetas de crédito crece tan rápidamente. Las hipotecas en EE. UU. usan una forma de interés compuesto a través de la amortización, aunque el cálculo mensual se asemeja al interés simple sobre el saldo restante."
+    },
+    {
+      "q": "¿Cómo calculo el interés simple para períodos de menos de un año?",
+      "a": "Para períodos de menos de un año, ajusta la variable de tiempo T en la fórmula. Para meses, divide entre 12. Para un préstamo de $10,000 al 12 por ciento de interés anual durante 6 meses, T = 6/12 = 0.5, por lo que el interés = $10,000 x 0.12 x 0.5 = $600. Para días, puedes usar un año de 365 días o de 360 días según la convención del prestamista. Muchas instituciones financieras usan un año de 360 días por simplicidad, por lo que un préstamo de 90 días usaría T = 90/360 = 0.25. El método de 360 días favorece ligeramente al prestamista, ya que estás pagando por 360 días de interés mientras que el período real es de 365 días."
+    },
+    {
+      "q": "¿Es el interés simple mejor para los prestatarios o los prestamistas?",
+      "a": "El interés simple generalmente es mejor para los prestatarios porque el interés total pagado es menor que el que produciría el interés compuesto durante el mismo período. En un préstamo de $20,000 al 8 por ciento durante 5 años, el interés simple cuesta $8,000 en total, mientras que la capitalización anual costaría $9,332, una diferencia de $1,332. Para los prestamistas, el interés compuesto genera más ingresos, por lo que los bancos lo prefieren para cuentas de ahorro y tarjetas de crédito. Sin embargo, los préstamos con interés simple aún pueden ser rentables para los prestamistas en grandes volúmenes y plazos cortos. La simplicidad y transparencia del interés simple también lo hacen atractivo para ambas partes, ya que los cálculos son fáciles de verificar."
+    },
+    {
+      "q": "¿Puedo usar el interés simple para comparar diferentes ofertas de préstamos?",
+      "a": "Los cálculos de interés simple son excelentes para comparar ofertas de préstamos, especialmente cuando los términos son similares. Si el prestamista A ofrece $25,000 al 7 por ciento durante 4 años y el prestamista B ofrece lo mismo al 6.5 por ciento durante 5 años, la comparación de interés simple muestra que A cuesta $7,000 en intereses mientras que B cuesta $8,125, lo que convierte a A en la opción más barata a pesar del plazo más corto. Sin embargo, tenga cuidado al comparar préstamos con diferentes métodos de capitalización. Un préstamo anunciado al 8 por ciento de interés simple no es directamente comparable con uno al 8 por ciento de interés compuesto. Siempre convierta a la misma base o use la TAE para comparaciones precisas."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre interés simple y tasa de interés plana?",
+      "a": "Esta es una distinción crucial que muchos prestatarios pasan por alto. El interés simple se calcula sobre el saldo pendiente, por lo que a medida que pagas el capital, tu interés disminuye. La tasa de interés plana, común en algunos préstamos personales y comerciales, calcula el interés sobre el capital original durante todo el plazo del préstamo, independientemente de cuánto hayas devuelto. En un préstamo de $10,000 al 10 por ciento durante 3 años, el interés plano cobra $3,000 de interés total incluso después de haber pagado la mitad del capital. La tasa de interés efectiva de un préstamo a tasa plana es casi el doble de la tasa indicada. Pregúntale siempre a tu prestamista si la tasa cotizada es simple o plana."
+    }
+  ],
+  "disclaimer": "Esta calculadora de interés simple proporciona estimaciones basadas en la fórmula estándar de interés simple únicamente con fines educativos y de planificación. Los términos reales del préstamo, los cálculos de intereses y los cronogramas de pago pueden variar según las políticas específicas del prestamista, las convenciones de conteo de días y las estructuras de tarifas. Algunos productos financieros anunciados como interés simple pueden usar métodos de cálculo diferentes. Verifique el método exacto de cálculo de intereses con su prestamista y consulte a un asesor financiero para obtener asesoramiento personalizado sobre préstamos o inversiones.",
+  "keywords": [
+    "calculadora de interés simple en línea",
+    "calcular interés simple",
+    "fórmula de interés simple",
+    "calculadora de préstamos con interés simple",
+    "calculadora de capital e interés",
+    "interés simple vs compuesto",
+    "calculadora de tasa de interés simple",
+    "calculadora de tiempo e interés",
+    "interés simple para ahorros",
+    "interés simple mensual",
+    "interés simple anual",
+    "calculadora de interés simple para préstamos",
+    "herramienta de interés simple",
+    "calculadora rápida de interés",
+    "calculadora del monto de interés",
+    "inversión de interés simple",
+    "calculadora de costo de préstamo",
+    "vencimiento de interés simple"
+  ],
+  "examples": [
+    {
+      "input": "Costo: ₹1,00,000, Valor: ₹1,50,000",
+      "calculation": "ROI=(1,50,000-1,00,000)/1,00,000×100=50.0%",
+      "result": "ROI=50.0%, Neto: ₹50,000"
+    },
+    {
+      "input": "Costo: ₹50,000, Valor: ₹80,000",
+      "calculation": "ROI=(80,000-50,000)/50,000×100=60.0%",
+      "result": "ROI=60.0%, Neto: ₹30,000"
+    },
+    {
+      "input": "Costo: ₹2,00,000, Valor: ₹3,00,000",
+      "calculation": "ROI=(3,00,000-2,00,000)/2,00,000×100=50.0%",
+      "result": "ROI=50.0%, Neto: ₹1,00,000"
+    }
+  ]
+}

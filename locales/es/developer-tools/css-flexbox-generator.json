@@ -1,0 +1,62 @@
+{
+  "seoTitle": "Generador de CSS Flexbox",
+  "seoDescription": "Crea diseños de flexbox CSS visualmente. Establece dirección, alineación, ajuste de línea, espacio y orden.",
+  "seoKeywords": "generador de flexbox css, herramienta de diseño flex, flexbox CSS, propiedades flex, alineación flex, flexbox online",
+  "keywords": [
+    "css",
+    "flexbox",
+    "flexionar",
+    "diseño",
+    "alineación"
+  ],
+  "title": "Generador de CSS Flexbox",
+  "intro": "¿Problemas con la alineación de flexbox? Nuestro generador gratuito de CSS Flexbox te permite diseñar visualmente contenedores flex y exportar código CSS listo para producción. Simplemente establece la dirección flex, justify-content, align-items, flex-wrap, gap y otras propiedades mediante controles intuitivos — una vista previa en vivo se actualiza instantáneamente para que puedas ver exactamente cómo se verá tu diseño. Ya sea que estés construyendo una barra de navegación, una cuadrícula de tarjetas, centrando un div (¡por fin!), o un diseño de panel complejo, esta herramienta hace que flexbox sea predecible y legible. No más adivinar valores o luchar con trucos de margen. Solo arrastra, ajusta y copia el código CSS limpio.",
+  "whatIs": "Flexbox (CSS Flexible Box Layout) es un método de diseño unidimensional para organizar elementos en filas o columnas. Resuelve muchos problemas clásicos de CSS: centrado vertical, columnas de igual altura, reordenar elementos sin cambiar el HTML y distribuir el espacio restante de manera eficiente.\n\nConceptos principales:\n• Contenedor flex — el elemento padre con display: flex. Todos los hijos directos se convierten en elementos flex.\n• Eje principal — la dirección primaria en la que fluyen los elementos, controlada por flex-direction (row | row-reverse | column | column-reverse).\n• Eje transversal — la dirección perpendicular. La alineación aquí se controla con align-items (para una sola línea) y align-content (para varias líneas).\n• justify-content — alinea los elementos a lo largo del eje principal. Opciones: flex-start, flex-end, center, space-between, space-around, space-evenly.\n• align-items — alinea los elementos a lo largo del eje transversal. Opciones: stretch, flex-start, flex-end, center, baseline.\n• flex-wrap — controla si los elementos se ajustan a nuevas líneas (nowrap | wrap | wrap-reverse).\n• gap — espacio entre elementos, reemplazando la necesidad de trucos con márgenes.\n\nLos elementos flex individuales también se pueden controlar con flex-grow, flex-shrink, flex-basis, align-self y order. La forma abreviada flex: 1 equivale a flex: 1 1 0%.\n\nEl soporte del navegador es universal — todos los navegadores modernos soportan flexbox sin prefijos. La especificación ha sido estable desde 2012, lo que la hace segura para usar en producción.",
+  "howToUse": [
+    "Abre el Generador de CSS Flexbox. En el lienzo aparece un contenedor de muestra con varios elementos hijo.",
+    "Configura las propiedades del contenedor: elige flex-direction (row o column), selecciona justify-content y align-items en los menús desplegables, activa flex-wrap si deseas que los elementos se desborden a nuevas líneas.",
+    "Ajusta el espaciado: usa el control deslizante de gap para establecer un espaciado uniforme entre los elementos, o establece valores personalizados de margin/padding para elementos individuales.",
+    "Configura los elementos hijo: para cada elemento flex, establece los valores de flex-grow, flex-shrink, flex-basis, o usa la notación abreviada. Cambia el order para reorganizar visualmente sin tocar el HTML.",
+    "Experimenta con anulaciones de alineación: usa align-self en elementos individuales para anular la configuración de align-items del contenedor para ese elemento específico.",
+    "Copia el resultado CSS generado. El código incluye display: flex, todas las propiedades configuradas y prefijos de proveedor opcionales. Pégalo en tu hoja de estilos y listo."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre flex y grid?",
+      "a": "Flexbox es unidimensional — coloca los elementos a lo largo de un solo eje (fila O columna). CSS Grid es bidimensional — maneja filas Y columnas simultáneamente. Usa flexbox para diseños lineales como barras de navegación, grupos de botones o centrado de contenido. Usa grid para diseños de página completa, cuadrículas de tarjetas complejas o cualquier diseño que requiera control preciso sobre filas y columnas. Muchos diseños del mundo real combinan ambos: grid para la estructura general de la página, flexbox para la alineación a nivel de componente."
+    },
+    {
+      "q": "¿Cómo centrar un div con flexbox?",
+      "a": "Aplica display: flex al contenedor padre, luego establece justify-content: center para centrar horizontalmente y align-items: center para centrar verticalmente. Eso es todo — sin posicionamiento absoluto, sin márgenes negativos, sin JavaScript. Este es EL caso de uso canónico de flexbox y funciona de manera confiable en todos los navegadores. Si estás centrando un solo hijo, este enfoque es más simple y más robusto que cualquier otro método."
+    },
+    {
+      "q": "¿Qué significa exactamente flex: 1?",
+      "a": "flex: 1 es una abreviatura de flex: 1 1 0% — es decir, flex-grow: 1, flex-shrink: 1, flex-basis: 0%. Esto indica al elemento que crezca y se encoja según sea necesario, comenzando desde un ancho cero. Cuando varios elementos hermanos tienen flex: 1, cada uno recibe una parte igual del espacio restante. Si un elemento tiene flex: 2 y otros tienen flex: 1, el primer elemento recibe el doble de proporción de espacio libre en comparación con sus hermanos."
+    },
+    {
+      "q": "¿Cuándo debería usar gap en lugar de margin?",
+      "a": "Usa gap (row-gap y column-gap) cuando quieras espacio entre los elementos flex. Gap solo aplica entre hermanos — no crea espacio extra en los bordes del contenedor. Esta es una ventaja clave sobre margin, que agrega espacio en todas partes, incluidos el primer y último elemento. Con gap, ya no necesitas selectores :last-child o :not(:last-child) para eliminar márgenes finales. Gap funciona en todos los navegadores modernos desde 2021."
+    },
+    {
+      "q": "¿Puedo cambiar el orden visual de los elementos sin cambiar el HTML?",
+      "a": "¡Sí! Usa la propiedad order en los elementos flex. El valor predeterminado de order es 0. Los elementos con valores de order más bajos aparecen primero, independientemente de su posición en el código fuente HTML. Por ejemplo, establecer order: -1 mueve un elemento al principio. Esto es útil para el diseño responsive — quizás quieras que una barra lateral aparezca debajo del contenido en móviles pero a su lado en escritorio. Nota que order solo cambia la representación visual; no cambia el orden del DOM ni el orden de tabulación para la navegación por teclado."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Dirección: fila, Justificar: espacio-entre, Alinear: centro, Espacio: 16px",
+      "calculation": "Establecer eje principal horizontal → Distribuir elementos con igual espaciado → Centrar verticalmente",
+      "result": "display:flexible; flex-direction:fila; justify-content:espacio-entre; align-items:centro; gap:16px"
+    },
+    {
+      "input": "Dirección: columna, Ajuste: envolver, Alinear elementos: estirar",
+      "calculation": "Apilamiento vertical → Permitir envolver → Estirar elementos al ancho completo",
+      "result": "display:flex; flex-direction:column; flex-wrap:wrap; align-items:stretch"
+    },
+    {
+      "input": "3 elementos con flex-grow: 1, 2, 1",
+      "calculation": "Relación de crecimiento total = 1+2+1=4 → Elemento1=25%, Elemento2=50%, Elemento3=25%",
+      "result": "Anchos de elementos: 25% | 50% | 25%"
+    }
+  ]
+}

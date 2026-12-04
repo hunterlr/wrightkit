@@ -1,0 +1,61 @@
+{
+  "title": "API 测试工具",
+  "intro": "API 测试工具是一个免费的网页工具，让你在浏览器中直接发送 HTTP 请求到任意 REST API 接口，无需安装任何软件。无论是调试后端服务、检查第三方 API，还是快速验证 Webhook 集成，这个工具都能让你在简洁的网页界面中完全掌控请求参数——URL、请求方法、请求头、查询参数、请求体和认证信息。返回的响应包含完整的 HTTP 状态码、响应头和响应体内容，以格式化、易读的方式呈现。支持所有常用 HTTP 方法，包括 GET、POST、PUT、PATCH、DELETE、HEAD 和 OPTIONS。无需注册账号，我们的服务器不会存储你的任何数据——一切都在浏览器本地运行，确保隐私和速度。",
+  "whatIs": "API 测试工具是一个基于网页的 HTTP 客户端，功能类似于 Postman 或 Insomnia 等桌面应用，但完全在浏览器中运行，无需下载或注册账号。\n\n在现代 Web 开发中，测试 API 是日常工作的一部分。你可能需要验证认证接口是否返回正确的 JSON 数据，检查合作伙伴的 API 是否正常响应，或者在开发过程中快速迭代而无需搭建本地测试环境。\n\n本工具支持所有 HTTP 方法：\n- GET：从接口获取数据\n- POST：提交数据创建资源\n- PUT：替换已有资源\n- PATCH：部分更新资源\n- DELETE：删除资源\n- HEAD：仅获取响应头\n- OPTIONS：查看允许的请求方法\n\n你可以自定义请求头（Content-Type、Authorization、自定义头信息）、添加查询参数、设置请求超时时间，并在多种请求体格式之间切换（JSON、XML、表单编码、纯文本、原始二进制）。响应面板以颜色编码显示 HTTP 状态码（绿色表示 2xx，黄色表示 3xx，红色表示 4xx/5xx）、响应时间（毫秒）、响应大小和完整响应头。\n\n所有处理都在浏览器本地完成——你的 API 密钥和请求数据永远不会离开你的设备，确保安全和隐私。",
+  "howToUse": [
+    "在地址栏输入完整的 API URL（例如 https://api.example.com/v1/users）。确保包含协议（https://）以及所需的路径段或查询参数。",
+    "从 URL 栏左侧的下拉菜单中选择 HTTP 方法。根据你需要执行的操作，选择 GET、POST、PUT、PATCH、DELETE、HEAD 或 OPTIONS。",
+    "切换到 Headers 标签页，添加所需的 HTTP 请求头。常见示例包括 'Content-Type: application/json'、'Authorization: Bearer YOUR_TOKEN' 或自定义头如 'X-API-Key: your-key-here'。",
+    "如果请求需要请求体（POST、PUT、PATCH），点击 Body 标签页并切换格式类型。输入请求载荷——对于期望 JSON 的 API 粘贴 JSON，对于传统端点使用表单数据，或输入其他内容类型的纯文本。",
+    "点击 'Send' 按钮执行请求。等待响应出现在底部面板中——你将看到 HTTP 状态码、响应时间、响应大小、格式化的响应体和所有响应头。",
+    "检查响应内容，根据需要修改参数，然后点击 'Copy' 或 'Download' 按钮保存响应数据供后续参考或与团队分享。"
+  ],
+  "faq": [
+    {
+      "q": "这个 API 测试工具支持哪些 HTTP 方法？",
+      "a": "本工具支持所有标准 HTTP 方法，包括 GET、POST、PUT、PATCH、DELETE、HEAD 和 OPTIONS。你可以从 URL 输入框旁边的方法下拉菜单中选择任意一种。这涵盖了 REST API、GraphQL 端点（通过 POST）和 Webhook 测试场景中几乎所有你会遇到的 API 交互模式。"
+    },
+    {
+      "q": "我可以发送带有 Bearer Token 或 API Key 的认证请求吗？",
+      "a": "当然可以。你可以添加任何自定义请求头，包括 'Authorization: Bearer YOUR_TOKEN' 或 'X-API-Key: YOUR_KEY'。请求头面板接受任意键值对，因此支持 Basic Auth 头、自定义认证方案甚至 Cookie。由于工具在客户端运行，你的 Token 会保留在你的设备上，绝不会传输到我们的服务器。"
+    },
+    {
+      "q": "它能处理返回 XML、CSV 或二进制数据的 API 吗？",
+      "a": "工具会自动检测并美化 JSON 响应，提供语法高亮和可折叠结构。对于 XML 响应，会以基本格式显示。二进制响应（如图片或 PDF）将显示为原始数据或直接下载。如果需要测试文件上传，可以切换请求体类型为 form-data 并附加本地文件。"
+    },
+    {
+      "q": "请求体支持哪些数据格式？",
+      "a": "你可以发送 JSON（带语法高亮）、XML、URL 编码表单数据、纯文本或原始二进制数据。通过请求体类型选择器在格式之间切换。对于现代 REST API 的 POST 请求，JSON 是最常用的格式。对于旧版 API 或表单提交，使用 URL 编码表单数据。对于文件上传，使用 multipart/form-data 选项。"
+    },
+    {
+      "q": "使用这个工具时我的数据和 API 密钥安全吗？",
+      "a": "完全安全。整个工具使用 JavaScript 在浏览器客户端运行。任何请求数据、请求头、API 密钥或响应都不会发送到我们的服务器。你的凭证和测试数据完全保留在本地设备上。我们不存储任何日志、Cookie 或会话数据。就像从自己的终端测试 API 一样安全，但拥有可视化界面。"
+    }
+  ],
+  "keywords": [
+    "api 测试",
+    "rest api",
+    "http 测试",
+    "接口测试"
+  ],
+  "seoTitle": "API 测试工具",
+  "seoDescription": "在浏览器中直接测试 REST API。发送 GET、POST、PUT、DELETE 请求，支持自定义请求头和请求体。无需注册，无需安装。",
+  "seoKeywords": "api 测试, rest api 测试, 在线 api 测试, http 客户端, postman 替代, api 请求测试",
+  "examples": [
+    {
+      "input": "GET https://api.github.com/users/octocat",
+      "calculation": "发送HTTP GET请求 → 解析JSON响应 → 显示状态码、头信息、正文",
+      "result": "200 OK | 登录名: octocat | 名称: The Octocat | 公开仓库: 8"
+    },
+    {
+      "input": "POST https://httpbin.org/post，JSON请求体 {name:test}",
+      "calculation": "设置Content-Type: application/json → POST请求体 → 解析响应",
+      "result": "200 OK | 回显 {name: test} 及请求元数据"
+    },
+    {
+      "input": "PUT https://httpbin.org/put，带Authorization头",
+      "calculation": "附加Bearer令牌 → PUT请求 → 验证响应",
+      "result": "200 OK | 确认资源更新并返回ETag"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Cooking Measurement Converter",
+  "seoTitle": "Cooking Measurement Converter",
+  "quickAnswer": "Convert cooking measurements between milliliters, liters, cups, tablespoons, teaspoons, fluid ounces, pints, quarts, gallons, grams, kilograms, ounces, and pounds. Volume uses 1 cup = 240 mL.",
+  "seeAlso": [
+    {
+      "href": "/converters/recipe-scaler/",
+      "label": "Recipe scaler"
+    },
+    {
+      "href": "/converters/unit-converter/",
+      "label": "Unit converter"
+    }
+  ],
+  "seoDescription": "Convert cooking measurements between cups, tablespoons, grams, ounces, and more. Free online recipe unit converter.",
+  "seoKeywords": "cooking measurement converter, recipe unit converter, cups to grams, cooking conversion, kitchen measurement, recipe scaler",
+  "intro": "You found the perfect recipe online, but it calls for 250 milliliters of milk and all you have is a measuring cup marked in cups and ounces. Or maybe you're trying to scale up a recipe that serves 4 to feed a dinner party of 12, and the math is making your head spin. The Cooking Measurement Converter takes the guesswork out of kitchen conversions. Switch between cups, tablespoons, teaspoons, milliliters, liters, fluid ounces, grams, ounces, pounds, and more — instantly. Whether you're following a European recipe that uses metric measurements, adapting an old family recipe with imperial units, or just trying to figure out how many tablespoons are in a third of a cup, this tool has you covered. No more Googling conversions mid-recipe with flour-covered fingers.",
+  "whatIs": "A cooking measurement converter is a specialized tool designed for the kitchen that converts between different units of volume and weight used in recipes and food preparation. Unlike general unit converters, it focuses specifically on the measurements you actually encounter in cooking: teaspoons, tablespoons, cups, pints, quarts, gallons, fluid ounces, milliliters, liters, grams, kilograms, ounces, and pounds. The tool handles both volume-to-volume conversions (cups to milliliters, tablespoons to teaspoons) and weight-to-weight conversions (grams to ounces, pounds to kilograms). Some cooking converters also handle volume-to-weight conversions for specific ingredients (like how a cup of flour weighs differently than a cup of sugar), though these depend on ingredient density. This is particularly useful when working with international recipes. An American recipe might call for 2 cups of flour while a European recipe specifies 250 grams. A British recipe might use imperial fluid ounces while an Australian one uses milliliters. The converter bridges these differences so you can cook confidently with recipes from anywhere in the world.",
+  "formula": [
+    "1 cup = 240 mL; 1 tbsp = 14.7868 mL; 1 tsp = 4.92892 mL",
+    "1 fl oz = 29.5735 mL; 1 pint = 473.176 mL; 1 gallon = 3,785.41 mL",
+    "1 oz = 28.3495 g; 1 lb = 453.592 g"
+  ],
+  "howToUse": [
+    "Select the category of conversion you need: volume (liquids), weight (dry ingredients), or temperature (oven settings).",
+    "Choose your source unit from the input dropdown — options include teaspoons, tablespoons, cups, milliliters, fluid ounces, grams, ounces, and more.",
+    "Enter the amount you want to convert. For example, if the recipe calls for 250 ml of milk, enter 250.",
+    "Select your target unit from the output dropdown. The converted value appears instantly — no need to click a button.",
+    "Use the result in your recipe. If you need to scale the recipe up or down, adjust the input amount and the conversion updates automatically."
+  ],
+  "faq": [
+    {
+      "q": "How many milliliters are in a tablespoon?",
+      "a": "One tablespoon is approximately 14.79 milliliters, though most recipes round this to 15 ml for simplicity. In cooking, this rounding is perfectly fine — the small difference won't affect your dish. However, for baking where precision matters more, you might want to use the exact conversion. Three teaspoons make one tablespoon, and 16 tablespoons make one cup. These relationships are consistent across both US customary and metric systems."
+    },
+    {
+      "q": "Can I convert cups to grams directly?",
+      "a": "Converting cups to grams depends on the ingredient because different ingredients have different densities. One cup of all-purpose flour weighs about 120-125 grams, while one cup of granulated sugar weighs about 200 grams, and one cup of butter weighs about 227 grams. A cup is a volume measurement while a gram is a weight measurement, so the conversion factor changes based on what you're measuring. For the most accurate results, look up a conversion chart specific to the ingredient you're using, or use a kitchen scale to weigh ingredients directly."
+    },
+    {
+      "q": "What's the difference between US cups and metric cups?",
+      "a": "A US customary cup is 236.59 milliliters, while a metric cup (commonly used in Australia, New Zealand, and some other countries) is 250 milliliters. This difference of about 13.5 ml per cup can add up in recipes that use multiple cups of liquid. For most everyday cooking, the difference is negligible, but in baking where ratios matter more, it can affect the texture and consistency of your results. When following a recipe, try to identify which cup measurement the author is using based on their location or the other units in the recipe."
+    },
+    {
+      "q": "How do I convert oven temperatures between Fahrenheit and Celsius?",
+      "a": "To convert Fahrenheit to Celsius, subtract 32 then multiply by 5/9. For Celsius to Fahrenheit, multiply by 9/5 then add 32. Common baking temperatures: 350°F equals 177°C, 375°F equals 190°C, and 400°F equals 204°C. Many ovens have both scales marked, but if yours doesn't, this converter handles it instantly. Keep in mind that oven temperatures are approximations — most home ovens vary by 10-25 degrees from the set temperature, so an oven thermometer is a worthwhile investment for serious bakers."
+    },
+    {
+      "q": "Why do some recipes use weight instead of volume measurements?",
+      "a": "Weight measurements (grams, ounces) are more accurate than volume measurements (cups, tablespoons) because they aren't affected by how tightly you pack an ingredient, humidity, or how you scoop. A cup of flour can vary by 30% or more depending on whether you scoop directly from the bag or spoon it into the measuring cup. Professional bakers and many European recipes use weight for this reason. If you're serious about consistent results, especially in baking, investing in a digital kitchen scale (they cost around $10-15) and using weight-based recipes will dramatically improve your cooking."
+    }
+  ],
+  "keywords": [
+    "cooking measurement converter",
+    "recipe unit converter",
+    "cups to grams",
+    "cooking conversion",
+    "kitchen measurement",
+    "recipe measurement",
+    "cooking unit converter",
+    "baking conversion",
+    "tablespoons to cups",
+    "grams to ounces",
+    "recipe scaler",
+    "cooking calculator",
+    "kitchen converter",
+    "ingredient conversion",
+    "metric to imperial cooking",
+    "oven temperature conversion",
+    "cooking tool",
+    "recipe helper"
+  ],
+  "examples": [
+    {
+      "input": "2 cups to milliliters",
+      "calculation": "2 × 240 = 480",
+      "result": "480 mL"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "converters": {
+    "metaTitle": "Umrechner — Einheiten, Daten, Dateien und Formate",
+    "metaDescription": "Längen, Gewichte, Volumen, Temperaturen, Daten, Zeitstempel und Zahlenformate online umrechnen. Kostenlose Umrechner im Browser.",
+    "intro": [
+      "Die Kategorie Umrechner auf WrightKit deckt die häufigsten Umrechnungen ab: Länge, Gewicht, Volumen, Temperatur, Geschwindigkeit, Fläche, Küchenmaße, Daten, Unix-Zeitstempel, Dateigrößen und Zahlensysteme. Alle Tools laufen im Browser; eingegebene Werte bleiben auf Ihrem Gerät.",
+      "Nutzen Sie den allgemeinen Einheitenumrechner, wenn Sie mehrere Einheiten vergleichen möchten, oder öffnen Sie eine gezielte Seite wie kg in lbs, Celsius in Fahrenheit oder Bytes in MB. Die Datums- und Zeitstempel-Tools behandeln Formate und Zeitzonen; Küchen- und Flächenumrechner decken Einheiten ab, die allgemeine Tools oft auslassen."
+    ],
+    "popularLabel": "Beliebte Umrechner",
+    "popular": [
+      {
+        "slug": "unit-converter",
+        "label": "Einheitenumrechner"
+      },
+      {
+        "slug": "kg-to-lbs-converter",
+        "label": "kg in lbs"
+      },
+      {
+        "slug": "celsius-to-fahrenheit-converter",
+        "label": "Celsius in Fahrenheit"
+      },
+      {
+        "slug": "date-converter",
+        "label": "Datumsrechner"
+      },
+      {
+        "slug": "timestamp-converter",
+        "label": "Zeitstempel-Rechner"
+      },
+      {
+        "slug": "bytes-to-mb-converter",
+        "label": "Bytes in MB"
+      }
+    ],
+    "highlightsTitle": "Was Sie umrechnen können",
+    "highlights": [
+      {
+        "title": "Alltägliche Einheiten an einem Ort",
+        "body": "Der Einheitenumrechner umfasst Länge, Gewicht, Volumen, Temperatur, Geschwindigkeit, Druck, Energie, Fläche und Datenspeicher. Einen Wert eingeben und mit allen unterstützten Einheiten vergleichen."
+      },
+      {
+        "title": "Küche und Immobilien",
+        "body": "Küchenumrechnungen umfassen Gramm, Tassen, Esslöffel und Unzen. Flächenumrechnungen decken Quadratfuß, Quadratmeter, Acres und Hektar ab – nützlich für Immobilienanzeigen aus anderen Ländern."
+      },
+      {
+        "title": "Daten, Zeitzonen und Zahlenformate",
+        "body": "Zwischen ISO-, US- und europäischem Datumsformat wechseln, Unix-Zeitstempel umrechnen, die Uhrzeit in einer anderen Zone prüfen, Beträge in Worten schreiben oder zwischen Binär, Hexadezimal und Oktal umrechnen."
+      }
+    ],
+    "faqTitle": "Häufige Fragen",
+    "faq": [
+      {
+        "q": "Einheitenumrechner oder eigene Seite?",
+        "a": "Nutzen Sie den Einheitenumrechner, um mehrere Einheiten oder Kategorien gleichzeitig zu vergleichen. Eine Seite wie kg in lbs oder cm in Zoll liefert eine einzelne Umrechnung ohne zusätzliche Auswahl."
+      },
+      {
+        "q": "Werden metrische und imperiale Einheiten unterstützt?",
+        "a": "Ja. Länge, Gewicht, Volumen und Temperatur akzeptieren beide Systeme – Kilogramm und Pfund, Zentimeter und Zoll, Liter und Gallonen, Celsius und Fahrenheit. Der Küchenumrechner ergänzt Tassen, Esslöffel und Unzen."
+      },
+      {
+        "q": "Wie genau sind die Ergebnisse?",
+        "a": "Die Ergebnisse verwenden Standardfaktoren: 1 Zoll entspricht genau 2,54 Zentimetern, 1 Kilogramm etwa 2,20462 Pfund. Die Seiten zeigen mehrere Nachkommastellen; für technische oder rechtliche Zwecke den ungerundeten Faktor verwenden."
+      },
+      {
+        "q": "Werden meine Eingaben gespeichert oder hochgeladen?",
+        "a": "Nein. Die Umrechnung läuft im Browser, die Zahlen werden nicht an einen Server gesendet. Die Standardanalyse erfasst nur Seitenaufruf und Tool-Nutzung, nicht die Werte."
+      }
+    ]
+  }
+}

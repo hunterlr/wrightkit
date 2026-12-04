@@ -1,0 +1,53 @@
+{
+  "title": "OG预览测试工具",
+  "seoTitle": "Open Graph 预览测试——抓取并检查真实标签",
+  "seoDescription": "抓取页面，预览爬虫实际看到的 Open Graph 卡片：og:title、og:description、og:image 与 twitter:card，并检查缺失标签和图片尺寸。",
+  "seoKeywords": "og 预览, open graph 检查, twitter card 预览, facebook 链接预览, og 图片尺寸, meta 标签检查",
+  "intro": "粘贴页面 URL，测试器会通过 Microlink API 抓取该页面，读取爬虫实际收到的 Open Graph 与 Twitter Card 标签，并渲染 Facebook 和 X 的分享卡片。缺失的标签、缺失的 viewport、小于 600×315 的图片、会被截断的标题，都会在发布前标出来。所有字段仍可编辑，所以草稿也能预览。",
+  "whatIs": "Open Graph 是一组 meta 标签——og:title、og:description、og:image、og:url、og:type、og:site_name——Facebook、LinkedIn、WhatsApp 和 X 用它们生成链接分享卡片；X 还会读自己的 twitter:card、twitter:title 和 twitter:image。这个工具把 URL 发给 Microlink，由它在服务端加载页面并返回这些标签的真实取值，外加文档标题、meta 描述、canonical 地址和 viewport 标签。随后检查必需项（og:title、og:description、og:image、og:site_name、twitter:card），标出缺失项，在你的浏览器里量出 og:image 的像素尺寸，并按 Facebook 或 X 样式渲染卡片。由于标签取自线上页面，你检查的是爬虫真正拿到的内容，而不是你打算发布的内容。两个限制：Microlink 以普通浏览器请求加载页面，屏蔽爬虫的站点可能什么都拿不到；平台会在首次分享后缓存卡片，需要用它自己的调试工具（Facebook Sharing Debugger、LinkedIn Post Inspector）强制刷新。建议取值：og:title 不超过 60 个字符，og:description 60–110 个字符，og:image 1200×630 像素（1.91:1）且用绝对 HTTPS 地址，og:url 指向规范地址。",
+  "howToUse": [
+    "粘贴完整页面 URL，点击“抓取页面”。请求会发到 Microlink，由它替你加载页面。",
+    "看摘要行：哪些必需标签缺失、是否存在移动端 viewport，以及 og:image 的像素尺寸。",
+    "编辑任意字段——标题、站点名、描述、图片 URL——看换一种写法会渲染成什么样。卡片随输入实时更新。",
+    "在 Facebook 和 Twitter/X 之间切换，比较两种版式，看文字在哪里被截断。",
+    "在页面模板里改好标签后再抓一次确认。平台会缓存旧卡片，记得用它的调试工具刷新。"
+  ],
+  "faq": [
+    {
+      "q": "它会抓取我的页面，还是我自己填标签？",
+      "a": "它会抓取。URL 会发给 Microlink API，返回真实标签值。之后你仍然可以编辑每个字段，测试另一种写法。"
+    },
+    {
+      "q": "HTML 里明明有的标签，为什么返回是空的？",
+      "a": "页面是按浏览器的方式加载的。加载后由 JavaScript 注入的标签通常能看到，但屏蔽机器人、需要登录或有验证挑战的站点可能什么都不返回。可以用“查看网页源代码”对照。"
+    },
+    {
+      "q": "图片在这里正常，Facebook 上却没有，为什么？",
+      "a": "Facebook 会从 URL 第一次被分享时缓存卡片。用 Facebook Sharing Debugger 跑一次并点击 Scrape Again；同时确认 og:image 是绝对地址、HTTPS 且可公开访问。"
+    },
+    {
+      "q": "图片应该用多大尺寸？",
+      "a": "大图卡片的安全默认值是 1200×630 像素、1.91:1。低于 600×315 的图片可能被丢弃或只显示为小缩略图。"
+    }
+  ],
+  "disclaimer": "抓取由第三方 API Microlink 完成，因此你输入的 URL 会发送给该服务。不要测试私有或内网地址。结果反映抓取当时服务器返回的标签，不代表平台缓存里显示的内容。",
+  "keywords": [
+    "og 预览",
+    "open graph",
+    "twitter card",
+    "社交分享预览",
+    "meta 标签"
+  ],
+  "examples": [
+    {
+      "input": "URL：https://example.com/article",
+      "calculation": "Microlink 抓取 → 读取 og:* 与 twitter:* → 检查必需项 → 量 og:image",
+      "result": "五个必需标签齐全，viewport 存在，og:image 为 1200×630——卡片完整显示"
+    },
+    {
+      "input": "URL：https://example.com/old-page",
+      "calculation": "同样的抓取与检查",
+      "result": "缺少 og:image，og:description 有 210 个字符——卡片不显示图片，文字会被截断"
+    }
+  ]
+}

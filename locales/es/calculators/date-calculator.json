@@ -1,0 +1,71 @@
+{
+  "title": "Calculadora de Fechas",
+  "seoTitle": "Calculadora de Fechas",
+  "seoDescription": "Calcular la diferencia entre dos fechas o sumar/restar días a una fecha. Calculadora de fechas en línea gratuita para planificación y programación.",
+  "seoKeywords": "Calcule la diferencia entre dos fechas o sume/reste días a una fecha. Calculadora de fechas en línea gratuita para planificación y programación.",
+  "intro": "¿Planeando un evento dentro de 90 días? ¿Necesitas saber exactamente cuántas semanas faltan para tu fecha de parto? ¿Intentando calcular el número de días hábiles entre hoy y una fecha límite? Nuestra Calculadora de Fechas elimina las conjeturas de los cálculos de fechas. Suma o resta días, semanas, meses o años a cualquier fecha, o calcula la duración exacta entre dos fechas en días, semanas, meses o años. Maneja automáticamente los años bisiestos, puede excluir los fines de semana para cálculos de días hábiles y te da resultados que son extremadamente fáciles de leer. No más contar casillas del calendario con los dedos.",
+  "whatIs": "Una Calculadora de Fechas es una herramienta que realiza operaciones aritméticas con fechas. Tiene dos funciones principales: suma/resta de fechas (encontrar una fecha que está X días, semanas, meses o años antes o después de una fecha dada) y diferencia de fechas (calcular el lapso exacto entre dos fechas). La herramienta tiene en cuenta las complejidades del calendario real — meses de duración variable, años bisiestos y la distribución irregular de los días entre los meses. Las calculadoras de fechas comerciales pueden excluir fines de semana y opcionalmente feriados para darle recuentos precisos de días laborables. Esto es esencial para la planificación de proyectos, plazos legales, seguimiento de embarazos, liquidaciones financieras y cualquier situación donde el cálculo preciso de fechas importe. Las calculadoras de fechas avanzadas también admiten conversiones de zona horaria, cálculos solo de días laborables, identificación de número de semana y programación de fechas recurrentes. Muchos usuarios confían en las calculadoras de fechas para plazos de visa e inmigración, seguimiento de renovación de suscripciones, ventanas de declaración de impuestos y planificación de jubilación. Al eliminar la carga mental de contar días en un calendario, estas herramientas eliminan errores y ahorran tiempo significativo tanto en la programación profesional como personal.",
+  "howToUse": [
+    "Elige tu tipo de cálculo: sumar/restar días a una fecha, o encontrar la diferencia entre dos fechas",
+    "Para el modo de añadir/restar, introduce tu fecha de inicio usando el selector de fechas.",
+    "Especifique el número de días, semanas, meses o años que desea sumar o restar",
+    "Para el modo de diferencia, ingrese tanto la fecha de inicio como la fecha de finalización",
+    "Haga clic en Calcular para ver su resultado mostrado en un formato claro y fácil de leer.",
+    "Si va a calcular días hábiles, active la opción 'Excluir fines de semana' antes de calcular."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo maneja la calculadora los años bisiestos?",
+      "a": "La calculadora de fechas tiene en cuenta automáticamente los años bisiestos al realizar cualquier operación aritmética de fechas. Al sumar o restar años a través de un año bisiesto, se considera correctamente el 29 de febrero. Por ejemplo, al agregar exactamente un año al 29 de febrero de 2024, se obtiene el 28 de febrero de 2025 (ya que 2025 no es un año bisiesto). Al calcular diferencias de fechas, los años bisiestos añaden un día extra al total, por lo que la diferencia entre el 1 de marzo de 2023 y el 1 de marzo de 2024 es de 366 días, no 365."
+    },
+    {
+      "q": "¿Puedo calcular solo días hábiles?",
+      "a": "Sí, la Calculadora de Fechas tiene una opción para excluir los fines de semana (sábados y domingos) del cálculo. Esto es particularmente útil para gestión de proyectos, plazos legales y planificación laboral donde solo cuentan los días laborables. Algunas versiones también permiten excluir feriados personalizados para cálculos aún más precisos de días hábiles. La semana laboral estándar de lunes a viernes se utiliza por defecto."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre meses calendario y períodos de 30 días?",
+      "a": "Cuando se agrega un mes calendario al 31 de enero, se obtiene el 28 de febrero (o 29 en un año bisiesto), porque febrero simplemente no tiene un día 31. Pero si agrega exactamente 30 días al 31 de enero, obtiene el 2 de marzo. El Calendario de Fechas utiliza una aritmética de meses calendario real, lo que significa que se mueve al mismo número de día del mes siguiente cuando es posible, ajustándose para meses con menos días. Esto es lo que normalmente la gente quiere decir cuando dice 'un mes a partir de ahora'."
+    },
+    {
+      "q": "¿Puedo calcular la duración entre fechas en semanas y meses?",
+      "a": "Sí, la calculadora puede expresar la duración entre dos fechas en múltiples formatos. Verá el número total de días, el equivalente en semanas completas (más los días restantes) y el equivalente en meses completos (más los días restantes). Esta salida en múltiples formatos es útil porque diferentes contextos requieren diferentes unidades — un cronograma de proyecto podría medirse en semanas, un contrato de alquiler en meses y un desafío de fitness en días."
+    },
+    {
+      "q": "¿Hay un límite sobre qué tan lejos en el futuro o en el pasado puedo calcular?",
+      "a": "La calculadora maneja fechas en un rango muy amplio, típicamente desde el año 1 hasta el año 9999, lo que cubre esencialmente cualquier caso de uso realista. Puede calcular la fecha de hace 100 años para investigación genealógica o 50 años en el futuro para planificación a largo plazo. La principal limitación práctica es que los cambios históricos del calendario (como el cambio del calendario juliano al gregoriano en 1752) no se tienen en cuenta en el cálculo."
+    }
+  ],
+  "disclaimer": "Esta calculadora de fechas proporciona cálculos precisos basados en el calendario gregoriano. Verifique las fechas importantes con fuentes oficiales.",
+  "keywords": [
+    "calculadora de fechas",
+    "días entre fechas",
+    "calculadora de diferencia de fechas",
+    "agregar días a una fecha",
+    "restador de fechas",
+    "calculadora de duración de fechas",
+    "calculadora de fechas en línea",
+    "calculadora de días entre fechas",
+    "calculadora de calendario",
+    "calculadora de días hábiles",
+    "calculadora de días laborables",
+    "tiempo entre fechas",
+    "cálculo de fechas",
+    "planificador de fechas",
+    "edad entre fechas",
+    "días a partir de hoy",
+    "semanas entre fechas",
+    "meses entre fechas"
+  ],
+  "examples": [
+    {
+      "input": "Inicio: 15/01/2026, Fin: 31/08/2026",
+      "calculation": "Días entre: 228",
+      "result": "228 días"
+    },
+    {
+      "input": "Inicio: 01/03/2026, Finalización: 31/03/2026",
+      "calculation": "1 de marzo al 31 de marzo exclusivo: 30 días",
+      "result": "30 días"
+    }
+  ]
+}

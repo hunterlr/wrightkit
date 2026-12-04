@@ -1,0 +1,59 @@
+{
+  "title": "Visionneuse d'Arborescence JSON",
+  "intro": "Visualisez, explorez et naviguez dans les structures de données JSON avec notre visualiseur d'arborescence interactif gratuit. Collez du JSON brut pour obtenir instantanément une représentation arborescente pliable et codée par couleur montrant la hiérarchie et les relations entre tous les éléments de données. Que vous déboguiez des réponses API profondément imbriquées, exploriez des structures de données inconnues, partagiez des données JSON avec les membres de l'équipe dans un format lisible, analysiez des structures de fichiers de configuration ou documentiez des schémas JSON, cette visionneuse fournit des fonctionnalités puissantes, notamment des nœuds réductibles, la copie de chemin, la surbrillance de type, la navigation dans le fil d'ariane, la recherche et le filtrage, et développez/réduisez tous les contrôles pour une exploration JSON efficace.",
+  "whatIs": "JSON Tree Viewer est un outil de visualisation interactif qui transforme les données JSON brutes en un affichage arborescent hiérarchique extensible pour une exploration et une analyse intuitives des structures JSON complexes. Lorsque vous travaillez avec des données JSON dans le développement d'API, l'analyse de données ou la gestion de configuration, le texte JSON brut est difficile à analyser visuellement en raison de sa nature imbriquée, en particulier lorsque les objets ont sept niveaux ou plus de profondeur avec des tableaux d'objets contenant leurs propres structures imbriquées. La visionneuse d'arborescence résout ce problème en affichant le JSON sous la forme d'une arborescence de nœuds visuels où: les objets apparaissent sous la forme de nœuds extensibles de type dossier affichant les noms de propriétés sous forme d'étiquettes, les tableaux apparaissent sous la forme de nœuds extensibles affichant le nombre d'éléments, les primitives (chaîne, nombre, booléen, null) apparaissent sous forme de nœuds feuilles avec une coloration appropriée au type, et la profondeur d'imbrication est représentée visuellement par l'indentation et les lignes de connexion. Les principales fonctionnalités incluent: cliquer pour développer/réduire des nœuds individuels ou des sous-arbres entiers, un fil d'ariane indiquant votre position actuelle à partir de la racine, l'affichage de JSONPath à la position du curseur indiquant le chemin exact vers le nœud actuel, les valeurs de badge de type indiquant le type JavaScript de chaque valeur, copier-cliquer pour les valeurs et JSONPath, rechercher/filtrer parmi les clés et les valeurs, et le mode sombre pour une visualisation confortable.",
+  "howToUse": [
+    "Collez vos données JSON dans le panneau de saisie, téléchargez un .fichier json, ou fournissez une URL pour récupérer des données JSON à partir d'une source distante",
+    "Cliquez sur le bouton Analyser et afficher pour transformer le JSON brut en une arborescence interactive dans le panneau de visualisation",
+    "Développez et réduisez les nœuds en cliquant sur les icônes fléchées ou en double-cliquant sur les étiquettes des nœuds pour naviguer dans votre hiérarchie JSON",
+    "Utilisez le chemin du fil d'ariane en haut pour suivre votre position actuelle dans la structure du document et revenir rapidement aux niveaux parents",
+    "Utilisez la barre de recherche pour rechercher des clés ou des valeurs spécifiques, puis cliquez avec le bouton droit sur n'importe quel nœud pour afficher l'expression JSONPath pointant vers son emplacement dans le document"
+  ],
+  "faq": [
+    {
+      "q": "Quels sont les avantages de visualiser JSON sous forme d'arborescence au lieu de texte formaté?",
+      "a": "La vue arborescente offre plusieurs avantages par rapport au texte formaté pour travailler avec JSON: la profondeur de navigation est visible en un coup d'œil à travers l'indentation et les lignes de connexion, la réduction des branches vous permet de vous concentrer sur les sections pertinentes tout en en masquant d'autres (particulièrement utile pour les réponses API profondément imbriquées où vous n'avez besoin que de données spécifiques), la hiérarchie visuelle rend les relations parent-enfant immédiatement évidentes (pas besoin de compter les crochets), les informations de type sont affichées via un codage couleur et des badges (chaînes en vert, nombres en bleu, booléens en violet, null en gris), et la structure pliable vous permet de développer uniquement les nœuds que vous devez inspecter plutôt que de faire défiler des centaines de lignes. La collaboration en équipe en profite également: le partage d'un lien d'arborescence ou d'une capture d'écran communique la structure plus clairement que le collage de JSON brut dans Slack ou par e-mail."
+    },
+    {
+      "q": "Puis-je rechercher et filtrer l'arborescence pour trouver des données spécifiques dans de gros documents JSON?",
+      "a": "Oui, la visionneuse d'arborescence inclut de puissantes fonctionnalités de recherche et de filtrage. La recherche par nom de clé trouve toutes les propriétés correspondant à votre requête (utile pour trouver tous les champs liés au prix dans une réponse API volumineuse), la recherche par valeur trouve tous les nœuds contenant une valeur spécifique (utile pour localiser un élément par identifiant ou nom), la correspondance de modèle regex permet des recherches complexes (\\\\d{4}- \\ \\ d{2}- \\ \\ d{2} trouve toutes les chaînes de date ISO) et la recherche basée sur le chemin utilise des expressions JSONPath pour localiser des nœuds spécifiques. Les options de filtrage incluent: afficher uniquement les chaînes, afficher uniquement les nombres,afficher uniquement les objets / tableaux (filtrer les primitives) et limiter la profondeur (afficher uniquement les N premiers niveaux). Les résultats de la recherche mettent en évidence les correspondances et développent automatiquement l'arborescence pour rendre visibles les nœuds trouvés, le nombre de correspondances étant affiché dans la barre de recherche."
+    },
+    {
+      "q": "Comment puis-je extraire le JSONPath d'un nœud spécifique de l'arborescence?",
+      "a": "La visionneuse d'arborescence affiche le chemin JSONPath vers n'importe quel nœud que vous survolez ou sélectionnez. Le survol affiche une info-bulle avec l'expression exacte de JSONPath (comme $..livre[0].titre), et cliquer sur un nœud copie son chemin JSONPath dans votre presse-papiers pour l'utiliser dans le code. Ceci est particulièrement utile lorsque vous travaillez avec de gros documents JSON et que vous devez écrire une logique d'extraction — vous accédez à la valeur souhaitée dans l'arborescence et copiez le JSONPath à coller dans votre code à l'aide d'une bibliothèque JSONPath. L'outil prend en charge à la fois la notation par points et la notation entre crochets dans le JSONPath généré, et peut inclure ou exclure l'opérateur de descente récursive selon que vous souhaitez le chemin le plus spécifique (plus profond) ou le chemin le plus général (en utilisant .. pour trouver tous les nœuds correspondants)."
+    },
+    {
+      "q": "Quelles sont les limitations sur la taille du fichier lors de l'affichage de JSON sous forme d'arborescence?",
+      "a": "Pour les documents JSON jusqu'à environ 5 Mo, l'arborescence s'affiche entièrement dans votre navigateur avec des performances fluides. La visionneuse utilise un rendu DOM efficace avec un défilement virtuel pour la zone visible, de sorte que les performances restent bonnes même avec des milliers de nœuds (seuls les nœuds visibles sont rendus). Pour les documents entre 5 et 20 Mo, l'analyse initiale peut prendre quelques secondes, mais la navigation dans l'arborescence reste fluide en raison du rendu paresseux. Les documents dépassant 20 Mo peuvent entraîner un ralentissement notable lors de l'analyse initiale et du rendu. Si vous rencontrez des problèmes de performances: utilisez la limite de profondeur pour afficher uniquement les niveaux supérieurs au départ, chargez le document et réduisez immédiatement les sections dont vous n'avez pas besoin, ou utilisez la fonction de recherche pour trouver les nœuds pertinents sans tout développer. Pour une analyse de journaux extrêmement volumineuse (plus de 100 Mo), envisagez de filtrer le JSON via des outils de ligne de commande tels que jq avant de le charger dans la visionneuse."
+    },
+    {
+      "q": "Puis-je modifier des données JSON directement dans la visionneuse d'arborescence?",
+      "a": "La visionneuse d'arborescence est principalement un outil d'exploration en lecture seule conçu pour la visualisation et la navigation plutôt que pour l'édition. Cependant, il fournit des options d'exportation pour différentes vues: vous pouvez exporter l'état développé/réduit actuel sous forme de texte JSON complet, copier des valeurs de nœud individuelles dans le presse-papiers, générer des expressions JSONPath pour les nœuds sélectionnés ou télécharger le JSON d'origine avec une mise en forme facultative. Pour l'édition, le flux de travail recommandé est le suivant: utilisez la visionneuse d'arborescence pour comprendre la structure et localiser la zone que vous devez modifier, copiez le JSONPath approprié et apportez vos modifications dans le volet de l'éditeur JSON ou votre IDE. Si vous avez besoin d'une expérience d'édition JSON complète, envisagez d'utiliser notre outil d'édition JSON compagnon qui fournit une édition en ligne avec validation et formatage dans une interface combinée."
+    }
+  ],
+  "keywords": [
+    "visionneuse d'arborescence json",
+    "visionneuse json",
+    "visualiseur json",
+    "explorateur json",
+    "vue arborescente json",
+    "vue de la structure json",
+    "visionneuse json interactive",
+    "hiérarchie json"
+  ],
+  "seoTitle": "Visionneuse d'Arborescence JSON",
+  "seoDescription": "Visionneuse d'arborescence json en ligne gratuite.  json, arbre, visionneuse.",
+  "seoKeywords": "visionneuse d'arborescence json",
+  "examples": [
+    {
+      "input": "JSON: {\"une\": 1, \"b\": {\"c\": 2, \"ré\": [1,2,3]}}",
+      "calculation": "Parse depth → Render expandable nodes → Show type icons",
+      "result": "Tree: root(object)→a(number:1), b(object)→c(number:2), d(array[3])"
+    },
+    {
+      "input": "JSON volumineux: 5 niveaux de profondeur, 20 clés",
+      "calculation": "Lazy render → Collapse beyond level 2 → Show item count",
+      "result": "Arbre pliable avec expansion/réduction sur chaque nœud"
+    }
+  ]
+}

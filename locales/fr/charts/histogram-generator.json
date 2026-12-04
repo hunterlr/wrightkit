@@ -1,0 +1,57 @@
+{
+  "title": "Générateur d'histogrammes",
+  "seoTitle": "Générateur d'histogrammes — Regroupez vos valeurs",
+  "seoDescription": "Collez une liste de nombres et obtenez un histogramme : les valeurs sont regroupées en classes automatiques et chaque barre compte combien y tombent. Gratuit, sans envoi.",
+  "seoKeywords": "générateur d'histogrammes, créer un histogramme en ligne, distribution des fréquences, regrouper des données en classes, histogramme gratuit",
+  "quickAnswer": "Saisissez vos nombres, un par ligne : ils sont regroupés en classes automatiquement, chaque barre compte combien de valeurs tombent dans son intervalle, l'intervalle est écrit sous l'axe et l'effectif au-dessus. Jusqu'à huit classes, choisies d'après le nombre de valeurs. Rien n'est envoyé.",
+  "intro": "Un histogramme répond à une autre question qu'un graphique à barres : non pas « quelle catégorie est la plus grande » mais « comment mes nombres se répartissent-ils ». Saisissez une liste de mesures, de notes ou de prix : l'outil les regroupe en intervalles, puis dessine une barre par intervalle dont la hauteur est le nombre de valeurs qui y sont tombées. Le résultat est la forme des données — un pic, deux pics, une longue queue — d'un seul coup d'œil. Tout est calculé dans la page pendant la frappe.",
+  "whatIs": "Le générateur prend une liste de valeurs numériques et les répartit en classes. Le nombre de classes est min(8, plafond(√n)) : 4 valeurs donnent 2 classes, 16 en donnent 4, 64 en donnent 8 ; la largeur de chaque classe est l'écart entre la plus petite et la plus grande valeur divisé par ce nombre. La hauteur de chaque barre est l'effectif de sa classe, rapporté à la classe la plus remplie ; l'effectif est imprimé au-dessus et l'intervalle (par exemple 12.5-18.0) est écrit sous l'axe. La couleur est un violet unique et fixe, car les barres forment une seule série et non des catégories. Deux conséquences méritent d'être connues. La colonne libellé n'est pas utilisée dans un histogramme : seule la valeur compte, vous pouvez donc laisser A, B, C ou y noter l'origine de chaque nombre. Et les règles de regroupement sont fixes : pas de Sturges, Scott ou Freedman-Diaconis, pas de largeur personnalisée, pas de mode densité ou cumulé, pas de courbe normale superposée. Le jeu de données est la liste saisie : 20 nombres donneront donc une image grossière, c'est la donnée, pas un défaut de dessin.",
+  "howToUse": [
+    "Saisissez un libellé (facultatif) et une valeur numérique par ligne, puis cliquez sur Ajouter. Chaque ligne est une observation, pas une catégorie.",
+    "Continuez à ajouter des valeurs : les classes sont recalculées sur la liste entière, la forme s'affine donc à mesure que la liste grandit.",
+    "Regardez les libellés de l'axe : ils affichent chaque intervalle arrondi à une décimale, de la plus petite valeur à la plus grande.",
+    "L'effectif au-dessus de chaque barre indique combien de valeurs tombent dans cet intervalle ; la barre la plus haute est la plage la plus fréquente.",
+    "Utilisez la ✕ pour retirer une valeur atypique et voir la forme changer. Effacer vide la liste et le graphique disparaît."
+  ],
+  "faq": [
+    {
+      "q": "Combien de classes l'outil utilise-t-il ?",
+      "a": "min(8, plafond(√n)), où n est le nombre de valeurs : 4 valeurs donnent 2 classes, 9 en donnent 3, 16 en donnent 4, 49 en donnent 7 et 64 ou plus en donnent 8. La largeur de chaque classe est l'écart entre votre plus grande et votre plus petite valeur divisé par ce nombre. Peu de valeurs donnent donc une image grossière, et c'est honnête : un histogramme de dix nombres ne peut pas montrer une distribution fine."
+    },
+    {
+      "q": "Quelle différence entre un histogramme et un graphique à barres ?",
+      "a": "Un graphique à barres compare des catégories distinctes et les barres sont généralement séparées. Un histogramme regroupe une variable continue en intervalles et les barres se touchent, car les intervalles sont continus et ordonnés. Ici l'entrée est une liste de valeurs et non un nombre par catégorie, et les barres montrent des effectifs, pas les valeurs elles-mêmes."
+    },
+    {
+      "q": "Pourquoi demander un libellé par ligne s'il n'est pas dessiné ?",
+      "a": "Parce que le tableau de saisie est commun aux autres outils de graphiques du site. Dans un histogramme, seule la colonne valeur est utilisée ; le libellé est conservé pour que vous notiez l'origine de chaque mesure. Les libellés longs ne sont pas dessinés, l'axe reste donc lisible."
+    },
+    {
+      "q": "Puis-je fixer la largeur des classes ou superposer une courbe normale ?",
+      "a": "Non. Le nombre et la largeur des classes sont déduits de vos données par la règle ci-dessus, et cette version n'a pas d'option densité, cumul ou superposition. Si vous avez besoin d'une largeur précise, arrondissez d'abord vos valeurs à cette largeur et comptez-les à la main, ou utilisez le générateur de graphiques à barres, où vous contrôlez chaque catégorie."
+    },
+    {
+      "q": "Puis-je exporter l'histogramme ?",
+      "a": "Il n'y a pas de bouton de téléchargement. Le graphique est un SVG dans la page : une capture d'écran ou la boîte d'impression du navigateur (Ctrl/Cmd + P) vous donne une copie pour un document ou une diapositive."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Seize notes : 55, 58, 61, 62, 64, 65, 67, 68, 70, 71, 72, 74, 76, 79, 83, 91",
+      "calculation": "16 valeurs donnent plafond(√16) = 4 classes sur l'étendue 55-91, soit 9 de large chacune",
+      "result": "Quatre barres violettes étiquetées 55.0-64.0, 64.0-73.0, 73.0-82.0 et 82.0-91.0, avec 4, 7, 3 et 2 au-dessus"
+    },
+    {
+      "input": "Quatre valeurs : 10, 12, 14, 20",
+      "calculation": "plafond(√4) = 2 classes sur l'étendue 10-20 : de 10 à 15 et de 15 à 20",
+      "result": "Deux barres étiquetées 10.0-15.0 et 15.0-20.0 ; la première regroupe 10, 12 et 14, la seconde seulement 20"
+    }
+  ],
+  "keywords": [
+    "générateur d'histogrammes",
+    "créer un histogramme",
+    "distribution des fréquences",
+    "regrouper des données en classes",
+    "histogramme gratuit"
+  ]
+}

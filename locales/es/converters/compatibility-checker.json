@@ -1,0 +1,52 @@
+{
+  "title": "Comprobación de compatibilidad del navegador",
+  "seoTitle": "Comprobación de compatibilidad: qué admite tu navegador",
+  "seoDescription": "Ejecuta más de 50 pruebas de funciones en tu propio navegador: API de JavaScript, maquetación CSS, gráficos, medios y API de dispositivo, además de pantalla, memoria y ajustes de privacidad.",
+  "seoKeywords": "comprobar compatibilidad navegador, detección de funciones, can i use, prueba de soporte del navegador, soporte css, soporte javascript api",
+  "intro": "Esta página ejecuta una serie de pruebas de funciones en el navegador que estás usando ahora mismo —API de JavaScript, características de maquetación CSS, soporte de gráficos y medios, y API de dispositivo— y lista lo que funciona. También informa de lo que puede ver de tu dispositivo: tamaño de pantalla y viewport, ratio de píxeles, núcleos lógicos, memoria, idioma, tipo de conexión y ajustes de privacidad. No se sube nada, no se obtiene ninguna página y las pruebas tardan menos de un segundo.",
+  "whatIs": "La detección de funciones pregunta directamente al navegador en vez de adivinar por la cadena de user-agent. Las pruebas de JavaScript comprueban si existe un global o un método (Promise.any, structuredClone, Object.groupBy, Intl.Segmenter). Las de CSS usan CSS.supports(), el mismo mecanismo que una hoja de estilos emplea para @supports, y cubren Grid, subgrid, container queries, :has(), color-mix(), unidades dvh y más. Las de gráficos crean un canvas y piden un contexto WebGL 2 o WebGPU o codifican una imagen WebP o AVIF; las de API buscan Service Worker, IndexedDB, WebRTC, WebAuthn, Web Bluetooth y similares. El panel de dispositivo lee dimensiones de pantalla y viewport, devicePixelRatio, hardwareConcurrency, deviceMemory, idioma, tipo de conexión efectiva, estado de cookies y Do Not Track, y las media queries prefers-color-scheme y prefers-reduced-motion. Un resultado negativo tiene varias causas posibles: el navegador puede no implementar la función, puede desactivarla por política o en ventana privada, o al dispositivo le puede faltar el hardware. Úsalo como mapa de lo que este navegador concreto puede hacer hoy, no como ranking de navegadores ni como prueba de que una función vaya a funcionar para tus visitantes.",
+  "howToUse": [
+    "Pulsa Iniciar la comprobación. Todas las pruebas se ejecutan localmente en esta pestaña y no se envía nada a ningún sitio.",
+    "Lee el porcentaje y los cuatro grupos: JavaScript, maquetación CSS, gráficos y medios, API del navegador.",
+    "Abre el panel de dispositivo para ver la pantalla, memoria, idioma, conexión y valores de privacidad que este navegador expone.",
+    "Pulsa Copiar informe para copiar todo el resultado como texto plano, por ejemplo a un informe de error, y pulsa Volver a comprobar tras cambiar un ajuste del navegador."
+  ],
+  "faq": [
+    {
+      "q": "¿Me dice si mi web funciona en otros navegadores?",
+      "a": "No. Prueba el navegador en el que lo estás ejecutando. Para comprobar otros navegadores, abre la misma página en cada uno o usa un servicio como BrowserStack; para tablas de soporte por función usa caniuse.com o MDN."
+    },
+    {
+      "q": "¿Por qué una función que uso a diario aparece como no compatible?",
+      "a": "La prueba busca el nombre exacto de la API. Un navegador puede admitir el comportamiento bajo un prefijo, exponerlo solo en contextos seguros o condicionarlo a un permiso o a un flag. Las ventanas privadas y las políticas de empresa también desactivan API."
+    },
+    {
+      "q": "¿Se envían mis datos a algún sitio?",
+      "a": "No. Cada prueba se ejecuta en JavaScript en esta pestaña. El informe se monta localmente y solo sale de tu dispositivo si pulsas Copiar informe y lo pegas tú mismo en otro sitio."
+    },
+    {
+      "q": "¿Qué navegador saca más puntuación?",
+      "a": "La puntuación refleja cuántas de estas pruebas concretas pasan, y la lista se inclina hacia API modernas. Un navegador que omite deliberadamente Bluetooth o USB puede seguir siendo mejor opción para la privacidad, así que lee las líneas individuales en lugar del porcentaje."
+    }
+  ],
+  "disclaimer": "El informe describe este navegador en este dispositivo en este momento. Las extensiones, la política de empresa, las ventanas privadas, los permisos y el hardware cambian la respuesta, y el porcentaje no es un ranking de navegadores.",
+  "keywords": [
+    "compatibilidad de navegadores",
+    "detección de funciones",
+    "soporte css",
+    "soporte javascript",
+    "funciones del navegador"
+  ],
+  "examples": [
+    {
+      "input": "Navegador: Chrome actual de escritorio",
+      "calculation": "Ejecutar las pruebas de funciones y leer las API de dispositivo",
+      "result": "Casi todas las pruebas pasan; Web Bluetooth y File System Access dependen de permisos y flags"
+    },
+    {
+      "input": "Navegador: Safari en iPhone",
+      "calculation": "Las mismas pruebas en un dispositivo móvil",
+      "result": "Sin Web Bluetooth, Web USB ni File System Access, lo esperable en iOS; las pruebas de CSS y medios pasan"
+    }
+  ]
+}

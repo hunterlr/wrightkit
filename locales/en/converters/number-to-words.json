@@ -1,0 +1,101 @@
+{
+  "title": "Number to Words",
+  "seoTitle": "Number to Words Converter — Amounts, Checks & Reverse",
+  "quickAnswer": "Type a number or amount and get it in English words, plus a check-style line such as One Thousand Two Hundred Forty-Seven and 50/100. Paste number words instead — three million and forty — and the same field returns 3,000,040. Every row copies with one click.",
+  "seoDescription": "Type 1,247.50 to see it in words and as a check line, or paste three million and forty to get 3,000,040 back. Both directions, one-click copy.",
+  "seoKeywords": "Convert numbers to English words and text, and words back to figures. Free online number to words converter for checks, invoices, and documents.",
+  "intro": "Putting $1,247.50 on the amount line of a check means writing 'One Thousand Two Hundred Forty-Seven and 50/100' under it. This converter produces both versions from a single input: the number read out as words, and the check line with the cents as a fraction of 100. Type digits, paste an amount with commas or a currency symbol, or start with a minus sign — the result appears as you type, with no Convert button to press. Decimals are rounded to two places before they are written out, so 1,247.555 becomes 1,247.56. Compound numbers keep their hyphens (Forty-Seven, Ninety-Nine) and each word starts with a capital letter, which is how amounts are commonly written on checks and invoice templates. The tool writes English words only and never adds 'dollars' or 'cents', so the same output works for euros, pounds, or any other decimal currency. The same field also runs the other way: paste English number words and it returns the figures — 'three million and forty' comes back as 3,000,040, and 'one hundred twenty-three point five' as 123.5. It understands and, hyphens, minus or negative, point, and commas inside figures such as 1,000; words it cannot read produce a message instead of a guess.",
+  "whatIs": "Number-to-words conversion is the rule set for turning digits into written English. Below twenty, every number has its own name (Zero through Nineteen). The tens have their own names (Twenty, Thirty, Forty ... Ninety), and 21-99 are joined with a hyphen: Twenty-One, Forty-Seven, Ninety-Nine. Hundreds read as 'X Hundred' plus the remainder, with no 'and' inside — 123 is 'One Hundred Twenty-Three'. Above that, digits are grouped in threes and each group takes a scale word: Thousand, Million, Billion. The scale word follows its group, so 1,234,567 is 'One Million Two Hundred Thirty-Four Thousand Five Hundred Sixty-Seven'. Decimals are read digit by digit after 'Point'; the check row instead puts the cents over 100, so 1,247.50 becomes 'One Thousand Two Hundred Forty-Seven and 50/100'. Negative amounts are prefixed with 'Negative'. The reverse mode applies the same grammar backwards: a scale word multiplies the group in front of it, so 'three million and forty' is 3,000,000 + 40 = 3,000,040, while 'forty million three' is 40,000,003. It ignores the word 'and', splits hyphenated compounds, and rejects any word that is not part of a number.",
+  "howToUse": [
+    "Type, paste, or edit the amount in the field. Commas, spaces, and a leading currency symbol are ignored, so 1,247.50, $1,247.50, and -42.5 all work.",
+    "Read the first row for the number in words: One Thousand Two Hundred Forty-Seven Point Five.",
+    "Read the second row for the check line: One Thousand Two Hundred Forty-Seven and 50/100. Whole amounts end in and 00/100.",
+    "Press Copy under either row to put that exact text on the clipboard — the two rows are copied separately.",
+    "To go the other way, clear the field and paste number words in English, such as three million and forty. The single row then reads Amount in figures: 3,000,040.",
+    "Keep the number at or below 999,999,999,999. Above that the field shows a message instead of a result, because the word list stops at Billion."
+  ],
+  "faq": [
+    {
+      "q": "How do you write 50 cents on a check?",
+      "a": "Enter 0.50 and the check row reads 'Zero and 50/100'. If the amount is fifty dollars, enter 50 and it reads 'Fifty and 00/100'. The words never include 'dollars' or 'cents' because the currency is already printed on a check, so the cents simply become the fraction after 'and'."
+    },
+    {
+      "q": "How are decimals written out?",
+      "a": "The value is rounded to two decimal places first. In the words row each decimal digit is read separately after 'Point', and trailing zeros are dropped, so 1,247.50 gives 'One Thousand Two Hundred Forty-Seven Point Five' and 0.05 gives 'Zero Point Zero Five'. In the check row the same cents become a fraction of 100: '... and 50/100'. An input like 1,247.555 is rounded to 1,247.56 before either row is built."
+    },
+    {
+      "q": "Why does the check line end in 00/100?",
+      "a": "A check amount is normally written as words plus a fraction of 100, even when there are no cents, because 'and 00/100' shows the cents field was not left blank. The converter always builds that row, so a whole amount still ends in 'and 00/100' and can be copied as-is."
+    },
+    {
+      "q": "What is the largest number it can convert?",
+      "a": "999,999,999,999 — just under one trillion — because the scale words stop at Billion. Anything longer is rejected with a message rather than written out incorrectly. Trillion, quadrillion, and larger names are outside the tool's range."
+    },
+    {
+      "q": "Can it turn words back into numbers?",
+      "a": "Yes. Paste English number words and the field switches to reverse mode: 'three million and forty' returns 3,000,040, and 'one hundred twenty-three point five' returns 123.5. It ignores 'and' and hyphens, accepts minus or negative, and reads 'point' as the decimal separator. A word that is not part of a number, such as a currency name, produces an error message rather than a guessed value."
+    },
+    {
+      "q": "Does it write 'and' between hundreds and tens?",
+      "a": "No. Groups are read without 'and' inside them, so 123 is 'One Hundred Twenty-Three', not 'One Hundred and Twenty-Three'. The only 'and' is in the check row, where it separates the whole amount from the cents fraction."
+    },
+    {
+      "q": "Is the output upper case or lower case?",
+      "a": "Each word is capitalised — 'One Thousand Two Hundred Forty-Seven' — and compounds from 21 to 99 keep their hyphen. If a form needs all capitals, copy the result and change the case in your word processor; the tool has no case switch."
+    }
+  ],
+  "disclaimer": "This tool writes English words only and adds no currency names. Follow your bank's rules for check wording.",
+  "keywords": [
+    "number to words",
+    "amount to word converter",
+    "number to word converter",
+    "numbers to words",
+    "check amount in words",
+    "write numbers in words",
+    "spell number",
+    "number spelling",
+    "50 in words",
+    "number in words online",
+    "convert number to words",
+    "number to english words",
+    "words to numbers",
+    "three million and forty in figures",
+    "amount in figures"
+  ],
+  "examples": [
+    {
+      "input": "1,247.50",
+      "calculation": "1,247.50 → words plus check line",
+      "result": "One Thousand Two Hundred Forty-Seven and 50/100"
+    },
+    {
+      "input": "-42.5",
+      "calculation": "Negative is spoken; .5 becomes 50/100",
+      "result": "Negative Forty-Two and 50/100"
+    },
+    {
+      "input": "50",
+      "calculation": "Whole amounts still get a 00/100 line",
+      "result": "Fifty and 00/100"
+    },
+    {
+      "input": "three million and forty",
+      "calculation": "Reverse mode: 3,000,000 + 40",
+      "result": "3,000,040"
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/converters/roman-numeral-converter/",
+      "label": "Roman Numeral Converter"
+    },
+    {
+      "href": "/converters/scientific-notation-converter/",
+      "label": "Scientific Notation Converter"
+    },
+    {
+      "href": "/text-tools/word-counter/",
+      "label": "Word Counter"
+    }
+  ]
+}

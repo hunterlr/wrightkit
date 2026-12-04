@@ -1,0 +1,50 @@
+{
+  "title": "Image Resizer",
+  "seoTitle": "Image Resizer",
+  "seoDescription": "Free online image resizer - scale images to exact dimensions or percentage. Maintain aspect ratio, high-quality.",
+  "seoKeywords": "image resizer, resize image, scale image, photo resizer, aspect ratio, Canvas API",
+  "intro": "Resize images to exact dimensions with our free online Image Resizer. Scale images by pixel dimensions or percentage while optionally maintaining aspect ratio. Perfect for creating thumbnails, resizing for social media, or preparing images for web use.",
+  "whatIs": "Image Resizer is a browser-based tool that changes image dimensions using the Canvas API. It supports resizing by exact pixel width/height, scaling by percentage, and locked aspect ratio mode. The tool uses high-quality image smoothing to produce sharp results at any size.",
+  "howToUse": [
+    "Open the Image Resizer in your browser.",
+    "Upload your image by clicking or dragging.",
+    "Enter desired width/height in pixels or use percentage slider.",
+    "Toggle maintain aspect ratio to auto-calculate the other dimension.",
+    "Preview and download in your preferred format."
+  ],
+  "faq": [
+    {
+      "q": "Can I resize without losing quality?",
+      "a": "Downscaling preserves quality well. Upscaling uses bicubic interpolation for best results but cannot add original detail."
+    },
+    {
+      "q": "Maximum image size?",
+      "a": "Any dimension works, but very large images (over 10000px) may need more memory."
+    },
+    {
+      "q": "Maintain aspect ratio?",
+      "a": "Yes, the option auto-calculates the second dimension."
+    }
+  ],
+  "keywords": [
+    "image resizer",
+    "resize images",
+    "scale images",
+    "image dimensions",
+    "photo resizer",
+    "picture resize",
+    "online image tool"
+  ],
+  "examples": [
+    {
+      "input": "Image: 4000×3000 → width 800",
+      "calculation": "Resize by width, keep aspect ratio",
+      "result": "resized.jpg (800×600, -97% file size)"
+    },
+    {
+      "input": "Image: 1920×1080 → 50%",
+      "calculation": "Resize by percentage 50%",
+      "result": "resized.jpg (960×540)"
+    }
+  ]
+}

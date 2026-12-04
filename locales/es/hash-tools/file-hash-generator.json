@@ -1,0 +1,54 @@
+{
+  "title": "Generador de Hash de Archivos",
+  "seoTitle": "Generador de Hash de Archivos",
+  "seoDescription": "Herramienta gratuita para desarrolladores de generador de hash de archivos en línea. Calcule sumas de comprobación MD5, SHA-1, SHA-256, SHA-512 para cualquier",
+  "seoKeywords": "hash de archivo",
+  "intro": "Calcule valores hash criptográficos para cualquier archivo directamente en su navegador. Nuestro Generador de Hash de Archivos admite los algoritmos MD5, SHA-1, SHA-256 y SHA-512, lo que le permite verificar la integridad de archivos, validar descargas y generar sumas de verificación sin cargar sus archivos en ningún servidor. Todo el proceso de hash se ejecuta localmente utilizando la API FileReader del navegador, garantizando total privacidad y seguridad para los archivos sensibles.",
+  "whatIs": "Un Generador de Hash de Archivos calcula un resumen criptográfico de tamaño fijo a partir del contenido binario de un archivo, produciendo una huella digital única que puede utilizarse para verificar la integridad de los datos. Cuando descargas software, el publicador a menudo proporciona un checksum (valor hash) que puedes comparar con el hash de tu archivo descargado para confirmar que no ha sido corrompido o manipulado. Nuestra herramienta lee archivos utilizando la API FileReader del navegador, procesándolos en fragmentos para manejar archivos grandes de manera eficiente sin consumir memoria excesiva. Los algoritmos compatibles incluyen MD5 (checksum rápido), SHA-1 (estándar heredado), SHA-256 (estándar de seguridad actual) y SHA-512 (máxima seguridad). La herramienta muestra el hash en formato hexadecimal y admite múltiples representaciones de salida. Esto es esencial para verificar descargas de software, detectar corrupción de archivos, garantizar la integridad de la transferencia de datos y validar la consistencia de las copias de seguridad.",
+  "howToUse": [
+    "Abra el Generador de Hash de Archivos en su navegador—sin necesidad de instalación ni cuenta.",
+    "Selecciona tu algoritmo hash preferido del menú desplegable (SHA-256 recomendado para verificación de seguridad).",
+    "Sube un archivo haciendo clic en el botón de subir o arrastrando y soltando archivos en el área designada.",
+    "El archivo se lee localmente en tu navegador—no se transmite ningún dato a ningún servidor.",
+    "El hash se calcula y se muestra instantáneamente en el área de salida como una cadena hexadecimal.",
+    "Compare el hash generado con el checksum proporcionado por el editor para verificar la integridad del archivo."
+  ],
+  "faq": [
+    {
+      "q": "¿Se sube mi archivo a un servidor para el hash?",
+      "a": "No, absolutamente no. Todo el hash de archivos se realiza localmente en su navegador utilizando la API FileReader y la API SubtleCrypto. Su archivo nunca sale de su dispositivo, ni siquiera temporalmente. Esto garantiza total privacidad y seguridad para archivos sensibles, documentos propietarios o cualquier dato que necesite hashear. La herramienta funciona completamente sin conexión una vez cargada, lo que la hace adecuada para entornos aislados (air-gapped) y procesamiento de datos clasificados donde la transmisión por red está prohibida."
+    },
+    {
+      "q": "¿Qué tamaños de archivo puedo hashear?",
+      "a": "El Generador de Hash de Archivos puede manejar archivos de cualquier tamaño, limitado solo por la memoria disponible de su navegador. La herramienta procesa los archivos en fragmentos utilizando un enfoque de streaming, por lo que incluso archivos de varios gigabytes pueden ser hasheados sin cargar todo el archivo en la memoria de una vez. Para archivos muy grandes (más de 1GB), el tiempo de cálculo aumentará proporcionalmente, pero la herramienta se completará con éxito. Los navegadores modernos generalmente pueden manejar archivos de hasta varios gigabytes sin problemas, aunque el rendimiento depende de la RAM y la potencia de procesamiento de su dispositivo."
+    },
+    {
+      "q": "¿Cómo verifico la integridad de un archivo descargado?",
+      "a": "Para verificar un archivo descargado, primero obtenga el checksum oficial del sitio web del editor del software (generalmente se muestra en la página de descarga). Luego, cargue su archivo descargado en el Generador de Hash de Archivos, seleccione el mismo algoritmo utilizado por el editor (comúnmente SHA-256) y compare el hash generado con el checksum publicado. Si coinciden exactamente, el archivo es auténtico y no ha sido modificado. Si difieren, el archivo puede haberse corrompido durante la descarga, haber sido alterado, o puede haber descargado una versión diferente. Nunca use un archivo cuyo hash no coincida con el checksum oficial."
+    },
+    {
+      "q": "¿Qué algoritmo de hash debería usar para la verificación de archivos?",
+      "a": "Para la verificación de integridad de archivos, SHA-256 es la opción recomendada ya que proporciona una fuerte resistencia a colisiones y es el estándar actual de la industria. La mayoría de los editores de software modernos proporcionan checksums SHA-256 para sus descargas. SHA-512 ofrece un margen de seguridad aún mayor, pero produce hashes más largos que son menos convenientes de comparar manualmente. MD5 y SHA-1 son aceptables para detectar corrupción accidental (cambios no maliciosos), pero no deben usarse cuando se requiere protección contra la manipulación intencional, ya que ambos tienen vulnerabilidades de colisión conocidas que podrían permitir a un atacante crear un archivo malicioso con el mismo hash."
+    }
+  ],
+  "keywords": [
+    "hash de archivo",
+    "suma de comprobación de archivo",
+    "verificar archivo",
+    "integridad del archivo",
+    "herramienta de suma de comprobación",
+    "huella digital del archivo"
+  ],
+  "examples": [
+    {
+      "input": "Archivo: hello.txt (contenido: \"hello\", 5 bytes)",
+      "calculation": "SHA-256 (contenido de hello.txt)",
+      "result": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    },
+    {
+      "input": "Archivo: config.json (contenido: \"world\", 5 bytes)",
+      "calculation": "MD5 (contenido de config.json)",
+      "result": "7d793037a0760186574b0282f2f435e7"
+    }
+  ]
+}

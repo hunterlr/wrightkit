@@ -1,0 +1,77 @@
+{
+  "title": "Supprimer Les Lignes En Double",
+  "seoTitle": "Supprimer Les Lignes En Double",
+  "seoDescription": "Collez un élément par ligne pour supprimer les doublons, avec respect de la casse et suppression des espaces en option, tri d'origine.",
+  "seoKeywords": [
+    "remove duplicate lines",
+    "remove duplicate lines online",
+    "remove duplicate lines free",
+    "remove duplicate lines calculator",
+    "remove duplicate lines tool",
+    "free remove duplicate lines",
+    "online remove duplicate lines",
+    "remove calculator",
+    "duplicate calculator",
+    "lines calculator"
+  ],
+  "intro": "Vous avez une liste pleine d'entrées en double? Qu'il s'agisse d'adresses e-mail, de noms de produits, d'URL ou de tout texte avec des lignes répétées, cet outil le nettoie instantanément. Collez votre texte et il supprime toutes les lignes en double, ne laissant que des entrées uniques. Vous pouvez choisir de conserver l'ordre d'origine ou de trier les résultats par ordre alphabétique. Il gère également la sensibilité à la casse-décidez si Apple et Apple doivent être traités comme la même ligne. Plus besoin de parcourir manuellement des centaines de lignes à la recherche de répétitions. Cet outil traite des milliers de lignes en une seconde, ce qui le rend parfait pour nettoyer les listes de diffusion, dédupliquer la recherche de mots clés, supprimer les entrées répétées des journaux ou toute situation où vous avez besoin d'une liste unique propre rapidement.",
+  "whatIs": "La suppression de lignes en double est une tâche de traitement de texte qui identifie et élimine les lignes répétées d'un bloc de texte. L'outil lit chaque ligne, la compare à toutes les lignes précédemment vues et n'affiche que celles qui apparaissent pour la première fois. Il y a plusieurs options qui affectent la façon dont cela fonctionne. La sensibilité à la casse détermine si les versions majuscules et minuscules du même mot sont traitées comme des doublons. Le rognage des espaces blancs décide si les espaces de début ou de fin sont ignorés lors de la comparaison. L'option Préservation de l'ordre contrôle si la sortie conserve la séquence d'origine ou trie les résultats par ordre alphabétique. En coulisses, l'outil utilise une structure de données de jeu de hachage pour des recherches efficaces, ce qui signifie qu'il peut traiter rapidement de très gros textes-même des dizaines de milliers de lignes terminées en moins d'une seconde. Ceci est nettement plus rapide que la déduplication manuelle et élimine l'erreur humaine des doublons manquants lors de l'analyse visuelle.",
+  "howToUse": [
+    "Collez votre texte contenant des lignes en double dans la zone de saisie.",
+    "Choisissez vos options: correspondance sensible à la casse ou insensible à la casse, et si vous souhaitez conserver l'ordre d'origine.",
+    "Cliquez sur Supprimer les doublons pour traiter votre texte instantanément.",
+    "Examinez la sortie en affichant uniquement des lignes uniques, avec un décompte du nombre de doublons supprimés.",
+    "Copiez le texte nettoyé ou téléchargez-le sous forme de fichier à utiliser dans votre projet."
+  ],
+  "faq": [
+    {
+      "q": "Cet outil supprime-t-il tous les doublons ou seulement les doublons consécutifs?",
+      "a": "Par défaut, il supprime toutes les lignes en double dans tout le texte, pas seulement les lignes consécutives. Si Apple apparaît à la ligne 1 et à la ligne 50, la deuxième occurrence est supprimée. Il existe également une option pour supprimer uniquement les doublons consécutifs si c'est ce dont vous avez besoin-utile pour nettoyer le texte lorsque des lignes adjacentes répétées posent problème."
+    },
+    {
+      "q": "Puis-je l'utiliser pour dédupliquer une liste d'adresses e-mail?",
+      "a": "Absolument. C'est l'un des cas d'utilisation les plus courants. Collez votre liste de diffusion, utilisez une correspondance insensible à la casse (depuis Email@domain.com et email@domain.com sont la même adresse), et vous obtenez une liste unique propre. Il est parfait pour nettoyer les listes de diffusion avant les campagnes par courrier électronique."
+    },
+    {
+      "q": "Qu'arrive-t-il aux lignes vides dans mon texte?",
+      "a": "Les lignes vides sont traitées comme des lignes comme les autres. Si vous avez plusieurs lignes vides, elles seront dédupliquées en une seule ligne vide. Si vous souhaitez supprimer entièrement toutes les lignes vides, recherchez une option de suppression de ligne vide distincte ou exécutez d'abord le texte via un outil de nettoyage de ligne."
+    },
+    {
+      "q": "Y a-t - il une limite au nombre de lignes que je peux traiter?",
+      "a": "L'outil gère la plupart des listes pratiques sans problème. Les textes très volumineux (des centaines de milliers de lignes) peuvent prendre un moment de plus mais toujours traiter rapidement car l'algorithme est efficace. Pour des ensembles de données extrêmement volumineux (des millions de lignes), un outil de ligne de commande ou une requête de base de données peut être plus approprié."
+    },
+    {
+      "q": "L'outil modifiera-t-il le contenu de mes lignes, supprimera-t-il uniquement les doublons?",
+      "a": "L'outil supprime uniquement les lignes entières en double - il ne modifie le contenu d'aucune ligne restante. Vos lignes uniques sont conservées exactement telles qu'elles étaient, y compris tout formatage, espacement ou caractères spéciaux dans la ligne."
+    }
+  ],
+  "keywords": [
+    "supprimer les lignes en double",
+    "supprimer les lignes en double en ligne",
+    "supprimer les lignes en double gratuitement",
+    "supprimer le calculateur de lignes en double",
+    "outil supprimer les lignes en double",
+    "gratuit supprimer les lignes en double",
+    "en ligne supprimer les lignes en double",
+    "supprimer la calculatrice",
+    "calculatrice en double",
+    "calculateur de lignes",
+    "supprimer les lignes de texte en double",
+    "extracteur de lignes unique",
+    "outil supprimer les lignes répétées",
+    "lignes de texte distinctes gratuites",
+    "supprimer l'outil de redondance en ligne"
+  ],
+  "examples": [
+    {
+      "input": "Lignes: pomme, banane, pomme, cerise, banane",
+      "calculation": "Hachez chaque ligne puis conservez la première occurrence puis supprimez les doublons suivants",
+      "result": "pomme, banane, cerise (3 lignes uniques sur 5)"
+    },
+    {
+      "input": "Insensible à la casse: Bonjour, bonjour, BONJOUR",
+      "calculation": "Normaliser en minuscules puis comparer puis conserver en premier",
+      "result": "Bonjour (déduplication insensible à la casse, 1 ligne unique)"
+    }
+  ]
+}

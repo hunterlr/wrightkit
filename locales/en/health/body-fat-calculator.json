@@ -1,0 +1,121 @@
+{
+  "title": "Body Fat Calculator",
+  "seoTitle": "Body Fat Calculator – Body Fat Percentage (US Navy Method)",
+  "quickAnswer": "The US Navy formula estimates body fat from waist, neck and height (plus hip for women). 14–17.9 % in men or 21–24.9 % in women is the healthy band; 18–24.9 % and 25–31.9 % respectively is the adult average. Everything runs in your browser.",
+  "seeAlso": [
+    {
+      "href": "/health/bmi-calculator/",
+      "label": "BMI calculator"
+    },
+    {
+      "href": "/health/ideal-weight-calculator/",
+      "label": "Ideal weight calculator"
+    },
+    {
+      "href": "/guides/body-fat-percentage-guide/",
+      "label": "Body fat percentage guide"
+    }
+  ],
+  "seoDescription": "Body fat percentage from waist, neck and height with the US Navy formula (hip too for women), plus the ACE bands the result uses.",
+  "seoKeywords": "Estimate your body fat percentage using measurements or the US Navy method. Track your fitness progress.",
+  "intro": "Have you ever felt like the scale does not tell the whole story? You can weigh the same as someone else but look completely different — and body fat percentage is exactly why. Our body fat calculator gives you a clear estimate of how much of your total weight is fat versus lean tissue like muscle, bone, and water. Using the US Navy circumference formula, this tool gives you a number you can actually track over time. Whether you are an athlete chasing single-digit body fat, someone trying to lose that last stubborn layer, or just health-curious and wondering where you stand, knowing your body fat percentage opens a much healthier conversation than weight alone. No fancy equipment, no DEXA scan appointment needed. Just a measuring tape and 60 seconds of your time.",
+  "whatIs": "Body fat percentage is the proportion of your total body weight that comes from fat tissue, as opposed to lean mass (muscle, bone, organs, water). For example, a 160-pound person with 20 percent body fat carries about 32 pounds of fat and 128 pounds of lean tissue. This number is a far better indicator of metabolic health and fitness than weight alone.\n\nBody fat falls into two categories: essential fat and storage fat. Essential fat (2 to 5 percent in men, 10 to 13 percent in women) is required for normal physiological function — hormone production, temperature regulation, organ cushioning, and vitamin absorption. Women carry more essential fat due to reproductive demands. Storage fat is the energy reserve stored in adipose tissue, both under the skin (subcutaneous) and around internal organs (visceral). Visceral fat is the dangerous kind linked to insulin resistance, heart disease, and metabolic syndrome.\n\nThe bands used by this calculator come from the body-fat chart published by the American Council on Exercise: essential, athletic, healthy, average and above average — 0–5.9, 6–13.9, 14–17.9, 18–24.9 and 25 % or more for men, and 0–13.9, 14–20.9, 21–24.9, 25–31.9 and 32 % or more for women. The Navy formula lands within roughly 3 to 4 percentage points of a DEXA scan for most people. The bands do not move with age, while age-adjusted tables allow a few points more after 40, so read the number as a band rather than a diagnosis.",
+  "formula": [
+    "Men: 495 ÷ (1.0324 − 0.19077 × log10(waist − neck) + 0.15456 × log10(height)) − 450",
+    "Women: 495 ÷ (1.29579 − 0.35004 × log10(waist + hip − neck) + 0.22100 × log10(height)) − 450",
+    "Measurements are in centimeters; waist and neck are measured at the narrowest point."
+  ],
+  "howToUse": [
+    "Measure your neck at its narrowest point, your waist at the navel, and — for women — your hips at the widest point. Keep the tape parallel to the floor, snug but not compressing the skin.",
+    "Enter the three (or four) values in centimetres. The calculator only accepts centimetres; to convert inches, multiply by 2.54.",
+    "Choose Male or Female. The hip field only appears for Female, because the formula needs it there.",
+    "Press Calculate Body Fat. You get a percentage plus one of the five bands, clamped between 3 and 60 %.",
+    "Re-measure every 2–4 weeks at the same time of day (morning, fasted) and compare the trend rather than a single reading."
+  ],
+  "faq": [
+    {
+      "q": "Is BMI or the Navy method more accurate?",
+      "a": "The Navy circumference method is generally more accurate than the BMI-based approach because it accounts for fat distribution patterns. However, it still has limitations. The Navy method primarily estimates subcutaneous fat (under the skin) and may underestimate total body fat in people with high visceral fat. It is also less accurate for people who are very obese or very lean. DEXA scans remain the gold standard, typically accurate to within 1 to 2 percent, but they cost 50 to 150 dollars and require a clinic visit."
+    },
+    {
+      "q": "Can I spot-reduce fat in specific areas?",
+      "a": "No — spot reduction is one of the most persistent myths in fitness. Doing 100 crunches will strengthen your abdominal muscles but will not selectively burn belly fat. Your genetics, sex hormones, and overall body fat percentage dictate where your body stores and loses fat first. Men tend to lose abdominal fat earlier in a deficit, while women often hold onto hip and thigh fat until later stages of fat loss. Consistent overall fat loss through diet and exercise is the only proven approach."
+    },
+    {
+      "q": "How often should I measure body fat?",
+      "a": "Once every 2 to 4 weeks is ideal for tracking meaningful changes. Body fat loss (or gain) happens slowly — even a successful fat loss phase might only show a 1 to 2 percent decrease per month. Measuring too frequently leads to frustration because daily fluctuations from hydration, sodium intake, and glycogen storage can mask real progress. For the best results, measure at the same time of day, under the same conditions (ideally morning, fasted, after using the bathroom), and use the same method every time."
+    },
+    {
+      "q": "Why do women naturally have higher body fat?",
+      "a": "Women carry more body fat due to reproductive biology. Essential fat requirements are higher (10 to 13 percent versus 2 to 5 percent in men) because fat tissue plays a critical role in estrogen production, ovulation, and pregnancy preparation. Evolution programmed the female body to maintain a higher energy reserve for potential pregnancy and breastfeeding. This is entirely healthy and necessary — attempts to reach single-digit body fat in women typically result in hormonal disruption, amenorrhea, and bone density loss."
+    }
+  ],
+  "disclaimer": "This body fat calculator provides estimates using the US Navy circumference formula and BMI-based methods. Results should be interpreted as approximations, not clinical measurements. Accurate body fat assessment requires professional methods such as DEXA scanning, hydrostatic weighing, or Bod Pod testing. This tool does not replace medical evaluation or personalized body composition analysis. Consult your doctor or a certified fitness professional before using these numbers to make significant dietary or training decisions, especially if you have underlying health conditions or an active eating disorder.",
+  "keywords": [
+    "body fat calculator online",
+    "body fat percentage calculator",
+    "body composition calculator",
+    "us navy body fat calculator",
+    "bmi vs body fat",
+    "body fat measurement",
+    "lean body mass calculator",
+    "body fat formula",
+    "healthy body fat range",
+    "body fat caliper calculator",
+    "body fat estimate",
+    "fat mass index calculator",
+    "body fat for men",
+    "body fat for women",
+    "weight loss body fat",
+    "fitness body composition",
+    "body fat tracker",
+    "ideal body fat calculator"
+  ],
+  "examples": [
+    {
+      "input": "Male: waist 85 cm, neck 38 cm, height 175 cm",
+      "calculation": "495 ÷ (1.0324 − 0.19077×log10(47) + 0.15456×log10(175)) − 450",
+      "result": "Body fat ≈ 16.9%"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Body fat bands this calculator uses",
+      "body": "These are the same bands the result is labelled with. The thresholds come from the American Council on Exercise body-fat chart; the calculator does not adjust them for age.",
+      "table": {
+        "head": [
+          "Band",
+          "Male",
+          "Female"
+        ],
+        "rows": [
+          [
+            "Essential Fat (Very Low)",
+            "0 – 5.9",
+            "0 – 13.9"
+          ],
+          [
+            "Athletic",
+            "6 – 13.9",
+            "14 – 20.9"
+          ],
+          [
+            "Healthy",
+            "14 – 17.9",
+            "21 – 24.9"
+          ],
+          [
+            "Average",
+            "18 – 24.9",
+            "25 – 31.9"
+          ],
+          [
+            "Above Average",
+            "25 – 60",
+            "32 – 60"
+          ]
+        ]
+      }
+    }
+  ]
+}

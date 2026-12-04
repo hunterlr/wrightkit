@@ -1,0 +1,63 @@
+{
+  "title": "Font Pairing",
+  "seoTitle": "Font Pairing",
+  "seoDescription": "Browse curated heading and body font pairings by mood — from clean and professional to editorial and classic — and copy the CSS.",
+  "seoKeywords": "font pairing typography",
+  "intro": "Discover perfect font combinations for your design projects with our free online Font Pairing tool. Browse curated collections of typography pairings that work beautifully together, including Google Fonts combinations for headings, body text, accents, and more. Whether you are designing a website, creating branding materials, or working on a presentation, choosing the right font pairings is crucial for visual hierarchy and readability. This tool showcases proven combinations used by professional designers, with live previews showing exactly how each pair looks together. Filter by style categories like serif and sans-serif, modern and classic, or playful and professional to find the perfect match for your project.",
+  "whatIs": "The Font Pairing tool is a curated showcase of font combinations that demonstrate effective typographic harmony for web design and print projects. Each pairing displays a heading font, body font, and optional accent font shown together with sample text in a realistic layout preview. The tool categorizes pairings by design style: Serif with Sans-serif (traditional contrast), Sans-serif with Sans-serif (modern minimalism), Serif with Serif (elegant consistency), Display with Clean (bold headlines with readable body), and Script with Sans-serif (decorative headers with neutral text). All featured fonts are from Google Fonts, ensuring they are free for commercial use and easy to implement. Each pairing includes implementation instructions with the exact Google Fonts embed code and CSS font-family declarations.",
+  "howToUse": [
+    "Open the Font Pairing tool in your browser — no installation or registration required.",
+    "Browse the gallery of curated font pairings shown with live text previews.",
+    "Filter pairings by style category to match your project aesthetic.",
+    "Click on any pairing to see detailed information including font names, weights, and recommended usage.",
+    "Copy the Google Fonts embed code and CSS font-family declarations provided for each pairing.",
+    "Paste the code into your HTML head and apply the font-family CSS to the appropriate elements."
+  ],
+  "faq": [
+    {
+      "q": "Is the Font Pairing tool free to use?",
+      "a": "Yes, this tool and all featured fonts are completely free. All fonts come from Google Fonts which are open source and free for both personal and commercial use. There are no hidden costs, premium tiers, or account requirements to access any pairing or font combination shown on this tool."
+    },
+    {
+      "q": "Can I use these fonts in commercial projects?",
+      "a": "Yes, all fonts featured in this tool are from Google Fonts and are licensed under the SIL Open Font License, which permits free use in personal, commercial, and enterprise projects. You can use these fonts in logos, websites, marketing materials, printed products, and any other project without licensing fees."
+    },
+    {
+      "q": "How do I implement a chosen font pairing?",
+      "a": "Each pairing includes a Google Fonts link tag to add in your HTML head section, plus the CSS font-family declarations for applying fonts to headings, body text, and other elements. Simply copy the provided code snippets — no additional font files or downloads needed, as fonts load automatically from Google's CDN."
+    },
+    {
+      "q": "How were these pairings chosen?",
+      "a": "The pairings are curated by experienced typography designers based on established design principles: contrast and complementarity between fonts, similar x-heights for visual harmony, balanced weight distribution for clear hierarchy, and proven usage in professional design projects. Each pairing has been tested for readability at various sizes."
+    },
+    {
+      "q": "Can I request specific font pairings?",
+      "a": "While this tool currently showcases a curated collection, we regularly update it with new pairings based on current design trends and user requests. We welcome suggestions for fonts or styles you would like to see featured. The gallery covers the most popular and versatile Google Fonts combinations."
+    },
+    {
+      "q": "Do fonts load quickly from Google Fonts?",
+      "a": "Yes, Google Fonts are served from Google's global CDN with optimized delivery. The font files are compressed, cached by browsers, and loaded asynchronously to prevent render-blocking. Using the preconnect and display=swap options provided in the embed code ensures fast loading and smooth text rendering."
+    }
+  ],
+  "keywords": [
+    "font",
+    "pairing",
+    "typography",
+    "font pairing",
+    "free online",
+    "browser tool",
+    "no signup"
+  ],
+  "examples": [
+    {
+      "input": "Heading: Playfair Display (serif) + Body: Source Sans 3 (sans-serif)",
+      "calculation": "Match contrast ratio → Check x-height compatibility → Verify weight range",
+      "result": "High contrast pairing: elegant serif heading + clean sans-serif body"
+    },
+    {
+      "input": "Heading: Montserrat Bold + Body: Merriweather Regular",
+      "calculation": "Geometric sans + Humanist serif → Similar x-height → Optimized readability",
+      "result": "Professional pairing suitable for blogs and magazines"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Texto a Slug",
+  "seoTitle": "Conversor de Texto a Slug",
+  "seoDescription": "Convierta cualquier texto en una URL limpia y amigable con SEO. Generador de slug en línea gratuito para publicaciones de blog, artículos y páginas web.",
+  "seoKeywords": "Convierte cualquier texto en una URL limpia y amigable con SEO. Generador de slug en línea gratuito para publicaciones de blog, artículos y páginas web.",
+  "intro": "¿Necesita convertir un encabezado o título en un slug compatible con URL? Esta herramienta convierte cualquier texto en un slug limpio, en minúsculas y separado por guiones que es perfecto para URL, nombres de archivo e identificadores. Elimina caracteres especiales, convierte espacios en guiones, elimina los acentos de las letras y garantiza que el resultado contenga solo caracteres alfanuméricos y guiones en minúsculas. Ya sea que sea un desarrollador que crea URL amigables para SEO, un bloguero que organiza slugs de publicaciones o un administrador de contenido que estandariza los nombres de los archivos, esta herramienta maneja la conversión al instante. No más volver a escribir títulos manualmente en minúsculas con guiones, simplemente pegue y obtenga una barra limpia en milisegundos.",
+  "whatIs": "Un slug es la parte de una URL que identifica una página específica de una manera legible por humanos. Por ejemplo, en la URL example.com/blog/my-awesome-post, the slug es mi-increíble-publicación. Los Slugs deben ser cortos, descriptivos, contener solo letras minúsculas, números y guiones, y evitar caracteres especiales o espacios. Esta herramienta convierte cualquier texto en un formato slug adecuado realizando varias transformaciones: conversión a minúsculas, reemplazo de espacios y guiones bajos con guiones, eliminación de caracteres especiales y puntuación, eliminación de signos diacríticos( conversión de caracteres acentuados como e a e), eliminación de guiones consecutivos y recorte de guiones iniciales/finales. El resultado es una cadena limpia que funciona perfectamente en URL, como nombres de archivo, claves de base de datos o cualquier contexto en el que necesite un identificador legible pero estandarizado.",
+  "howToUse": [
+    "Escriba o pegue su encabezado o título en el campo de entrada.",
+    "Haga clic en Convertir para generar la versión slug de su texto al instante.",
+    "Revise la salida: estará en minúsculas, separada por guiones y sin caracteres especiales.",
+    "Copia el slug en tu portapapeles con un solo clic.",
+    "Use el slug en su URL, nombre de archivo o identificador según sea necesario."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué hace una buena babosa?",
+      "a": "Un buen slug es corto, descriptivo y contiene solo letras minúsculas, números y guiones. Debería dar a los lectores y a los motores de búsqueda una idea clara de qué se trata la página. Evite palabras innecesarias, manténgalo por debajo de los 60 caracteres con fines de SEO y hágalo legible para las personas. Una babosa como cómo hacer pan de masa madre es perfecta; una como post123 o article-5 no es útil."
+    },
+    {
+      "q": "¿Por qué convertir texto a formato slug para URL?",
+      "a": "Los motores de búsqueda prefieren URL limpias y legibles que incluyan palabras clave relevantes. Los Slugs con palabras reales funcionan mejor en los resultados de búsqueda que las URL con identificadores aleatorios o caracteres especiales. Los usuarios también confían y recuerdan más las URL legibles. Un buen slug mejora tanto el SEO como la experiencia del usuario."
+    },
+    {
+      "q": "¿Puedo convertir texto que no esté en inglés en un slug?",
+      "a": "Sí, la herramienta maneja texto Unicode. Los caracteres acentuados se convierten a sus equivalentes sin acentos. Sin embargo, para escrituras no latinas, la transliteración puede no siempre producir babosas intuitivas. Para obtener los mejores resultados con contenido que no esté en inglés, considere traducir primero al inglés o usar una herramienta de transliteración dedicada para su idioma específico."
+    },
+    {
+      "q": "¿Debo actualizar babosas viejas en mi sitio web?",
+      "a": "Generalmente no. Cambiar un slug existente rompe cualquier enlace que apunte a esa página. Si debe cambiar un slug, configure una redirección 301 de la URL anterior a la nueva para preservar el valor SEO y evitar enlaces rotos. Cambie los slugs solo en contenido antiguo si el beneficio supera el esfuerzo de configuración de la redirección."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre un slug y un nombre de archivo?",
+      "a": "Ambos usan convenciones similares( minúsculas, guiones, sin caracteres especiales), pero los nombres de archivo incluyen una extensión como .html o .jpg. Un slug es específicamente el componente de ruta de URL. Puede usar esta herramienta para generar slugs y limpiar nombres de archivo; simplemente agregue la extensión adecuada a un slug y tendrá un nombre de archivo compatible con URL."
+    }
+  ],
+  "disclaimer": "Esta herramienta genera sugerencias de babosas. Verifique que el slug final funcione correctamente con su CMS o marco web.",
+  "keywords": [
+    "texto a slug",
+    "Generador de slug de URL",
+    "convertidor de slug",
+    "URL amigable para SEO",
+    "generador de enlaces permanentes",
+    "generador de URL limpio",
+    "blog generador de babosas",
+    "generador de URL de artículos",
+    "urlificar",
+    "texto a URL",
+    "babosa de hipervínculo",
+    "Slug de WordPress",
+    "slug maker en línea",
+    "generador de babosas de página",
+    "título a la URL",
+    "Herramienta SEO",
+    "herramienta de gestión de contenidos",
+    "Optimización de URL"
+  ],
+  "examples": [
+    {
+      "input": "Text: Hello World and Welcome",
+      "calculation": "Lowercase then replace spaces with hyphens then strip special chars",
+      "result": "hello-world-and-welcome"
+    },
+    {
+      "input": "Text: What is SEO? (Complete Guide)",
+      "calculation": "Remove punctuation then lowercase then hyphenate",
+      "result": "what-is-seo-complete-guide"
+    }
+  ]
+}

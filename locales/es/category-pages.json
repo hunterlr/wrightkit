@@ -1,0 +1,71 @@
+{
+  "converters": {
+    "metaTitle": "Conversores — Unidades, fechas, archivos y formatos",
+    "metaDescription": "Convierte longitud, peso, volumen, temperatura, fechas, marcas de tiempo y formatos numéricos online. Herramientas gratuitas en el navegador.",
+    "intro": [
+      "La categoría de conversores de WrightKit reúne las conversiones más habituales: longitud, peso, volumen, temperatura, velocidad, superficie, medidas de cocina, fechas, marcas de tiempo Unix, tamaños de archivo y bases numéricas. Todas las herramientas funcionan en tu navegador, así que los valores que escribes permanecen en tu dispositivo.",
+      "Usa el conversor de unidades general cuando necesites varias unidades a la vez, o abre una página concreta como kg a lbs, Celsius a Fahrenheit o bytes a MB si solo buscas un resultado. Las herramientas de fecha y marca de tiempo cubren formatos y zonas horarias; los conversores de cocina y de superficie incluyen unidades que suelen faltar en los conversores genéricos."
+    ],
+    "popularLabel": "Conversores populares",
+    "popular": [
+      {
+        "slug": "unit-converter",
+        "label": "Conversor de unidades"
+      },
+      {
+        "slug": "kg-to-lbs-converter",
+        "label": "kg a lbs"
+      },
+      {
+        "slug": "celsius-to-fahrenheit-converter",
+        "label": "Celsius a Fahrenheit"
+      },
+      {
+        "slug": "date-converter",
+        "label": "Conversor de fechas"
+      },
+      {
+        "slug": "timestamp-converter",
+        "label": "Conversor de marcas de tiempo"
+      },
+      {
+        "slug": "bytes-to-mb-converter",
+        "label": "Bytes a MB"
+      }
+    ],
+    "highlightsTitle": "Qué puedes convertir",
+    "highlights": [
+      {
+        "title": "Unidades cotidianas en un solo lugar",
+        "body": "El conversor de unidades abarca longitud, peso, volumen, temperatura, velocidad, presión, energía, superficie y almacenamiento de datos. Introduce un valor y compáralo con todas las unidades disponibles."
+      },
+      {
+        "title": "Medidas de cocina y de propiedad",
+        "body": "Las conversiones de cocina incluyen gramos, tazas, cucharadas y onzas. Las de superficie cubren pies cuadrados, metros cuadrados, acres y hectáreas, algo útil al leer anuncios inmobiliarios de otro país."
+      },
+      {
+        "title": "Fechas, zonas horarias y formatos numéricos",
+        "body": "Cambia entre formatos de fecha ISO, estadounidense y europeo, convierte marcas de tiempo Unix, consulta la hora en otra zona, escribe importes en palabras o traduce entre binario, hexadecimal y octal."
+      }
+    ],
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Debo usar el conversor de unidades o una página específica?",
+        "a": "Usa el conversor de unidades si quieres comparar varias unidades o categorías a la vez. Usa una página como kg a lbs o cm a pulgadas si necesitas una sola conversión y prefieres la respuesta sin opciones adicionales."
+      },
+      {
+        "q": "¿Las herramientas admiten unidades métricas e imperiales?",
+        "a": "Sí. Las de longitud, peso, volumen y temperatura aceptan ambos sistemas: kilogramos y libras, centímetros y pulgadas, litros y galones, Celsius y Fahrenheit. El conversor de cocina añade tazas, cucharadas y onzas."
+      },
+      {
+        "q": "¿Qué precisión tienen los resultados?",
+        "a": "Los resultados usan factores de conversión estándar: por ejemplo, 1 pulgada equivale exactamente a 2,54 centímetros y 1 kilogramo a unos 2,20462 libras. Las páginas muestran varios decimales; para trabajos técnicos o legales, usa el factor sin redondear en lugar del valor mostrado."
+      },
+      {
+        "q": "¿Se guardan o se envían los valores que introduzco?",
+        "a": "No. Las conversiones se ejecutan en tu navegador y los números no se envían a un servidor. La analítica estándar registra que se visitó una página y que se usó una herramienta, pero no los valores."
+      }
+    ]
+  }
+}

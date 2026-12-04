@@ -1,0 +1,76 @@
+{
+  "title": "VAT Calculator",
+  "seoTitle": "VAT Calculator",
+  "seoDescription": "Calculate VAT amounts, tax-inclusive and tax-exclusive prices. Free online VAT calculator for businesses and consumers.",
+  "seoKeywords": "Calculate VAT amounts, tax-inclusive and tax-exclusive prices. Free online VAT calculator for businesses and consumers.",
+  "intro": "If you run a business or work as a freelancer, dealing with Value Added Tax is an unavoidable part of your financial life. A VAT calculator helps you quickly figure out how much VAT to add to your prices when selling goods or services, or how much VAT is included in a price you've paid. Different countries have different VAT rates, and some products are exempt or reduced-rated, which can make manual calculations confusing and error-prone. Whether you're invoicing a client, filing a tax return, or simply trying to understand the true cost of a purchase, having a reliable VAT calculator saves you time and helps you avoid costly mistakes.",
+  "whatIs": "A VAT calculator performs two main functions: adding VAT to a net price to get the gross price, and extracting VAT from a gross price to find the net price and the VAT amount. The formula for adding VAT is Gross Price = Net Price × (1 + VAT Rate). For example, if you sell a product for $200 net and the VAT rate is 20%, the gross price is $200 × 1.20 = $240, with $40 being the VAT. To extract VAT from a gross price, the formula is VAT Amount = Gross Price × (VAT Rate / (1 + VAT Rate)). So if you paid $240 including 20% VAT, the VAT amount is $240 × (20/120) = $40, and the net price is $200. VAT rates vary significantly by country. The UK has a standard rate of 20% with a reduced rate of 5% for certain goods. Germany charges 19% standard and 7% reduced. Some countries like the US don't have a federal VAT but have state-level sales taxes that work differently. Understanding these calculations is essential for accurate invoicing, tax compliance, and proper financial reporting.",
+  "howToUse": [
+    "Enter the net price of the product or service before VAT is applied.",
+    "Select the applicable VAT rate from the dropdown, such as 5%, 10%, 15%, or 20% depending on your country and product type.",
+    "Click the add VAT button to calculate the gross price including VAT for your customer invoices.",
+    "Alternatively, enter a gross price and use the remove VAT function to find the net price and VAT amount already included.",
+    "Review the breakdown showing the net price, VAT amount, and total gross price for your records.",
+    "Use the results to prepare accurate invoices, file VAT returns, or verify that suppliers have charged the correct VAT amount."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between VAT and sales tax?",
+      "a": "VAT is collected at each stage of the supply chain, with businesses able to claim back the VAT they pay on purchases. Sales tax, common in the US, is only collected at the final point of sale to the end consumer. This means VAT is ultimately paid by the consumer but collected incrementally, while sales tax is a single-stage tax. VAT systems generally produce more stable revenue for governments and are harder to evade."
+    },
+    {
+      "q": "Who needs to register for VAT?",
+      "a": "VAT registration thresholds vary by country. In the UK, businesses must register for VAT when their taxable turnover exceeds £90,000. In many EU countries, the threshold is around €35,000 to €85,000. Some countries have no threshold and require all businesses to register. Even if you're below the threshold, voluntary registration can be beneficial if you have significant VAT-inclusive expenses, as you can reclaim the VAT you pay on business purchases."
+    },
+    {
+      "q": "What items are exempt from VAT?",
+      "a": "Common VAT-exempt items include financial services, insurance, education, healthcare, and certain food products. Zero-rated items are technically taxable but at a 0% rate, which means you can still reclaim VAT on related purchases. The distinction matters because if you sell exempt items, you cannot reclaim VAT on your business inputs, whereas with zero-rated items you can. Always check your country's specific VAT regulations for the exact classification of your products or services."
+    },
+    {
+      "q": "How often do I need to file VAT returns?",
+      "a": "VAT return filing frequency depends on your country and business size. In the UK, most businesses file quarterly VAT returns. Some larger businesses file monthly, while small businesses may file annually. Each return requires you to report your total sales, output VAT charged, purchases, and input VAT paid. The difference between output and input VAT determines whether you owe money to the tax authority or are due a refund."
+    },
+    {
+      "q": "Can I use a VAT calculator for multiple countries?",
+      "a": "Yes, but you need to be careful about the specific rules and rates in each country. Some countries have multiple VAT rates for different categories of goods and services. Others have special rules for digital services, imports, or small businesses. Always verify the current rates and regulations for each jurisdiction you operate in, as VAT rules change frequently and penalties for non-compliance can be severe."
+    }
+  ],
+  "disclaimer": "This VAT calculator provides estimates based on the rates and inputs you provide. VAT rates and regulations vary by country and change frequently. The results should be used as a guide only and may not reflect the exact VAT treatment required for your specific transactions. Please consult a qualified tax professional or your local tax authority for accurate VAT calculations and compliance advice.",
+  "keywords": [
+    "VAT calculator",
+    "value added tax calculator",
+    "VAT rate calculator",
+    "VAT inclusive calculator",
+    "VAT exclusive calculator",
+    "gross to net calculator",
+    "net to gross calculator",
+    "sales tax calculator",
+    "European VAT calculator",
+    "UK VAT calculator",
+    "GST calculator",
+    "VAT amount calculator",
+    "tax inclusive price",
+    "tax exclusive price",
+    "business tax calculator",
+    "VAT return calculator",
+    "VAT deduction calculator",
+    "reverse VAT calculator"
+  ],
+  "examples": [
+    {
+      "input": "18% of 1,50,000",
+      "calculation": "150000×0.18=27000.00",
+      "result": "18% of 1,50,000=27000.00"
+    },
+    {
+      "input": "15% of 5,000",
+      "calculation": "5000×0.15=750.00",
+      "result": "15% of 5,000=750.00"
+    },
+    {
+      "input": "33.33% of 25,000",
+      "calculation": "25000×0.3333=8332.50",
+      "result": "33.33% of 25,000=8332.50"
+    }
+  ]
+}

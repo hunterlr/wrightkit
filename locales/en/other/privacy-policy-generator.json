@@ -1,0 +1,70 @@
+{
+  "title": "Privacy Policy Generator",
+  "seoTitle": "Privacy Policy Generator",
+  "seoDescription": "Generate a customized privacy policy for your website or app. Free, comprehensive, and compliant with GDPR and CCPA regulations.",
+  "seoKeywords": "privacy policy generator, create privacy policy, website privacy policy, gdpr privacy policy, app privacy policy, privacy policy template",
+  "intro": "Every website and app that collects user data legally needs a privacy policy — it's not optional. If you have a blog with analytics, an online store with checkout forms, or even just a contact form on your landing page, you need to tell people what data you collect and why. Our privacy policy generator helps you create a clear, comprehensive privacy policy tailored to your specific tools and practices. Answer a few simple questions about your site, and get a ready-to-use policy that covers the essentials. No lawyer required (though we always recommend having one review it for serious compliance).",
+  "whatIs": "A privacy policy generator is a tool that creates a customized privacy policy document for your website or app. A privacy policy is a legal statement that explains how your organization collects, uses, stores, and shares visitor data. It exists to inform users about their rights and to help your business comply with data protection laws like GDPR in Europe, CCPA in California, and PIPEDA in Canada. Creating a privacy policy from scratch is tough because you need to cover many specific areas: what data you collect, why you collect it, how you store it, who you share it with, how users can access or delete their data, and how you handle cookies and tracking technologies. A generator simplifies this by asking you targeted questions about your actual practices and then assembling a properly structured document that addresses each required area. It looks at what analytics tools you use, whether you have email signups, if you sell products, and what third-party services are integrated — then writes clauses that match your situation exactly.",
+  "howToUse": [
+    "Answer questions about your website or app basics — your site name, URL, location, and the type of organization you operate.",
+    "Specify what data collection tools you use, such as Google Analytics, Facebook Pixel, email marketing services, or payment processors.",
+    "Indicate whether you collect personal information directly through forms, comments, user accounts, or newsletter signups.",
+    "Review the generated policy carefully and customize any sections to match your specific data handling practices accurately.",
+    "Copy or download the completed privacy policy and add it to your website, typically as a linked page in the footer."
+  ],
+  "faq": [
+    {
+      "q": "Do I legally need a privacy policy?",
+      "a": "In most countries, yes. If your website collects any personal data — which includes IP addresses through analytics tools — you're generally required to have a privacy policy. Laws like GDPR in the EU, CCPA in California, and similar legislation in Brazil (LGPD), Canada (PIPEDA), and many other regions all mandate disclosure of data practices. Even without specific laws, platforms like Google AdSense require one, and app stores require privacy policies for listing."
+    },
+    {
+      "q": "Can I just copy someone else's privacy policy?",
+      "a": "No. Copying another site's policy is risky and potentially illegal. Privacy policies are legal documents that should reflect your specific data practices, not someone else's. If you copy a policy that says you don't collect emails but you actually do, you could face legal consequences for misleading your users. Additionally, reproducing copyrighted text without permission is itself a violation."
+    },
+    {
+      "q": "How often should I update my privacy policy?",
+      "a": "You should update your privacy policy whenever you make changes to your data practices — adding a new analytics tool, integrating a payment processor, launching a newsletter, or changing how you store user data. As a best practice, review your policy at least twice a year. Include the last updated date at the top of the policy so users know when it was last reviewed. If you're subject to GDPR, you're required to notify users of material changes."
+    },
+    {
+      "q": "Is a generated privacy policy legally binding?",
+      "a": "A generated privacy policy is a legally binding document once you publish it on your site — it's a public statement of your practices. However, a generator provides a solid starting point, not legal advice. For complex situations like handling children's data, processing health information, or operating in heavily regulated industries, we strongly recommend having a lawyer review the generated policy to ensure full compliance."
+    },
+    {
+      "q": "What happens if I don't have a privacy policy?",
+      "a": "The consequences vary by jurisdiction but can be severe. Under GDPR, fines can reach up to 20 million euros or 4% of global annual revenue. CCPA violations can result in fines of $2,500 to $7,500 per violation. Beyond fines, you could be removed from app stores, lose access to advertising platforms, and face reputational damage. Users increasingly expect privacy transparency, and the absence of a policy signals that you might not take their data rights seriously."
+    }
+  ],
+  "keywords": [
+    "privacy policy generator",
+    "create privacy policy",
+    "website privacy policy",
+    "gdpr privacy policy",
+    "app privacy policy",
+    "privacy policy template",
+    "free privacy policy",
+    "privacy policy maker",
+    "data protection policy",
+    "ccpa compliance",
+    "privacy policy online",
+    "website legal pages",
+    "app store privacy",
+    "saas privacy policy",
+    "privacy policy builder",
+    "generate privacy policy",
+    "privacy compliance",
+    "legal document generator"
+  ],
+  "disclaimer": "This tool generates a general privacy policy template for informational purposes only. It does not constitute legal advice. For compliance with specific regulations in your jurisdiction, we recommend consulting a qualified attorney.",
+  "examples": [
+    {
+      "input": "Site: blog, Data collected: email, cookies, analytics",
+      "calculation": "Template: data types then purpose then third parties then user rights then contact",
+      "result": "Complete privacy policy covering email, cookies, analytics"
+    },
+    {
+      "input": "App: mobile, collects location and contacts",
+      "calculation": "GDPR compliance clauses then data retention then opt-out",
+      "result": "Mobile app privacy policy with GDPR-compliant sections"
+    }
+  ]
+}

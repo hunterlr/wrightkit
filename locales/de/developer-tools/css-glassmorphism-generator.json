@@ -1,0 +1,63 @@
+{
+  "title": "CSS-Glasmorphismus-Generator",
+  "seoTitle": "CSS-Glasmorphismus-Generator",
+  "seoDescription": "Kostenloser Online-CSS-Glasmorphismus-Generator.  css, Glasmorphismus, Wirkung.",
+  "seoKeywords": "CSS-Glasmorphismus-Effekt",
+  "intro": "Erstellen Sie atemberaubende Milchglas-Effekte (Glassmorphism) für Ihre Webdesigns mit unserem kostenlosen Online-CSS-Glassmorphism-Generator. Dieses intuitive Tool hilft Ihnen, wunderschöne transluzente Hintergrundeffekte mit Unschärfe, Transparenz und dezenten Rändern zu gestalten — den Glassmorphism-Designtrend, der durch moderne Betriebssysteme und Webschnittstellen populär wurde. Passen Sie einfach den Unschärferadius, die Hintergrunddeckkraft, die Rahmenfarbe und die Schatteneinstellungen an, um den perfekten glasartigen Effekt zu erzielen. Verwenden Sie es, um elegante Karten, Navigationsleisten, Modal-Overlays und Dashboard-Elemente zu erstellen, die herausstechen. Egal, ob Sie UI-Designer, Frontend-Entwickler oder Produktmanager sind, dieser Generator ermöglicht es Ihnen, Glassmorphism-Designs in Sekunden zu prototypen, ohne komplexes CSS manuell schreiben zu müssen.",
+  "whatIs": "Der CSS Glassmorphism Generator ist ein spezialisiertes Design-Tool, das CSS-Code erstellt, der das Glassmorphism-Designmuster implementiert. Glassmorphism ist ein visueller Stil, der durch Effekte von Milchglas gekennzeichnet ist: halbtransparente Hintergründe mit einem Unschärfeeffekt, der auf den dahinterliegenden Inhalt angewendet wird, wodurch Tiefe und visuelle Hierarchie entstehen. Die Kerntechnik verwendet backdrop-filter: blur() in Kombination mit einer halbtransparenten Hintergrundfarbe und einem subtilen weißen Rand, um das Aussehen von Milchglas zu simulieren. Dieser Designtrend wurde von macOS Big Sur und Windows 11 populär gemacht und ist seitdem ein fester Bestandteil des modernen Webdesigns. Unser Generator bietet eine feinkörnige Kontrolle über jeden Aspekt des Effekts: Unschärfeintensität (von subtilen 2px bis zu dramatischen 30px), Hintergrundfarbe und -deckkraft, Rahmenstärke und -farbe, Rahmenradius und Box-Schatten. Der generierte CSS-Code enthält -webkit-backdrop-filter für die Safari-Kompatibilität zusätzlich zur standardmäßigen backdrop-filter-Eigenschaft. Das Tool bietet eine Echtzeitvorschau mit einem Beispielhintergrund, sodass Sie genau sehen können, wie Ihr Glaseffekt aussieht, wenn er auf verschiedene Inhaltstypen gelegt wird.",
+  "howToUse": [
+    "Öffnen Sie den CSS Glassmorphism Generator — er funktioniert vollständig in Ihrem Browser ohne Installation.",
+    "Passen Sie den Unschärfe-Regler an, um die Frostintensität zu steuern — höhere Werte erzeugen mehr Unschärfe und ein mattiertes Aussehen.",
+    "Stellen Sie die Hintergrundfarbe und Deckkraft mit dem Farbwähler ein – halbtransparente Weiß- oder helle Farben eignen sich am besten für den Glaseffekt.",
+    "Passen Sie den Rand an, indem Sie einen dezenten weißen oder hellfarbigen Rand wählen, um das Erscheinungsbild der Glaskante zu verbessern.",
+    "Konfigurieren Sie den Randradius so, dass er Ihren Designanforderungen entspricht — abgerundete Ecken sind typisch für Glassmorphism-Karten.",
+    "Fügen Sie einen dezenten Box-Schatten für Tiefe hinzu und kopieren Sie das generierte CSS, um es in Ihrem Projekt zu verwenden."
+  ],
+  "faq": [
+    {
+      "q": "Was ist Glasmorphismus im UI-Design?",
+      "a": "Glassmorphism ist ein visueller Designstil, der Milchglaseffekte in Benutzeroberflächen nachahmt. Er zeichnet sich durch halbtransparente Hintergrundebenen mit Unschärfeeffekten (backdrop-filter: blur()) aus, die auf den dahinterliegenden Inhalt angewendet werden, wodurch ein Gefühl von Tiefe und geschichteter Hierarchie entsteht. Der Stil verwendet typischerweise helle, halbtransparente Hintergründe, dezente weiße Ränder und weiche Schatten. Er wurde durch Apples macOS Big Sur populär gemacht und hat sich zu einem weit verbreiteten Designtrend in Web- und mobilen Oberflächen entwickelt."
+    },
+    {
+      "q": "Ist der CSS-Glasmorphismus-Generator kostenlos?",
+      "a": "Ja, dieses Tool ist völlig kostenlos nutzbar, ohne dass eine Kontoerstellung erforderlich ist, ohne Nutzungsbeschränkungen und ohne Premium-Funktionen. Sie können unbegrenzt Glassmorphism-Effekte generieren und die CSS-Ausgabe in jedem Projekt verwenden – privat, kommerziell oder unternehmerisch – ohne Lizenzbeschränkungen oder Anforderungen an die Namensnennung."
+    },
+    {
+      "q": "Welche Browser unterstützen backdrop-filter blur?",
+      "a": "backdrop-filter wird in Chrome 76+, Edge 76+, Firefox 103+, Safari 9+ (mit -webkit- Präfix) und Opera 64+ unterstützt. Bei älteren Firefox-Versionen müssen Sie möglicherweise das Flag in about:config aktivieren. Das generierte CSS enthält -webkit-backdrop-filter für maximale Kompatibilität. Als Fallback sollten Sie eine etwas deckendere Hintergrundfarbe für Browser ohne backdrop-filter-Unterstützung festlegen."
+    },
+    {
+      "q": "Kann ich dies in kommerziellen Projekten verwenden?",
+      "a": "Absolut. Der gesamte von diesem Tool generierte CSS-Code kann ohne Einschränkungen in jedem Projekt verwendet werden. Es gibt keine Urheberrechtsbedenken, keine Anforderungen an die Namensnennung und keine Einschränkungen für die kommerzielle Nutzung. Sie können die Ausgabe getrost in Kundenprojekten, SaaS-Produkten, Vorlagen und jedem anderen professionellen Kontext verwenden."
+    },
+    {
+      "q": "Wie optimiere ich die Leistung von Glasmorphismus?",
+      "a": "Große Unschärferadius-Werte und mehrere gestapelte backdrop-filter-Elemente können auf leistungsschwächeren Geräten zu Leistungsproblemen führen. Zu den bewährten Methoden gehören: Halten Sie die Unschärfewerte unter 20px, begrenzen Sie die Anzahl der gleichzeitig auf dem Bildschirm angezeigten backdrop-filter-Elemente, verwenden Sie will-change: transform, um Elemente auf ihre eigene GPU-Ebene zu heben, und testen Sie auf den Zielgeräten. Für mobile Geräte sollten Sie den Unschärferadius reduzieren oder einen media-query-Fallback mit höherer Deckkraft und ohne Unschärfe bereitstellen."
+    },
+    {
+      "q": "Meine Designdaten privat bleiben?",
+      "a": "Ja, vollständige Privatsphäre ist gewährleistet. Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser mittels JavaScript. Es werden keine Farbwerte, Unschärfeeinstellungen oder andere Designdaten jemals an einen Server übertragen. Das Tool arbeitet nach dem Laden vollständig offline, sodass Ihre Designentscheidungen jederzeit auf Ihrem Gerät bleiben."
+    }
+  ],
+  "keywords": [
+    "CSS",
+    "glasmorphismus",
+    "Effekt",
+    "CSS Glassmorphism Generator",
+    "kostenlos online",
+    "Browser-Tool",
+    "keine Anmeldung"
+  ],
+  "examples": [
+    {
+      "input": "Hintergrund: rgba(255,255,255,0.15), Unschärfe: 12px, Rahmen: 1px solid rgba(255,255,255,0.25)",
+      "calculation": "Halbtransparenter weißer Hintergrund → Hintergrundunschärfe 12px → dezenter Rahmen → Glaseffekt",
+      "result": "background:rgba(255,255,255,0.15); backdrop-filter:blur(12px); border:1px solid rgba(255,255,255,0.25)"
+    },
+    {
+      "input": "Dunkelmodus: Hintergrund rgba(0,0,0,0.3), Unschärfe: 16px, Schatten: 0 8px 32px rgba(0,0,0,0.3)",
+      "calculation": "Dunkel halbtransparent → Starke Unschärfe → Tiefer Schatten → Dunkles Glas",
+      "result": "background:rgba(0,0,0,0.3); backdrop-filter:blur(16px); box-shadow:0 8px 32px rgba(0,0,0,0.3)"
+    }
+  ]
+}

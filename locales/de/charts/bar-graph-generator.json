@@ -1,0 +1,57 @@
+{
+  "title": "Balkendiagramm-Generator",
+  "seoTitle": "Balkendiagramm-Generator — Säulen aus deinen Daten",
+  "seoDescription": "Kategorien und Werte werden zu einem Balkendiagramm: Jeder Balken skaliert zum größten Wert und trägt seine Zahl darüber. Kostenlos, ohne Anmeldung.",
+  "seoKeywords": "Balkendiagramm Generator, Säulendiagramm erstellen, Balkendiagramm online, Kategorien vergleichen, Balkendiagramm kostenlos",
+  "quickAnswer": "Gib pro Zeile eine Beschriftung und einen Wert ein: Für jede erscheint eine senkrechte Säule mit der Zahl darüber und der Beschriftung unter der Achse. Die Höhe ist der Wert geteilt durch den größten Wert der Liste. Die Farben folgen einer festen Palette nach Zeilenreihenfolge, und das Diagramm wird bei jedem Tastendruck neu gezeichnet.",
+  "intro": "Kategorien zu vergleichen ist die Paradedisziplin eines Balkendiagramms: ein Balken pro Element, die Höhe proportional zur Zahl, sodass der höchste Balken ohne Blick auf eine Achse der größte Wert ist. Tippe pro Zeile eine Beschriftung und einen Wert ein, und das Diagramm steht schon da — kein Assistent, keine Tabellenkalkulation, kein Upload. Die Balken werden als SVG in der Seite gezeichnet, bleiben bei jedem Zoom scharf und lassen sich sauber drucken. Nichts von dem, was du eingibst, verlässt den Browser.",
+  "whatIs": "Dieser Generator führt genau eine Reihe beschrifteter Werte. Jede Zeile wird zu einer senkrechten Säule: Ihre Höhe ist der Wert geteilt durch den größten Wert der Liste, der höchste Balken reicht also immer bis oben und alles andere wird dazu ins Verhältnis gesetzt. Die Zahl steht über jedem Balken, die Beschriftung unter der Achse — exakte Werte lassen sich damit ohne senkrechte Skala ablesen, denn die Achse ist nur eine Linie ohne Teilstriche. Die Farben stammen aus einer festen Palette mit zehn Farbtönen, vergeben nach Zeilenreihenfolge: Die erste Zeile ist immer blau, die elfte beginnt wieder vorn. Es gibt keinen Umschalter für die Ausrichtung, keinen gruppierten oder gestapelten Modus, keine Sortierung und kein Gitter: Die Zeilen bleiben in der eingegebenen Reihenfolge, und jede Zahlenänderung zeichnet das ganze Diagramm sofort neu. Werte müssen positiv sein: Ein negativer Wert erzeugt keinen sichtbaren Balken, weil die Höhe als Anteil am Maximum berechnet und an der Grundlinie abgeschnitten wird.",
+  "howToUse": [
+    "Trage den Kategorienamen in das Feld für die Beschriftung und die Zahl in das Wertfeld ein und drücke Hinzufügen. Die Tabelle startet bereits mit A, B, C und D.",
+    "Wiederhole das für jede Kategorie: Das Diagramm wird bei jeder Änderung neu gezeichnet, du siehst es also Zeile für Zeile entstehen.",
+    "Bearbeite eine Beschriftung oder einen Wert direkt in der Liste darunter — der Balken folgt beim Tippen — und lösche eine unnötige Zeile mit ✕.",
+    "Lies das Ergebnis ab: Die Höhe ist relativ zum größten Wert, die genaue Zahl steht über jedem Balken.",
+    "Leeren setzt die ganze Tabelle zurück. Zum Aufbewahren des Bildes nutzt du einen Screenshot oder den Druckdialog des Browsers: einen Download-Button gibt es nicht."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird die Balkenhöhe berechnet?",
+      "a": "Höhe = Wert ÷ größter Wert der Liste, auf die Zeichenfläche umgerechnet. Deshalb reicht der höchste Balken bis oben und alle anderen sind dazu proportional. Da die senkrechte Achse keine Teilstriche hat, liest du den exakten Wert an der Zahl über dem Balken ab, nicht durch Messen."
+    },
+    {
+      "q": "Kann ich auf waagerechte Balken umschalten oder zwei Reihen stapeln?",
+      "a": "Nein. Dieser Generator zeichnet eine Reihe als senkrechte Balken, in der Reihenfolge deiner Eingabe. Stapeln braucht einen zweiten Wert pro Zeile und eine zweite Farbe, diese Seite hat aber nur eine Zahlenspalte. Für einen Teil-Ganzes-Vergleich nimm den Kreisdiagramm-Generator, für einen gefüllten Verlauf den Flächendiagramm-Generator."
+    },
+    {
+      "q": "Kann ich die Farben wählen?",
+      "a": "In dieser Version nicht. Die Farben folgen einer festen Palette mit zehn Tönen nach Zeilenreihenfolge, was Diagramme gleicher Form einheitlich hält. Wenn eine Kategorie eine bestimmte Farbe haben soll, verschiebe sie an diese Position in der Liste."
+    },
+    {
+      "q": "Lässt sich das Bild herunterladen?",
+      "a": "Es gibt keinen Export-Button. Das Diagramm ist eingebettetes SVG, ein Screenshot oder das Drucken als PDF im Browser (Strg/Cmd + P) liefert also eine brauchbare Kopie."
+    },
+    {
+      "q": "Was passiert mit Null oder negativen Werten?",
+      "a": "Null zeichnet keinen Balken, nur die Zahl liegt auf der Grundlinie. Auch ein negativer Wert erzeugt keinen Balken, weil die Höhe ein Anteil am Maximum ist und die Form an der Grundlinie abgeschnitten wird. Enthalten deine Daten Negative, nutze Beträge oder verschiebe die ganze Reihe so, dass der kleinste Wert null wird."
+    }
+  ],
+  "examples": [
+    {
+      "input": "A 30, B 50, C 20, D 40 (die Standardzeilen)",
+      "calculation": "Der größte Wert ist 50, jede Höhe beträgt also Wert ÷ 50 der Zeichenfläche",
+      "result": "Vier Balken in Blau, Rot, Grün und Bernstein; B ist am höchsten und füllt die Höhe, C erreicht 40 % davon, jeder Balken trägt seine Zahl"
+    },
+    {
+      "input": "Montag 120, Dienstag 95, Mittwoch 143, Donnerstag 88",
+      "calculation": "Der größte Wert 143 setzt den Maßstab; die anderen drei werden bei 84 %, 66 % und 62 % dieser Höhe gezeichnet",
+      "result": "Mittwoch reicht bis oben, Donnerstag ist der niedrigste Balken, die Wochentage stehen unter der Achse"
+    }
+  ],
+  "keywords": [
+    "Balkendiagramm Generator",
+    "Säulendiagramm erstellen",
+    "Balkendiagramm online",
+    "Kategorien vergleichen",
+    "Balkendiagramm kostenlos"
+  ]
+}

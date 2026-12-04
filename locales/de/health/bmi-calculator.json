@@ -1,0 +1,78 @@
+{
+  "title": "BMI-Rechner",
+  "seoTitle": "Kostenloser BMI-Rechner",
+  "quickAnswer": "BMI aus Körpergröße und Gewicht in metrischen oder imperialen Einheiten berechnen und sehen, in welche Gewichtskategorie das Ergebnis fällt. Kostenlos, ohne Anmeldung, nichts wird hochgeladen.",
+  "seoDescription": "Berechnen Sie Ihren BMI in Sekunden mit unserem kostenlosen Online-Body-Mass-Index-Rechner. Unterstützt metrische und imperiale Einheiten.",
+  "seoKeywords": "BMI-Rechner",
+  "intro": "Haben Sie sich jemals auf eine Waage gestellt und sich gefragt, was diese Zahl eigentlich für Ihre Gesundheit bedeutet? Unser BMI-Rechner nimmt Ihnen das Rätselraten ab. In weniger als 30 Sekunden erfahren Sie Ihren Body-Mass-Index – eine Zahl, die angibt, ob Ihr Gewicht im gesunden Bereich für Ihre Körpergröße liegt. Keine verwirrende medizinische Fachsprache, kein Warten auf einen Arzttermin. Geben Sie einfach Ihre Größe und Ihr Gewicht ein, klicken Sie auf Berechnen und erhalten Sie sofort ein Ergebnis, das Sie in eine von vier Kategorien einordnet: Untergewicht, Normalgewicht, Übergewicht oder Adipositas. Egal, ob Sie mit dem Fitnessprogramm beginnen, Ihre Fortschritte im Laufe der Zeit verfolgen oder einfach nur neugierig sind, wo Sie stehen – dieses Tool gibt Ihnen einen klaren Ausgangspunkt. Es ist kostenlos, es ist privat – nichts wird auf unseren Servern gespeichert – und es funktioniert auf jedem Gerät. Millionen von Menschen nutzen den BMI als ersten Check – jetzt können Sie das auch tun, ganz ohne Aufwand.",
+  "whatIs": "Der BMI (Body Mass Index) ist eine einfache mathematische Formel, die der belgische Statistiker Adolphe Quetelet in den 1830er Jahren entwickelt hat. Er teilt Ihr Gewicht in Kilogramm durch das Quadrat Ihrer Körpergröße in Metern: BMI = Gewicht (kg) / Größe (m) zum Quadrat. Für imperiale Einheiten wird die Formel angepasst: BMI = [Gewicht (lb) / Größe (in) zum Quadrat] mal 703. Wenn Sie also 70 kg wiegen und 1,75 m groß sind, beträgt Ihr BMI 70 geteilt durch (1,75 mal 1,75) = 22,9 – genau im normalen Bereich.\n\nDie Weltgesundheitsorganisation (WHO) verwendet den BMI als Screening-Instrument auf Bevölkerungsebene, da er kostengünstig, nicht-invasiv ist und in großen Gruppen einigermaßen gut mit dem Körperfettanteil korreliert. Die Standardkategorien sind: unter 18,5 (Untergewicht), 18,5 bis 24,9 (Normalgewicht), 25,0 bis 29,9 (Übergewicht) und 30,0 oder mehr (Adipositas). Adipositas wird weiter unterteilt in Klasse I (30 bis 34,9), Klasse II (35 bis 39,9) und Klasse III (40 und mehr).\n\nAber hier ist die Sache – der BMI misst nicht direkt das Körperfett. Er kann nicht den Unterschied zwischen einem Pfund Muskel und einem Pfund Fett erkennen. Ein muskulöser Sportler könnte einen BMI von 27 haben und dennoch extrem schlank sein, während jemand mit einem normalen BMI von 22 möglicherweise zu viel viszerales Fett um die Organe herum trägt. Deshalb wird der BMI am besten als Ausgangspunkt verwendet, nicht als endgültiges Urteil. Kombinieren Sie ihn mit Taillenumfangsmessungen, Körperfettanteil und Blutwerten, um ein vollständigeres Bild Ihrer Stoffwechselgesundheit zu erhalten.",
+  "howToUse": [
+    "Wählen Sie Ihr bevorzugtes Einheitensystem — metrisch (Kilogramm und Zentimeter) oder imperial (Pfund und Fuß/Zoll). Der Rechner übernimmt die Umrechnung automatisch.",
+    "Geben Sie Ihre aktuelle Körpergröße ein. Für metrische Einheiten geben Sie Ihre Größe in Zentimetern ein (z.B. 175). Für imperiale Einheiten geben Sie Fuß und Zoll getrennt ein (z.B. 5 Fuß 9 Zoll).",
+    "Geben Sie Ihr aktuelles Gewicht ein. Verwenden Sie die genaueste Zahl, die Sie haben — das Gewicht am Morgen nach dem Toilettengang ist in der Regel am konsistentesten.",
+    "Klicken Sie auf die Schaltfläche 'Berechnen'. Ihre BMI-Zahl erscheint sofort zusammen mit der Kategorie, in die Sie fallen.",
+    "Lesen Sie Ihr Ergebnis und überprüfen Sie die farbcodierte Kategorie: Blau für Untergewicht, Grün für Normalgewicht, Orange für Übergewicht oder Rot für Adipositas.",
+    "Nutzen Sie das Ergebnis als Gesprächsanlass mit Ihrem Arzt oder Ihrer Ärztin, insbesondere wenn Sie außerhalb des normalen Bereichs liegen. Der BMI ist ein Screening-Instrument, keine Diagnose."
+  ],
+  "faq": [
+    {
+      "q": "Was ist ein gesunder BMI-Bereich für Erwachsene?",
+      "a": "Für die meisten Erwachsenen gilt ein BMI zwischen 18,5 und 24,9 als normaler oder gesunder Gewichtsbereich. Unter 18,5 deutet auf Untergewicht hin, was auf Nährstoffmängel oder zugrunde liegende Gesundheitsprobleme hinweisen kann. Ein BMI von 25,0 bis 29,9 fällt in die Kategorie Übergewicht, und 30,0 oder mehr wird als adipös eingestuft. Beachten Sie, dass diese Bereiche auf Bevölkerungsdurchschnitten basieren — Ihr persönlicher Idealwert kann je nach Muskelmasse, Knochendichte und ethnischer Zugehörigkeit abweichen. Beispielsweise haben einige asiatische Bevölkerungsgruppen bei niedrigeren BMIs ein höheres Gesundheitsrisiko, sodass ihr Grenzwert für Übergewicht oft bei 23 statt 25 liegt."
+    },
+    {
+      "q": "Ist der BMI für Sportler und Bodybuilder genau?",
+      "a": "Nicht wirklich — der BMI neigt dazu, den Körperfettanteil bei Menschen mit hoher Muskelmasse zu überschätzen. Ein Bodybuilder, der 1,78 m groß ist und 95 kg wiegt, hauptsächlich Muskeln, könnte einen BMI von 30,1 haben und damit in die Kategorie adipös fallen, obwohl er einen sehr niedrigen Körperfettanteil hat. Ebenso registrieren Spitzensportler in Sportarten wie Rugby, Football oder Gewichtheben auf der BMI-Skala oft als übergewichtig oder adipös, obwohl sie sich in hervorragender körperlicher Verfassung befinden. Wenn Sie sehr aktiv sind und viel Muskelmasse haben, sollten Sie neben dem BMI auch Körperfettmessgeräte, DEXA-Scans oder das Taille-Hüft-Verhältnis verwenden, um ein genaueres Bild zu erhalten."
+    },
+    {
+      "q": "Kann ich diesen BMI-Rechner für Kinder und Jugendliche verwenden?",
+      "a": "Der BMI funktioniert bei Personen unter 20 Jahren anders. Kinder und Jugendliche verwenden alters- und geschlechtsspezifische Perzentile anstelle der festen Erwachsenenkategorien. Ein BMI, der für einen 12-jährigen Jungen normal ist, könnte für einen 16-Jährigen untergewichtig sein. Der pädiatrische BMI wird auf Wachstumskurven eingetragen, um zu sehen, wo ein Kind im Vergleich zu Gleichaltrigen liegt — unter dem 5. Perzentil bedeutet Untergewicht, das 5. bis 85. Perzentil ist gesund, das 85. bis 95. Perzentil bedeutet Übergewicht, und über dem 95. Perzentil liegt Adipositas vor. Bei Kindern sollten Sie immer einen Kinderarzt oder eine Kinderärztin konsultieren, der/die den BMI im Kontext von Wachstumsmustern, Pubertätsstadium und Familiengeschichte interpretieren kann."
+    },
+    {
+      "q": "Mein BMI sagt, ich bin übergewichtig, aber ich fühle mich wohl. Sollte ich mir Sorgen machen?",
+      "a": "Der BMI ist ein Screening-Instrument, kein diagnostisches. Viele Menschen mit einem BMI im Übergewichtsbereich sind metabolisch gesund — ihr Blutdruck, Blutzucker, Cholesterin und Entzündungsmarker sind alle normal. Die Forschung zeigt jedoch, dass ein höherer BMI statistisch mit einem erhöhten Risiko für Typ-2-Diabetes, Herzerkrankungen, Schlafapnoe und bestimmte Krebsarten im Laufe der Zeit verbunden ist. Der beste Ansatz ist, das Gesamtbild zu betrachten: Taillenumfang (über 102 cm bei Männern oder 88 cm bei Frauen gibt Anlass zur Sorge), Blutwerte, Familiengeschichte und Lebensstilfaktoren. Wenn Ihr BMI erhöht ist, sollten Sie dies mit Ihrem Arzt oder Ihrer Ärztin besprechen, auch wenn Sie sich derzeit großartig fühlen."
+    },
+    {
+      "q": "Wie oft sollte ich meinen BMI überprüfen?",
+      "a": "Für die meisten Erwachsenen reicht es aus, den BMI alle paar Monate zu überprüfen. Ihr Gewicht schwankt natürlicherweise von Tag zu Tag aufgrund von Wassereinlagerungen, Nahrungsaufnahme und hormonellen Veränderungen, daher können tägliche Wiegevorgänge irreführend sein. Wenn Sie aktiv versuchen, Gewicht zu verlieren oder zuzunehmen, liefert Ihnen eine wöchentliche Überprüfung zur gleichen Tageszeit (morgens, nach dem Toilettengang, vor dem Essen) einen zuverlässigeren Trend. Schnelle Veränderungen – mehr als 2 Pfund pro Woche ohne Absicht zu verlieren oder zuzunehmen – rechtfertigen ein Gespräch mit Ihrem Arzt, da sie auf zugrunde liegende medizinische Erkrankungen hinweisen können."
+    },
+    {
+      "q": "Berücksichtigt der BMI Unterschiede in der Ethnizität?",
+      "a": "Die standardmäßigen WHO-BMI-Kategorien wurden größtenteils anhand von Daten aus weißen europäischen Populationen entwickelt, was eine bekannte Einschränkung darstellt. Die Forschung zeigt, dass Menschen asiatischer Abstammung tendenziell einen höheren Körperfettanteil bei niedrigeren BMIs haben und bereits ab einem BMI von 23 ein erhöhtes Diabetes- und Herz-Kreislauf-Risiko aufweisen. Aus diesem Grund verwenden einige Länder niedrigere Grenzwerte: In Japan beginnt Übergewicht bei 23, in China bei 24. Pazifische Inselbewohner hingegen können bei höheren BMIs mehr Muskel- und Knochenmasse haben, was bedeutet, dass die Standardgrenzwerte ihr Gesundheitsrisiko überschätzen könnten. Interpretieren Sie den BMI immer im Kontext Ihres ethnischen Hintergrunds und Ihres individuellen Gesundheitsprofils."
+    }
+  ],
+  "disclaimer": "Dieser BMI-Rechner dient nur allgemeinen Informations- und Bildungszwecken. Er ist kein Ersatz für professionelle medizinische Beratung, Diagnose oder Behandlung. Der BMI ist ein Screening-Tool mit bekannten Einschränkungen – er misst nicht direkt Körperfett, berücksichtigt nicht Muskelmasse, Knochendichte oder Fettverteilung. Konsultieren Sie immer einen qualifizierten Gesundheitsdienstleister, bevor Sie Entscheidungen über Ihr Gewicht, Ihre Ernährung oder Ihr Trainingsprogramm treffen. Wenn Ihr BMI außerhalb des normalen Bereichs liegt, suchen Sie bitte eine persönliche Beratung bei einem Arzt oder einem registrierten Ernährungsberater.",
+  "keywords": [
+    "BMI-Rechner",
+    "Body-Mass-Index",
+    "BMI-Checker",
+    "Gesundes Gewicht",
+    "Gewichtsrechner",
+    "BMI-Diagramm",
+    "BMI-Formel",
+    "Adipositas-Check",
+    "Untergewichts-Check",
+    "Fitness-Tool",
+    "Stoffwechselgesundheit",
+    "Gewichtsstatus",
+    "BMI-Kategorien",
+    "BMI-Bereiche",
+    "Körperzusammensetzung"
+  ],
+  "examples": [
+    {
+      "input": "Gewicht: 75 kg, Größe: 175 cm",
+      "calculation": "BMI=75/(1.75)²=24.5",
+      "result": "BMI=24.5 → Normal"
+    },
+    {
+      "input": "Gewicht: 60 kg, Größe: 162 cm",
+      "calculation": "BMI=60/(1.62)²=22.9",
+      "result": "BMI=22.9 → Normal"
+    },
+    {
+      "input": "Gewicht: 90 kg, Größe: 170 cm",
+      "calculation": "BMI=90/(1.7)²=31.1",
+      "result": "BMI=31.1 → Adipös"
+    }
+  ]
+}

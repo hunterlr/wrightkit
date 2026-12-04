@@ -1,0 +1,55 @@
+{
+  "title": "Square Feet to Square Meters Converter",
+  "seoTitle": "Square Feet to Square Meters — Free Converter",
+  "seoDescription": "Convert square feet to square metres and back. One square foot is 0.09290304 m², so 100 ft² is 9.29 m² and 500 ft² is 46.45 m².",
+  "seoKeywords": "square feet to square meters, sq ft to m2, convert square feet, area converter",
+  "intro": "Floor plans from the United States and the United Kingdom are quoted in square feet while most of the world rents by the square metre, which makes listing portals hard to compare. Enter a square foot figure and the square metre equivalent appears as you type. Press ⇄ Swap to convert square metres into square feet.",
+  "whatIs": "The conversion is the length factor squared: one foot is 0.3048 m, so one square foot is 0.3048² = 0.09290304 m². Multiplying the area by 0.092903 gives the square metres. A mistake worth avoiding is converting the linear size and forgetting to square it: a 10 ft by 10 ft room is 100 ft², which is 9.29 m², not 3.05 m². Results above 1 are shown to two decimals and smaller values with three significant digits, where 1 ft² reads 0.0929 m².",
+  "howToUse": [
+    "Enter the area in square feet. The default is 1.",
+    "The square metre field updates as you type; there is no submit step.",
+    "Press ⇄ Swap to convert square metres into square feet.",
+    "Copy copies the result and its unit to the clipboard.",
+    "Reset restores square feet → square metres with a value of 1."
+  ],
+  "faq": [
+    {
+      "q": "How many square metres is 1 square foot?",
+      "a": "0.0929 m². The exact value is 0.09290304, obtained by squaring 0.3048 m."
+    },
+    {
+      "q": "How big is 1000 square feet in square metres?",
+      "a": "92.9 m², which for reference is a two-bedroom flat in most European cities. Enter 1000 in the square feet field to see it."
+    },
+    {
+      "q": "Why is the result not just 0.3048 times the area?",
+      "a": "Because 0.3048 converts a length, not an area. Areas scale with the square of the length factor, so the multiplier is 0.3048² = 0.0929."
+    },
+    {
+      "q": "Can I use this for land?",
+      "a": "Yes, but land is often quoted in acres: 1 acre is 43,560 ft² or 4,046.86 m². Convert the acreage to square feet here, or use the universal unit converter, which has an Area category including acres."
+    },
+    {
+      "q": "Does the page round the numbers?",
+      "a": "Only for display: two decimals above 1 and three significant digits below. The factor itself is exact, so repeated swaps do not accumulate error."
+    }
+  ],
+  "keywords": [
+    "square feet to square meters",
+    "sq ft to m2",
+    "convert square feet to square metres",
+    "property area conversion"
+  ],
+  "examples": [
+    {
+      "input": "100 ft²",
+      "calculation": "100 × 0.092903",
+      "result": "9.29 m²"
+    },
+    {
+      "input": "500 ft²",
+      "calculation": "500 × 0.092903",
+      "result": "46.45 m²"
+    }
+  ]
+}

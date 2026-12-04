@@ -1,0 +1,83 @@
+{
+  "title": "Calculateur d'alcoolémie (BAC) - Estimation du taux sanguin",
+  "seoTitle": "Calculateur d'alcoolémie (BAC) - Estimation du taux",
+  "seoDescription": "Calculateur d'alcoolémie gratuit : estimez votre taux d'alcool à partir des verres bus, du poids et du temps, et le délai de retour à zéro.",
+  "seoKeywords": "calculateur d'alcoolémie, calculer son alcoolémie, taux d'alcool dans le sang, calculateur alcootest, combien de temps pour être sobre, vitesse de métabolisme de l'alcool, alcoolémie par nombre de verres, combien de verres puis-je boire, limite légale d'alcool au volant, calculateur après dîner, temps pour éliminer l'alcool, calculateur d'unités d'alcool, pourcentage d'alcoolémie, équation de Widmark, facteur eau corporelle, vitesse d'absorption de l'alcool, estimation avant de conduire, Widmark BAC",
+  "intro": "Un calculateur d'alcoolémie répond aux deux questions que l'on cherche vraiment à se poser en fin de soirée : combien d'alcool contient mon organisme à cet instant, et dans combien de temps cela sera-t-il éliminé. Les deux réponses sont des estimations, et comprendre pourquoi constitue justement l'intérêt de l'outil. L'alcool est éliminé presque entièrement par le foie, à un rythme assez constant d'environ 7 à 10 grammes par heure chez la plupart des adultes : le temps est donc la seule variable fiable. Rien de ce que vous faites ne l'accélère vraiment, car le café, une douche froide, un repas, l'effort physique ou une marche rapide n'agissent pratiquement pas sur le processus enzymatique hépatique qui métabolise l'éthanol. Cet outil collecte les informations nécessaires, applique l'estimation standard de Widmark ajustée à la masse corporelle, puis vous montre la courbe projetée sur les heures suivantes. Cette courbe est souvent le résultat le plus utile, car elle rend visible le rythme du métabolisme et évite de deviner. L'outil indique également le nombre de verres standard consommés, unité plus fiable qu'un verre puisque, à lui seul, un grand verre de vin peut contenir trois verres standard. Considérez le résultat comme une estimation de planification et non comme une mesure : seul un alcootest étalonné ou une analyse sanguine de laboratoire peut indiquer votre alcoolémie réelle, et pour tout ce qui touche à la conduite, au travail ou à la sécurité, vous devez toujours vous fier à cette mesure et rester très prudent.",
+  "whatIs": "L'alcoolémie désigne la concentration d'alcool dans le sang, exprimée soit en pourcentage de volume, soit en milligrammes pour 100 millilitres, et c'est la mesure principale utilisée pour évaluer l'imprégnation alcoolique. Le niveau d'alcoolémie ne provoque pas lui-même l'atteinte : ce sont l'alcool qui atteint le cerveau qui altère le jugement, le temps de réaction et la coordination. Comme cette concentration dans les tissus devance avec un léger retard la concentration sanguine, une personne qui vient de terminer de boire teste toujours un taux inférieur à celui qu'elle ressent. L'alcoolémie monte rapidement pendant la consommation, atteint généralement un pic entre 30 et 90 minutes après le dernier verre, puis redescend progressivement pendant que le foie transforme l'éthanol en acétaldéhyde puis en acétate. L'estimation standard utilise l'équation de Widmark, qui multiplie la quantité d'alcool consommée en grammes par un facteur de distribution de l'eau corporelle puis divise par le poids, avant d'appliquer une correction liée au temps écoulé depuis le dernier verre. Le facteur eau corporelle est la variable clé et elle diffère d'une personne à l'autre : il vaut typiquement environ 0,68 pour les hommes et 0,55 pour les femmes, ce qui traduit le fait que les femmes ont généralement une proportion de masse grasse plus élevée et donc moins d'eau corporelle totale par kilogramme. C'est pourquoi un même nombre de verres produit une alcoolémie plus élevée chez la plupart des femmes. Deux autres réserves importent. D'abord, aucune équation n'est fiable en dessous de 0,02 environ, où l'estimation est dominée par la variation naturelle entre individus. Ensuite, le rythme hépatique n'est pas fixe et peut ralentir pour diverses raisons : l'intervalle de sécurité à respecter est donc toujours plus long que ne le suggère l'estimation.",
+  "howToUse": [
+    "Ouvrez le calculateur d'alcoolémie dans votre navigateur. Il fonctionne localement et ne transmet aucune des informations que vous saisissez.",
+    "Saisissez votre poids corporel dans l'unité dont vous disposez, kilogrammes ou livres, puis sélectionnez votre sexe afin que le bon facteur eau corporelle soit appliqué.",
+    "Enregistrez chaque boisson consommée avec le sélecteur de verre standard, qui couvre bière, vin, spiritueux et cocktails prémixés, en ajustant le volume lorsqu'un service habituel est plus petit qu'une dose pleine.",
+    "Indiquez le temps écoulé depuis votre dernier verre. Si vous êtes encore en train de boire, mettez zéro et gardez à l'esprit que la projection suppose que vous arrêtez maintenant.",
+    "Lisez l'alcoolémie estimée ainsi que la courbe projetée pour les heures à venir, qui montre le pic et le temps estimé de retour à zéro.",
+    "Comparez l'estimation avec la limite légale applicable dans votre pays, en gardant à l'esprit que les limites varient selon les États, les régions et même la catégorie de conducteur.",
+    "Considérez ce résultat comme une simple aide à la planification et jamais comme un substitut à un appareil étalonné, et ne conduisez pas en cas de doute."
+  ],
+  "faq": [
+    {
+      "q": "Combien de temps faut-il pour être complètement sobre ?",
+      "a": "Après l'arrêt de l'alcool, le foie élimine l'alcool à un rythme assez constant d'environ 7 à 10 grammes par heure chez un adulte type, ce qui correspond à peu près à un verre standard par heure. Ce rythme ne dépend ni de la quantité bue, ni de votre condition physique, ni du désir que cela soit terminé plus vite, car les enzymes qui métabolisent l'éthanol fonctionnent à capacité fixe. Cela explique aussi pourquoi les soi-disant remèdes sont inefficaces : le café, la douche froide, l'effort, la nourriture et l'anxiété modifient votre sensation sans modifier la vitesse d'élimination hépatique. La conséquence pratique est qu'une personne dont l'alcoolémie atteint 0,08 doit compter environ quatre à cinq heures avant un retour à zéro, et une boisson plus forte ou plus élevée en pourcentage allonge encore ce délai. Comme les rythmes individuels varient, considérez toujours l'estimation comme une borne inférieure et attendez plus longtemps que ne l'indique le chiffre."
+    },
+    {
+      "q": "Pourquoi mon alcoolémie est-elle supérieure à ce que j'attendais pour ce nombre de verres ?",
+      "a": "Plusieurs explications sont courantes, et il s'agit rarement d'un simple décompte erroné. La morphologie domine, car l'alcoolémie s'exprime par unité de masse corporelle : une personne de 55 kilogrammes peut atteindre deux fois l'alcoolémie d'une personne de 110 kilogrammes après une consommation identique. Le sexe est le second facteur, car la correction standard utilise une constante d'eau corporelle d'environ 0,55 pour les femmes et 0,68 pour les hommes, ce qui traduit le fait que la plupart des femmes ont une proportion de masse grasse supérieure et donc moins d'eau pour y répartir l'alcool. L'alimentation compte également : boire à jeun accélère l'absorption et produit un pic plus élevé. La teneur en alcool est souvent sous-estimée, car un grand verre de vin ou un double de spiritueux peuvent valoir deux ou trois verres standard. Enfin, le temps écoulé est souvent sous-estimé, car le pic survient bien après le dernier verre et non pendant la consommation."
+    },
+    {
+      "q": "Puis-je accélérer le métabolisme de l'alcool pour pouvoir conduire ?",
+      "a": "Non, et il est important d'être clair : rien de ce que vous faites ne modifie ce rythme de façon significative. Le foie métabolise l'éthanol par une voie enzymatique spécifique à capacité fixe, et la caféine, l'eau froide, une douche, l'effort physique, l'alimentation, les antiacides, les vitamines et la panique laissent ce rythme pratiquement inchangé. Ce que certaines de ces interventions modifient, en revanche, c'est votre sensation subjective de vigilance, ce qui est dangereux : se sentir alerte ne signifie pas que votre alcoolémie a baissé. Un conducteur qui a pris une douche froide ou un café serré se sent souvent très bien alors que sa concentration d'alcool dans le sang reste bien au-dessus de la limite. Les seuls paramètres fiables sont le temps et la quantité consommée, et seul l'écoulement du temps fait baisser votre taux. Si vous devez conduire, la bonne décision consiste à ne pas boire auparavant, et non à essayer de dessober rapidement."
+    },
+    {
+      "q": "Qu'est-ce qu'un verre standard ?",
+      "a": "Un verre standard se définit par la quantité d'alcool pur qu'il contient et non par la taille du contenant : c'est ce qui rend les décomptes si peu fiables d'un établissement ou d'un pays à l'autre. Aux États-Unis, un verre standard correspond à 14 grammes d'alcool, soit environ 340 ml de bière à 5 %, 142 ml de vin à 12 % ou 44 ml de spiritueux à 40 %. L'Australian standard drink vaut 10 grammes, et au Royaume-Uni l'unité correspond à 10 millilitres d'alcool pur. L'écart entre ces mesures est assez large pour compter : un verre de 250 ml de vin à 14 % contient environ 28 grammes d'alcool, soit deux verres standard, tandis qu'une grande pinte de 400 ml de lager à 5 % approche les trois. Vérifiez toujours le pourcentage d'alcool et le volume plutôt que de compter les verres."
+    },
+    {
+      "q": "Pourquoi mon alcoolémie continue-t-elle d'augmenter après avoir arrêté de boire ?",
+      "a": "Parce que, pendant une période après le dernier verre, la vitesse d'absorption peut dépasser la vitesse d'élimination. Si vous avez bu régulièrement, l'alcool peut encore quitter votre estomac et votre intestin grêle plus rapidement que votre foie ne l'élimine du sang : votre concentration continue donc de monter un moment encore après la dernière boisson. Le pic se situe généralement entre 30 et 90 minutes après l'arrêt, précisément au moment où beaucoup de gens croient à tort être en dessous de la limite. C'est le fait le plus important pour quiconque envisage de conduire après avoir bu, car l'intuition courante selon laquelle on est en règle dès qu'on se sent sobre est doublement fausse : la sensation de sobriété arrive avant le pic, et repasser sous la limite exige ensuite plusieurs heures supplémentaires. Si vous devez conduire, prévoyez dès le départ un chauffeur sobre ou un taxi."
+    },
+    {
+      "q": "Quelle est la précision de cette estimation par rapport à un alcootest de police ?",
+      "a": "Correcte comme estimation, insuffisante comme mesure. Les équations de ce type comportent une erreur de quelques dixièmes de pour cent, et la marge s'élargit aux extrémités : en dessous de 0,02 environ, la variation naturelle entre individus dépasse la valeur calculée, et au-delà de 0,20 environ une estimation grossière n'a plus qu'un intérêt pratique limité. Les alcootests eux-mêmes présentent des marges d'erreur de l'ordre de 0,03 et peuvent être influencés brièvement par l'alcool résiduel présent dans la bouche, d'où les demandes de rinçage buccal ou d'attente d'une quinzaine de minutes. Une analyse sanguine de laboratoire mesure la concentration dans un prélèvement et reste la méthode de référence. Considérez le chiffre obtenu ici comme une estimation de planification pour savoir approximativement combien de temps il vous faut, jamais comme une preuve de votre aptitude à conduire, à travailler ou à manipuler un engin."
+    }
+  ],
+  "keywords": [
+    "calculateur d'alcoolémie",
+    "alcoolémie",
+    "taux d'alcool dans le sang",
+    "calculer son alcoolémie",
+    "combien de temps pour être sobre",
+    "métabolisme de l'alcool",
+    "verres standard",
+    "calculateur d'alcoolémie et poids",
+    "estimation du taux d'alcool",
+    "estimation avant de conduire",
+    "limite légale d'alcool",
+    "calculateur d'unités d'alcool",
+    "pourcentage d'alcoolémie",
+    "temps pour éliminer l'alcool",
+    "conversion verres et alcoolémie",
+    "équation de Widmark",
+    "estimation de aptitude à conduire",
+    "vitesse d'absorption de l'alcool",
+    "facteur eau corporelle",
+    "combien de verres puis-je boire"
+  ],
+  "examples": [
+    {
+      "input": "Homme 75 kg, 2 verres standard, 1 heure depuis le dernier verre",
+      "calculation": "Widmark avec un facteur eau corporelle de 0,68 et 14 g par verre standard",
+      "result": "Alcoolémie estimée ≈ 0,05 %, en baisse d'environ 0,015 % par heure"
+    },
+    {
+      "input": "Femme 60 kg, 3 verres de vin à 14 % (250 ml chacun), 1,5 heure",
+      "calculation": "Chaque verre ≈ 28 g d'alcool ; facteur eau corporelle 0,55",
+      "result": "Alcoolémie estimée ≈ 0,16 % — au-dessus de la plupart des limites légales au volant"
+    },
+    {
+      "input": "Homme 80 kg, alcoolémie estimée à 0,08 % au moment du calcul",
+      "calculation": "Vitesse d'élimination ≈ 7 à 10 g par heure, soit environ 0,015 % d'alcoolémie par heure",
+      "result": "Durée estimée pour revenir à 0,00 % ≈ 5 à 6 heures, possiblement plus"
+    }
+  ],
+  "disclaimer": "Ce calculateur d'alcoolémie fournit une estimation mathématique approximative à des fins pédagogiques et de planification uniquement. Ce n'est pas un dispositif médical, il n'est pas étalonné et il ne peut pas mesurer votre concentration réelle d'alcool dans le sang. Le métabolisme individuel varie fortement selon l'alimentation, les médicaments, la fonction hépatique, la répartition du poids et les habitudes de consommation : le chiffre réel peut donc s'écarter sensiblement de l'estimation. N'utilisez jamais cet outil pour décider si vous pouvez conduire, utiliser une machine, travailler, prendre l'air ou accomplir une quelconque activité exigeant un jugement clair, et ne vous en servez jamais comme garde-fou contre la conduite après consommation. Seul un alcootest étalonné ou une analyse sanguine de laboratoire peut établir votre concentration réelle, et la législation en vigueur dans votre pays prime toujours sur toute estimation produite ici."
+}

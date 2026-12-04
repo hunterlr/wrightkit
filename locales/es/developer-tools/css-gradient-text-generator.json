@@ -1,0 +1,72 @@
+{
+  "title": "Generador de Texto Degradado CSS",
+  "seoTitle": "Generador de Texto Degradado CSS",
+  "seoDescription": "Generador de texto degradado CSS en línea gratuito. Cree hermosos efectos de texto degradado con colores personalizados, instrucciones y vista previa",
+  "seoKeywords": "Texto degradado CSS, generador de texto degradado, efecto degradado de texto, degradado de color de texto CSS, efecto de fuente degradada, estilo de texto web",
+  "intro": "Cree impresionantes efectos de texto degradado para sus proyectos web con nuestro generador de texto Degradado CSS en línea gratuito. Esta poderosa herramienta le permite generar hermosos colores degradados personalizables aplicados al texto usando CSS puro. Ya sea que esté diseñando titulares llamativos, botones de llamada a la acción o tipografía creativa para su sitio web, este generador hace que sea increíblemente fácil lograr resultados profesionales sin escribir ningún código manualmente. Simplemente elija sus colores, ajuste la dirección y la extensión, y obtenga resultados CSS listos para la producción al instante. La herramienta admite gradientes lineales, radiales y cónicos con control total sobre las paradas de color, los ángulos y la opacidad. Perfecto para diseñadores, desarrolladores y especialistas en marketing que desean agregar un toque visual a su contenido web.",
+  "whatIs": "El Generador de texto Degradado CSS es una herramienta web especializada que crea código CSS para aplicar colores degradados a elementos de texto. A diferencia del texto de color sólido, el texto degradado realiza transiciones suaves entre dos o más colores, creando efectos visualmente llamativos que pueden elevar cualquier diseño. La herramienta genera CSS utilizando la técnica background-clip: text combinada con color: transparent, que es el método estándar entre navegadores para lograr efectos de texto degradado. Admite múltiples tipos de degradados, incluidos degradados lineales con ángulos personalizables de 0 a 360 grados, degradados radiales con opciones para formas circulares y elipses, y degradados cónicos para distribuciones de color similares a gráficos circulares. Los usuarios pueden agregar paradas de color ilimitadas, ajustar sus posiciones y controlar la dispersión general del degradado. El CSS generado incluye prefijos de proveedor para una máxima compatibilidad con el navegador, compatible con Chrome, Firefox, Safari, Edge y Opera.",
+  "howToUse": [
+    "Abra la herramienta Generador de texto Degradado CSS en su navegador web — no se requiere instalación ni cuenta.",
+    "Elija su tipo de degradado: seleccione Lineal, Radial o Cónico en el selector de tipo de degradado.",
+    "Elija sus colores degradados con el selector de color: agregue varias paradas de color haciendo clic en el botón Agregar y ajuste cada posición de parada.",
+    "Personalice la dirección del degradado arrastrando el control deslizante de ángulo o ingresando un valor de grado específico (0-360 grados) para un control preciso.",
+    "Ajuste configuraciones adicionales, como la forma, el tamaño y la posición del degradado para gradientes radiales y cónicos.",
+    "Copie el código CSS generado con el botón copiar con un clic y péguelo en su hoja de estilo."
+  ],
+  "faq": [
+    {
+      "q": "¿Es gratuito el Generador de texto Degradado CSS?",
+      "a": "Sí, esta herramienta es completamente gratuita, sin cargos ocultos, suscripciones ni límites de uso. Puede generar tantos efectos de texto degradado como necesite sin restricciones. No se requiere la creación de una cuenta, y todas las funciones están disponibles inmediatamente después de abrir la herramienta en su navegador."
+    },
+    {
+      "q": "¿Qué navegadores admiten efectos de texto degradado CSS?",
+      "a": "Los efectos de texto degradado CSS son compatibles con todos los navegadores modernos, incluidos Chrome 4+, Firefox 3.6+, Safari 4+, Edge 12+, Opera 12+ e iOS Safari 3.2+. El CSS generado incluye los prefijos de proveedor adecuados para garantizar la máxima compatibilidad. Para navegadores más antiguos, el texto volverá a tener un color sólido con gracia sin romper el diseño."
+    },
+    {
+      "q": "¿Puedo usar el CSS generado en proyectos comerciales?",
+      "a": "Absolutamente. Todo el código CSS generado por esta herramienta es de uso gratuito en proyectos personales, comerciales y empresariales sin ningún requisito de atribución. No hay restricciones de licencia; puede utilizar la salida en proyectos de clientes, aplicaciones SaaS y cualquier otro esfuerzo comercial."
+    },
+    {
+      "q": "¿Cómo hago que mi texto degradado sea accesible?",
+      "a": "Para garantizar la accesibilidad, compruebe siempre que el texto degradado mantenga un contraste suficiente con su fondo. Use una herramienta de verificación de contraste para verificar que la parte más clara de su degradado cumpla con los estándares WCAG 2.1 AA (proporción de 4.5:1 para texto normal, 3:1 para texto grande). Evite usar colores que sean demasiado similares en luminancia."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre gradientes lineales, radiales y cónicos?",
+      "a": "Gradientes lineales colores de transición a lo largo de una línea recta en un ángulo especificado. Los gradientes radiales irradian hacia afuera desde un punto central en un patrón circular o elíptico. Los degradados cónicos rotan los colores alrededor de un punto central, como una rueda de colores o un gráfico circular. Cada tipo crea un efecto visual distinto para diferentes propósitos de diseño."
+    },
+    {
+      "q": "¿Esta herramienta procesa datos en un servidor?",
+      "a": "No, todo el procesamiento ocurre completamente en su navegador usando JavaScript. No se transmiten opciones de color, configuraciones de degradado ni ningún otro dato a ningún servidor. Esto garantiza una privacidad total y significa que la herramienta funciona incluso cuando no está conectado."
+    }
+  ],
+  "keywords": [
+    "Texto degradado CSS",
+    "generador de texto degradado",
+    "efecto de degradado de texto",
+    "Color del texto CSS",
+    "fuente degradada",
+    "estilo de texto web",
+    "texto degradado de color",
+    "Clip de fondo CSS",
+    "rumbo degradado",
+    "CSS de efectos de texto",
+    "gradiente multicolor",
+    "texto degradado radial",
+    "texto degradado lineal",
+    "Diseño de texto CSS",
+    "tipografía degradada"
+  ],
+  "disclaimer": "El código CSS generado se proporciona tal cual. Pruebe siempre en los navegadores de destino antes de usarlos en producción.",
+  "examples": [
+    {
+      "input": "Linear 135deg: #667eea → #764ba2",
+      "calculation": "Define angle 135° → Interpolate between 2 colors → Apply to text",
+      "result": "background:linear-gradient(135deg,#667eea,#764ba2); -webkit-background-clip:text; color:transparent"
+    },
+    {
+      "input": "Radial circle: #f093fb 0%, #f5576c 100%",
+      "calculation": "Radial gradient from center → Color stops at 0% and 100% → Mask to text",
+      "result": "background:radial-gradient(circle,#f093fb 0%,#f5576c 100%); background-clip:text; -webkit-text-fill-color:transparent"
+    }
+  ]
+}

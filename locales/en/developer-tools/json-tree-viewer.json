@@ -1,0 +1,59 @@
+{
+  "title": "JSON Tree Viewer",
+  "intro": "Visualize, explore, and navigate JSON data structures with our free interactive tree viewer. Paste raw JSON to instantly get a collapsible, color-coded tree representation showing the hierarchy and relationships between all data elements. Whether you are debugging deeply nested API responses, exploring unfamiliar data structures, sharing JSON data with team members in a readable format, analyzing configuration file structures, or documenting JSON schemas, this viewer provides powerful features including collapsible nodes, path copying, type highlighting, breadcrumb navigation, search and filter, and expand/collapse all controls for efficient JSON exploration.",
+  "whatIs": "JSON Tree Viewer is an interactive visualization tool that transforms raw JSON data into an expandable, hierarchical tree display for intuitive exploration and analysis of complex JSON structures. When working with JSON data in API development, data analysis, or configuration management, raw JSON text is difficult to parse visually due to its nested nature, especially when objects are seven or more levels deep with arrays of objects containing their own nested structures. The tree viewer solves this by rendering the JSON as a visual node tree where: objects appear as expandable folder-like nodes showing property names as labels, arrays appear as expandable nodes showing item count, primitives (string, number, boolean, null) appear as leaf nodes with type-appropriate coloring, and nesting depth is represented visually through indentation and connecting lines. Key features include: click-to-expand/collapse individual nodes or entire subtrees, breadcrumb trail showing your current position from root, JSONPath display at the cursor position showing the exact path to the current node, type badge values showing the JavaScript type of each value, copy-on-click for values and JSONPath, search/filter across keys and values, and dark mode for comfortable viewing.",
+  "howToUse": [
+    "Paste your JSON data into the input panel, upload a .json file, or provide a URL to fetch JSON data from a remote source",
+    "Click the Parse and View button to transform the raw JSON into an interactive tree structure in the visualization panel",
+    "Expand and collapse nodes by clicking the arrow icons or double-clicking node labels to navigate through your JSON hierarchy",
+    "Use the breadcrumb path at the top to track your current position within the document structure and quickly jump back to parent levels",
+    "Use the search bar to find specific keys or values, and right-click any node to see the JSONPath expression pointing to its location in the document"
+  ],
+  "faq": [
+    {
+      "q": "What are the benefits of viewing JSON as a tree instead of formatted text?",
+      "a": "Tree view provides several advantages over formatted text for working with JSON: navigation depth is visible at a glance through indentation and connecting lines, collapsing branches lets you focus on relevant sections while hiding others (especially useful for deeply nested API responses where you only need specific data), the visual hierarchy makes parent-child relationships immediately obvious (no need to count brackets), type information is displayed through color coding and badges (strings in green, numbers in blue, booleans in purple, null in gray), and the collapsible structure lets you expand only the nodes you need to inspect rather than scrolling through hundreds of lines. Team collaboration also benefits: sharing a tree view link or screenshot communicates structure more clearly than pasting raw JSON in Slack or email."
+    },
+    {
+      "q": "Can I search and filter the tree to find specific data within large JSON documents?",
+      "a": "Yes, the tree viewer includes powerful search and filter capabilities. Search by key name finds all properties matching your query (useful for finding all price-related fields across a large API response), search by value finds all nodes containing a specific value (helpful for locating an item by ID or name), regex pattern matching enables complex searches (\\\\d{4}-\\\\d{2}-\\\\d{2} finds all ISO date strings), and path-based search uses JSONPath expressions to locate specific nodes. Filtering options include: show only strings, show only numbers, show only objects/arrays (filtering out primitives), and depth-limiting (show only the first N levels). Search results highlight matches and automatically expand the tree to make found nodes visible, with the match count shown in the search bar."
+    },
+    {
+      "q": "How can I extract the JSONPath of a specific node from the tree view?",
+      "a": "The tree viewer shows the JSONPath to any node you hover over or select. Hovering displays a tooltip with the exact JSONPath expression (like $..book[0].title), and clicking a node copies its JSONPath to your clipboard for use in code. This is particularly useful when working with large JSON documents and you need to write extraction logic — you navigate to the value you want in the tree and copy the JSONPath to paste into your code using a JSONPath library. The tool supports both dot notation and bracket notation in the generated JSONPath, and can include or exclude the recursive descent operator depending on whether you want the most specific path (deeper) or the most general path (using .. to find all matching nodes)."
+    },
+    {
+      "q": "What are the limitations on file size when viewing JSON as a tree?",
+      "a": "For JSON documents up to approximately 5MB, the tree view renders entirely in your browser with smooth performance. The viewer uses efficient DOM rendering with virtual scrolling for the visible area, so performance remains good even with thousands of nodes (only visible nodes are rendered). For documents between 5-20MB, the initial parse may take a few seconds but the tree navigation remains smooth due to lazy rendering. Documents exceeding 20MB may cause noticeable slowdown during the initial parse and render. If you encounter performance issues: use the depth limit to show only top levels initially, load the document and immediately collapse sections you do not need, or use the search function to find relevant nodes without expanding everything. For extremely large logs analysis (100MB+), consider filtering the JSON through command-line tools like jq before loading into the viewer."
+    },
+    {
+      "q": "Can I edit JSON data directly within the tree viewer?",
+      "a": "The tree viewer is primarily a read-only exploration tool designed for visualization and navigation rather than editing. However, it provides export options for different views: you can export the current expanded/collapsed state as a complete JSON text, copy individual node values to clipboard, generate JSONPath expressions for selected nodes, or download the original JSON with optional formatting. For editing, the recommended workflow is: use the tree viewer to understand the structure and locate the area you need to modify, copy the relevant JSONPath, and make your edits in the JSON editor pane or your IDE. If you need a full JSON editing experience, consider using our companion JSON Editor tool which provides inline editing with validation and formatting in a combined interface."
+    }
+  ],
+  "keywords": [
+    "json tree viewer",
+    "json viewer",
+    "json visualizer",
+    "json explorer",
+    "json tree view",
+    "json structure view",
+    "interactive json viewer",
+    "json hierarchy"
+  ],
+  "seoTitle": "JSON Tree Viewer",
+  "seoDescription": "Paste JSON, upload a file, or load a URL to explore it as a collapsible, color-coded tree that shows the hierarchy of objects and arrays at a glance.",
+  "seoKeywords": "json tree viewer",
+  "examples": [
+    {
+      "input": "JSON: {\"a\":1,\"b\":{\"c\":2,\"d\":[1,2,3]}}",
+      "calculation": "Parse depth → Render expandable nodes → Show type icons",
+      "result": "Tree: root(object)→a(number:1), b(object)→c(number:2), d(array[3])"
+    },
+    {
+      "input": "Large JSON: 5 levels deep, 20 keys",
+      "calculation": "Lazy render → Collapse beyond level 2 → Show item count",
+      "result": "Collapsible tree with expand/collapse on each node"
+    }
+  ]
+}

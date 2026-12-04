@@ -1,0 +1,78 @@
+{
+  "title": "Percentage Change Calculator",
+  "seoTitle": "Percentage Change Calculator",
+  "quickAnswer": "Find the percentage increase or decrease between two values. Enter the old and new numbers to see the change, its direction, and the ratio between them.",
+  "seeAlso": [
+    {
+      "href": "/finance/percentage-calculator/",
+      "label": "Percentage calculator"
+    },
+    {
+      "href": "/calculators/average-calculator/",
+      "label": "Average calculator"
+    }
+  ],
+  "seoDescription": "Calculate the percentage change between two values. Find the increase or decrease as a percentage of the original value.",
+  "seoKeywords": "percentage change calculator, percent change, increase decrease percentage, growth rate",
+  "intro": "Stock went from $50 to $75 — is that good? Your website traffic dropped from 10,000 to 8,000 visitors — how worried should you be? Numbers are everywhere, but raw figures don't tell the full story. Our Percentage Change Calculator instantly shows you the relative increase or decrease between any two values, expressed as a clear percentage. No more mental math errors or squinting at spreadsheets. Whether you're tracking investment returns, measuring business growth, comparing test scores, or analyzing any before-and-after scenario, this tool gives you the percentage change in a single click.",
+  "whatIs": "A Percentage Change Calculator computes the relative difference between an original value and a new value, expressed as a percentage. The formula is straightforward: ((New Value - Old Value) / Old Value) * 100. A positive result indicates an increase, while a negative result indicates a decrease. This measure is fundamental in finance (stock price changes, revenue growth), science (experimental results vs. control), economics (inflation rates, unemployment changes), and everyday life (price changes, weight loss progress). Unlike absolute difference, percentage change provides context — a $10 increase on a $20 item is a 50% change, while a $10 increase on a $1000 item is only 1%. This context makes percentage change one of the most useful metrics for comparison. When analyzing data over time, percentage change is preferred over absolute change because it normalizes differences in scale, enabling fair comparisons across datasets of vastly different magnitudes.",
+  "formula": [
+    "Change = (new − old) ÷ |old| × 100%",
+    "Ratio = new ÷ old"
+  ],
+  "howToUse": [
+    "Enter the original (starting) value in the first input field",
+    "Enter the new (ending) value in the second input field",
+    "Click the Calculate button or let the tool process automatically",
+    "Read the percentage change result — positive means increase, negative means decrease",
+    "Use the reset button to clear both fields and start a new calculation",
+    "For multiple comparisons, record each result and compare the percentage changes across different datasets"
+  ],
+  "faq": [
+    {
+      "q": "What's the difference between percentage change and percentage difference?",
+      "a": "Percentage change measures the difference relative to the original value and implies direction (increase or decrease from a starting point). Percentage difference treats both values symmetrically — it divides the absolute difference by the average of the two values, giving a result that doesn't depend on which value is 'original.' Use percentage change when you have a clear before-and-after scenario, and percentage difference when comparing two values of equal standing."
+    },
+    {
+      "q": "Can the result be more than 100%?",
+      "a": "Absolutely. A percentage change over 100% means the new value is more than double the original. For example, if your salary goes from $40,000 to $100,000, that's a 150% increase. Similarly, a change of -100% means the value dropped to zero (a complete loss), and anything beyond -100% would mean the value went negative, which is possible in contexts like profit/loss or temperature changes."
+    },
+    {
+      "q": "What happens if my original value is zero?",
+      "a": "Percentage change is mathematically undefined when the original value is zero, because you'd be dividing by zero. In this case, the calculator will indicate that the calculation is not possible. If you need to express growth from zero, consider using absolute change instead, or set a small baseline value. In business contexts, growth from zero revenue is often described qualitatively ('from zero to X') rather than as a percentage."
+    },
+    {
+      "q": "How do I calculate percentage change over multiple periods?",
+      "a": "For multiple periods, you have two options. Simple total percentage change compares the final value to the initial value across the entire period. Compound growth rate (CAGR) calculates the average annual growth rate that would take you from the initial to the final value. For example, if a stock goes from $100 to $200 over 5 years, the total change is 100%, but the CAGR is approximately 14.9% per year. The Percentage Change Calculator handles the simple total change; for CAGR, you'd need a compound growth calculator."
+    },
+    {
+      "q": "Is a 50% decrease followed by a 50% increase a break-even?",
+      "a": "No, this is a common misconception. A 50% decrease followed by a 50% increase actually results in a net loss. Here's why: if you start with $100, a 50% decrease brings you to $50. Then a 50% increase on $50 is only $25, bringing you to $75 — a net loss of 25%. This asymmetry occurs because the percentage is applied to different base values each time. To reverse a 50% decrease, you actually need a 100% increase."
+    }
+  ],
+  "disclaimer": "This calculator provides mathematical results for informational purposes. Verify critical calculations independently.",
+  "keywords": [
+    "percentage change calculator",
+    "percent change",
+    "increase decrease percentage",
+    "relative change",
+    "growth rate calculator",
+    "price change percentage",
+    "percentage increase",
+    "percentage decrease",
+    "free online tool",
+    "calculator",
+    "converter",
+    "utility",
+    "value change rate",
+    "profit loss percent",
+    "comparative growth tool"
+  ],
+  "examples": [
+    {
+      "input": "Old value: 50; new value: 75",
+      "calculation": "(75 − 50) ÷ 50 × 100 = 50",
+      "result": "50% increase; ratio 1.5"
+    }
+  ]
+}

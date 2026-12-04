@@ -1,0 +1,65 @@
+{
+  "title": "Tailwind CSS 在线调试工具",
+  "seoTitle": "Tailwind CSS 在线调试工具 — 实时预览与代码导出",
+  "seoDescription": "免费在线Tailwind CSS Playground。实时编辑Tailwind类名，即时预览效果，导出HTML代码。",
+  "seoKeywords": [
+    "Tailwind CSS",
+    "Tailwind Playground",
+    "CSS框架",
+    "在线编辑器",
+    "Tailwind工具"
+  ],
+  "intro": "使用我们的免费在线Tailwind游乐场实时试验Tailwind CSS实用类。无论您是初次学习Tailwind的初学者、原型设计新组件的经验丰富的开发人员、还是探索响应式设计选项的设计师，这个交互式编辑器让您编写带有Tailwind类的HTML并即时查看结果。无需构建过程、无需配置文件、无需安装——只需开始编码，看着您的设计栩栩如生。游乐场包括所有Tailwind CSS实用类，支持自定义配置、响应式断点预览和深色模式切换。导出您完成的HTML和Tailwind代码以供项目使用，或通过唯一URL与他人分享您的创作。",
+  "whatIs": "Tailwind游乐场是一种交互式开发环境，您可以在其中编写和预览使用Tailwind CSS实用类设置样式的HTML标记，并实时查看结果。Tailwind CSS是一个实用优先的CSS框架，为布局、间距、排版、颜色、边框、阴影等提供数千个单一用途的实用类。您无需编写自定义CSS，而是通过将实用类直接应用于HTML元素来组合设计。这种方法加速了开发，强制设计一致性并消除了CSS膨胀。我们的免费在线Tailwind游乐场提供分屏界面，一侧是代码编辑器，另一侧是实时预览。当您键入HTML和Tailwind类时，预览会即时更新，无需任何编译步骤。关键功能包括支持所有Tailwind CSS实用类（flexbox、网格、间距、颜色、排版、动画等）、响应式断点指示器（sm、md、lg、xl、2xl）、用于测试两种主题的深色模式切换、侧边栏内置的类参考指南，以及用于干净HTML输出的导出选项。该工具非常适合学习Tailwind、原型设计组件、测试响应式布局和共享代码示例。",
+  "howToUse": [
+    "开始在代码编辑器面板中键入HTML标记。游乐场支持标准HTML元素和属性。",
+    "向HTML元素添加Tailwind CSS实用类以设置它们的样式。常见类包括flex、grid、p-4、m-2、text-center、rounded-lg和bg-blue-500。",
+    "观察实时预览在您修改HTML和Tailwind类时即时更新。无需编译或刷新。",
+    "使用响应式预览控件在不同断点（移动、平板、桌面和超大屏幕）测试您的设计。",
+    "切换深色模式以验证您的设计在浅色和深色主题中都能正常工作，然后导出或共享您完成的代码。"
+  ],
+  "faq": [
+    {
+      "q": "什么是Tailwind CSS？",
+      "a": "Tailwind CSS是由Adam Wathan创建并于2017年首次发布的实用优先CSS框架。与提供预构建组件的Bootstrap等传统CSS框架不同，Tailwind提供数千个低级实用类，您可以直接在HTML中组合构建自定义设计。这种实用优先的方法使您能够完全控制设计，无需编写自定义CSS，同时通过配置的设计系统保持一致性。Tailwind已成为Web开发社区中最受欢迎的CSS框架之一。"
+    },
+    {
+      "q": "使用此游乐场需要安装什么吗？",
+      "a": "不，完全不需要。我们的Tailwind游乐场完全基于浏览器，无需安装、构建工具或配置。Tailwind CSS引擎使用JavaScript直接在浏览器中运行，因此所有样式都会即时应用，无需任何编译步骤。只需在浏览器中打开工具并开始编码。这种零设置方法使其非常适合快速实验、学习练习和原型设计想法，而无需承诺完整的项目设置。"
+    },
+    {
+      "q": "可以使用自定义Tailwind配置吗？",
+      "a": "是的，游乐场允许您自定义Tailwind配置以扩展默认主题。您可以添加自定义颜色、间距值、字体、断点和其他设计令牌，以匹配项目的设计系统。自定义配置允许您在实际项目中实现之前测试特定品牌颜色、间距比例或排版设置在实践中的效果。自定义配置存储在浏览器中，因此它在跨会话中持续存在，不会影响其他用户。"
+    },
+    {
+      "q": "Tailwind中的响应式断点如何工作？",
+      "a": "Tailwind使用移动优先的响应式设计系统，具有五个默认断点：sm(640px)、md(768px)、lg(1024px)、xl(1280px)和2xl(1536px)。要将样式应用于特定断点，您在实用类名称前加上断点名称，后跟冒号。例如，md:text-center在中等断点及以上应用文本居中，而lg:p-8在大型断点及以上应用较大填充。没有前缀的类适用于从移动端开始的所有断点。"
+    },
+    {
+      "q": "可以从游乐场导出代码吗？",
+      "a": "是的，您可以通过多种方式导出代码。您可以复制带有Tailwind类的完整HTML以粘贴到项目中，将代码下载为HTML文件，或生成唯一的共享URL，保留当前代码以便与同事分享或在社交媒体上分享。导出的代码包括重建设计所需的所有HTML标记和Tailwind类名称。请注意，要在生产项目中使用导出的代码，您需要在构建过程中设置Tailwind CSS以生成相应的样式。"
+    }
+  ],
+  "keywords": [
+    "Tailwind CSS",
+    "Tailwind Playground",
+    "CSS框架",
+    "在线编辑器",
+    "Tailwind工具",
+    "前端开发",
+    "CSS工具",
+    "响应式设计"
+  ],
+  "examples": [
+    {
+      "input": "类名: bg-blue-500 text-white p-4 rounded-lg shadow-xl",
+      "calculation": "解析Tailwind工具类 → 映射到CSS → 实时渲染",
+      "result": "蓝色背景, 白色文字, 16px内边距, 8px圆角, 大阴影"
+    },
+    {
+      "input": "响应式: md:flex md:items-center md:justify-between",
+      "calculation": "应用@media(min-width:768px) → 中屏+弹性布局",
+      "result": "移动端堆叠, 平板+水平flex"
+    }
+  ]
+}

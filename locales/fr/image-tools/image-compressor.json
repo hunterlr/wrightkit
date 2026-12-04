@@ -1,0 +1,55 @@
+{
+  "title": "Compresseur d'Images",
+  "seoTitle": "Compresseur d'Images",
+  "seoDescription": "Compresseur d'images en ligne gratuit-réduisez instantanément la taille des fichiers JPEG, PNG et WebP. Qualité réglable, 100% côté navigateur.",
+  "seoKeywords": "compresseur d'image, compresser l'image, réduire la taille de l'image, compresseur JPEG, compresseur PNG, WebP, API Canvas",
+  "intro": "Compressez des images instantanément avec notre compresseur d'images en ligne gratuit. Réduisez la taille du fichier tout en maintenant la qualité à l'aide de niveaux de compression réglables. Prend en charge les formats JPEG, PNG et WebP. Parfait pour l'optimisation Web, les pièces jointes aux e-mails et les téléchargements sur les réseaux sociaux. Tout le traitement se fait localement dans votre navigateur.",
+  "whatIs": "Image Compressor est un outil basé sur un navigateur qui réduit la taille du fichier image en ajustant le paramètre de qualité de compression. Il utilise l'API Canvas pour décoder les images et les réencoder avec des paramètres de qualité inférieurs, produisant des fichiers nettement plus petits. Des taux de compression plus élevés produisent des fichiers plus petits mais peuvent introduire des artefacts visibles. L'outil prend en charge les formats de sortie JPEG, PNG et WebP.",
+  "howToUse": [
+    "Ouvrez le compresseur d'images dans votre navigateur.",
+    "Téléchargez votre image en cliquant sur la zone de téléchargement ou en glissant-déposant un fichier.",
+    "Ajustez le curseur de qualité de compression (0-100%) pour équilibrer la qualité et la taille du fichier.",
+    "Prévisualisez le résultat compressé et comparez la réduction de la taille du fichier.",
+    "Téléchargez l'image compressée dans votre format préféré (JPEG, PNG ou WebP)."
+  ],
+  "faq": [
+    {
+      "q": "Le compresseur d'image est-il gratuit?",
+      "a": "Oui, entièrement gratuit et sans limites. Tout le traitement se fait localement."
+    },
+    {
+      "q": "Quels formats sont pris en charge?",
+      "a": "JPEG, PNG et WebP pour l'entrée et la sortie."
+    },
+    {
+      "q": "La compression réduira-t-elle la qualité?",
+      "a": "À des niveaux modérés (70-85%), la différence de qualité est souvent imperceptible tout en réalisant une réduction de taille de 50-80%."
+    },
+    {
+      "q": "Mes données sont-elles privées?",
+      "a": "Absolument. Tout le traitement est local dans votre navigateur."
+    }
+  ],
+  "keywords": [
+    "compresseur d'images",
+    "compresser des images",
+    "réduire la taille de l'image",
+    "optimiser les images",
+    "compression d'image",
+    "réduire les photos",
+    "compresseur photo",
+    "outil d'image en ligne"
+  ],
+  "examples": [
+    {
+      "input": "L'Image: photo.jpg (4.5 MB → 80% qualité)",
+      "calculation": "Compresser avec qualité 80%",
+      "result": "photo-compressed.jpg (1.2 MB, -73%)"
+    },
+    {
+      "input": "L'Image: banner.png (2.0 MB → 60% qualité)",
+      "calculation": "Compresser avec qualité 60%",
+      "result": "banner-compressed.png (640 KB, -68%)"
+    }
+  ]
+}

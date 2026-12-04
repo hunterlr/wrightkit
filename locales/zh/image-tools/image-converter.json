@@ -1,0 +1,50 @@
+{
+  "title": "图片格式转换",
+  "seoTitle": "图片格式转换",
+  "seoDescription": "免费在线图片格式转换工具——即时在 JPEG、PNG、WebP、BMP 格式之间转换。批量转换。",
+  "seoKeywords": "图片格式转换, 转换图片, 格式转换, JPEG转PNG, PNG转WebP, Canvas API",
+  "intro": "使用我们的在线图片格式转换工具在 JPEG、PNG、WebP 和 BMP 格式之间转换图片。批量转换多个文件并即时下载。所有处理均在浏览器本地完成。",
+  "whatIs": "图片格式转换工具使用 Canvas API 在 JPEG（有损，照片）、PNG（无损，透明度）、WebP（现代压缩）和 BMP（无压缩）之间转换图片。",
+  "howToUse": [
+    "在浏览器中打开图片格式转换工具。",
+    "上传一张或多张图片。",
+    "选择目标输出格式（JPEG、PNG、WebP、BMP）。",
+    "调整 JPEG/WebP 的质量。",
+    "下载转换后的图片。"
+  ],
+  "faq": [
+    {
+      "q": "应该选择哪种格式？",
+      "a": "JPEG 适合照片，PNG 适合透明度/图形，WebP 适合网页压缩。"
+    },
+    {
+      "q": "质量会降低吗？",
+      "a": "PNG/BMP 保持质量。JPEG/WebP 可能根据设置降低质量。"
+    },
+    {
+      "q": "可以批量转换吗？",
+      "a": "可以，一次上传多张图片。"
+    }
+  ],
+  "keywords": [
+    "图片格式转换",
+    "转换图片",
+    "格式转换",
+    "JPEG转PNG",
+    "PNG转WebP",
+    "图片格式工具",
+    "在线图片工具"
+  ],
+  "examples": [
+    {
+      "input": "图片：logo.svg（矢量图）",
+      "calculation": "转换 SVG → PNG (1024px)",
+      "result": "logo.png (PNG，透明背景)"
+    },
+    {
+      "input": "图片：photo.heic（来自 iPhone）",
+      "calculation": "转换 HEIC → JPEG",
+      "result": "photo.jpg (JPEG、85% 画质)"
+    }
+  ]
+}

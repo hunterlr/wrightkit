@@ -1,0 +1,85 @@
+{
+  "title": "Recadrage d'Image",
+  "seoTitle": "Recadrage d'Image",
+  "seoDescription": "Recadrez une image sur un rectangle exact en pixels : saisissez X, Y, largeur et hauteur, vérifiez l'aperçu puis téléchargez un PNG. Sans envoi du fichier.",
+  "seoKeywords": "recadrage d'image, recadrer une image, recadrage de photo, outil de recadrage, API de canevas",
+  "intro": "Ce recadreur prend un autre chemin : au lieu de tracer un cadre à la souris, vous saisissez quatre nombres — X et Y du coin supérieur gauche, puis la largeur et la hauteur, en pixels. C'est pratique quand vous savez déjà quelle zone vous voulez : transformer une capture de 1920×1080 en carré de 1080×1080, ou isoler un tableau dans une page scannée. L'image est traitée dans le navigateur, elle n'est jamais envoyée.",
+  "whatIs": "En interne, c'est l'appel classique à drawImage avec neuf arguments : drawImage(image, sx, sy, sw, sh, 0, 0, sw, sh). Les quatre premiers décrivent le rectangle source, les quatre derniers le canevas de destination ; comme ils sont identiques, aucun redimensionnement n'a lieu : un pixel source donne un pixel de sortie. L'origine est le coin supérieur gauche, X va vers la droite et Y vers le bas, l'unité est le pixel de l'image d'origine. Après le chargement, les quatre champs sont préremplis avec X=0, Y=0 et la largeur et la hauteur complètes : télécharger sans rien toucher renvoie donc un PNG de la taille de l'original. Les deux boutons ne font pas la même chose : Preview se contente d'afficher le résultat dans la page, Download fabrique réellement le fichier, nommé cropped_votrefichier.png. L'aperçu ne remplace jamais l'original et ne modifie pas les nombres saisis. Ce qu'il n'a pas : pas de cadre à tracer, pas de poignées dans les coins ; pas de verrouillage de ratio, donc pour un carré il faut saisir la même valeur en largeur et en hauteur ; pas de rotation ; pas de bouton annuler — pour revenir à l'image entière, rechargez le fichier ou ressaisissez les dimensions d'origine. Les valeurs ne sont pas ramenées dans les limites de l'image : si X ou Y tombe en dehors, ou si la largeur et la hauteur dépassent la source, le canevas est quand même créé à la taille demandée et la partie qui dépasse reste transparente. Regardez l'aperçu avant de télécharger plutôt que de découvrir une bande transparente après coup. La sortie est toujours en PNG, si bien que découper une petite zone dans un JPEG peut produire un fichier plus lourd que l'original ; passez le résultat dans le compresseur d'images si le poids compte.",
+  "howToUse": [
+    "Chargez une image : les quatre champs se remplissent avec X=0, Y=0 et la largeur et la hauteur d'origine.",
+    "Décidez quelle zone garder et saisissez son coin supérieur gauche dans X et Y, mesurés depuis le coin supérieur gauche de l'image.",
+    "Saisissez la largeur et la hauteur de cette zone dans Width et Height, en pixels.",
+    "Cliquez sur Preview pour voir le résultat dans la page ; s'il ne convient pas, modifiez les nombres et recliquez.",
+    "Cliquez sur Download pour enregistrer cropped_votrefichier.png.",
+    "Pour repartir de l'image entière, rechargez le fichier : les valeurs par défaut reviennent."
+  ],
+  "seeAlso": [
+    { "href": "/fr/image-tools/image-watermark/", "label": "Ajouter un filigrane" },
+    { "href": "/fr/image-tools/image-resizer/", "label": "Redimensionner une image" },
+    { "href": "/fr/image-tools/image-converter/", "label": "Convertir le format" },
+    { "href": "/fr/image-tools/image-flip-rotate/", "label": "Pivoter ou retourner une image" }
+  ],
+  "faq": [
+    {
+      "q": "Peut-on tracer un cadre à la souris pour choisir la zone ?",
+      "a": "Non. Cette version propose quatre champs numériques, sans cadre ni poignées. Saisir des coordonnées est plus rapide quand on les connaît et franchement pénible quand on ne les connaît pas."
+    },
+    {
+      "q": "Peut-on verrouiller un ratio 1:1 ou 16:9 ?",
+      "a": "Il n'y a pas de verrouillage de ratio. Pour un carré, saisissez la même valeur en largeur et en hauteur ; pour du 16:9, calculez les valeurs vous-même."
+    },
+    {
+      "q": "Pourquoi la sortie est-elle toujours en PNG ?",
+      "a": "Parce que le téléchargement passe par l'encodeur PNG du canevas. Découper une petite zone d'un JPEG peut donner un PNG plus lourd que l'original ; dans ce cas, repassez-le dans le compresseur."
+    },
+    {
+      "q": "Que se passe-t-il si les valeurs dépassent l'image ?",
+      "a": "Le canevas est malgré tout créé à la taille indiquée et tout ce qui sort de l'original reste transparent. Rien n'est refusé ni corrigé, donc vérifiez l'aperçu avant de télécharger."
+    },
+    {
+      "q": "Y a-t-il un bouton annuler ?",
+      "a": "Pas de bouton annuler. Vous pouvez ressaisir les nombres à tout moment, et recharger le fichier restaure les valeurs de l'image entière."
+    },
+    {
+      "q": "D'où partent X et Y ?",
+      "a": "Du coin supérieur gauche de l'image, X vers la droite et Y vers le bas, en pixels de la résolution d'origine."
+    },
+    {
+      "q": "Le recadrage change-t-il la résolution ?",
+      "a": "Non. Un pixel source correspond à un pixel de sortie, sans redimensionnement. Pour changer aussi la taille, utilisez le redimensionneur."
+    },
+    {
+      "q": "Peut-on recadrer plusieurs images d'un coup ?",
+      "a": "Non, une à la fois. Il n'y a pas de file de traitement par lots."
+    },
+    {
+      "q": "Le fichier d'origine est-il modifié ?",
+      "a": "Non. Le fichier chargé reste intact ; le téléchargement est un nouveau fichier."
+    }
+  ],
+  "examples": [
+    {
+      "input": "Capture de 1920×1080, carré de 1080×1080 souhaité",
+      "calculation": "X=420, Y=0, largeur=1080, hauteur=1080",
+      "result": "cropped_capture.png, 1080×1080"
+    },
+    {
+      "input": "Image de 800×600, zone de 400×300 en haut à gauche",
+      "calculation": "X=0, Y=0, largeur=400, hauteur=300",
+      "result": "cropped_photo.png, 400×300"
+    },
+    {
+      "input": "Image de 300×200, largeur saisie à 500 par erreur",
+      "calculation": "X=0, Y=0, largeur=500, hauteur=200",
+      "result": "sortie de 500×200 avec une bande transparente à droite"
+    }
+  ],
+  "keywords": [
+    "recadrage d'image",
+    "recadrer une image",
+    "recadrage de photo",
+    "recadrer une photo en ligne",
+    "outil de recadrage",
+    "outil d'image en ligne"
+  ]
+}

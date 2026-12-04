@@ -1,0 +1,69 @@
+{
+  "title": "Formateador SQL",
+  "seoTitle": "Formateador SQL",
+  "seoDescription": "Formatee y embellezca las consultas SQL al instante. Soporte para MySQL, PostgreSQL, SQL Server y más. Formateador SQL en línea gratuito.",
+  "seoKeywords": "formateador sql, embellecedor sql, formato de consulta sql, embellecedor sql, sangría sql, sql ordenado, formateador de código sql",
+  "intro": "Transforme consultas SQL desordenadas e ilegibles en código limpio y bien formateado con nuestro formateador SQL en línea gratuito. Ya sea que esté depurando una consulta compleja, compartiendo SQL con su equipo, limpiando scripts de bases de datos heredadas o preparando consultas para documentación, el formateo instantáneo facilita la lectura y el mantenimiento de su código. La herramienta admite todos los principales dialectos SQL, incluidos MySQL, PostgreSQL, SQLite, SQL Server, Oracle y SQL estándar. Personalice la sangría, el uso de mayúsculas y minúsculas para palabras clave e identificadores, saltos de línea y otras opciones de formato para que coincidan con los estándares de codificación de su equipo. Pegue su SQL sin formato y obtenga un resultado perfectamente formateado en segundos. El formateador maneja subconsultas anidadas, uniones complejas, declaraciones de CASOS, funciones de ventana y todas las construcciones SQL comunes.",
+  "whatIs": "Un formateador SQL es una herramienta de desarrollo que toma código SQL sin formato y sin formato y lo transforma en un formato limpio, legible y de estilo consistente. Las consultas SQL a menudo se vuelven difíciles de leer cuando se escriben rápidamente o cuando son modificadas por varios desarrolladores con diferentes hábitos de formato. Un buen formateador SQL aplica reglas consistentes para sangría y saltos de línea, capitalización de palabras clave SQL versus identificadores, espaciado alrededor de operadores y comas, alineación de cláusulas JOIN y WHERE, y anidación adecuada de subconsultas y paréntesis. Nuestro formateador SQL en línea gratuito va más allá del formato básico al admitir múltiples dialectos SQL (MySQL, PostgreSQL, SQLite, SQL Server, Oracle y ANSI SQL), y ofrece opciones de personalización para el tamaño de sangría, la carcasa de palabras clave y la carcasa del identificador. Maneja consultas complejas con subconsultas anidadas, expresiones de tabla comunes (CTE), funciones de ventana, expresiones de CASOS y concatenaciones de cadenas. La herramienta se ejecuta completamente en su navegador, por lo que su código SQL nunca se envía a ningún servidor, lo que es ideal para formatear consultas que contienen datos confidenciales o información de esquema patentada.",
+  "howToUse": [
+    "Pegue su consulta SQL sin formato en el área de entrada. El formateador maneja SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, DROP y todas las sentencias SQL comunes.",
+    "Seleccione su dialecto SQL de las opciones disponibles, incluidos MySQL, PostgreSQL, SQLite, SQL Server, Oracle o SQL estándar ANSI.",
+    "Personalice las opciones de formato, como el tamaño de la sangría, si desea poner palabras clave SQL en mayúscula y cómo manejar el uso de mayúsculas en el identificador.",
+    "Haga clic en el botón Formato para transformar instantáneamente su SQL en código limpio y de estilo consistente con la sangría adecuada.",
+    "Copie la salida SQL formateada con el botón Copiar o descárguela como .archivo sql para usar en sus herramientas de administración de bases de datos."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué dialectos SQL son compatibles?",
+      "a": "Nuestro formateador SQL admite todos los principales dialectos de bases de datos, incluidos MySQL, PostgreSQL, SQLite, Microsoft SQL Server, Oracle Database y ANSI SQL estándar. Cada dialecto tiene sus propias variaciones sintácticas y palabras clave únicas, y el formateador se ajusta en consecuencia. Si no está seguro de qué dialecto elegir, la opción SQL estándar ANSI funciona bien para la mayoría de las consultas, ya que sigue el estándar SQL universal que admiten todas las bases de datos como mínimo."
+    },
+    {
+      "q": "¿El formateador valida mi sintaxis SQL?",
+      "a": "El propósito principal de esta herramienta es el formato, no la validación. Sin embargo, detecta muchos problemas de sintaxis comunes y le advertirá si encuentra problemas al formatear. Para una validación de sintaxis completa, use el analizador integrado de su base de datos o un linter SQL dedicado. Dicho esto, la detección de errores del formateador puede ayudarlo a detectar palabras clave faltantes, paréntesis no coincidentes y otros problemas estructurales en sus consultas."
+    },
+    {
+      "q": "¿Puedo formatear consultas SQL muy largas?",
+      "a": "Sí, el formateador puede manejar consultas SQL de prácticamente cualquier longitud, desde simples declaraciones de una sola línea hasta complejos scripts de varias páginas con cientos de líneas. La herramienta está optimizada para el rendimiento y puede formatear incluso consultas largas en una fracción de segundo porque todo el procesamiento se realiza localmente en su navegador. No hay límite de procesamiento del lado del servidor, por lo que la única restricción práctica es la memoria disponible de su navegador para archivos extremadamente grandes."
+    },
+    {
+      "q": "¿Mi código SQL se mantiene privado?",
+      "a": "Sí, absolutamente. Todo el formateo se realiza localmente dentro de su navegador usando JavaScript. Su código SQL nunca se transmite a ningún servidor, se almacena en ninguna base de datos ni se registra de ninguna manera. Puede verificar esto verificando la actividad de red de su navegador mientras usa la herramienta; no salen datos de su dispositivo. Esto hace que sea completamente seguro usarlo para formatear consultas que contienen estructuras de tablas confidenciales, lógica comercial o datos personales."
+    },
+    {
+      "q": "¿Puedo personalizar el estilo de formato?",
+      "a": "Sí, el formateador ofrece varias opciones de personalización para que coincida con su estilo de codificación preferido. Puede ajustar el tamaño de sangría( número de espacios o tabulaciones), elegir si las palabras clave SQL aparecen en mayúsculas o minúsculas, controlar cómo se escriben los identificadores (nombres de tablas y columnas) y configurar otras preferencias de formato. Estos ajustes se guardan localmente, por lo que no es necesario volver a configurarlos cada vez que utilice la herramienta. El formateador recuerda sus preferencias para una experiencia consistente en todas las sesiones."
+    }
+  ],
+  "keywords": [
+    "formateador sql",
+    "embellecedor sql",
+    "formato sql",
+    "prettifier sql",
+    "formateador de consultas sql",
+    "sangría sql",
+    "sql ordenado",
+    "formateador mysql",
+    "formateador de postgresql",
+    "formateador de sql server",
+    "formato sql de oracle",
+    "embellecer el código sql",
+    "herramienta de formato sql",
+    "formatear sql en línea",
+    "embellecedor de consultas sql",
+    "formato de consulta de base de datos",
+    "herramientas de desarrollo sql",
+    "herramientas sql en línea"
+  ],
+  "examples": [
+    {
+      "input": "SQL: SELECT id,name FROM users WHERE active=1 ORDER BY name",
+      "calculation": "Tokenize keywords → Capitalize → Indent clauses → Align",
+      "result": "SELECT id, name\\nFROM users\\nWHERE active = 1\\nORDER BY name"
+    },
+    {
+      "input": "Subquery: SELECT * FROM (SELECT id FROM t) sub",
+      "calculation": "Identify nesting → Increase indent → Format inner query",
+      "result": "SELECT *\\nFROM (\\n  SELECT id\\n  FROM t\\n) sub"
+    }
+  ]
+}

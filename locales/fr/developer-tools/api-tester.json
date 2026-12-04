@@ -1,0 +1,61 @@
+{
+  "title": "Testeur d'API",
+  "intro": "API Tester est un outil gratuit basé sur un navigateur qui vous permet d'envoyer des requêtes HTTP à n'importe quel point de terminaison d'API REST sans installer de logiciel. Que vous déboguiez un service backend, vérifiiez une API tierce ou prototypiez une intégration de webhook, cet outil vous donne un contrôle total sur la requête — URL, méthode, en — têtes, paramètres de requête, corps de la requête et authentification-le tout à partir d'un interface Web épurée. La réponse revient avec le code d'état HTTP complet, les en-têtes de réponse et le contenu du corps affichés dans une vue formatée et facile à lire. Il prend en charge toutes les méthodes HTTP courantes, y compris GET, POST, PUT, PATCH, DELETE, HEAD et OPTIONS. Vous pouvez envoyer des données au format JSON, XML, données de formulaire ou texte brut, et même basculer entre les thèmes clairs et sombres pour les sessions de débogage de fin de soirée. Aucun compte requis, aucune donnée stockée sur nos serveurs — tout s'exécute côté client dans votre navigateur pour plus de confidentialité et de rapidité.",
+  "whatIs": "API Tester est un client HTTP basé sur le Web qui imite les fonctionnalités de base d'outils tels que Postman ou Insomnia, mais s'exécute entièrement dans votre navigateur. Vous n'avez pas besoin de télécharger quoi que ce soit ou de créer un compte.\n\nDans le développement Web moderne, tester les API est une routine quotidienne. Vous devrez peut-être vérifier que votre point de terminaison d'authentification renvoie le JSON correct, vérifier si l'API d'un partenaire répond ou itérer rapidement pendant le développement sans configurer un environnement de test local.\n\nCet outil prend en charge toutes les méthodes HTTP:\n- GET: récupérer des données à partir d'un point de terminaison\n- POST: soumettre des données pour créer des ressources\n- PUT: remplacer les ressources existantes\n- PATCH: mise à jour partielle des ressources\n- SUPPRIMER: supprimer des ressources\n- HEAD: récupérer uniquement les en-têtes\n- OPTIONS: découvrez les méthodes autorisées\n\nVous pouvez personnaliser les en-têtes (Type de contenu, Autorisation, en-têtes personnalisés), ajouter des paramètres de requête, définir des délais d'attente de requête et basculer entre les formats de corps de requête (JSON, XML, form-urlencoded, texte brut, binaire brut). Le panneau de réponse vous montre le code d'état HTTP avec un codage couleur (vert pour 2xx, jaune pour 3xx, rouge pour 4xx/5xx), le temps de réponse en millisecondes, la taille de la réponse et les en-têtes complets.\n\nExemple de corps de publication JSON:\n{\n  \"nom d'utilisateur\": \"test@example.com\",\n  \"action\": \"créer\",\n  \"charge utile\": {\"éléments\": [1, 2, 3] }\n}\n\nTout le traitement se fait localement dans votre navigateur — vos clés API et vos données de demande ne quittent jamais votre machine, garantissant sécurité et confidentialité.",
+  "howToUse": [
+    "Entrez l'URL complète de l'API dans la barre d'adresse (par exemple, https://api.example.com/v1/users). Assurez-vous d'inclure le protocole (https://) et tous les segments de chemin ou paramètres de requête dont vous avez besoin.",
+    "Sélectionnez la méthode HTTP dans le menu déroulant sur le côté gauche de la barre d'URL. Choisissez parmi GET, POST, PUT, PATCH, DELETE, HEAD ou des OPTIONS en fonction de l'action que vous devez effectuer.",
+    "Accédez à l'onglet En-têtes et ajoutez les en-têtes HTTP requis. Les exemples courants incluent 'Content-Type: application / json', 'Authorization: Bearer YOUR_TOKEN' ou des en-têtes personnalisés comme 'X-API-Key: your-key-here'.",
+    "Si votre requête nécessite un corps (POST, PUT, PATCH), cliquez sur l'onglet Corps et changez le type de format. Entrez la charge utile de votre demande-collez JSON pour les API qui attendent JSON, des données de formulaire pour les points de terminaison traditionnels ou du texte brut pour tout autre type de contenu.",
+    "Cliquez sur le bouton \"Envoyer\" pour exécuter la demande. Attendez que la réponse apparaisse dans le panneau inférieur — vous verrez le code d'état HTTP, le temps de réponse, la taille de la réponse, le corps de la réponse formaté et tous les en-têtes de réponse.",
+    "Inspectez la réponse, modifiez les paramètres si nécessaire, puis cliquez sur les boutons \"Copier\" ou \"Télécharger\" pour enregistrer les données de réponse pour référence ultérieure ou partage avec votre équipe."
+  ],
+  "faq": [
+    {
+      "q": "Quelles méthodes HTTP sont prises en charge par ce testeur d'API?",
+      "a": "L'outil prend en charge toutes les méthodes HTTP standard, y compris GET, POST, PUT, PATCH, DELETE, HEAD et OPTIONS. Vous pouvez sélectionner l'un de ceux-ci dans la liste déroulante méthode à côté de l'entrée URL. Cela couvre pratiquement tous les modèles d'interaction d'API que vous rencontrerez dans les API REST, les points de terminaison GraphQL (via POST) et les scénarios de test de webhook."
+    },
+    {
+      "q": "Puis-je envoyer des demandes authentifiées avec des jetons au porteur ou des clés API?",
+      "a": "Oui, absolument. Vous pouvez ajouter n'importe quel en-tête personnalisé, y compris 'Authorization: Bearer YOUR_TOKEN' ou 'X-API-Key: YOUR_KEY'. Le panneau en-têtes accepte n'importe quelle paire clé-valeur, il fonctionne donc avec des en-têtes d'authentification de base, des schémas d'authentification personnalisés et même des cookies. Assurez-vous simplement que vos jetons sont manipulés avec soin — puisque cela fonctionne côté client, ils restent sur votre machine et ne sont jamais transmis à nos serveurs."
+    },
+    {
+      "q": "Fonctionne-t-il avec des API qui renvoient des données XML, CSV ou binaires?",
+      "a": "L'outil détecte et formate automatiquement les réponses JSON avec une coloration syntaxique et des sections réductibles. Pour les réponses XML, il les affiche avec une mise en forme de base. Les réponses binaires comme les images ou les PDF s'afficheront sous forme de données brutes ou peuvent être téléchargées directement. Si vous devez tester les téléchargements de fichiers, vous pouvez changer le type de corps en données de formulaire et joindre des fichiers à partir de votre système local."
+    },
+    {
+      "q": "Quels formats de données puis-je envoyer dans le corps de la requête?",
+      "a": "Vous pouvez envoyer du JSON (avec coloration syntaxique), du XML, des données de formulaire codées en URL, du texte brut ou des données binaires brutes. Basculez entre les formats à l'aide du sélecteur de type de corps. Pour les requêtes POST vers les API REST modernes, JSON est le format le plus courant. Pour les API plus anciennes ou les soumissions de formulaires, utilisez des données de formulaire codées en URL. Pour les téléchargements de fichiers, utilisez l'option multipart / form-data."
+    },
+    {
+      "q": "Mes données et ma clé API sont-elles sécurisées lors de l'utilisation de cet outil?",
+      "a": "Oui, complètement. L'outil entier s'exécute côté client dans votre navigateur en utilisant JavaScript. Aucune donnée de demande, en-tête, clé API ou réponse n'est jamais envoyée à nos serveurs. Vos informations d'identification et vos données de test restent entièrement sur votre machine locale. Nous ne stockons aucun journal, cookie ou donnée de session. C'est aussi sécurisé que de tester des API depuis votre propre terminal, mais avec une interface visuelle."
+    }
+  ],
+  "keywords": [
+    "testeur d'api",
+    "api de repos",
+    "test http",
+    "test d'api"
+  ],
+  "seoTitle": "Testeur d'API-Testez les API REST En Ligne Gratuitement",
+  "seoDescription": "Testez les API REST directement depuis votre navigateur. Envoyez des requêtes GET, POST, PUT, DELETE avec des en-têtes et un corps personnalisés.",
+  "seoKeywords": "testeur d'api, test d'api rest, test d'api en ligne, client http, alternative au facteur, test de demande d'api",
+  "examples": [
+    {
+      "input": "OBTENIR https://api.github.com/users/octocat",
+      "calculation": "Send HTTP GET → Parse JSON response → Display status, headers, body",
+      "result": "200 D'ACCORD / Connexion: octocat / Nom: L'Octocat / Dépôts publics: 8"
+    },
+    {
+      "input": "POSTE https://httpbin.org/post avec le corps JSON {nom: test}",
+      "calculation": "Set Content-Type: application/json → POST body → Parse response",
+      "result": "200 OK / Échos en arrière {nom: test} avec les métadonnées de la demande"
+    },
+    {
+      "input": "METTRE https://httpbin.org/put avec en-tête d'autorisation",
+      "calculation": "Attach Bearer token → PUT request → Validate response",
+      "result": "200 OK / Confirme la mise à jour des ressources avec ETag"
+    }
+  ]
+}

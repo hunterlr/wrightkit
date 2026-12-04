@@ -1,0 +1,82 @@
+{
+  "title": "Résolveur d'équation du second degré - Racines de ax²+bx+c=0",
+  "seoTitle": "Solveur équation du second degré - Racines de ax²+bx+c=0",
+  "seoDescription": "Solveur d'équation du second degré gratuit : racines réelles, complexes ou doubles de ax² + bx + c = 0, avec le discriminant et le calcul détaillé.",
+  "seoKeywords": "solveur équation du second degré, résoudre équation du second degré en ligne, ax2+bx+c=0 calculateur, trouver les racines d'une équation du second degré, formule quadratique, calculateur de discriminant, résoudre pour x, racines réelles et complexes, compléter le carré, sommet de la parabole, axe de symétrie, somme et produit des racines, factoriser un trinôme, résolution pas à pas, deux racines réelles, racine double, intersections de paraboles, solveur d'algèbre en ligne, comment résoudre une équation du second degré",
+  "intro": "Toute équation du second degré se ramène à une seule question : pour quelles valeurs de x l'expression ax² + bx + c vaut-elle zéro ? La formule quadratique y répond, mais telle qu'elle est posée sur une page, elle vous aide rarement, car elle masque les deux étapes qui comptent vraiment : comprendre ce que vous dit le discriminant et reconnaître si l'équation possède une racine double, deux racines réelles ou aucune racine réelle. Ce résolveur d'équation du second degré fait les deux. Vous saisissez les coefficients a, b et c et vous obtenez immédiatement toutes les racines, le discriminant, l'axe de symétrie, le sommet et la forme factorisée, avec le calcul détaillé étape par étape plutôt qu'une simple réponse. Il traite les cas qui intéressent les élèves et les jurys d'examen : coefficients négatifs ou fractionnaires, coefficient a nul qui dégénère en équation du premier degré, et racines complexes lorsque le discriminant est négatif. Il est tout aussi utile dans des cadres concrets : les ingénieurs utilisent le discriminant pour décider si deux courbes quadratiques se coupent, les économistes utilisent le sommet pour repérer le prix qui maximise le profit dans un modèle revenues moins coûts, et les photographes s'en servent pour déterminer la mise au point d'une parabole. Rien n'est envoyé sur le réseau, chaque calcul s'effectue dans votre navigateur, et le résultat s'affiche pendant que vous tapez.",
+  "whatIs": "Une équation du second degré est une équation polynomiale de degré deux, qui s'écrit sous forme réduite ax² + bx + c = 0 où a, b et c sont des coefficients réels et où a n'est pas nul. Sa représentation graphique est une parabole, et les solutions, appelées racines, sont exactement les points où cette parabole coupe ou touche l'axe horizontal. La formule quadratique énonce que les racines valent x = (−b ± √(b² − 4ac)) / (2a). Tout l'intérêt se cache dans le discriminant D = b² − 4ac, dont le signe détermine la nature même de la solution. Si D est supérieur à zéro, la parabole coupe l'axe deux fois et il existe deux racines réelles distinctes, x₁ et x₂. Si D est égal à zéro, la parabole touche l'axe en un seul point de rebroussement, ce qui donne une racine réelle double placée au sommet. Si D est inférieur à zéro, la parabole n'atteint jamais l'axe : il n'y a pas de racine réelle et les deux racines complexes conjuguées s'obtiennent en évaluant la racine carrée d'un nombre négatif comme une valeur imaginaire. Trois autres grandeurs découlent des mêmes coefficients. Le sommet se situe en x = −b/(2a), avec une ordonnée obtenue par substitution, et c'est là que la parabole atteint son maximum ou son minimum selon le signe de a. L'axe de symétrie est la droite verticale x = −b/(2a). La somme des racines vaut −b/a et leur produit vaut c/a : ces deux faits permettent de vérifier rapidement une solution, ou d'en reconstruire une lorsqu'on ne connaît que les racines. Lorsque a est nul, l'équation n'est plus du second degré et se réduit à bx + c = 0, de racine −c/b ; lorsque tous les coefficients sont nuls, c'est une identité vérifiée par toute valeur de x. Traiter explicitement ces cas dégénérés compte, car diviser par 2a quand a vaut zéro produit un résultat indéfini au lieu de la bonne réponse linéaire.",
+  "howToUse": [
+    "Ouvrez le résolveur d'équation du second degré. Tout s'exécute dans votre navigateur : aucune équation ni donnée n'est envoyée à un serveur.",
+    "Saisissez le coefficient a dans le champ x², puis b dans le champ x et c dans le champ constant. Les espaces autour d'un signe moins ne posent pas de problème et l'outil accepte les décimaux comme les nombres négatifs.",
+    "Lisez d'abord le discriminant affiché. Une valeur positive signifie deux racines réelles distinctes, zéro signifie une racine réelle double, et une valeur négative signifie l'absence de racine réelle avec une paire de racines complexes conjuguées.",
+    "Vérifiez les racines listées dans le panneau de résultat, puis suivez le calcul pas à pas pour comprendre la substitution dans la formule quadratique plutôt que de recopier le nombre sans le comprendre.",
+    "Utilisez le sommet, l'axe de symétrie et la forme factorisée pour tracer la parabole ou pour contrôler votre propre calcul, puisque toutes ces grandeurs dérivent des mêmes trois coefficients.",
+    "Contrôlez avec la somme et le produit des racines, qui indiquent si les racines s'additionnent bien à −b/a et se multiplient à c/a. Si l'un des deux contrôles échoue, une valeur saisie contient une faute.",
+    "Copiez la solution ou le calcul complet dans vos notes ou votre rapport, et rappelez-vous de mentionner le domaine de définition lorsqu'une restriction s'applique, par exemple après le passage au carré ou lors d'une expression rationnelle."
+  ],
+  "faq": [
+    {
+      "q": "Que me dit le discriminant sur une équation du second degré ?",
+      "a": "Le discriminant D = b² − 4ac indique la nature des racines avant même de les calculer, et c'est pourquoi il faut le déterminer en premier. Si D est supérieur à zéro, l'équation possède deux racines réelles distinctes et la parabole coupe l'axe horizontal deux fois. Si D est égal à zéro, il existe exactement une racine réelle, comptée deux fois, et la parabole touche l'axe à son point de rebroussement, c'est-à-dire au sommet. Si D est inférieur à zéro, il n'existe aucune racine réelle, car la parabole s'ouvre du côté opposé à l'axe, et les deux solutions forment une paire de nombres complexes conjugués de la forme a + bi et a − bi. La valeur absolue de D mesure aussi l'écart entre les racines : plus D est grand, plus les deux racines sont éloignées. Calculer le discriminant d'abord est généralement plus rapide que de substituer dans la formule et de découvrir une racine carrée négative en cours de route."
+    },
+    {
+      "q": "Pourquoi mon équation n'a-t-elle aucune racine réelle alors que ma parabole semble traverser l'axe ?",
+      "a": "Cela signifie presque toujours que a est négatif, que votre graphique utilise une échelle incorrecte, ou que vous avez inversé deux coefficients. Une parabole ne coupe l'axe horizontal que si elle s'ouvre vers le haut, ce qui impose a positif, et elle ne touche l'axe que si a est positif et D égal à zéro. Si a est négatif, la parabole s'ouvre vers le bas et reste entièrement sous l'axe lorsque D est inférieur à zéro, ce qui est mathématiquement cohérent même si votre tracé semble traverser l'axe parce que les axes ne sont pas à l'échelle. Vérifiez d'abord que vous n'avez pas inversé b et c, car cette erreur produit un graphique convaincant aux mauvaises racines. Confirmez aussi que vous n'avez pas oublié le signe moins devant un coefficient négatif, une erreur très fréquente lors d'une recopie depuis un manuel."
+    },
+    {
+      "q": "Comment résoudre une équation du second degré lorsque a vaut zéro ?",
+      "a": "Lorsque a est égal à zéro, l'équation ax² + bx + c = 0 n'est plus du second degré, car le terme au carré disparaît. Elle se réduit à l'équation du premier degré bx + c = 0, dont l'unique solution est x = −c/b, à condition que b soit lui aussi non nul. C'est précisément le cas où l'application aveugle de la formule quadratique échoue, puisqu'elle divise par 2a et donc par zéro, ce qui produit un résultat indéfini ou infini au lieu de la bonne réponse. Si a et b sont tous deux nuls, l'équation devient l'identité c = 0 : si c est également nul, tout nombre réel est solution, et si c est non nul, il n'y a aucune solution. La plupart des solveurs, y compris celui-ci, détectent automatiquement ces cas dégénérés et indiquent laquelle des trois situations se présente au lieu de renvoyer une division par zéro."
+    },
+    {
+      "q": "Puis-je utiliser la formule quadratique sur n'importe quelle équation ?",
+      "a": "Vous pouvez l'utiliser pour toute équation réellement du second degré, c'est-à-dire dont le coefficient a est non nul. Ce que vous ne pouvez pas faire, c'est l'appliquer directement à une équation qui n'est pas encore sous la forme réduite ax² + bx + c = 0. Une équation comme x² + 6 = 5x doit d'abord être réarrangée pour que tous les termes soient d'un même côté, ce qui donne x² − 5x + 6 = 0. Une équation contenant des fractions doit d'abord être débarrassée de ses dénominateurs : x²/3 − x = 2 devient par exemple x² − 3x = 6. Une équation comportant une racine carrée, une fraction contenant x ou un exposant différent de deux n'est pas du second degré et la formule ne s'applique pas : il faut alors passer par une substitution ou une autre méthode. La formule fonctionne numériquement avec tous coefficients réels, vous pouvez donc saisir directement des décimaux ou de grands nombres."
+    },
+    {
+      "q": "Quelle différence entre la formule quadratique, le carré complet et la factorisation ?",
+      "a": "Les trois méthodes donnent les mêmes racines ; elles diffèrent par la quantité de compréhension qu'elles apportent. La formule quadratique est une procédure mécanique qui fonctionne pour toute équation du second degré, y compris celles qui ne se factorisent pas avec des nombres entiers : c'est l'approche générale la plus sûre et celle à complet se rabattre en examen. Le carré complet réécrit l'équation sous la forme (x − h)² = k, ce qui révèle directement le sommet et montre pourquoi le discriminant gouverne l'existence de racines réelles, au prix d'un peu plus d'algèbre et de fractions qui apparaissent facilement. La factorisation écrit l'équation sous la forme (x − x₁)(x − x₂) = 0, ce qui donne les racines le plus vite lorsque les nombres sont entiers et enseigne la structure de toute la méthode, mais elle échoue complètement lorsque les racines sont irrationnelles ou complexes. Le carré complet est le pont conceptuel entre les deux autres, ce qui justifie de le dérouler au moins une fois à la main."
+    },
+    {
+      "q": "Pourquoi mes racines sort-elles sous forme de nombres complexes ?",
+      "a": "Vous obtenez des racines complexes précisément lorsque le discriminant est négatif, c'est-à-dire lorsque b² − 4ac est inférieur à zéro. Ce n'est ni une erreur de l'outil ni un signe mal saisi : c'est la réponse mathématiquement correcte pour une équation dont la parabole ne coupe jamais l'axe horizontal. Les racines prennent la forme a + bi et a − bi, où b est non nul et où i est l'unité imaginaire. Dans la plupart des contextes scolaires, cela signifie que l'équation n'admet pas de solution réelle, et c'est le résultat que vous devez annoncer. Les racines complexes apparaissent légitimement dans des domaines comme le génie électrique, où elles décrivent des comportements oscillatoires et l'impédance d'un circuit, ainsi qu'en mécanique quantique, où les solutions à valeurs réelles n'existent pas. Si vous attendiez des nombres réels, recalculez séparément b² et 4ac, car une petite erreur arithmétique suffit souvent à changer le signe du discriminant."
+    }
+  ],
+  "keywords": [
+    "solveur équation du second degré",
+    "résoudre une équation du second degré",
+    "ax2+bx+c=0",
+    "trouver les racines",
+    "formule quadratique",
+    "calculateur de discriminant",
+    "résoudre pour x",
+    "racines réelles et complexes",
+    "compléter le carré",
+    "sommet de la parabole",
+    "axe de symétrie",
+    "somme et produit des racines",
+    "factoriser un trinôme",
+    "solveur d'algèbre en ligne",
+    "résolution pas à pas",
+    "intersection de paraboles",
+    "deux racines réelles",
+    "racine double",
+    "calculatrice d'algèbre gratuite",
+    "équation du second degré"
+  ],
+  "examples": [
+    {
+      "input": "a = 1, b = −5, c = 6",
+      "calculation": "D = 25 − 24 = 1, puis x = (5 ± 1) / 2",
+      "result": "x₁ = 3, x₂ = 2 — forme factorisée (x − 3)(x − 2) = 0"
+    },
+    {
+      "input": "a = 2, b = −4, c = 2",
+      "calculation": "D = 16 − 16 = 0, puis x = 4 / 4",
+      "result": "x = 2 — une racine réelle double, la parabole touche l'axe en (2, 0)"
+    },
+    {
+      "input": "a = 1, b = 2, c = 5",
+      "calculation": "D = 4 − 20 = −16, donc √(−16) = 4i, x = (−2 ± 4i) / 2",
+      "result": "x = −1 + 2i, x = −1 − 2i — aucune racine réelle"
+    }
+  ]
+}

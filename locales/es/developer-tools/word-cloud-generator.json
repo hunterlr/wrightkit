@@ -1,0 +1,66 @@
+{
+  "title": "Generador de Nubes de Palabras",
+  "seoTitle": "Generador de Nubes de Palabras-Herramienta Gratuita en Línea",
+  "seoDescription": "Crea hermosas nubes de palabras a partir de tu texto. Personalice colores, formas y fuentes para visualizar la frecuencia de las palabras al instante.",
+  "seoKeywords": "generador de nubes de palabras, creador de nubes de palabras, visualización de texto, frecuencia de palabras, nube de etiquetas, creador de nubes de palabras, herramienta de nube de texto",
+  "intro": "Visualice las palabras más importantes en cualquier texto con este generador de nubes de palabras. Pegue su texto y creará instantáneamente una representación visual donde el tamaño de cada palabra refleja la frecuencia con la que aparece. El resultado es una vista rápida de lo que realmente trata su texto: cuanto más grande es la palabra, más importa en el contenido. Ya sea que esté analizando respuestas de encuestas, visualizando palabras clave en un artículo, creando imágenes atractivas para presentaciones o explorando temas en un libro, las nubes de palabras revelan patrones que son difíciles de detectar en el texto sin formato. Puede personalizar colores, formas, estilos de fuente y excluir palabras vacías comunes para obtener resultados más limpios y significativos.",
+  "whatIs": "Una nube de palabras (también llamada nube de etiquetas) es una representación visual de datos de texto en la que cada palabra mostrada tiene un tamaño proporcional a su frecuencia en el texto de origen. Las palabras que aparecen con más frecuencia se muestran más grandes y audaces, mientras que las palabras raras aparecen más pequeñas. Esto facilita la identificación de los temas, temas o términos más destacados de un vistazo. El generador procesa el texto de entrada dividiéndolo en palabras individuales, contando ocurrencias, filtrando palabras vacías comunes (como the, is, at, which) y luego representando cada palabra en un tamaño ajustado a su frecuencia. Las opciones avanzadas incluyen: esquemas de color personalizados, diferentes diseños (espiral, horizontal, aleatorio), máscaras de forma( renderizar la nube dentro de una forma personalizada), límites máximos de palabras y umbrales de frecuencia mínimos. Las nubes de palabras se utilizan en análisis de contenido, visualización de redes sociales, educación y diseño de presentaciones.",
+  "howToUse": [
+    "Pegue su texto en el área de entrada del generador de nubes de palabras.",
+    "Personalice su nube: elija el esquema de color, el estilo de diseño y el número máximo de palabras.",
+    "Active o desactive detener la eliminación de palabras según si desea filtrar palabras comunes.",
+    "Haga clic en Generar para crear su nube de palabras al instante.",
+    "Descargue el resultado como una imagen (PNG o SVG) para usarlo en presentaciones, informes o redes sociales."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué son las palabras vacías y debo eliminarlas?",
+      "a": "Las palabras vacías son palabras extremadamente comunes que tienen poco contenido significativo: el, es, en, cuál, y, o, pero. Estas palabras aparecen en casi todos los textos en inglés y dominan su nube de palabras si se incluyen, lo que genera términos más interesantes. Eliminarlos le brinda una visualización más limpia y perspicaz. La herramienta incluye una lista estándar de palabras vacías, pero también puede agregar palabras personalizadas para filtrar."
+    },
+    {
+      "q": "¿Cuántas palabras debería mostrar mi nube?",
+      "a": "Para la mayoría de los propósitos, de 50 a 100 palabras se crea una nube informativa y legible. Muy pocas palabras (menos de 20) pueden no capturar suficiente variedad. Demasiadas palabras (más de 200) crean una nube desordenada donde todo es pequeño y difícil de leer. Comience con 50 palabras y ajústelas hacia arriba o hacia abajo según la longitud y complejidad de su texto."
+    },
+    {
+      "q": "¿Puedo usar nubes de palabras para el análisis SEO?",
+      "a": "Sí, las nubes de palabras son útiles para un análisis visual rápido de la densidad de palabras clave. Pegue un artículo de la competencia o su propio contenido y vea qué términos aparecen de manera más destacada. No reemplaza las herramientas de SEO adecuadas, pero le brinda una sensación visual inmediata del enfoque del contenido y el énfasis del tema."
+    },
+    {
+      "q": "¿Afectan la puntuación y las mayúsculas a los resultados?",
+      "a": "Sí. La herramienta normaliza el texto de forma predeterminada, convirtiéndolo en minúsculas y eliminando la puntuación para que la palabra y la palabra cuenten como el mismo término. Tenga en cuenta que esto significa que los acrónimos y los nombres propios pueden estar en minúsculas. Si el caso importa para su análisis, verifique si la herramienta tiene un modo que distinga entre mayúsculas y minúsculas."
+    },
+    {
+      "q": "¿Puedo crear una nube de palabras dentro de una forma personalizada?",
+      "a": "Muchas herramientas de nube de palabras admiten máscaras de formas que representan las palabras dentro de una silueta: un corazón, un mapa, el contorno de un logotipo. Esto crea imágenes visualmente impactantes que combinan la visualización de datos con el diseño. La forma determina dónde se colocan las palabras, y más palabras caben en áreas más amplias de la silueta."
+    }
+  ],
+  "keywords": [
+    "generador de nubes de palabras",
+    "creador de nubes de palabras",
+    "herramienta de visualización de texto",
+    "visualizador de frecuencia de palabras",
+    "creador de nubes de etiquetas",
+    "nube de palabras en línea",
+    "generador de nubes de texto",
+    "creador de mapas de palabras",
+    "contador visual de palabras",
+    "nube de palabras clave",
+    "análisis de frecuencia de palabras",
+    "presentación visual",
+    "herramienta de análisis de texto",
+    "diseño de nube de palabras",
+    "descarga de word cloud"
+  ],
+  "examples": [
+    {
+      "input": "Text: Data science data analysis data visualization science",
+      "calculation": "Count frequency then scale font size then position words",
+      "result": "data(3) largest, science(2) medium, analysis(1) small"
+    },
+    {
+      "input": "Custom shape: star with 50 words",
+      "calculation": "Detect boundaries then place words then clip overflow",
+      "result": "Star-shaped word cloud with top 50 frequent words"
+    }
+  ]
+}

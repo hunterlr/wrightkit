@@ -1,0 +1,54 @@
+{
+  "title": "Generador de Hash SHA-256",
+  "seoTitle": "Generador de Hash SHA-256",
+  "seoDescription": "Herramienta de desarrollo de generador de hash SHA-256 en línea gratuita. Genere hashes SHA - 256 a partir de cualquier texto.",
+  "seoKeywords": "Generador SHA-256, hash SHA - 256, hash de 256 bits, hash de Bitcoin, hash de blockchain, hash criptográfico",
+  "intro": "Genere valores hash SHA-256 instantáneamente a partir de cualquier texto. SHA-256 (Algoritmo de Hash Seguro de 256 bits) es el estándar de oro actual para el hash criptográfico, impulsando la minería de Bitcoin, la tecnología blockchain, los certificados SSL/TLS y los protocolos de seguridad modernos. Sin ataques de colisión prácticos conocidos, SHA-256 proporciona una solidez de seguridad de 256 bits adecuada para las aplicaciones más exigentes. Nuestra herramienta gratuita basada en navegador calcula hashes SHA-256 localmente, asegurando que sus datos confidenciales nunca abandonen su dispositivo.",
+  "whatIs": "SHA-256 es un miembro de la familia SHA-2 de funciones hash criptográficas diseñadas por la NSA y publicadas por NIST en 2001. Produce un valor hash de 256 bits (32 bytes), típicamente representado como una cadena hexadecimal de 64 caracteres. SHA-256 opera sobre bloques de mensajes de 512 bits a través de 64 rondas de funciones de compresión que utilizan operaciones bit a bit, sumas modulares y funciones lógicas. La seguridad del algoritmo proviene de su gran espacio de salida (2^256 valores posibles) y fuertes propiedades de avalancha—cambiar incluso un bit en la entrada transforma completamente la salida. SHA-256 es la base del mecanismo de consenso de prueba de trabajo de Bitcoin, donde los mineros compiten para encontrar entradas que produzcan hashes por debajo de una dificultad objetivo. También se utiliza en TLS 1.3, SSH, IPsec, firma de código, hashing de contraseñas (con salting adecuado) y firmas digitales. NIST recomienda SHA-256 como la función hash de seguridad mínima para todas las nuevas aplicaciones.",
+  "howToUse": [
+    "Abre el Generador de Hash SHA-256 en tu navegador—sin necesidad de instalación ni registro.",
+    "Escribe o pega tu texto en el área de entrada, o sube un archivo usando arrastrar y soltar o el selector de archivos.",
+    "El hash SHA-256 se calcula instantáneamente mientras escribes, mostrado como una cadena hexadecimal de 64 caracteres.",
+    "Alternar entre salida en mayúsculas y minúsculas para cumplir con los requisitos de formato de su proyecto.",
+    "Copie el hash generado en su portapapeles con el botón copiar para usarlo de inmediato.",
+    "Verifique las transacciones de blockchain, las firmas digitales o la integridad de los archivos comparando sumas de comprobación SHA-256."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué SHA-256 es el algoritmo hash recomendado?",
+      "a": "Se recomienda SHA-256 porque proporciona resistencia a colisiones de 128 bits (debido al límite de cumpleaños), no tiene ataques de colisión prácticos conocidos y es ampliamente compatible con todas las plataformas y lenguajes de programación modernos. Ofrece un excelente equilibrio entre seguridad y rendimiento: lo suficientemente rápido para aplicaciones en tiempo real y lo suficientemente seguro para la protección de datos a largo plazo. El NIST recomienda formalmente SHA-256 como la función hash mínima para todas las aplicaciones de seguridad, y es la opción estándar para la tecnología blockchain, los certificados TLS, la firma de código y el hash de contraseñas cuando se combina con las funciones adecuadas de derivación de claves como PBKDF2, bcrypt o Argon2."
+    },
+    {
+      "q": "¿Cómo se usa SHA-256 en Bitcoin y blockchain?",
+      "a": "En Bitcoin, SHA-256 se usa de dos maneras críticas: primero, para el proceso de minería de prueba de trabajo, donde los mineros procesan repetidamente encabezados de bloque hash con diferentes valores nonce hasta encontrar un hash por debajo de la dificultad objetivo; en segundo lugar, para crear hashes de transacciones y árboles Merkle que forman la estructura de datos de blockchain. El double-SHA-256 (hash del hash) se usa para los identificadores de transacciones y el hash de bloques. Esta dificultad computacional es lo que asegura la red Bitcoin: un atacante necesitaría rehacer toda la prueba de trabajo para alterar cualquier bloque histórico, lo que requeriría una cantidad inviable de poder computacional."
+    },
+    {
+      "q": "¿Es reversible el SHA - 256?",
+      "a": "No, SHA-256 es una función criptográfica unidireccional; no se puede revertir para recuperar la entrada original de la salida hash. El único enfoque teórico es la adivinación por fuerza bruta, que es computacionalmente inviable para el espacio de salida 2^256. Incluso con toda la potencia informática de la Tierra, tomaría miles de millones de años encontrar una entrada específica adivinando al azar. Esta irreversibilidad es fundamental para el diseño de funciones hash y es lo que las hace útiles para el almacenamiento de contraseñas, la verificación de la integridad de los datos y las firmas digitales."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre SHA-256 y SHA-512?",
+      "a": "SHA-256 y SHA-512 son miembros de la familia SHA-2, pero difieren en el tamaño de salida y el diseño interno. SHA-256 produce un hash de 256 bits usando palabras de 32 bits y 64 rondas, mientras que SHA-512 produce un hash de 512 bits usando palabras de 64 bits y 80 rondas. En procesadores de 64 bits, SHA - 512 suele ser más rápido que SHA-256 a pesar de su mayor rendimiento, porque procesa datos en fragmentos más grandes. Sin embargo, SHA-256 proporciona suficiente seguridad para prácticamente todas las aplicaciones y tiene una compatibilidad más amplia. Se prefiere SHA-512 cuando se requiere un margen de seguridad máximo o cuando se opera en sistemas de 64 bits donde se aplica su ventaja de rendimiento."
+    }
+  ],
+  "keywords": [
+    "MODELO: SHA-256",
+    "hash de 256 bits",
+    "Hash de Bitcoin",
+    "cadena de bloques",
+    "hash criptográfico",
+    "Estándar NIST"
+  ],
+  "examples": [
+    {
+      "input": "Texto: \"hello\"",
+      "calculation": "SHA-256(\"hello\")",
+      "result": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    },
+    {
+      "input": "Texto: \"WrightKit\"",
+      "calculation": "SHA-256(\"WrightKit\")",
+      "result": "56594b58c45c9be335e798a3602d4cf082527b8054dbc78933671dfb3114cd8d"
+    }
+  ]
+}

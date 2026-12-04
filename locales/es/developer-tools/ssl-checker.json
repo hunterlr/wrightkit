@@ -1,0 +1,52 @@
+{
+  "title": "Comprobador de SSL",
+  "intro": "Introduce un dominio y este comprobador busca en los logs públicos de Certificate Transparency los certificados emitidos para él. Obtienes el emisor, las fechas de validez, cuántos días quedan y si el certificado fue revocado; todo leído de los logs, no de una conexión con el servidor.",
+  "whatIs": "Certificate Transparency (CT) es un registro público al que solo se añade: cada certificado que emite una CA de confianza pública se envía a servidores de log, y cualquiera puede consultarlos. Esta herramienta pide a Cert Spotter las entradas de tu dominio, se queda con las que realmente cubren el host (coincidencia exacta, o un comodín que cubre exactamente una etiqueta, según la RFC 6125) y las ordena de más reciente a más antigua. Lo que ves es el historial de emisión: emisor, válido desde, válido hasta, días restantes, marca de revocación y todos los nombres del certificado. Lo que no ves es el servidor en vivo: la cadena que envía, las versiones de TLS y los cifrados que negocia, el OCSP stapling o HSTS. Un certificado puede estar registrado y aun así estar mal desplegado, así que trátalo como la vista histórica. Para el handshake real abre el visor de certificados de tu navegador; para un informe puntuado de cadena, protocolos y cifrados usa SSL Labs en ssllabs.com/ssltest.",
+  "howToUse": [
+    "Escribe un dominio como example.com. El esquema, la ruta y el puerto se eliminan automáticamente.",
+    "Pulsa Comprobar certificado. La consulta va a los logs CT públicos y suele responder en uno o dos segundos.",
+    "Lee la entrada más reciente: emisor, válido desde y hasta, días restantes y si fue revocado.",
+    "Abre Certificados encontrados en el registro para ver emisiones anteriores, por ejemplo antes de una renovación o de un cambio de CA.",
+    "Si el certificado más reciente está caducado o revocado, renuévalo con tu CA. Para comprobar además la cadena real y los protocolos, pasa el mismo host por ssllabs.com/ssltest."
+  ],
+  "faq": [
+    {
+      "q": "¿Se conecta a mi servidor?",
+      "a": "No. Solo lee logs CT públicos. Un certificado intermedio ausente, un servidor que solo admite TLS 1.0 o un SNI mal configurado se verían aquí como correctos: usa SSL Labs o tu navegador para el handshake real."
+    },
+    {
+      "q": "¿Por qué hay tantos certificados para mi dominio?",
+      "a": "Cada renovación y cada subdominio añaden entradas, y un certificado comodín aparece una vez con el nombre *.example.com. Los certificados emitidos antes de mediados de 2018 pueden faltar, porque el registro CT solo pasó a ser obligatorio entonces."
+    },
+    {
+      "q": "¿Qué significa revocado aquí?",
+      "a": "Que la CA registró una revocación de ese certificado en el log. Los navegadores comprueban la revocación aparte con OCSP o una CRL, y un certificado revocado puede seguir sirviéndose hasta que se sustituya, así que una marca de revocado en la entrada más reciente es motivo para reemitir ya."
+    },
+    {
+      "q": "La entrada más reciente ha caducado. ¿Está roto mi sitio?",
+      "a": "No necesariamente. Las entradas se ordenan por fecha de emisión, así que un certificado caducado más abajo es solo historia. Solo la entrada más reciente, o una caducada sin nada más nuevo encima, indica lo que probablemente se está sirviendo."
+    }
+  ],
+  "keywords": [
+    "comprobar ssl",
+    "certificado ssl",
+    "certificado tls",
+    "certificate transparency",
+    "caducidad del certificado"
+  ],
+  "seoTitle": "Comprobador de certificados SSL: emisor, caducidad y revocación",
+  "seoDescription": "Introduce un dominio y verás los certificados registrados en los logs públicos de Certificate Transparency: emisor, fechas de validez, días restantes y estado de revocación.",
+  "seoKeywords": "comprobar ssl, certificate transparency, caducidad ssl, comprobador certificado tls, emisor del certificado, cert spotter",
+  "examples": [
+    {
+      "input": "Dominio: example.com",
+      "calculation": "Consultar logs CT → conservar nombres que cubren el host → ordenar por fecha de emisión",
+      "result": "Más reciente: Let's Encrypt R11, válido del 2026-11-10 al 2027-02-08, quedan 77 días, no revocado"
+    },
+    {
+      "input": "Dominio: expired.badssl.com",
+      "calculation": "Buscar todas las entradas del host en los logs",
+      "result": "El certificado registrado más reciente caducó en 2015: el host sirve un certificado caducado"
+    }
+  ]
+}

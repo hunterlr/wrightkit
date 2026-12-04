@@ -1,0 +1,53 @@
+{
+  "title": "Open Graph Vorschau-Tester",
+  "seoTitle": "Open-Graph-Vorschau testen – echte Tags abrufen und prüfen",
+  "seoDescription": "Seite abrufen und die Open-Graph-Karte sehen, die Crawler wirklich bekommen: og:title, og:description, og:image und twitter:card, mit Prüfung auf fehlende Tags und Bildgröße.",
+  "seoKeywords": "og vorschau testen, open graph prüfen, twitter card vorschau, facebook link vorschau, og image größe, meta tags prüfen",
+  "intro": "Füge eine Seiten-URL ein, und dieser Tester ruft sie über die Microlink-API ab, liest die Open-Graph- und Twitter-Card-Tags, die ein Crawler tatsächlich erhält, und rendert die Share-Karte für Facebook und X. Fehlende Tags, ein fehlender Viewport, ein Bild unter 600×315 oder ein Titel, der abgeschnitten wird, werden vor der Veröffentlichung markiert. Alle Felder bleiben bearbeitbar, du kannst also auch einen Entwurf prüfen.",
+  "whatIs": "Open Graph ist die Gruppe von Meta-Tags – og:title, og:description, og:image, og:url, og:type, og:site_name –, die Facebook, LinkedIn, WhatsApp und X lesen, um die Share-Karte eines Links zu bauen; X liest zusätzlich seine eigenen twitter:card, twitter:title und twitter:image. Dieses Tool schickt die URL an Microlink, das die Seite serverseitig lädt und die Werte genau dieser Tags zurückgibt, dazu den Dokumenttitel, die Meta-Beschreibung, die kanonische URL und das Viewport-Tag. Danach prüft es den Pflichtsatz (og:title, og:description, og:image, og:site_name, twitter:card), markiert fehlende, misst das og:image in deinem Browser und rendert die Karte im Facebook- oder X-Stil. Da die Tags von der Live-Seite kommen, prüfst du, was Crawler bekommen, und nicht, was du veröffentlichen wolltest. Zwei Grenzen: Microlink lädt die Seite wie eine normale Browser-Anfrage, eine Seite, die Crawler blockiert, kann also nichts zurückgeben; und Plattformen cachen die Karte nach dem ersten Teilen, nutze daher ihre Debugger (Facebook Sharing Debugger, LinkedIn Post Inspector), um eine Aktualisierung zu erzwingen. Empfohlene Werte: og:title unter 60 Zeichen, og:description 60–110, og:image 1200×630 px (1.91:1) unter einer absoluten HTTPS-URL, und og:url auf die kanonische Adresse gesetzt.",
+  "howToUse": [
+    "Füge die vollständige Seiten-URL ein und drücke Seite abrufen. Die Anfrage geht an Microlink, das die Seite für dich lädt.",
+    "Lies die Zusammenfassung: welche Pflicht-Tags fehlen, ob ein mobiler Viewport existiert und wie groß das og:image in Pixeln ist.",
+    "Bearbeite ein beliebiges Feld – Titel, Seitenname, Beschreibung, Bild-URL –, um zu sehen, wie ein anderer Wortlaut gerendert würde. Die Karte aktualisiert sich beim Tippen.",
+    "Wechsle zwischen Facebook und Twitter/X, um die beiden Layouts zu vergleichen und zu sehen, wo Text abgeschnitten wird.",
+    "Korrigiere die Tags im Seiten-Template und rufe die URL erneut ab, um zu bestätigen. Plattformen cachen alte Karten, aktualisiere also mit ihrem Debugger."
+  ],
+  "faq": [
+    {
+      "q": "Ruft es meine Seite ab, oder tippe ich die Tags selbst ein?",
+      "a": "Es ruft ab. Die URL geht an die Microlink-API, die die tatsächlichen Tag-Werte zurückgibt. Danach kannst du jedes Feld bearbeiten, um einen anderen Wortlaut zu testen."
+    },
+    {
+      "q": "Manche Tags kommen leer zurück, obwohl sie im HTML stehen. Warum?",
+      "a": "Die Seite wird so geladen, wie ein Browser sie laden würde. Per JavaScript nach dem Laden eingefügte Tags sind meist sichtbar, aber eine Seite, die Bots blockiert, eine Anmeldung verlangt oder hinter einer Challenge steht, kann nichts zurückgeben. Vergleiche mit Quelltext anzeigen."
+    },
+    {
+      "q": "Das Bild sieht hier richtig aus, auf Facebook aber nicht. Warum?",
+      "a": "Facebook cacht die Karte seit dem ersten Teilen der URL. Führe die URL durch den Sharing Debugger von Facebook und drücke Scrape Again; prüfe außerdem, dass die og:image-URL absolut, HTTPS und öffentlich erreichbar ist."
+    },
+    {
+      "q": "Welche Bildgröße sollte ich nehmen?",
+      "a": "1200×630 px bei 1.91:1 ist der sichere Standard für große Karten. Alles unter 600×315 kann verworfen oder als kleines Vorschaubild gezeigt werden."
+    }
+  ],
+  "disclaimer": "Der Abruf erfolgt durch Microlink, eine Drittanbieter-API, die eingegebene URL wird also an diesen Dienst gesendet. Teste keine privaten oder internen Adressen. Die Ergebnisse spiegeln die Tags zum Zeitpunkt des Abrufs, nicht das, was der Cache einer Plattform zeigt.",
+  "keywords": [
+    "og vorschau",
+    "open graph",
+    "twitter card",
+    "social vorschau",
+    "meta tags"
+  ],
+  "examples": [
+    {
+      "input": "URL: https://example.com/article",
+      "calculation": "Microlink-Abruf → og:* und twitter:* lesen → Pflichtsatz prüfen → og:image messen",
+      "result": "Alle fünf Pflicht-Tags vorhanden, Viewport vorhanden, og:image 1200×630 – die Karte wird vollständig gerendert"
+    },
+    {
+      "input": "URL: https://example.com/old-page",
+      "calculation": "Derselbe Abruf und dieselben Prüfungen",
+      "result": "og:image fehlt, og:description hat 210 Zeichen – die Karte zeigt kein Bild und der Text wird abgeschnitten"
+    }
+  ]
+}

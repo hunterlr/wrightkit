@@ -1,0 +1,66 @@
+{
+  "title": "Erschwinglichkeitsrechner für Wohnungsbaudarlehen",
+  "seoTitle": "Erschwinglichkeitsrechner für Wohnungsbaudarlehen",
+  "seoDescription": "Monatseinkommen, Ausgaben, Zinssatz und Laufzeit eingeben und die maximale Rate sowie den Höchstkredit sehen. Kostenlos und sofort.",
+  "seoKeywords": [
+    "Rechner für die Erschwinglichkeit von Hauskrediten",
+    "Online-Rechner für die Erschwinglichkeit von Wohnungsbaudarlehen",
+    "Kostenloser Hypothekendarlehens-Rechner für die Erschwinglichkeit",
+    "Hypothekendarlehen Erschwinglichkeitsrechner Rechner",
+    "Hypothekendarlehen-Erschwinglichkeitsrechner",
+    "Kostenloser Rechner für die Erschwinglichkeit von Immobilienkrediten",
+    "Online-Erschwinglichkeitsrechner für Hypotheken",
+    "Hausrechner",
+    "Kreditrechner"
+  ],
+  "intro": "Banken beurteilen die Tragbarkeit an der Rate, die Sie zahlen können, nicht am Kaufpreis. Dieser Rechner nimmt Ihr Monatseinkommen und Ihre laufenden Monatsausgaben, ermittelt die höchste Rate, die Sie sich leisten können, und rechnet sie mit Zinssatz und Laufzeit in den maximalen Kreditbetrag um. Vier Angaben genügen - Monatseinkommen, Monatsausgaben, Jahreszins und Laufzeit in Monaten - und Sie erhalten die maximale Rate, den dazu passenden Höchstkredit und die Zinsen über die gesamte Laufzeit.",
+  "whatIs": "Der Rechner geht von der Differenz zwischen Monatseinkommen und Monatsausgaben aus und unterstellt, dass die Hälfte dieses Überschusses für die Wohnrate zur Verfügung steht. Zusätzlich wird die Rate auf 40 % des Bruttomonatseinkommens begrenzt; verwendet wird der kleinere der beiden Werte. Der Höchstkredit ist der Barwert dieser Rate über die Laufzeit: Kredit = Rate x (1 - (1 + r)^-n) / r, wobei r der Monatszins (Jahreszins / 12 / 100) und n die Anzahl der Monate ist. Die Gesamtzinsen ergeben sich aus Rate mal Anzahl der Monate minus Kreditbetrag. Beispiel: 3.000 EUR Einkommen, 1.000 EUR Ausgaben, 7,5 % und 240 Monate. Der Überschuss beträgt 2.000 EUR, die Hälfte davon 1.000 EUR, 40 % des Einkommens 1.200 EUR - die maximale Rate liegt also bei 1.000 EUR, das entspricht rund 124.100 EUR Kredit und rund 115.900 EUR Zinsen.",
+  "howToUse": [
+    "Geben Sie Ihr gesamtes Monatseinkommen ein - den Betrag, auf dem die Planung beruhen soll.",
+    "Tragen Sie Ihre laufenden Monatsausgaben ohne den neuen Kredit ein: Miete, weitere Raten, Nebenkosten und Lebenshaltung.",
+    "Geben Sie den Jahreszins ein, den die Bank genannt hat, zum Beispiel 7,5.",
+    "Tragen Sie die Laufzeit in Monaten ein: 240 entspricht 20 Jahren.",
+    "Klicken Sie auf Berechnen, um maximale Rate, Höchstkredit und Gesamtzinsen zu sehen.",
+    "Sind die Ausgaben gleich hoch oder höher als das Einkommen, zeigt das Tool statt eines Ergebnisses einen Hinweis - senken Sie die Ausgaben oder erhöhen Sie das Einkommen."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird die maximale Rate ermittelt?",
+      "a": "Der Rechner nimmt die Hälfte des Überschusses (Einkommen minus Ausgaben) und 40 % des Bruttoeinkommens und verwendet den niedrigeren Wert. Bei 3.000 EUR Einkommen und 1.000 EUR Ausgaben sind die Hälfte des Überschusses 1.000 EUR und 40 % des Einkommens 1.200 EUR - die maximale Rate beträgt also 1.000 EUR."
+    },
+    {
+      "q": "Warum wird die Laufzeit in Monaten abgefragt?",
+      "a": "Weil Tilgungspläne monatlich gerechnet werden. Multiplizieren Sie Jahre mit 12: 15 Jahre sind 180 Monate und 30 Jahre sind 360 Monate."
+    },
+    {
+      "q": "Sind Eigenkapital und Kaufpreis enthalten?",
+      "a": "Nein. Das Ergebnis ist nur der Kreditbetrag. Für den Vergleich mit einer konkreten Immobilie ziehen Sie Ihr Eigenkapital ab: Liegt der Höchstkredit bei 124.100 EUR und bringen Sie 30.000 EUR ein, ergibt sich ein Näherungspreis von 154.100 EUR vor Grunderwerbsteuer und Nebenkosten."
+    },
+    {
+      "q": "Welchen Zinssatz soll ich eintragen?",
+      "a": "Den Jahreszins, der Ihnen angeboten wurde. Der Rechner teilt ihn durch 12; Bearbeitungsgebühren und Versicherungen sind nicht enthalten."
+    },
+    {
+      "q": "Sind Steuern, Versicherung und Instandhaltung berücksichtigt?",
+      "a": "Nein. Die berechnete Rate enthält nur Zins und Tilgung. Ihre Bank rechnet Steuern, Versicherung und weitere Kosten hinzu - planen Sie dafür einen Puffer ein."
+    }
+  ],
+  "keywords": [
+    "Rechner für die Erschwinglichkeit von Hausdarlehen",
+    "Rechner für die Erschwinglichkeit von Hausdarlehen online",
+    "Kostenloser Rechner für die Erschwinglichkeit von Hausdarlehen",
+    "Rechner für die Erschwinglichkeit von Hausdarlehen Rechner",
+    "Rechner-Tool für die Erschwinglichkeit von Hausdarlehen",
+    "Kostenloser Rechner für die Erschwinglichkeit von Hausdarlehen",
+    "Online-Rechner für die Erschwinglichkeit von Hausdarlehen",
+    "Hausrechner",
+    "Darlehensrechner",
+    "Online-Rechner für die Erschwinglichkeit von Eigenheimen",
+    "Haushaltsbudgetplaner-Tool",
+    "Hypotheken-Qualifikationsplaner",
+    "Hauskaufkraftrechner",
+    "Erschwingliches Hauszahlungs-Tool",
+    "kostenloses Web-Tool"
+  ],
+  "disclaimer": "Dieser Rechner liefert Schätzungen auf Basis einer einfachen Budgetregel und Ihrer Eingaben. Der tatsächlich bewilligte Betrag hängt von Ihrer Bonität, Ihren Verbindlichkeiten, der Einkommensstabilität und der Politik der Bank ab. Steuern, Versicherungen, Gebühren und Instandhaltung sind nicht enthalten. Nur zur Information und Planung."
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Compresseur PDF",
+  "seoTitle": "Compresseur PDF",
+  "seoDescription": "Outil de compression PDF en ligne gratuit. Réduisez la taille du fichier PDF tout en maintenant la qualité.",
+  "seoKeywords": "Compresseur PDF, compresser un PDF, réduire la taille d'un PDF, optimiser PDF, compression PDF en ligne",
+  "intro": "Compressez vos fichiers PDF instantanément avec notre compresseur PDF en ligne gratuit. Réduisez la taille des fichiers tout en conservant la qualité des documents-idéal pour les pièces jointes aux e-mails, les téléchargements Web et l'optimisation du stockage. L'outil traite tout localement dans votre navigateur pour une confidentialité totale.",
+  "whatIs": "Le compresseur PDF est un outil en ligne qui réduit la taille des fichiers PDF en optimisant les images, en supprimant les données redondantes et en appliquant des algorithmes de compression efficaces. Il prend en charge plusieurs niveaux de compression, de la compression légère (perte de qualité minimale) à la compression maximale (taille de fichier la plus petite). L'outil gère les documents contenant beaucoup de texte, les PDF riches en images et les fichiers à contenu mixte. Toute la compression est effectuée côté client à l'aide de JavaScript, garantissant que vos documents ne quittent jamais votre appareil.",
+  "howToUse": [
+    "Ouvrez le compresseur PDF dans votre navigateur-aucune installation ni inscription n'est nécessaire.",
+    "Téléchargez votre fichier PDF en le faisant glisser et en le déposant sur la zone de téléchargement ou cliquez pour le parcourir.",
+    "Sélectionnez le niveau de compression souhaité: Léger, Moyen ou Maximum.",
+    "Cliquez sur le bouton \"Compresser le PDF\" pour lancer le processus de compression.",
+    "Attendez la fin de l'indicateur de progression — la compression prend généralement quelques secondes.",
+    "Téléchargez votre fichier PDF compressé et comparez la réduction de taille."
+  ],
+  "faq": [
+    {
+      "q": "Le compresseur PDF est-il gratuit à utiliser?",
+      "a": "Oui, cet outil est entièrement gratuit et sans limite d'utilisation. Vous pouvez compresser un nombre illimité de fichiers PDF de toutes tailles. Tout le traitement se fait localement dans votre navigateur."
+    },
+    {
+      "q": "La compression réduira-t-elle la qualité de mon PDF?",
+      "a": "La compression légère préserve une qualité proche de l'original. La compression moyenne offre un bon équilibre entre taille et qualité. La compression maximale réduit la qualité plus sensiblement mais produit les plus petits fichiers."
+    },
+    {
+      "q": "Mon document reste-t-il confidentiel?",
+      "a": "Absolument. Toute la compression est effectuée localement dans votre navigateur en utilisant JavaScript. Aucune donnée de fichier n'est transmise à un serveur, ce qui la rend sûre pour les documents confidentiels."
+    },
+    {
+      "q": "Quelle est la taille maximale de fichier que je peux compresser?",
+      "a": "L'outil peut traiter des fichiers de toute taille limitée par la mémoire disponible de votre navigateur. Pour les fichiers de plus de 50 Mo, le traitement peut prendre plus de temps."
+    },
+    {
+      "q": "Quels sont les niveaux de compression disponibles?",
+      "a": "Trois niveaux sont disponibles: Léger (réduction de la taille de 10 à 20%, perte de qualité minimale), Moyen (réduction de la taille de 30 à 50%, qualité acceptable) et Maximum (réduction de la taille de 50 à 70%, perte de qualité notable sur les images)."
+    }
+  ],
+  "keywords": [
+    "Compression PDF",
+    "compresser un PDF en ligne",
+    "réduire la taille du PDF",
+    "Optimiseur de PDF",
+    "réduire le PDF",
+    "Compresseur de fichiers PDF",
+    "compression PDF gratuite"
+  ],
+  "examples": [
+    {
+      "input": "Fichier: report.pdf (15 MB)",
+      "calculation": "Compresser à la qualité 70% ",
+      "result": "report-compressed.pdf (4.2 MB, -72%)"
+    },
+    {
+      "input": "Fichier: scan.pdf (8 MB)",
+      "calculation": "Compresser à la qualité 50% ",
+      "result": "scan-compressed.pdf (2.1 MB, -74%)"
+    }
+  ]
+}

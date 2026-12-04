@@ -1,0 +1,55 @@
+{
+  "title": "Mm to Inches Converter",
+  "seoTitle": "Mm to Inches Converter — Free Online",
+  "seoDescription": "Convert millimetres to inches and back. One inch is exactly 25.4 mm, so 10 mm is 0.394 in and 100 mm is 3.937 in. Runs entirely in your browser.",
+  "seoKeywords": "millimeters to inches, mm to inches, convert mm to inches, millimetre to inch",
+  "intro": "Millimetres and inches meet more often than you would expect: drill bits, sheet metal, bike stems, camera sensors and film are still sold in inches while the drawings are metric. Type a millimetre value below and the inch equivalent appears as you type. The ⇄ Swap button turns the pair round so the same tool converts inches into millimetres.",
+  "whatIs": "One inch is defined as exactly 25.4 millimetres, so the conversion is a single multiplication by 0.0393701, or a division by 25.4. Because the factor is exact rather than rounded, a round trip does not drift: 25.4 mm is 1 in and 1 in is 25.4 mm. Results below 1 are shown with three significant digits (1 mm is 0.0394 in) and larger values with three decimals, which is enough for machining, 3D printing and printing work. To go the other way, press ⇄ Swap rather than retyping the pair.",
+  "howToUse": [
+    "Type or paste a number in the millimetres field. It starts at 1 so you can see a result immediately.",
+    "The inches field updates as you type — there is nothing to submit.",
+    "Press ⇄ Swap to read the pair the other way round, inches into millimetres.",
+    "Copy puts the current result on the clipboard, unit included.",
+    "Reset returns to millimetres → inches with a value of 1."
+  ],
+  "faq": [
+    {
+      "q": "How many inches is 1 mm?",
+      "a": "0.0394 in. The field shows three significant digits for values below 1, because 0.039 in would throw away most of the number. The exact factor is 1 ÷ 25.4."
+    },
+    {
+      "q": "Is 25.4 mm exactly 1 inch?",
+      "a": "Yes. The 1959 international yard and pound agreement fixed the inch at exactly 25.4 mm, and the countries that still use the inch adopted that definition, which is why the conversion has no rounding error built in."
+    },
+    {
+      "q": "Can I enter a fraction such as 3/8 inch?",
+      "a": "The field takes decimal numbers, so enter 0.375 for 3/8 inch, 0.5 for 1/2 and 0.75 for 3/4. Press ⇄ Swap first if you are starting from inches."
+    },
+    {
+      "q": "Why did the value change slightly when I swapped twice?",
+      "a": "The display rounds to three decimals, so a rounded number converted back can differ in the last digit. The underlying factor is exact; only the display is rounded."
+    },
+    {
+      "q": "Is my data sent anywhere?",
+      "a": "No. The conversion runs in your browser. There is no upload, no account and no server call."
+    }
+  ],
+  "keywords": [
+    "millimeters to inches",
+    "mm to inches",
+    "convert mm to inches",
+    "metric to imperial conversion"
+  ],
+  "examples": [
+    {
+      "input": "25.4 mm",
+      "calculation": "25.4 ÷ 25.4",
+      "result": "1 in"
+    },
+    {
+      "input": "100 mm",
+      "calculation": "100 × 0.0393701",
+      "result": "3.937 in"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Convertidor de Temperatura",
+  "seoTitle": "Convertidor de temperatura — °C, °F y Kelvin",
+  "quickAnswer": "Convierte entre Celsius, Fahrenheit y Kelvin en ambos sentidos. Introduce un valor y las otras dos escalas se actualizan al instante.",
+  "seoDescription": "Convierte entre Celsius, Fahrenheit y Kelvin: escribe un valor y las otras dos escalas se actualizan solas, con referencias de congelación y ebullición.",
+  "seoKeywords": "convertidor de temperatura, grados celsius a fahrenheit, fahrenheit a celsius, celsius a kelvin, kelvin a celsius, convertir unidades de temperatura, temperatura del horno en fahrenheit, temperatura corporal en fahrenheit",
+  "intro": "Estás siguiendo una receta de un horno británico que dice 180 ° C, pero tu horno estadounidense solo muestra Fahrenheit. O está viendo un pronóstico meteorológico de EE. UU. que dice 95 ° F y no tiene idea de si hace calor o frío según sus estándares. O estás haciendo un experimento químico que requiere temperaturas en Kelvin. La conversión de temperatura es una de las conversiones de unidades más comunes que las personas necesitan, y el convertidor de temperatura lo hace sin esfuerzo. Convierta entre Celsius, Fahrenheit y Kelvin al instante. Ya sea que esté cocinando, viajando, haciendo tareas científicas, monitoreando el clima o trabajando en cualquier campo que involucre mediciones de temperatura, esta herramienta le brinda el número correcto en la escala correcta en todo momento.",
+  "whatIs": "Un convertidor de temperatura traduce las lecturas de temperatura entre las tres escalas utilizadas en todo el mundo: Celsius (°C), Fahrenheit (°F) y Kelvin (K). Celsius es el estándar métrico utilizado por la mayor parte del mundo para la medición diaria de la temperatura, la ciencia y la cocina. El agua se congela a 0°C y hierve a 100°C. Fahrenheit se usa principalmente en los Estados Unidos, sus territorios y algunas naciones caribeñas. El agua se congela a 32°F y hierve a 212°F. Kelvin es la unidad base del SI para la temperatura, utilizada en contextos científicos donde las mediciones absolutas importan. Comienza en el cero absoluto (-273,15°C, la temperatura teórica más baja posible) y cada unidad Kelvin equivale a un grado Celsius. Las fórmulas de conversión son: °F = (°C × 9/5) + 32, °C = (°F - 32) × 5/9, K = °C + 273.15, °C = K - 273.15, °F = (K - 273.15) × 9/5 + 32, K = (°F - 32) × 5/9 + 273.15. La herramienta cubre las seis direcciones entre estas tres escalas, recalcula con cada tecla y redondea el resultado a dos decimales; la escala Rankine no está incluida.",
+  "howToUse": [
+    "Escribe la temperatura en el campo: admite decimales (37.5) y valores negativos (-40).",
+    "Elige la escala de origen y la de destino (Celsius, Fahrenheit o Kelvin). El resultado se actualiza con cada tecla; no hay nada que enviar.",
+    "Pulsa una referencia —punto de congelación, temperatura ambiente, temperatura corporal o punto de ebullición— para cargar ese valor en Celsius con un clic.",
+    "El número grande es la escala de destino; debajo aparecen las otras dos escalas, redondeadas a dos decimales.",
+    "Copiar lleva el valor de destino con su unidad al portapapeles."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué los EE. UU. y la mayor parte del mundo usan diferentes escalas de temperatura?",
+      "a": "La escala Fahrenheit fue desarrollada por Daniel Gabriel Fahrenheit en 1724 y fue ampliamente adoptada en los países de habla inglesa. La escala Celsius fue propuesta por Anders Celsius en 1742 y se convirtió en el estándar en la mayoría de los países del sistema métrico. Estados Unidos intentó metricar en la década de 1970 (la Ley de conversión Métrica de 1975), pero el esfuerzo fue voluntario y nunca se adoptó por completo, en parte debido a la resistencia pública y al costo de la conversión. Como resultado, los EE. UU. todavía usan Fahrenheit para pronósticos meteorológicos, temperaturas de cocción y referencias diarias de temperatura, mientras que la ciencia y la medicina en los EE.UU. usan Celsius."
+    },
+    {
+      "q": "¿A qué temperatura se leen igual Celsius y Fahrenheit?",
+      "a": "A -40 grados, Celsius y Fahrenheit son exactamente iguales: -40°C = -40 ° F. Este es el único punto donde las dos escalas se cruzan. Puede verificar esto: inserte -40 en la fórmula de conversión: (-40 × 9/5) + 32 = -72 + 32 = -40. Este hecho divertido se usa a menudo como un punto de enseñanza memorable en las clases de matemáticas y ciencias para ayudar a los estudiantes a comprender que las dos escalas, aunque son diferentes, convergen exactamente a una temperatura."
+    },
+    {
+      "q": "¿Qué es el cero absoluto y por qué Kelvin comienza allí?",
+      "a": "El cero absoluto (-273,15°C, -459,67 ° F, 0 K) es la temperatura teórica más baja posible, donde el movimiento molecular alcanza su mínimo. No se puede alcanzar en la práctica, aunque los científicos han llegado a mil millonésimas de grado. Kelvin comienza en cero absoluto porque es una escala de temperatura absoluta: cada grado Kelvin representa el mismo cambio de energía, y cero significa cero energía térmica. Esto hace que Kelvin sea esencial para los cálculos científicos que involucran las leyes de los gases, la termodinámica y la mecánica cuántica, donde las proporciones de temperaturas importan. Por ejemplo, duplicar una temperatura de 200 K a 400 K significa duplicar la energía térmica, pero duplicar de 200 ° C a 400°C NO duplica la energía térmica porque Celsius no comienza con energía cero."
+    },
+    {
+      "q": "¿Cuál es una temperatura ambiente confortable en cada báscula?",
+      "a": "Generalmente se considera que la temperatura ambiente confortable es: 20-22°C (68-72°F), que es 293-295 K. Para dormir, se recomienda un poco más fresco: 18-20°C(65-68°F). Para cocinar, las temperaturas comunes del horno son: 150 ° C (300 ° F) para cocción lenta, 180 ° C (350 ° F) para cocción general, 200°C (400°F) para asar y 230°C (450°F) para cocción a alta temperatura. La temperatura del cuerpo humano es de aproximadamente 37°C (98,6 ° F), 310 K. La fiebre generalmente se define como una temperatura corporal superior a 38°C (100,4°F). Estos puntos de referencia le ayudan a estimar rápidamente si un resultado de conversión de temperatura tiene sentido."
+    },
+    {
+      "q": "¿Cómo se convierte entre grados Celsius y Fahrenheit sin una herramienta?",
+      "a": "Para estimaciones mentales rápidas: para convertir aproximadamente Celsius a Fahrenheit, duplique el valor Celsius y agregue 30 (la fórmula exacta es × 9/5 + 32). Entonces, 20°C → 20×2+30 = 70 ° F (la respuesta exacta es 68 ° F, lo suficientemente cerca para viajar). Para convertir aproximadamente Fahrenheit a Celsius, reste 30 y luego reduzca a la mitad: 86°F → (86-30)/2 = 28°C (la respuesta exacta es 30°C). Estas aproximaciones están dentro de unos pocos grados para el clima típico y las temperaturas de cocción. Para conversiones exactas (trabajo científico, temperaturas médicas o cocción de precisión), use las fórmulas exactas o este convertidor. Recuerde: las fórmulas precisas son °F = (°C × 9/5) + 32 y °C = (°F - 32) × 5/9."
+    }
+  ],
+  "keywords": [
+    "calculadora de conversión de temperatura",
+    "grados celsius a fahrenheit",
+    "fahrenheit a celsius",
+    "convertidor de kelvin a celsius",
+    "convertidor de temperatura en línea",
+    "convertir unidades de temperatura",
+    "conversión de la temperatura corporal",
+    "conversión de la temperatura del horno",
+    "convertidor de c a f",
+    "conversión de f a c",
+    "calculadora de unidades de temperatura",
+    "convertidor de temperatura gratuito",
+    "conversión de temperatura meteorológica",
+    "convertidor de temperatura de cocción",
+    "conversión de termómetro digital",
+    "tabla celsius fahrenheit",
+    "convertidor de temperatura absoluta",
+    "convertidor de escala de temperatura"
+  ],
+  "examples": [
+    {
+      "input": "100°C to °F",
+      "calculation": "100×9/5+32=212",
+      "result": "100°C=212°F"
+    },
+    {
+      "input": "32°F to °C",
+      "calculation": "(32-32)×5/9=0",
+      "result": "32°F=0°C"
+    },
+    {
+      "input": "37°C to °F",
+      "calculation": "37×9/5+32=98.6",
+      "result": "37°C=98.6°F"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Temperaturas de referencia en °C, °F y K",
+      "body": "Las tres escalas miden lo mismo con distinta graduación: una diferencia de 1 °C equivale a 1 K y a 1.8 °F, y solo cambia el punto cero. Kelvin no admite valores negativos: 0 K es el cero absoluto, la temperatura más baja posible. La tabla sirve para comprobar un resultado: 37 °C de temperatura corporal deben dar 98.6 °F y 310.15 K.",
+      "table": {
+        "head": [
+          "Referencia",
+          "°C",
+          "°F",
+          "K"
+        ],
+        "rows": [
+          [
+            "Cero absoluto",
+            "-273.15",
+            "-459.67",
+            "0"
+          ],
+          [
+            "El agua se congela",
+            "0",
+            "32",
+            "273.15"
+          ],
+          [
+            "Temperatura ambiente",
+            "21",
+            "69.8",
+            "294.15"
+          ],
+          [
+            "Temperatura corporal",
+            "37",
+            "98.6",
+            "310.15"
+          ],
+          [
+            "El agua hierve",
+            "100",
+            "212",
+            "373.15"
+          ]
+        ]
+      }
+    }
+  ],
+  "seeAlso": [
+    {
+      "href": "/es/converters/unit-converter/",
+      "label": "Convertidor de unidades"
+    },
+    {
+      "href": "/es/converters/cooking-measurement-converter/",
+      "label": "Medidas de cocina"
+    },
+    {
+      "href": "/es/converters/celsius-to-fahrenheit-converter/",
+      "label": "Celsius a Fahrenheit"
+    }
+  ]
+}

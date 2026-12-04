@@ -1,0 +1,52 @@
+{
+  "title": "Comprobación de puertos",
+  "intro": "Escribe un nombre de host o una dirección IP y la página lo resuelve, luego pregunta a Shodan InternetDB qué puertos han visto abiertos los escaneos a escala de internet en esa dirección. También lista los hostnames vistos en la misma dirección y los CVE conocidos de los servicios encontrados. Debajo hay una tabla de referencia con buscador de los puertos que más se encuentran los desarrolladores.",
+  "whatIs": "En esta página hay dos cosas. La mitad superior es una consulta: tu navegador resuelve el hostname mediante un resolutor DNS-over-HTTPS público, toma la primera dirección IPv4 y consulta Shodan InternetDB, un índice gratuito construido con los escaneos de Shodan a escala de internet. Ese índice devuelve los puertos que esos escaneos vieron abiertos, los hostnames y CPE asociados a la dirección y los identificadores CVE de servicios vulnerables conocidos. La mitad inferior es una tabla de referencia estática con los puertos comunes y el servicio que convencionalmente tiene asignado, filtrable mientras escribes. Ninguna de las dos mitades sondea tu servidor. Un navegador no puede abrir conexiones TCP en crudo, y escanear sistemas de terceros sin permiso es mala idea tanto técnica como legalmente. El índice es además histórico: un puerto cerrado desde el último escaneo puede seguir apareciendo, y un host que nunca se ha escaneado no devuelve nada. Para ver qué está escuchando de verdad en una máquina que controlas, ejecuta ss -tulpn (Linux), netstat -an (Windows) o lsof -i -P -n (macOS) en esa máquina. Para una prueba externa autorizada, lanza nmap desde un host que administres contra un objetivo que sea tuyo o para el que tengas permiso por escrito.",
+  "howToUse": [
+    "Escribe un nombre de host (example.com) o una dirección IPv4 en el campo y pulsa Comprobar puertos.",
+    "Lee primero la IP resuelta: es la dirección cuyo registro de escaneo se muestra, algo que importa en alojamiento compartido.",
+    "Las etiquetas listan los puertos que esos escaneos vieron abiertos, cada uno con el servicio que convencionalmente se le asigna. Debajo aparecen hostnames e identificadores CVE cuando el índice los tiene.",
+    "Usa el buscador de Reference de puertos comunes para consultar cualquier número de puerto o nombre de servicio.",
+    "Para una comprobación real en tu propia máquina, ejecuta uno de los comandos locales de arriba; esta página nunca se conecta al host que introduces."
+  ],
+  "faq": [
+    {
+      "q": "¿De verdad escanea mi servidor?",
+      "a": "No. Lee Shodan InternetDB, un registro de escaneos pasados a escala de internet. No se envía ningún paquete desde tu navegador ni desde este sitio al host que introduces, así que un puerto abierto hace cinco minutos no aparecerá."
+    },
+    {
+      "q": "¿Por qué aparece un puerto abierto si ya está cerrado?",
+      "a": "El índice es una instantánea de lo que vieron los rastreadores de Shodan, actualizada según su calendario. Los cambios de cortafuegos y los reinicios de servicio posteriores a ese escaneo no se reflejan hasta que la dirección se escanea de nuevo."
+    },
+    {
+      "q": "¿Qué son los identificadores CVE?",
+      "a": "Vulnerabilidades conocidas que Shodan asocia con las versiones de software que identificó en esa dirección. Que aparezca un CVE no demuestra que el host sea explotable, pero es una pista clara para revisar versiones y parchear."
+    },
+    {
+      "q": "¿Por qué no devuelve nada para mi dirección?",
+      "a": "La dirección no tiene registro de escaneo, algo habitual en alojamiento compartido, IP nuevas y direcciones detrás de un CDN. Prueba la dirección del servidor de origen o escanea el host tú mismo con nmap si es tuyo."
+    }
+  ],
+  "keywords": [
+    "comprobar puertos",
+    "escáner de puertos",
+    "shodan",
+    "buscar puerto",
+    "puertos comunes"
+  ],
+  "seoTitle": "Comprobador de puertos abiertos: qué vio Shodan en un host",
+  "seoDescription": "Resuelve un nombre de host y consulta qué puertos registraron como abiertos los escaneos de Shodan, además de hostnames y CVE conocidos. No es un escaneo en vivo desde tu navegador.",
+  "seoKeywords": "comprobar puertos abiertos, escáner de puertos online, shodan internetdb, puertos abiertos, lista de puertos comunes, buscar servicio por puerto",
+  "examples": [
+    {
+      "input": "Host: example.com",
+      "calculation": "Resolver registro A → consultar internetdb.shodan.io → listar puertos abiertos",
+      "result": "93.184.216.34 — 80/tcp HTTP, 443/tcp HTTPS; sin CVE listados"
+    },
+    {
+      "input": "IP: 192.0.2.10",
+      "calculation": "Consultar el índice para la dirección",
+      "result": "Sin registro: nunca se ha observado un puerto abierto en esta dirección"
+    }
+  ]
+}

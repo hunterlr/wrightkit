@@ -1,0 +1,76 @@
+{
+  "title": "Generador de Hash",
+  "seoTitle": "Generador de Hash",
+  "seoDescription": "Generador de hash en línea gratuito-herramienta de herramientas para desarrolladores. Genere hashes SHA-1, SHA-256, SHA-384 a partir de cualquier texto.",
+  "seoKeywords": "generador de hash, SHA-1, SHA - 256, SHA-384, hash criptográfico, SubtleCrypto API",
+  "intro": "Genere hashes criptográficos al instante con nuestro generador de Hash en línea gratuito. Calcule MD5, SHA-1, SHA-256, SHA - 384, SHA-512 y otros valores hash a partir de la entrada de texto o archivo. Esta herramienta esencial para desarrolladores, profesionales de la seguridad y verificación de la integridad de los datos admite múltiples algoritmos hash con resultados instantáneos. Úselo para verificar la integridad de los archivos, generar sumas de comprobación, contraseñas hash para pruebas, crear identificadores únicos o aprender sobre hash criptográfico. La herramienta procesa todo localmente en su navegador: sus datos confidenciales nunca abandonan su dispositivo, lo que garantiza una seguridad y privacidad completas para las entradas confidenciales.",
+  "whatIs": "El generador de Hash es una herramienta criptográfica que calcula resúmenes de hash a partir de texto o archivos de entrada utilizando varios algoritmos de hash. Los algoritmos admitidos incluyen MD5 (128 bits, heredado), SHA-1 (160 bits, heredado), familia SHA-2: SHA-224, SHA-256, SHA-384, SHA-512 (estándar actual), familia SHA-3: SHA3-224, SHA3-256, SHA3-384, SHA3 - 512 (último estándar) y RIPEMD-160. La herramienta acepta la entrada de texto directamente en el editor o la carga de archivos mediante arrastrar y soltar o selector de archivos. Para los archivos, utiliza la API FileReader para leer y procesar el contenido sin cargarlo en ningún servidor. La salida se muestra en formato hexadecimal con opciones para representaciones de matrices de bytes, mayúsculas y minúsculas. La herramienta también admite la generación de HMAC (Código de autenticación de mensajes basado en Hash) cuando se proporciona una clave secreta. La herramienta se actualiza continuamente para admitir los estándares y especificaciones más recientes, lo que garantiza la compatibilidad con los flujos de trabajo de desarrollo web modernos y las mejores prácticas en toda la industria.",
+  "howToUse": [
+    "Abra el Generador de Hash en su navegador — no es necesario instalarlo ni registrarse.",
+    "Seleccione el algoritmo hash deseado en el menú desplegable (se recomienda SHA-256 para la mayoría de los casos de uso).",
+    "Ingrese su texto en el área de entrada o cargue un archivo usando el selector de archivos o arrastre y suelte.",
+    "Si usa el modo HMAC, ingrese su clave secreta en el campo clave.",
+    "El hash se calcula instantáneamente a medida que escribe, sin necesidad de hacer clic en un botón para ingresar texto.",
+    "Copie el valor hash generado en su portapapeles usando el botón copiar."
+  ],
+  "faq": [
+    {
+      "q": "¿Es gratuito el generador de Hash?",
+      "a": "Sí, esta herramienta es completamente gratuita, sin límites de uso, sin necesidad de una cuenta y sin funciones premium. Puede generar hashes ilimitados utilizando cualquier algoritmo compatible. Todo el procesamiento se realiza localmente en su navegador, lo que lo hace adecuado para el hash de datos confidenciales sin preocupaciones de privacidad."
+    },
+    {
+      "q": "¿Qué algoritmo hash debería usar?",
+      "a": "Para aplicaciones sensibles a la seguridad, como el hash de contraseñas, use SHA - 256 o SHA-512. Para la verificación de la integridad de los archivos, SHA - 256 es el estándar actual de la industria. MD5 y SHA - 1 se proporcionan para compatibilidad heredada, pero no deben usarse con fines de seguridad, ya que tienen vulnerabilidades de colisión conocidas. SHA - 3 es el estándar más nuevo y ofrece el margen de seguridad más alto."
+    },
+    {
+      "q": "¿Mis datos se mantienen privados?",
+      "a": "Absolutamente. Todo el hash se realiza localmente en su navegador usando JavaScript. No se transmiten datos de texto o archivos a ningún servidor. Esto hace que la herramienta sea segura para cifrar información confidencial como contraseñas, datos personales o contenido patentado. La herramienta funciona sin conexión después de la carga inicial de la página."
+    },
+    {
+      "q": "¿Puedo hashear archivos grandes?",
+      "a": "Sí, la herramienta puede hacer hash de archivos de cualquier tamaño limitado solo por la memoria disponible de su navegador. Para archivos muy grandes (más de 100 MB), el procesamiento puede tardar unos segundos. El archivo se lee utilizando la API de FileReader y se procesa en fragmentos para evitar congelar la interfaz del navegador."
+    },
+    {
+      "q": "¿Qué es HMAC y cuándo debo usarlo?",
+      "a": "HMAC (Código de autenticación de mensajes basado en Hash) combina una función hash con una clave secreta para proporcionar integridad y autenticación de datos. Use HMAC cuando necesite verificar que un mensaje no haya sido modificado Y que provenga de alguien que conozca la clave secreta. Los casos de uso comunes incluyen firma de solicitudes API, generación de tokens JWT y protocolos de autenticación de mensajes."
+    },
+    {
+      "q": "¿Puedo verificar la suma de comprobación de un archivo con esta herramienta?",
+      "a": "Sí, simplemente cargue el archivo, seleccione el mismo algoritmo utilizado para generar la suma de comprobación original y compare el hash de salida con la suma de comprobación proporcionada. Si coinciden, el archivo no se ha modificado. Esto se usa comúnmente para verificar paquetes de software descargados, imágenes ISO y otros archivos distribuidos."
+    }
+  ],
+  "keywords": [
+    "generador de hash en línea",
+    "Generador SHA - 1",
+    "Generador SHA-256",
+    "Generador SHA-384",
+    "hash criptográfico",
+    "API de SubtleCrypto",
+    "calculadora de hash",
+    "generador de suma de comprobación",
+    "hash de contraseña",
+    "integridad de los datos",
+    "herramienta gratuita en línea",
+    "calculadora",
+    "Hash SHA en línea",
+    "huella dactilar del archivo",
+    "herramienta hash segura"
+  ],
+  "examples": [
+    {
+      "input": "Text: hello, Algorithm: SHA-256",
+      "calculation": "UTF-8 encode → SHA-256 compression function → 256-bit digest → Hex",
+      "result": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824"
+    },
+    {
+      "input": "Text: hello, Algorithm: MD5",
+      "calculation": "Pad to 512-bit blocks → MD5 rounds → 128-bit digest",
+      "result": "5d41402abc4b2a76b9719d911017c592"
+    },
+    {
+      "input": "File: [binary data 1KB], Algorithm: SHA-1",
+      "calculation": "Stream file chunks → SHA-1 compression → 160-bit digest",
+      "result": "aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d"
+    }
+  ]
+}

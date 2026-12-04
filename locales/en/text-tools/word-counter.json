@@ -1,0 +1,157 @@
+{
+  "title": "Word Counter",
+  "seoTitle": "Word Counter — Words, Characters & Reading Time",
+  "quickAnswer": "Paste text to count words, characters with and without spaces, sentences, and paragraphs, with reading time and average sentence length.",
+  "seoDescription": "Count words, characters, sentences, and paragraphs as you type, with reading time and average sentence length. Free, no signup, text stays in your browser.",
+  "seoKeywords": "Free online word counter - text tools tool. Works in your browser, no signup needed, your data stays private.",
+  "intro": "Need an accurate word count for your essay, article, or document? This word counter gives you instant, precise counts for words, characters, sentences, and paragraphs. Whether you are a student hitting a word limit, a writer tracking daily output, a translator estimating project size, or a content manager verifying brief requirements, this tool tells you exactly how much you have written. It goes beyond simple word count to give you characters with and without spaces, sentence count, paragraph count, and average words per sentence. No uploading files, no software to install -- just paste your text and get comprehensive stats instantly.",
+  "whatIs": "Word counting looks simple, but the rules vary and the differences matter when a limit is strict. This counter splits text into tokens at whitespace and at punctuation — commas, full stops, brackets, slashes, dashes and apostrophes all end a token — so \"well-known\" counts as two words and \"don't\" also counts as two. Numbers count as whole words (42 is one). Chinese, Japanese and Korean characters are counted one per character, because those scripts do not separate words with spaces. On top of the word count the page reports characters with and without spaces, sentences (split at . ! ? and their CJK equivalents), paragraphs (separated by blank lines), lines, average words per sentence, and an estimated reading time at 200 words per minute. Everything is recalculated on each keystroke, and the text never leaves the browser.",
+  "howToUse": [
+    "Paste your text into the word counter input area -- counts update automatically as you type.",
+    "View your word count, character counts with and without spaces, sentences, paragraphs, lines and the average number of words per sentence.",
+    "Check the estimated reading time — 200 words per minute — when you need to know how long a piece will take to read.",
+    "Clear the box and paste new text to count a different document; nothing is saved between visits."
+  ],
+  "faq": [
+    {
+      "q": "How does this word counter handle hyphenated words?",
+      "a": "A hyphen separates words here: well-known counts as two, and so do self-esteem and mother-in-law. Contractions behave the same way, so don't counts as two. If your target count comes from a tool that merges them, expect this figure to run slightly higher."
+    },
+    {
+      "q": "Is this count the same as Microsoft Word or Google Docs?",
+      "a": "Not necessarily. Different tools use different counting rules, especially for hyphenated words, numbers with punctuation, and special characters. The differences are usually small (a few percent) but can matter for strict word limits. Always verify which counting method your institution or publication uses."
+    },
+    {
+      "q": "Does the tool count words in languages other than English?",
+      "a": "Yes. Languages that separate words with spaces count normally. For Chinese, Japanese and Korean, where words are not separated by spaces, each character counts as one word — that is effectively a character count, and it is the convention editors usually apply to those scripts. Text that mixes Latin and CJK is counted in both ways and added together."
+    },
+    {
+      "q": "Can I count words in a PDF or image file?",
+      "a": "Not directly. You need to extract the text first by copying from the PDF or using OCR for images, then paste the text into the counter. Some word counter tools offer file upload with built-in text extraction, but this tool works with pasted text only."
+    },
+    {
+      "q": "Why do different word counters give different results for the same text?",
+      "a": "Counting rules vary. Some tools count hyphenated words as multiple words, treat punctuation differently, or handle line breaks inconsistently. For consistent results, use the same tool throughout a project. If you need to meet a specific word limit, ask which tool or method your institution uses and match that approach."
+    }
+  ],
+  "keywords": [
+    "word counter online free",
+    "count words in text",
+    "character counter tool",
+    "word count checker",
+    "paragraph counter",
+    "sentence counter",
+    "text analysis tool",
+    "word frequency counter",
+    "reading time calculator",
+    "word limit checker",
+    "essay word counter",
+    "article word count",
+    "keyword density checker",
+    "content length tool",
+    "unique word counter",
+    "words per minute calculator",
+    "copy word count",
+    "writing tool online"
+  ],
+  "examples": [
+    {
+      "input": "Text: The quick brown fox jumps over the lazy dog",
+      "calculation": "Split on spaces and punctuation, drop empty fragments, then count the remaining letters",
+      "result": "9 words, 35 characters without spaces, 43 with spaces"
+    },
+    {
+      "input": "Three sentences of about 50 words in one paragraph",
+      "calculation": "Count words, then sentences, then paragraphs, then reading time at 200 words per minute",
+      "result": "50 words, 3 sentences, 1 paragraph, reading time ~1 min"
+    }
+  ],
+  "formula": [
+    "Words = the non-empty fragments left after splitting the trimmed text on whitespace and on . , ! ? ; : ( ) [ ] { } ' \" / \\ - – — , keeping only fragments that contain Latin letters, plus one count per CJK character.",
+    "Characters = the length of the text including spaces. Characters without spaces = the same length after every whitespace character is removed.",
+    "Sentences = non-empty fragments after splitting on . ! ? and on the full-width stops 。！？.",
+    "Reading time = words ÷ 200 words per minute, rounded up."
+  ],
+  "seeAlso": [
+    {
+      "href": "/text-tools/reading-time-calculator/",
+      "label": "Reading Time Calculator"
+    },
+    {
+      "href": "/text-tools/essay-counter-readability-analyzer/",
+      "label": "Essay Readability Analyzer"
+    },
+    {
+      "href": "/text-tools/readability-score-checker/",
+      "label": "Readability Score Checker"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How many words are in a sentence, a paragraph, or a page?",
+      "body": "These are the ranges style guides and readability formulas use for English prose, not hard limits: a paragraph can be a single word. Paste your own text above and the counter reports the exact figures instead of an average.",
+      "table": {
+        "head": [
+          "Unit",
+          "Typical words",
+          "Where the range comes from"
+        ],
+        "rows": [
+          [
+            "One sentence",
+            "15–20",
+            "Web readability guidance sits at 14–18; academic writing often runs 25 or more"
+          ],
+          [
+            "One paragraph",
+            "100–200",
+            "Three to five sentences, the range most style guides describe"
+          ],
+          [
+            "One double-spaced page",
+            "250–300",
+            "12 pt type, 1-inch margins: the basis of most \"words per page\" targets"
+          ],
+          [
+            "One single-spaced page",
+            "~500",
+            "The same page without the extra line spacing, so roughly double"
+          ],
+          [
+            "A five-minute read",
+            "~1,000",
+            "At the 200 words per minute this counter uses for reading time"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "How many words are there in English?",
+      "body": "It depends which dictionary you count, and none of these figures is the single right total.",
+      "table": {
+        "head": [
+          "Source",
+          "Words"
+        ],
+        "rows": [
+          [
+            "Words in current use (estimates)",
+            "~170,000"
+          ],
+          [
+            "Merriam-Webster Unabridged",
+            "~470,000"
+          ],
+          [
+            "Oxford English Dictionary, including historical and technical terms",
+            "500,000+"
+          ],
+          [
+            "Words a typical adult uses actively",
+            "20,000–35,000"
+          ]
+        ]
+      }
+    }
+  ]
+}

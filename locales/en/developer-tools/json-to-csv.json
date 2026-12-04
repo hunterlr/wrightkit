@@ -1,0 +1,58 @@
+{
+  "title": "JSON to CSV Converter",
+  "intro": "Convert JSON data to CSV format instantly with our free online transformer. Upload or paste JSON arrays and get properly formatted CSV output with automatic header detection, customizable delimiters, and nested object flattening. Whether you are exporting API data for spreadsheet analysis, migrating JSON databases to tabular formats, preparing data for Excel or Google Sheets import, generating reports from structured data, or integrating JSON feeds with legacy systems, this converter handles complex structures including nested objects, arrays of objects, mixed data types, and large datasets with configurable options for optimal output.",
+  "whatIs": "JSON to CSV Converter is a data transformation tool that converts JSON (JavaScript Object Notation) data into CSV (Comma-Separated Values) format, two of the most widely used data interchange formats in modern computing. JSON is the standard for APIs, NoSQL databases, and configuration files, while CSV is universally supported by spreadsheet applications (Excel, Google Sheets, LibreOffice Calc), relational databases (PostgreSQL COPY, MySQL LOAD DATA), data analysis tools (Python pandas, R, Power BI), and business intelligence platforms. The converter analyzes your JSON structure to automatically detect column headers (using property names from the first object or all unique keys across objects), flatten nested objects using dot notation (address.city becomes a column), handle arrays by expanding or joining them into single cells, preserve data types with appropriate CSV quoting, and handle edge cases like commas and quotes within values (properly escaping per RFC 4180). For nested or hierarchical JSON, the tool provides options to flatten, preserve paths, or generate multiple related CSV files.",
+  "howToUse": [
+    "Paste your JSON array into the input editor or upload a .json file containing an array of objects that you want to convert to CSV format",
+    "Configure conversion options: choose delimiter (comma, semicolon, tab, or custom), select how to handle nested objects (flatten with dot notation, ignore, or stringify), and set array handling behavior",
+    "Click the Convert to CSV button to process your JSON data and generate the corresponding CSV output in the results panel",
+    "Preview the CSV output showing the first rows with proper column headers derived from your JSON property names and correctly separated values",
+    "Copy the CSV to your clipboard for pasting into spreadsheets or download as a .csv file ready for import into Excel, Google Sheets, or database tools"
+  ],
+  "faq": [
+    {
+      "q": "What JSON structures can be converted to CSV and what are the limitations?",
+      "a": "CSV is inherently a flat, two-dimensional format (rows and columns) while JSON supports arbitrary nesting depth. The converter handles: flat JSON arrays of objects (perfect fit, one row per object), nested objects (flattened with dot notation like user.name or user.address.city), arrays within objects (joined with delimiter or expanded with index dots), and heterogeneous arrays (objects with different schemas are unified with nulls for missing fields). Limitations: deeply nested structures may produce many columns when flattened, arrays of primitive values with inconsistent lengths are joined into single cells, and very wide JSON objects (100+ properties) produce very wide CSV files that may exceed spreadsheet column limits. For extremely complex JSON, consider first simplifying the structure or converting to multiple related CSV files with foreign key relationships."
+    },
+    {
+      "q": "How does the converter handle nested JSON objects and arrays within the data?",
+      "a": "The converter uses configurable strategies for nested data. Nested objects are handled by flattening: an object like {user: {name: John, address: {city: NYC}}} becomes columns user.name and user.address.city. Arrays within objects are handled in three modes: join mode (combines items into a single comma-delimited cell like red,green,blue), expand mode (creates item[0], item[1], item[2] columns for indexed access), and rows mode (duplicates the other columns for each array item, creating multiple CSV rows). For arrays of objects (the most common conversion scenario), each array element becomes one CSV row with columns from the object's properties. The converter automatically detects the most common structure and applies appropriate flattening, but you can override per-field behavior in advanced settings."
+    },
+    {
+      "q": "What delimiters are supported and which should I use?",
+      "a": "The tool supports comma (,), semicolon (;), tab (\\t), pipe (|), and custom single-character or multi-character delimiters. The choice depends on your data and target application: comma is the most widely used and recognized as the CSV standard, but requires proper quoting of values containing commas; semicolon is the default separator in many European locales that use comma as decimal separator (avoids conflict between field separators and decimal points); tab (TSV format) is ideal when your data contains many commas that would require quoting; pipe is useful when both commas and semicolons appear in data values. Regardless of delimiter chosen, values containing the delimiter character are automatically quoted with double quotes per RFC 4180, and embedded double quotes are escaped as two consecutive double quotes."
+    },
+    {
+      "q": "Can I convert CSV back to JSON after making edits in a spreadsheet?",
+      "a": "While this tool focuses on JSON to CSV conversion, making edits in a spreadsheet and converting back is a common workflow. The round-trip is straightforward for flat data: your CSV columns map back to JSON field names and rows map to array items. However, information is lost during conversion: flattened nested structures (user.name column) cannot automatically reconstruct the nested object {user: {name: value}} without schema hints (you can use our separator configuration like \".\" as the nesting indicator to enable reconstruction), and joined arrays (red,green,blue) need to be split back by their delimiter. For round-trip workflows, choose a delimiter that does not appear in your data, use consistent column naming, and document any manual schema mappings. We recommend using our companion tools or schema definitions for complex round-trip scenarios."
+    },
+    {
+      "q": "How does the converter handle large JSON files and ensure correct encoding?",
+      "a": "For files up to approximately 5MB, the entire conversion happens in your browser with no server upload, ensuring complete data privacy and fast processing. The converter processes the JSON array row by row rather than loading everything into a string stream, preventing memory bottlenecks. For encoding: the tool outputs UTF-8 by default (the standard encoding for modern applications), with optional BOM (Byte Order Mark) inclusion for Excel compatibility (Excel historically has trouble auto-detecting UTF-8 encoding in CSV files without BOM, displaying special characters as garbled text). When special characters (Chinese, Japanese, Arabic, emoji) appear in your data, always use UTF-8 output with BOM enabled if importing to Excel. For files exceeding browser memory limits, consider splitting the JSON into smaller chunks or using command-line tools like jq for initial filtering before conversion."
+    }
+  ],
+  "keywords": [
+    "json to csv",
+    "convert json to csv",
+    "json csv converter",
+    "json to spreadsheet",
+    "json export csv",
+    "json array to csv",
+    "json data to excel"
+  ],
+  "seoTitle": "JSON to CSV Converter",
+  "seoDescription": "Convert a JSON array to CSV with automatic headers, a choice of delimiter, and options for nested objects, then copy or download the result.",
+  "seoKeywords": "json csv convert transform",
+  "examples": [
+    {
+      "input": "JSON: [{\"name\":\"Alice\",\"age\":30},{\"name\":\"Bob\",\"age\":25}]",
+      "calculation": "Extract keys as headers → Map values to rows → Escape commas/quotes",
+      "result": "name,age\\nAlice,30\\nBob,25"
+    },
+    {
+      "input": "Nested: [{\"id\":1,\"tags\":[\"a\",\"b\"]}]",
+      "calculation": "Flatten nested arrays → Join with semicolon → Output CSV",
+      "result": "id,tags\\n1,a;b"
+    }
+  ]
+}

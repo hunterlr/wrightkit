@@ -1,0 +1,72 @@
+{
+  "title": "Robots.txt生成器",
+  "seoTitle": "Robots.txt生成器",
+  "seoDescription": "免费在线Robots.txt生成器。可视化配置搜索引擎爬虫规则，生成标准robots.txt文件。",
+  "seoKeywords": [
+    "robots.txt",
+    "robots.txt生成器",
+    "SEO工具",
+    "爬虫规则",
+    "网站配置"
+  ],
+  "intro": "robots.txt 是搜索引擎爬虫访问你的网站时首先查看的文件之一，弄错了可能意外阻止你的好页面出现在搜索结果中。我们的 robots.txt 生成器帮你创建格式正确的文件，不需要背语法或担心打字错误把一切搞坏。只要选择允许或阻止哪些搜索引擎，指定要排除的目录，指向你的站点地图，几秒钟就能得到一份可以上传的 robots.txt 文件。对 SEO 优化和网站管理都非常重要，正确配置能显著提升你的搜索排名表现。",
+  "whatIs": "robots.txt 生成器是一个创建 robots.txt 文件的工具——放在网站根目录的纯文本文件，告诉搜索引擎爬虫哪些页面允许访问、哪些不允许。文件遵循 Robots Exclusion Protocol，一个被 Google、Bing、Yahoo 和几乎所有其他搜索引擎广泛尊重的标准。robots.txt 文件像一组指令：你可以告诉所有爬虫远离某些目录，阻止特定爬虫访问全站，或允许所有内容但屏蔽几个私密文件夹。文件使用简单的语法，包含指令如 User-agent（你在跟哪个爬虫说话）、Disallow（要屏蔽的路径）、Allow（允许的路径）和 Sitemap（站点地图位置）。正确设置这个文件很重要，因为错误可能带来严重后果。Disallow 里的一个拼写错误可能意外阻止整个网站被 Google。反过来说，配置得当的 robots.txt 可以防止低质量或重复内容被索引，减少过度爬取的服务器负载，并让管理后台等私密区域不出现在搜索结果中。",
+  "howToUse": [
+    "选择默认访问策略——是允许所有爬虫访问网站还是从更限制性的方式开始。",
+    "如果需要为 Google、Bing 或其他爬虫设置不同访问级别，添加针对特定搜索引擎的规则。",
+    "指定要阻止爬取的目录或文件类型，比如管理文件夹、私密区域或重复内容部分。",
+    "填入站点地图 URL 帮助搜索引擎更高效地发现和索引重要页面。",
+    "复制生成的 robots.txt 内容上传到网站根目录，然后用 Google Search Console 的 robots.txt 测试工具验证。"
+  ],
+  "faq": [
+    {
+      "q": "没有 robots.txt 文件会怎样？",
+      "a": "没有 robots.txt 文件时，所有搜索引擎爬虫默认可以访问网站所有内容。对大多数小网站来说这没问题——Google 和 Bing 会尽量索引一切。但如果有私密区域、重复页面或生成低质量内容的动态 URL，这些也会被索引。至少有一份基本的 robots.txt 并指向站点地图被认为是最佳实践。"
+    },
+    {
+      "q": "robots.txt 能阻止人访问我的页面吗？",
+      "a": "不能——robots.txt 只指示搜索引擎爬虫。它不阻止人类访客或直接访问 URL。如果需要真正保护页面私密，使用密码保护或身份验证。任何人都可以访问 yourdomain.com/robots.txt 查看文件内容，所以不要指望它来隐藏敏感信息或秘密页面。"
+    },
+    {
+      "q": "在 robots.txt 里屏蔽页面能让 Google 删除索引吗？",
+      "a": "在 robots.txt 屏蔽页面阻止 Google 爬取，但不保证删除。如果 Google 已经索引了该 URL，链接可能仍出现在搜索结果中但没有描述。要快速从搜索结果中删除页面，用 Google Search Console 的移除工具或在页面添加 noindex 标签。最干净的方法是同时使用 noindex 和移除请求。"
+    },
+    {
+      "q": "怎么确认 robots.txt 是否生效？",
+      "a": "用 Google Search Console 的 robots.txt 测试工具——它精确展示 Googlebot 如何解读你的文件并标记语法错误。也可以测试特定 URL 是被屏蔽还是允许。Bing 站长工具提供类似测试。定期检查确保规则按预期工作。"
+    },
+    {
+      "q": "robots.txt 和 noindex 标签有什么区别？",
+      "a": "robots.txt 告诉爬虫根本不要访问页面，而 noindex 标签允许爬取但不让页面出现在搜索结果中。关键区别是 robots.txt 阻止爬取页面内容时，Google 可能看不到 noindex 标签。要确保页面不出现，在页面本身使用 noindex 标签更可靠。"
+    }
+  ],
+  "keywords": [
+    "robots.txt",
+    "robots.txt生成器",
+    "SEO工具",
+    "爬虫规则",
+    "网站配置",
+    "搜索引擎优化",
+    "爬虫管理",
+    "站点地图",
+    "网站爬虫",
+    "索引控制",
+    "SEO配置",
+    "爬虫屏蔽",
+    "网站管理",
+    "Google爬虫",
+    "网站文件"
+  ],
+  "examples": [
+    {
+      "input": "允许: 全部, 站点地图: 是",
+      "calculation": "生成User-agent星 无禁止 Sitemap指令",
+      "result": "User-agent:星  Disallow:  Sitemap: https://example.com/sitemap.xml"
+    },
+    {
+      "input": "禁止: /admin和/private",
+      "calculation": "阻止admin和private路径 允许其余",
+      "result": "User-agent:星  Disallow: /admin  Disallow: /private  Allow: /"
+    }
+  ]
+}

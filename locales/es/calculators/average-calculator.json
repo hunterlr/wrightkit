@@ -1,0 +1,71 @@
+{
+  "title": "Calculadora de Promedio",
+  "seoTitle": "Calculadora de Promedio",
+  "seoDescription": "Calcular el promedio (media) de cualquier conjunto de números. Calculadora de promedio en línea gratuita con resultados paso a paso.",
+  "seoKeywords": "Calcular el promedio (media) de cualquier conjunto de números. Calculadora de promedio gratuita en línea con resultados paso a paso.",
+  "intro": "¿Necesitas encontrar el promedio de un montón de números rápidamente? Ya seas un estudiante calculando tu GPA, un profesor calculando promedios de clase, un analista de negocios calculando cifras de ventas mensuales, o alguien que intenta dividir una cuenta de restaurante de manera justa, nuestra Calculadora de Promedio lo maneja todo. Introduce cualquier conjunto de números — separados por comas, espacios o saltos de línea — y obtén al instante la media, mediana, moda, rango, conteo y suma. No más lidiar con fórmulas de hojas de cálculo o dudar de tu cálculo mental. La calculadora también te muestra el conteo de números ingresados y su suma total, dándote una instantánea estadística completa de tu conjunto de datos de un vistazo.",
+  "whatIs": "Una Calculadora de Promedios es una herramienta que calcula varias medidas de tendencia central y dispersión para un conjunto dado de números. El tipo más común de promedio es la media aritmética, calculada sumando todos los valores y dividiendo por la cantidad de valores. Pero una calculadora de promedios completa va más allá de solo la media — también calcula la mediana (el valor medio cuando los números están ordenados), la moda (el valor que ocurre con más frecuencia), el rango (diferencia entre el valor más alto y el más bajo), y proporciona el recuento total y la suma. Comprender estas diferentes medidas te ayuda a obtener una visión más completa de tus datos. La media funciona bien para datos distribuidos normalmente, mientras que la mediana es más resistente a los valores atípicos — por ejemplo, si un número extremadamente alto sesgaría tu promedio, la mediana da un punto central más representativo.",
+  "howToUse": [
+    "Navega a la página de la Calculadora de Promedios y encuentra el campo de entrada grande donde ingresarás tus números",
+    "Escribe o pega tus números en el campo, separando cada número con una coma, un espacio o una nueva línea",
+    "La calculadora procesa automáticamente tu entrada en tiempo real mientras escribes o pegas",
+    "Vea el panel de resultados que muestra la media (average), la mediana, el modo y el rango de su conjunto de datos",
+    "Revise los campos de conteo y suma para ver cuántos números ingresó y su total",
+    "Use el botón Limpiar para restablecer y empezar de nuevo con un nuevo conjunto de números"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre media, mediana y moda?",
+      "a": "La media es lo que la mayoría de la gente considera como el promedio — sume todos los números y divida por la cantidad de ellos. La mediana es el valor medio cuando ordena todos los números de menor a mayor; si hay una cantidad par, es el promedio de los dos números del medio. La moda es simplemente el número que aparece con más frecuencia en su conjunto de datos. Cada medida le dice algo diferente: la media da el centro matemático, la mediana resiste la influencia de valores extremos y la moda muestra lo más común."
+    },
+    {
+      "q": "¿Puedo ingresar números negativos o decimales?",
+      "a": "Sí, la calculadora admite completamente tanto números negativos como valores decimales. Puede ingresar números como -5, 3.14, -0.001 o 1000000 sin ningún problema. Esto la hace adecuada para cálculos científicos, datos financieros con pérdidas (valores negativos), lecturas de temperatura o cualquier conjunto de datos que incluya números no enteros o no positivos."
+    },
+    {
+      "q": "¿Cuántos números puedo ingresar a la vez?",
+      "a": "No hay un límite práctico en la cantidad de números que puede ingresar. La calculadora procesa todo del lado del cliente en su navegador, por lo que incluso miles de números se calcularán casi instantáneamente. Ya sea que tenga cinco calificaciones para promediar o cinco mil puntos de datos de una encuesta, la herramienta lo maneja sin ralentizarse ni agotar el tiempo."
+    },
+    {
+      "q": "¿Qué pasa si ingreso números duplicados?",
+      "a": "Los números duplicados están completamente bien y son realmente importantes para calcular la moda. Si un número aparece más de una vez, se cuenta cada vez para el cálculo de la media y puede convertirse en la moda si es el valor más frecuente. La calculadora trata cada entrada como un punto de datos separado, por lo que ingresar 5, 5, 5, 10 le da una media de 6.25 y una moda de 5."
+    },
+    {
+      "q": "¿Puedo usar esto para promedios ponderados?",
+      "a": "Esta calculadora calcula la media aritmética estándar (no ponderada) donde cada número tiene el mismo peso. Para promedios ponderados donde diferentes números tienen diferente importancia — como calcular una nota final donde las tareas valen 30%, el examen parcial 30% y el examen final 40% — necesitarías una calculadora de promedios ponderados específica. Sin embargo, para la mayoría de las necesidades cotidianas de promediar donde todos los valores importan por igual, esta herramienta es exactamente lo que necesitas."
+    }
+  ],
+  "disclaimer": "Esta calculadora proporciona cálculos estadísticos básicos. Para análisis estadísticos avanzados, utiliza software estadístico especializado.",
+  "keywords": [
+    "calculadora de promedios",
+    "calculadora de media",
+    "promedio de números",
+    "encontrar el promedio",
+    "calculadora de media, mediana y moda",
+    "buscador de promedios",
+    "calculadora de promedios en línea",
+    "calculadora de estadísticas",
+    "calculadora de promedio de calificaciones",
+    "calculadora de media aritmética",
+    "calculadora de tendencia central",
+    "herramienta de análisis de datos",
+    "promedio de números",
+    "calcular promedio",
+    "media mediana moda rango",
+    "calculadora de promedio online",
+    "herramienta de estadísticas matemáticas",
+    "cómputo promedio"
+  ],
+  "examples": [
+    {
+      "input": "Números: 15, 22, 30, 45, 18",
+      "calculation": "Suma: 15+22+30+45+18 = 130; Recuento: 5; 130 ÷ 5 = 26",
+      "result": "Promedio: 26.0"
+    },
+    {
+      "input": "Números: 85, 92, 78, 96, 88, 74",
+      "calculation": "Suma: 85+92+78+96+88+74 = 513; Recuento: 6; 513 ÷ 6 = 85,5",
+      "result": "Promedio: 85,5"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Patio de juegos CSS con Viento de Cola",
+  "seoTitle": "Patio de juegos CSS con Viento de Cola",
+  "seoDescription": "Experimente con las clases CSS Tailwind en tiempo real. Cree y obtenga una vista previa de los componentes de la interfaz de usuario con comentarios visuales",
+  "seoKeywords": "tailwind playground, editor de css tailwind, tailwind en línea, clases de prueba de tailwind, generador de tailwind, vista previa de tailwind css",
+  "intro": "Experimente con las clases de utilidad CSS Tailwind en tiempo real con nuestro patio de juegos Tailwind en línea gratuito. Ya sea que sea un principiante aprendiendo Tailwind por primera vez, un desarrollador experimentado creando prototipos de un nuevo componente o un diseñador explorando opciones de diseño receptivo, este editor interactivo le permite escribir HTML con clases Tailwind y ver los resultados al instante. Sin proceso de compilación, sin archivos de configuración, sin necesidad de instalación, simplemente comience a codificar y observe cómo sus diseños cobran vida. playground incluye todas las clases de utilidades CSS Tailwind, admite configuración personalizada, vista previa de puntos de interrupción receptiva y alternancia del modo oscuro. Exporte su código HTML y Tailwind terminado para usarlo en sus proyectos, o comparta sus creaciones con otros a través de una URL única.",
+  "whatIs": "Tailwind Playground es un entorno de desarrollo interactivo en el que puede escribir y previsualizar el marcado HTML con estilo con las clases de utilidad Tailwind CSS en tiempo real. Tailwind CSS es un marco CSS centrado en la utilidad que proporciona miles de clases de utilidad de un solo propósito para diseño, espaciado, tipografía, colores, bordes, sombras y más. En lugar de escribir CSS personalizado, puede componer diseños aplicando clases de utilidad directamente a los elementos HTML. Este enfoque acelera el desarrollo, refuerza la coherencia del diseño y elimina la hinchazón de CSS. Nuestro patio de juegos en línea gratuito Tailwind ofrece una interfaz de panel dividido con un editor de código en un lado y una vista previa en vivo en el otro. A medida que escribe HTML y Tailwind classes, la vista previa se actualiza instantáneamente sin ningún paso de compilación. Las características clave incluyen soporte para todas las clases de utilidades CSS Tailwind (flexbox, cuadrícula, espaciado, colores, tipografía, animaciones y más), indicadores de puntos de interrupción receptivos (sm, md, lg, xl, 2xl), un interruptor de modo oscuro para probar ambos temas, una guía de referencia de clase integrada en la barra lateral y opciones de exportación para una salida HTML limpia. La herramienta es perfecta para aprender Viento de cola, crear prototipos de componentes, probar diseños receptivos y compartir ejemplos de código.",
+  "howToUse": [
+    "Comience a escribir marcado HTML en el panel editor de código. El patio de recreo admite elementos y atributos HTML estándar.",
+    "Agregue clases de utilidad Tailwind CSS a sus elementos HTML para darles estilo. Las clases comunes incluyen flex, grid, p-4, m-2, text-center, rounded-lg y bg-blue-500.",
+    "Vea la actualización de la vista previa en vivo al instante a medida que modifica las clases HTML y Tailwind. No se necesita compilación ni actualización.",
+    "Utilice los controles de vista previa adaptables para probar su diseño en diferentes puntos de interrupción (dispositivos móviles, tabletas, computadoras de escritorio y pantallas extragrandes).",
+    "Active el modo oscuro para verificar que su diseño funcione bien tanto en temas claros como oscuros, luego exporte o comparta su código terminado."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es Tailwind CSS?",
+      "a": "Tailwind CSS es un marco CSS de primera utilidad creado por Adam Wathan y lanzado por primera vez en 2017. A diferencia de los marcos CSS tradicionales como Bootstrap que proporcionan componentes prediseñados, Tailwind proporciona miles de clases de utilidades de bajo nivel que compones para crear diseños personalizados directamente en tu HTML. Este enfoque centrado en la utilidad le brinda un control completo sobre su diseño sin escribir CSS personalizado, al tiempo que mantiene la coherencia a través de un sistema de diseño configurado. Tailwind se ha convertido en uno de los frameworks CSS más populares en la comunidad de desarrollo web."
+    },
+    {
+      "q": "¿Necesito instalar algo para usar el patio de recreo?",
+      "a": "No, absolutamente no. Tailwind Playground está completamente basado en navegador y no requiere instalación, herramientas de compilación ni configuración. El motor Tailwind CSS se ejecuta directamente en su navegador usando JavaScript, por lo que todos los estilos se aplican instantáneamente sin ningún paso de compilación. Simplemente abra la herramienta en su navegador y comience a codificar. Este enfoque de configuración cero lo hace perfecto para experimentos rápidos, ejercicios de aprendizaje e ideas de creación de prototipos sin comprometerse con la configuración completa del proyecto."
+    },
+    {
+      "q": "¿Puedo usar configuraciones personalizadas de Viento de cola?",
+      "a": "Sí, playground te permite personalizar la configuración de Tailwind para ampliar el tema predeterminado. Puede agregar colores personalizados, valores de espaciado, fuentes, puntos de interrupción y otros tokens de diseño para que coincidan con el sistema de diseño de su proyecto. Las configuraciones personalizadas le permiten probar cómo se ven en la práctica los colores específicos de su marca, las escalas de espaciado o la configuración de tipografía antes de implementarlos en su proyecto real. La configuración personalizada se almacena en su navegador, por lo que persiste en todas las sesiones sin afectar a otros usuarios."
+    },
+    {
+      "q": "¿Cómo funcionan los puntos de interrupción receptivos en Tailwind?",
+      "a": "Tailwind utiliza un sistema de diseño receptivo para dispositivos móviles con cinco puntos de interrupción predeterminados: sm (640 píxeles), md (768 píxeles), lg (1024 píxeles), xl (1280 píxeles) y 2xl (1536 píxeles). Para aplicar estilos en puntos de interrupción específicos, prefija la clase de utilidad con el nombre del punto de interrupción seguido de dos puntos. Por ejemplo, md: text-center aplica el centrado del texto en el punto de interrupción medio y superior, mientras que lg: p-8 aplica un relleno más grande en el punto de interrupción grande y superior. Las clases sin prefijo se aplican a todos los puntos de interrupción a partir del móvil."
+    },
+    {
+      "q": "¿Puedo exportar mi código desde el patio de recreo?",
+      "a": "Sí, puedes exportar tu código de varias maneras. Puede copiar el HTML completo con Tailwind classes para pegarlo en su proyecto, descargar el código como un archivo HTML o generar una URL única para compartir que conserve su código actual para compartirlo con colegas o en las redes sociales. El código exportado incluye todo el marcado HTML y los nombres de clase Tailwind necesarios para recrear su diseño. Tenga en cuenta que para utilizar el código exportado en un proyecto de producción, debe configurar Tailwind CSS en su proceso de compilación para generar los estilos correspondientes."
+    }
+  ],
+  "keywords": [
+    "patio de recreo con viento de cola",
+    "editor de css tailwind",
+    "viento de cola en línea",
+    "viento de cola de prueba",
+    "generador de viento de cola",
+    "vista previa de tailwind",
+    "tailwind css en línea",
+    "caja de arena con viento de cola",
+    "prototipos de tailwind",
+    "patio de juegos del marco css",
+    "clases de utilidad tailwind",
+    "desarrollo del viento de cola",
+    "editor de código tailwind",
+    "generador de componentes tailwind",
+    "viento de cola en línea",
+    "pruebas de viento de cola",
+    "zona de juegos de desarrollo web",
+    "herramientas frontend"
+  ],
+  "examples": [
+    {
+      "input": "Classes: bg-blue-500 text-white p-4 rounded-lg shadow-xl",
+      "calculation": "Parse Tailwind utilities → Map to CSS → Live render",
+      "result": "Blue bg, white text, 16px padding, 8px radius, large shadow"
+    },
+    {
+      "input": "Responsive: md:flex md:items-center md:justify-between",
+      "calculation": "Apply @media(min-width:768px) → Flex layout at medium+",
+      "result": "Stacked on mobile, horizontal flex on tablet+"
+    }
+  ]
+}

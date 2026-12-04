@@ -1,0 +1,61 @@
+{
+  "title": "Calculateur de Sous-réseau IP",
+  "intro": "Calculez les masques de sous-réseau, les adresses réseau, les adresses de diffusion et les plages d'hôtes pour tout sous-réseau IP. Cet outil puissant prend en charge les sous-réseaux IPv4 et IPv6 avec des entrées de notation CIDR et de masque de sous-réseau. Que vous conceviez des réseaux d'entreprise, prépariez des examens de certification informatique, configuriez une infrastructure cloud, planifiiez des VLAN ou résolviez des problèmes de routage, ce calculateur fournit des résultats instantanés avec des explications détaillées sur chaque domaine. Entrez simplement une adresse IP avec un préfixe CIDR ou un masque de sous-réseau pour obtenir des informations complètes sur le sous-réseau.",
+  "whatIs": "Le calculateur de sous-réseau IP est un outil de mise en réseau essentiel qui calcule tous les paramètres critiques pour un sous-réseau IP donné aux formats IPv4 et IPv6. Lorsque vous entrez une adresse IP avec une longueur de préfixe CIDR (telle que 192.168.1.0/24) ou un masque de sous-réseau (tel que 255.255.255.0), le calculateur détermine instantanément l'adresse réseau (l'adresse de base identifiant le sous-réseau), le masque de sous-réseau sous forme décimale et binaire, le masque générique utilisé dans les listes de contrôle d'accès, l'adresse de diffusion (la dernière adresse du sous-réseau utilisée pour la communication de diffusion), les première et dernière adresses d'hôte utilisables, le nombre total d'adresses dans le sous-réseau.sous-réseau et le nombre d'adresses hôtes utilisables (total moins les adresses réseau et de diffusion). L'outil fournit également la classe IP pour les adresses IPv4, le masque de bits de sous-réseau en notation binaire pour une compréhension visuelle et des informations de sur-réseau, le cas échéant. Les ingénieurs réseau utilisent cet outil pour concevoir des réseaux d'entreprise et des schémas VLSM. Les administrateurs Cloud l'utilisent pour configurer des VPC, des sous-réseaux et des groupes de sécurité dans AWS, Azure et GCP. Les étudiants qui se préparent aux certifications CCNA, Network+ et autres certifications informatiques l'utilisent pour pratiquer et vérifier les calculs manuels de sous-réseau.",
+  "howToUse": [
+    "Entrez une adresse IP dans le champ de saisie, telle que 192.168.1.100 ou 10.0.0.1",
+    "Spécifiez le sous-réseau à l'aide de la notation CIDR (telle que /24) ou entrez directement le masque de sous-réseau (tel que 255.255.255.0)",
+    "Cliquez sur le bouton Calculer pour calculer instantanément tous les paramètres du sous-réseau et afficher les résultats dans un tableau structuré",
+    "Vérifiez l'adresse réseau, l'adresse de diffusion, les première et dernière adresses d'hôte utilisables et le nombre total d'hôtes pour votre sous-réseau",
+    "Utilisez la vue binaire pour comprendre exactement comment le masque de sous-réseau divise les parties réseau et hôte de l'adresse"
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que la notation CIDR et en quoi diffère-t-elle des classes de sous-réseaux traditionnelles?",
+      "a": "La notation CIDR (Classless Inter-Domain Routing) est écrite sous la forme d'une adresse IP suivie d'une barre oblique et d'un nombre tel que 192.168.1.0/24. Le nombre après la barre oblique représente le nombre de bits 1 consécutifs dans le masque de sous-réseau, définissant le nombre de bits alloués à la partie réseau par rapport à la partie hôte. Cela a remplacé le système d'adressage classful traditionnel par des masques de sous-réseau fixes de /8,/ 16 et /24 pour les classes A, B et C respectivement. CIDR permet des masques de sous-réseau de longueur variable (VLSM), offrant aux administrateurs réseau la flexibilité de créer des sous-réseaux de toute taille qui correspondent précisément à leurs besoins sans gaspiller d'adresses IP."
+    },
+    {
+      "q": "Comment calculer le nombre d'hôtes utilisables dans un sous-réseau?",
+      "a": "La formule de calcul des hôtes utilisables est 2 élevée à la puissance de (bits totaux moins bits réseau) moins 2. Pour un sous-réseau /24 en IPv4: 2^(32-24) - 2 = 2^8 - 2 = 256 - 2 = 254 hôtes utilisables. Pour un sous-réseau /26: 2^(32-26) - 2 = 2^6 - 2 = 64 - 2 = 62 hôtes utilisables. Nous soustrayons 2 car l'adresse réseau (tous les bits d'hôte définis sur 0) et l'adresse de diffusion (tous les bits d'hôte définis sur 1) sont réservées et ne peuvent pas être attribuées à des hôtes individuels. L'exception est les sous-réseaux /31 utilisés pour les liaisons point à point où les deux adresses sont utilisables selon la RFC 3021."
+    },
+    {
+      "q": "Qu'est-ce qu'un masque de sous-réseau et comment divise-t-il une adresse IP?",
+      "a": "Un masque de sous-réseau est un nombre de 32 bits pour IPv4 qui sépare une adresse IP en deux parties: la partie réseau et la partie hôte. Les bits mis à 1 dans le masque de sous-réseau correspondent à la partie réseau et les bits mis à 0 correspondent à la partie hôte. Par exemple, le masque de sous-réseau 255.255.255.0 (/24) en binaire est 11111111.11111111.11111111.00000000, ce qui signifie que les 24 premiers bits identifient le réseau et les 8 derniers bits identifient les hôtes au sein de ce réseau. Lorsqu'un périphérique doit déterminer si une autre adresse IP se trouve sur le même réseau local, il effectue une opération au niveau du bit ET entre sa propre adresse IP et son masque de sous-réseau, fait de même pour l'adresse IP de destination et compare les résultats."
+    },
+    {
+      "q": "Que sont les plages d'adresses IP privées et quand dois-je les utiliser?",
+      "a": "Les adresses IP privées sont des plages définies par la RFC 1918 qui ne sont pas routables sur l'Internet public. Pour IPv4, les trois plages privées sont: 10.0.0.0 / 8 prenant en charge plus de 16 millions d'hôtes, 172.16.0.0/12 prenant en charge environ 1 million d'hôtes et 192.168.0.0/16 prenant en charge environ 65 000 hôtes. La plage 100.64.0.0/10 (RFC 6598) est utilisée pour le NAT de qualité porteuse. Utilisez des adresses IP privées pour tous les adressages réseau internes, les réseaux domestiques, les réseaux locaux d'entreprise et les tunnels VPN. Votre routeur ou pare-feu effectue un NAT pour mapper les adresses privées internes à une adresse IP publique pour la communication Internet, en conservant l'espace IPv4 public et en ajoutant de la sécurité."
+    },
+    {
+      "q": "Qu'est-ce que VLSM et pourquoi est-il important pour une allocation efficace des adresses IP?",
+      "a": "VLSM (Masquage de sous-réseau à longueur variable) permet différents masques de sous-réseau au sein du même réseau principal, en allouant des sous-réseaux de tailles différentes en fonction des besoins réels. Sans VLSM, une liaison WAN point à point nécessitant seulement 2 adresses consommerait le même sous-réseau de taille (254 hôtes pour /24) qu'un grand segment LAN. Avec VLSM, vous pouvez attribuer /30 pour les liaisons point à point (2 hôtes utilisables), /27 pour les petits départements (30 hôtes) et /23 pour les segments plus importants (510 hôtes). VLSM est implémenté en sous-réseautant un sous-réseau, en commençant par les plus grands sous-réseaux en premier, en maximisant l'utilisation des adresses et en conservant l'espace d'adressage IPv4 limité."
+    }
+  ],
+  "keywords": [
+    "calculateur de sous-réseau",
+    "sous-réseau ip",
+    "calculateur cidr",
+    "masque de sous-réseau",
+    "calculateur de réseau",
+    "calculateur ip",
+    "sous-réseau",
+    "VSM",
+    "adresse réseau",
+    "adresse de diffusion"
+  ],
+  "seoTitle": "Calculateur de Sous-réseau IP",
+  "seoDescription": "Le calculateur de sous-réseau IP est un outil de mise en réseau essentiel qui calcule tous les paramètres critiques pour un sous-réseau IP donné aux formats IPv4 et IPv6.",
+  "seoKeywords": "masque cidr du réseau de sous-réseau ip",
+  "examples": [
+    {
+      "input": "Adresse IP: 192.168.1.50/24",
+      "calculation": "Mask 255.255.255.0 → Network:192.168.1.0 → Broadcast:192.168.1.255 → Hosts:254",
+      "result": "Réseau 192.168.1.0, diffusion 192.168.1.255, 254 hôtes utilisables"
+    },
+    {
+      "input": "Indice de protection: 10.0.0.0/28",
+      "calculation": "Subnet /28 → 2^4=16 addresses → 14 usable → Block size 16",
+      "result": "Plage 10.0.0.0-10.0.0.15, 14 hôtes utilisables"
+    }
+  ]
+}

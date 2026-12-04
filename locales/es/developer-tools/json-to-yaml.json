@@ -1,0 +1,57 @@
+{
+  "title": "Convertidor de JSON a YAML",
+  "intro": "Convierta datos JSON a formato YAML al instante con nuestra herramienta gratuita en línea. Pegue o cargue documentos JSON para obtener una salida YAML limpia y con sangría adecuada que siga la especificación YAML 1.2. Ya sea que esté migrando archivos de configuración entre formatos, preparando archivos Docker Compose, escribiendo libros de jugadas Ansible, convirtiendo datos de respuesta de API a un formato más legible o trabajando con manifiestos de Kubernetes, este convertidor maneja todas las estructuras JSON, incluidos objetos anidados, matrices, tipos de datos mixtos y caracteres especiales. YAML es preferido por muchos desarrolladores por su legibilidad humana, sintaxis mínima y compatibilidad con comentarios y cadenas multilínea.",
+  "whatIs": "JSON to YAML Converter es una herramienta de transformación de formatos de datos que convierte JSON (Notación de objetos JavaScript) a YAML (YAML Ain't Markup Language), dos de los formatos de serialización de datos más populares utilizados en el desarrollo de software moderno. YAML está diseñado para ser más legible para los humanos que JSON, usa sangría para la estructura en lugar de llaves y corchetes, admite comentarios (líneas que comienzan con#) y proporciona una representación de cadenas multilínea más limpia. El convertidor maneja la traducción estructural: los objetos JSON se convierten en asignaciones YAML (pares clave: valor), las matrices JSON se convierten en secuencias YAML (líneas que comienzan con -), las cadenas JSON se convierten en cadenas YAML (con las citas apropiadas para las cadenas que lo necesitan) y los números JSON y booleanos se asignan directamente a equivalentes YAML. Las características clave incluyen: detección automática de tipos (sabe cuándo citar cadenas para preservar los tipos), manejo de cadenas multilínea (usa escalar de bloque literal | para un formato más limpio), configuración de sangría (2 o 4 espacios), preservación de comentarios (importación de comentarios desde el origen al convertir bidireccional) y soporte para características de especificación YAML 1.2 que incluyen anclajes y alias para estructuras repetidas.",
+  "howToUse": [
+    "Pegue sus datos JSON en el área de entrada de texto o cargue un .archivo json desde su computadora usando el botón selector de archivos",
+    "Configura tus preferencias de salida YAML: elige el ancho de sangría( 2 o 4 espacios), selecciona el estilo de comillas para las cadenas y alterna si deseas ordenar las teclas alfabéticamente.",
+    "Haga clic en el botón Convertir a YAML para transformar su estructura JSON en una salida YAML formateada correctamente en el panel de resultados",
+    "Revise el YAML convertido que muestra una estructura limpia basada en sangría con el uso apropiado de características YAML como escalares de bloque para valores multilínea",
+    "Copie la salida YAML en su portapapeles para usarla en archivos de configuración, canalizaciones de CI/CD o proyectos de infraestructura como código, o descárguela como .archivo yaml"
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre JSON y YAML y cuándo debo usar cada formato?",
+      "a": "JSON es un formato estricto orientado a máquinas sin comentarios, sintaxis mínima y compatibilidad universal con analizadores en todos los lenguajes de programación. Es el estándar para la comunicación API y las aplicaciones nativas de JavaScript. YAML es un formato orientado a humanos que admite comentarios, cadenas multilínea sin secuencias de escape, anclajes/alias para datos SECOS y una sintaxis más indulgente (no se requieren comillas alrededor de cadenas simples, sin comas finales de las que preocuparse). Use JSON cuando: envíe datos a través de API, almacene datos en bases de datos o trabaje con JavaScript/Nodo.ecosistemas js. Use YAML cuando: escriba archivos Docker Compose, manifiestos de Kubernetes, libros de jugadas de Ansible, flujos de trabajo de acciones de GitHub o cualquier archivo de configuración donde la legibilidad humana y la documentación de comentarios sean importantes. Muchos proyectos usan ambos: JSON para datos API y YAML para archivos de configuración. Ambos formatos pueden representar las mismas estructuras de datos, por lo que la conversión entre ellos conserva toda la información."
+    },
+    {
+      "q": "¿Cómo maneja el convertidor los tipos de datos al convertir JSON a YAML?",
+      "a": "YAML tiene un sistema de tipos enriquecido que difiere de los tipos de JavaScript. Comillas de cadena: las cadenas que se parecen a números (42), valores booleanos (verdadero/falso) o nulos se citan automáticamente en la salida YAML para preservar su tipo de cadena, ya que un 42 sin comillas se interpretaría como entero. Por ejemplo, {version: 1.0} cita version como version: \"1.0\" para mantenerla como una cadena. Valores nulos: JSON null se asigna a YAML null (representado como valor vacío o nulo explícito). Matrices y objetos: las matrices JSON se convierten en secuencias YAML (- item), los objetos JSON se convierten en asignaciones YAML (clave: valor). Cadenas multilínea: las cadenas JSON con \\n se convierten en escalares de bloques literales YAML|/) para una legibilidad más limpia. Caracteres especiales: las cadenas que contienen caracteres especiales YAML como dos puntos seguidos de espacios se citan automáticamente. El convertidor garantiza que la conversión de JSON→YAML→JSON sea idempotente y no pierda información de tipo."
+    },
+    {
+      "q": "¿Puedo volver a convertir YAML a JSON si es necesario?",
+      "a": "Sí, esta herramienta admite conversión bidireccional. Cuando pegas contenido YAML con a .yaml or .extensión yml, la herramienta detecta automáticamente el formato y ofrece la opción Convertir a JSON. La conversión YAML→JSON maneja todas las características estándar de YAML 1.2, incluidas: las asignaciones (clave: valor) se convierten en objetos JSON, las secuencias (- elemento) se convierten en matrices JSON, los escalares se convierten en tipos JSON apropiados (detectando números, booleanos, nulos, cadenas) y los comentarios YAML (las líneas que comienzan con #) se eliminan ya que JSON no admite comentarios (opcionalmente conservados en una salida _comments). Los anclajes y alias (*alias se resuelve en el valor anclado) se expanden a valores completamente duplicados ya que JSON no tiene un mecanismo de anclaje. Las cadenas multilínea que utilizan escalares de bloque YAML (/y >) se convierten en cadenas JSON con caracteres de nueva línea."
+    },
+    {
+      "q": "¿Cuáles son los casos de uso comunes para la conversión de JSON a YAML en flujos de trabajo de desarrollo?",
+      "a": "Los casos de uso comunes incluyen: Configuración de Docker y Kubernetes (conversión de datos de respuesta de API o plantillas en manifiestos YAML), configuración de canalización de CI/CD (GitHub Actions, GitLab CircleCI usan formatos YAML), infraestructura como código (Terraform, Ansible, Pulumi a menudo prefieren YAML para facilitar la lectura), esquemas de documentación de API (muchas especificaciones de OpenAPI admiten ambos formatos), conversión de archivos de configuración JSON a YAML para una mejor legibilidad humana y compatibilidad con comentarios, generación de plantillas YAML a partir de ejemplos JSON proporcionados por la documentación de API y migración de JSON heredado basado en JSON se configura en sistemas modernos basados en YAML. El convertidor también ayuda a los desarrolladores a aprender YAML al mostrar el equivalente JSON exacto para cualquier estructura YAML que encuentren, lo que lo convierte en una herramienta de aprendizaje bidireccional para ambos formatos."
+    },
+    {
+      "q": "¿Existe algún riesgo de pérdida de datos o de formato al convertir JSON a YAML?",
+      "a": "La conversión de JSON a YAML no tiene pérdidas para datos estándar: todos los tipos JSON (cadena, número, booleano, nulo, matriz, objeto) se asignan a representaciones YAML equivalentes. La única pérdida verdadera involucra: orden de claves (la especificación YAML no garantiza el orden de las claves de mapeo, aunque la mayoría de los analizadores conservan el orden de inserción), claves duplicadas (JSON técnicamente permite claves duplicadas pero el comportamiento no está definido; YAML trata los valores posteriores como anulaciones) y precisión numérica (los números muy grandes pueden perder precisión en algunos analizadores YAML). Para casos extremos: las matrices y los objetos vacíos se representan de manera diferente y pueden confundir a algunos analizadores, los enteros muy grandes pueden malinterpretarse como flotantes en los analizadores YAML 1.1 (nuestra herramienta usa YAML 1.2 que los maneja correctamente) y los anclajes YAML (usados para DRY) no tienen equivalente JSON. Pruebe siempre la conversión de ida y vuelta (JSON → YAML → JSON) si la integridad de los datos es crítica para su caso de uso."
+    }
+  ],
+  "keywords": [
+    "json a yaml",
+    "convertir json en yaml",
+    "convertidor json yaml",
+    "json a yaml",
+    "yaml desde json",
+    "transformador json yaml"
+  ],
+  "seoTitle": "Convertidor de JSON a YAML",
+  "seoDescription": "Convertidor gratuito en línea de json a yaml.  json, yaml, convertir, transformar.",
+  "seoKeywords": "transformación json yaml convert",
+  "examples": [
+    {
+      "input": "JSON: {\"server\":{\"host\":\"localhost\",\"port\":3000}}",
+      "calculation": "Convert {} → indentation → Remove quotes where safe",
+      "result": "server:\\n  host: localhost\\n  port: 3000"
+    },
+    {
+      "input": "Array: [\"redis\",\"mysql\",\"mongo\"]",
+      "calculation": "Convert JSON array → YAML dash notation",
+      "result": "- redis\\n- mysql\\n- mongo"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Asar Mi Sitio Web",
+  "seoTitle": "Roast My Website: una auditoría bruta pero real",
+  "seoDescription": "Introduce una URL y obtén una auditoría puntuada de la página real: código de estado, longitud de título y descripción, etiquetas OG, cabeceras de seguridad, DNS y caducidad del certificado.",
+  "seoKeywords": "roast my website, auditoría web, revisión de sitio web, comprobar cabeceras de seguridad, longitud del título, herramienta de crítica web",
+  "quickAnswer": "Obtiene la página, lee sus metaetiquetas y cabeceras de respuesta, resuelve su DNS y consulta su certificado, luego puntúa lo que ha encontrado. Las burlas están en el tono; cada línea del informe se calcula a partir de una respuesta real.",
+  "intro": "Escribe una URL y esta página la audita de verdad: obtiene la página, lee el título, la descripción y las etiquetas sociales, inspecciona las cabeceras de respuesta, resuelve el DNS y comprueba cuándo caduca el certificado. Luego puntúa el resultado sobre 100 y lista qué pasó, qué está flojo y qué está roto. El tono es bruto; los hallazgos no son inventados.",
+  "whatIs": "Cuatro fuentes alimentan un informe. Microlink carga la página y devuelve el estado HTTP, el título, la meta descripción, og:title, og:description, og:image, el enlace canonical, el lang del html y la etiqueta viewport. HackerTarget repite las cabeceras de respuesta, que es donde se comprueban Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options y Referrer-Policy. Un resolutor DNS-over-HTTPS público confirma que el host tiene registro A, y Cert Spotter informa cuándo caduca el certificado registrado más reciente. Cada comprobación se puntúa como pasa, aviso o falla; la puntuación es (aciertos + la mitad de los avisos) ÷ comprobaciones totales × 100. Así que mide higiene, no diseño: no ve tu maquetación, tus imágenes, tus textos ni tus Core Web Vitals, y no puede posicionarte en Google. Los umbrales son reglas generales —15–60 caracteres para un título, 50–160 para una descripción— no factores de posicionamiento. Para rendimiento usa Lighthouse o PageSpeed Insights, para accesibilidad axe o WAVE, y observa a unos cuantos usuarios reales intentar completar una tarea; esta página no cubre nada de eso.",
+  "howToUse": [
+    "Pega la URL completa de una página pública (se añade https:// si la omites) y pulsa Ejecutar la auditoría.",
+    "Espera el informe. La página se obtiene, se leen sus cabeceras, se resuelve el DNS y se consulta el log de certificados, así que las páginas lentas tardan unos segundos.",
+    "Lee la puntuación y luego la lista: los elementos verdes pasaron, los ámbar conviene arreglarlos, los rojos son básicos que faltan.",
+    "Arregla los rojos y los ámbar y vuelve a ejecutar la auditoría. Si se omitió una comprobación de cabeceras o de certificado, el motivo aparece impreso bajo la lista."
+  ],
+  "faq": [
+    {
+      "q": "¿Mira cómo se ve mi sitio?",
+      "a": "No. No toma captura ni usa ningún modelo de visión: comprueba el código de estado, las metaetiquetas, las cabeceras de seguridad, el DNS y la caducidad del certificado. El diseño, los textos y la velocidad quedan fuera de su alcance."
+    },
+    {
+      "q": "¿Es la puntuación un factor de posicionamiento de Google?",
+      "a": "No. Es una puntuación de higiene con pesos arbitrarios: los aciertos valen 1, los avisos 0,5 y los fallos 0. Google no la usa, y sacar 100 aquí no significa que posiciones."
+    },
+    {
+      "q": "¿Por qué se omitieron algunas comprobaciones?",
+      "a": "El servicio de cabeceras y el log de certificados son API públicas gratuitas con límite de peticiones. Cuando una rechaza, la auditoría lo dice y puntúa solo las comprobaciones que se ejecutaron, en lugar de inventar una respuesta."
+    },
+    {
+      "q": "¿Puedo auditar un sitio local o privado?",
+      "a": "No. La página tiene que ser accesible desde internet público, porque Microlink, HackerTarget y los logs CT la obtienen desde fuera de tu red."
+    }
+  ],
+  "keywords": [
+    "roast my website",
+    "auditoría web",
+    "cabeceras de seguridad",
+    "longitud del título",
+    "revisión de sitio"
+  ],
+  "examples": [
+    {
+      "input": "URL: https://example.com",
+      "calculation": "Obtener página → leer etiquetas → leer cabeceras → resolver DNS → comprobar certificado",
+      "result": "Puntuación 71: título y descripción correctos; faltan HSTS y CSP; certificado válido 68 días más"
+    },
+    {
+      "input": "URL: http://example.com",
+      "calculation": "Las mismas comprobaciones, introducida como http sin cifrar",
+      "result": "Puntuación 46: servida por http, sin etiqueta viewport, sin enlace canonical, HSTS ausente"
+    }
+  ]
+}

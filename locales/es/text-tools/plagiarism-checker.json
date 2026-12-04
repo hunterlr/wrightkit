@@ -1,0 +1,63 @@
+{
+  "title": "Comprobador de Plagio",
+  "seoTitle": "Comparador de Similitud de Textos – Compara Dos Textos",
+  "seoDescription": "Comparador gratuito de similitud entre dos textos: pega un original y el texto a revisar y obtén un porcentaje de similitud coseno con las palabras comunes resaltadas. Sin búsqueda web.",
+  "seoKeywords": "corrector de plagio, contenido duplicado, detección de plagio, verificación de originalidad, verificador de contenido, detección de copias, integridad académica",
+  "intro": "Compara dos textos que tú proporcionas: la herramienta calcula la similitud del coseno sobre vectores de frecuencia de palabras, muestra un porcentaje y resalta el vocabulario compartido. Todo se ejecuta al instante en tu navegador; no busca en la web ni en ninguna base de datos, así que solo mide cuánto se solapan los dos textos que pegas.",
+  "whatIs": "La similitud del coseno trata cada texto como un vector de frecuencias de palabras: mide el vocabulario compartido y sus proporciones, no los pasajes copiados, el orden de las frases ni el significado. Una paráfrasis que conserva el vocabulario puede puntuar alto, mientras que una copia literal dentro de un texto con vocabulario muy distinto puede puntuar más bajo. Usos honestos: comparar dos borradores, medir el solapamiento entre dos documentos o contrastar una reescritura con su fuente. Una puntuación alta no demuestra plagio y una baja no demuestra originalidad: el número solo describe los dos textos que aportas.",
+  "howToUse": [
+    "Pega el texto original (de referencia) en el cuadro izquierdo.",
+    "Pega el texto que quieres comprobar en el cuadro derecho.",
+    "Pulsa «Comprobar Similitud»: el resultado aparece al instante y todo se calcula en tu navegador.",
+    "Lee el porcentaje de similitud y el número de palabras comunes; las palabras compartidas se resaltan en el texto comprobado.",
+    "Interpreta el resultado como solapamiento de vocabulario entre esos dos textos, no como un veredicto de plagio."
+  ],
+  "faq": [
+    {
+      "q": "¿Comprueba mi texto contra internet?",
+      "a": "No. No consulta páginas web, bases de datos académicas ni ningún corpus externo, y no ofrece enlaces a fuentes. Solo compara los dos textos que pegas, por lo que no puede decirte si algo se copió de internet."
+    },
+    {
+      "q": "¿Qué mide realmente el porcentaje de similitud?",
+      "a": "La similitud del coseno entre vectores de frecuencia de palabras: cuánto vocabulario comparten los dos textos y en qué proporciones. Ignora el orden de las palabras y la estructura de las frases, así que una paráfrasis con las mismas palabras puede puntuar alto y un pasaje copiado dentro de un texto muy distinto puede puntuar bajo."
+    },
+    {
+      "q": "¿Una puntuación alta significa plagio?",
+      "a": "No. Dos textos independientes sobre el mismo tema comparten vocabulario de forma natural y pueden puntuar alto; una puntuación baja tampoco prueba originalidad. Para trabajos académicos o legales, usa un servicio profesional de detección de plagio que consulte corpus reales de la web y académicos."
+    },
+    {
+      "q": "¿Se sube o se guarda mi texto?",
+      "a": "No. La comparación se ejecuta íntegramente en tu navegador; no se envía nada a ningún servidor, y por eso el resultado es instantáneo."
+    }
+  ],
+  "keywords": [
+    "verificador de plagio",
+    "detección de plagio",
+    "detector de contenido duplicado",
+    "verificación de originalidad",
+    "originalidad del contenido",
+    "herramienta de plagio",
+    "honestidad académica",
+    "verificador de copias",
+    "comparación de contenido",
+    "originalidad del texto",
+    "escaneo de plagio",
+    "verificador de ensayos",
+    "verificador de artículos",
+    "escaneo de documentos",
+    "plagio gratuito"
+  ],
+  "disclaimer": "Esta herramienta no busca en la web, en bases de datos académicas ni en ningún corpus externo: solo compara los dos textos que pegas y no puede detectar copias de fuentes que no hayas proporcionado. Una puntuación alta no prueba plagio y una baja no prueba originalidad. Para usos académicos o legales, utiliza un servicio profesional de detección de plagio.",
+  "examples": [
+    {
+      "input": "Texto: extracto de artículo de 200 palabras",
+      "calculation": "Tokenizar, luego buscar en el índice web, luego comparar coincidencias de n-gramas, luego calcular similitud",
+      "result": "Originalidad: 78%, se encontraron 2 coincidencias parciales de fuentes públicas"
+    },
+    {
+      "input": "Texto: párrafo copiado de Wikipedia",
+      "calculation": "Comparar con fuentes conocidas y luego resaltar pasajes idénticos",
+      "result": "Originalidad: 12%, coincidencia directa encontrada en Wikipedia.org"
+    }
+  ]
+}

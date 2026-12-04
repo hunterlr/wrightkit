@@ -1,0 +1,71 @@
+{
+  "title": "Durchschnittsrechner",
+  "seoTitle": "Durchschnittsrechner",
+  "seoDescription": "Berechnen Sie den Durchschnitt (Mittelwert) einer beliebigen Zahlenmenge. Kostenloser Online-Durchschnittsrechner mit schrittweisen Ergebnissen.",
+  "seoKeywords": "Berechnen Sie den Durchschnitt (Mittelwert) einer beliebigen Anzahl. Kostenloser Online-Durchschnittsrechner mit schrittweisen Ergebnissen.",
+  "intro": "Müssen Sie schnell den Durchschnitt einer Reihe von Zahlen ermitteln? Egal, ob Sie ein Schüler sind, der Ihren Notendurchschnitt berechnet, ein Lehrer, der Klassendurchschnitte ermittelt, ein Business Analyst, der monatliche Verkaufszahlen berechnet, oder einfach nur jemand, der versucht, eine Restaurantrechnung fair aufzuteilen, unser Durchschnittsrechner erledigt alles. Geben Sie einen beliebigen Zahlensatz ein — getrennt durch Kommas, Leerzeichen oder Zeilenumbrüche - und erhalten Sie sofort Mittelwert, Median, Modus, Bereich, Anzahl und Summe. Kein Fummeln mehr mit Tabellenkalkulationsformeln oder Hinterfragen Ihrer mentalen Mathematik. Der Rechner zeigt Ihnen auch die Anzahl der eingegebenen Zahlen und ihre Gesamtsumme an, sodass Sie auf einen Blick eine vollständige statistische Momentaufnahme Ihres Datensatzes erhalten.",
+  "whatIs": "Ein Durchschnittsrechner ist ein Werkzeug, das mehrere Maße der zentralen Tendenz und Streuung für einen bestimmten Satz von Zahlen berechnet. Der häufigste Durchschnittstyp ist das arithmetische Mittel, das durch Summieren aller Werte und Dividieren durch die Anzahl der Werte berechnet wird. Ein umfassender Durchschnittsrechner geht jedoch über den Mittelwert hinaus - er berechnet auch den Median (den Mittelwert beim Sortieren von Zahlen), den Modus (den am häufigsten vorkommenden Wert), den Bereich (Differenz zwischen dem höchsten und dem niedrigsten Wert) und liefert die Gesamtzahl und Summe. Wenn Sie diese verschiedenen Maßnahmen verstehen, können Sie sich ein umfassenderes Bild von Ihren Daten machen. Der Mittelwert funktioniert gut für normalverteilte Daten, während der Median resistenter gegen Ausreißer ist — wenn beispielsweise eine extrem hohe Zahl Ihren Durchschnitt verzerren würde, ergibt der Median einen repräsentativeren Mittelpunkt.",
+  "howToUse": [
+    "Navigieren Sie zur Seite des Durchschnittsrechners und finden Sie das große Eingabefeld, in dem Sie Ihre Zahlen eingeben",
+    "Geben Sie Ihre Zahlen in das Feld ein oder fügen Sie sie ein, wobei Sie jede Zahl mit einem Komma, Leerzeichen oder einer neuen Zeile trennen",
+    "Der Rechner verarbeitet Ihre Eingabe automatisch in Echtzeit, während Sie tippen oder einfügen",
+    "Sehen Sie das Ergebnisfenster, das den Mittelwert (Durchschnitt), Median, Modus und Bereich Ihres Datensatzes anzeigt",
+    "Prüfen Sie die Felder für Anzahl und Summe, um zu sehen, wie viele Zahlen Sie eingegeben haben und deren Gesamtwert",
+    "Verwenden Sie die Schaltfläche Löschen, um zurückzusetzen und mit einer neuen Zahlenmenge zu beginnen"
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen Mittelwert, Median und Modus?",
+      "a": "Mittelwert ist das, was die meisten Leute als Durchschnitt betrachten — addieren Sie alle Zahlen und dividieren Sie durch die Anzahl der Zahlen. Median ist der mittlere Wert, wenn Sie alle Zahlen vom kleinsten zum größten ordnen; Wenn es eine gerade Zählung gibt, ist es der Durchschnitt der beiden mittleren Zahlen. Modus ist einfach die Nummer, die in Ihrem Datensatz am häufigsten vorkommt. Jedes Maß sagt Ihnen etwas anderes: Der Mittelwert gibt das mathematische Zentrum an, der Median widersteht dem Einfluss von Extremwerten und der Modus zeigt, was am häufigsten vorkommt."
+    },
+    {
+      "q": "Kann ich negative Zahlen oder Dezimalzahlen eingeben?",
+      "a": "Ja, der Rechner unterstützt sowohl negative Zahlen als auch Dezimalwerte vollständig. Sie können Zahlen wie -5, 3,14, -0,001 oder 1000000 ohne Probleme eingeben. Dies macht ihn geeignet für wissenschaftliche Berechnungen, Finanzdaten mit Verlusten (negative Werte), Temperaturmessungen oder jeden Datensatz, der nicht-ganze oder nicht-positive Zahlen enthält."
+    },
+    {
+      "q": "Wie viele Zahlen kann ich gleichzeitig eingeben?",
+      "a": "Es gibt keine praktische Begrenzung für die Anzahl der Zahlen, die Sie eingeben können. Der Rechner verarbeitet alles clientseitig in Ihrem Browser, sodass selbst Tausende von Zahlen fast sofort berechnet werden. Egal, ob Sie fünf Noten oder fünftausend Datenpunkte aus einer Umfrage durchschnittlich berechnen möchten, das Tool bewältigt es ohne Verzögerung oder Zeitüberschreitung."
+    },
+    {
+      "q": "Was passiert, wenn ich doppelte Zahlen eingegeben habe?",
+      "a": "Doppelte Zahlen sind völlig in Ordnung und sind tatsächlich wichtig für die Berechnung des Modus. Wenn eine Zahl mehr als einmal erscheint, wird sie bei der Mittelwertberechnung jedes Mal gezählt und kann zum Modus werden, wenn sie der häufigste Wert ist. Der Rechner behandelt jeden Eintrag als separaten Datenpunkt, sodass die Eingabe von 5, 5, 5, 10 einen Mittelwert von 6,25 und einen Modus von 5 ergibt."
+    },
+    {
+      "q": "Kann ich dies für gewichtete Durchschnitte verwenden?",
+      "a": "Dieser Rechner berechnet das standardmäßige (ungewichtete) arithmetische Mittel, wobei jede Zahl das gleiche Gewicht hat. Für gewichtete Durchschnittswerte, bei denen unterschiedliche Zahlen unterschiedliche Bedeutung haben — z. B. die Berechnung einer Abschlussnote, bei der die Hausaufgaben 30%, die Zwischenprüfung 30% und die Abschlussprüfung 40% betragen — benötigen Sie einen speziellen gewichteten Durchschnittsrechner. Für die meisten alltäglichen Mittelungsanforderungen, bei denen alle Werte gleichermaßen wichtig sind, ist dieses Tool jedoch genau das, was Sie brauchen."
+    }
+  ],
+  "disclaimer": "Dieser Rechner bietet grundlegende statistische Berechnungen. Verwenden Sie für erweiterte statistische Analysen eine spezielle Statistiksoftware.",
+  "keywords": [
+    "durchschnittsrechner",
+    "mittelwertrechner",
+    "durchschnitt der Zahlen",
+    "finde den Durchschnitt",
+    "mittlerer Median-Modus-Rechner",
+    "durchschnittlicher Finder",
+    "online Durchschnittsrechner",
+    "statistikrechner",
+    "notendurchschnittsrechner",
+    "durchschnittlicher Mittelwertrechner",
+    "zentraler Tendenzrechner",
+    "datenanalyse-Tool",
+    "anzahl durchschnitt",
+    "durchschnitt berechnen",
+    "mittlerer medianer Modusbereich",
+    "durchschnittsrechner online",
+    "mathematisches Statistik-Tool",
+    "durchschnittliche Berechnung"
+  ],
+  "examples": [
+    {
+      "input": "Zahlen: 15, 22, 30, 45, 18",
+      "calculation": "Summe: 15+22+30+45+18 = 130; Zählung: 5; 130 ÷ 5 = 26",
+      "result": "Durchschnitt: 26.0"
+    },
+    {
+      "input": "Zahlen: 85, 92, 78, 96, 88, 74",
+      "calculation": "Summe: 85+92+78+96+88+74 = 513; Zählung: 6; 513 ÷ 6 = 85,5",
+      "result": "Durchschnitt: 85.5"
+    }
+  ]
+}

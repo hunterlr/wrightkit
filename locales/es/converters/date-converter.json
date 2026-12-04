@@ -1,0 +1,103 @@
+{
+  "title": "Convertidor de Fecha",
+  "seoTitle": "Convertidor de fecha — ISO, EE. UU., europeo y Unix",
+  "quickAnswer": "Escribe una fecha como AAAA-MM-DD, DD/MM/AAAA o MM/DD/AAAA, pega una fecha y hora ISO completa como 2024-02-26T13:06:54+00:00, o pega milisegundos Unix, y elige la salida. El resultado se actualiza mientras escribes y se copia con un clic. Las fechas se leen en UTC y el desfase incluido en la entrada se aplica.",
+  "seoDescription": "Convierte una fecha o una fecha y hora ISO 8601 a ISO, MM/DD/AAAA, DD/MM/AAAA, fecha larga local, marca de tiempo Unix en milisegundos o RFC 2822.",
+  "seoKeywords": "convertidor de fecha, convertir fecha, formato de fecha, ISO 8601, marca de tiempo a fecha, convertidor de fechas online",
+  "intro": "Las fechas se escriben de forma distinta en cada sitio: tu base de datos guarda 2024-06-15, un formulario estadounidense espera 06/15/2024, un colega europeo escribe 15/06/2024 y una API te devuelve 1718409600000. Un orden equivocado convierte el 6 de enero en el 1 de junio. Este convertidor toma el valor que ya tienes, lo lee en el orden que le indiques y lo imprime en el formato que necesitas: ISO 8601, estadounidense, europeo, fecha larga con día de la semana, milisegundos Unix o RFC 2822. Reescribe representaciones de fecha; no traslada un instante entre zonas horarias.",
+  "whatIs": "Un convertidor de fechas cambia cómo se escribe un mismo día del calendario, sin cambiar de qué día se trata. Este admite tres órdenes de entrada (AAAA-MM-DD, DD/MM/AAAA, MM/DD/AAAA) más milisegundos Unix y fechas y horas ISO 8601 completas como 2024-02-26T13:06:54+00:00, y ofrece seis salidas; el panel se recalcula con cada tecla, así que puedes ver un valor pasar de una convención a otra sin volver a escribirlo. Las fechas de calendario se interpretan como medianoche UTC, lo que mantiene el día estable sin importar dónde esté el lector, y cuando la entrada lleva hora y desfase, ese desfase se aplica y el resultado se muestra en UTC. La salida «Formato Local» sigue el idioma de la página — «sábado, 15 de junio de 2024» en español, «Saturday, June 15, 2024» en inglés, «2024年6月15日星期六» en chino — e incluye la hora cuando la entrada la tenía. Dos detalles importan. El orden de entrada manda: 03/04/2025 es el 4 de marzo en DD/MM/AAAA y el 3 de abril en MM/DD/AAAA, y el desplegable es lo que resuelve la ambigüedad. Y las marcas de tiempo en milisegundos, las que devuelve Date de JavaScript, tienen trece dígitos; los diez dígitos son segundos y corresponden al conversor de marcas de tiempo, que además explica el límite de 2038. No se admiten números de serie de Excel, números de día juliano, el calendario juliano ni zonas horarias con nombre como Europe/Madrid: todo se calcula en calendario gregoriano proléptico y en UTC.",
+  "howToUse": [
+    "Elige en «Formato de Entrada» el orden en que está escrito tu valor: AAAA-MM-DD, DD/MM/AAAA, MM/DD/AAAA o marca de tiempo en milisegundos.",
+    "Escribe o pega el valor en el campo «Fecha de Entrada». En el campo ISO se acepta tanto una fecha sola (2024-06-15) como una fecha y hora completa (2024-06-15T09:30:00Z, 2024-06-15 09:30, 2024-06-15T09:30:00+02:00); en los dos formatos numéricos valen barras, guiones y puntos, y los espacios sobrantes se ignoran.",
+    "Elige el formato que necesitas en «Formato de Salida»: ISO 8601, Formato Local, DD/MM/AAAA, MM/DD/AAAA, Marca de Tiempo o RFC 2822.",
+    "Lee el panel de resultado: muestra un formato cada vez y se actualiza al instante, así que cambia el desplegable de salida para ver otro.",
+    "Copia el resultado con el botón de copiar. Si aparece «Formato de fecha no válido», el valor no coincide con el orden elegido o ese día no existe en ese mes."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo convierto una marca de tiempo Unix a una fecha?",
+      "a": "Selecciona «Marca de tiempo (ms)» como formato de entrada, pega el número y elige la salida. Las marcas en milisegundos tienen trece dígitos: 1718409600000 es el 15 de junio de 2024 a las 00:00:00 UTC. Date.now() de JavaScript, las marcas de la mayoría de las API en JSON y las que muestra el navegador están en milisegundos. Si tu número tiene diez dígitos son segundos: divídelo entre 1000 o usa el conversor de marcas de tiempo, porque un valor en segundos introducido aquí se leería como milisegundos y caería en enero de 1970."
+    },
+    {
+      "q": "¿Puedo pegar una fecha y hora completa como 2024-02-26T13:06:54+00:00?",
+      "a": "Sí, en el campo ISO. Se leen la fecha, la hora y el desfase: 2024-02-26T13:06:54+00:00 es el 26 de febrero de 2024 a las 13:06:54 UTC, y el mismo texto con +02:00 equivale a las 11:06:54 UTC. Sin desfase, el valor se lee en UTC y no en la zona de tu navegador, así que tú y la persona a la que se lo envíes obtenéis el mismo resultado. Es el formato que devuelven casi todas las API y el que aparece al copiar una marca de tiempo de un registro."
+    },
+    {
+      "q": "¿Por qué 06/15/2024 solo funciona en MM/DD/AAAA?",
+      "a": "Porque 15 no puede ser un mes. El desplegable decide el orden: en MM/DD/AAAA el primer número es el mes y en DD/MM/AAAA es el día. Por eso 03/04/2025 es ambiguo hasta que dices qué convención usas: 4 de marzo o 3 de abril. Cuando una fecha viaja entre sistemas, guárdala en ISO 8601 (AAAA-MM-DD) y conviértela solo para mostrarla."
+    },
+    {
+      "q": "¿El convertidor cambia la zona horaria?",
+      "a": "No entre zonas con nombre. Una fecha de calendario se lee como medianoche UTC, así que 2024-06-15 sigue siendo el 15 de junio en cualquier país, y si el valor pegado lleva un desfase (Z o +02:00) se respeta y el resultado se imprime en UTC. Lo que no hace es aplicar el horario de verano ni convertir «Europe/Madrid» a «America/Los_Angeles»: para eso está el comprobador de zona horaria."
+    },
+    {
+      "q": "¿Admite fechas anteriores a 1970?",
+      "a": "Sí. Las marcas de tiempo negativas representan fechas anteriores al 1 de enero de 1970 y se convierten con normalidad, y los tres formatos de calendario aceptan años entre 1000 y 9999. El único límite real es el objeto Date subyacente, que cubre unos ±271.000 años; las reformas históricas del calendario, como el paso del juliano al gregoriano en 1582, no están modeladas: se usa el calendario gregoriano proléptico."
+    },
+    {
+      "q": "¿Qué es RFC 2822 y cuándo lo necesito?",
+      "a": "RFC 2822 es el formato de fecha de las cabeceras de correo y de algunas cabeceras HTTP: «Sat, 15 Jun 2024 00:00:00 GMT». Solo está disponible como salida, porque rara vez se escribe a mano. Úsalo al redactar una cabecera Date o al depurar un servidor de correo; para cualquier cosa que vayas a procesar con código, ISO 8601 es más sencillo."
+    },
+    {
+      "q": "¿En qué se diferencia de la calculadora de fechas?",
+      "a": "Esta herramienta reformatea una sola fecha. La calculadora de fechas suma o resta días, semanas y meses, o mide la distancia entre dos fechas. Si quieres saber qué fecha será dentro de 90 días, usa la calculadora; si quieres saber cómo se escribe hoy en formato estadounidense, usa el convertidor."
+    }
+  ],
+  "keywords": [
+    "convertidor de fecha",
+    "convertir fecha",
+    "formato de fecha",
+    "convertidor de fechas online",
+    "iso 8601",
+    "marca de tiempo a fecha",
+    "dd/mm/aaaa a mm/dd/aaaa",
+    "fecha rfc 2822",
+    "convertidor de fecha gratis"
+  ],
+  "examples": [
+    {
+      "input": "Formato de entrada: AAAA-MM-DD, valor 2024-06-15, salida Marca de Tiempo",
+      "calculation": "El 15 de junio de 2024 se lee como 00:00:00 UTC y se expresa en milisegundos desde 1970-01-01",
+      "result": "1718409600000"
+    },
+    {
+      "input": "Formato de entrada: AAAA-MM-DD, valor 2024-02-26T13:06:54+00:00, salida Marca de Tiempo",
+      "calculation": "La fecha y hora ISO se lee con su desfase, así que el instante es el 26 de febrero de 2024 a las 13:06:54 UTC; «Formato Local» mostraría ese mismo momento con la hora incluida",
+      "result": "1708952814000"
+    },
+    {
+      "input": "Formato de entrada: AAAA-MM-DD, valor 2024-06-15, salida RFC 2822",
+      "calculation": "El mismo instante impreso en el formato de fecha del correo",
+      "result": "Sat, 15 Jun 2024 00:00:00 GMT"
+    },
+    {
+      "input": "Formato de entrada: MM/DD/AAAA, valor 06/15/2024, salida DD/MM/AAAA",
+      "calculation": "La entrada con el mes primero se reordena a día primero",
+      "result": "15/06/2024"
+    },
+    {
+      "input": "Formato de entrada: AAAA-MM-DD, valor 2024-02-31",
+      "calculation": "Febrero de 2024 tiene 29 días, así que el día no existe y el valor se rechaza en lugar de saltar a marzo",
+      "result": "Formato de fecha no válido"
+    }
+  ],
+  "formula": [
+    "Marca de tiempo Unix (ms) = milisegundos transcurridos desde 1970-01-01T00:00:00Z",
+    "De segundos a milisegundos: multiplica por 1000 (trece dígitos son milisegundos, diez son segundos)",
+    "Una fecha sin hora se trata como 00:00:00 UTC"
+  ],
+  "seeAlso": [
+    {
+      "href": "/es/converters/timestamp-converter/",
+      "label": "Conversor de Marca de Tiempo"
+    },
+    {
+      "href": "/es/calculators/date-calculator/",
+      "label": "Calculadora de Fechas"
+    },
+    {
+      "href": "/es/converters/timezone-checker/",
+      "label": "Comprobador de Zona Horaria"
+    }
+  ]
+}

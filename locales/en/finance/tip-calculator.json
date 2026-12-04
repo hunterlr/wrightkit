@@ -1,0 +1,82 @@
+{
+  "title": "Tip Calculator",
+  "seoTitle": "Tip Calculator",
+  "quickAnswer": "Work out the tip, total bill, and amount per person from the bill, tip percentage, and number of people. Results use the currency for your language and update instantly.",
+  "seeAlso": [
+    {
+      "href": "/finance/percentage-calculator/",
+      "label": "Percentage calculator"
+    },
+    {
+      "href": "/finance/discount-calculator/",
+      "label": "Discount calculator"
+    }
+  ],
+  "seoDescription": "Calculate the right tip amount for any bill. Split the total among friends easily. Supports 10% to 25% tip rates.",
+  "seoKeywords": "tip calculator, gratuity calculator, bill splitter, tip amount, split bill, dining calculator",
+  "intro": "Dining out, getting a haircut, taking a taxi, or receiving any kind of personal service often comes with the question of how much to tip. A tip calculator takes the guesswork out of this by quickly calculating the appropriate tip amount based on your bill total and the service quality you experienced. Tipping customs vary widely by country and by type of service, so what counts as generous in one place might be considered rude in another. Whether you're traveling abroad and unsure about local customs, or you just want to split a restaurant bill fairly among friends, a tip calculator makes sure you get it right every time without awkward mental math at the table.",
+  "whatIs": "A tip calculator determines the amount you should leave as a gratuity based on the pre-tax bill amount and the percentage you choose to tip. The most common formula is Tip Amount = Bill Amount × Tip Percentage. For example, if your restaurant bill is $85 and you want to leave an 18% tip, the tip amount is $85 × 0.18 = $15.30, making the total $100.30. The calculator also handles splitting the bill among multiple people, so if four friends share that $100.30 total, each person pays $25.08. In the US, standard tipping rates are 15% for average service, 18% for good service, and 20% or more for excellent service. In Europe, tipping is often less generous, with 5% to 10% being the norm. In Japan, tipping can actually be considered insulting. The calculator helps you quickly adjust for these different norms by letting you set your desired percentage and see the result instantly.",
+  "formula": [
+    "Tip = bill × tip% ÷ 100",
+    "Total = bill + tip",
+    "Per person = total ÷ people"
+  ],
+  "howToUse": [
+    "Enter the total bill amount before tax in the bill field.",
+    "Select or enter your desired tip percentage, or use the quality-based suggestions like 15%, 18%, or 20%.",
+    "If splitting the bill, enter the number of people who will share the total cost.",
+    "Review the calculated tip amount, the total including tip, and the per-person split.",
+    "Adjust the tip percentage up or down based on the quality of service you received.",
+    "Round up to the nearest dollar or convenient amount if you prefer to leave cash tips."
+  ],
+  "faq": [
+    {
+      "q": "How much should I tip at a restaurant?",
+      "a": "In the United States, the standard tip at a sit-down restaurant is 18% to 20% of the pre-tax bill for good service. For exceptional service, 22% to 25% is appropriate. If the service was poor, 10% to 15% is acceptable, though you should also consider speaking with a manager. In bars, $1 to $2 per drink or 15% to 20% of the tab is standard. For buffet service where staff only refills drinks and clears plates, 10% is typical."
+    },
+    {
+      "q": "Is tipping obligatory?",
+      "a": "In most countries, tipping is voluntary and based on service quality. However, in the US, tipped workers are legally paid a lower minimum wage with the expectation that tips will make up the difference. This means tipping is effectively expected in the US, and leaving nothing is considered very rude. In other countries like Australia or most of Europe, workers are paid a living wage and tipping is more of a polite gesture than an obligation."
+    },
+    {
+      "q": "Should I tip on the pre-tax or post-tax amount?",
+      "a": "The standard practice is to tip on the pre-tax bill amount. Tax goes to the government, not to the server. However, if you want to be extra generous, tipping on the post-tax total only adds a small difference. For example, on an $85 bill with 8% tax, the post-tax amount is $91.80. An 18% tip on the pre-tax amount is $15.30, while on the post-tax amount it's $16.52, a difference of just $1.22."
+    },
+    {
+      "q": "How do I calculate a tip quickly without a calculator?",
+      "a": "A useful trick is to move the decimal point one place left to get 10%, then halve that for 5% and add as needed. For a $64 bill, 10% is $6.40, 5% is $3.20, so 15% is $9.60 and 20% is $12.80. Another approach is to look at the tax amount on your bill, which is often around 8% to 10%, and double or triple it for a reasonable tip."
+    },
+    {
+      "q": "Do I need to tip for takeout or delivery?",
+      "a": "For takeout, 10% is a nice gesture since someone still prepared and packaged your food. For delivery, 15% to 20% is standard, with a minimum of $3 to $5 even for small orders. Delivery drivers deal with traffic, weather, and sometimes difficult parking situations, so they deserve fair compensation. If the delivery was exceptionally fast or the driver went out of their way, consider tipping on the higher end."
+    }
+  ],
+  "disclaimer": "This tip calculator provides calculations based on your inputs for informational purposes. Tipping customs and expectations vary widely by country, culture, and type of service. The percentages and amounts suggested are guidelines only and should not be treated as rules. Please use your own judgment and consider local customs when deciding on an appropriate tip amount.",
+  "keywords": [
+    "tip calculator online free",
+    "calculate restaurant tip",
+    "tip percentage calculator",
+    "split bill calculator",
+    "tip per person",
+    "dinner tip calculator",
+    "service tip calculator",
+    "gratuity calculator",
+    "15 percent tip",
+    "18 percent tip",
+    "20 percent tip",
+    "custom tip calculator",
+    "bill split tool",
+    "tip and tax calculator",
+    "restaurant bill calculator",
+    "fair tip calculator",
+    "tip for delivery",
+    "group dining calculator"
+  ],
+  "examples": [
+    {
+      "input": "Bill: 80; tip: 18%; split between 4",
+      "calculation": "Tip = 80×0.18 = 14.40; total = 94.40; per person = 94.40÷4",
+      "result": "Tip 14.40; total 94.40; 23.60 per person"
+    }
+  ]
+}

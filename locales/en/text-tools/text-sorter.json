@@ -1,0 +1,66 @@
+{
+  "title": "Text Sorter",
+  "seoTitle": "Text Sorter - Free Online Tool",
+  "seoDescription": "Sort lines of text alphabetically, numerically, or by length. Reverse sort, remove duplicates, and randomize with one click.",
+  "seoKeywords": "text sorter, sort lines alphabetically, sort text online, line sorter, alphabetical sort, text organizer, sort list tool",
+  "intro": "Got a jumbled list that needs organizing? This text sorter arranges your lines of text in alphabetical or numerical order instantly. Paste your list and it sorts from A to Z, Z to A, or by number -- whatever you need. It handles names, words, URLs, numbers, and mixed content with smart sorting logic. Whether you are organizing a contact list, alphabetizing references, sorting keywords for SEO, or putting any list in order, this tool saves you from manual sorting drudgery. It also offers unique-only sorting to eliminate duplicates while ordering, and case-sensitive options for when capitalization matters.",
+  "whatIs": "Text sorting arranges lines of text according to a defined order. The tool supports multiple sorting modes: alphabetical (A-Z), reverse alphabetical (Z-A), numerical (smallest to largest), and length-based (shortest to longest line). Alphabetical sorting uses standard lexicographic order, comparing characters from left to right. Numerical sorting detects numbers within the text and sorts by their numeric value rather than their string representation -- so 2 comes before 10, which does not happen with pure alphabetical sorting. The tool also offers case-sensitive and case-insensitive options. Case-sensitive sorting puts all uppercase before lowercase (A, B, C, a, b, c), while case-insensitive treats them equally. For lists with duplicates, the unique-only option sorts and deduplicates in one step. The sorting algorithm is efficient and handles thousands of lines instantly.",
+  "howToUse": [
+    "Paste your list of text lines into the input area -- each line will be sorted individually.",
+    "Choose your sort order: A-Z alphabetical, Z-A reverse, numerical, or by line length.",
+    "Set options: case-sensitive or case-insensitive, and whether to remove duplicate lines.",
+    "Click Sort to instantly reorder your list according to the selected criteria.",
+    "Copy the sorted list or download it as a file for use in your project."
+  ],
+  "faq": [
+    {
+      "q": "Can I sort numbers correctly, not just alphabetically?",
+      "a": "Yes. The tool has a numerical sorting mode that recognizes numbers and sorts them by value. This means 2 comes before 10, which is mathematically correct. Pure alphabetical sorting would put 10 before 2 because 1 comes before 2 alphabetically. Use numerical mode for lists containing numbers."
+    },
+    {
+      "q": "What happens with mixed content -- some lines are words, some are numbers?",
+      "a": "The tool handles mixed content gracefully. In alphabetical mode, everything is sorted as strings. In numerical mode, lines that contain numbers are sorted numerically while non-numeric lines are sorted alphabetically. For best results with mixed content, consider separating numeric and text items into different lists."
+    },
+    {
+      "q": "Can I sort by the length of each line?",
+      "a": "Yes, the tool supports length-based sorting which orders lines from shortest to longest or vice versa. This is useful for organizing content by size, finding the longest or shortest entries in a list, or preparing data where line length matters."
+    },
+    {
+      "q": "Does sorting remove duplicates automatically?",
+      "a": "Not by default -- sorting only reorders lines. However, there is an option to remove duplicates while sorting, which gives you a sorted list with only unique entries. This is essentially sort-plus-deduplicate in one operation."
+    },
+    {
+      "q": "Is there a limit to how many lines I can sort?",
+      "a": "The tool handles thousands of lines without issue. Very large lists (tens of thousands of lines) may take a moment longer but still process quickly. For extremely large datasets, a spreadsheet application or database query might offer more features, but for most list-sorting needs this tool is fast and convenient."
+    }
+  ],
+  "keywords": [
+    "text sorter",
+    "sort lines alphabetically",
+    "sort text online",
+    "alphabetical order tool",
+    "line organizer",
+    "text sorting tool",
+    "sort list alphabetically",
+    "numerical sort text",
+    "sort by length",
+    "randomize text lines",
+    "remove duplicate lines",
+    "text organizer",
+    "list sorter",
+    "sort paragraphs",
+    "text arrangement tool"
+  ],
+  "examples": [
+    {
+      "input": "Lines: banana, apple, cherry, date",
+      "calculation": "Alphabetical sort then output sorted list",
+      "result": "apple, banana, cherry, date"
+    },
+    {
+      "input": "Numbers: 42, 7, 100, 23",
+      "calculation": "Numeric sort (not lexicographic) then output",
+      "result": "7, 23, 42, 100"
+    }
+  ]
+}

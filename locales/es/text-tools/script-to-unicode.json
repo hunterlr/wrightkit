@@ -1,0 +1,67 @@
+{
+  "title": "Convertidor de Script a Unicode",
+  "seoTitle": "Convertidor de Script a Unicode",
+  "seoDescription": "Conversor gratuito en línea de script a texto Unicode. Convierta entre scripts Unicode, subíndice de superíndice y texto con estilo.",
+  "seoKeywords": "convertidor de unicode",
+  "intro": "Convierte tu texto normal en caracteres Unicode que parecen escritura cursiva a mano, caligrafía o letras decorativas. Esta herramienta asigna letras latinas estándar a sus equivalentes matemáticos Unicode en estilo cursivo, dando a tu texto una apariencia elegante y estilizada sin necesidad de software de diseño. Funciona para publicaciones en redes sociales, mensajería, encabezados de documentos y en cualquier lugar donde quieras que el texto luzca más refinado. El resultado utiliza caracteres Unicode reales -- no imágenes -- por lo que funciona en cualquier aplicación que admita entrada de texto Unicode. Ya sea que quieras un estilo cursivo sutil para un encabezado o una transformación decorativa completa para un mensaje especial, esta herramienta te da acceso instantáneo a texto en estilo cursivo que se destaca de la escritura común.",
+  "whatIs": "La conversión de script a Unicode funciona asignando cada letra estándar a su correspondiente carácter matemático de script en Unicode. Unicode incluye varios conjuntos de caracteres de estilo script: script matemático (como 𝒜 ℬ 𝒞), script matemático en negrita, y fraktur (como 𝔄 𝔅 ℭ). Estos caracteres fueron originalmente incluidos en Unicode para notación matemática, pero las personas rápidamente los adoptaron como alternativas decorativas de texto. Cada letra A-Z y a-z tiene un carácter script correspondiente en Unicode, por lo que la conversión es un mapeo directo de carácter a carácter. El resultado es texto que parece escrito a mano o caligráfico, pero en realidad está compuesto por caracteres Unicode estándar. Esto significa que se puede copiar, pegar, buscar y leer como texto normal -- solo que se ve más elegante. La limitación es que no todos los conjuntos de script de Unicode incluyen todos los caracteres, por lo que algunos caracteres especiales o números pueden no tener equivalentes en script.",
+  "howToUse": [
+    "Escribe o pega tu texto normal en el campo de entrada.",
+    "Seleccione su estilo de script preferido entre las variantes de script Unicode disponibles.",
+    "Vea el texto convertido en tiempo real mientras escribe o después de hacer clic en Convertir.",
+    "Copia el texto del script Unicode a tu portapapeles con un solo clic.",
+    "Pega el texto estilizado en la aplicación o plataforma deseada."
+  ],
+  "faq": [
+    {
+      "q": "¿Es esto lo mismo que un generador de texto elegante?",
+      "a": "Este es un tipo específico de generación de texto elegante enfocado en caracteres Unicode de escritura y caligrafía. Un generador de texto elegante general podría incluir muchos más estilos como negrita, cursiva, letras burbuja y texto al revés. Esta herramienta se especializa en la familia de caracteres Unicode de escritura/caligrafía para un aspecto más refinado y elegante."
+    },
+    {
+      "q": "¿Puedo usar texto de escritura Unicode en títulos y encabezados de documentos?",
+      "a": "Sí, los caracteres de escritura Unicode funcionan en la mayoría de los procesadores de texto, software de presentación y herramientas de diseño que admiten Unicode. Aparecerán como texto estilizado en tu documento. Solo ten en cuenta que si alguien intenta buscar el texto, deberá buscar usando los caracteres estándar originales, no las versiones de escritura."
+    },
+    {
+      "q": "¿Funcionan estos caracteres en todos los dispositivos y plataformas?",
+      "a": "La mayoría de los dispositivos y plataformas modernos admiten caracteres de escritura Unicode. Sin embargo, algunos sistemas antiguos o aplicaciones específicas pueden no renderizarlos correctamente, mostrando cuadros en blanco o signos de interrogación. Si tu audiencia usa una amplia gama de dispositivos, pruébalo primero en algunas plataformas diferentes."
+    },
+    {
+      "q": "¿Puedo convertir el texto de escritura Unicode de vuelta a texto normal?",
+      "a": "Sí, la conversión es reversible. Dado que cada carácter de escritura se asigna exactamente a un carácter estándar, convertir de vuelta es sencillo. Algunas herramientas de texto elegante incluyen una función de conversión inversa, o puedes usar un normalizador Unicode para convertir los caracteres de escritura de vuelta a sus equivalentes estándar."
+    },
+    {
+      "q": "¿Hay números y puntuación en los conjuntos de escritura Unicode?",
+      "a": "Los conjuntos de caracteres de escritura Unicode cubren principalmente letras (A-Z, a-z). Los números y la mayoría de los signos de puntuación no tienen equivalentes de escritura en Unicode. Si su texto incluye números, permanecerán en forma estándar mientras que las letras se convierten al estilo de escritura. Esto es normal y generalmente se ve bien en la práctica."
+    }
+  ],
+  "keywords": [
+    "convertidor de unicode",
+    "escritura a unicode",
+    "generador de texto unicode",
+    "texto elegante",
+    "texto en negrita unicode",
+    "unicode en cursiva",
+    "símbolos unicode",
+    "texto con estilo",
+    "texto especial",
+    "caracteres Unicode",
+    "texto copypasta",
+    "texto de redes sociales",
+    "fuente Unicode",
+    "convertidor de scripts",
+    "transformador de texto"
+  ],
+  "disclaimer": "No todas las plataformas admiten texto Unicode. Verifique la representación en su plataforma de destino antes de publicar.",
+  "examples": [
+    {
+      "input": "Texto: hello, Estilo: superíndice",
+      "calculation": "Mapear h,e,l,l,o a caracteres Unicode de superíndice",
+      "result": "ʰᵉˡˡᵒ"
+    },
+    {
+      "input": "Texto: 123, Estilo: subíndice",
+      "calculation": "Mapear 1,2,3 a caracteres subíndice Unicode",
+      "result": "₁₂₃"
+    }
+  ]
+}

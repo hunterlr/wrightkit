@@ -1,0 +1,76 @@
+{
+  "title": "Morse Code Converter",
+  "seoTitle": "Morse Code Converter",
+  "seoDescription": "Turn text into Morse code or decode Morse back into text. Covers A-Z, 0-9 and . , ? !, with a slash standing for each space.",
+  "seoKeywords": [
+    "morse code converter",
+    "morse code converter online",
+    "morse code converter free",
+    "morse code converter calculator",
+    "morse code converter tool",
+    "free morse code converter",
+    "online morse code converter",
+    "morse calculator",
+    "code calculator"
+  ],
+  "intro": "Morse code is one of those things that seems like a relic of the past — until you realize it's still used by amateur radio operators, featured in movies and games, and is actually a fascinating way to understand communication at its most basic level. The Morse Code Converter lets you translate text to Morse code and back again instantly. Type in a message and get the dots and dashes. Paste in Morse code and get the decoded text. Whether you're learning Morse code for fun, preparing for a scouting badge, working on a puzzle or escape room, sending a secret message to a friend, or just curious how your name looks in dots and dashes, this tool makes it easy and accessible.",
+  "whatIs": "A morse code converter translates between standard text and Morse code, a telecommunication system that encodes characters as sequences of two different signal durations called dots (short signals) and dashes (long signals). Developed in the 1830s by Samuel Morse and Alfred Vail for the telegraph, Morse code was the primary means of long-distance communication for over a century. Each letter, number, and punctuation mark has a unique Morse code sequence. For example, SOS is ... --- ... (three dots, three dashes, three dots), and the letter A is .- (dot-dash). The converter handles the complete International Morse Code standard, which includes letters A-Z, digits 0-9, and common punctuation. Beyond simple conversion, understanding Morse code gives you insight into how binary communication works — it's essentially the first digital encoding system, predating computers by over a hundred years. People learn Morse code for amateur radio (ham radio) licensing, historical interest, emergency signaling (it can be transmitted with just a light or sound), puzzle solving, and the simple satisfaction of mastering a unique skill.",
+  "howToUse": [
+    "Select your conversion direction: text to Morse code (encode) or Morse code to text (decode).",
+    "For encoding: type or paste your message in plain text. The Morse code translation appears instantly below. Dots are shown as periods (.) and dashes as hyphens (-), with spaces separating letters and slashes separating words.",
+    "For decoding: enter Morse code using dots (.) and dashes (-), separating letters with spaces and words with slashes (/) or double spaces. The decoded text appears instantly.",
+    "Use the audio playback feature (if available) to hear your Morse code message as actual beeps — this helps with learning and verification.",
+    "Copy the result to share it. Encoded Morse code makes great puzzle clues, game content, or fun messages. Decoded text reveals the hidden message in any Morse code you encounter."
+  ],
+  "faq": [
+    {
+      "q": "How do I memorize Morse code?",
+      "a": "There are several popular methods. The mnemonic method assigns a word to each letter where syllables with 'o' or 'ah' represent dashes and syllables with short vowels represent dots. For example, A (.-) could be 'al-igh' and B (-...) could be 'bea-u-ti-ful'. The Koch method is a more structured approach used by ham radio learners: you start with just two letters at full speed, and once you can copy them with 90% accuracy, you add another letter. This builds speed gradually. Practice apps and websites that generate random Morse code for you to copy are also very effective. Most people can learn basic Morse code in a few weeks of regular practice."
+    },
+    {
+      "q": "What does SOS look like in Morse code?",
+      "a": "SOS is ... --- ... — three dots, three dashes, three dots. It was chosen as the international distress signal in 1905 because it's unmistakable, easy to transmit, and easy to remember. Contrary to popular belief, SOS does not stand for 'save our souls' or 'save our ship' — it was chosen purely for its distinctive Morse pattern. In Morse code, the three short signals (S = ...) immediately followed by three long signals (O = ---) and then three short signals again (S = ...) create a pattern that's unlikely to be confused with any other transmission, even in poor conditions."
+    },
+    {
+      "q": "Is Morse code still used today?",
+      "a": "Yes, Morse code is still used in several contexts. Amateur (ham) radio operators use it regularly, especially for long-distance communication at low power where voice signals would be too weak. Some military forces still teach it as a backup communication method. Aviation uses Morse code identifiers for navigation beacons. And it appears frequently in entertainment — video games, movies, TV shows, and escape rooms often feature Morse code puzzles. Beyond practical use, people learn Morse code for the intellectual challenge and the connection to communication history. It's also useful for accessibility, as Morse code can be used as an alternative input method for people with limited mobility."
+    },
+    {
+      "q": "What's the difference between American and International Morse Code?",
+      "a": "American Morse Code was the original version developed in the 1840s, used primarily in the United States for railroad and telegraph communication. International Morse Code (also called Continental Morse) is the standardized version used worldwide today. The main difference is in how dashes and spaces are handled. American Morse has different timing for some characters and includes a 'long dash' for the letter L and a 'short dash' for the letter T. International Morse simplified these and standardized the timing. For practical purposes today, when people say 'Morse code,' they mean International Morse Code. American Morse is mainly of historical interest."
+    },
+    {
+      "q": "Can Morse code be transmitted without special equipment?",
+      "a": "Absolutely. Morse code can be transmitted using anything that can produce an on-off signal: a flashlight (on = dash, brief flash = dot), a whistle (long blast = dash, short toot = dot), tapping on a surface, turning a light switch on and off, or even blinking your eyes. This simplicity is what makes Morse code so valuable for emergency situations — if you're stranded and have any way to produce a repeating signal, you can send SOS (... --- ...) to attract attention. Pilots, sailors, hikers, and military personnel often learn Morse code specifically for this reason. Any device that can be turned on and off in a controlled pattern can transmit Morse code."
+    }
+  ],
+  "keywords": [
+    "morse code converter",
+    "morse code converter online",
+    "morse code converter free",
+    "morse code converter calculator",
+    "morse code converter tool",
+    "free morse code converter",
+    "online morse code converter",
+    "morse calculator",
+    "code calculator",
+    "morse code translator online",
+    "morse code encoder decoder",
+    "morse alphabet converter",
+    "dots and dashes translator",
+    "international morse code tool",
+    "free web tool"
+  ],
+  "examples": [
+    {
+      "input": "Text: SOS",
+      "calculation": "S → ...; O → ---; S → ...",
+      "result": "... --- ..."
+    },
+    {
+      "input": "Text: Hello World",
+      "calculation": "Convert each character to Morse code, space between letters",
+      "result": ".... . .-.. .-.. --- / .-- --- .-. .-.. -.."
+    }
+  ]
+}

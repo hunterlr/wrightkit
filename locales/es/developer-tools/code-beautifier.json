@@ -1,0 +1,56 @@
+{
+  "title": "Embellecedor de código",
+  "intro": "Code Beautifier es una herramienta gratuita en línea que formatea y embellece su código fuente para mejorar la legibilidad y mantener un estilo consistente. Pegue código desordenado, minimizado o mal formateado y obtenga una salida perfectamente indentada y limpiamente estructurada en segundos. Admite una amplia gama de lenguajes de programación, incluyendo JavaScript, TypeScript, HTML, CSS, JSON, XML, SQL, Python, PHP y más. El embellecedor aplica indentación consistente, saltos de línea adecuados, espaciado alrededor de operadores y otras convenciones de formato para transformar código ilegible en código fuente bien organizado y de aspecto profesional. Perfecto para limpiar código de producción minimizado, estandarizar el estilo de código del equipo o preparar fragmentos de código para documentación y tutoriales.",
+  "whatIs": "El embellecimiento de código (también llamado formateo de código o pretty printing) es el proceso de transformar el código fuente de cualquier formato en una representación consistentemente estilizada y legible por humanos. Un embellecedor de código analiza la estructura sintáctica de tu código y aplica reglas de formato para producir una salida limpia y estandarizada.\n\nCómo funciona el embellecimiento de código:\n1. Análisis léxico: El embellecedor tokeniza tu código fuente en tokens (palabras clave, operadores, identificadores, literales, etc.)\n2. Análisis sintáctico: Construye un Árbol de Sintaxis Abstracta (AST) que representa la estructura del código\n3. Formateo: Se recorre el AST y se genera una salida con sangría, espaciado y saltos de línea consistentes\n4. Salida: El código formateado se devuelve con toda la funcionalidad original preservada\n\nLenguajes soportados y sus características de formateo:\n- JavaScript/TypeScript: Sintaxis ES6+, funciones flecha, literales de plantilla, formato async/await\n- HTML: Anidamiento adecuado de etiquetas, formato de atributos, manejo de elementos en línea vs. bloque\n- CSS/SCSS: Sangría de propiedades, formato de selectores, manejo de @rule\n- JSON: Opciones de ordenación de claves, nivel de sangría, manejo de coma final\n- XML: Formato de etiquetas, ajuste de atributos, manejo de espacios de nombres\n- SQL: Capitalización de palabras clave, formato de JOIN, sangría de subconsultas\n- Python: Cumplimiento de PEP 8, sangría (espacios vs. tabulaciones), gestión de longitud de línea\n- PHP: Cumplimiento de PSR-12, colocación de llaves, formato de arreglos\n\nPor qué usar un embellecedor de código:\n- Legibilidad: El código bien formateado es más fácil de entender y depurar\n- Revisiones de código: El formato consistente hace que los diffs sean más limpios y las revisiones más rápidas\n- Incorporación: Los nuevos miembros del equipo pueden leer y entender el código más rápido\n- Documentación: Los fragmentos de código limpios se ven profesionales en documentos y tutoriales\n- Recuperación de código minimizado: Embellece JavaScript/CSS minimizado para depurar problemas de producción\n\nLa herramienta preserva toda la funcionalidad del código—solo cambian los espacios en blanco y el formato, nunca la lógica o el comportamiento.",
+  "howToUse": [
+    "Selecciona tu lenguaje de programación del menú desplegable. Elige entre JavaScript, TypeScript, HTML, CSS, JSON, XML, SQL, Python, PHP y más. El embellecedor utiliza reglas de formato específicas del lenguaje para obtener resultados óptimos.",
+    "Pegue su código en el editor de entrada. Puede pegar código minificado de una sola línea, código mal formateado de correos electrónicos o foros, o cualquier código que necesite limpieza. El editor admite resaltado de sintaxis para una identificación más fácil.",
+    "Ajuste las opciones de formato si lo desea: establezca el tamaño de sangría (2 o 4 espacios), elija entre tabulaciones y espacios, configure la longitud máxima de línea y alterne opciones como comas finales o inserción de punto y coma.",
+    "Haga clic en el botón 'Beautify' o 'Format' para procesar su código. El resultado formateado aparece instantáneamente en el panel derecho. Para archivos grandes (más de 10,000 líneas), el procesamiento puede llevar unos segundos.",
+    "Revise el código formateado en el panel de salida. El código embellecido conserva toda la funcionalidad original con sangría mejorada, espaciado consistente y saltos de línea adecuados aplicados en todo el código.",
+    "Copie el código formateado en su portapapeles con el botón 'Copiar', o descárguelo como un archivo con la extensión adecuada. Use el conmutador 'Comparar' para ver una diferencia lado a lado del código original y formateado."
+  ],
+  "faq": [
+    {
+      "q": "¿El embellecedor cambia la funcionalidad de mi código?",
+      "a": "No. El embellecedor solo modifica los caracteres de espacio en blanco (espacios, tabulaciones, saltos de línea) y el formato. Nunca cambia nombres de variables, lógica, llamadas a funciones ni ningún código ejecutable. El código formateado se comporta de manera idéntica al original. El embellecedor analiza tu código en un AST (Árbol de Sintaxis Abstracta) y lo regenera con un formato consistente, por lo que la salida es semánticamente idéntica a la entrada."
+    },
+    {
+      "q": "¿Puedo embellecer JavaScript o CSS minificado?",
+      "a": "¡Sí! Este es uno de los casos de uso más comunes. Pega código minificado (una sola línea, sin espacios en blanco) y el embellecedor lo expandirá en código legible y correctamente indentado. Esto es extremadamente útil para depurar JavaScript de producción que ha sido minificado por herramientas como Terser, UglifyJS o webpack. Para CSS minificado por cssnano o clean-css, el embellecedor restaura el formato legible."
+    },
+    {
+      "q": "¿Qué estilo de formato utiliza la herramienta?",
+      "a": "La herramienta sigue las guías de estilo comunitarias más populares para cada lenguaje: JavaScript sigue las convenciones de StandardJS/Prettier, Python sigue PEP 8, PHP sigue PSR-12, CSS sigue un formato común ordenado por propiedades. Puedes personalizar el tamaño de la indentación, la ubicación de las llaves y otras preferencias. La configuración predeterminada coincide con lo que la mayoría de los desarrolladores esperan de los formateadores de código modernos."
+    },
+    {
+      "q": "¿Hay un límite en el tamaño del código?",
+      "a": "La herramienta maneja código de cualquier longitud práctica del lado del cliente. Para archivos de hasta aproximadamente 50,000 caracteres, el formateo es casi instantáneo. Para archivos más grandes (hasta ~500KB), el procesamiento puede tomar unos segundos dependiendo del rendimiento de tu navegador. Los archivos muy grandes (más de 1MB) pueden ralentizar el navegador—considera dividirlos en fragmentos más pequeños. Todo el procesamiento ocurre localmente en tu navegador, por lo que no hay límite de carga en el servidor."
+    },
+    {
+      "q": "¿Puedo usar esto como reemplazo del formateo de Prettier o ESLint?",
+      "a": "Para tareas de formateo rápidas y puntuales, esta herramienta funciona muy bien. Sin embargo, para proyectos en equipo, herramientas dedicadas como Prettier, ESLint o Black (Python) ofrecen más opciones de configuración, integración con editores y automatización CI/CD. Este embellecedor es ideal para necesidades rápidas de formateo, limpiar código de fuentes externas o situaciones en las que no puedes instalar herramientas locales. Utiliza reglas de formato similares a Prettier para la mayoría de los lenguajes."
+    }
+  ],
+  "keywords": [
+    "embellecedor de código",
+    "formateador de código",
+    "impresión bonita",
+    "formatear código"
+  ],
+  "seoTitle": "Embellecedor de código",
+  "seoDescription": "Embellece y formatea tu código en línea gratis. Soporta JavaScript, HTML, CSS, JSON, SQL, Python y más. Limpia código minimizado al instante.",
+  "seoKeywords": "embellecedor de código, formateador de código, impresión bonita, formatear código en línea, formateador de JavaScript, embellecedor de CSS, formateador de JSON, formateador de SQL",
+  "examples": [
+    {
+      "input": "function test(){var x=1;var y=2;return x+y;}",
+      "calculation": "Analizar JS → Aplicar formato → Sangría + saltos de línea",
+      "result": "function test() {\n  var x = 1;\n  var y = 2;\n  return x + y;\n}"
+    },
+    {
+      "input": "{\"name\":\"John\",\"age\":30}",
+      "calculation": "Analizar JSON → sangría de 2 espacios",
+      "result": "{\n  \"name\": \"John\",\n  \"age\": 30\n}"
+    }
+  ]
+}

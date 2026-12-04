@@ -1,0 +1,72 @@
+{
+  "title": "Éditeur HTML / CSS / JS",
+  "seoTitle": "Éditeur HTML / CSS / JS",
+  "seoDescription": "Éditeur HTML, CSS et JavaScript en ligne gratuit avec aperçu en direct. Codez, testez et partagez instantanément des projets Web dans votre navigateur.",
+  "seoKeywords": "Éditeur HTML CSS JS, éditeur de code en ligne, éditeur de prévisualisation en direct, éditeur Web, bac à sable de code, éditeur frontal, outil de développement Web",
+  "intro": "Codez, prévisualisez et expérimentez HTML, CSS et JavaScript en temps réel à l'aide de notre éditeur HTML-CSS-JS en ligne gratuit. Cet environnement de développement interactif vous permet d'écrire du code dans trois panneaux et de voir la sortie rendue instantanément dans un volet d'aperçu en direct. Parfait pour prototyper des composants Web, tester des extraits de code, apprendre le développement Web ou partager des exemples de code. L'éditeur propose la coloration syntaxique pour les trois langues, la saisie semi-automatique, la détection d'erreurs, les modes de prévisualisation réactifs et la possibilité d'enregistrer et de partager votre travail via une URL. Aucune configuration requise - commencez à coder immédiatement dans votre navigateur.",
+  "whatIs": "L'éditeur HTML-CSS-JS est un environnement de développement intégré (IDE) en ligne qui combine trois éditeurs de code avec un volet de prévisualisation en direct pour un développement Web rapide. Il fournit des panneaux séparés pour le balisage HTML, les styles CSS et le code JavaScript, les modifications apportées à n'importe quel panneau étant instantanément reflétées dans la zone d'aperçu. Les principales fonctionnalités incluent: la coloration syntaxique avec des jeux de couleurs spécifiques à la langue, l'indentation automatique et la correspondance des crochets, les modes d'aperçu réactifs( tailles de fenêtre d'ordinateur de bureau, de tablette et de mobile), la capture de sortie de la console pour le débogage JavaScript, la prise en charge des bibliothèques et frameworks populaires via des liens CDN, persistance du stockage local pour que votre code soit enregistré entre les sessions et partage d'URL qui code l'intégralité du projet dans le hachage d'URL pour faciliter la collaboration. L'éditeur utilise le sandboxing contentEditable et iframe pour fournir un environnement de prévisualisation sécurisé et isolé.",
+  "howToUse": [
+    "Ouvrez l'éditeur HTML-CSS-JS dans votre navigateur - aucune installation ni inscription n'est nécessaire.",
+    "Écrivez votre code HTML dans le panneau supérieur-cela définit la structure et le contenu de votre page.",
+    "Ajoutez des styles CSS dans le panneau du milieu pour contrôler l'apparence visuelle et la mise en page de vos éléments HTML.",
+    "Écrivez du JavaScript dans le panneau inférieur pour ajouter de l'interactivité, un comportement dynamique et une logique.",
+    "Le volet d'aperçu en direct se met à jour instantanément au fur et à mesure que vous tapez — visualisez vos modifications en temps réel sans actualisation.",
+    "Utilisez le bouton Partager pour générer une URL avec votre code ou enregistrez votre projet pour une modification ultérieure."
+  ],
+  "faq": [
+    {
+      "q": "L'éditeur HTML-CSS-JSS est-il gratuit?",
+      "a": "Oui, cet outil est entièrement gratuit à utiliser avec toutes les fonctionnalités disponibles immédiatement. Il n'y a pas de niveaux premium, de limites d'utilisation ou d'exigences de compte. Vous pouvez créer un nombre illimité de projets, utiliser toutes les fonctionnalités de l'éditeur et partager votre travail sans aucune restriction."
+    },
+    {
+      "q": "Puis-je utiliser des bibliothèques et des frameworks externes?",
+      "a": "Oui, vous pouvez inclure n'importe quelle bibliothèque CSS ou JavaScript externe via des liens CDN dans votre code HTML. Des frameworks populaires comme Bootstrap, Tailwind CSS, React, Vue, jQuery et bien d'autres sont pris en charge. Ajoutez simplement le lien CDN dans votre section d'en-tête HTML et utilisez la bibliothèque dans votre code."
+    },
+    {
+      "q": "Prend-il en charge les préprocesseurs comme Sass ou TypeScript?",
+      "a": "L'éditeur fournit une coloration syntaxique pour Sass, SCSS, Less, TypeScript et CoffeeScript, mais ne les compile pas. Pour les langages compilés, vous devez utiliser la sortie compilée. L'aperçu en direct exécute uniquement HTML, CSS et JavaScript standard."
+    },
+    {
+      "q": "Mon code est-il enregistré automatiquement?",
+      "a": "Oui, votre code est automatiquement enregistré dans le stockage local de votre navigateur au fur et à mesure que vous tapez. Lorsque vous revenez à l'éditeur, votre travail précédent sera restauré. Pour un stockage et un partage permanents, utilisez le bouton Partager pour générer une URL contenant votre code."
+    },
+    {
+      "q": "Puis - je exporter mon projet?",
+      "a": "Vous pouvez copier le code de chaque panneau pour l'utiliser dans vos propres projets ou utiliser l'URL de partage pour enregistrer un lien vers votre travail. L'URL de partage code les trois panneaux de code dans le hachage d'URL, ce qui facilite la mise en signet ou l'envoi à d'autres personnes. Pour l'exportation complète du projet, copiez le code HTML, CSS et JavaScript dans des fichiers distincts."
+    },
+    {
+      "q": "Fonctionne-t-il hors ligne?",
+      "a": "Une fois la page chargée, l'éditeur fonctionne entièrement hors ligne. L'édition de code, le rendu d'aperçu et le stockage local fonctionnent tous sans connexion Internet. Les seules fonctionnalités en ligne sont le chargement de la bibliothèque CDN et le partage d'URL, qui nécessitent une connectivité."
+    }
+  ],
+  "keywords": [
+    "Éditeur HTML CSS JS",
+    "éditeur de code en ligne",
+    "aperçu en direct",
+    "bac à sable de code web",
+    "éditeur frontal",
+    "développement web en ligne",
+    "Éditeur HTML",
+    "code aire de jeux",
+    "prototypage web",
+    "IDE en ligne",
+    "partage de code",
+    "aperçu réactif",
+    "éditeur de navigateur de syntaxe",
+    "Testeur HTML",
+    "outil web"
+  ],
+  "disclaimer": "Cet éditeur est à des fins de développement et de test. Utilisez un IDE approprié pour les applications de production.",
+  "examples": [
+    {
+      "input": "HTML: < h1 > Bonjour < / h1> + CSS: h1 {couleur: rouge} + JS: alerte(1)",
+      "calculation": "Combine 3 code panels → Sandbox in iframe → Live render output",
+      "result": "Aperçu en direct montrant l'en-tête rouge \"Bonjour\" "
+    },
+    {
+      "input": "Test réactif: fenêtre d'affichage 375 pixels vs 1024 pixels",
+      "calculation": "Set iframe dimensions → Re-render at different breakpoints",
+      "result": "Comparaison côte à côte du rendu mobile et de bureau"
+    }
+  ]
+}
