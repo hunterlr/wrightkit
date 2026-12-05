@@ -1,5 +1,7 @@
 # WrightKit
 
+**English** | [中文](#中文摘要)
+
 > 287 browser-based utilities across 12 categories and 6 languages, shipped as a fully static site.
 
 **[wrightkit.com](https://wrightkit.com)** · English | [简体中文](README.zh-CN.md)
@@ -86,3 +88,17 @@ scripts/                        # build-time SEO + verification scripts
 ## License
 
 MIT
+
+---
+
+## 中文摘要
+
+287 个纯浏览器端工具，12 个分类、6 种语言，整站静态导出，**没有后端、没有埋点**。
+
+做这个的原因：市面上的在线工具站差不多都是三块广告、一个注册墙，然后把你粘进去的 JSON 或 PDF
+悄悄发到某台服务器。转个 JSON、换个单位、算个 EMI 而已，这笔交易不划算。
+
+WrightKit 反过来：所有工具在浏览器里跑，不上传、不保存。整站预渲染成 HTML，加载快、能离线、
+搜索引擎不用执行 JS 也能收录。
+
+完整中文说明见 [README.zh-CN.md](README.zh-CN.md)。
