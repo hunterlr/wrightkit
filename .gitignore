@@ -28,3 +28,6 @@ IDEA.md
 .agents/
 .ui-review/
 .playwright-cli/
+
+# Local CDP helper + copied Chrome profile (contains logged-in cookies)
+.tmp-cdp/
